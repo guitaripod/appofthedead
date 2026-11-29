@@ -162,7 +162,7 @@ for locale in "$@"; do
                     capture "$locale" "$screen" 5 SIMCTL_CHILD_AOTD_DEMO=oracle SIMCTL_CHILD_AOTD_DEMO_DEITY=odin
                 fi
                 ;;
-            06-soulcard) capture "$locale" "$screen" 5 SIMCTL_CHILD_AOTD_DEMO=soul-card ;;
+            06-soulcard) capture "$locale" "$screen" 8 SIMCTL_CHILD_AOTD_DEMO=soul-card ;;
             07-lesson) capture "$locale" "$screen" 5 SIMCTL_CHILD_AOTD_DEMO=lesson SIMCTL_CHILD_AOTD_DEMO_PATH=egyptian-afterlife SIMCTL_CHILD_AOTD_DEMO_LESSON=2 ;;
             08-home) capture "$locale" "$screen" 5 SIMCTL_CHILD_AOTD_DEMO=home ;;
             09-weighing) capture "$locale" "$screen" 6 SIMCTL_CHILD_AOTD_DEMO=judgment-weighing ;;
