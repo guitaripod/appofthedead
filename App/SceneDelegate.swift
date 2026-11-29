@@ -10,6 +10,7 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     private weak var rootContainer: AdaptiveNavigationContainer?
     private weak var homeViewController: HomeViewController?
     private weak var oracleViewController: OracleViewController?
+    private var openingCurtain: OpeningCurtain?
     
     private struct SessionState {
         static let currentBeliefSystemKey = "currentBeliefSystemId"
@@ -27,8 +28,29 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         self.window = UIWindow(windowScene: windowScene)
         window?.overrideUserInterfaceStyle = .dark
         window?.tintColor = UIColor.Papyrus.gold
-        
-        
+
+        guard OpeningPolicy.shouldShow(firstRun: shouldPresentWelcome(), demoRoute: isRunningDemoRoute) else {
+            buildApp(windowScene: windowScene, connectionOptions: connectionOptions, sceneSetupActivity: sceneSetupActivity)
+            return
+        }
+        raiseOpening(over: windowScene)
+        DispatchQueue.main.async { [self] in
+            buildApp(windowScene: windowScene, connectionOptions: connectionOptions, sceneSetupActivity: sceneSetupActivity)
+            openingCurtain?.letTheAppShowThrough()
+        }
+    }
+
+    /// Raises the opening above where the app's window will be. The app is built a turn later, so the opening's first
+    /// frame reaches the screen before that work starts.
+    private func raiseOpening(over windowScene: UIWindowScene) {
+        let curtain = OpeningCurtain(windowScene: windowScene) { [weak self] in
+            self?.openingCurtain = nil
+        }
+        openingCurtain = curtain
+        curtain.raise()
+    }
+
+    private func buildApp(windowScene: UIWindowScene, connectionOptions: UIScene.ConnectionOptions, sceneSetupActivity: Diagnostics.Activity) {
         let iconsActivity = Diagnostics.beginActivity("IconProvider.createCustomIcons")
         IconProvider.createCustomIcons()
         Diagnostics.endActivity("IconProvider.createCustomIcons", since: iconsActivity)
@@ -108,7 +130,7 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
         _ = AchievementNotificationManager.shared
 
-        if shouldPresentWelcome() {
+        if shouldPresentWelcome() || openingCurtain != nil {
             GameCenterManager.shared.deferAuthentication()
             presentWelcome(over: adaptiveContainer, homeViewModel: homeViewModel)
         } else if !isRunningDemoRoute {
