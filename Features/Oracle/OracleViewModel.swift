@@ -429,7 +429,8 @@ final class OracleViewModel: ObservableObject {
             persona: deity.systemPrompt,
             deityName: deity.name,
             grounding: grounding,
-            mentionsSelfHarm: OraclePrompt.mentionsSelfHarm(userMessage)
+            mentionsSelfHarm: OraclePrompt.mentionsSelfHarm(userMessage),
+            replyLanguage: OraclePrompt.replyLanguage(question: userMessage, history: history)
         )
         let prompt = OraclePrompt.prompt(question: userMessage, history: history)
         do {

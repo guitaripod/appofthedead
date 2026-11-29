@@ -1,4 +1,5 @@
 import Foundation
+import NaturalLanguage
 import AppOfTheDeadCore
 
 /// Builds what the Oracle's model is told: the deity's persona, the house rules, a few sentences from the tradition's
@@ -32,7 +33,7 @@ enum OraclePrompt {
         "oyasama": ["tenrikyo"],
     ]
 
-    static func instructions(persona: String, deityName: String, grounding: [String], mentionsSelfHarm: Bool = false) -> String {
+    static func instructions(persona: String, deityName: String, grounding: [String], mentionsSelfHarm: Bool = false, replyLanguage: String? = nil) -> String {
         var text = """
         \(persona)
 
@@ -40,7 +41,7 @@ enum OraclePrompt {
         Rules:
         - Stay in character as \(deityName), warm and vivid, and teach what your tradition believes.
         - Answer in two to five sentences, under 120 words.
-        - Reply in the language the seeker writes in.
+        - \(replyLanguage.map { "Reply in \($0), the language the seeker writes in." } ?? "Reply in the language the seeker writes in.")
         - Describe teachings in your own words. Never quote scripture or give chapter and verse numbers.
         - When you are not sure of a fact, say what your tradition is unsure of instead of inventing names or numbers.
         - Speak only of your own tradition unless the seeker asks about another; then be brief and respectful.
@@ -52,6 +53,17 @@ enum OraclePrompt {
             text += "\n\nWhat your tradition's lessons in this app teach, for you to draw on:\n" + grounding.map { "- \($0)" }.joined(separator: "\n")
         }
         return text
+    }
+
+    /// The English name of the language the seeker writes in, read from this question and the two before it, when the
+    /// recognizer is sure of it and it is not English. The rules and the lessons the model is given are English, so the
+    /// on-device model drifts into English unless the seeker's language is named.
+    static func replyLanguage(question: String, history: [Turn]) -> String? {
+        let recognizer = NLLanguageRecognizer()
+        recognizer.processString((history.suffix(2).map(\.question) + [question]).joined(separator: " "))
+        guard let (language, confidence) = recognizer.languageHypotheses(withMaximum: 1).first,
+              confidence >= 0.6, language != .english else { return nil }
+        return Locale(identifier: "en").localizedString(forLanguageCode: language.rawValue)
     }
 
     /// The longest question the model is given, so a pasted wall of text cannot crowd out the lessons and the answer.

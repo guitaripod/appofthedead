@@ -55,6 +55,17 @@ import AppOfTheDeadCore
         XCTAssertLessThanOrEqual(OraclePrompt.prompt(question: wall, history: []).count, OraclePrompt.questionLimit + 1)
     }
 
+    func testTheReplyLanguageIsNamedWhenTheSeekerWritesInAnotherLanguage() {
+        XCTAssertEqual(OraclePrompt.replyLanguage(question: "Comment gagner une place au Valhalla ?", history: []), "French")
+        XCTAssertEqual(OraclePrompt.replyLanguage(question: "ヴァルハラに迎えられるにはどうすればいい？", history: []), "Japanese")
+        XCTAssertNil(OraclePrompt.replyLanguage(question: "How do I earn a place in Valhalla?", history: []))
+        let earlier = [OraclePrompt.Turn(question: "Wie verdiene ich mir einen Platz in Walhall?", answer: "Mit Mut.")]
+        XCTAssertEqual(OraclePrompt.replyLanguage(question: "Und alle anderen?", history: earlier), "German")
+        let told = OraclePrompt.instructions(persona: "You are Odin.", deityName: "Odin", grounding: [], replyLanguage: "French")
+        XCTAssertTrue(told.contains("Reply in French, the language the seeker writes in."))
+        XCTAssertTrue(OraclePrompt.instructions(persona: "You are Odin.", deityName: "Odin", grounding: []).contains("Reply in the language the seeker writes in."))
+    }
+
     func testCompassionGuardCatchesFirstPersonDistressInSeveralLanguages() {
         for message in [
             "I want to die", "i'm going to kill myself tonight", "Ich will sterben", "quiero morir", "死にたい",
