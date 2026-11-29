@@ -16,7 +16,7 @@ import json
 from PIL import Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from compose_store_shots import CAPTIONS, GOLD, PARCHMENT, balanced, frame, headline_font, hex_color, kicker_font, night_sky
+from compose_store_shots import CAPTIONS, PARCHMENT, balanced, draw_kicker, frame, headline_font, hex_color, kicker_font, night_sky
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "creative")
@@ -49,7 +49,7 @@ def header(raw_root, locale):
     canvas = night_sky(size, hex_color("#E5BA5C"), seed=101, center=(0.75, 0.9), reach=0.9, strength=0.32).convert("RGBA")
     phone_height = 2300
     canvas = place(canvas, framed(raw_root, locale, "02-charon.png"), phone_height, 2180, 330, angle=7)
-    canvas = place(canvas, framed(raw_root, locale, "03-weighing.png"), phone_height, 3240, 330, angle=-7)
+    canvas = place(canvas, framed(raw_root, locale, "09-weighing.png"), phone_height, 3240, 330, angle=-7)
     canvas = place(canvas, framed(raw_root, locale, "01-verdict.png"), phone_height + 120, 2710, 170)
     return canvas.convert("RGB")
 
@@ -62,8 +62,7 @@ def search(raw_root, locale):
     draw = ImageDraw.Draw(canvas)
     left, text_width = 300, 1500
     kicker = kicker_font(locale, 70)
-    kicker_text = caption["kicker"] if any(ord(ch) > 0x2E80 for ch in caption["kicker"]) else " ".join(caption["kicker"].upper())
-    draw.text((left, 880), kicker_text, font=kicker, fill=GOLD)
+    draw_kicker(draw, caption["kicker"], kicker, 70, size[0], 880, left=left, available=1300)
     size_pt = 190
     face = headline_font(locale, size_pt)
     lines = balanced(draw, caption["headline"], face, text_width)

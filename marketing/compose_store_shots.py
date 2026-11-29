@@ -188,32 +188,66 @@ def caption_sizes(device, width, height):
     return int(width * (0.031 if device == "iphone" else 0.021)), int(width * (0.088 if device == "iphone" else 0.06))
 
 
-def compose(raw, device, locale, caption, index):
+def draw_kicker(draw, text, face, size, width, y, left=None, available=None):
+    """The gold kicker: Latin text in capitals with wide letter spacing that narrows until it fits `available` (the
+    margins by default), CJK text as written. Centered on the canvas, or set from `left` when it is given."""
+    available = available or width - 2 * int(width * 0.08)
+    if any(ord(ch) > 0x2E80 for ch in text):
+        draw.text((left if left is not None else (width - draw.textlength(text, font=face)) / 2, y), text, font=face, fill=GOLD)
+        return
+    text = text.upper()
+    glyphs = [draw.textlength(ch, font=face) for ch in text]
+    tracking = size * 0.32
+    if sum(glyphs) + tracking * (len(text) - 1) > available:
+        tracking = max(0.0, (available - sum(glyphs)) / max(1, len(text) - 1))
+    x = left if left is not None else (width - (sum(glyphs) + tracking * (len(text) - 1))) / 2
+    for ch, advance in zip(text, glyphs):
+        draw.text((x, y), ch, font=face, fill=GOLD)
+        x += advance + tracking
+
+
+def headline_layout(draw, locale, text, width, headline_size):
+    """The headline's face, size and lines: two lines at most, shrinking to 70% of the size before allowing a third."""
+    margin = int(width * 0.08)
+    size = headline_size
+    while True:
+        face = headline_font(locale, size)
+        lines = balanced(draw, text, face, width - 2 * margin)
+        if len(lines) <= 2 or size < headline_size * 0.7:
+            return face, size, lines
+        size -= 4
+
+
+def headline_rows(raws, device, locale, captions):
+    """How many headline lines the tallest caption of a set needs, so every device in the set sits at the same height."""
+    draw = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    rows = 1
+    for raw, key in raws:
+        width, height = canvas_size(raw, device)
+        _, headline_size = caption_sizes(device, width, height)
+        rows = max(rows, len(headline_layout(draw, locale, captions[key]["headline"], width, headline_size)[2]))
+    return rows
+
+
+def compose(raw, device, locale, caption, index, rows):
     width, height = canvas_size(raw, device)
     glow = hex_color(caption.get("glow", "#E5BA5C"))
     canvas = night_sky((width, height), glow, seed=index * 7 + len(locale))
     draw = ImageDraw.Draw(canvas)
-    margin = int(width * 0.08)
     kicker_size, headline_size = caption_sizes(device, width, height)
     kicker = kicker_font(locale, kicker_size)
     y = int(height * 0.055)
-    kicker_text = caption["kicker"].upper() if not any(ord(ch) > 0x2E80 for ch in caption["kicker"]) else caption["kicker"]
-    spaced = " ".join(kicker_text) if not any(ord(ch) > 0x2E80 for ch in kicker_text) and len(kicker_text) < 30 else kicker_text
-    kw = draw.textlength(spaced, font=kicker)
-    draw.text(((width - kw) / 2, y), spaced, font=kicker, fill=GOLD)
+    draw_kicker(draw, caption["kicker"], kicker, kicker_size, width, y)
     y += int(kicker_size * 2.0)
-    size = headline_size
-    while True:
-        face = headline_font(locale, size)
-        lines = balanced(draw, caption["headline"], face, width - 2 * margin)
-        if len(lines) <= 2 or size < headline_size * 0.7:
-            break
-        size -= 4
+    face, size, lines = headline_layout(draw, locale, caption["headline"], width, headline_size)
+    row = int(headline_size * 1.18)
+    block = max(rows, len(lines)) * row
+    line_y = y + (block - len(lines) * int(size * 1.18)) // 2
     for line in lines:
         lw = draw.textlength(line, font=face)
-        draw.text(((width - lw) / 2, y), line, font=face, fill=PARCHMENT)
-        y += int(size * 1.18)
-    y += int(height * 0.025)
+        draw.text(((width - lw) / 2, line_y), line, font=face, fill=PARCHMENT)
+        line_y += int(size * 1.18)
+    y += block + int(height * 0.025)
 
     device_image = frame(raw, device)
     scale = device_scale(device_image, device, width, height, y)
@@ -248,12 +282,14 @@ def main():
             for old in os.listdir(target):
                 if old.endswith(".png"):
                     os.remove(os.path.join(target, old))
-            for index, name in enumerate(sorted(f for f in os.listdir(source) if f.endswith(".png"))):
-                key = name.split("-", 1)[1].rsplit(".", 1)[0]
-                if key not in captions:
-                    continue
-                image = compose(os.path.join(source, name), device, locale, captions[key], index)
-                assert image.size == canvas_size(os.path.join(source, name), device), (name, image.size)
+            shots = [(os.path.join(source, name), name.split("-", 1)[1].rsplit(".", 1)[0])
+                     for name in sorted(f for f in os.listdir(source) if f.endswith(".png"))]
+            shots = [(raw, key) for raw, key in shots if key in captions]
+            rows = headline_rows(shots, device, locale, captions)
+            for index, (raw, key) in enumerate(shots):
+                name = os.path.basename(raw)
+                image = compose(raw, device, locale, captions[key], index, rows)
+                assert image.size == canvas_size(raw, device), (name, image.size)
                 image.save(os.path.join(target, name), optimize=True)
                 print(f"{device}/{locale}/{name}")
 
