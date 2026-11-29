@@ -26,6 +26,15 @@ private final class MemoryReviewStorage: MidgarReviewStorage, @unchecked Sendabl
     }
 }
 
+/// A clock the test moves forward by hand.
+private final class SteppedClock: @unchecked Sendable {
+    var now: Date
+
+    init(_ now: Date) {
+        self.now = now
+    }
+}
+
 @MainActor struct ReviewPromptTests {
     private func defaults() -> UserDefaults {
         UserDefaults(suiteName: "aotd.review.\(UUID().uuidString)")!
@@ -87,6 +96,33 @@ private final class MemoryReviewStorage: MidgarReviewStorage, @unchecked Sendabl
         policy.noteSuccess()
 
         #expect(policy.evaluate() == .hold(.promptedRecently))
+    }
+
+    @Test func aReturnVisitTheNextDayIsEnoughToAsk() {
+        let start = Date(timeIntervalSince1970: 1_800_000_000)
+        let clock = SteppedClock(start)
+        let policy = MidgarReviewPolicy(storage: MemoryReviewStorage(), appVersion: "2.0.5", clock: { clock.now }, center: NotificationCenter(), floors: ReviewPrompt.floors)
+
+        policy.beginSession()
+        #expect(!policy.noteSuccess())
+
+        clock.now = start.addingTimeInterval(86_400 + 60)
+        policy.beginSession()
+        #expect(policy.noteSuccess())
+    }
+
+    @Test func theFirstDayNeverAsks() {
+        let start = Date(timeIntervalSince1970: 1_800_000_000)
+        let clock = SteppedClock(start)
+        let policy = MidgarReviewPolicy(storage: MemoryReviewStorage(), appVersion: "2.0.5", clock: { clock.now }, center: NotificationCenter(), floors: ReviewPrompt.floors)
+
+        policy.beginSession()
+        clock.now = start.addingTimeInterval(3_600)
+        policy.beginSession()
+
+        #expect(policy.evaluate() == .hold(.noPositiveMoment))
+        policy.noteSuccess()
+        #expect(policy.evaluate() == .hold(.tooSoonAfterInstall))
     }
 
     @Test func theRatingPromptWaitsForTheSecondCompletedLesson() {

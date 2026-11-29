@@ -571,6 +571,7 @@ extension HomeViewController: HomeHeaderViewDelegate {
     }
 
     func dailyOmenAnswered(_ choice: String, omen: DailyOmen) {
+        let firstAnswerToday = omenService.answer(for: omen) == nil
         let correct = omenService.record(choice, for: omen)
         if correct {
             UINotificationFeedbackGenerator().notificationOccurred(.success)
@@ -579,6 +580,9 @@ extension HomeViewController: HomeHeaderViewDelegate {
         }
         viewModel.loadData()
         updateHeader()
+        if correct, firstAnswerToday {
+            ReviewPrompt.recordOmenReadWell(in: view.window?.windowScene)
+        }
     }
 
     func dailyOmenPathTapped(_ pathId: String) {

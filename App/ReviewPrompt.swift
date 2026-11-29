@@ -4,8 +4,9 @@ import StoreKit
 import UIKit
 
 /// Asks for an App Store rating after the user has gotten value from the app. A completed lesson is this app's core
-/// value moment. `MidgarReviewPolicy` decides whether the ask is due; this type only reports the success and, when
-/// the policy says yes, shows Apple's prompt if nothing else is on screen.
+/// value moment, and a Daily Omen answered right is the moment of a return visit. `MidgarReviewPolicy` decides whether
+/// the ask is due; this type only reports the success and, when the policy says yes, shows Apple's prompt if nothing
+/// else is on screen.
 ///
 /// The prompt never fires on a launch, a tap, a preview, or a lesson the user only replayed, never on the very
 /// first completed lesson (that screen carries the reminder opt-in, see `ReminderOffer`), and it never interrupts a
@@ -18,6 +19,11 @@ enum ReviewPrompt {
     /// The success count at which the rating prompt may first fire. Earlier completions belong to the reminder offer.
     nonisolated static let firstAskThreshold = 2
 
+    /// How long someone who has bought nothing must have had the app before the first ask: a day and a second session.
+    /// People open App of the Dead a few times a week rather than a few times a day, so the standard three days and six
+    /// sessions held back nearly every install (none of the first 160 downloads left a rating).
+    nonisolated static let floors = MidgarReviewFloors(daysSinceFirstLaunch: 1, sessions: 1)
+
     nonisolated static var recordedSuccessCount: Int {
         UserDefaults.standard.integer(forKey: successCountKey)
     }
@@ -25,7 +31,7 @@ enum ReviewPrompt {
     nonisolated static let policy: MidgarReviewPolicy = {
         let storage = MidgarReviewFileStorage(appID: AotdMidgar.appID)
         LegacyReviewState.migrate(from: .standard, into: storage)
-        return MidgarReviewPolicy(storage: storage)
+        return MidgarReviewPolicy(storage: storage, floors: floors)
     }()
 
     /// Counts one session. Call it once per launch.
@@ -48,8 +54,21 @@ enum ReviewPrompt {
             MidgarLog.info("Review prompt skipped | due: \(due), successCount: \(successCount)", category: .learning)
             return
         }
+        askSoon(in: scene, moment: "lesson \(successCount)")
+    }
+
+    /// Call when today's Daily Omen is answered right for the first time.
+    static func recordOmenReadWell(in scene: UIWindowScene?) {
+        guard policy.noteSuccess() else {
+            MidgarLog.info("Review prompt skipped | moment: daily omen, due: false", category: .learning)
+            return
+        }
+        askSoon(in: scene, moment: "daily omen")
+    }
+
+    private static func askSoon(in scene: UIWindowScene?, moment: String) {
         guard let scene else {
-            MidgarLog.info("Review prompt skipped | reason: no window scene, successCount: \(successCount)", category: .learning)
+            MidgarLog.info("Review prompt skipped | reason: no window scene, moment: \(moment)", category: .learning)
             return
         }
         DispatchQueue.main.asyncAfter(deadline: .now() + promptDelay) {
