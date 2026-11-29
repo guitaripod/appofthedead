@@ -1,0 +1,543 @@
+{
+  "id": "tenrikyo",
+  "name": "Tenrikyo",
+  "description": "Utforsk Tenrikyos særegne syn på døden som tilbakelevering av et lånt legeme til Forelder-Gud, som fører til gjenfødelse for et nytt forsøk på det «gledesfulle livet», og fokuset på kollektiv åndelig utvikling.",
+  "icon": "sacred_fan",
+  "color": "#DC143C",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "tenrikyo-intro",
+      "title": "Tenrikyo: den gledesfulle tilbakevendingen og det lånte legemet",
+      "order": 1,
+      "content": "Tenrikyo gir en dyp og særegen forståelse av menneskelig eksistens, sentrert rundt begrepet «det lånte legemet». Sett fra Forelder-Gud, den endelige kilden til og opprettholderen av alt liv, er våre fysiske former ikke virkelig våre egne, men er nådig lånt ut til oss for en begrenset tid, nøyaktig 115 år ifølge Tenrikyos lære, selv om dette er et ideal snarere enn en streng grense. Dette «lånte legemet» er et dyrebart redskap for å leve ut Guds guddommelige hensikt. Døden er derfor ikke noe å frykte, men en naturlig og nødvendig handling der dette lånte kjøretøyet leveres tilbake til Forelder-Gud. Det er en «bortgang for gjenfødelse», som betyr en kontinuerlig syklus av fornyelse og åndelig fremgang. En sentral faktor som påvirker livets lengde og kvalitet, er opphopningen av «støv i sinnet». «Støvet» viser til negative tanker, holdninger og atferd, som grådighet, arroganse, hat, selvkjærlighet, gnieraktighet, hevngjerrighet og begjær etter andres eiendeler. Disse mentale urenhetene skjuler vår medfødte guddommelige natur og hindrer at det lånte legemet fungerer harmonisk. Når det hoper seg opp mye støv, kan det føre til sykdom, ulykke og til og med tidlig død. Omvendt gjør det at vi kan leve i større samsvar med Guds vilje, og sikrer et sunnere, mer gledesfullt liv og en jevnere overgang tilbake til Forelder-Gud, når vi aktivt feier bort dette støvet gjennom oppriktig selvransakelse, anger og å gjøre gode gjerninger (som å gi, hjelpe andre og vise takknemlighet). Dette begrepet understreker menneskets ansvar for sitt åndelige velvære og den stadige muligheten til selvforbedring innenfor tilværelsens syklus.",
+      "keyTerms": [
+        "Forelder-Gud",
+        "Det lånte legemet",
+        "Støv i sinnet",
+        "Det gledesfulle livet",
+        "Bortgang for gjenfødelse",
+        "Guds hensikt",
+        "Mentale urenheter"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvordan ser Tenrikyo først og fremst på døden?",
+          "options": [
+            "Som en endelig dom",
+            "Som å levere tilbake et lånt legeme til Forelder-Gud",
+            "Som en straff for synder",
+            "Som et slutt på eksistensen"
+          ],
+          "correctAnswer": "Som å levere tilbake et lånt legeme til Forelder-Gud",
+          "explanation": "Tenrikyo ser døden som at et «lånt legeme» leveres tilbake til Forelder-Gud, en midlertidig tilbakevending og forberedelse til en ny begynnelse."
+        },
+        {
+          "id": "tenrikyo-q1-2",
+          "type": "multipleChoice",
+          "question": "Hva viser «støv i sinnet» til i Tenrikyo?",
+          "options": [
+            "Fysisk skitt",
+            "Negative tanker og holdninger",
+            "Mangel på kunnskap",
+            "For mye rikdom"
+          ],
+          "correctAnswer": "Negative tanker og holdninger",
+          "explanation": "«Støv i sinnet» viser til negative tanker, holdninger og atferd, som grådighet, arroganse, hat og selvkjærlighet."
+        },
+        {
+          "id": "tenrikyo-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvor lang er den ideelle levetiden for det lånte legemet ifølge Tenrikyo?",
+          "options": [
+            "70 år",
+            "100 år",
+            "115 år",
+            "Ubegrenset"
+          ],
+          "correctAnswer": "115 år",
+          "explanation": "Tenrikyos lære nevner 115 år som den ideelle levetiden for det lånte legemet, selv om dette er et ideal og ikke en streng grense."
+        },
+        {
+          "id": "tenrikyo-q1-4",
+          "type": "trueFalse",
+          "question": "Tidlig død i Tenrikyo tilskrives tilfeldigheter.",
+          "correctAnswer": "false",
+          "explanation": "Tidlig død skyldes at «støv» hoper seg opp i sinnet, negative tanker og holdninger som forurenser den guddommelige gaven."
+        },
+        {
+          "id": "tenrikyo-q1-5",
+          "type": "trueFalse",
+          "question": "I Tenrikyo regnes våre fysiske legemer som virkelig vår egen eiendom.",
+          "correctAnswer": "false",
+          "explanation": "Sett fra Forelder-Gud er våre fysiske former ikke virkelig våre egne, men er nådig lånt ut til oss. De er «lånte legemer»."
+        },
+        {
+          "id": "tenrikyo-q1-6",
+          "type": "trueFalse",
+          "question": "Å feie bort «støv i sinnet» gjennom gode gjerninger kan føre til et sunnere og mer gledesfullt liv i Tenrikyo.",
+          "correctAnswer": "true",
+          "explanation": "Når man aktivt feier bort mentalt støv gjennom oppriktig selvransakelse, anger og gode gjerninger, kan man leve i større samsvar med Guds vilje, noe som sikrer et sunnere og mer gledesfullt liv."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-transition",
+      "title": "Overgangen: bortgang for gjenfødelse og åndelig kontinuitet",
+      "order": 2,
+      "content": "For Tenrikyo er øyeblikket for døden, eller «bortgangen», en sømløs og naturlig overgang og ikke et brutalt brudd. Det beskrives som at sjelen («tama») løsner seg fra det fysiske legemet, som så leveres tilbake til Forelder-Gud. Denne løsningen er ikke en utslettelse, men en nådefull frigjøring, på samme måte som et blad som faller fra et tre, eller et barn som vender hjem til en kjærlig forelder. Perioden rett etter den fysiske døden kjennetegnes ofte av åndelig kontinuitet, der den avdøde sjelen forblir under Forelder-Gudens direkte, velvillige omsorg og veiledning. Det finnes ikke et begrep om dom eller et fast bestemmelsessted etter døden, som himmel eller helvete i tradisjonell forstand. I stedet blir sjelen tatt vare på og gjort klar til sin neste inkarnasjon. Forelder-Gud styrer, i uendelig foreldrekjærlighet og visdom, forholdene for sjelens neste gjenfødelse, og sørger for at den får et legeme og omstendigheter som best fremmer dens åndelige vekst og oppfyllelsen av den guddommelige hensikten for menneskeheten. Dette sikrer at hvert menneske får stadige muligheter til å feie bort det opphopede «støvet» og komme nærmere idealet om det «gledesfulle livet». Det endelige målet er ikke å unnslippe gjenfødelsens syklus, men å rense og fullkommengjøre ånden gjennom påfølgende liv, og til slutt bidra til menneskehetens kollektive åndelige utvikling. Dette synet gjør døden fra noe man frykter til et håpefullt øyeblikk for fornyelse, et viktig steg i en pågående reise av læring og åndelig forfining, alltid innenfor Forelder-Gudens omfavnelse.",
+      "keyTerms": [
+        "Tama (sjel)",
+        "Åndelig kontinuitet",
+        "Gjenfødelse",
+        "Guddommelig veiledning",
+        "Åndelig vekst",
+        "Ingen himmel/helvete (tradisjonelt)",
+        "Pågående reise"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q2-1",
+          "type": "multipleChoice",
+          "question": "Hva skjer med sjelen umiddelbart etter døden i Tenrikyo?",
+          "options": [
+            "Den går til et bestemt himmelrike eller helvete",
+            "Den blir utslettet",
+            "Den forblir under Forelder-Gudens direkte omsorg og veiledning",
+            "Den vandrer planløst omkring"
+          ],
+          "correctAnswer": "Den forblir under Forelder-Gudens direkte omsorg og veiledning",
+          "explanation": "Den avdøde sjelen forblir under Forelder-Gudens direkte, velvillige omsorg og veiledning."
+        },
+        {
+          "id": "tenrikyo-q2-2",
+          "type": "multipleChoice",
+          "question": "Hva er det ultimate målet med påfølgende gjenfødelser i Tenrikyo?",
+          "options": [
+            "Å unnslippe syklusen helt",
+            "Å samle mer rikdom",
+            "Å rense og fullkommengjøre ånden og bidra til kollektiv åndelig utvikling",
+            "Å oppnå mer makt"
+          ],
+          "correctAnswer": "Å rense og fullkommengjøre ånden og bidra til kollektiv åndelig utvikling",
+          "explanation": "Det endelige målet er ikke å unnslippe gjenfødelsens syklus, men å rense og fullkommengjøre ånden gjennom påfølgende liv og til slutt bidra til menneskehetens kollektive åndelige utvikling."
+        },
+        {
+          "id": "tenrikyo-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvordan beskrives øyeblikket for døden i Tenrikyo?",
+          "options": [
+            "Som et voldsomt brudd",
+            "Som en straff",
+            "Som en sømløs og naturlig overgang, slik et blad faller fra et tre",
+            "Som fullstendig utslettelse"
+          ],
+          "correctAnswer": "Som en sømløs og naturlig overgang, slik et blad faller fra et tre",
+          "explanation": "Døden beskrives som en sømløs og naturlig overgang, lik et blad som faller fra et tre eller et barn som vender hjem til en kjærlig forelder."
+        },
+        {
+          "id": "tenrikyo-q2-4",
+          "type": "trueFalse",
+          "question": "Tenrikyo tror på et fast himmelrike eller helvete for sjelene etter døden.",
+          "correctAnswer": "false",
+          "explanation": "Det finnes ikke et begrep om dom eller et fast bestemmelsessted etter døden, som himmel eller helvete i tradisjonell forstand."
+        },
+        {
+          "id": "tenrikyo-q2-5",
+          "type": "trueFalse",
+          "question": "Forelder-Gud styrer forholdene for hver sjels gjenfødelse for best å støtte dens åndelige vekst.",
+          "correctAnswer": "true",
+          "explanation": "Forelder-Gud styrer, i uendelig foreldrekjærlighet og visdom, forholdene for sjelens neste gjenfødelse, slik at den får et legeme og omstendigheter som best fremmer dens åndelige vekst."
+        },
+        {
+          "id": "tenrikyo-q2-6",
+          "type": "trueFalse",
+          "question": "Sjelen eller «tama» blir ødelagt når den løsner seg fra det fysiske legemet ved døden.",
+          "correctAnswer": "false",
+          "explanation": "Løsningen er ikke en utslettelse, men en nådefull frigjøring. Sjelen fortsetter under Guds omsorg og gjøres klar til sin neste inkarnasjon."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-joyous-life",
+      "title": "Målet: det gledesfulle livet i denne verden",
+      "order": 3,
+      "content": "I motsetning til mange religioner som legger vekt på frelse eller et salig etterliv i et fjernt rike, legger Tenrikyo hovedvekten på å virkeliggjøre «det gledesfulle livet» (Yoki Gurashi) her og nå, i denne verden. Det «gledesfulle livet» er ikke bare en tilstand av personlig lykke, men en kollektiv, felles tilværelse preget av gjensidig hjelp, ærlighet, oppriktighet og universell kjærlighet (hinokishin). Det er en verden der hele menneskeheten lever i fullkommen harmoni og erkjenner sin felles opprinnelse som Forelder-Gudens barn. Døden er derfor nært knyttet til dette jordiske håpet. De gjentatte syklusene av gjenfødelse skal ikke forlenge lidelsen, men gi uendelige muligheter for enkeltmennesker til å forfine karakteren sin, overvinne sitt «støv» og lære å leve i samsvar med Guds hensikt. Hvert liv er en sjanse til å komme nærmere idealet om det gledesfulle livet. Opphopningen av gode gjerninger, uselvisk tjeneste (hinokishin) og oppriktig innsats for å rense sinnet bidrar direkte til å skape vilkårene for det gledesfulle livet, ikke bare for en selv, men for hele menneskeheten. Selv når enkeltmennesker opplever lidelse eller tidlig død, oppfattes det som en form for guddommelig veiledning eller foreldreveiledning, som får dem til å reflektere over sitt «støv» og gjøre åndelige justeringer. Lidelsen er ikke en straff, men et velvillig puff mot selvrefleksjon og vekst, og har til slutt som mål å lede hele menneskeheten mot virkeliggjøringen av denne fullkomne, harmoniske verdenen på jorden. Det «hinsidige» i Tenrikyo er derfor en kontinuerlig syklus der man vender tilbake til livet inntil denne kollektive forvandlingen er oppnådd.",
+      "keyTerms": [
+        "Det gledesfulle livet (Yoki Gurashi)",
+        "Hinokishin",
+        "Gjensidig hjelp",
+        "Universell kjærlighet",
+        "Denne verden",
+        "Kollektiv forvandling",
+        "Guddommelig veiledning",
+        "Selvrensing"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q3-1",
+          "type": "multipleChoice",
+          "question": "Hva er Tenrikyos hovedfokus når det gjelder livets hensikt?",
+          "options": [
+            "Å oppnå et himmelsk etterliv",
+            "Å virkeliggjøre «det gledesfulle livet» i denne verden",
+            "Å unnslippe gjenfødelsens syklus",
+            "Å oppnå personlig makt"
+          ],
+          "correctAnswer": "Å virkeliggjøre «det gledesfulle livet» i denne verden",
+          "explanation": "Tenrikyo legger hovedvekten på å virkeliggjøre «det gledesfulle livet» her og nå, i denne verden."
+        },
+        {
+          "id": "tenrikyo-q3-2",
+          "type": "multipleChoice",
+          "question": "Hva viser «hinokishin» til i Tenrikyo?",
+          "options": [
+            "En type meditasjon",
+            "En hellig skrift",
+            "Uselvisk tjeneste og universell kjærlighet",
+            "En ritualbønn"
+          ],
+          "correctAnswer": "Uselvisk tjeneste og universell kjærlighet",
+          "explanation": "Hinokishin viser til uselvisk tjeneste og universell kjærlighet, som bidrar til det gledesfulle livet."
+        },
+        {
+          "id": "tenrikyo-q3-3",
+          "type": "multipleChoice",
+          "question": "Hva kjennetegner det «gledesfulle livet» (Yoki Gurashi) i Tenrikyo?",
+          "options": [
+            "Individuell rikdom og suksess",
+            "Flukt fra verdslige bekymringer",
+            "Gjensidig hjelp, ærlighet, oppriktighet og universell kjærlighet",
+            "Ensom meditasjon"
+          ],
+          "correctAnswer": "Gjensidig hjelp, ærlighet, oppriktighet og universell kjærlighet",
+          "explanation": "Det «gledesfulle livet» er en kollektiv, felles tilværelse preget av gjensidig hjelp, ærlighet, oppriktighet og universell kjærlighet."
+        },
+        {
+          "id": "tenrikyo-q3-4",
+          "type": "trueFalse",
+          "question": "Lidelse og tidlig død sees på som straffer i Tenrikyo.",
+          "correctAnswer": "false",
+          "explanation": "Selv når enkeltmennesker opplever lidelse eller tidlig død, oppfattes det som guddommelig veiledning eller foreldreveiledning, som får dem til å reflektere over sitt «støv» og gjøre åndelige justeringer."
+        },
+        {
+          "id": "tenrikyo-q3-5",
+          "type": "trueFalse",
+          "question": "Gjentatte syklusene av gjenfødelse i Tenrikyo skal forlenge lidelsen.",
+          "correctAnswer": "false",
+          "explanation": "De gjentatte syklusene av gjenfødelse skal ikke forlenge lidelsen, men gi uendelige muligheter til å forfine karakteren, overvinne «støvet» og leve i samsvar med Guds hensikt."
+        },
+        {
+          "id": "tenrikyo-q3-6",
+          "type": "trueFalse",
+          "question": "Det gledesfulle livet handler først og fremst om å oppnå personlig lykke.",
+          "correctAnswer": "false",
+          "explanation": "Det «gledesfulle livet» er ikke bare en tilstand av personlig lykke, men en kollektiv, felles tilværelse der hele menneskeheten lever i fullkommen harmoni."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-spiritual-evolution",
+      "title": "Åndelig utvikling og det guddommelige riket",
+      "order": 4,
+      "content": "Sentralt i Tenrikyos eskatologi står begrepet «kollektiv åndelig utvikling». Det handler ikke bare om individuell opplysning eller frelse, men om at hele menneskeslekten utvikler seg åndelig sammen, for å forvandle verden til et «guddommelig rike», «Kanrodai» (Søtdaggry-standen). Denne idealverdenen, beskrevet som den ytterste virkeliggjøringen av det gledesfulle livet, er der alle mennesker lever i fullkommen harmoni, fri for sykdom, lidelse og konflikt, og anerkjenner Forelder-Gud som sin felles opprinnelse. Hvert enkelt liv, inkludert hver gjenfødelse, er et uunnværlig steg i Forelder-Gudens store, pågående plan. Påfølgende gjenfødelser sees på som gjentatte muligheter for sjelen til å rense seg videre, kvitte seg med opphopet «støv» og dyrke dyder som oppriktighet, ærlighet og gjensidig hjelp. Enhver positiv handling og enhver innsats for å feie bort mentale urenheter bidrar ikke bare til den enkeltes åndelige forfining, men også, og det er avgjørende, til menneskehetens kollektive åndelige modenhet. Den guddommelige hensikten er at menneskeheten skal nå en tilstand der den fullt ut kan forstå og svare på Guds vilje, og skape en verden der den guddommelige forsynet kan strømme uhindret. Døden er i denne sammenhengen bare et kort opphold, en tilbakevending til Gudens omfavnelse, før sjelen sendes ut igjen med et nytt legeme og nye omstendigheter, best egnet til å fortsette både sin egen og fellesskapets åndelige reise. Det etterlivet er derfor en kontinuerlig og meningsfull syklus av deltakelse i Guds pågående skapelse og virkeliggjøringen av en fullkommen verden på jorden, og ikke en flukt til et transcendent rike.",
+      "keyTerms": [
+        "Kollektiv åndelig utvikling",
+        "Guddommelig rike",
+        "Kanrodai (Søtdaggry-standen)",
+        "Åndelig modenhet",
+        "Påfølgende gjenfødelser",
+        "Guddommelig forsyn",
+        "Guds pågående skapelse"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q4-1",
+          "type": "multipleChoice",
+          "question": "Hva er det ultimate målet med «kollektiv åndelig utvikling» i Tenrikyo?",
+          "options": [
+            "Individuell frelse i himmelen",
+            "Å unnslippe all lidelse",
+            "Å forvandle verden til et «guddommelig rike»",
+            "Å oppnå personlig rikdom"
+          ],
+          "correctAnswer": "Å forvandle verden til et «guddommelig rike»",
+          "explanation": "Det ultimate målet er å forvandle verden til et «guddommelig rike», Kanrodai (Søtdaggry-standen), der alle mennesker lever i fullkommen harmoni."
+        },
+        {
+          "id": "tenrikyo-q4-2",
+          "type": "multipleChoice",
+          "question": "Hva er «Kanrodai»?",
+          "options": [
+            "Et hellig ritual",
+            "En type offer",
+            "Navnet på det guddommelige riket på jorden",
+            "En bestemt hellig tekst"
+          ],
+          "correctAnswer": "Navnet på det guddommelige riket på jorden",
+          "explanation": "Kanrodai (Søtdaggry-standen) er idealverdenen, beskrevet som den ytterste virkeliggjøringen av det gledesfulle livet, der alle mennesker lever i fullkommen harmoni."
+        },
+        {
+          "id": "tenrikyo-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvordan ser Tenrikyo på hensikten med påfølgende gjenfødelser?",
+          "options": [
+            "Som straff for tidligere synder",
+            "Som tilfeldige hendelser",
+            "Som gjentatte muligheter for åndelig rensing og vekst",
+            "Som en måte å samle materiell rikdom på"
+          ],
+          "correctAnswer": "Som gjentatte muligheter for åndelig rensing og vekst",
+          "explanation": "Påfølgende gjenfødelser sees på som gjentatte muligheter for sjelen til å rense seg videre, kvitte seg med opphopet «støv» og dyrke dyder som oppriktighet, ærlighet og gjensidig hjelp."
+        },
+        {
+          "id": "tenrikyo-q4-4",
+          "type": "trueFalse",
+          "question": "Hvert enkelt liv regnes som irrelevant for den kollektive åndelige utviklingen i Tenrikyo.",
+          "correctAnswer": "false",
+          "explanation": "Hvert enkelt liv, inkludert hver gjenfødelse, er et uunnværlig steg i Forelder-Gudens store plan og bidrar til menneskehetens kollektive åndelige modenhet."
+        },
+        {
+          "id": "tenrikyo-q4-5",
+          "type": "trueFalse",
+          "question": "Det guddommelige riket i Tenrikyo skal være fritt for sykdom, lidelse og konflikt.",
+          "correctAnswer": "true",
+          "explanation": "Idealverdenen beskrives som et sted der alle mennesker lever i fullkommen harmoni, fri for sykdom, lidelse og konflikt, og anerkjenner Forelder-Gud som sin felles opprinnelse."
+        },
+        {
+          "id": "tenrikyo-q4-6",
+          "type": "trueFalse",
+          "question": "I Tenrikyo sees døden som en flukt til et transcendent rike.",
+          "correctAnswer": "false",
+          "explanation": "Døden er bare et kort opphold før sjelen sendes ut igjen for å fortsette å delta i Guds pågående skapelse og virkeliggjøringen av en fullkommen verden på jorden, og ikke en flukt til et transcendent rike."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-unseen-guidance",
+      "title": "Den usynlige veiledningen: mirakler og guddommelig forsyn",
+      "order": 5,
+      "content": "I Tenrikyo er veien mot det gledesfulle livet og den bredere kollektive åndelige utviklingen ikke overlatt til menneskelig innsats alene. Den er dypt formet av Forelder-Gudens stadige, velvillige inngripen, som forstås som «guddommelig forsyn» eller «usynlig veiledning». Denne guddommelige veiledningen er aktiv i alle sider av tilværelsen, og viser seg både subtilt og tydelig. Hver hendelse, enten den ser god eller dårlig ut, tolkes som en manifestasjon av Gudens foreldrekjærlighet, og tjener som en lærdom eller et puff for å styre menneskeheten mot åndelig forfining. Mirakler, som ikke etterstrebes for sin egen skyld, regnes som tydelige tegn på Gudens aktive innblanding og velvilje, og de viser den guddommelige kraften til å helbrede, beskytte og veilede. De er ikke overnaturlige avbrudd av naturlovene, men naturlige virkemåter i Gudens forsyn, som oppfattes som ekstraordinære fordi menneskelig forståelse er begrenset. For eksempel kan en plutselig helbredelse fra sykdom etter oppriktig bønn og selvransakelse, eller en uventet løsning på et vanskelig problem, sees som direkte uttrykk for Gudens veiledning. Selv lidelse, sykdom og motgang, også selve døden, oppfattes grunnleggende som «foreldreveiledning» eller «advarsler» (oshie) fra Forelder-Gud, som skal få oss til selvrefleksjon og til å «feie bort» «støvet i sinnet». De er ikke straffer, men medfølende lærdommer som hjelper enkeltmennesker å rette opp holdninger og atferd, og fører dem nærmere det gledesfulle livets vei og bidrar til å rense verden. Denne forståelsen gir en dyp takknemlighet og tillit til Forelder-Gud, gjør utfordringer til muligheter for åndelig vekst og bekrefter det stadige, kjærlige forholdet mellom menneskeheten og dens guddommelige kilde, også gjennom gjenfødelsens sykluser.",
+      "keyTerms": [
+        "Guddommelig forsyn",
+        "Usynlig veiledning",
+        "Mirakler",
+        "Foreldreveiledning (oshie)",
+        "Åndelig forfining",
+        "Selvrefleksjon",
+        "Takknemlighet",
+        "Guds aktive innblanding"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvordan ser man på mirakler i Tenrikyo?",
+          "options": [
+            "Som overnaturlige avbrudd av naturlovene",
+            "Som tegn på menneskelig makt",
+            "Som tydelige tegn på Gudens aktive innblanding og velvilje",
+            "Som tilfeldige hendelser"
+          ],
+          "correctAnswer": "Som tydelige tegn på Gudens aktive innblanding og velvilje",
+          "explanation": "Mirakler regnes som tydelige tegn på Gudens aktive innblanding og velvilje, og viser den guddommelige kraften til å helbrede, beskytte og veilede."
+        },
+        {
+          "id": "tenrikyo-q5-2",
+          "type": "multipleChoice",
+          "question": "Hva er «guddommelig forsyn» i Tenrikyo?",
+          "options": [
+            "Et sett med strenge regler å følge",
+            "Tilfeldige hendelser i livet",
+            "Forelder-Gudens stadige, velvillige inngripen i alle sider av tilværelsen",
+            "En form for menneskelig skjebne"
+          ],
+          "correctAnswer": "Forelder-Gudens stadige, velvillige inngripen i alle sider av tilværelsen",
+          "explanation": "Guddommelig forsyn er Forelder-Gudens stadige, velvillige inngripen, aktiv i alle sider av tilværelsen, som veileder menneskeheten mot åndelig forfining."
+        },
+        {
+          "id": "tenrikyo-q5-3",
+          "type": "multipleChoice",
+          "question": "Hva kalles lidelse og motgang når de sees som guddommelig veiledning i Tenrikyo?",
+          "options": [
+            "Karma",
+            "Synd",
+            "Oshie (foreldreveiledning eller advarsler)",
+            "Uflaks"
+          ],
+          "correctAnswer": "Oshie (foreldreveiledning eller advarsler)",
+          "explanation": "Lidelse, sykdom og motgang sees grunnleggende som «foreldreveiledning» eller «advarsler» (oshie) fra Forelder-Gud."
+        },
+        {
+          "id": "tenrikyo-q5-4",
+          "type": "trueFalse",
+          "question": "Lidelse og sykdom regnes som straffer fra Forelder-Gud i Tenrikyo.",
+          "correctAnswer": "false",
+          "explanation": "Selv lidelse, sykdom og motgang, også selve døden, oppfattes som «foreldreveiledning» eller «advarsler» (oshie) fra Forelder-Gud, som skal få oss til selvrefleksjon og til å feie bort «støvet i sinnet». De er ikke straffer, men medfølende lærdommer."
+        },
+        {
+          "id": "tenrikyo-q5-5",
+          "type": "trueFalse",
+          "question": "Mirakler etterstrebes i Tenrikyo for sin egen skyld.",
+          "correctAnswer": "false",
+          "explanation": "Mirakler, som ikke etterstrebes for sin egen skyld, regnes som tydelige tegn på Gudens aktive innblanding og velvilje."
+        },
+        {
+          "id": "tenrikyo-q5-6",
+          "type": "trueFalse",
+          "question": "Hver hendelse i livet, enten god eller dårlig, tolkes i Tenrikyo som en manifestasjon av Gudens foreldrekjærlighet.",
+          "correctAnswer": "true",
+          "explanation": "Hver hendelse, enten den ser god eller dårlig ut, tolkes som en manifestasjon av Gudens foreldrekjærlighet, og tjener som en lærdom eller et puff mot åndelig forfining."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "tenrikyo-mastery",
+    "title": "Tenrikyo: mestringsprøve",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "tenrikyo-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvordan ser Tenrikyo på døden?",
+        "options": [
+          "Som en endelig dom",
+          "Som å levere tilbake et lånt legeme til Forelder-Gud",
+          "Som en straff for synder",
+          "Som et slutt på eksistensen"
+        ],
+        "correctAnswer": "Som å levere tilbake et lånt legeme til Forelder-Gud",
+        "explanation": "Tenrikyo ser døden som at et «lånt legeme» leveres tilbake til Forelder-Gud, en midlertidig tilbakevending og forberedelse til en ny begynnelse."
+      },
+      {
+        "id": "tenrikyo-mt-q2",
+        "type": "trueFalse",
+        "question": "Tidlig død i Tenrikyo tilskrives tilfeldigheter.",
+        "correctAnswer": "false",
+        "explanation": "Tidlig død skyldes at «støv» hoper seg opp i sinnet, negative tanker og holdninger som forurenser den guddommelige gaven."
+      },
+      {
+        "id": "tenrikyo-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hva er Tenrikyos hovedfokus når det gjelder livets hensikt?",
+        "options": [
+          "Å oppnå et himmelsk etterliv",
+          "Å virkeliggjøre «det gledesfulle livet» i denne verden",
+          "Å unnslippe gjenfødelsens syklus",
+          "Å oppnå personlig makt"
+        ],
+        "correctAnswer": "Å virkeliggjøre «det gledesfulle livet» i denne verden",
+        "explanation": "Tenrikyo legger hovedvekten på å virkeliggjøre «det gledesfulle livet» her og nå, i denne verden."
+      },
+      {
+        "id": "tenrikyo-mt-q4",
+        "type": "matching",
+        "question": "Koble Tenrikyo-begrepet med beskrivelsen:",
+        "pairs": [
+          {
+            "left": "Det lånte legemet",
+            "right": "Menneskelig form lånt ut av Forelder-Gud"
+          },
+          {
+            "left": "Støv i sinnet",
+            "right": "Negative tanker som fører til tidlig død"
+          },
+          {
+            "left": "Det gledesfulle livet",
+            "right": "Menneskeheten som lever i harmoni slik Gud har tenkt"
+          },
+          {
+            "left": "Bortgang for gjenfødelse",
+            "right": "Sjelen som vender tilbake til Gudens omfavnelse for et nytt legeme"
+          }
+        ],
+        "correctAnswer": [
+          "Det lånte legemet",
+          "Menneskelig form lånt ut av Forelder-Gud",
+          "Støv i sinnet",
+          "Negative tanker som fører til tidlig død",
+          "Det gledesfulle livet",
+          "Menneskeheten som lever i harmoni slik Gud har tenkt",
+          "Bortgang for gjenfødelse",
+          "Sjelen som vender tilbake til Gudens omfavnelse for et nytt legeme"
+        ],
+        "explanation": "Dette er sentrale begreper i Tenrikyos forståelse av liv og død."
+      },
+      {
+        "id": "tenrikyo-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hva skjer med sjelen umiddelbart etter døden i Tenrikyo?",
+        "options": [
+          "Den går til et bestemt himmelrike eller helvete",
+          "Den blir utslettet",
+          "Den forblir under Forelder-Gudens direkte omsorg og veiledning",
+          "Den vandrer planløst omkring"
+        ],
+        "correctAnswer": "Den forblir under Forelder-Gudens direkte omsorg og veiledning",
+        "explanation": "Den avdøde sjelen forblir under Forelder-Gudens direkte, velvillige omsorg og veiledning."
+      },
+      {
+        "id": "tenrikyo-mt-q6",
+        "type": "trueFalse",
+        "question": "Tenrikyo tror på et fast himmelrike eller helvete for sjelene etter døden.",
+        "correctAnswer": "false",
+        "explanation": "Det finnes ikke et begrep om dom eller et fast bestemmelsessted etter døden, som himmel eller helvete i tradisjonell forstand."
+      },
+      {
+        "id": "tenrikyo-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hva er det ultimate målet med «kollektiv åndelig utvikling» i Tenrikyo?",
+        "options": [
+          "Individuell frelse i himmelen",
+          "Å unnslippe all lidelse",
+          "Å forvandle verden til et «guddommelig rike»",
+          "Å oppnå personlig rikdom"
+        ],
+        "correctAnswer": "Å forvandle verden til et «guddommelig rike»",
+        "explanation": "Det ultimate målet er å forvandle verden til et «guddommelig rike», Kanrodai (Søtdaggry-standen), der alle mennesker lever i fullkommen harmoni."
+      },
+      {
+        "id": "tenrikyo-mt-q8",
+        "type": "trueFalse",
+        "question": "Lidelse og sykdom regnes som straffer fra Forelder-Gud i Tenrikyo.",
+        "correctAnswer": "false",
+        "explanation": "Selv lidelse, sykdom og motgang, også selve døden, oppfattes som «foreldreveiledning» eller «advarsler» (oshie) fra Forelder-Gud, som skal få oss til selvrefleksjon og til å feie bort «støvet i sinnet». De er ikke straffer, men medfølende lærdommer."
+      },
+      {
+        "id": "tenrikyo-mt-q9",
+        "type": "multipleChoice",
+        "question": "Hvordan ser man på mirakler i Tenrikyo?",
+        "options": [
+          "Som overnaturlige avbrudd av naturlovene",
+          "Som tegn på menneskelig makt",
+          "Som tydelige tegn på Gudens aktive innblanding og velvilje",
+          "Som tilfeldige hendelser"
+        ],
+        "correctAnswer": "Som tydelige tegn på Gudens aktive innblanding og velvilje",
+        "explanation": "Mirakler regnes som tydelige tegn på Gudens aktive innblanding og velvilje, og viser den guddommelige kraften til å helbrede, beskytte og veilede."
+      },
+      {
+        "id": "tenrikyo-mt-q10",
+        "type": "multipleChoice",
+        "question": "Hva er «guddommelig forsyn» i Tenrikyo?",
+        "options": [
+          "Et sett med strenge regler å følge",
+          "Tilfeldige hendelser i livet",
+          "Forelder-Gudens stadige, velvillige inngripen i alle sider av tilværelsen",
+          "En form for menneskelig skjebne"
+        ],
+        "correctAnswer": "Forelder-Gudens stadige, velvillige inngripen i alle sider av tilværelsen",
+        "explanation": "Guddommelig forsyn er Forelder-Gudens stadige, velvillige inngripen, aktiv i alle sider av tilværelsen, som veileder menneskeheten mot åndelig forfining."
+      }
+    ]
+  }
+}

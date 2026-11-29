@@ -1,0 +1,730 @@
+{
+  "id": "greek-underworld",
+  "name": "Griechische Unterwelt",
+  "description": "Reise durch die schattige griechische Unterwelt, die von Hades beherrscht wird. Überquere den Styx, begegne Kerberos und entdecke die verschiedenen Reiche von den Asphodeloswiesen bis zum Elysion und Tartaros.",
+  "icon": "owl",
+  "color": "#6A0DAD",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "greek-intro",
+      "title": "Griechische Unterwelt: Die unausweichliche Reise in das Reich des Hades",
+      "order": 1,
+      "content": "Die griechische Mythologie stellte das Jenseits nicht als Ort des Gerichts im Sinne der abrahamitischen Religionen dar, sondern als schattiges, unausweichliches Reich, in dem alle Seelen unabhängig von ihren irdischen Taten zu blassen, körperlosen Schemen ihres früheren Selbst wurden. Den Übergang vom Leben zum Tod leitete Thanatos ein, die Personifikation des Todes, oft als sanfter, geflügelter Jüngling dargestellt, der der Bruder des Hypnos (Schlaf) war. Seine Aufgabe war es, das 'silberne Band' zu durchtrennen, das die Seele an den Körper fesselte, ein für die meisten friedlicher Akt. Für Krieger jedoch, die auf dem Schlachtfeld gewaltsam fielen, wartete ein brutalerer Begleiter: die Keren. Dies waren furchterregende, dunkle Geister, mit blutigen Klauen und Flügeln dargestellt, die sich an gewaltsamem Tod weideten, das Blut der Sterbenden gierig tranken und die Seelen gewaltsam in das Reich des Hades zerrten. Sobald die Seele vom Körper getrennt war, wurde sie, die 'Psyche', von Hermes Psychopompos, dem 'Seelenführer', geleitet. Als göttlicher Bote stieg Hermes in die sterbliche Welt hinab, um die Verstorbenen über verschlungene Pfade und verborgene Eingänge zu den Ufern des Styx zu führen, der die undurchdringliche Grenze zwischen der Welt der Lebenden und dem weiten, düsteren Reich der Toten bildete. Diese erste Phase der Reise betonte die allgemeine Natur des Todes: Kein Sterblicher, weder Held noch einfacher Mensch, blieb davon verschont, das Reich des Hades zu betreten.",
+      "keyTerms": [
+        "Hades",
+        "Thanatos",
+        "Keren",
+        "Hermes Psychopompos",
+        "Styx",
+        "Psyche",
+        "Silberband",
+        "Hypnos"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q1-1",
+          "type": "multipleChoice",
+          "question": "Was war die Aufgabe des Thanatos?",
+          "options": [
+            "Die Seelen zu führen",
+            "Das silberne Band der Seele zu durchtrennen",
+            "Die Toten zu quälen",
+            "Die Tore des Hades zu bewachen"
+          ],
+          "correctAnswer": "Das silberne Band der Seele zu durchtrennen",
+          "explanation": "Der Tod begann mit Thanatos, dem sanften Bruder des Schlafes, der das silberne Band der Seele durchtrennte."
+        },
+        {
+          "id": "greek-q1-2",
+          "type": "trueFalse",
+          "question": "Das griechische Jenseits war ein lebendiges und farbenfrohes Reich.",
+          "correctAnswer": "false",
+          "explanation": "Die griechische Mythologie malte das Jenseits in grauen Tönen, als schattiges Reich, in dem Helden und Feiglinge gleichermaßen zu blassen Schemen ihres früheren Selbst wurden."
+        },
+        {
+          "id": "greek-q1-3",
+          "type": "multipleChoice",
+          "question": "Wer führte die Verstorbenen zum Styx?",
+          "options": [
+            "Thanatos",
+            "Charon",
+            "Hermes Psychopompos",
+            "Kerberos"
+          ],
+          "correctAnswer": "Hermes Psychopompos",
+          "explanation": "Hermes Psychopompos führte die Verstorbenen dann zu den Ufern des Styx, der Grenze zwischen der Welt der Lebenden und der Toten."
+        },
+        {
+          "id": "greek-q1-4",
+          "type": "trueFalse",
+          "question": "Die Keren waren sanfte Geister, die alle Seelen zum Hades geleiteten.",
+          "correctAnswer": "false",
+          "explanation": "Für Krieger konnte ein gewaltsamer Tod die Keren anlocken, dunkle Geister, die sich vom Blut nährten und die Seelen in den Hades zerrten."
+        },
+        {
+          "id": "greek-q1-5",
+          "type": "multipleChoice",
+          "question": "Wie lautete das griechische Wort für die Seele?",
+          "options": [
+            "Eidolon",
+            "Psyche",
+            "Pneuma",
+            "Soma"
+          ],
+          "correctAnswer": "Psyche",
+          "explanation": "Sobald die Seele vom Körper getrennt war, die 'Psyche', wurde sie von Hermes Psychopompos geleitet."
+        },
+        {
+          "id": "greek-q1-6",
+          "type": "trueFalse",
+          "question": "Thanatos und Hypnos waren in der griechischen Mythologie Brüder.",
+          "correctAnswer": "true",
+          "explanation": "Thanatos, die Personifikation des Todes, oft als sanfter, geflügelter Jüngling dargestellt, war der Bruder des Hypnos (Schlaf)."
+        }
+      ]
+    },
+    {
+      "id": "greek-rivers-charon",
+      "title": "Die Flüsse der Unterwelt und Charons Fährgeld",
+      "order": 2,
+      "content": "Die komplexe Geografie der Unterwelt wurde durch fünf mystische Flüsse geprägt, die jeweils besondere Eigenschaften und Bedeutungen besaßen. Der berühmteste war der Styx, dessen Name wörtlich 'Hass' bedeutet, ein dunkler, wirbelnder Strom, der die wichtigste Grenze des Hades-Reiches bildete. So heilig und unantastbar war dieser Fluss, dass selbst die olympischen Götter ihre unbrechbarsten Eide auf seinem Wasser schworen, mit schrecklichen Folgen für jeden, der es wagte, einen solchen Schwur zu brechen. Jenseits des Styx, oder nach manchen Berichten jenseits seines Nebenflusses Acheron (der 'Fluss des Leids'), lag das Reich des Charon, des finsteren und uralten Fährmanns. Mit seinem langen, ungepflegten Bart und seinem zerlumpten Umhang war Charon der einzige Schiffer der Seelen. Seine Dienste hatten jedoch einen strengen Preis: einen 'Obolos', eine einzige Münze, die den Verstorbenen bei den Bestattungsriten entweder auf die Augen oder in den Mund gelegt wurde. Dieser Totenbrauch war entscheidend, denn jene unglücklichen Seelen, die ohne die nötige Bezahlung an die Ufer gelangten, waren verdammt, hundert Jahre lang an den öden Gestaden umherzuirren und ewig nach der Überfahrt zu verlangen, ein wahrhaft qualvolles Schicksal. Weitere bedeutende Flüsse waren die Lethe, der 'Fluss des Vergessens', deren Wasser, wenn man davon trank, alle Erinnerungen an das sterbliche Leben unwiderruflich auslöschte und manchen Schatten eine schwermütige Ruhe schenkte. Der Phlegethon, der 'Feuerfluss', glühte von geschmolzenen Flammen und floss direkt in den tiefsten Abgrund des Tartaros, wo er als feurige Grenze diente. Schließlich wurde der Kokytos, der 'Klagefluss', aus den unaufhörlichen Tränen und Wehklagen der Verdammten und Trauernden gebildet, die an seinen Ufern gefangen waren, und trug so zur allgegenwärtigen Düsternis der Unterwelt bei.",
+      "keyTerms": [
+        "Styx",
+        "Acheron",
+        "Lethe",
+        "Phlegethon",
+        "Kokytos",
+        "Charon",
+        "Obolos",
+        "Schwur",
+        "Totenbrauch"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q2-1",
+          "type": "multipleChoice",
+          "question": "Welchem Zweck diente der Fluss Lethe?",
+          "options": [
+            "Er verbrannte die Seelen",
+            "Er löschte die Erinnerungen der Sterblichen aus",
+            "Er brachte die Seelen hinüber",
+            "Er bot heilendes Wasser"
+          ],
+          "correctAnswer": "Er löschte die Erinnerungen der Sterblichen aus",
+          "explanation": "Die Lethe ist der Fluss des Vergessens, der die Erinnerungen der Sterblichen auslöscht."
+        },
+        {
+          "id": "greek-q2-2",
+          "type": "trueFalse",
+          "question": "Charon nahm jede Form der Bezahlung für die Überfahrt an.",
+          "correctAnswer": "false",
+          "explanation": "Charon verlangte seinen Obolos, eine Münze für die Überfahrt."
+        },
+        {
+          "id": "greek-q2-3",
+          "type": "multipleChoice",
+          "question": "Welcher Fluss wurde von den Göttern für unbrechbare Eide genutzt?",
+          "options": [
+            "Acheron",
+            "Lethe",
+            "Phlegethon",
+            "Styx"
+          ],
+          "correctAnswer": "Styx",
+          "explanation": "Der Styx (Hass), bei dem die Götter unbrechbare Eide schworen."
+        },
+        {
+          "id": "greek-q2-4",
+          "type": "trueFalse",
+          "question": "Seelen ohne Obolos wurde nach kurzer Wartezeit sofort die Überfahrt gewährt.",
+          "correctAnswer": "false",
+          "explanation": "Wer nicht bezahlte, irrte hundert Jahre lang an den Ufern umher, weshalb die Griechen ihren Toten Münzen auf die Augen oder in den Mund legten."
+        },
+        {
+          "id": "greek-q2-5",
+          "type": "multipleChoice",
+          "question": "Welcher Fluss war als 'Feuerfluss' bekannt?",
+          "options": [
+            "Styx",
+            "Kokytos",
+            "Phlegethon",
+            "Lethe"
+          ],
+          "correctAnswer": "Phlegethon",
+          "explanation": "Der Phlegethon, der 'Feuerfluss', glühte von geschmolzenen Flammen und floss direkt in den tiefsten Abgrund des Tartaros."
+        },
+        {
+          "id": "greek-q2-6",
+          "type": "trueFalse",
+          "question": "Der Fluss Kokytos entstand aus den Tränen der Verdammten.",
+          "correctAnswer": "true",
+          "explanation": "Schließlich wurde der Kokytos, der 'Klagefluss', aus den unaufhörlichen Tränen und Wehklagen der Verdammten und Trauernden gebildet, die an seinen Ufern gefangen waren."
+        }
+      ]
+    },
+    {
+      "id": "greek-cerberus",
+      "title": "Kerberos: Der unbeugsame Wächter der Tore",
+      "order": 3,
+      "content": "Jenseits der Flüsse und des Fährgelds des Charon, an der Schwelle zur eigentlichen Unterwelt, stand der gewaltige Wächter: Kerberos. Dieser ungeheuerliche dreiköpfige Hund, ein Sprössling der furchterregenden Giganten Typhon und Echidna (die auch die Lernäische Hydra und die Chimaira gebaren), war der treue und schreckliche Wachhund des Hades. Kerberos' Hauptaufgabe war nicht, das Eintreten neuer Seelen zu verhindern, denn der Tod war für alle Sterblichen eine unausweichliche Reise. Seine gewaltige Aufgabe bestand vielmehr darin, sicherzustellen, dass keine einmal eingelassene Seele jemals in das Land der Lebenden zurückkehrte, und umgekehrt zu verhindern, dass ein lebender Sterblicher ohne Erlaubnis in den heiligen Bereich der Toten eindrang. Seine drei Köpfe waren nicht bloß ein furchterregender Anblick; jeder besaß eine eigene Fähigkeit, sodass er Vergangenheit, Gegenwart und Zukunft zugleich wahrnehmen konnte. Diese allwissende Wachsamkeit machte jede Täuschung unmöglich, da keine List und keine Verkleidung seiner Wahrnehmung entgehen konnte. Obwohl sich nur wenige wagten, sich seiner Höhle auch nur zu nähern, gelang es noch weniger lebenden Helden, ihn zu umgehen. Legendäre Gestalten wie Orpheus, dessen bezaubernde Musik selbst die wildesten Bestien besänftigte, brachten Kerberos dazu, für eine Weile in Schlaf zu sinken. Herakles stellte sich dem Hund in seiner zwölften und letzten Aufgabe direkt entgegen, bezwang ihn mit reiner Körperkraft und schleppte ihn zum Beweis seiner Heldentat vorübergehend an die Oberwelt. Diese seltenen Fälle unterstrichen nur Kerberos' überwältigende Macht und seine unerschütterliche Hingabe an seine Wache und festigten seinen Ruf als das größte Hindernis für jeden Versuch, aus den Klauen des Todes zurückzukehren.",
+      "keyTerms": [
+        "Kerberos",
+        "Dreiköpfiger Hund",
+        "Orpheus",
+        "Herakles",
+        "Typhon",
+        "Echidna",
+        "Wächter",
+        "Verhinderung der Flucht"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q3-1",
+          "type": "multipleChoice",
+          "question": "Was war die Hauptaufgabe des Kerberos?",
+          "options": [
+            "Die Seelen zum Hades zu führen",
+            "Zu verhindern, dass Seelen aus der Unterwelt entkommen",
+            "Die Toten zu richten",
+            "Die Seelen über den Fluss zu bringen"
+          ],
+          "correctAnswer": "Zu verhindern, dass Seelen aus der Unterwelt entkommen",
+          "explanation": "Kerberos, der dreiköpfige Hund, bewachte die Tore, nicht um Seelen auszusperren, sondern um die Flucht zu verhindern."
+        },
+        {
+          "id": "greek-q3-2",
+          "type": "trueFalse",
+          "question": "Kerberos ließ sich von Sterblichen leicht täuschen.",
+          "correctAnswer": "false",
+          "explanation": "Jeder seiner Köpfe nahm Vergangenheit, Gegenwart und Zukunft wahr, sodass Täuschung für Kerberos unmöglich war."
+        },
+        {
+          "id": "greek-q3-3",
+          "type": "multipleChoice",
+          "question": "Wer waren die Eltern des Kerberos?",
+          "options": [
+            "Hades und Persephone",
+            "Zeus und Hera",
+            "Typhon und Echidna",
+            "Kronos und Rhea"
+          ],
+          "correctAnswer": "Typhon und Echidna",
+          "explanation": "Dieser ungeheuerliche dreiköpfige Hund war ein Sprössling der furchterregenden Giganten Typhon und Echidna."
+        },
+        {
+          "id": "greek-q3-4",
+          "type": "trueFalse",
+          "question": "Die Hauptaufgabe des Kerberos bestand darin, neue Seelen am Eintritt in die Unterwelt zu hindern.",
+          "correctAnswer": "false",
+          "explanation": "Kerberos' Hauptaufgabe war nicht, das Eintreten neuer Seelen zu verhindern ... Seine gewaltige Aufgabe bestand vielmehr darin, sicherzustellen, dass keine einmal eingelassene Seele jemals entkam."
+        },
+        {
+          "id": "greek-q3-5",
+          "type": "multipleChoice",
+          "question": "Wie bezwang Herakles den Kerberos in seiner zwölften Aufgabe?",
+          "options": [
+            "Mit verzaubernder Musik",
+            "Mit einem Zaubertrank",
+            "Mit reiner Körperkraft",
+            "Mit cleveren Verkleidungen"
+          ],
+          "correctAnswer": "Mit reiner Körperkraft",
+          "explanation": "Herakles stellte sich in seiner zwölften und letzten Aufgabe dem Hund direkt entgegen und bezwang ihn mit reiner Körperkraft."
+        },
+        {
+          "id": "greek-q3-6",
+          "type": "trueFalse",
+          "question": "Die drei Köpfe des Kerberos konnten Vergangenheit, Gegenwart und Zukunft gleichzeitig sehen.",
+          "correctAnswer": "true",
+          "explanation": "Seine drei Köpfe waren nicht bloß ein furchterregender Anblick; jeder besaß eine eigene Fähigkeit, sodass er Vergangenheit, Gegenwart und Zukunft zugleich wahrnehmen konnte."
+        }
+      ]
+    },
+    {
+      "id": "greek-erebus-asphodel",
+      "title": "Erebos und die trostlosen Asphodeloswiesen",
+      "order": 4,
+      "content": "Nachdem sie Kerberos erfolgreich passiert hatten, betraten die Seelen das weite, ausgedehnte Gebiet des Erebos, das oft als äußerer Vorhof oder Vorraum der Unterwelt gilt. In diesem dämmrigen, schattigen Bereich warteten die neu Verstorbenen auf das Urteil der drei höllischen Richter: Minos, Rhadamanthys und Aiakos, Söhne des Zeus, die über ihr irdisches Leben beratschlagten. Über das Gericht hinaus diente der Erebos auch als schwermütige Wohnstätte für bestimmte Gruppen von Seelen, die einen vorzeitigen oder ungerechten Tod erlitten hatten und ewig in einem trüben Zwielicht verharrten. Dazu gehörten Kinder, die vor ihrer Zeit hinweggerafft wurden, Selbstmörder, die ihr Leben trotzig beendet hatten, und Menschen, die ungerecht hingerichtet wurden, deren Schicksal tragisch abgebrochen war. Die vorherrschende Landschaft für die Mehrzahl der Seelen waren die weiten Asphodeloswiesen, eine unvorstellbar große, gesichtslose Ebene, bedeckt von geisterhaften, blassen Asphodeloblumen. Hier wanderten die gewöhnlichen Seelen umher, jene, die weder außergewöhnlich tugendhaft noch abscheulich böse gewesen waren. Sie existierten als schwache, teilnahmslose Echos ihres früheren Selbst, ohne starke Gefühle oder eine ausgeprägte Persönlichkeit, verurteilt zu einer Ewigkeit grauer Eintönigkeit. Ihr Dasein war ein andauernder Zustand des Vergessens und stillen Verzweifelns, ein scharfer Kontrast zu dem lebendigen Leben, das sie einst kannten. Der berühmte Held Odysseus begegnete diesen erbärmlichen Schatten auf seiner Reise in die Unterwelt in Homers Odyssee. Um mit ihnen zu sprechen und Weissagungen zu erfahren, musste er ein Opferritual vollziehen, damit die Schatten das Opferblut trinken konnten. Dieser Akt brachte ihre Erinnerungen kurzzeitig zurück und ermöglichte es ihnen, mit einem Schein ihres früheren Selbst zu sprechen, was den tiefgreifenden Verlust von Identität und Lebenskraft in diesem Reich deutlich machte.",
+      "keyTerms": [
+        "Erebos",
+        "Asphodeloswiesen",
+        "Odysseus",
+        "Schatten",
+        "Minos",
+        "Rhadamanthys",
+        "Aiakos",
+        "Gericht",
+        "Vorzeitiger Tod",
+        "Eintönigkeit"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q4-1",
+          "type": "multipleChoice",
+          "question": "Wer verharrte im Erebos?",
+          "options": [
+            "Nur Helden",
+            "Nur die Bösen",
+            "Jene, die vor ihrer Zeit starben",
+            "Die Götter"
+          ],
+          "correctAnswer": "Jene, die vor ihrer Zeit starben",
+          "explanation": "Hier verweilten jene, die vor ihrer Zeit starben: Kinder, Selbstmörder und ungerecht Hingerichtete."
+        },
+        {
+          "id": "greek-q4-2",
+          "type": "trueFalse",
+          "question": "Die Asphodeloswiesen waren ein lebendiges Paradies.",
+          "correctAnswer": "false",
+          "explanation": "Die Seelen dort existierten als schwache Echos und verbrachten die Ewigkeit in grauer Eintönigkeit."
+        },
+        {
+          "id": "greek-q4-3",
+          "type": "multipleChoice",
+          "question": "Was mussten die Schatten auf den Asphodeloswiesen trinken, um sich an die Empfindungen des Lebens zu erinnern?",
+          "options": [
+            "Wasser aus der Lethe",
+            "Nektar der Götter",
+            "Opferblut",
+            "Wein"
+          ],
+          "correctAnswer": "Opferblut",
+          "explanation": "Als Odysseus sie besuchte, tranken die Schatten verzweifelt Opferblut, um sich für einen Moment an die Empfindungen des Lebens zu erinnern."
+        },
+        {
+          "id": "greek-q4-4",
+          "type": "trueFalse",
+          "question": "Der Erebos galt als letztes Ziel aller Seelen.",
+          "correctAnswer": "false",
+          "explanation": "Der Erebos diente als Eingangsvorhof, in dem die Seelen auf ihr Urteil warteten."
+        },
+        {
+          "id": "greek-q4-5",
+          "type": "multipleChoice",
+          "question": "Wer waren die drei höllischen Richter der Toten?",
+          "options": [
+            "Zeus, Poseidon und Hades",
+            "Minos, Rhadamanthys und Aiakos",
+            "Thanatos, Hypnos und Morpheus",
+            "Klotho, Lachesis und Atropos"
+          ],
+          "correctAnswer": "Minos, Rhadamanthys und Aiakos",
+          "explanation": "In diesem dämmrigen, schattigen Bereich warteten die neu Verstorbenen auf das Urteil der drei höllischen Richter: Minos, Rhadamanthys und Aiakos, Söhne des Zeus."
+        },
+        {
+          "id": "greek-q4-6",
+          "type": "trueFalse",
+          "question": "Die Schatten auf den Asphodeloswiesen behielten ihre volle Persönlichkeit und ihre Gefühle.",
+          "correctAnswer": "false",
+          "explanation": "Sie existierten als schwache, teilnahmslose Echos ihres früheren Selbst, ohne starke Gefühle oder eine ausgeprägte Persönlichkeit, verurteilt zu einer Ewigkeit grauer Eintönigkeit."
+        }
+      ]
+    },
+    {
+      "id": "greek-elysium-tartarus",
+      "title": "Elysion und Tartaros: Die Reiche von Lohn und Strafe",
+      "order": 5,
+      "content": "Während die Asphodeloswiesen die weitaus meisten Seelen beherbergten, enthielt die griechische Unterwelt auch Reiche des deutlichen Lohns und der Strafe. Das Elysion, auch als Elysische Gefilde bekannt, war ein seliges Paradies, das Helden, den außergewöhnlich Tugendhaften und den von den Göttern Begünstigten vorbehalten war. Es war ein Reich ewigen Frühlings, in weiches Licht getaucht, in dem die Verstorbenen endlose Freuden genossen: Festmähler, Musik, sportliche Wettkämpfe und friedliche Ruhe. Manche Mythen verlegten das Elysion an den westlichen Rand der Erde, ein fernes Paradies, das von der untergehenden Sonne berührt wird, andere setzten es tief in die Unterwelt selbst, ein leuchtender Gegensatz zu der umgebenden Düsternis. Für die wahrhaft Gesegneten und dreimal Geborenen wartete ein noch erhabeneres Schicksal: die Inseln der Seligen. Dies waren idyllische Eilande, weit entfernt von menschlichem Leid, auf denen diese außergewöhnlichen Seelen ihr eigenes vollkommenes Paradies beherrschten und ein Dasein von unvergleichlicher Ruhe und Freude genossen. Im scharfen Gegensatz zum Elysion stand der Tartaros, der tiefste und dunkelste Abgrund der Unterwelt, der noch tiefer unter der Erde lag als Hades selbst. Dieser Schlund diente als gewaltiges Gefängnis, vor allem für die besiegten Titanen, uralte Urgottheiten, die gegen die Olympier gekämpft hatten, und für die abscheulichsten und frevelhaftesten Seelen der Sterblichen. Die Strafen im Tartaros waren ewig und genau auf die begangenen Verbrechen zugeschnitten, was einen tiefen kosmischen Sinn für Ironie widerspiegelte. Berüchtigte Bewohner waren Tantalos, auf ewig gequält von unstillbarem Hunger und Durst, mit Speise und Trank stets knapp außer Reichweite. Sisyphos war dazu verdammt, die ewige Mühe des Sisyphos auszuführen, einen gewaltigen Felsbrocken den Hügel hinaufzuwälzen, der kurz vor dem Gipfel immer wieder zurückrollte. Ixion, der es wagte, nach Hera zu begehren, wurde an ein ständig kreisendes, feuriges Rad gebunden, das ewig brannte und sich drehte. Diese berühmten Qualen dienten als eindringliche Warnungen vor Hybris und Frevel und veranschaulichten die harten und dauerhaften Folgen, wenn man die göttliche Ordnung herausfordert.",
+      "keyTerms": [
+        "Elysion",
+        "Inseln der Seligen",
+        "Tartaros",
+        "Tantalos",
+        "Sisyphos",
+        "Ixion",
+        "Tugendhaft",
+        "Titanen",
+        "Kosmische Ironie",
+        "Ewige Strafe"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q5-1",
+          "type": "multipleChoice",
+          "question": "Wer wurde im Elysion willkommen geheißen?",
+          "options": [
+            "Nur die Bösen",
+            "Gewöhnliche Seelen",
+            "Helden und die Tugendhaften",
+            "Titanen"
+          ],
+          "correctAnswer": "Helden und die Tugendhaften",
+          "explanation": "Das Elysion (oder die Elysischen Gefilde) nahm Helden und die Tugendhaften auf."
+        },
+        {
+          "id": "greek-q5-2",
+          "type": "trueFalse",
+          "question": "Der Tartaros war ein Ort der vorübergehenden Läuterung.",
+          "correctAnswer": "false",
+          "explanation": "Der Tartaros war ein Gefängnis für Titanen und die frevelhaftesten Seelen, mit ewigen Qualen."
+        },
+        {
+          "id": "greek-q5-3",
+          "type": "multipleChoice",
+          "question": "Welche Gestalt war im Tartaros dazu verdammt, einen Felsbrocken endlos den Hügel hinaufzuwälzen?",
+          "options": [
+            "Tantalos",
+            "Ixion",
+            "Sisyphos",
+            "Orpheus"
+          ],
+          "correctAnswer": "Sisyphos",
+          "explanation": "Sisyphos war dazu verdammt, seinen Felsbrocken ewig zu wälzen."
+        },
+        {
+          "id": "greek-q5-4",
+          "type": "multipleChoice",
+          "question": "Wie war die charakteristische Umgebung des Elysion?",
+          "options": [
+            "Feurig und öde",
+            "Ewige Finsternis und Stille",
+            "Ewiger Frühling mit Spielen und Musik",
+            "Ein Labyrinth endloser Gänge"
+          ],
+          "correctAnswer": "Ewiger Frühling mit Spielen und Musik",
+          "explanation": "Das Elysion (oder die Elysischen Gefilde) nahm Helden und die Tugendhaften auf, ein Ort ewigen Frühlings mit Spielen, Festmählern und Musik."
+        },
+        {
+          "id": "greek-q5-5",
+          "type": "trueFalse",
+          "question": "Die Inseln der Seligen waren eine geringere Belohnung als das Elysion.",
+          "correctAnswer": "false",
+          "explanation": "Die wahrhaft Gesegneten konnten die Inseln der Seligen erreichen und ihr eigenes paradiesisches Eiland beherrschen."
+        },
+        {
+          "id": "greek-q5-6",
+          "type": "trueFalse",
+          "question": "Die Strafe des Tantalos bestand aus ewigem Hunger und Durst, wobei Speise und Trank knapp außer Reichweite lagen.",
+          "correctAnswer": "true",
+          "explanation": "Berüchtigte Bewohner waren Tantalos, auf ewig gequält von unstillbarem Hunger und Durst, mit Speise und Trank stets knapp außer Reichweite."
+        }
+      ]
+    },
+    {
+      "id": "greek-hades-persephone",
+      "title": "Hades und Persephone: Herrscher der Unterwelt",
+      "order": 6,
+      "content": "Die griechische Unterwelt stand fest unter der Herrschaft des Hades, des ernsten und unnachgiebigen Königs der Toten, und seiner rätselhaften Königin Persephone. Hades, einer der drei großen olympischen Brüder (neben Zeus und Poseidon), zog bei der Aufteilung des Kosmos das kurze Los und erhielt das unsichtbare Reich als seine Domäne. Er war ein strenger, kompromissloser Gott, der sein dunkles Reich selten verließ und sich mehr um die Ordnung unter den Toten kümmerte als um die Einmischung in das Leben der Lebenden. Sein Name wurde gleichbedeutend mit seinem Reich. Persephone, die strahlende Tochter der Demeter (Göttin der Ernte), wurde von Hades entführt und wurde schließlich seine Königin. Ihre jährliche Rückkehr an die Oberwelt, um sich mit ihrer Mutter zu vereinen, versinnbildlichte den Kreislauf der Jahreszeiten und die Erneuerung der Ernte. Als Königin besaß Persephone beträchtliche Macht in der Unterwelt; sie wurde von Sterblichen oft zusammen mit Hades angerufen und hatte Gewalt über die Schatten, bisweilen gewährte sie sogar Bitten um die Rückkehr der Toten, wie im Mythos des Orpheus. Ihre Beziehung, aus einer Entführung hervorgegangen, verfestigte sich schließlich zu einer gewaltigen Partnerschaft, die die komplexe und weite geistige Welt der Toten lenkte. Ihre Herrschaft sorgte dafür, dass die unveränderlichen Gesetze des Todes gewahrt blieben, ein Gedanke, der im Zentrum der griechischen Kosmologie stand.",
+      "keyTerms": [
+        "Hades",
+        "Persephone",
+        "König der Toten",
+        "Königin der Unterwelt",
+        "Demeter",
+        "Entführung",
+        "Kosmische Aufteilung",
+        "Unveränderlichkeit des Todes"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q6-1",
+          "type": "multipleChoice",
+          "question": "Wer war in der griechischen Mythologie der König der Toten?",
+          "options": [
+            "Zeus",
+            "Poseidon",
+            "Hades",
+            "Thanatos"
+          ],
+          "correctAnswer": "Hades",
+          "explanation": "Die griechische Unterwelt stand fest unter der Herrschaft des Hades, des ernsten und unnachgiebigen Königs der Toten."
+        },
+        {
+          "id": "greek-q6-2",
+          "type": "trueFalse",
+          "question": "Persephone hatte keinerlei Macht in der Unterwelt.",
+          "correctAnswer": "false",
+          "explanation": "Als Königin besaß Persephone beträchtliche Macht in der Unterwelt; sie wurde von Sterblichen oft zusammen mit Hades angerufen und hatte Gewalt über die Schatten, bisweilen gewährte sie sogar Bitten um die Rückkehr der Toten."
+        },
+        {
+          "id": "greek-q6-3",
+          "type": "multipleChoice",
+          "question": "Wofür stand Persephones jährliche Rückkehr an die Oberwelt?",
+          "options": [
+            "Den Anbruch des Winters",
+            "Das Ende allen Lebens",
+            "Den Kreislauf der Jahreszeiten und die Erneuerung der Ernte",
+            "Den Sieg der Götter über die Titanen"
+          ],
+          "correctAnswer": "Den Kreislauf der Jahreszeiten und die Erneuerung der Ernte",
+          "explanation": "Ihre jährliche Rückkehr an die Oberwelt, um sich mit ihrer Mutter zu vereinen, versinnbildlichte den Kreislauf der Jahreszeiten und die Erneuerung der Ernte."
+        },
+        {
+          "id": "greek-q6-4",
+          "type": "trueFalse",
+          "question": "Hades verließ häufig die Unterwelt, um in das Leben der Lebenden einzugreifen.",
+          "correctAnswer": "false",
+          "explanation": "Er war ein strenger, kompromissloser Gott, der sein dunkles Reich selten verließ und sich mehr um die Ordnung unter den Toten kümmerte als um die Einmischung in das Leben der Lebenden."
+        },
+        {
+          "id": "greek-q6-5",
+          "type": "multipleChoice",
+          "question": "Wer waren die Brüder des Hades bei der Aufteilung des Kosmos?",
+          "options": [
+            "Apollon und Artemis",
+            "Zeus und Poseidon",
+            "Ares und Hephaistos",
+            "Hermes und Dionysos"
+          ],
+          "correctAnswer": "Zeus und Poseidon",
+          "explanation": "Hades, einer der drei großen olympischen Brüder (neben Zeus und Poseidon), zog bei der Aufteilung des Kosmos das kurze Los."
+        },
+        {
+          "id": "greek-q6-6",
+          "type": "trueFalse",
+          "question": "Persephone war die Tochter der Demeter, der Göttin der Ernte.",
+          "correctAnswer": "true",
+          "explanation": "Persephone, die strahlende Tochter der Demeter (Göttin der Ernte), wurde von Hades entführt und wurde schließlich seine Königin."
+        }
+      ]
+    },
+    {
+      "id": "greek-return",
+      "title": "Rückkehr aus dem Totenreich: Den Gesetzen des Todes trotzen (kurz)",
+      "order": 7,
+      "content": "Trotz der gewaltigen Wächter und unveränderlichen Gesetze der Unterwelt ist die griechische Mythologie reich an Geschichten kühner Sterblicher, die sich gegen alle Widerstände in das Reich der Toten wagten und bemerkenswerterweise sogar zurückkehrten. Diese Reisen waren jedoch voller Gefahren und endeten oft mit einem bittersüßen Erfolg oder einem tragischen Scheitern und dienten als eindringliche Warnungen vor der Unantastbarkeit des Bereichs des Todes. Eine der ergreifendsten Geschichten ist die des Orpheus, des legendären Musikers. Vom Tod seiner geliebten Frau Eurydike durch einen Schlangenbiss zutiefst erschüttert, machte sich Orpheus mutig auf den Weg in die Unterwelt. Seine Leier, mit unvergleichlicher Meisterschaft und Trauer gespielt, bezauberte selbst die unbeugsamen Herzen des Hades und der Persephone. Von seiner Musik bewegt, willigten sie ein, Eurydike unter einer strengen Bedingung freizugeben: Während Orpheus aus der Unterwelt aufstieg, durfte er sich nicht nach seiner Frau umsehen, bis sie beide das Licht der Oberwelt erreicht hätten. In einem Augenblick qualvoller Zweifel und Angst blickte Orpheus kurz vor der Schwelle zur Welt der Lebenden zurück, und Eurydike wurde augenblicklich entrissen und dazu verdammt, für immer unter den Schatten zu bleiben. Dieser tragische Ausgang machte deutlich, dass die Gesetze des Todes, einmal angerufen, nicht vollständig rückgängig gemacht oder ohne schwere Folgen missachtet werden konnten. Ein weiterer Held, der den Tod kurz herausforderte, war Herakles, der als seine zwölfte Aufgabe Kerberos an die Oberwelt bringen sollte. Er gelangte durch pure Stärke und göttliche Gunst ans Ziel, brachte das Untier aber umgehend zurück. Diese Erzählungen zeigten zwar die außergewöhnlichen Fähigkeiten der Helden, bekräftigten jedoch letztlich die tiefe Endgültigkeit des Todes in der griechischen Weltsicht und machten deutlich, dass selbst göttliches Eingreifen oft mit einem hohen Preis oder strengen Bedingungen verbunden war.",
+      "keyTerms": [
+        "Orpheus",
+        "Eurydike",
+        "Hades",
+        "Persephone",
+        "Gesetze der Unterwelt",
+        "Herakles",
+        "Warnende Geschichte",
+        "Endgültigkeit des Todes"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q7-1",
+          "type": "multipleChoice",
+          "question": "Was war die Bedingung für die Freilassung der Eurydike aus der Unterwelt?",
+          "options": [
+            "Orpheus durfte nie wieder sprechen",
+            "Orpheus durfte beim Aufstieg nicht zurückblicken",
+            "Orpheus musste einen Gott opfern",
+            "Orpheus musste Hades im Kampf besiegen"
+          ],
+          "correctAnswer": "Orpheus durfte beim Aufstieg nicht zurückblicken",
+          "explanation": "Sie willigten ein, sie unter einer Bedingung freizugeben: Er durfte beim Aufstieg nicht zurückblicken."
+        },
+        {
+          "id": "greek-q7-2",
+          "type": "trueFalse",
+          "question": "Orpheus brachte Eurydike erfolgreich aus der Unterwelt zurück.",
+          "correctAnswer": "false",
+          "explanation": "Sein Zweifel an der Schwelle verurteilte seine Braut dazu, für immer unter den Schatten zu bleiben."
+        },
+        {
+          "id": "greek-q7-3",
+          "type": "multipleChoice",
+          "question": "Welcher Held sollte Kerberos an die Oberwelt bringen?",
+          "options": [
+            "Odysseus",
+            "Perseus",
+            "Herakles",
+            "Iason"
+          ],
+          "correctAnswer": "Herakles",
+          "explanation": "Ein weiterer Held, der den Tod kurz herausforderte, war Herakles, der als seine zwölfte Aufgabe Kerberos an die Oberwelt bringen sollte."
+        },
+        {
+          "id": "greek-q7-4",
+          "type": "trueFalse",
+          "question": "Die Geschichten von Sterblichen, die aus der Unterwelt zurückkehrten, zeigen, dass die Gesetze des Todes leicht umgangen werden konnten.",
+          "correctAnswer": "false",
+          "explanation": "Diese Reisen waren jedoch voller Gefahren und endeten oft mit einem bittersüßen Erfolg oder einem tragischen Scheitern und dienten als eindringliche Warnungen vor der Unantastbarkeit des Bereichs des Todes."
+        },
+        {
+          "id": "greek-q7-5",
+          "type": "multipleChoice",
+          "question": "Was bewegte Hades und Persephone dazu, Eurydike freizugeben?",
+          "options": [
+            "Die körperliche Stärke des Orpheus",
+            "Ein göttlicher Befehl des Zeus",
+            "Die Musik und Trauer des Orpheus",
+            "Ein magischer Trank"
+          ],
+          "correctAnswer": "Die Musik und Trauer des Orpheus",
+          "explanation": "Seine Leier, mit unvergleichlicher Meisterschaft und Trauer gespielt, bezauberte selbst die unbeugsamen Herzen des Hades und der Persephone."
+        },
+        {
+          "id": "greek-q7-6",
+          "type": "trueFalse",
+          "question": "Herakles behielt Kerberos nach seiner Gefangennahme in der Oberwelt.",
+          "correctAnswer": "false",
+          "explanation": "Er gelangte durch pure Stärke und göttliche Gunst ans Ziel, brachte das Untier aber umgehend zurück."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "greek-mastery",
+    "title": "Test zur griechischen Unterwelt",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "greek-mt-q1",
+        "type": "multipleChoice",
+        "question": "Welcher Fluss der griechischen Unterwelt war mit dem Vergessen verbunden?",
+        "options": [
+          "Styx",
+          "Acheron",
+          "Lethe",
+          "Phlegethon"
+        ],
+        "correctAnswer": "Lethe",
+        "explanation": "Die Lethe ist der Fluss des Vergessens, der die Erinnerungen der Sterblichen auslöscht."
+      },
+      {
+        "id": "greek-mt-q2",
+        "type": "trueFalse",
+        "question": "Kerberos bewachte die Tore der Unterwelt, um Seelen am Eintritt zu hindern.",
+        "correctAnswer": "false",
+        "explanation": "Kerberos bewachte die Tore, nicht um Seelen auszusperren, sondern um die Flucht zu verhindern."
+      },
+      {
+        "id": "greek-mt-q3",
+        "type": "multipleChoice",
+        "question": "Wo wanderten die gewöhnlichen Seelen in ewiger Eintönigkeit umher?",
+        "options": [
+          "Elysion",
+          "Tartaros",
+          "Die Asphodeloswiesen",
+          "Die Inseln der Seligen"
+        ],
+        "correctAnswer": "Die Asphodeloswiesen",
+        "explanation": "Die Asphodeloswiesen erstreckten sich endlos ... dort wanderten die gewöhnlichen Seelen umher."
+      },
+      {
+        "id": "greek-mt-q4",
+        "type": "matching",
+        "question": "Ordne die Gestalt oder den Ort der griechischen Unterwelt seiner Beschreibung zu:",
+        "pairs": [
+          {
+            "left": "Charon",
+            "right": "Fährmann der Toten"
+          },
+          {
+            "left": "Elysion",
+            "right": "Paradies für Helden und Tugendhafte"
+          },
+          {
+            "left": "Tartaros",
+            "right": "Gefängnis für Titanen und die frevelhaftesten Seelen"
+          },
+          {
+            "left": "Thanatos",
+            "right": "Gott des Todes, Bruder des Schlafes"
+          }
+        ],
+        "correctAnswer": [
+          "Charon",
+          "Fährmann der Toten",
+          "Elysion",
+          "Paradies für Helden und Tugendhafte",
+          "Tartaros",
+          "Gefängnis für Titanen und die frevelhaftesten Seelen",
+          "Thanatos",
+          "Gott des Todes, Bruder des Schlafes"
+        ],
+        "explanation": "Dies sind zentrale Gestalten und Orte der griechischen Unterwelt."
+      },
+      {
+        "id": "greek-mt-q5",
+        "type": "multipleChoice",
+        "question": "Wer waren die Keren?",
+        "options": [
+          "Sanfte Geister des Schlafes",
+          "Dunkle Geister, die sich vom Blut nährten und die Seelen in den Hades zerrten",
+          "Göttliche Boten der Götter",
+          "Wächter des Styx"
+        ],
+        "correctAnswer": "Dunkle Geister, die sich vom Blut nährten und die Seelen in den Hades zerrten",
+        "explanation": "Für Krieger konnte ein gewaltsamer Tod die Keren anlocken, dunkle Geister, die sich vom Blut nährten und die Seelen in den Hades zerrten."
+      },
+      {
+        "id": "greek-mt-q6",
+        "type": "trueFalse",
+        "question": "Alle Seelen im griechischen Jenseits behielten ihre vollen Erinnerungen und Persönlichkeiten.",
+        "correctAnswer": "false",
+        "explanation": "Die griechische Mythologie stellte das Jenseits als schattiges Reich dar, in dem alle Seelen, Helden wie einfache Menschen, zu blassen Schemen ihres früheren Selbst wurden."
+      },
+      {
+        "id": "greek-mt-q7",
+        "type": "multipleChoice",
+        "question": "Was war die erforderliche Bezahlung für Charons Fährdienst?",
+        "options": [
+          "Ein Edelstein",
+          "Ein Opfer",
+          "Ein Obolos",
+          "Eine Haarlocke"
+        ],
+        "correctAnswer": "Ein Obolos",
+        "explanation": "Charon, der finstere Fährmann, verlangte einen 'Obolos', eine Münze für die Überfahrt."
+      },
+      {
+        "id": "greek-mt-q8",
+        "type": "matching",
+        "question": "Ordne den Fluss der Unterwelt seinem Merkmal zu:",
+        "pairs": [
+          {
+            "left": "Acheron",
+            "right": "Leid"
+          },
+          {
+            "left": "Phlegethon",
+            "right": "Feuer"
+          },
+          {
+            "left": "Kokytos",
+            "right": "Klage"
+          },
+          {
+            "left": "Styx",
+            "right": "Hass; bei dem die Götter Eide schworen"
+          }
+        ],
+        "correctAnswer": [
+          "Acheron",
+          "Leid",
+          "Phlegethon",
+          "Feuer",
+          "Kokytos",
+          "Klage",
+          "Styx",
+          "Hass; bei dem die Götter Eide schworen"
+        ],
+        "explanation": "Dies sind die fünf Flüsse der Unterwelt und ihre jeweiligen Bedeutungen."
+      },
+      {
+        "id": "greek-mt-q9",
+        "type": "multipleChoice",
+        "question": "Wer war die Königin der Unterwelt, die von Hades entführt wurde?",
+        "options": [
+          "Hera",
+          "Demeter",
+          "Persephone",
+          "Aphrodite"
+        ],
+        "correctAnswer": "Persephone",
+        "explanation": "Persephone, die strahlende Tochter der Demeter (Göttin der Ernte), wurde von Hades entführt und wurde schließlich seine Königin."
+      },
+      {
+        "id": "greek-mt-q10",
+        "type": "trueFalse",
+        "question": "Orpheus brachte Eurydike dauerhaft und erfolgreich aus der Unterwelt zurück.",
+        "correctAnswer": "false",
+        "explanation": "Sein Zweifel an der Schwelle verurteilte seine Braut dazu, für immer unter den Schatten zu bleiben."
+      }
+    ]
+  }
+}

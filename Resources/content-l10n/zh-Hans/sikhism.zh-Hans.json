@@ -1,0 +1,469 @@
+{
+  "id": "sikhism",
+  "name": "锡克教",
+  "description": "探索锡克教在印度宇宙观中独特的修行之路，重点关注神圣恩典、念名（Nam Simran）、达摩王（Dharam Raj）以及终极归宿真界（Sachkhand）。",
+  "icon": "khanda",
+  "color": "#DDA0DD",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "sikhism-intro",
+      "title": "锡克教：自主之路与灵魂的旅程",
+      "order": 1,
+      "content": "锡克教在印度宇宙观之中开辟了一条独特而深刻的修行之路，它强调神圣恩典（Nadar），而不是机械地套用业力（karma）法则。锡克教承认轮回的观念，但在一个关键点上与之明显不同：它突出了人身难得的殊胜机缘。据信，灵魂要先经历八百四十万种生命形态（这一数字象征着造化的浩瀚），才能获得人身；而人身被认为是唯一能够进行“念名”（nam simran，即念诵神的名号或默想神的属性）的形态。这一修持是锡克教精神生活的核心，因为它能使灵魂摆脱轮回之苦（Chaurasi Lakh Joon），并与神合一。死亡本身既不被视为本质上的善，也不被视为恶，也不值得过度悲伤。相反，它被理解为“哈库姆”（hukam），即神的旨意：是造物主安排的一种自然而必然的过渡。锡克教的创始人古鲁·那纳克（Guru Nanak）对此有一段精辟的论述：“新一天的黎明，是日落的先兆。大地并非你永久的居所。”这句话概括了世间存在的无常本质，并将注意力引向精神解脱。因此，人生的目的在于通过念名与正直的生活，与神建立深厚的联结，为灵魂最终回归其神圣本源做好准备。",
+      "keyTerms": [
+        "念名（Nam Simran）",
+        "哈库姆（Hukam）",
+        "达摩王（Dharam Raj）",
+        "真界（Sachkhand）",
+        "古鲁·那纳克（Guru Nanak）",
+        "神圣恩典（Nadar）",
+        "轮回之苦（Chaurasi Lakh Joon）",
+        "解脱"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q1-1",
+          "type": "multipleChoice",
+          "question": "锡克教中的“念名”（nam simran）是什么？",
+          "options": [
+            "一种冥想方式",
+            "一种惩罚形式",
+            "对神的忆念",
+            "一种祭祀仪式"
+          ],
+          "correctAnswer": "对神的忆念",
+          "explanation": "念名是对神的忆念，是锡克教的核心修持之一。"
+        },
+        {
+          "id": "sikhism-q1-2",
+          "type": "trueFalse",
+          "question": "锡克教强调机械的业力，而不是神圣恩典。",
+          "correctAnswer": "false",
+          "explanation": "锡克教高度重视神圣恩典（Nadar），而不是机械的业力。"
+        },
+        {
+          "id": "sikhism-q1-3",
+          "type": "multipleChoice",
+          "question": "在锡克教对死亡的理解中，“哈库姆”意味着什么？",
+          "options": [
+            "一种诅咒",
+            "神的惩罚",
+            "神的旨意与自然的过渡",
+            "一种偶然的事件"
+          ],
+          "correctAnswer": "神的旨意与自然的过渡",
+          "explanation": "死亡被理解为“哈库姆”，即神的旨意，是一种自然而必然的过渡。"
+        },
+        {
+          "id": "sikhism-q1-4",
+          "type": "trueFalse",
+          "question": "在锡克教中，灵魂在获得人身之前要经历无穷无尽的生命形态。",
+          "correctAnswer": "false",
+          "explanation": "据信，灵魂要先经历八百四十万种生命形态（这是一个象征性的数字），才能获得人身。"
+        },
+        {
+          "id": "sikhism-q1-5",
+          "type": "multipleChoice",
+          "question": "根据古鲁·那纳克的说法，新一天的黎明预示着什么？",
+          "options": [
+            "永生",
+            "日落",
+            "神的审判",
+            "立即解脱"
+          ],
+          "correctAnswer": "日落",
+          "explanation": "锡克教的创始人古鲁·那纳克对此有精辟的论述：“新一天的黎明，是日落的先兆。大地并非你永久的居所。”"
+        },
+        {
+          "id": "sikhism-q1-6",
+          "type": "trueFalse",
+          "question": "在锡克教中，人身是唯一能够实现精神解脱的形态。",
+          "correctAnswer": "true",
+          "explanation": "人身被认为是唯一能够进行“念名”（即念诵神的名号或默想神的属性）的形态。"
+        }
+      ]
+    },
+    {
+      "id": "sikhism-dharam-raj-seva",
+      "title": "达摩王、审判与古鲁的恩典",
+      "order": 2,
+      "content": "人死之后，灵魂进入一个过渡阶段，要在阎摩（Yama）的殿堂中接受被称为“正义之主”的达摩王（Dharam Raj）的审视。这一观念借自印度教与佛教的宇宙观，但在锡克教中被置于神圣恩典的视角下重新诠释。与其他传统中对善恶行为的严格清算不同，对于“古鲁的锡克徒”（Guru's Sikh），即按照诸古鲁的教导生活、修持念名并奉行无私服务（Seva）的人而言，这一审判的经历从根本上被改变了。据信，古鲁·那纳克本人，或诸位古鲁的集体恩典，会为这样的信徒说情。这种说情不仅具有象征意义，据信还拥有极大的精神分量，足以抵消一生累积的业力（karam khand）。这一深刻的信念突显了虔诚、正直的生活与无私服务（Seva）在锡克教神学中的至高地位，强调真诚的修行与神的恩典比机械地累积业债更为有力。“真名”指的是通过诸古鲁的教导所揭示的神的本体，而默想真名被视为最高的修行，能确保灵魂平静地过渡。",
+      "keyTerms": [
+        "达摩王（Dharam Raj）",
+        "阎摩的殿堂",
+        "古鲁·那纳克的说情",
+        "神圣恩典",
+        "真名（True Name）",
+        "无私服务（Seva）",
+        "业界（Karam Khand）"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q2-1",
+          "type": "multipleChoice",
+          "question": "在阎摩的殿堂上，是谁为古鲁的锡克徒辩护？",
+          "options": [
+            "阎摩本人",
+            "吉达拉笈多（Chitragupta）",
+            "古鲁·那纳克",
+            "任何圣人"
+          ],
+          "correctAnswer": "古鲁·那纳克",
+          "explanation": "那些默想真名的人会发现，古鲁·那纳克本人为他们辩护，而他的说情被认为足以抵消一生的业力。"
+        },
+        {
+          "id": "sikhism-q2-2",
+          "type": "trueFalse",
+          "question": "在锡克教中，无私服务（Seva）对灵魂的旅程并不重要。",
+          "correctAnswer": "false",
+          "explanation": "这一深刻的信念突显了虔诚、正直的生活与无私服务（Seva）在锡克教神学中的至高地位。"
+        },
+        {
+          "id": "sikhism-q2-3",
+          "type": "multipleChoice",
+          "question": "在锡克教中，达摩王代表什么概念？",
+          "options": [
+            "神圣的慈悲",
+            "神圣的正义",
+            "神圣的愤怒",
+            "神圣的创造"
+          ],
+          "correctAnswer": "神圣的正义",
+          "explanation": "人死时，灵魂要在阎摩的殿堂中面对达摩王（即神圣的正义）。"
+        },
+        {
+          "id": "sikhism-q2-4",
+          "type": "trueFalse",
+          "question": "锡克教完全摒弃了业力的概念。",
+          "correctAnswer": "false",
+          "explanation": "锡克教承认轮回的观念，但在突出人身难得的殊胜机缘这一点上与之明显不同。"
+        },
+        {
+          "id": "sikhism-q2-5",
+          "type": "multipleChoice",
+          "question": "在锡克教中，什么比机械地累积业力更有力量？",
+          "options": [
+            "财富与权力",
+            "真诚的修行与神的恩典",
+            "社会地位",
+            "身体力量"
+          ],
+          "correctAnswer": "真诚的修行与神的恩典",
+          "explanation": "这一深刻的信念突显了虔诚、正直的生活与无私服务（Seva）在锡克教神学中的至高地位，强调真诚的修行与神的恩典比机械地累积业债更为有力。"
+        },
+        {
+          "id": "sikhism-q2-6",
+          "type": "trueFalse",
+          "question": "锡克教中的“真名”指的是只有诸古鲁才知道的一个秘密字眼。",
+          "correctAnswer": "false",
+          "explanation": "“真名”指的是通过诸古鲁的教导所揭示的神的本体，默想它被视为最高的精神修行。"
+        }
+      ]
+    },
+    {
+      "id": "sikhism-sachkhand-realms",
+      "title": "真界与精神诸境",
+      "order": 3,
+      "content": "锡克教的终极精神归宿与印度宇宙观中的一些概念有相似之处，但在神学上有着关键而独特的区别。真界（Sachkhand），常被译为“真理之境”或“神的居所”，是灵魂所能达到的最高精神境界。它取代了某些印度传统中所说的涅槃（Moksha，即融入绝对者），强调的不是消融，而是在神的直接而充满爱的临在中永恒存在，同时保有自身的个体身份。这是一种极致的喜乐状态，是终极的合一，也是与神的意志达到完美的和谐。在锡克教中，通向真界的道路是循序渐进的，这一过程通过若干精神阶段或“界”（khand，即精神修行的诸境）来描述，这些阶段载于古鲁·那纳克的奠基之作《Japji Sahib》之中。它们包括：正法界（Dharam Khand，即正义之境）、知识界（Gyan Khand，即知识之境）、努力界（Saram Khand，即努力之境）以及业界（Karam Khand，即恩典与行动之境），每一层都代表着更高的精神觉悟与对神的更深联结。此外，地狱与天堂作为永久的物理归宿，分别是折磨与喜乐之所，这一观念在锡克教中也被重新诠释。在锡克教看来，它们是由个人行为（业力）与精神修为所造就的暂时的存在或意识状态。灵魂若与神隔绝，因我执与执着而生出苦难，便经历“地狱”；若与神亲近、与神相连，便得到喜乐，经历“天堂”。这些状态并非永恒，而是灵魂当下精神成熟度的反映，允许灵魂持续前行并得到净化。",
+      "keyTerms": [
+        "真界（Sachkhand）",
+        "涅槃（Moksha，锡克教的重新诠释）",
+        "永恒存在于神的临在中",
+        "个体身份",
+        "暂时的地狱与天堂（存在状态）",
+        "Japji Sahib",
+        "正法界（Dharam Khand）",
+        "知识界（Gyan Khand）",
+        "努力界（Saram Khand）",
+        "业界（Karam Khand）"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q3-1",
+          "type": "multipleChoice",
+          "question": "在锡克教中，真界代表什么？",
+          "options": [
+            "灵魂的消融",
+            "在保有身份的同时永恒存在于神的临在中",
+            "一座用于净化的暂时地狱",
+            "一个轮回的境界"
+          ],
+          "correctAnswer": "在保有身份的同时永恒存在于神的临在中",
+          "explanation": "真界（真理之境）取代了涅槃：它不是消融，而是在神的临在中永恒存在，同时保有个体身份。"
+        },
+        {
+          "id": "sikhism-q3-2",
+          "type": "trueFalse",
+          "question": "在锡克教中，地狱是一种永恒的惩罚。",
+          "correctAnswer": "false",
+          "explanation": "地狱与天堂是由个人行为与意识所造就的暂时状态。"
+        },
+        {
+          "id": "sikhism-q3-3",
+          "type": "multipleChoice",
+          "question": "以下哪一项不是锡克教中提到的“界”（精神境界或阶段）？",
+          "options": [
+            "正法界",
+            "业力界",
+            "喜乐界",
+            "知识界"
+          ],
+          "correctAnswer": "喜乐界",
+          "explanation": "诸界包括正法界、知识界、努力界和业界，其中并没有喜乐界。"
+        },
+        {
+          "id": "sikhism-q3-4",
+          "type": "trueFalse",
+          "question": "灵魂到达真界之后，会完全消融其个体身份。",
+          "correctAnswer": "false",
+          "explanation": "真界代表的是在神的临在中永恒存在，同时保有个体身份。"
+        },
+        {
+          "id": "sikhism-q3-5",
+          "type": "multipleChoice",
+          "question": "锡克教的哪一部经典描述了精神上的诸界？",
+          "options": [
+            "仅《古鲁格兰特·萨希布》",
+            "《Japji Sahib》",
+            "《Dasam Granth》",
+            "《Rehat Maryada》"
+          ],
+          "correctAnswer": "《Japji Sahib》",
+          "explanation": "通向真界的道路是循序渐进的，这些阶段（即“界”，精神修行的诸境）载于古鲁·那纳克的奠基之作《Japji Sahib》之中。"
+        },
+        {
+          "id": "sikhism-q3-6",
+          "type": "trueFalse",
+          "question": "在锡克教中，灵魂经历的“地狱”是一种与神隔绝的状态。",
+          "correctAnswer": "true",
+          "explanation": "灵魂若与神隔绝，因我执与执着而生出苦难，便经历“地狱”。"
+        }
+      ]
+    },
+    {
+      "id": "sikhism-rituals-support",
+      "title": "锡克教的丧葬仪式与社群支持",
+      "order": 4,
+      "content": "锡克教的丧葬仪式充满精神意涵，旨在帮助灵魂平静地过渡，同时为失去亲人的家庭提供慰藉与力量。当一个人临近死亡时，常见而令人安心的做法是：如果他是受洗的锡克徒，便让他啜饮“阿姆里特”（amrit，即圣水）；或者，只需在他身旁诵念古鲁格兰特·萨希布（Guru Granth Sahib，即神圣经典）中的圣歌“古尔巴尼”（Gurbani）。在此期间以及死后，重点不在于哭泣、哀号或过度悲伤，因为这些被视为执着的表现，会阻碍灵魂的旅程。取而代之的，是以“基尔坦”（kirtan，即唱诵古尔巴尼的虔诚歌唱）为核心。这种神圣的吟唱颂扬灵魂回归“瓦赫古鲁”（Waheguru，即神）的旅程，将悲痛转化为接纳与精神上的提升。亡者的遗体通常会被火化，象征着身体的物质元素回归其本源。这一做法植根于这样的信念：身体只是暂时的容器，让其回归元素，便可使神圣的火花（即灵魂）通过神的旨意不受阻碍地继续其旅程。骨灰通常撒入河流或加以埋葬，并举行简朴的仪式。正式的哀悼期以“阿坎德帕特”（Akhand Path，即对整部古鲁格兰特·萨希布的连续不断、不间断的诵读）告终，通常在四十八小时内完成。这一诵读由家人或专业的诵读者进行，被视为一种强大的虔诚行为，既为亡者的灵魂带来精神功德，也为生者提供慰藉与精神力量。在整个期间，社群（Sangat）扮演着至关重要的角色，提供情感与实际上的支持，体现了锡克教的社群团结原则。",
+      "keyTerms": [
+        "阿姆里特（Amrit，圣水）",
+        "基尔坦（Kirtan，虔诚吟唱）",
+        "火化",
+        "神圣的火花（灵魂）",
+        "古尔巴尼（Gurbani）",
+        "瓦赫古鲁（Waheguru）",
+        "阿坎德帕特（Akhand Path）",
+        "社群（Sangat）"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q4-1",
+          "type": "multipleChoice",
+          "question": "在锡克教的丧葬仪式中，“阿姆里特”是什么？",
+          "options": [
+            "一种食物",
+            "一首神圣的吟诵",
+            "圣水",
+            "一件丧服"
+          ],
+          "correctAnswer": "圣水",
+          "explanation": "临终者在祈祷声中啜饮“阿姆里特”（即圣水）。"
+        },
+        {
+          "id": "sikhism-q4-2",
+          "type": "trueFalse",
+          "question": "在锡克教的葬礼上，哭泣是一种常见的做法。",
+          "correctAnswer": "false",
+          "explanation": "通常没有哭泣伴随死亡；取而代之的是以“基尔坦”（虔诚吟唱）来颂扬灵魂回归神的旅程。"
+        },
+        {
+          "id": "sikhism-q4-3",
+          "type": "multipleChoice",
+          "question": "在锡克教的丧葬仪式中，“基尔坦”的主要目的是什么？",
+          "options": [
+            "表达极度的悲伤",
+            "召唤灵魂回来",
+            "颂扬灵魂回归的旅程，并提供精神上的提升",
+            "给宾客留下印象"
+          ],
+          "correctAnswer": "颂扬灵魂回归的旅程，并提供精神上的提升",
+          "explanation": "“基尔坦”（虔诚吟唱）颂扬灵魂回归瓦赫古鲁（神）的旅程，将悲痛转化为接纳与精神上的提升。"
+        },
+        {
+          "id": "sikhism-q4-4",
+          "type": "trueFalse",
+          "question": "“阿坎德帕特”是对古鲁格兰特·萨希布进行的一次短暂、约一小时的诵读。",
+          "correctAnswer": "false",
+          "explanation": "正式的哀悼期以“阿坎德帕特”告终，即对整部古鲁格兰特·萨希布的连续不断、不间断的诵读，通常在四十八小时内完成。"
+        },
+        {
+          "id": "sikhism-q4-5",
+          "type": "multipleChoice",
+          "question": "为什么锡克教的遗体要火化？",
+          "options": [
+            "为了惩罚灵魂",
+            "为了防止复活",
+            "象征物质元素的回归，并使灵魂解脱",
+            "为了节省墓地空间"
+          ],
+          "correctAnswer": "象征物质元素的回归，并使灵魂解脱",
+          "explanation": "这一做法植根于身体只是暂时容器的信念；让身体回归元素，便可使神圣的火花（灵魂）通过神的旨意不受阻碍地继续其旅程。"
+        },
+        {
+          "id": "sikhism-q4-6",
+          "type": "trueFalse",
+          "question": "在锡克教中，社群（Sangat）在支持失去亲人的家庭方面扮演着重要角色。",
+          "correctAnswer": "true",
+          "explanation": "在整个期间，社群（Sangat）扮演着至关重要的角色，提供情感与实际上的支持，体现了锡克教的社群团结原则。"
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "sikhism-mastery",
+    "title": "锡克教精通测验",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "sikhism-mt-q1",
+        "type": "multipleChoice",
+        "question": "在锡克教中，人身被认为能够实现什么？",
+        "options": [
+          "获得涅槃",
+          "进行繁复的仪式",
+          "念名（对神的忆念）",
+          "积累巨额财富"
+        ],
+        "correctAnswer": "念名（对神的忆念）",
+        "explanation": "灵魂要先经历八百四十万种生命形态才能获得人身，而人身是唯一能够进行“念名”（对神的忆念）的形态。"
+      },
+      {
+        "id": "sikhism-mt-q2",
+        "type": "trueFalse",
+        "question": "锡克教认为死亡是一种邪恶的事件。",
+        "correctAnswer": "false",
+        "explanation": "死亡被理解为神的旨意（“哈库姆”），是一种自然的过渡，既非本质上的善，也非恶。"
+      },
+      {
+        "id": "sikhism-mt-q3",
+        "type": "multipleChoice",
+        "question": "在锡克教中，真界代表什么？",
+        "options": [
+          "灵魂的消融",
+          "在保有身份的同时永恒存在于神的临在中",
+          "一座用于净化的暂时地狱",
+          "一个轮回的境界"
+        ],
+        "correctAnswer": "在保有身份的同时永恒存在于神的临在中",
+        "explanation": "真界（真理之境）取代了涅槃：它不是消融，而是在神的临在中永恒存在，同时保有个体身份。"
+      },
+      {
+        "id": "sikhism-mt-q4",
+        "type": "matching",
+        "question": "请将锡克教的概念与其描述配对：",
+        "pairs": [
+          {
+            "left": "哈库姆（Hukam）",
+            "right": "神的旨意"
+          },
+          {
+            "left": "达摩王（Dharam Raj）",
+            "right": "神圣的正义"
+          },
+          {
+            "left": "基尔坦（Kirtan）",
+            "right": "虔诚的吟唱"
+          },
+          {
+            "left": "阿姆里特（Amrit）",
+            "right": "圣水"
+          }
+        ],
+        "correctAnswer": [
+          "哈库姆（Hukam）",
+          "神的旨意",
+          "达摩王（Dharam Raj）",
+          "神圣的正义",
+          "基尔坦（Kirtan）",
+          "虔诚的吟唱",
+          "阿姆里特（Amrit）",
+          "圣水"
+        ],
+        "explanation": "这些都是锡克教信仰与修行中的关键术语。"
+      },
+      {
+        "id": "sikhism-mt-q5",
+        "type": "multipleChoice",
+        "question": "在阎摩的殿堂上，古鲁·那纳克为古鲁的锡克徒说情，会产生什么主要效果？",
+        "options": [
+          "将审判推迟一百年",
+          "确保立即转世",
+          "足以抵消一生累积的业力",
+          "只能获得暂时的天堂"
+        ],
+        "correctAnswer": "足以抵消一生累积的业力",
+        "explanation": "他的说情被认为足以抵消一生累积的业力。"
+      },
+      {
+        "id": "sikhism-mt-q6",
+        "type": "trueFalse",
+        "question": "锡克教认为天堂与地狱是永久的物理归宿。",
+        "correctAnswer": "false",
+        "explanation": "天堂与地狱被视为由个人行为与意识所造就的暂时状态，而非永久的折磨或喜乐之所。"
+      },
+      {
+        "id": "sikhism-mt-q7",
+        "type": "multipleChoice",
+        "question": "在锡克教中，哪一种修行被认为是打破轮回之苦的最高方式？",
+        "options": [
+          "进行繁复的仪式",
+          "朝圣圣地",
+          "念名（对神的名号的忆念）",
+          "积累物质财富"
+        ],
+        "correctAnswer": "念名（对神的名号的忆念）",
+        "explanation": "“念名”是锡克教精神生活的核心，它使灵魂能够摆脱轮回之苦。"
+      },
+      {
+        "id": "sikhism-mt-q8",
+        "type": "matching",
+        "question": "请将锡克教的精神境界（界）与其概念配对：",
+        "pairs": [
+          {
+            "left": "正法界（Dharam Khand）",
+            "right": "正义之境"
+          },
+          {
+            "left": "知识界（Gyan Khand）",
+            "right": "知识之境"
+          },
+          {
+            "left": "努力界（Saram Khand）",
+            "right": "努力之境"
+          },
+          {
+            "left": "业界（Karam Khand）",
+            "right": "恩典与行动之境"
+          }
+        ],
+        "correctAnswer": [
+          "正法界（Dharam Khand）",
+          "正义之境",
+          "知识界（Gyan Khand）",
+          "知识之境",
+          "努力界（Saram Khand）",
+          "努力之境",
+          "业界（Karam Khand）",
+          "恩典与行动之境"
+        ],
+        "explanation": "这些是《Japji Sahib》中描述的精神阶段，即“界”。"
+      }
+    ]
+  }
+}

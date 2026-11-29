@@ -1,0 +1,523 @@
+{
+  "id": "aztec-mictlan",
+  "name": "Mictlan asteca",
+  "description": "Conheça a visão asteca da morte como necessidade cósmica, em que o destino é determinado pela forma como a pessoa morreu: paraísos de guerreiros, o Tlalocan ou a jornada de quatro anos até o Mictlan.",
+  "icon": "skull",
+  "color": "#800020",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "aztec-intro",
+      "title": "Mictlan asteca: A terra sem carne",
+      "order": 1,
+      "content": "Os astecas não viam a morte como um juízo moral, mas como uma necessidade cósmica, parte integrante da natureza cíclica de criação e destruição do universo. Para eles, a morte não era um fim, e sim uma transformação, um passo necessário no fluxo contínuo da existência. Isso significava que as ações individuais durante a vida, embora importantes para a harmonia social, não determinavam diretamente o destino após a morte. O mais importante era como a pessoa morria, e não como vivia. Essa ênfase singular nas circunstâncias da morte evidencia a crença asteca em uma predestinação quanto ao destino no além. Os guerreiros que tombavam em batalha, seja no campo de combate, seja na pedra do sacrifício, recebiam a vida após a morte mais prestigiosa. Eles se juntavam ao palácio oriental do sol, conhecido como Tonatiuhichan, acompanhando o disco solar desde o amanhecer até o meio-dia, num combate glorioso e perpétuo ao lado do deus sol. Após quatro anos, acreditava-se que esses guerreiros veneráveis se transformavam em beija-flores, borboletas ou outras aves preciosas, podendo então visitar a terra e sorver o néctar das flores. As mulheres que morriam no parto, reverenciadas como tão ferozes e corajosas quanto os guerreiros por causa da luta entre a vida e a morte que enfrentavam, tornavam-se as divinas Cihuateteo, as 'Mulheres Divinas'. Acreditava-se que elas acompanhavam o sol desde o zênite, ao meio-dia, até o ocaso no oeste. No entanto, sua natureza era dual: embora poderosas, estavam associadas às encruzilhadas à noite e, em dias específicos, às vezes retornavam à terra como presságios, frequentemente malévolos, trazendo infortúnio ou doença, sobretudo às crianças. Essa dualidade reflete a compreensão asteca das forças cósmicas, em que até os seres sagrados podiam ter aspectos benevolentes e perigosos ao mesmo tempo.",
+      "keyTerms": [
+        "Mictlan",
+        "Cihuateteo",
+        "Tlalocan",
+        "Mictlantecuhtli",
+        "Necessidade cósmica",
+        "Tonatiuhichan",
+        "Dualidade"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q1-1",
+          "type": "multipleChoice",
+          "question": "O que determinava principalmente o destino de um asteca no além?",
+          "options": [
+            "A riqueza",
+            "Como ele viveu",
+            "Como ele morreu",
+            "A posição social"
+          ],
+          "correctAnswer": "Como ele morreu",
+          "explanation": "A forma como você morria, e não como vivia, determinava seu destino no além."
+        },
+        {
+          "id": "aztec-q1-2",
+          "type": "trueFalse",
+          "question": "Os astecas acreditavam que as mulheres que morriam no parto se tornavam espíritos benevolentes que sempre traziam boa sorte.",
+          "correctAnswer": "false",
+          "explanation": "As mulheres que morriam no parto se tornavam as divinas Cihuateteo, que às vezes retornavam à terra como presságios (que podiam ser negativos)."
+        },
+        {
+          "id": "aztec-q1-3",
+          "type": "multipleChoice",
+          "question": "O que acontecia aos guerreiros que tombavam em batalha após quatro anos em Tonatiuhichan?",
+          "options": [
+            "Renasciam como humanos",
+            "Dissolviam-se no Mictlan",
+            "Transformavam-se em beija-flores ou borboletas",
+            "Tornavam-se estrelas"
+          ],
+          "correctAnswer": "Transformavam-se em beija-flores ou borboletas",
+          "explanation": "Após quatro anos, acreditava-se que esses guerreiros veneráveis se transformavam em beija-flores, borboletas ou outras aves preciosas."
+        },
+        {
+          "id": "aztec-q1-4",
+          "type": "trueFalse",
+          "question": "Os astecas viam a morte como um juízo moral pelas ações da vida.",
+          "correctAnswer": "false",
+          "explanation": "Os astecas não viam a morte como um juízo moral, mas como uma necessidade cósmica, parte integrante da natureza cíclica do universo."
+        },
+        {
+          "id": "aztec-q1-5",
+          "type": "multipleChoice",
+          "question": "Em que período os guerreiros acompanhavam o sol?",
+          "options": [
+            "Do pôr do sol ao nascer do sol",
+            "Do amanhecer ao meio-dia",
+            "Do meio-dia ao pôr do sol",
+            "Durante o dia inteiro"
+          ],
+          "correctAnswer": "Do amanhecer ao meio-dia",
+          "explanation": "Eles se juntavam ao palácio oriental do sol, conhecido como Tonatiuhichan, acompanhando o disco solar desde o amanhecer até o meio-dia."
+        },
+        {
+          "id": "aztec-q1-6",
+          "type": "trueFalse",
+          "question": "As Cihuateteo eram sempre espíritos benevolentes.",
+          "correctAnswer": "false",
+          "explanation": "Embora poderosas, também estavam associadas às encruzilhadas à noite e, às vezes, retornavam à terra em dias específicos como presságios, frequentemente malévolos."
+        }
+      ]
+    },
+    {
+      "id": "aztec-tlalocan",
+      "title": "Tlalocan: O paraíso da montanha",
+      "order": 2,
+      "content": "Para aqueles cuja vida estava intimamente ligada à água, ou cuja morte foi diretamente causada por ela, aguardava um outro destino no além, igualmente desejável: o Tlalocan. Esse paraíso vibrante e exuberante era presidido por Tlaloc, o deus asteca da chuva, dos raios e da fertilidade da terra. Os indivíduos reclamados por Tlaloc, seja por afogamento, por serem atingidos por um raio, por sucumbirem a doenças relacionadas à água, como hidropisia, lepra ou gota, ou até mesmo por morrerem de doenças de pele ou por consumirem alimentos mofados, eram admitidos em seu reino farto. O Tlalocan era concebido como um reino de primavera eterna, em nítido contraste com as realidades muitas vezes severas do clima das terras altas asteca. Era um lugar de abundância infinita, onde flores vibrantes floresciam o ano todo e incontáveis borboletas voavam por paisagens verdejantes. O milho, alimento básico da vida asteca, crescia alto e farto sem a necessidade de plantio ou cultivo, simbolizando a fertilidade plena e a facilidade. Todo tipo de alimento surgia espontaneamente, garantindo uma vida livre de privações e fome. Diferentemente da árdua jornada rumo ao Mictlan, o Tlalocan oferecia uma existência imediata e alegre, um estado de contentamento perpétuo e de deleite sensorial para aqueles que tinham a sorte de ser escolhidos por Tlaloc. A exuberância e a facilidade do Tlalocan destacam a reverência asteca pela água como força que dá vida, bem como o status especial concedido àqueles cujas mortes estavam intrinsecamente ligadas a ela. Era um paraíso que refletia a fertilidade agrícola idealizada que sustentava a civilização deles.",
+      "keyTerms": [
+        "Tlaloc",
+        "Tlalocan",
+        "Primavera eterna",
+        "Mortes pela água",
+        "Fertilidade",
+        "Abundância"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q2-1",
+          "type": "multipleChoice",
+          "question": "Quem entrava no Tlalocan?",
+          "options": [
+            "Guerreiros que morreram em batalha",
+            "Mulheres que morreram no parto",
+            "Aqueles que morreram por causas ligadas à água",
+            "Qualquer pessoa que tivesse vivido com virtude"
+          ],
+          "correctAnswer": "Aqueles que morreram por causas ligadas à água",
+          "explanation": "Os reclamados por Tlaloc, por afogamento, raio ou doenças ligadas à água, entravam em seu paraíso da montanha, o Tlalocan."
+        },
+        {
+          "id": "aztec-q2-2",
+          "type": "trueFalse",
+          "question": "O Tlalocan era uma terra severa e estéril.",
+          "correctAnswer": "false",
+          "explanation": "Ali, a primavera eterna produzia flores e borboletas sem fim. O milho crescia alto sem plantio, e todo tipo de alimento surgia espontaneamente."
+        },
+        {
+          "id": "aztec-q2-3",
+          "type": "multipleChoice",
+          "question": "Que deus presidia o Tlalocan?",
+          "options": [
+            "Huitzilopochtli",
+            "Quetzalcoatl",
+            "Tlaloc",
+            "Mictlantecuhtli"
+          ],
+          "correctAnswer": "Tlaloc",
+          "explanation": "Esse paraíso vibrante e exuberante era presidido por Tlaloc, o deus asteca da chuva, dos raios e da fertilidade da terra."
+        },
+        {
+          "id": "aztec-q2-4",
+          "type": "trueFalse",
+          "question": "Entrar no Tlalocan exigia uma jornada longa e difícil.",
+          "correctAnswer": "false",
+          "explanation": "Diferentemente da árdua jornada rumo ao Mictlan, o Tlalocan oferecia uma existência imediata e alegre."
+        },
+        {
+          "id": "aztec-q2-5",
+          "type": "multipleChoice",
+          "question": "Qual destas era uma forma de ser reclamado por Tlaloc?",
+          "options": [
+            "Morrer em batalha",
+            "Ser atingido por um raio",
+            "Velhice",
+            "Parto"
+          ],
+          "correctAnswer": "Ser atingido por um raio",
+          "explanation": "Os indivíduos reclamados por Tlaloc, por afogamento, por serem atingidos por um raio, por doenças relacionadas à água."
+        },
+        {
+          "id": "aztec-q2-6",
+          "type": "trueFalse",
+          "question": "No Tlalocan, o milho crescia alto sem a necessidade de plantio ou cultivo.",
+          "correctAnswer": "true",
+          "explanation": "O milho, alimento básico da vida asteca, crescia alto e farto sem a necessidade de plantio ou cultivo, simbolizando a fertilidade plena."
+        }
+      ]
+    },
+    {
+      "id": "aztec-mictlan-journey-1",
+      "title": "A jornada ao Mictlan: Primeiros níveis",
+      "order": 3,
+      "content": "Para a grande maioria dos indivíduos astecas que morriam de causas comuns, como doença, velhice ou mortes não sacrificiais, o destino final era o Mictlan, a 'Morada dos Sem Carne'. Esse submundo não era um lugar de castigo pelos pecados, mas um reino neutro, um local de repouso final necessário. A jornada ao Mictlan era árdua e longa, durava quatro anos e exigia que a alma do falecido atravessasse nove níveis perigosos de provas e desafios. Os governantes do Mictlan eram as temíveis divindades Mictlantecuhtli, o Senhor do Mictlan, representado com rosto de caveira ou exibindo o fígado, e sua consorte, Mictlancihuatl, a Senhora do Mictlan. A presença deles acentuava a natureza descarnada e esquelética desse reino. O primeiro nível dessa jornada intimidante era Itzcuintlan, que significa 'Lugar dos Cães'. Ali, as almas chegavam ao largo e turbulento rio Chicunauhco. Para atravessar essa barreira formidável, era crucial a ajuda de um companheiro específico: um cão vermelho ou amarelo. Esses cães, frequentemente enterrados com o falecido para servir de guias na vida após a morte, acreditava-se que podiam ver o rio invisível e carregar a alma nas costas até a outra margem. Sem esse companheiro, a travessia era impossível, e a alma ficava presa à margem. O segundo nível apresentava um tipo bem diferente de perigo: Tepeme Monamictlan, 'Onde as Montanhas se Chocam'. Nessa paisagem aterradora, as almas precisavam calcular com perfeição a passagem entre duas enormes montanhas que colidiam sem parar, ameaçando esmagar tudo que ficasse entre elas. Esse nível representava as forças esmagadoras da terra e a necessidade de precisão e rapidez de raciocínio, mesmo no além. Cada nível do Mictlan foi concebido para despojar a alma dos resquícios da existência terrena, preparando-a para sua dissolução final.",
+      "keyTerms": [
+        "Mictlan",
+        "Mictlantecuhtli",
+        "Mictlancihuatl",
+        "Itzcuintlan",
+        "Chicunauhco",
+        "Tepeme Monamictlan",
+        "Nove níveis",
+        "Mortes comuns"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q3-1",
+          "type": "multipleChoice",
+          "question": "Quanto tempo durava a jornada ao Mictlan?",
+          "options": [
+            "Um ano",
+            "Dois anos",
+            "Quatro anos",
+            "Dez anos"
+          ],
+          "correctAnswer": "Quatro anos",
+          "explanation": "A jornada durava quatro anos, atravessando nove níveis de provas."
+        },
+        {
+          "id": "aztec-q3-2",
+          "type": "trueFalse",
+          "question": "O Mictlan era um lugar de castigo por falhas morais.",
+          "correctAnswer": "false",
+          "explanation": "Não era um castigo, mas simplesmente o destino das mortes comuns."
+        },
+        {
+          "id": "aztec-q3-3",
+          "type": "multipleChoice",
+          "question": "Qual era o nome do largo rio que as almas tinham de atravessar em Itzcuintlan?",
+          "options": [
+            "Xibalba",
+            "Aqueronte",
+            "Chicunauhco",
+            "Estige"
+          ],
+          "correctAnswer": "Chicunauhco",
+          "explanation": "O primeiro era Itzcuintlan ('Lugar dos Cães'), onde a alma chegava ao largo rio Chicunauhco."
+        },
+        {
+          "id": "aztec-q3-4",
+          "type": "trueFalse",
+          "question": "Cães vermelhos ou amarelos eram os únicos animais que podiam ajudar as almas a atravessar o rio.",
+          "correctAnswer": "true",
+          "explanation": "Para atravessar essa barreira formidável, era crucial a ajuda de um companheiro específico: um cão vermelho ou amarelo."
+        },
+        {
+          "id": "aztec-q3-5",
+          "type": "multipleChoice",
+          "question": "O que acontecia em Tepeme Monamictlan?",
+          "options": [
+            "As almas eram julgadas por Mictlantecuhtli",
+            "As almas tinham de passar entre montanhas que colidiam",
+            "As almas encontravam descanso eterno",
+            "As almas eram transformadas em animais"
+          ],
+          "correctAnswer": "As almas tinham de passar entre montanhas que colidiam",
+          "explanation": "Nessa paisagem aterradora, as almas precisavam calcular com perfeição a passagem entre duas enormes montanhas que colidiam sem parar."
+        },
+        {
+          "id": "aztec-q3-6",
+          "type": "trueFalse",
+          "question": "Cada nível do Mictlan foi concebido para despojar a alma dos resquícios da existência terrena.",
+          "correctAnswer": "true",
+          "explanation": "Cada nível do Mictlan foi concebido para despojar a alma dos resquícios da existência terrena, preparando-a para a dissolução final."
+        }
+      ]
+    },
+    {
+      "id": "aztec-mictlan-journey-2",
+      "title": "A jornada ao Mictlan: Níveis intermediários",
+      "order": 4,
+      "content": "Enquanto as almas seguiam sua passagem árdua pelos níveis intermediários do Mictlan, as provas tornavam-se cada vez mais abstratas e desafiadoras, feitas para despojá-las de todo apego terreno que ainda restasse. O terceiro nível era Iztepeme, conhecido como a 'Montanha da Faca de Obsidiana'. Ali, o caminho não era apenas difícil de percorrer, mas estava repleto de lâminas invisíveis de obsidiana que cortavam e esfolavam sem parar a carne espiritual das almas que passavam. Essa prova representava o arrancar da forma física e a dor associada à sua perda. Em seguida, as almas entravam em Cehueloyan, 'Onde o Vento Corta como Lâminas'. Essa região gélida e desolada era marcada por ventos cortantes, muitas vezes descritos como carregando fragmentos de obsidiana afiados como navalhas, que esfolavam e atormentavam sem trégua as almas que não encontravam nenhum tipo de abrigo ou proteção. Esse nível simbolizava a natureza implacável e cortante do submundo, em que até o ar era hostil. O quinto nível era Pancuetlacayan, 'Onde Alguém Voa como uma Flecha'. Era descrito como um vasto deserto desolado, em que as almas perdiam todo o controle de seus movimentos. Tornavam-se totalmente levadas pelo vento, sacudidas e reviradas por forças invisíveis, incapazes de dirigir o próprio caminho. Essa etapa representava a perda completa da capacidade de agir por si mesmo e a rendição ao poder avassalador do Mictlan. Por fim, as almas enfrentavam Teocoylqualoa, 'Onde as Feras Devoram os Corações'. Nessa etapa aterradora, onças e outras criaturas monstruosas e sombrias rondavam, tentando devorar o coração espiritual, o 'teyolia', considerado a sede da emoção, da consciência e da essência individual na crença asteca. Essa prova era um ataque direto ao núcleo da identidade da alma, simbolizando o despojamento final da individualidade antes da dissolução definitiva. Cada um desses níveis intermediários desmontava progressivamente a alma, preparando-a para seu destino final em Chicunamictlan.",
+      "keyTerms": [
+        "Iztepeme",
+        "Cehueloyan",
+        "Pancuetlacayan",
+        "Teocoylqualoa",
+        "Teyolia",
+        "Lâminas de obsidiana",
+        "Perda da capacidade de agir"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q4-1",
+          "type": "multipleChoice",
+          "question": "O que acontecia às almas em Iztepeme?",
+          "options": [
+            "Encontravam descanso eterno",
+            "Eram cortadas por lâminas invisíveis de obsidiana",
+            "Eram transformadas em animais",
+            "Recebiam desejos realizados"
+          ],
+          "correctAnswer": "Eram cortadas por lâminas invisíveis de obsidiana",
+          "explanation": "Iztepeme ('Montanha da Faca de Obsidiana'): um caminho repleto de lâminas invisíveis de obsidiana que cortavam a carne espiritual a cada passo."
+        },
+        {
+          "id": "aztec-q4-2",
+          "type": "trueFalse",
+          "question": "Em Teocoylqualoa, as almas encontravam refúgio seguro contra todas as criaturas.",
+          "correctAnswer": "false",
+          "explanation": "Em Teocoylqualoa ('Onde as Feras Devoram os Corações'), onças e criaturas monstruosas tentavam devorar o coração espiritual."
+        },
+        {
+          "id": "aztec-q4-3",
+          "type": "multipleChoice",
+          "question": "O que caracterizava Cehueloyan?",
+          "options": [
+            "Fontes de água quente e jardins",
+            "Ventos gelados com fragmentos de obsidiana",
+            "Florestas densas",
+            "Planícies silenciosas e pacíficas"
+          ],
+          "correctAnswer": "Ventos gelados com fragmentos de obsidiana",
+          "explanation": "Em seguida vinha Cehueloyan ('Onde o Vento Corta como Lâminas'), com ventos gelados carregando fragmentos de obsidiana que esfolavam as almas sem abrigo."
+        },
+        {
+          "id": "aztec-q4-4",
+          "type": "trueFalse",
+          "question": "Em Pancuetlacayan, as almas mantinham pleno controle sobre seus movimentos.",
+          "correctAnswer": "false",
+          "explanation": "Era descrito como um vasto deserto desolado, em que as almas perdiam todo o controle de seus movimentos."
+        },
+        {
+          "id": "aztec-q4-5",
+          "type": "multipleChoice",
+          "question": "O que as onças tentavam devorar em Teocoylqualoa?",
+          "options": [
+            "As memórias da alma",
+            "O corpo físico",
+            "O coração espiritual (teyolia)",
+            "O nome da alma"
+          ],
+          "correctAnswer": "O coração espiritual (teyolia)",
+          "explanation": "Onças e outras criaturas monstruosas e sombrias rondavam, tentando devorar o coração espiritual, o 'teyolia'."
+        },
+        {
+          "id": "aztec-q4-6",
+          "type": "trueFalse",
+          "question": "Os níveis intermediários do Mictlan representavam uma perda crescente da capacidade de agir individualmente.",
+          "correctAnswer": "true",
+          "explanation": "Essa etapa representava a perda completa da capacidade de agir por si mesmo e a rendição ao poder avassalador do Mictlan."
+        }
+      ]
+    },
+    {
+      "id": "aztec-mictlan-final",
+      "title": "A jornada ao Mictlan: Níveis finais e dissolução",
+      "order": 5,
+      "content": "As etapas penúltimas da jornada de quatro anos pelo Mictlan levavam as almas ao seu destino final. O sexto nível era Teocuitlauia, um lugar de frio extremo e escuridão em que as almas encontravam a 'Lagoa Negra' ou 'Lago das Águas Pútridas', um vasto corpo d'água turvo e sombrio. O sétimo nível era Itzmiquitlatoac, onde figuras sombrias e esqueléticas perseguiam as almas, procurando constantemente aprisioná-las, representando os últimos resquícios de medo e apego terrenos. A oitava etapa era Apanohuaia, 'Onde Alguém Atravessa a Água'. Era um rio largo e traiçoeiro, não apenas vasto, mas também repleto de lagartos e criaturas monstruosas que desafiavam ainda mais a passagem da alma. Apesar das provas contínuas, o nono e último lugar antes do destino final era Xochitonal, que significa 'Ter Flores É o Destino'. Paradoxalmente, depois de enfrentar um sofrimento imenso e o despojamento, esse lugar era imaginado como um breve e pacífico descanso, um nível adornado de flores, oferecendo um momento de repouso e beleza. Essa trégua temporária antes do fim servia como uma purificação final, um momento de calma antes da dissolução definitiva. Por fim, depois de quatro anos de jornada implacável e purificação, as almas chegavam a Chicunamictlan, a 'Nona Morada dos Sem Carne'. Era o reino mais interior e mais sombrio do submundo, a própria sala do trono de Mictlantecuhtli e Mictlancihuatl. Ao chegar, as almas exaustas apresentavam as oferendas que haviam sido enterradas com elas durante os funerais terrenos, fardos de papel, contas de jade, incenso de copal ou mesmo alimentos, como tributo final aos Senhores da Morte. Com essas oferendas, Mictlantecuhtli, o Senhor da Morte, concedia-lhes o descanso final. Esse descanso, porém, não era um paraíso eterno nem um reino de bem-aventurança individual. Significava, na verdade, a dissolução completa: a alma tornava-se una com a escuridão profunda do Mictlan, fundindo-se com a própria essência do submundo. Esse estado não era marcado nem pelo sofrimento nem pela alegria, mas apenas por um fim, uma cessação da consciência e da existência individuais. Para os astecas, isso não era visto como um fim trágico, e sim como uma transformação natural e completa, um retorno final à substância cósmica primordial. Era a conclusão suprema do ciclo de vida e morte, um aspecto essencial do grande desenho do universo.",
+      "keyTerms": [
+        "Teocuitlauia",
+        "Itzmiquitlatoac",
+        "Apanohuaia",
+        "Xochitonal",
+        "Chicunamictlan",
+        "Mictlantecuhtli",
+        "Dissolução",
+        "Conclusão",
+        "Oferendas"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q5-1",
+          "type": "multipleChoice",
+          "question": "Qual era a última etapa da jornada ao Mictlan?",
+          "options": [
+            "Um rio de fogo",
+            "Chicunamictlan, o trono de Mictlantecuhtli",
+            "Um paraíso de luz",
+            "A reencarnação"
+          ],
+          "correctAnswer": "Chicunamictlan, o trono de Mictlantecuhtli",
+          "explanation": "Ao alcançar o trono de Mictlantecuhtli, as almas apresentavam as oferendas enterradas com elas... e recebiam o descanso final."
+        },
+        {
+          "id": "aztec-q5-2",
+          "type": "trueFalse",
+          "question": "O descanso final no Mictlan era um estado de sofrimento eterno.",
+          "correctAnswer": "false",
+          "explanation": "Esse descanso significava dissolução: tornar-se uno com a escuridão, sem sofrimento nem alegria, apenas um fim."
+        },
+        {
+          "id": "aztec-q5-3",
+          "type": "multipleChoice",
+          "question": "Qual era o nível pacífico e breve antes da descida final?",
+          "options": [
+            "Itzcuintlan",
+            "Cehueloyan",
+            "Xochitonal",
+            "Apanohuaia"
+          ],
+          "correctAnswer": "Xochitonal",
+          "explanation": "Paradoxalmente, o nível seguinte era Xochitonal ('Ter Flores É o Destino'), um nível pacífico de flores e repouso antes da descida final."
+        },
+        {
+          "id": "aztec-q5-4",
+          "type": "trueFalse",
+          "question": "As almas apresentavam oferendas a Mictlantecuhtli ao chegar a Chicunamictlan.",
+          "correctAnswer": "true",
+          "explanation": "Ao chegar, as almas exaustas apresentavam as oferendas que haviam sido enterradas com elas durante os funerais terrenos."
+        },
+        {
+          "id": "aztec-q5-5",
+          "type": "multipleChoice",
+          "question": "O que significava 'descanso final' no Mictlan?",
+          "options": [
+            "Paraíso eterno",
+            "Reencarnação",
+            "Dissolução completa e fusão com a escuridão",
+            "Tornar-se um deus"
+          ],
+          "correctAnswer": "Dissolução completa e fusão com a escuridão",
+          "explanation": "Esse descanso, porém, não era um paraíso eterno nem um reino de bem-aventurança individual. Significava, na verdade, a dissolução completa."
+        },
+        {
+          "id": "aztec-q5-6",
+          "type": "trueFalse",
+          "question": "Os astecas viam a dissolução no Mictlan como um fim trágico.",
+          "correctAnswer": "false",
+          "explanation": "Para os astecas, isso não era visto como um fim trágico, mas como uma transformação natural e completa."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "aztec-mastery",
+    "title": "Teste de domínio do Mictlan asteca",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "aztec-mt-q1",
+        "type": "multipleChoice",
+        "question": "Na crença asteca, o que determinava o destino no além?",
+        "options": [
+          "A conduta moral durante a vida",
+          "As circunstâncias da morte",
+          "A linhagem familiar",
+          "As oferendas feitas aos deuses"
+        ],
+        "correctAnswer": "As circunstâncias da morte",
+        "explanation": "A forma como você morria, e não como vivia, determinava seu destino no além."
+      },
+      {
+        "id": "aztec-mt-q2",
+        "type": "trueFalse",
+        "question": "O Tlalocan era um reino de frio e escuridão eternos.",
+        "correctAnswer": "false",
+        "explanation": "O Tlalocan era um paraíso da montanha de primavera eterna."
+      },
+      {
+        "id": "aztec-mt-q3",
+        "type": "multipleChoice",
+        "question": "Qual era a finalidade de enterrar um cão vermelho ou amarelo com o falecido para a jornada ao Mictlan?",
+        "options": [
+          "Como sacrifício a Mictlantecuhtli",
+          "Para oferecer companhia",
+          "Para ajudar a alma a atravessar o Chicunauhco",
+          "Para afastar espíritos malignos"
+        ],
+        "correctAnswer": "Para ajudar a alma a atravessar o Chicunauhco",
+        "explanation": "Somente com a ajuda de um cão vermelho ou amarelo... era possível atravessar."
+      },
+      {
+        "id": "aztec-mt-q4",
+        "type": "matching",
+        "question": "Associe o conceito de vida após a morte asteca à sua descrição:",
+        "pairs": [
+          {
+            "left": "Cihuateteo",
+            "right": "Mulheres que morreram no parto"
+          },
+          {
+            "left": "Tlalocan",
+            "right": "Paraíso para mortes ligadas à água"
+          },
+          {
+            "left": "Itzcuintlan",
+            "right": "Primeiro nível do Mictlan, com cães"
+          },
+          {
+            "left": "Chicunamictlan",
+            "right": "Nono e último nível do Mictlan"
+          }
+        ],
+        "correctAnswer": [
+          "Cihuateteo",
+          "Mulheres que morreram no parto",
+          "Tlalocan",
+          "Paraíso para mortes ligadas à água",
+          "Itzcuintlan",
+          "Primeiro nível do Mictlan, com cães",
+          "Chicunamictlan",
+          "Nono e último nível do Mictlan"
+        ],
+        "explanation": "Estes são elementos-chave das crenças asteca sobre a vida após a morte."
+      },
+      {
+        "id": "aztec-mt-q5",
+        "type": "multipleChoice",
+        "question": "Em qual nível do Mictlan as almas eram cortadas por lâminas invisíveis de obsidiana?",
+        "options": [
+          "Tepeme Monamictlan",
+          "Iztepeme",
+          "Pancuetlacayan",
+          "Xochitonal"
+        ],
+        "correctAnswer": "Iztepeme",
+        "explanation": "O terceiro nível era Iztepeme, conhecido como a 'Montanha da Faca de Obsidiana'. Ali, o caminho estava repleto de lâminas invisíveis de obsidiana que cortavam e esfolavam sem parar a carne espiritual das almas."
+      },
+      {
+        "id": "aztec-mt-q6",
+        "type": "trueFalse",
+        "question": "Os astecas viam a morte principalmente como um juízo moral pela forma como a pessoa viveu.",
+        "correctAnswer": "false",
+        "explanation": "Os astecas não viam a morte como juízo moral, mas como uma necessidade cósmica."
+      },
+      {
+        "id": "aztec-mt-q7",
+        "type": "multipleChoice",
+        "question": "Qual era o destino final das almas que chegavam a Chicunamictlan?",
+        "options": [
+          "Reencarnação em uma nova vida",
+          "Bem-aventurança eterna em um paraíso celestial",
+          "Dissolução e fusão com a escuridão",
+          "Servir como auxiliares do deus sol"
+        ],
+        "correctAnswer": "Dissolução e fusão com a escuridão",
+        "explanation": "Esse descanso significava dissolução completa: a alma tornava-se uma com a escuridão profunda do Mictlan, fundindo-se com a essência do submundo."
+      },
+      {
+        "id": "aztec-mt-q8",
+        "type": "multipleChoice",
+        "question": "Qual destas NÃO era uma causa de morte que levava ao Tlalocan?",
+        "options": [
+          "Afogamento",
+          "Ser atingido por um raio",
+          "Velhice",
+          "Doenças relacionadas à água"
+        ],
+        "correctAnswer": "Velhice",
+        "explanation": "Os reclamados por Tlaloc, por afogamento, raio ou doenças relacionadas à água..."
+      }
+    ]
+  }
+}

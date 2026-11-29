@@ -1,0 +1,745 @@
+{
+  "id": "hinduism",
+  "name": "Hinduizm",
+  "description": "Poznaj wieczny powrót w hinduizmie, rozumiejąc cykl samsary, rolę karmy, wędrówkę przez różne krainy i ostateczne wyzwolenie, jakim jest moksza.",
+  "icon": "om",
+  "color": "#FF9933",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "hinduism-intro",
+      "title": "Hinduizm: wieczny powrót i kosmiczny taniec",
+      "order": 1,
+      "content": "Kosmologia hinduska postrzega istnienie jako nieskończony, bezbrzeżny ocean świadomości (Brahman), z którego wyłaniają się indywidualne dusze (Atman) jako przejściowe, odrębne fale, przeznaczone do ostatecznego połączenia się z ogromnym oceanem. Śmierć w tym kontekście nie jest unicestwieniem, lecz zasadniczym przejściem, zrzuceniem ciała fizycznego, które pozwala duszy kontynuować wędrówkę. Przebieg tej wędrówki kształtują splotem trzy kluczowe czynniki: zgromadzona karma z niezliczonych minionych żywotów, stan świadomości w dokładnym momencie śmierci oraz skuteczność rytuałów odprawianych przez pozostających przy życiu członków rodziny. Starożytny tekst, Garuda Purana, fundamentalne pismo hinduskiej eschatologii, opisuje trzynastodniowy okres przejściowy po śmierci. W tym krytycznym czasie bezcielesna dusza, często określana mianem „preta” lub upiora, buduje z ofiar, takich jak pindy (kulki ryżowe) i woda, dostarczanych przez żyjących krewnych, nowe subtelne ciało (linga sharira). Wierzy się, że te ofiary karmią odchodzącą duszę i ułatwiają jej przejście przez eteryczne krainy, pozwalając jej zmierzać ku nowemu wcieleniu. Jakość i szczerość tych pogrzebowych obrzędów uważa się za kluczowe dla zapewnienia duszy łagodniejszego i bardziej pomyślnego przejścia. Ten misternie splątany system podkreśla głęboką wzajemną zależność między żywymi a zmarłymi oraz ogromny wpływ czynów i intencji, zarówno za życia, jak i po nim, na nieprzerwaną wędrówkę duszy.",
+      "keyTerms": [
+        "Samsara",
+        "Karma",
+        "Moksza",
+        "Garuda Purana",
+        "Ciało subtelne",
+        "Atman",
+        "Brahman",
+        "Preta",
+        "Linga sharira",
+        "Pindy"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q1-1",
+          "type": "multipleChoice",
+          "question": "Co przede wszystkim decyduje o wędrówce duszy po śmierci w hinduizmie?",
+          "options": [
+            "Wyłącznie karma",
+            "Wyłącznie rytuały odprawiane przez pozostałych przy życiu",
+            "Karma, świadomość w chwili śmierci i rytuały odprawiane przez pozostałych przy życiu",
+            "Bogactwo zgromadzone w ciągu życia"
+          ],
+          "correctAnswer": "Karma, świadomość w chwili śmierci i rytuały odprawiane przez pozostałych przy życiu",
+          "explanation": "Po śmierci wędrówka duszy zależy od wielu czynników: karmy zgromadzonej w kolejnych życiach, świadomości w chwili śmierci oraz rytuałów odprawianych przez pozostałych przy życiu."
+        },
+        {
+          "id": "hinduism-q1-2",
+          "type": "trueFalse",
+          "question": "W kosmologii hinduskiej indywidualne dusze są trwałymi, niezmiennymi bytami odrębnymi od Brahmana.",
+          "correctAnswer": "false",
+          "explanation": "Kosmologia hinduska przedstawia indywidualne dusze jako fale, które pojawiają się przejściowo, zanim połączą się z powrotem z całością, co wskazuje na ich nietrwały i współzależny charakter wobec Brahmana."
+        },
+        {
+          "id": "hinduism-q1-3",
+          "type": "multipleChoice",
+          "question": "Według Garuda Purany, jaki jest cel trzynastodniowego okresu przejściowego po śmierci?",
+          "options": [
+            "Aby dusza natychmiast osiągnęła mokszę",
+            "Aby dusza zbudowała ciało subtelne z ofiar",
+            "Aby dusza została natychmiast osądzona przez Jamę",
+            "Aby dusza weszła do wiecznego raju"
+          ],
+          "correctAnswer": "Aby dusza zbudowała ciało subtelne z ofiar",
+          "explanation": "Garuda Purana opisuje trzynastodniowe przejście, podczas którego dusza buduje ciało subtelne z ofiar składanych przez krewnych, co ułatwia jej wędrówkę."
+        },
+        {
+          "id": "hinduism-q1-4",
+          "type": "trueFalse",
+          "question": "W hinduizmie śmierć jest postrzegana jako całkowite unicestwienie duszy.",
+          "correctAnswer": "false",
+          "explanation": "Śmierć w tym kontekście nie jest unicestwieniem, lecz zasadniczym przejściem, zrzuceniem ciała fizycznego, które pozwala duszy kontynuować wędrówkę."
+        },
+        {
+          "id": "hinduism-q1-5",
+          "type": "multipleChoice",
+          "question": "Czym są „pindy” w hinduskich rytuałach pogrzebowych?",
+          "options": [
+            "Święte mantry",
+            "Kulki ryżowe składane zmarłemu",
+            "Stosy pogrzebowe",
+            "Święta woda"
+          ],
+          "correctAnswer": "Kulki ryżowe składane zmarłemu",
+          "explanation": "W tym krytycznym czasie bezcielesna dusza, często określana mianem „preta” lub upiora, buduje z ofiar, takich jak pindy (kulki ryżowe) i woda, nowe subtelne ciało (linga sharira)."
+        },
+        {
+          "id": "hinduism-q1-6",
+          "type": "trueFalse",
+          "question": "Dusza (Atman) jest postrzegana jako przejściowa fala wyłaniająca się z oceanu świadomości (Brahmana).",
+          "correctAnswer": "true",
+          "explanation": "Kosmologia hinduska postrzega istnienie jako nieskończony, bezbrzeżny ocean świadomości (Brahman), z którego wyłaniają się indywidualne dusze (Atman) jako przejściowe, odrębne fale."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-yamas-court",
+      "title": "Sąd Jamy i kosmiczny audyt dharmy",
+      "order": 2,
+      "content": "Jama, czczony jako Wiwaswata, syn Surji (boga Słońca), nosi zaszczytny i budzący respekt tytuł pierwszego śmiertelnika, który przemierzył drogę do życia pozagrobowego. Ta wyjątkowa podróż obdarzyła go głęboką wiedzą o śmierci i odrodzeniu, czyniąc go prawowitym przewodniczącym bóstwem zmarłych. W jego surowym sądzie w Jamaloce, siedzibie umarłych, Jamie pomaga skrupulatny księgowy, Citragupta. Citragupta ma powierzony ogromny obowiązek prowadzenia doskonałych zapisów kosmicznych, znanych jako „Zapisy Akaszy” lub „Księga Citragupty”, w których rejestruje każdy czyn, myśl i słowo (karmę) każdej istoty czującej przez całe jej istnienie. Po śmierci dusza wyrusza w niebezpieczną podróż do Jamaloki, często przedstawianą jako pełną trudności. Jedną z najbardziej charakterystycznych przeszkód jest rzeka Vaitarani, straszliwa rzeka krwi, ropy i brudu, pełna drapieżnych stworzeń. Cnotliwe dusze, których księga karmiczna jest czysta, mają przeprawiać się przez nią z zaskakującą łatwością, często wspierane przez boskich przewodników, a nawet przemieniając się w ptaki, by przelecieć nad nią. Grzeszni natomiast cierpią ogromnie, często tonąc lub będąc dręczonymi przez mieszkańców rzeki, a ich wędrówka jest bezpośrednim odzwierciedleniem zgromadzonych win. Gdy dusza stanie przed sądem Jamy, czeka ją bezstronny osąd. Przedstawia się jej „Lustro Prawdy” (dharma-darśana), mistyczny artefakt, który bezbłędnie odbija całe życie duszy, ujawniając każdą myśl, każde skryte pragnienie i każdy czyn, zrywając z niej wszelkie samooszukiwanie. Ten kosmiczny audyt przeprowadza się z absolutną uczciwością, bez uprzedzeń i emocji. Na podstawie tego wszechstronnego i niezmiennego zapisu oraz samopoznania wywołanego przez lustro określa się, jakie miejsce dusza zajmie w misternej tkance samsary. Może to być tymczasowy pobyt w Swardze (niebiańskich krainach) lub w Narace (piekielnych krainach), albo natychmiastowe odrodzenie w nowej ziemskiej postaci, o wszystkim decyduje precyzyjna równowaga karmicznych zasług i win.",
+      "keyTerms": [
+        "Jama",
+        "Citragupta",
+        "Jamaloka",
+        "Rzeka Vaitarani",
+        "Lustro Prawdy (dharma-darśana)",
+        "Zapisy Akaszy",
+        "Karma",
+        "Dharma"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q2-1",
+          "type": "multipleChoice",
+          "question": "Kto jest skrupulatnym księgowym, który prowadzi doskonałe zapisy kosmiczne na dworze Jamy?",
+          "options": [
+            "Sam Jama",
+            "Citragupta",
+            "Indra",
+            "Brahma"
+          ],
+          "correctAnswer": "Citragupta",
+          "explanation": "Jama przewodzi zmarłym wraz ze swoim księgowym Citraguptą, który prowadzi doskonałe zapisy w kosmicznej księdze."
+        },
+        {
+          "id": "hinduism-q2-2",
+          "type": "trueFalse",
+          "question": "Rzekę Vaitarani łatwo przebyć wszystkim duszom, niezależnie od ich czynów w przeszłości.",
+          "correctAnswer": "false",
+          "explanation": "Cnotliwe dusze przeprawiają się przez rzekę Vaitarani łatwo, a grzeszne męczą się w krwi i ropie, co ilustruje bezpośredni skutek karmiczny."
+        },
+        {
+          "id": "hinduism-q2-3",
+          "type": "multipleChoice",
+          "question": "Do czego służy „Lustro Prawdy” (dharma-darśana) na dworze Jamy?",
+          "options": [
+            "Do odbijania przyszłych żywotów",
+            "Do pokazania duszy jej przeszłego życia, każdej myśli i skrytego pragnienia",
+            "Do spełniania życzeń zmarłych",
+            "Do ustalenia, kto jest godny życia wiecznego"
+          ],
+          "correctAnswer": "Do pokazania duszy jej przeszłego życia, każdej myśli i skrytego pragnienia",
+          "explanation": "Na dworze Jamy dusza ogląda w lustrze prawdy całe swoje życie, w którym ujawniane są każda myśl i skryte pragnienie."
+        },
+        {
+          "id": "hinduism-q2-4",
+          "type": "trueFalse",
+          "question": "Jama był pierwszym śmiertelnikiem, który przemierzył drogę do życia pozagrobowego.",
+          "correctAnswer": "true",
+          "explanation": "Jama, czczony jako Wiwaswata, syn Surji (boga Słońca), nosi zaszczytny i budzący respekt tytuł pierwszego śmiertelnika, który przemierzył drogę do życia pozagrobowego."
+        },
+        {
+          "id": "hinduism-q2-5",
+          "type": "multipleChoice",
+          "question": "Co dzieje się z cnotliwymi duszami podczas przeprawy przez rzekę Vaitarani?",
+          "options": [
+            "Bardzo się męczą",
+            "Toną w rzece",
+            "Przeprawiają się z łatwością, często wspierane lub przemienione w ptaki",
+            "Muszą czekać na osąd"
+          ],
+          "correctAnswer": "Przeprawiają się z łatwością, często wspierane lub przemienione w ptaki",
+          "explanation": "Cnotliwe dusze, których księga karmiczna jest czysta, mają przeprawiać się przez tę rzekę z zaskakującą łatwością, często wspierane przez boskich przewodników, a nawet przemieniając się w ptaki, by przelecieć nad nią."
+        },
+        {
+          "id": "hinduism-q2-6",
+          "type": "trueFalse",
+          "question": "Zapisy Citragupty mogą być zmieniane lub modyfikowane po ich zapisaniu.",
+          "correctAnswer": "false",
+          "explanation": "Na podstawie tego wszechstronnego i niezmiennego zapisu oraz samopoznania wywołanego przez lustro określa się dalsze przeznaczenie duszy w misternej tkance samsary."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-svarga-naraka",
+      "title": "Swarga i Naraka: tymczasowe krainy karmicznej wzajemności",
+      "order": 3,
+      "content": "W hinduizmie Swarga (niebiańskie krainy) i Naraka (piekielne krainy) nie są wiecznymi miejscami przeznaczenia, lecz tymczasowymi siedzibami, przypominającymi kosmiczne poczekalnie lub ośrodki oczyszczenia, w których dusze doświadczają proporcjonalnych skutków swoich dobrych lub złych czynów. Swarga obejmuje wiele poziomów raju, z których każdy oferuje coraz bardziej wyszukane i wznioślejsze doświadczenia, odpowiadające zgromadzonej zasłudze duchowej. Najszerzej znanym jest niebo Indry (Indraloka lub Swargaloka), kraina nieograniczonych przyjemności zmysłowych, boskiej muzyki, niebiańskich nimf (apsaras) i obfitych rozkoszy, dostępna dla tych, którzy czynili dobro, dawali jałmużnę i przestrzegali dharmy. Wyższe krainy, takie jak Mahar-loka, Jana-loka, Tapo-loka i wreszcie Brahmaloka (siedziba boga Brahmy), oferują coraz subtelniejsze i bardziej intelektualne przyjemności, kulminując w możliwości przebywania w bliskości Stwórcy i doświadczania ogromnego pokoju oraz wiedzy. Kluczowym aspektem hinduskiej eschatologii jest jednak to, że nawet te błogie stany są nietrwałe. Dusze pozostają w Swardze tylko tak długo, jak długo ich zgromadzona dodatnia zasługa (punja) nie zostanie całkowicie wyczerpana. Gdy równowaga karmiczna się przechyli, schodzą na dół, często by odrodzić się na Ziemi lub nawet w niższych krainach, co odzwierciedla cykliczny charakter istnienia. Z kolei Naraka obejmuje dwadzieścia osiem odrębnych piekieł, każde skrupulatnie dopasowane do konkretnych grzechów, co zapewnia precyzyjne i sprawiedliwe konsekwencje różnych przewinień. Na przykład Kumbhipaka to przerażające piekło zarezerwowane dla tych, którzy dopuścili się skrajnego okrucieństwa, takiego jak gotowanie żywych zwierząt, a same dusze są gotowane w oleju. Inne Naraki to Raurawa dla kłamców, Maharaurawa dla samolubnych, Tamisra dla tych, którzy ukradli cudze bogactwa, oraz Andhatamisra dla ludzi podstępnych. Te piekła nie są miejscami wiecznego potępienia w rozumieniu abrahamicznym, lecz zakładami poprawczymi, w których dusze cierpią intensywnie, by oczyścić się z negatywnych długów karmicznych. Czas trwania i natężenie cierpienia w każdej Narace są wprost proporcjonalne do ciężkości popełnionych przewinień. Gdy negatywna karma (papa) zostanie odpokutowana, dusza zostaje uwolniona z Naraki i zazwyczaj odradza się w nowym ziemskim istnieniu, często w mniej szczęśliwych okolicznościach, by kontynuować swoją karmiczną wędrówkę. Zarówno Swarga, jak i Naraka służą jako skuteczne odstraszacze przed nieprawym postępowaniem i motywatory do cnotliwego życia, podkreślając nieuchronne prawo karmy.",
+      "keyTerms": [
+        "Swarga",
+        "Naraka",
+        "Niebo Indry (Indraloka)",
+        "Brahmaloka",
+        "Kumbhipaka",
+        "Tymczasowe piekła",
+        "Dług karmiczny",
+        "Punja",
+        "Papa",
+        "Apsaras",
+        "Mahar-loka",
+        "Jana-loka",
+        "Tapo-loka",
+        "Raurawa",
+        "Maharaurawa",
+        "Tamisra",
+        "Andhatamisra"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q3-1",
+          "type": "multipleChoice",
+          "question": "Czy raje Swargi są wiecznymi miejscami przeznaczenia w hinduizmie?",
+          "options": [
+            "Tak, zawsze",
+            "Nie, kończą się, gdy wyczerpie się zgromadzona zasługa",
+            "Tylko dla najbardziej cnotliwych dusz",
+            "Tylko w Brahmaloce"
+          ],
+          "correctAnswer": "Nie, kończą się, gdy wyczerpie się zgromadzona zasługa",
+          "explanation": "Nawet te błogie stany (Swarga) kończą się, gdy zasługa się wyczerpie, co podkreśla ich tymczasowy charakter."
+        },
+        {
+          "id": "hinduism-q3-2",
+          "type": "trueFalse",
+          "question": "Piekła hinduskie (Naraka) są wiecznymi miejscami potępienia, w których dusze pozostają na zawsze.",
+          "correctAnswer": "false",
+          "explanation": "Piekła Naraki są tymczasowe i trwają tylko do momentu spłacenia długów karmicznych, pełniąc rolę ośrodków oczyszczenia, a nie wiecznego potępienia."
+        },
+        {
+          "id": "hinduism-q3-3",
+          "type": "multipleChoice",
+          "question": "Za jaki konkretny grzech zarezerwowana jest Naraka zwana Kumbhipaka?",
+          "options": [
+            "Za kłamstwo",
+            "Za kradzież",
+            "Za gotowanie żywych zwierząt",
+            "Za samolubstwo"
+          ],
+          "correctAnswer": "Za gotowanie żywych zwierząt",
+          "explanation": "Naraka obejmuje dwadzieścia osiem piekieł, precyzyjnie dopasowanych do konkretnych grzechów, na przykład Kumbhipaka dla tych, którzy gotowali żywe zwierzęta."
+        },
+        {
+          "id": "hinduism-q3-4",
+          "type": "multipleChoice",
+          "question": "Co dzieje się z duszą, gdy jej negatywna karma zostanie odpokutowana w Narace?",
+          "options": [
+            "Natychmiast osiąga mokszę",
+            "Odradza się w nowym ziemskim istnieniu",
+            "Pozostaje w Narace na zawsze",
+            "Staje się bóstwem"
+          ],
+          "correctAnswer": "Odradza się w nowym ziemskim istnieniu",
+          "explanation": "Gdy negatywna karma (papa) zostanie odpokutowana, dusza zostaje uwolniona z Naraki i zazwyczaj odradza się w nowym ziemskim istnieniu."
+        },
+        {
+          "id": "hinduism-q3-5",
+          "type": "trueFalse",
+          "question": "Niebo Indry (Indraloka) jest najwyższą krainą w Swardze.",
+          "correctAnswer": "false",
+          "explanation": "Wyższe krainy, takie jak Mahar-loka, Jana-loka, Tapo-loka i wreszcie Brahmaloka (siedziba boga Brahmy), oferują coraz subtelniejsze i bardziej intelektualne przyjemności."
+        },
+        {
+          "id": "hinduism-q3-6",
+          "type": "multipleChoice",
+          "question": "Ile odrębnych piekieł opisano w Narace?",
+          "options": [
+            "Siedem",
+            "Czternaście",
+            "Dwadzieścia osiem",
+            "Czterdzieści dziewięć"
+          ],
+          "correctAnswer": "Dwadzieścia osiem",
+          "explanation": "Naraka obejmuje dwadzieścia osiem odrębnych piekieł, z których każde jest skrupulatnie dopasowane do konkretnych grzechów."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-reincarnation",
+      "title": "Reinkarnacja i pretowie: koło narodzin i głodne upiory",
+      "order": 4,
+      "content": "Zdecydowana większość dusz w hinduizmie nie zwleka długo w krainach pośrednich, lecz odradza się niemal natychmiast, w procesie kierowanym przez głęboki wpływ karmy, a przede wszystkim przez stan świadomości w samym momencie śmierci. Jak wyrażono w Bhagawadgicie (rozdział 8, werset 6), ostatecznym czynnikiem determinującym następne narodziny jest stan myśli lub bytu, który człowiek pamięta w chwili opuszczania ciała: „Jakikolwiek stan bytu pamięta człowiek, opuszczając ciało, ten stan osiągnie bez wątpienia”. Oznacza to, że głęboko zakorzenione pragnienia, przywiązania i dominująca dyspozycja umysłu u kresu życia bezpośrednio kształtują warunki kolejnego wcielenia. Na przykład jeśli umysł umierającego pochłonięty jest myślami o Bogu lub duchowym wyzwoleniu, prawdopodobnie osiągnie boskie krainy lub narodziny sprzyjające duchowemu rozwojowi. I odwrotnie, silne ziemskie przywiązania, niespełnione pragnienia lub negatywne emocje mogą prowadzić do odrodzenia w podobnych, często trudnych okolicznościach. Cykl odrodzeń obejmuje zdumiewającą różnorodność form, często wymienianą jako 8,4 miliona gatunków (joni), od przedmiotów nieożywionych i roślin po zwierzęta, ludzi i rozmaite istoty boskie. W tej ogromnej hierarchii narodziny człowieka uważa się za wyjątkowo rzadkie i najcenniejsze. Dzieje się tak, ponieważ tylko ludzkie ciało, w odróżnieniu od każdej innej formy, posiada wyjątkową zdolność samoświadomości, rozróżniania etycznego (wiweka) oraz intelektualne i duchowe władze niezbędne do zrozumienia dharmy (prawego postępowania), podjęcia praktyk duchowych (sadhana) i ostatecznie osiągnięcia mokszy (wyzwolenia). Roztrwonienie ludzkiego narodzenia na wyłącznie materialistyczne lub przyziemne cele uchodzi za głęboką tragedię. Dusze mogą wznieść się do statusu boskiego dzięki długotrwałej cnocie, bezinteresownym czynom i duchowemu oddaniu, lub mogą niestety upaść do niższych wcieleń, takich jak zwierzęta, a nawet rośliny, z powodu skrajnej niewiedzy (awidja), ociężałości lub powtarzających się czynów adharmy (nieprawości). Szczególnie wzruszającym i trudnym stanem odrodzenia jest stan pretów, czyli głodnych upiorów. Istoty te zamieszkują krainę półmroku, nieustannie dręczone bolesnym głodem i pragnieniem. Przedstawia się je często z groteskowymi postaciami: szyjami cienkimi jak igła, uniemożliwiającymi przełykanie, oraz ogromnymi, nadętymi brzuchami, których nigdy nie da się zapełnić, co symbolizuje ich nienasycone pożądania i niekończącą się frustrację. Karmiczne przyczyny odrodzenia jako preta to zazwyczaj skrajna chciwość, skąpstwo i sknerstwo oraz zaniedbanie należytych obrzędów pogrzebowych lub niesienie pokarmu zmarłym. Ich cierpienie stanowi wyraźne przypomnienie konsekwencji nadmiernego przywiązania i egoizmu. Jednak cierpienie pretów może czasem zostać złagodzone dzięki określonym rytuałom odprawianym przez żyjących, takim jak składanie wody, jedzenia lub czyny miłosierdzia, które mogą przenieść zasługę i pomóc tym udręczonym duszom znaleźć wybawienie od ich męki.",
+      "keyTerms": [
+        "Reinkarnacja",
+        "Bhagawadgita",
+        "Ludzkie narodziny",
+        "Prety",
+        "Karma",
+        "Moksza",
+        "Joni",
+        "Wiweka",
+        "Dharma",
+        "Adharma",
+        "Awidja",
+        "Sadhana",
+        "Ciało subtelne"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q4-1",
+          "type": "multipleChoice",
+          "question": "Według Bhagawadgity, jaki jest główny czynnik determinujący odrodzenie umierającego?",
+          "options": [
+            "Jego majątek",
+            "Jego status społeczny",
+            "Stan bytu, który pamięta w chwili opuszczania ciała",
+            "Jego siła fizyczna"
+          ],
+          "correctAnswer": "Stan bytu, który pamięta w chwili opuszczania ciała",
+          "explanation": "Bhagawadgita opisuje, jak świadomość w chwili śmierci determinuje odrodzenie: „Jakikolwiek stan bytu pamięta człowiek, opuszczając ciało, ten stan osiągnie bez wątpienia”."
+        },
+        {
+          "id": "hinduism-q4-2",
+          "type": "trueFalse",
+          "question": "Ludzkie narodziny nie są w hinduizmie szczególnie cenne, ponieważ wyzwolenie jest możliwe w każdej formie.",
+          "correctAnswer": "false",
+          "explanation": "Ludzkie narodziny są cenne, ponieważ tylko w ludzkiej postaci można osiągnąć wyzwolenie dzięki jej wyjątkowej zdolności rozumienia duchowego."
+        },
+        {
+          "id": "hinduism-q4-3",
+          "type": "multipleChoice",
+          "question": "Jaka jest częsta karmiczna przyczyna stania się „pretą” czyli głodnym upiorem?",
+          "options": [
+            "Skrajna hojność i bezinteresowność",
+            "Skrajna chciwość, skąpstwo lub niewłaściwe obrzędy odprawiane przez krewnych",
+            "Dobre uczynki i oddanie",
+            "Osiągnięcie wysokiego poziomu oświecenia duchowego"
+          ],
+          "correctAnswer": "Skrajna chciwość, skąpstwo lub niewłaściwe obrzędy odprawiane przez krewnych",
+          "explanation": "Prety powstają wskutek skrajnej chciwości, fałszywej mowy lub zaniedbania należytych obrzędów przez krewnych, co prowadzi do wiecznego głodu i pragnienia."
+        },
+        {
+          "id": "hinduism-q4-4",
+          "type": "trueFalse",
+          "question": "Cierpienie pretów jest wieczne i nie da się go złagodzić w żaden sposób.",
+          "correctAnswer": "false",
+          "explanation": "Cierpienie pretów może czasem zostać złagodzone dzięki określonym rytuałom odprawianym przez żyjących, takim jak składanie wody, jedzenia lub czyny miłosierdzia."
+        },
+        {
+          "id": "hinduism-q4-5",
+          "type": "multipleChoice",
+          "question": "Do ilu gatunków (joni) mogą potencjalnie odrodzić się dusze?",
+          "options": [
+            "108 tysięcy",
+            "1,2 miliona",
+            "8,4 miliona",
+            "84 miliony"
+          ],
+          "correctAnswer": "8,4 miliona",
+          "explanation": "Cykl odrodzeń obejmuje zdumiewającą różnorodność form, często wymienianą jako 8,4 miliona gatunków (joni)."
+        },
+        {
+          "id": "hinduism-q4-6",
+          "type": "trueFalse",
+          "question": "Tylko ludzie mogą osiągnąć duchowe zrozumienie i wyzwolenie (wiweka).",
+          "correctAnswer": "true",
+          "explanation": "Tylko ludzkie ciało posiada wyjątkową zdolność samoświadomości, rozróżniania etycznego (wiweka) oraz władze intelektualne i duchowe niezbędne do zrozumienia dharmy."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-moksha",
+      "title": "Moksza: ostateczne wyzwolenie i drogi do jedności",
+      "order": 5,
+      "content": "Poza nieustannymi cyklami narodzin, śmierci i odrodzenia, czyli nieubłaganym kołem samsary, czeka moksza, ostateczne wyzwolenie w hinduizmie. Moksza nie jest zwykłym zaprzestaniem cierpienia ani chwilową ucieczką od niższych krain; to głęboka i absolutna wolność od samego mechanizmu reinkarnacji, oznaczająca trwałe uwolnienie duszy od świata materialnego. U podstaw moksza oznacza pełne urzeczywistnienie przez indywidualną duszę (Atmana) jej prawdziwej, wiecznej natury jako tożsamej z Brahmanem, uniwersalną świadomością lub ostateczną rzeczywistością. To urzeczywistnienie bywa pięknie wyrażane za pomocą metafor: nie jest to unicestwienie indywidualnej „kropli” świadomości, lecz jej rozszerzenie i odkrycie, że w istocie zawsze była nieskończonym „oceanem” Brahmana. Oznacza to porzucenie wszelkich iluzji (majii) i przekroczenie dualizmów. Różne dyscypliny duchowe i szkoły filozoficzne w hinduizmie oferują odrębne, choć wzajemnie powiązane, ścieżki (joga), by osiągnąć ten najwyższy stan wyzwolenia. Cztery główne ścieżki to: \n\n1.  **Dźńana joga (ścieżka wiedzy):** Ta droga kładzie nacisk na intelektualne rozeznanie i wnikliwe studiowanie świętych tekstów (Wed, Upaniszad), by zdobyć mądrość duchową (dźńana) i urzeczywistnić niedualną naturę rzeczywistości. Obejmuje głęboką introspekcję, medytację i filozoficzne dociekanie, by odróżnić to, co wieczne (Atman/Brahman), od tego, co przemijające (maya).\n2.  **Bhakti joga (ścieżka oddania):** Dla tych, którzy skłaniają się ku emocjonalnemu i pobożnemu wyrazowi, bhakti joga polega na pielęgnowaniu gorącej miłości, poddania i niezachwianego oddania osobowemu bóstwu (iszta-dewata) w dowolnej jego postaci (np. Wisznu, Śiwa, Dewi). Poprzez bezinteresowną służbę, śpiewanie (kirtan), modlitwę i obrzędy wyznawca dąży do połączenia się z boskością z czystej miłości.\n3.  **Karma joga (ścieżka działania):** Ta droga koncentruje się na wypełnianiu obowiązków (dharmy) i czynów (karmy) w świecie bez przywiązania do ich owoców czy rezultatów. Uczy bezinteresownej służby, działania z oddaniem i zręcznością oraz składania wszystkich czynów w ofierze boskości, co oczyszcza ego i przerywa cykl gromadzenia karmy.\n4.  **Radża joga (królewska ścieżka medytacji):** Często kojarzona z Jogasutrami Patańdźalego, radża joga to systematyczne podejście do kontrolowania umysłu i zmysłów poprzez aszṭanga jogę (ośmiostopniową), obejmującą etyczne powstrzymywanie się (jamy), przestrzeganie zasad (nijamy), postawy (asany), kontrolę oddechu (pranajama), wycofanie zmysłów (pratjahara), koncentrację (dharana), medytację (dhjana) i wreszcie pogrążenie się w wyższej świadomości (samadhi). \n\nPo osiągnięciu mokszy dusza, jak się mówi, trwa w stanie wiecznej błogości, świadomości i prawdy, często opisywanym jako *sat-cit-ananda* (istnienie-świadomość-błogość). Ten nieuwarunkowany stan charakteryzuje doskonały spokój, wolność od wszelkiego cierpienia i głębokie poczucie jedności z Absolutem, oznaczając ostateczny kres męczącej wędrówki przez samsarę i powrót do wrodzonej, boskiej natury duszy.",
+      "keyTerms": [
+        "Moksza",
+        "Brahman",
+        "Atman",
+        "Dźńana joga",
+        "Bhakti joga",
+        "Karma joga",
+        "Radża joga",
+        "Sat-cit-ananda",
+        "Samsara",
+        "Maya",
+        "Wedy",
+        "Upaniszady",
+        "Iszta-dewata",
+        "Dharma",
+        "Jogasutry Patańdźalego",
+        "Aszṭanga joga",
+        "Samadhi"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q5-1",
+          "type": "multipleChoice",
+          "question": "Czym jest moksza w hinduizmie?",
+          "options": [
+            "Wiecznym cierpieniem",
+            "Wyzwoleniem od odrodzeń i urzeczywistnieniem jedności z Brahmanem",
+            "Tymczasowym rajem za dobre czyny",
+            "Odrodzeniem w wyższej postaci zwierzęcej"
+          ],
+          "correctAnswer": "Wyzwoleniem od odrodzeń i urzeczywistnieniem jedności z Brahmanem",
+          "explanation": "Ponad wszystkimi cyklami czeka moksza, samo wyzwolenie, w którym indywidualna dusza urzeczywistnia swoją prawdziwą naturę jako tożsamą z Brahmanem."
+        },
+        {
+          "id": "hinduism-q5-2",
+          "type": "trueFalse",
+          "question": "Moksza jest uważana za unicestwienie indywidualnej duszy.",
+          "correctAnswer": "false",
+          "explanation": "Moksza nie jest unicestwieniem, lecz rozszerzeniem: kropla odkrywa, że zawsze była oceanem."
+        },
+        {
+          "id": "hinduism-q5-3",
+          "type": "multipleChoice",
+          "question": "Która z poniższych NIE jest jedną z głównych ścieżek (jog) prowadzących do mokszy?",
+          "options": [
+            "Dźńana joga (ścieżka wiedzy)",
+            "Bhakti joga (ścieżka oddania)",
+            "Loka joga (ścieżka gromadzenia dóbr materialnych)",
+            "Karma joga (ścieżka działania)"
+          ],
+          "correctAnswer": "Loka joga (ścieżka gromadzenia dóbr materialnych)",
+          "explanation": "Do mokszy prowadzi wiele dróg: wiedza (dźńana), oddanie (bhakti), działanie (karma) lub medytacja (radża)."
+        },
+        {
+          "id": "hinduism-q5-4",
+          "type": "multipleChoice",
+          "question": "Jaki stan bytu osiąga się po uzyskaniu mokszy, określany jako „istnienie-świadomość-błogość”?",
+          "options": [
+            "Dukkha",
+            "Samsara",
+            "Sat-cit-ananda",
+            "Nirwana"
+          ],
+          "correctAnswer": "Sat-cit-ananda",
+          "explanation": "Po osiągnięciu mokszy dusza na zawsze wyrywa się z odrodzeń, trwając w sat-cit-anandzie – bycie, świadomość, błogość."
+        },
+        {
+          "id": "hinduism-q5-5",
+          "type": "trueFalse",
+          "question": "Karma joga polega na wykonywaniu działań z przywiązaniem do ich rezultatów.",
+          "correctAnswer": "false",
+          "explanation": "Karma joga (ścieżka działania) koncentruje się na wypełnianiu obowiązków (dharmy) i czynów w świecie bez przywiązania do ich owoców czy rezultatów."
+        },
+        {
+          "id": "hinduism-q5-6",
+          "type": "multipleChoice",
+          "question": "Która ścieżka jogi kładzie nacisk na intelektualne rozeznanie i studiowanie świętych tekstów?",
+          "options": [
+            "Bhakti joga",
+            "Karma joga",
+            "Dźńana joga",
+            "Radża joga"
+          ],
+          "correctAnswer": "Dźńana joga",
+          "explanation": "Dźńana joga (ścieżka wiedzy) kładzie nacisk na intelektualne rozeznanie i wnikliwe studiowanie świętych tekstów (Wed, Upaniszad), by zdobyć mądrość duchową."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-death-rituals",
+      "title": "Hinduskie obrzędy pogrzebowe: prowadzenie duszy w przejściu",
+      "order": 6,
+      "content": "Hinduskie obrzędy pogrzebowe (antjesti) to rozbudowane i głęboko znaczące ceremonie, których celem jest wspomaganie odchodzącej duszy w przejściu z ziemskiej sfery do jej kolejnego przeznaczenia, a także ukojenie i zamknięcie dla pogrążonej w żałobie rodziny. Obrzędy te mają korzenie w starożytnych pismach, takich jak Wedy i Purany, z regionalnymi odmianami w całych Indiach. Głównym rytuałem jest kremacja (agnisanskara), ponieważ ogień uważa się za oczyszczającego i posłańca bogów. Ciało układa się na stosie, zazwyczaj w pobliżu rzeki, a stos zapala zazwyczaj najstarszy syn. Podczas kremacji składa się ofiary z ghee (klarowanego masła), drzewa sandałowego i innych aromatycznych substancji. Wierzy się, że kremacja uwalnia duszę od jej fizycznych związków, zapobiega pozostawaniu jej jako upiora (prety) i ułatwia jej wędrówkę. Po kremacji prochy zbiera się i często zanurza w świętych rzekach, przede wszystkim w Gangesie, o którym sądzi się, że oczyszcza z grzechów i zapewnia pomyślne życie pozagrobowe. Kluczowym elementem obrzędów po kremacji jest odprawianie ceremonii śraddha. Są to obrzędy wykonywane okresowo (np. w dziesiątym i trzynastym dniu, co miesiąc i co roku) przez pozostałych przy życiu członków rodziny, zwłaszcza przez potomków płci męskiej. Podczas śraddhy składa się pindy (kulki ryżu zmieszane z sezamem i innymi składnikami) przodkom (pitrowie). Wierzy się, że te ofiary karmią subtelne ciało zmarłego podczas jego przejścia przez stan preta i pomagają mu osiągnąć wyższy, bardziej rozwinięty stan jako przodek w Pitru Loce (krainie przodków) lub umożliwiają jego odrodzenie. Prawidłowe wykonanie tych obrzędów uważa się za niezwykle ważne, ponieważ ich brak lub niewłaściwe odprawienie może sprawić, że dusza stanie się niespokojnym pretą, niezdolnym do ruszenia dalej. Obrzędy te nie tylko wypełniają obowiązki rodzinne, lecz także odzwierciedlają hinduskie rozumienie wzajemnych powiązań całego życia i ciągłego cyklu przyczyny i skutku, nawet po śmierci.",
+      "keyTerms": [
+        "Antjesti",
+        "Agnisanskara",
+        "Kremacja",
+        "Śraddha",
+        "Pindy",
+        "Pitrowie",
+        "Pitru Loka",
+        "Prety",
+        "Ganges",
+        "Wedy",
+        "Purany"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "hinduism-q6-1",
+          "type": "multipleChoice",
+          "question": "Jaka jest główna metoda usuwania ciała w hinduskich obrzędach pogrzebowych?",
+          "options": [
+            "Pochówek",
+            "Balsamowanie",
+            "Kremacja",
+            "Mumifikacja"
+          ],
+          "correctAnswer": "Kremacja",
+          "explanation": "Głównym rytuałem jest kremacja (agnisanskara), ponieważ ogień uważa się za oczyszczającego i posłańca bogów."
+        },
+        {
+          "id": "hinduism-q6-2",
+          "type": "trueFalse",
+          "question": "Hinduskie obrzędy pogrzebowe służą wyłącznie opłakiwaniu zmarłego i nie mają wpływu na wędrówkę duszy.",
+          "correctAnswer": "false",
+          "explanation": "Hinduskie obrzędy pogrzebowe (antjesti) to rozbudowane i głęboko znaczące ceremonie, których celem jest wspomaganie duszy w przejściu do jej kolejnego przeznaczenia."
+        },
+        {
+          "id": "hinduism-q6-3",
+          "type": "multipleChoice",
+          "question": "Czym są „pindy” składane podczas ceremonii śraddha?",
+          "options": [
+            "Rodzajem kwiatu",
+            "Kulkami ryżu zmieszanymi z sezamem i innymi składnikami",
+            "Formą świętej muzyki",
+            "Szatami dla zmarłego"
+          ],
+          "correctAnswer": "Kulkami ryżu zmieszanymi z sezamem i innymi składnikami",
+          "explanation": "Podczas śraddhy składa się pindy (kulki ryżu zmieszane z sezamem i innymi składnikami) przodkom (pitrowie)."
+        },
+        {
+          "id": "hinduism-q6-4",
+          "type": "trueFalse",
+          "question": "Uważa się, że kremacja zapobiega pozostawaniu duszy jako upiora (prety).",
+          "correctAnswer": "true",
+          "explanation": "Wierzy się, że kremacja uwalnia duszę od jej fizycznych związków, zapobiega pozostawaniu jej jako upiora (prety) i ułatwia jej wędrówkę."
+        },
+        {
+          "id": "hinduism-q6-5",
+          "type": "multipleChoice",
+          "question": "Gdzie zgodnie z tradycją hinduską zanurza się zazwyczaj prochy po kremacji?",
+          "options": [
+            "W oceanie",
+            "W świętych rzekach, zwłaszcza w Gangesie",
+            "W górskich jeziorach",
+            "Trzyma się je w domu"
+          ],
+          "correctAnswer": "W świętych rzekach, zwłaszcza w Gangesie",
+          "explanation": "Po kremacji prochy zbiera się i często zanurza w świętych rzekach, przede wszystkim w Gangesie, o którym sądzi się, że oczyszcza z grzechów i zapewnia pomyślne życie pozagrobowe."
+        },
+        {
+          "id": "hinduism-q6-6",
+          "type": "trueFalse",
+          "question": "Niewłaściwe odprawienie obrzędów pogrzebowych nie ma żadnego wpływu na wędrówkę duszy.",
+          "correctAnswer": "false",
+          "explanation": "Prawidłowe wykonanie tych obrzędów uważa się za niezwykle ważne, ponieważ ich brak lub niewłaściwe odprawienie może sprawić, że dusza stanie się niespokojnym pretą, niezdolnym do ruszenia dalej."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-ancestors-pitru-loka",
+      "title": "Przodkowie i Pitru Loka: kraina zmarłych",
+      "order": 7,
+      "content": "W hinduizmie relacja z przodkami, znanymi jako pitrowie, jest wysoce czczona i stanowi integralną część kosmologii życia pozagrobowego. Pitrowie to nie tylko zmarli krewni, lecz istoty uważane za ubóstwione, przebywające w Pitru Loce, krainie przodków. Ta kraina różni się od Swargi (nieba) i Naraki (piekła) i służy jako pośrednia siedziba dla dusz, które dokończyły ziemską egzystencję, lecz jeszcze nie osiągnęły mokszy ani nie odrodziły się natychmiast. Dusze zazwyczaj wchodzą do Pitru Loki po pomyślnym zakończeniu antjesti (obrzędów pogrzebowych) i wstępnych ceremonii śraddha, które pomagają im przezwyciężyć stan preta (głodnego upiora). W Pitru Loce przodkowie, jak się wierzy, nadal istnieją, często w ciałach subtelnych, ciesząc się owocami swoich dobrych czynów na ziemi i oczekując kolejnego odrodzenia. Postrzega się ich jako życzliwe istoty, które mogą obdarzać błogosławieństwem swoich żyjących potomków. I odwrotnie, zaniedbanie należnego czczenia i odprawiania rytuałów śraddha może prowadzić do cierpienia przodków, potencjalnie sprowadzając nieszczęścia na żyjących członków rodziny. Odprawianie tarpany (ofiarowania wody z sezamem) oraz różnych ceremonii śraddha w określonych porach (np. podczas Pitru Paksza, czternastodniowego okresu poświęconego przodkom) ma kluczowe znaczenie. Wierzy się, że te rytuały dostarczają pożywienia, spokoju i duchowego wzniesienia pitrom, sprzyjając ich dobremu samopoczuciu w Pitru Loce i wspierając ich postęp ku wyższemu stanowi lub ostatecznemu wyzwoleniu. Ta ciągła, wzajemna relacja między żywymi a zmarłymi ukazuje głęboko zakorzenione przekonanie o ciągłości rodziny poza granicą śmierci fizycznej oraz o nieustannym wpływie minionych pokoleń na teraźniejszość.",
+      "keyTerms": [
+        "Pitrowie",
+        "Pitru Loka",
+        "Przodkowie",
+        "Śraddha",
+        "Antjesti",
+        "Preta",
+        "Tarpana",
+        "Pitru Paksza",
+        "Ciało subtelne"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "hinduism-q7-1",
+          "type": "multipleChoice",
+          "question": "Kim są „pitrowie” w hinduizmie?",
+          "options": [
+            "Demonicznymi istotami",
+            "Ubóstwionymi przodkami przebywającymi w krainie przodków",
+            "Nowo narodzonymi duszami",
+            "Bóstwami hinduskimi"
+          ],
+          "correctAnswer": "Ubóstwionymi przodkami przebywającymi w krainie przodków",
+          "explanation": "Pitrowie to nie tylko zmarli krewni, lecz istoty uważane za ubóstwione, przebywające w Pitru Loce, krainie przodków."
+        },
+        {
+          "id": "hinduism-q7-2",
+          "type": "trueFalse",
+          "question": "Pitru Loka jest ostatecznym przeznaczeniem wszystkich dusz w hinduizmie.",
+          "correctAnswer": "false",
+          "explanation": "Pitru Loka jest pośrednią siedzibą dla dusz, które dokończyły ziemską egzystencję, lecz jeszcze nie osiągnęły mokszy ani nie odrodziły się natychmiast."
+        },
+        {
+          "id": "hinduism-q7-3",
+          "type": "multipleChoice",
+          "question": "Jakie znaczenie mają ceremonie śraddha odprawiane za przodków?",
+          "options": [
+            "Ukarać ich za dawne grzechy",
+            "Dostarczyć pożywienia i duchowego wzniesienia, wspierając ich postęp",
+            "Przywrócić ich do życia",
+            "Całkowicie o nich zapomnieć"
+          ],
+          "correctAnswer": "Dostarczyć pożywienia i duchowego wzniesienia, wspierając ich postęp",
+          "explanation": "Odprawianie tarpany (ofiarowania wody z sezamem) oraz różnych ceremonii śraddha w określonych porach, na przykład podczas Pitru Paksza, dostarcza pożywienia, spokoju i duchowego wzniesienia pitrom."
+        },
+        {
+          "id": "hinduism-q7-4",
+          "type": "trueFalse",
+          "question": "Zaniedbanie przodków może prowadzić do nieszczęść dla żyjących członków rodziny.",
+          "correctAnswer": "true",
+          "explanation": "I odwrotnie, zaniedbanie należnego czczenia i odprawiania rytuałów śraddha może prowadzić do cierpienia przodków, sprowadzając nieszczęścia na żyjących członków rodziny."
+        },
+        {
+          "id": "hinduism-q7-5",
+          "type": "multipleChoice",
+          "question": "Czym jest „Pitru Paksza” w hinduskiej tradycji?",
+          "options": [
+            "Festiwalem dla dzieci",
+            "Czternastodniowym okresem poświęconym przodkom",
+            "Świętem żniw",
+            "Świętem Nowego Roku"
+          ],
+          "correctAnswer": "Czternastodniowym okresem poświęconym przodkom",
+          "explanation": "Odprawianie tarpany (ofiarowania wody z sezamem) oraz różnych ceremonii śraddha w określonych porach, na przykład podczas Pitru Paksza, czyli okresu poświęconego przodkom, jest kluczowe."
+        },
+        {
+          "id": "hinduism-q7-6",
+          "type": "trueFalse",
+          "question": "Uważa się, że pitrowie zakończyli swoją wędrówkę i osiągnęli ostateczne wyzwolenie.",
+          "correctAnswer": "false",
+          "explanation": "Ta kraina różni się od Swargi i Naraki i służy jako pośrednia siedziba dla dusz, które dokończyły ziemską egzystencję, lecz jeszcze nie osiągnęły mokszy ani nie odrodziły się natychmiast."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "hinduism-mastery",
+    "title": "Test mistrzowski: hinduizm",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "hinduism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Kto przewodniczy zmarłym wraz ze swoim księgowym Citraguptą w hinduizmie?",
+        "options": [
+          "Indra",
+          "Brahma",
+          "Jama",
+          "Wisznu"
+        ],
+        "correctAnswer": "Jama",
+        "explanation": "Jama, pierwszy śmiertelnik, który odnalazł drogę do życia pozagrobowego, przewodniczy zmarłym wraz ze swoim księgowym Citraguptą."
+      },
+      {
+        "id": "hinduism-mt-q2",
+        "type": "trueFalse",
+        "question": "Piekła hinduskie (Naraka) są wieczne i nigdy się nie kończą.",
+        "correctAnswer": "false",
+        "explanation": "Piekła hinduskie są tymczasowe i trwają tylko do momentu spłacenia długów karmicznych."
+      },
+      {
+        "id": "hinduism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Według Bhagawadgity, jaki jest główny czynnik determinujący odrodzenie w hinduizmie?",
+        "options": [
+          "Uroda fizyczna",
+          "Status społeczny",
+          "Świadomość w chwili śmierci",
+          "Ilość zgromadzonego majątku"
+        ],
+        "correctAnswer": "Świadomość w chwili śmierci",
+        "explanation": "Bhagawadgita opisuje, jak świadomość w chwili śmierci determinuje odrodzenie."
+      },
+      {
+        "id": "hinduism-mt-q4",
+        "type": "matching",
+        "question": "Dopasuj hinduskie pojęcie do jego opisu:",
+        "pairs": [
+          {
+            "left": "Samsara",
+            "right": "Cykl śmierci i odrodzeń"
+          },
+          {
+            "left": "Moksza",
+            "right": "Wyzwolenie od odrodzeń"
+          },
+          {
+            "left": "Swarga",
+            "right": "Tymczasowy raj"
+          },
+          {
+            "left": "Naraka",
+            "right": "Tymczasowe piekła"
+          }
+        ],
+        "correctAnswer": [
+          "Samsara",
+          "Cykl śmierci i odrodzeń",
+          "Moksza",
+          "Wyzwolenie od odrodzeń",
+          "Swarga",
+          "Tymczasowy raj",
+          "Naraka",
+          "Tymczasowe piekła"
+        ],
+        "explanation": "Są to podstawowe pojęcia hinduskich wierzeń o życiu pozagrobowym."
+      },
+      {
+        "id": "hinduism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Jaki jest cel trzynastodniowego okresu przejściowego opisanego w Garuda Purana?",
+        "options": [
+          "Aby dusza natychmiast osiągnęła mokszę",
+          "Aby dusza zbudowała ciało subtelne z ofiar",
+          "Aby dusza została natychmiast osądzona przez Jamę",
+          "Aby dusza weszła do wiecznego raju"
+        ],
+        "correctAnswer": "Aby dusza zbudowała ciało subtelne z ofiar",
+        "explanation": "Garuda Purana opisuje trzynastodniowe przejście, podczas którego dusza buduje ciało subtelne z ofiar krewnych."
+      },
+      {
+        "id": "hinduism-mt-q6",
+        "type": "trueFalse",
+        "question": "Rzekę Vaitarani łatwo przebyć wszystkim duszom w sądzie Jamy.",
+        "correctAnswer": "false",
+        "explanation": "Cnotliwe dusze przeprawiają się przez rzekę łatwo, a grzeszne cierpią w krwi i ropie."
+      },
+      {
+        "id": "hinduism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Która z poniższych NIE jest główną ścieżką (jogą) prowadzącą do mokszy?",
+        "options": [
+          "Dźńana joga",
+          "Bhakti joga",
+          "Radża joga",
+          "Roga joga"
+        ],
+        "correctAnswer": "Roga joga",
+        "explanation": "Cztery główne ścieżki prowadzące do mokszy to dźńana, bhakti, karma i radża joga."
+      },
+      {
+        "id": "hinduism-mt-q8",
+        "type": "multipleChoice",
+        "question": "Jaki stan bytu opisuje się jako „istnienie-świadomość-błogość” po osiągnięciu mokszy?",
+        "options": [
+          "Dukkha",
+          "Samsara",
+          "Sat-cit-ananda",
+          "Nirwana"
+        ],
+        "correctAnswer": "Sat-cit-ananda",
+        "explanation": "Po osiągnięciu mokszy dusza na zawsze wyrywa się z odrodzeń, trwając w sat-cit-anandzie – bycie, świadomość, błogość."
+      },
+      {
+        "id": "hinduism-mt-q9",
+        "type": "trueFalse",
+        "question": "Cierpienia pretów (głodnych upiorów) nie da się złagodzić żadnymi rytuałami odprawianymi przez żyjących.",
+        "correctAnswer": "false",
+        "explanation": "Cierpienie pretów może czasem zostać złagodzone dzięki określonym rytuałom odprawianym przez żyjących, takim jak składanie wody, jedzenia lub czyny miłosierdzia."
+      },
+      {
+        "id": "hinduism-mt-q10",
+        "type": "multipleChoice",
+        "question": "Czym są „pindy” zwykle składane podczas ceremonii śraddha?",
+        "options": [
+          "Kwiatami",
+          "Kulkami ryżu",
+          "Pałeczkami kadzidła",
+          "Świecami"
+        ],
+        "correctAnswer": "Kulkami ryżu",
+        "explanation": "Podczas śraddhy składa się pindy (kulki ryżu zmieszane z sezamem i innymi składnikami) przodkom (pitrowie)."
+      }
+    ]
+  }
+}

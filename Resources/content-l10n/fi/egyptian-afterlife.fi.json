@@ -1,0 +1,446 @@
+{
+  "id": "egyptian-afterlife",
+  "name": "Egyptiläinen kuolemanjälkeinen elämä",
+  "description": "Perehdy muinaisen Egyptin monimutkaiseen henkiseen teknologiaan kuoleman jälkeistä elämää varten: vaaralliseen matkaan Duatin läpi, Kahden totuuden saliin ja lopulliseen Ruokokenttään.",
+  "icon": "ankh",
+  "color": "#C19A6B",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "egyptian-intro",
+      "title": "Muinainen Egypti: matka Duatin läpi",
+      "order": 1,
+      "content": "Muinainen Egypti tunnettiin yksityiskohtaisesta kuoleman ja kuoleman jälkeisen elämän pakkomielteestään, ja se kehitti kolmen tuhannen vuoden aikana monimutkaisen henkisen teknologian. Tähän ’henkiseen teknologiaan’ kuuluivat kaikki hautarakentamisesta ja mumifiointirituaaleista alkaen tekstit ja loitsut, jotka ohjasivat vainajaa vaarallisella matkalla kohti ikuista elämää. Muinaisille egyptiläisille kuolema ei ollut loppu vaan muutosvaihe, kriittinen kohta jatkuvassa olemassaolon kierrossa, joka heijasteli auringon päivittäistä kulkua. Kuolema käynnisti vaarallisen matkan Duatin läpi, maan alla olevan salatun valtakunnan, jonka läpi Ra-auringon venhe purjehti joka yö taistellen kaaoksen voimia vastaan, jotta se syntyisi uudelleen joka aamu. Vainaja, jolla oli mukanaan elintärkeää tietoa ja loitsuja Kuolleiden kirjasta (alkuperäiseltä nimeltään ’Kirja päivänvalossa ilmestymisestä’), kulki kaksitoista tuntia pimeyttä, joka vastasi yötunteja. Jokainen tunti toi mukanaan omat haasteensa, hirviömäiset vartijat ja jumalalliset kohtaamiset, mikä korostaa egyptiläisen kuoleman jälkeisen elämän huolellisesti rituaalinomaista ja valmistautunutta luonnetta.",
+      "keyTerms": [
+        "Duat",
+        "Kuolleiden kirja",
+        "Mumifiointi",
+        "Ra-auringon venhe",
+        "Ikuinen elämä",
+        "Kirja päivänvalossa ilmestymisestä",
+        "Kaaos (isfet)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q1-1",
+          "type": "multipleChoice",
+          "question": "Mikä oli muinaisen Egyptin ’henkisen teknologian’ tarkoitus?",
+          "options": [
+            "Rakentaa pyramideja nopeammin",
+            "Ohjata vainaja ikuiseen elämään",
+            "Ennustaa tulevaisuus",
+            "Kommunikoida elävien eläinten kanssa"
+          ],
+          "correctAnswer": "Ohjata vainaja ikuiseen elämään",
+          "explanation": "Henkiseen teknologiaan kuuluivat hautarakentaminen, mumifiointirituaalit sekä tekstit ja loitsut, jotka ohjasivat vainajan vaarallisella matkalla ikuiseen elämään."
+        },
+        {
+          "id": "egyptian-q1-2",
+          "type": "trueFalse",
+          "question": "Muinaisessa Egyptissä kuolemaa pidettiin olemassaolon lopullisena päätepisteenä.",
+          "correctAnswer": "false",
+          "explanation": "Muinaisille egyptiläisille kuolema ei ollut loppu vaan muutosvaihe jatkuvassa olemassaolon kierrossa."
+        },
+        {
+          "id": "egyptian-q1-3",
+          "type": "multipleChoice",
+          "question": "Mikä oli Kuolleiden kirjan alkuperäinen nimi?",
+          "options": [
+            "Ikuisen elämän kirja",
+            "Kirja päivänvalossa ilmestymisestä",
+            "Alamaailman kirja",
+            "Oosiriksen kirja"
+          ],
+          "correctAnswer": "Kirja päivänvalossa ilmestymisestä",
+          "explanation": "Kuolleiden kirja tunnettiin alun perin nimellä ’Kirja päivänvalossa ilmestymisestä’."
+        },
+        {
+          "id": "egyptian-q1-4",
+          "type": "trueFalse",
+          "question": "Matka Duatin läpi oli helppo eikä siihen liittynyt haasteita.",
+          "correctAnswer": "false",
+          "explanation": "Kuolema käynnisti vaarallisen matkan Duatin läpi, ja jokainen tunti toi mukanaan haasteita, hirviömäisiä vartijoita ja jumalallisia kohtaamisia."
+        },
+        {
+          "id": "egyptian-q1-5",
+          "type": "multipleChoice",
+          "question": "Kuinka monta pimeyden tuntia vainaja kulki Duatin läpi?",
+          "options": [
+            "Kuusi tuntia",
+            "Kahdeksan tuntia",
+            "Kaksitoista tuntia",
+            "Kaksikymmentäneljä tuntia"
+          ],
+          "correctAnswer": "Kaksitoista tuntia",
+          "explanation": "Vainaja kulki kaksitoista tuntia pimeyttä, joka vastasi yötunteja."
+        },
+        {
+          "id": "egyptian-q1-6",
+          "type": "trueFalse",
+          "question": "Auringon päivittäinen kulku heijastui egyptiläisessä käsityksessä kuolemasta ja jälleensyntymästä.",
+          "correctAnswer": "true",
+          "explanation": "Kuolema oli kriittinen kohta jatkuvassa olemassaolon kierrossa, joka heijasteli auringon päivittäistä kulkua. Ra-auringon venhe purjehti joka yö taistellen kaaoksen voimia vastaan, jotta se syntyisi uudelleen joka aamu."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-souls",
+      "title": "Sielun osat: ka, ba ja akh",
+      "order": 2,
+      "content": "Muinaiset egyptiläiset uskoivat, että ihminen koostui useista henkisistä osista, joilla kullakin oli ratkaiseva rooli elämässä ja kuoleman jälkeisessä elämässä. ’Ka’ oli elinvoima tai henkinen kaksoisolento, joka syntyi yksilön mukana ja jatkoi asumistaan haudassa kuoleman jälkeen. Se tarvitsi elääkseen eläviltä uhrilahjoja (ruokaa, juomaa ja suitsukkeita). ’Ba’ edusti vainajan persoonallisuutta, yksilöllisyyttä ja liikkuvuutta. Sitä kuvattiin usein ihmiskasvoisena lintuna, joka saattoi liikkua maallisen maailman ja alamaailman välillä käymässä eläviensä luona ja huolehtimassa ka’n tarpeista. ’Akh’ oli muuttunut, kirkastunut henki, joka saavutti ikuisen elämän sulauttaen ka’n ja ba’n Kahden totuuden salin tuomiolla ja Duatin vaarojen läpi selvittyään. Muita vähemmän tunnettuja osia olivat ’ib’ (sydän, ajattelun ja tunteiden istuin), ’ren’ (todellinen nimi, olemassaololle välttämätön) ja ’shut’ (varjo, henkinen kaksoisolento). Kaikki nämä osat täytyi säilyttää ja aktivoida rituaalisesti, jotta vainaja pääsisi siunattuun kuoleman jälkeiseen elämään. Mumifiointi oli ratkaisevan tärkeää, jotta ka’lla olisi fyysinen ankkuri, jos sen olisi palattava ruumiiseen.",
+      "keyTerms": [
+        "Ka (elinvoima)",
+        "Ba (persoonallisuus)",
+        "Akh (kirkastunut henki)",
+        "Ib (sydän)",
+        "Ren (nimi)",
+        "Shut (varjo)",
+        "Mumifiointi",
+        "Uhrilahjat"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q2-1",
+          "type": "multipleChoice",
+          "question": "Mikä sielun osa edusti elinvoimaa ja asui haudassa?",
+          "options": [
+            "Ba",
+            "Akh",
+            "Varjo",
+            "Ka"
+          ],
+          "correctAnswer": "Ka",
+          "explanation": "Ka, elinvoima tai henkinen kaksoisolento, syntyi yksilön mukana ja jatkoi asumistaan haudassa, ja se tarvitsi uhrilahjoja elääkseen."
+        },
+        {
+          "id": "egyptian-q2-2",
+          "type": "trueFalse",
+          "question": "Ba vastasi ruumiin fyysisestä säilymisestä.",
+          "correctAnswer": "false",
+          "explanation": "Ba edusti vainajan persoonallisuutta, yksilöllisyyttä ja liikkuvuutta, ja se saattoi liikkua maallisen maailman ja alamaailman välillä."
+        },
+        {
+          "id": "egyptian-q2-3",
+          "type": "multipleChoice",
+          "question": "Mitä Akh edusti?",
+          "options": [
+            "Fyysistä ruumista",
+            "Sydäntä",
+            "Muuttunutta, kirkastunutta henkeä, joka saavutti ikuisen elämän",
+            "Varjoa"
+          ],
+          "correctAnswer": "Muuttunutta, kirkastunutta henkeä, joka saavutti ikuisen elämän",
+          "explanation": "Akh oli muuttunut, kirkastunut henki, joka saavutti ikuisen elämän sulauttaen ka’n ja ba’n tuomion läpäisyn jälkeen."
+        },
+        {
+          "id": "egyptian-q2-4",
+          "type": "trueFalse",
+          "question": "Mumifioinnilla ei ollut merkitystä ka’n säilymiselle.",
+          "correctAnswer": "false",
+          "explanation": "Mumifiointi oli ratkaisevan tärkeää, jotta ka’lla olisi fyysinen ankkuri, jos sen olisi palattava ruumiiseen."
+        },
+        {
+          "id": "egyptian-q2-5",
+          "type": "multipleChoice",
+          "question": "Miten Ba kuvattiin tyypillisesti egyptiläisessä taiteessa?",
+          "options": [
+            "Skarabeuskuoriaisena",
+            "Ihmiskasvoisena lintuna",
+            "Šakaalina",
+            "Kultaisena ankh-merkkinä"
+          ],
+          "correctAnswer": "Ihmiskasvoisena lintuna",
+          "explanation": "Ba edusti vainajan persoonallisuutta, yksilöllisyyttä ja liikkuvuutta, ja sitä kuvattiin usein ihmiskasvoisena lintuna."
+        },
+        {
+          "id": "egyptian-q2-6",
+          "type": "trueFalse",
+          "question": "Ib oli egyptiläinen nimitys sydämelle, jota pidettiin ajattelun ja tunteiden istuimena.",
+          "correctAnswer": "true",
+          "explanation": "Muihin vähemmän tunnettuihin osiin kuuluivat ’ib’ (sydän, ajattelun ja tunteiden istuin)."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-judgment",
+      "title": "Kahden totuuden sali: sydämen punnitseminen",
+      "order": 3,
+      "content": "Egyptiläisen kuoleman jälkeisen matkan huipentuma oli ’Kahden totuuden sali’, jota johti alamaailman herra Oosiris. Siellä vainaja kävi läpi ratkaisevan ’sydämen punnitsemisen’ toimituksen. Vainajan sydän (ib), jonka uskottiin olevan älyn, tunteiden ja omantunnon istuin, asetettiin ’Maatin vaa’an’ toiselle puolelle (Maat oli totuuden, oikeudenmukaisuuden ja kosmisen järjestyksen jumalatar). Toisella puolella oli Maatin totuuden sulka. Onnistunut lopputulos merkitsi sitä, että sydän tasapainoi täydellisesti sulan kanssa, mikä osoitti elämän eläneen Maatin periaatteiden mukaan: totuuden, oikeudenmukaisuuden ja järjestyksen. Tämän prosessin aikana vainaja lausui ’kielteisen tunnustuksen’ eli ’syyttömyyden julistuksen’, jossa hän luetteli 42 syntiä, joita hän oletettavasti ei ollut tehnyt, 42 jumalalliselle tuomarille. Jos sydän oli raskas vääryydestä, hirviömäinen ’Ammit’ (krokotiilin, leijonan ja virtahepo-olennon yhdistelmä) nielaisi sen, ja seurauksena oli ’toinen kuolema’, sielun pelottava tuhoutuminen, joka esti pääsyn ikuiseen autuuteen. Onnistunut punnitseminen sen sijaan avasi vainajalle tien autuaaseen ’Ruokokenttään’, egyptiläiseen paratiisiin. Viisauden ja kirjoituksen jumala Thot kirjasi tämän pyhän tuomion lopputuloksen.",
+      "keyTerms": [
+        "Kahden totuuden sali",
+        "Oosiris",
+        "Sydämen punnitseminen",
+        "Ma’at (sulka)",
+        "Kielteinen tunnustus",
+        "Ammit (nielijä)",
+        "Toinen kuolema (tuhoutuminen)",
+        "Ruokokenttä",
+        "Thot"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q3-1",
+          "type": "multipleChoice",
+          "question": "Kuka johti Kahden totuuden salia?",
+          "options": [
+            "Ra",
+            "Isis",
+            "Oosiris",
+            "Horus"
+          ],
+          "correctAnswer": "Oosiris",
+          "explanation": "Kahden totuuden salia johti Oosiris, alamaailman herra."
+        },
+        {
+          "id": "egyptian-q3-2",
+          "type": "trueFalse",
+          "question": "Sydäntä punnittiin kultaista Oosiris-patsasta vastaan.",
+          "correctAnswer": "false",
+          "explanation": "Vainajan sydän asetettiin Maatin vaa’an toiselle puolelle, ja toisella puolella oli Maatin totuuden sulka."
+        },
+        {
+          "id": "egyptian-q3-3",
+          "type": "multipleChoice",
+          "question": "Mikä olento nielaisi sydämen, jos se epäonnistui punnituksessa?",
+          "options": [
+            "Anubis",
+            "Sfinksi",
+            "Sobek",
+            "Ammit"
+          ],
+          "correctAnswer": "Ammit",
+          "explanation": "Jos sydän oli raskas vääryydestä, hirviömäinen Ammit nielaisi sen."
+        },
+        {
+          "id": "egyptian-q3-4",
+          "type": "trueFalse",
+          "question": "Kielteinen tunnustus tarkoitti kaikkien elämän aikana tehtyjen syntien tunnustamista.",
+          "correctAnswer": "false",
+          "explanation": "Vainaja lausui kielteisen tunnustuksen eli syyttömyyden julistuksen, jossa hän luetteli 42 syntiä, joita hän oletettavasti ei ollut tehnyt, 42 jumalalliselle tuomarille."
+        },
+        {
+          "id": "egyptian-q3-5",
+          "type": "multipleChoice",
+          "question": "Mikä jumala kirjasi sydämen punnitsemisen lopputuloksen?",
+          "options": [
+            "Anubis",
+            "Horus",
+            "Thot",
+            "Set"
+          ],
+          "correctAnswer": "Thot",
+          "explanation": "Viisauden ja kirjoituksen jumala Thot kirjasi tämän pyhän tuomion lopputuloksen."
+        },
+        {
+          "id": "egyptian-q3-6",
+          "type": "trueFalse",
+          "question": "Onnistuneessa punnituksessa sydän oli kevyempi kuin Maatin sulka.",
+          "correctAnswer": "false",
+          "explanation": "Onnistunut lopputulos merkitsi sitä, että sydän tasapainoi täydellisesti sulan kanssa, mikä osoitti elämän eläneen Maatin periaatteiden mukaan."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-paradise-special-fates",
+      "title": "Ruokokenttä ja faraoiden erityiset kohtalot",
+      "order": 4,
+      "content": "Onnistunut sydämen punnitseminen antoi pääsyn ’Ruokokenttään’ (aaru), egyptiläiseen paratiisiin. Sitä kuviteltiin ihannoituna versiona maallisesta elämästä, hedelmällisenä ja runsaana maana, jossa vainaja nautti ikuisesta rauhasta, viljeli runsaita satoja ja kohtasi uudelleen rakkaansa. Se oli paikka, jossa ei ollut puutetta, sairautta eikä surua, täydellinen heijastus Niilin laaksosta, jossa vanhurskaat saattoivat elää ikuisesti sopusoinnussa jumalten kanssa. Faraoiden ja eliitin kuoleman jälkeisille odotuksille oli kuitenkin ominaista erilaisuus. Kun tavalliset ihmiset tavoittelivat Ruokokenttää, faraot odottivat suurempia kohtaloita ja pyrkivät usein liittymään Ra-auringon venheeseen purjehtiakseen ikuisesti taivaan halki ja osallistuakseen kosmisen uudistumisen päivittäiseen kiertoon. Jotkut faraot pyrkivät myös muuttumaan pohjoisen taivaan ’tuhoutumattomiksi’ (tähdiksi), jotka kestäisivät ikuisesti. Kaikille tärkeä oli ’ušebtit’ eli hautafiguurit. Nämä pienet patsaat herätettiin taianomaisesti eloon tekemään työtä vainajan puolesta kuoleman jälkeisessä elämässä, ja ne takasivat ikuisen levon ilman raskasta työtä. Tavallisen ihmisen kohdalla ušebtit merkitsivät sitä, että manuaalista työtä ei tarvinnut tehdä Ruokokentällä. Faraoiden kohdalla ne saattoivat tarkoittaa jumalten palvelemista tai osallistumista Ra-auringon kosmiseen matkaan.",
+      "keyTerms": [
+        "Ruokokenttä (aaru)",
+        "Ihannoitu maallinen elämä",
+        "Ikuinen rauha",
+        "Ra-auringon venhe",
+        "Tuhoutumattomat (tähdet)",
+        "Ušebtit (hautafiguurit)",
+        "Faraon kuoleman jälkeinen elämä"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q4-1",
+          "type": "multipleChoice",
+          "question": "Minkälaisena Ruokokenttää kuviteltiin?",
+          "options": [
+            "Karuna autiomaana",
+            "Tulisena alamaailmana",
+            "Ihannoituna versiona maallisesta elämästä",
+            "Pimeänä varjojen valtakuntana"
+          ],
+          "correctAnswer": "Ihannoituna versiona maallisesta elämästä",
+          "explanation": "Ruokokenttä (aaru) kuviteltiin ihannoituna versiona maallisesta elämästä, hedelmällisenä ja runsaana maana, jossa vainaja nautti ikuisesta rauhasta."
+        },
+        {
+          "id": "egyptian-q4-2",
+          "type": "trueFalse",
+          "question": "Faraot tavoittelivat yleensä samaa kuoleman jälkeistä elämää kuin tavalliset ihmiset eli Ruokokenttää.",
+          "correctAnswer": "false",
+          "explanation": "Kun tavalliset ihmiset tavoittelivat Ruokokenttää, faraot odottivat suurempia kohtaloita, kuten liittymistä Ra-auringon venheeseen tai muuttumista tuhoutumattomiksi tähdiksi."
+        },
+        {
+          "id": "egyptian-q4-3",
+          "type": "multipleChoice",
+          "question": "Mihin ušebteja käytettiin?",
+          "options": [
+            "Haudan vartioimiseen",
+            "Ka’n ravitsemiseen",
+            "Tekemään työtä vainajan puolesta kuoleman jälkeisessä elämässä",
+            "Vainajan elämäntarinan kirjaamiseen"
+          ],
+          "correctAnswer": "Tekemään työtä vainajan puolesta kuoleman jälkeisessä elämässä",
+          "explanation": "Ušebtit eli hautafiguurit herätettiin taianomaisesti eloon tekemään työtä vainajan puolesta kuoleman jälkeisessä elämässä, jotta ikuinen lepo onnistuisi ilman raskasta työtä."
+        },
+        {
+          "id": "egyptian-q4-4",
+          "type": "trueFalse",
+          "question": "Ruokokenttä oli työn ja kärsimyksen paikka.",
+          "correctAnswer": "false",
+          "explanation": "Se oli paikka, jossa ei ollut puutetta, sairautta eikä surua, ja jossa vanhurskaat saattoivat elää ikuisesti sopusoinnussa jumalten kanssa."
+        },
+        {
+          "id": "egyptian-q4-5",
+          "type": "multipleChoice",
+          "question": "Mihin muutokseen jotkut faraot pyrkivät kuoleman jälkeen?",
+          "options": [
+            "Krokotiileiksi Niilissä",
+            "Muuttumaan ’tuhoutumattomiksi’ (tähdiksi)",
+            "Sulautumaan aavikon hiekkaan",
+            "Maallisiksi henkiolennoiksi"
+          ],
+          "correctAnswer": "Muuttumaan ’tuhoutumattomiksi’ (tähdiksi)",
+          "explanation": "Jotkut faraot pyrkivät muuttumaan pohjoisen taivaan ’tuhoutumattomiksi’ (tähdiksi), jotka kestäisivät ikuisesti."
+        },
+        {
+          "id": "egyptian-q4-6",
+          "type": "trueFalse",
+          "question": "Ruokokenttää kuvattiin täydellisenä heijastuksena Niilin laaksosta.",
+          "correctAnswer": "true",
+          "explanation": "Se oli täydellinen heijastus Niilin laaksosta, jossa vanhurskaat saattoivat elää ikuisesti sopusoinnussa jumalten kanssa."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "egyptian-mastery",
+    "title": "Egyptiläisen kuoleman jälkeisen elämän mestaruuskoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "egyptian-mt-q1",
+        "type": "multipleChoice",
+        "question": "Mikä oli Duat muinaisessa egyptiläisessä uskossa?",
+        "options": [
+          "Elävien maa",
+          "Maan alla oleva salattu valtakunta",
+          "Taivaallinen paratiisi",
+          "Paikka, jossa mumifiointi tapahtui"
+        ],
+        "correctAnswer": "Maan alla oleva salattu valtakunta",
+        "explanation": "Kuolema käynnisti vaarallisen matkan Duatin läpi, maan alla olevan salatun valtakunnan läpi."
+      },
+      {
+        "id": "egyptian-mt-q2",
+        "type": "trueFalse",
+        "question": "Ba oli elinvoima, joka jäi haudan.",
+        "correctAnswer": "false",
+        "explanation": "Ka oli elinvoima tai henkinen kaksoisolento, joka syntyi yksilön mukana ja jäi asumaan haudan. Ba edusti vainajan persoonallisuutta, yksilöllisyyttä ja liikkuvuutta."
+      },
+      {
+        "id": "egyptian-mt-q3",
+        "type": "multipleChoice",
+        "question": "Kuka johti sydämen punnitsemista?",
+        "options": [
+          "Ra",
+          "Anubis",
+          "Isis",
+          "Oosiris"
+        ],
+        "correctAnswer": "Oosiris",
+        "explanation": "Kahden totuuden salia, jossa sydämen punnitseminen tapahtui, johti Oosiris, alamaailman herra."
+      },
+      {
+        "id": "egyptian-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä egyptiläinen sielun osa sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Ka",
+            "right": "Elinvoima ja henkinen kaksoisolento"
+          },
+          {
+            "left": "Ba",
+            "right": "Persoonallisuus ja liikkuvuus"
+          },
+          {
+            "left": "Akh",
+            "right": "Kirkastunut henki"
+          },
+          {
+            "left": "Ib",
+            "right": "Sydän, ajattelun ja tunteiden istuin"
+          }
+        ],
+        "correctAnswer": [
+          "Ka",
+          "Elinvoima ja henkinen kaksoisolento",
+          "Ba",
+          "Persoonallisuus ja liikkuvuus",
+          "Akh",
+          "Kirkastunut henki",
+          "Ib",
+          "Sydän, ajattelun ja tunteiden istuin"
+        ],
+        "explanation": "Nämä ovat keskeiset henkiset osat, joiden uskottiin muodostavan ihmisen muinaisessa Egyptissä."
+      },
+      {
+        "id": "egyptian-mt-q5",
+        "type": "multipleChoice",
+        "question": "Mitä tapahtuisi, jos sydän olisi raskaampi kuin Maatin sulka?",
+        "options": [
+          "Sielu menisi välittömästi Ruokokenttään",
+          "Ammit nielaisi sydämen, mikä johtaisi toiseen kuolemaan",
+          "Sielu syntyisi uudelleen",
+          "Sielu liittyisi Ra-auringon venheeseen"
+        ],
+        "correctAnswer": "Ammit nielaisi sydämen, mikä johtaisi toiseen kuolemaan",
+        "explanation": "Jos sydän oli raskas vääryydestä, Ammit nielaisi sen, mikä johti ’toiseen kuolemaan’, sielun pelottavaan tuhoutumiseen."
+      },
+      {
+        "id": "egyptian-mt-q6",
+        "type": "trueFalse",
+        "question": "Faraot olivat aina kohtalossaan Ruokokenttä samoin kuin tavalliset ihmiset.",
+        "correctAnswer": "false",
+        "explanation": "Faraot odottivat suurempia kohtaloita, kuten liittymistä Ra-auringon venheeseen tai muuttumista pohjoisen taivaan tuhoutumattomiksi tähdiksi."
+      },
+      {
+        "id": "egyptian-mt-q7",
+        "type": "multipleChoice",
+        "question": "Mikä oli Kuolleiden kirjan alkuperäinen nimi?",
+        "options": [
+          "Ikuisen elämän kirja",
+          "Kirja päivänvalossa ilmestymisestä",
+          "Alamaailman kirja",
+          "Oosiriksen kirja"
+        ],
+        "correctAnswer": "Kirja päivänvalossa ilmestymisestä",
+        "explanation": "Vainaja, jolla oli mukanaan elintärkeää tietoa ja loitsuja Kuolleiden kirjasta (alkuperäiseltä nimeltään ’Kirja päivänvalossa ilmestymisestä’), kulki kaksitoista tuntia pimeyttä."
+      },
+      {
+        "id": "egyptian-mt-q8",
+        "type": "multipleChoice",
+        "question": "Mikä sielun osa edusti elinvoimaa ja asui haudassa?",
+        "options": [
+          "Ba",
+          "Akh",
+          "Varjo",
+          "Ka"
+        ],
+        "correctAnswer": "Ka",
+        "explanation": "Ka, elinvoima tai henkinen kaksoisolento, syntyi yksilön mukana ja jatkoi asumistaan haudassa, ja se tarvitsi uhrilahjoja elääkseen."
+      }
+    ]
+  }
+}

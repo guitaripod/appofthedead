@@ -1,0 +1,561 @@
+{
+  "id": "mandaeism",
+  "name": "Mandealaisuus",
+  "description": "Tutustu mandealaisuuden omaleimaiseen gnostiseen näkemykseen, joka kartoittaa sielun vaarallista matkaa kosmisen pimeyden ja vartiotalojen läpi takaisin Valon maailmaan sekä demonisten arkonttien haasteita.",
+  "icon": "living_water",
+  "color": "#4B0082",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "mandaeism-intro",
+      "title": "Gnostinen sielu: valo pimeydessä vangittuna",
+      "order": 1,
+      "content": "Mandealaisuus on syvästi dualistinen gnostinen uskonto, joka asettaa jyrkän jakolinjan 'Alma d-Nhuran' (Valon maailman) ja 'Bit Tumian' (Pimeyden maailman) välille. Korkein jumala, jota kutsutaan nimellä 'Hayyi Rabbi' (Suuri elämä), hallitsee valoa, kun taas alamaailmaa hallitsee pimeyden kuningas ('Ur'). Ihmisen ahdinko juontaa juurensa tästä kosmisesta taistelusta. Jokaisessa ihmisessä on jumalallinen valon kipinä, sielu eli 'nišimta', joka on vangittu ja suljettu aineelliseen maailmaan. Tämä maailma ja fyysinen ruumis ('pagra') nähdään alemman ja virheellisen jumalan Ptahilin luomuksina. Ptahil toimi pimeyden voimien, Ruhan ja seitsemän planeetan kanssa. Siksi elämä maan päällä on maanpakoa, ja kuolema on nišimtan mahdollisen vapautumisen ja paluun ensimmäinen ratkaiseva askel valkeaan alkuperäänsä. Tämä kotimatka on mandealaisen eskatologian keskeinen draama."
+      ,
+      "keyTerms": [
+        "Mandealaisuus",
+        "Gnostilaisuus",
+        "Nišimta",
+        "Alma d-Nhura",
+        "Bit Tumia",
+        "Hayyi Rabbi",
+        "Pagra",
+        "Ptahil"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q1-1",
+          "type": "multipleChoice",
+          "question": "Mitä 'nišimta' tarkoittaa mandealaisessa uskossa?",
+          "options": [
+            "Fyysistä ruumista",
+            "Aineellista maailmaa",
+            "Jumalallinen valon kipinä eli sielu",
+            "Demoninen olento"
+          ],
+          "correctAnswer": "Jumalallinen valon kipinä eli sielu",
+          "explanation": "Nišimta on jumalallinen sielu, valon kipinä Valon maailmasta, joka on vangittu aineelliseen maailmaan."
+        },
+        {
+          "id": "mandaeism-q1-2",
+          "type": "multipleChoice",
+          "question": "Kuka on korkein jumaluus mandealaisessa Valon maailmassa?",
+          "options": [
+            "Ptahil",
+            "Ur",
+            "Hayyi Rabbi (Suuri elämä)",
+            "Ruha"
+          ],
+          "correctAnswer": "Hayyi Rabbi (Suuri elämä)",
+          "explanation": "Hayyi Rabbi, joka tarkoittaa 'Suurta elämää', on korkein jumala, joka hallitsee Valon maailmaa mandealaisessa kosmologiassa."
+        },
+        {
+          "id": "mandaeism-q1-3",
+          "type": "multipleChoice",
+          "question": "Kuka mandealaisuuden mukaan loi aineellisen maailman ja fyysisen ruumiin?",
+          "options": [
+            "Hayyi Rabbi suoraan",
+            "Uthrat",
+            "Ptahil, joka toimi pimeyden voimien kanssa",
+            "Hibil Ziwa"
+          ],
+          "correctAnswer": "Ptahil, joka toimi pimeyden voimien kanssa",
+          "explanation": "Aineellinen maailma ja fyysinen ruumis nähdään Ptahilin luomuksina, alemman ja virheellisen jumalan, joka toimi pimeyden voimien, Ruhan ja seitsemän planeetan kanssa."
+        },
+        {
+          "id": "mandaeism-q1-4",
+          "type": "trueFalse",
+          "question": "Mandealaisuus pitää aineellista maailmaa täydellisenä luomuksena ja sielun lopullisena kotina.",
+          "correctAnswer": "false",
+          "explanation": "Aineellista maailmaa pidetään virheellisenä luomuksena ja sielun vankilana, josta se pyrkii pääsemään pakoon ja palaamaan Valon maailmaan."
+        },
+        {
+          "id": "mandaeism-q1-5",
+          "type": "trueFalse",
+          "question": "Mandealaisessa uskossa kuolema nähdään sielun vapautumisen ensimmäisenä askeleena.",
+          "correctAnswer": "true",
+          "explanation": "Kuolema nähdään nišimtan mahdollisen vapautumisen ja paluun valkeaan alkuperäänsä kriittisenä ensimmäisenä askeleena Valon maailman suuntaan."
+        },
+        {
+          "id": "mandaeism-q1-6",
+          "type": "trueFalse",
+          "question": "Fyysistä ruumista ('pagra') pidetään mandealaisuudessa pyhänä ja jumalallisena.",
+          "correctAnswer": "false",
+          "explanation": "Fyysinen ruumis ('pagra') nähdään osana aineellista vankilaa, jonka virheellinen jumala Ptahil loi. Sitä ei pidetä pyhänä tai jumalallisena."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-messengers",
+      "title": "Jumalalliset sanansaattajat: valon oppaat",
+      "order": 2,
+      "content": "Vangittua sielua ei jätetä ilman toivoa tai apua. Valon maailma lähettää hyväntahtoisia olentoja, joita kutsutaan 'uthroiksi' (valo-olennoiksi tai enkeleiksi), opastamaan ja auttamaan ihmiskuntaa. Tärkein heistä on Hibil Ziwa, messiaanen hahmo ja lunastaja. Mandealaisen pyhien kirjoitusten mukaan Hibil Ziwa laskeutui Pimeyden maailmaan, nöyryytti sen hallitsijat ja loi polun, jota sielut voivat seurata omassa nousussaan. Hän on esikuvallinen opas, jolla on salainen tieto ('gnoosis'), joka tarvitaan matkan vaarojen ohittamiseen. Muita tärkeitä uthroja ovat Anush Uthra ja Sam Ziwa, jotka toimivat myös auttajina ja jumalallisen tiedon paljastajina. Nämä hahmot ovat jyrkässä ristiriidassa luojahahmon Ptahilin kanssa. Ptahilia pidetään usein ylimielisenä ja tietämättömänä demiurgina, jonka virheellinen luomus vangitsi nišimtan alun perin.",
+      "keyTerms": [
+        "Uthra",
+        "Hibil Ziwa",
+        "Anush Uthra",
+        "Gnoosis",
+        "Lunastaja"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q2-1",
+          "type": "multipleChoice",
+          "question": "Kuka on mandealaisuuden ensisijainen lunastaja ja opashahmo, joka raivasi polun sieluille?",
+          "options": [
+            "Ptahil",
+            "Ur",
+            "Hibil Ziwa",
+            "Abatur"
+          ],
+          "correctAnswer": "Hibil Ziwa",
+          "explanation": "Hibil Ziwa on keskeinen lunastajahahmo, joka laskeutui Pimeyden maailmaan ja loi sieluille nousun polun."
+        },
+        {
+          "id": "mandaeism-q2-2",
+          "type": "multipleChoice",
+          "question": "Mitä 'uthrat' ovat mandealaisessa kosmologiassa?",
+          "options": [
+            "Mataratoja vartioivia pahoja arkontteja",
+            "Ihmisten fyysisiä ruumiita",
+            "Hyväntahtoisia valo-olentoja tai enkeleitä Valon maailmasta",
+            "Seitsemän planeettaa"
+          ],
+          "correctAnswer": "Hyväntahtoisia valo-olentoja tai enkeleitä Valon maailmasta",
+          "explanation": "Uthrat ovat hyväntahtoisia olentoja, jotka on lähetetty Valon maailmasta opastamaan ja auttamaan ihmiskuntaa hengellisellä matkallaan."
+        },
+        {
+          "id": "mandaeism-q2-3",
+          "type": "multipleChoice",
+          "question": "Mitä salaista tietoa Hibil Ziwalla on, joka auttaa sieluja niiden matkalla?",
+          "options": [
+            "Aineellista varallisuutta",
+            "Fyysistä voimaa",
+            "Salainen tieto ('gnoosis') vaarojen ohittamiseksi",
+            "Poliittista valtaa"
+          ],
+          "correctAnswer": "Salainen tieto ('gnoosis') vaarojen ohittamiseksi",
+          "explanation": "Hibil Ziwalla on salainen tieto (gnoosis), joka tarvitaan matkan vaarojen ohittamiseen kosmisten maailmojen läpi."
+        },
+        {
+          "id": "mandaeism-q2-4",
+          "type": "trueFalse",
+          "question": "'Uthrat' ovat demonisia olentoja, jotka yrittävät vangita sielun.",
+          "correctAnswer": "false",
+          "explanation": "Uthrat ovat hyväntahtoisia valo-olentoja Valon maailmasta, jotka on lähetetty auttamaan ja opastamaan sielua sen matkalla."
+        },
+        {
+          "id": "mandaeism-q2-5",
+          "type": "trueFalse",
+          "question": "Ptahilia pidetään mandealaisuudessa hyväntahtoisena luojajumalana.",
+          "correctAnswer": "false",
+          "explanation": "Ptahil nähdään ylimielisenä ja tietämättömänä demiurgina, jonka virheellinen luomus vangitsi nišimtan aineelliseen maailmaan."
+        },
+        {
+          "id": "mandaeism-q2-6",
+          "type": "trueFalse",
+          "question": "Hibil Ziwa laskeutui Pimeyden maailmaan ja nöyryytti sen hallitsijat.",
+          "correctAnswer": "true",
+          "explanation": "Mandealaisen pyhien kirjoitusten mukaan Hibil Ziwa laskeutui Pimeyden maailmaan, nöyryytti sen hallitsijat ja loi polun sieluille seurattavaksi."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-dangers",
+      "title": "Nousu ja sen vartijat: matarattojen läpi",
+      "order": 3,
+      "content": "Kuoleman jälkeen sielun nousu on vaarallinen. Se kulkee useiden 'mataratojen' eli vartiotalojen tai tullipaikkojen läpi, jotka vartioivat tietä Valon maailmaan. Mataratoja on tyypillisesti seitsemän, ja kukin niistä vastaa yhtä seitsemästä planeetasta, joita pidetään demonisina voimina. Niitä hallitsevat pahantahtoiset arkontit, jotka palvelevat äitiään Ruhaa, alemman aineellisen hengen personifikaatiota. Seitsemän planeetan lisäksi sielun on myös ohitettava kahdentoista tähtikuvion kahdentoista demonista voimaa. Jokaisessa matartassa vartioarkontti haastaa sielun. Päästäkseen ohi sielun on oltava rituaalisesti puhdas ja esitettävä oikeat salasanat, merkit ja rukoukset, jotka on opittu elämän aikana. Epäonnistuminen merkitsee pidätystä, kidutusta tai jopa heittämistä takaisin aineelliseen maailmaan uutta jälleensyntymää varten.",
+      "keyTerms": [
+        "Mataratat",
+        "Arkontit",
+        "Seitsemän planeettaa",
+        "Ruha",
+        "Kaksitoista tähtikuviota",
+        "Salasanat"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q3-1",
+          "type": "multipleChoice",
+          "question": "Mitä sielun on tehtävä päästäkseen menestyksekkäästi matartan läpi?",
+          "options": [
+            "Fyysistä voimaa",
+            "Varallisuutta ja uhreja",
+            "Rituaalista puhtautta ja salaista tietoa (salasanat ja rukoukset)",
+            "Armopyyntö"
+          ],
+          "correctAnswer": "Rituaalista puhtautta ja salaista tietoa (salasanat ja rukoukset)",
+          "explanation": "Menestys jokaisessa vartiotalossa riippuu sielun rituaalisesta puhtaudesta ja kyvystä lausua oikeat salaiset salasanat ja rukoukset."
+        },
+        {
+          "id": "mandaeism-q3-2",
+          "type": "multipleChoice",
+          "question": "Kuinka monta mataraa (vartiotaloa) sielun on yleensä ohitettava?",
+          "options": [
+            "Kolme",
+            "Viisi",
+            "Seitsemän",
+            "Kaksitoista"
+          ],
+          "correctAnswer": "Seitsemän",
+          "explanation": "Mataratoja on tyypillisesti seitsemän, ja kukin niistä vastaa yhtä seitsemästä planeetasta, joita pidetään demonisina voimina."
+        },
+        {
+          "id": "mandaeism-q3-3",
+          "type": "multipleChoice",
+          "question": "Kuka on mataratoja vartioivien arkonttien äiti?",
+          "options": [
+            "Suuri elämä",
+            "Ruha",
+            "Hyväntahtoinen uthra",
+            "Sielu itse"
+          ],
+          "correctAnswer": "Ruha",
+          "explanation": "Ruha on alemman, aineellisen hengen personifikaatio ja pahantahtoisten vartioarkonttien äiti."
+        },
+        {
+          "id": "mandaeism-q3-4",
+          "type": "trueFalse",
+          "question": "Seitsemää planeettaa ja kahdentoista tähtikuviota pidetään mandealaisuudessa hyväntahtoisina oppaina.",
+          "correctAnswer": "false",
+          "explanation": "Seitsemää planeettaa ja kahdentoista tähtikuviota pidetään demonisina voimina, jotka muodostavat merkittävän uhan nousevalle sielulle mataratoissa."
+        },
+        {
+          "id": "mandaeism-q3-5",
+          "type": "trueFalse",
+          "question": "Matartassa epäonnistunut sielu voidaan heittää takaisin aineelliseen maailmaan jälleensyntymää varten.",
+          "correctAnswer": "true",
+          "explanation": "Epäonnistuminen matartassa voi johtaa siihen, että sielu pidätetään, kidutetaan tai heitetään takaisin aineelliseen maailmaan uutta jälleensyntymää varten."
+        },
+        {
+          "id": "mandaeism-q3-6",
+          "type": "trueFalse",
+          "question": "Matartojen salasanat ja rukoukset opitaan maallisen elämän aikana.",
+          "correctAnswer": "true",
+          "explanation": "Sielun on esitettävä oikeat salasanat, merkit ja rukoukset, jotka on opetettu elämän aikana, jotta se voi menestyksekkäästi ohittaa jokaisen matartan."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-judgment",
+      "title": "Abaturin vaaka: tuomio kiirastulessa",
+      "order": 4,
+      "content": "Kun sielu on onnistuneesti selvinnyt alemmista matarattoista, se saapuu kriittiselle, kiirastulemaiselle asemalle, jota johtaa 'uthra' Abatur. Tätä maailmaa kuvataan usein Valon maailman kaukaisimmalla rajalla. Abatur tunnetaan 'sielujen punnitsijana'. Hän istuu vaakansa ääressä ja punnitsee sielun puhtautta ja hyviä tekoja sen synteihin ja aineelliseen maailmaan kiinnittyneisyyteen verrattuna. Abaturin tutkimus on armoton ja puolueeton. Sielut, jotka todetaan arvollisiksi, saavat jatkaa Valon maailmaan. Ne, jotka todetaan puutteellisiksi ja joita synnit painavat, katsotaan sopimattomiksi astumaan sisään. Heidät voidaan lähettää puhdistuspaikkaan tai, yleisemmin, heittää takaisin alas aineelliseen maailmaan saamaan uuden ruumiin ja kestämään elämän ja kuoleman kierron jälleen, jotta he voisivat yrittää uudelleen.",
+      "keyTerms": [
+        "Abatur",
+        "Sielun punnitseminen",
+        "Kiirastuli",
+        "Vaaka",
+        "Jälleensyntymä"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q4-1",
+          "type": "multipleChoice",
+          "question": "Mikä on uthra Abaturin ensisijainen tehtävä?",
+          "options": [
+            "Ohjata sielu kaikkien matartojen läpi",
+            "Punnita sielu vaa'alla ja arvioida sen puhtaus",
+            "Hallita Pimeyden maailmaa",
+            "Toimittaa viimeinen kaste"
+          ],
+          "correctAnswer": "Punnita sielu vaa'alla ja arvioida sen puhtaus",
+          "explanation": "Abatur on 'sielujen punnitsija', joka ratkaisee, onko sielu tarpeeksi puhdas astuakseen Valon maailmaan vai onko se lähetettävä takaisin."
+        },
+        {
+          "id": "mandaeism-q4-2",
+          "type": "multipleChoice",
+          "question": "Missä Abaturin kiirastulemainen asema sijaitsee?",
+          "options": [
+            "Pimeyden maailman syvimmässä osassa",
+            "Maan päällä",
+            "Valon maailman kaukaisimmalla rajalla",
+            "Ensimmäisen matartan sisällä"
+          ],
+          "correctAnswer": "Valon maailman kaukaisimmalla rajalla",
+          "explanation": "Abaturin maailmaa kuvataan usein Valon maailman kaukaisimmalla rajalla, kriittisenä kiirastulemaisena asemana."
+        },
+        {
+          "id": "mandaeism-q4-3",
+          "type": "multipleChoice",
+          "question": "Mitä Abatur punnitsee vaa'allaan?",
+          "options": [
+            "Sielun varallisuuden",
+            "Sielun fyysisen voiman",
+            "Sielun puhtauden ja hyvät teot sen synteihin verrattuna",
+            "Sielun pyhien kirjoitusten tuntemisen"
+          ],
+          "correctAnswer": "Sielun puhtauden ja hyvät teot sen synteihin verrattuna",
+          "explanation": "Abatur punnitsee sielun puhtautta ja hyviä tekoja sen synteihin ja aineelliseen maailmaan kiinnittyneisyyteen verrattuna."
+        },
+        {
+          "id": "mandaeism-q4-4",
+          "type": "trueFalse",
+          "question": "Abaturin aseman saavuttaminen takaa pääsyn Valon maailmaan.",
+          "correctAnswer": "false",
+          "explanation": "Vaikka alemmat matarat olisi ohitettu, Abatur voi todeta sielun arvottomaksi ja lähettää sen takaisin jälleensyntymään."
+        },
+        {
+          "id": "mandaeism-q4-5",
+          "type": "trueFalse",
+          "question": "Abaturin tutkimusta kuvataan armottomaksi ja puolueettomaksi.",
+          "correctAnswer": "true",
+          "explanation": "Abaturin tutkimus on armoton ja puolueeton, ja se punnitsee sielut ilman suosimista tai armahdusta."
+        },
+        {
+          "id": "mandaeism-q4-6",
+          "type": "trueFalse",
+          "question": "Abaturin arvottomaksi toteamat sielut tuhoutuvat välittömästi.",
+          "correctAnswer": "false",
+          "explanation": "Puutteellisiksi todetut sielut lähetetään yleensä puhdistuspaikkaan tai heitetään takaisin aineelliseen maailmaan jälleensyntymää varten, eikä niitä tuhota."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-rituals",
+      "title": "Rituaalipassit: masbuta ja masiqta",
+      "order": 5,
+      "content": "Mandealainen ei kohtaa kuoleman jälkeistä elämää valmistautumattomana. Elinikäinen osallistuminen rituaaleihin on sielun matkan kannalta välttämätöntä. Tärkeimpiä niistä on 'masbuta', tiheä kaste virtaavassa, elävässä vedessä ('jardna'). Se ei ole kertaluonteinen tapahtuma vaan säännöllinen puhdistusrituaali, joka puhdistaa sielun maallisesta saastumisesta ja vahvistaa sen sisällä olevaa valoa. Kuoleman jälkeen toimitetaan vielä kriittisempi ja monimutkaisempi sarja toimituksia: 'masiqta'. Masiqta on rituaalinen nousu, 'polunraivaustoimitus', jonka papit suorittavat vainajan puolesta. Siihen kuuluvat tietyt rukoukset, vainajille tarkoitetut ateriat ('lofani') ja voitelurituaalit, jotka toimivat lähtevän sielun suorana oppaana. Ne auttavat sitä kulkemaan matartojen läpi, vastaamaan arkonteille ja pääsemään onnistuneesti Abaturin vaa'alle. Ilman asianmukaisesti toimitettua masiqtaa sielun mahdollisuudet onnistuneeseen matkaan katsotaan vaarallisen pieniksi.",
+      "keyTerms": [
+        "Masbuta",
+        "Masiqta",
+        "Jardna",
+        "Lofani",
+        "Rituaalinen nousu",
+        "Puhdistus"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q5-1",
+          "type": "multipleChoice",
+          "question": "Mikä on 'masiqta'?",
+          "options": [
+            "Eläville suoritettava viikoittainen kaste",
+            "Teksti salaisista salasanoista",
+            "Monimutkainen kuoleman jälkeinen rituaali, jonka papit suorittavat sielun ohjaamiseksi",
+            "Vainajan erityinen vaate"
+          ],
+          "correctAnswer": "Monimutkainen kuoleman jälkeinen rituaali, jonka papit suorittavat sielun ohjaamiseksi",
+          "explanation": "Masiqta on tärkeä kuoleman jälkeisten toimitusten sarja, joka toimii rituaalisena karttana ja oppaana sielun nousussa mataratojen läpi."
+        },
+        {
+          "id": "mandaeism-q5-2",
+          "type": "multipleChoice",
+          "question": "Mitä masbuta-kasteen toimittamiseen tarvitaan?",
+          "options": [
+            "Merivettä",
+            "Pyhää öljyä",
+            "Virtaavaa, elävää vettä ('jardna')",
+            "Papin siunaamaa vettä"
+          ],
+          "correctAnswer": "Virtaavaa, elävää vettä ('jardna')",
+          "explanation": "Masbuta on toimitettava virtaavassa, elävässä vedessä, jota kutsutaan 'jardnaksi' ja jolla on puhdistavia ominaisuuksia."
+        },
+        {
+          "id": "mandaeism-q5-3",
+          "type": "multipleChoice",
+          "question": "Mitä elementtejä kuuluu masiqta-kuolemanrituaaliin?",
+          "options": [
+            "Pelkkä hiljainen meditaatio",
+            "Tietyt rukoukset, vainajille tarkoitetut ateriat ('lofani') ja voitelurituaalit",
+            "Eläinuhri",
+            "Ruumiin polttaminen"
+          ],
+          "correctAnswer": "Tietyt rukoukset, vainajille tarkoitetut ateriat ('lofani') ja voitelurituaalit",
+          "explanation": "Masiqta sisältää tiettyjä rukouksia, rituaalisia aterioita vainajille, jotka tunnetaan nimellä 'lofani', sekä voitelurituaaleja sielun ohjaamiseksi."
+        },
+        {
+          "id": "mandaeism-q5-4",
+          "type": "trueFalse",
+          "question": "'Masbuta' (kaste) on rituaali, jonka mandealainen toimittaa vain kerran elämässään.",
+          "correctAnswer": "false",
+          "explanation": "Masbuta on tiheä puhdistusrituaali, jota toimitetaan koko elämän ajan valmistamaan sielua sen lopulliselle matkalle."
+        },
+        {
+          "id": "mandaeism-q5-5",
+          "type": "trueFalse",
+          "question": "Ilman asianmukaisesti toimitettua masiqtaa sielun matka katsotaan huomattavasti vaikeammaksi.",
+          "correctAnswer": "true",
+          "explanation": "Ilman asianmukaisesti toimitettua masiqtaa sielun mahdollisuudet onnistuneeseen matkaan katsotaan vaarallisen pieniksi."
+        },
+        {
+          "id": "mandaeism-q5-6",
+          "type": "trueFalse",
+          "question": "Masbuta-kaste vahvistaa sielun sisällä olevaa valoa.",
+          "correctAnswer": "true",
+          "explanation": "Masbuta puhdistaa sielun maallisesta saastumisesta ja vahvistaa sen sisällä olevaa valoa valmistaen sitä kuoleman jälkeiseen matkaan."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-destination",
+      "title": "Lopullinen määränpää: valo vai pimeys",
+      "order": 6,
+      "content": "Sielulle, joka on elänyt puhtaan elämän, saanut asianmukaiset riitit ja selvinnyt kaikista koettelemuksista, lopullinen määränpää on 'Alma d-Nhura', Valon maailma. Se ei ole paratiisi inhimillisessä mielessä vaan paluu alkuperään. Sielua tervehditään iloisesti 'uthrojen' toimesta, se kylpee kosmisten 'jardnojen' (valon jokien) valossa, se pukeutuu säteilevään vaatteeseen ja se yhdistyy lopulta jälleen Suureen elämään, 'Hayyi Rabbiin'. Tässä tilassa yksilöllinen minä liukenee rajattomaan valoon ja löytää lopullisen rauhan ja olemassaolon. Niille, jotka epäonnistuvat ja ovat pimeyteen ja syntiin uppoutuneita, kohtalo on synkkä. He joutuvat 'Bit Tumiaan', Pimeyden taloon, kidutuksen maailmaan, jota hallitsee suuri lohikäärme 'Ur'. Siellä heitä rangaistaan, kunnes maailmanlopun lopullinen kosminen lunastus koittaa. Silloin Hibil Ziwan on ennustettu pelastavan kaikki valon kipinät pimeydestä.",
+      "keyTerms": [
+        "Alma d-Nhura",
+        "Bit Tumia",
+        "Hayyi Rabbi",
+        "Ur",
+        "Valon vaate",
+        "Kosminen lunastus"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q6-1",
+          "type": "multipleChoice",
+          "question": "Mitä sielulle tapahtuu, kun se pääsee menestyksekkäästi Alma d-Nhuraan (Valon maailmaan)?",
+          "options": [
+            "Se saa uuden ruumiin ja valtakunnan hallittavakseen",
+            "Se juhlii ja juhlii ikuisesti",
+            "Se luopuu yksilöllisestä identiteetistään ja yhdistyy Suureen elämään",
+            "Se lähetetään takaisin auttamaan muita sieluja"
+          ],
+          "correctAnswer": "Se luopuu yksilöllisestä identiteetistään ja yhdistyy Suureen elämään",
+          "explanation": "Perimmäinen tavoite ja palkinto on palata lähteeseen, Hayyi Rabbiin, jossa yksittäinen sielu sulautuu takaisin kosmiseen Valon maailmaan."
+        },
+        {
+          "id": "mandaeism-q6-2",
+          "type": "multipleChoice",
+          "question": "Mitä sielu saa, kun se astuu Valon maailmaan?",
+          "options": [
+            "Aineellista omaisuutta",
+            "Säteilevän vaatteen",
+            "Uuden fyysisen ruumiin",
+            "Maallista valtaa"
+          ],
+          "correctAnswer": "Säteilevän vaatteen",
+          "explanation": "Sielu pukeutuu säteilevään vaatteeseen, kun se otetaan vastaan Valon maailmaan."
+        },
+        {
+          "id": "mandaeism-q6-3",
+          "type": "multipleChoice",
+          "question": "Kuka hallitsee Bit Tumiaa (Pimeyden taloa)?",
+          "options": [
+            "Ptahil",
+            "Abatur",
+            "Suuri lohikäärme Ur",
+            "Ruha"
+          ],
+          "correctAnswer": "Suuri lohikäärme Ur",
+          "explanation": "Bit Tumia eli Pimeyden talo on kidutuksen maailma, jota hallitsee suuri lohikäärme Ur."
+        },
+        {
+          "id": "mandaeism-q6-4",
+          "type": "trueFalse",
+          "question": "Mandealaisessa uskossa Pimeyden maailmaan lähetetyt sielut ovat loukussa siellä ikuisesti ilman minkäänlaista toivoa pelastumisesta.",
+          "correctAnswer": "false",
+          "explanation": "Mandealaisuuteen kuuluu usko lopulliseen kosmiseen lunastukseen, jossa myös Bit Tumian sielut lopulta pelastetaan ja tuodaan valoon."
+        },
+        {
+          "id": "mandaeism-q6-5",
+          "type": "trueFalse",
+          "question": "Valon maailmaa kuvataan maallisten nautintojen paratiisina.",
+          "correctAnswer": "false",
+          "explanation": "Valon maailma ei ole paratiisi inhimillisessä mielessä vaan paluu alkuperään, jossa sielu yhdistyy jumalalliseen valoon."
+        },
+        {
+          "id": "mandaeism-q6-6",
+          "type": "trueFalse",
+          "question": "Hibil Ziwan on ennustettu pelastavan lopulta kaikki valon kipinät pimeydestä.",
+          "correctAnswer": "true",
+          "explanation": "Maailmanlopussa Hibil Ziwan on ennustettu pelastavan kaikki valon kipinät pimeydestä lopullisessa kosmisessa lunastuksessa."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "mandaeism-mastery",
+    "title": "Mandealaisuuden taitokoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "mandaeism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Mitä 'mataratat' ovat mandealaisessa uskossa?",
+        "options": [
+          "Puhdistavia kylpyjä",
+          "Hyväntahtoisia enkelimäisiä oppaita",
+          "Vartiotaloja, joita pahat arkontit vartioivat maan ja Valon maailman välissä",
+          "Salaisia salasanoja tuonpuoleiseen"
+        ],
+        "correctAnswer": "Vartiotaloja, joita pahat arkontit vartioivat maan ja Valon maailman välissä",
+        "explanation": "Mataratat ovat sarja vaarallisia vartiotaloja tai tullipaikkoja, jotka sielun on ylitettävä matkallaan takaisin Valon maailmaan."
+      },
+      {
+        "id": "mandaeism-mt-q2",
+        "type": "trueFalse",
+        "question": "Masiqta on rituaali, jolla ohjataan vainajan sielua.",
+        "correctAnswer": "true",
+        "explanation": "Masiqta on monimutkainen sarja kuoleman jälkeisiä rituaaleja, joita papit toimittavat ja jotka toimivat sielun nousun oppaana."
+      },
+      {
+        "id": "mandaeism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Mikä on onnistuneen sielun lopullinen määränpää mandealaisuudessa?",
+        "options": [
+          "Abaturin alue",
+          "Suotuisa jälleensyntymä",
+          "Alma d-Nhura (Valon maailma)",
+          "Ptahilin hovi"
+        ],
+        "correctAnswer": "Alma d-Nhura (Valon maailma)",
+        "explanation": "Puhdistetun sielun lopullinen tavoite on läpäistä kaikki tuomiot ja yhdistyä Suureen elämään Alma d-Nhurassa."
+      },
+      {
+        "id": "mandaeism-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä mandealainen hahmo hänen tehtäväänsä:",
+        "pairs": [
+          {
+            "left": "Hibil Ziwa",
+            "right": "Sielujen ensisijainen lunastaja ja opas"
+          },
+          {
+            "left": "Abatur",
+            "right": "Sielujen punnitsija kiirastulemaisella asemalla"
+          },
+          {
+            "left": "Ptahil",
+            "right": "Aineellisen maailman virheellinen luoja"
+          },
+          {
+            "left": "Ruha",
+            "right": "Planeettojen demonisten hallitsijoiden äiti"
+          }
+        ],
+        "correctAnswer": [
+          "Hibil Ziwa",
+          "Sielujen ensisijainen lunastaja ja opas",
+          "Abatur",
+          "Sielujen punnitsija kiirastulemaisella asemalla",
+          "Ptahil",
+          "Aineellisen maailman virheellinen luoja",
+          "Ruha",
+          "Planeettojen demonisten hallitsijoiden äiti"
+        ],
+        "explanation": "Nämä hahmot näyttelevät keskeisiä osia mandealaisessa kosmisessa draamassa, joka kertoo sielun luomisesta, vangitsemisesta ja matkasta vapautumiseen."
+      },
+      {
+        "id": "mandaeism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Jos sielu epäonnistuu Abaturin vaa'alla tapahtuvassa tuomiossa, mikä on todennäköisin kohtalo?",
+        "options": [
+          "Välitön tuhoutuminen",
+          "Pääsy alemmalle taivaan tasolle",
+          "Lähettäminen Pimeyden maailmaan ikuisesti",
+          "Jälleensyntyminen aineelliseen maailmaan"
+        ],
+        "correctAnswer": "Jälleensyntyminen aineelliseen maailmaan",
+        "explanation": "Abaturin arvottomiksi todetut sielut lähetetään yleensä takaisin aineelliseen maailmaan toiseen elämään, jotta ne kokisivat kierron uudelleen."
+      }
+    ]
+  }
+}

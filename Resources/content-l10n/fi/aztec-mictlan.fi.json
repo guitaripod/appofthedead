@@ -1,0 +1,523 @@
+{
+  "id": "aztec-mictlan",
+  "name": "Atsteekkien Mictlan",
+  "description": "Tutustu atsteekkien käsitykseen kuolemasta kosmisena välttämättömyytenä. Kuoleman tapa ratkaisi kohtalon: sotureiden paratiisi, Tlalocan tai nelivuotinen matka Mictlaniin.",
+  "icon": "skull",
+  "color": "#800020",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "aztec-intro",
+      "title": "Atsteekkien Mictlan: Lihaton maa",
+      "order": 1,
+      "content": "Atsteekit eivät pitäneet kuolemaa moraalisena tuomiona vaan kosmisena välttämättömyytenä, joka kuului maailmankaikkeuden syklisen luomisen ja tuhoutumisen luonteeseen. Heille kuolema ei ollut loppu vaan muutos, välttämätön vaihe olemassaolon jatkuvassa virrassa. Tämä näkemys merkitsi, että yksilön elämän teot olivat tärkeitä yhteiskunnan sopusoinnun kannalta, mutta ne eivät suoraan määränneet kuoleman jälkeistä kohtaloa. Ratkaisevaa oli se, miten ihminen kuoli, ei se, miten hän eli. Tämä erityinen painotus kuoleman olosuhteisiin osoittaa atsteekkien uskon kuoleman jälkeisen kohtalon ennalta määräytymiseen. Taisteluissa kaatuneet soturit, olivatpa he kentällä tai uhrikivellä, saivat arvostetuimman kohtalon. He liittyivät auringon itäiseen palatsiin, Tonatiuhichaniin, saattaen aurinkokiekkoa aamunkoitosta keskipäivään ja taistellen loistokkaassa, jatkuvassa taistelussa auringon jumalan rinnalla. Neljän vuoden kuluttua näiden arvostettujen sotureiden uskottiin muuttuvan kolibreiksi, perhosiksi tai muiksi arvokkaiksi linnuiksi, joiden avulla he saattoivat vierailla maan päällä ja imeä kukista mettä. Naiset, jotka kuolivat synnytykseen, kunnioitettiin rohkeina ja kiivaina kuin soturit, sillä he kävivät elämän ja kuoleman taistelua. Heistä tuli jumalallisia Cihuateteoja, ”jumalallisia naisia”. Heidän uskottiin saattavan aurinkoa keskipäivän huipulta läntiseen laskuun. Heidän luonteensa oli kuitenkin kaksijakoinen. Vaikka he olivat voimakkaita, heitä yhdistettiin myös yöllä risteyksiin, ja he saattoivat palata maan päälle tiettyinä päivinä enteinä, usein pahaenteisinä, tuoden onnettomuutta tai sairautta erityisesti lapsille. Tämä kaksijakoisuus kuvastaa atsteekkien käsitystä kosmisista voimista, joissa jopa pyhillä olennoilla voi olla sekä hyväntahtoisia että vaarallisia puolia.",
+      "keyTerms": [
+        "Mictlan",
+        "Cihuateteo",
+        "Tlalocan",
+        "Mictlantecuhtli",
+        "Kosminen välttämättömyys",
+        "Tonatiuhichan",
+        "Kaksijakoisuus"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q1-1",
+          "type": "multipleChoice",
+          "question": "Mikä ratkaisi atsteekin kuoleman jälkeisen kohteen?",
+          "options": [
+            "Hänen varallisuutensa",
+            "Miten hän eli",
+            "Miten hän kuoli",
+            "Hänen yhteiskunnallinen asemansa"
+          ],
+          "correctAnswer": "Miten hän kuoli",
+          "explanation": "Kuoleman tapa, ei elämäntapa, ratkaisi kuoleman jälkeisen kohteen."
+        },
+        {
+          "id": "aztec-q1-2",
+          "type": "trueFalse",
+          "question": "Atsteekit uskoivat, että synnytykseen kuolleet naiset muuttuivat hyväntahtoisiksi henkiolennoiksi, jotka toivat aina onnea.",
+          "correctAnswer": "false",
+          "explanation": "Synnytykseen kuolleista naisista tuli jumalallisia Cihuateteoja, jotka joskus palasivat maan päälle enteinä, ja enteet saattoivat olla kielteisiä."
+        },
+        {
+          "id": "aztec-q1-3",
+          "type": "multipleChoice",
+          "question": "Mitä taisteluissa kaatuneille sotureille tapahtui neljän vuoden kuluttua Tonatiuhichanissa?",
+          "options": [
+            "He syntyivät uudelleen ihmisinä",
+            "He sulautuivat Mictlaniin",
+            "He muuttuivat kolibreiksi tai perhosiksi",
+            "He muuttuivat tähdiksi"
+          ],
+          "correctAnswer": "He muuttuivat kolibreiksi tai perhosiksi",
+          "explanation": "Neljän vuoden kuluttua näiden arvostettujen sotureiden uskottiin muuttuvan kolibreiksi, perhosiksi tai muiksi arvokkaiksi linnuiksi."
+        },
+        {
+          "id": "aztec-q1-4",
+          "type": "trueFalse",
+          "question": "Atsteekit pitivät kuolemaa moraalisena tuomiona elämän teoista.",
+          "correctAnswer": "false",
+          "explanation": "Atsteekit eivät pitäneet kuolemaa moraalisena tuomiona vaan kosmisena välttämättömyytenä, joka kuuluu maailmankaikkeuden syklisyyteen."
+        },
+        {
+          "id": "aztec-q1-5",
+          "type": "multipleChoice",
+          "question": "Missä vaiheessa päivää soturit saattoivat aurinkoa?",
+          "options": [
+            "Auringonlaskusta auringonnousuun",
+            "Aamunkoitosta keskipäivään",
+            "Keskipäivästä auringonlaskuun",
+            "Koko päivän ajan"
+          ],
+          "correctAnswer": "Aamunkoitosta keskipäivään",
+          "explanation": "He liittyivät auringon itäiseen palatsiin, Tonatiuhichaniin, saattaen aurinkokiekkoa aamunkoitosta keskipäivään."
+        },
+        {
+          "id": "aztec-q1-6",
+          "type": "trueFalse",
+          "question": "Cihuateteot olivat aina hyväntahtoisia henkiä.",
+          "correctAnswer": "false",
+          "explanation": "Vaikka he olivat voimakkaita, heitä yhdistettiin myös yöllä risteyksiin, ja he palasivat maan päälle enteinä, usein pahaenteisinä."
+        }
+      ]
+    },
+    {
+      "id": "aztec-tlalocan",
+      "title": "Tlalocan: Vuoriparatiisi",
+      "order": 2,
+      "content": "Niille, joiden elämä oli läheisesti sidoksissa veteen tai joiden kuolema aiheutui siitä, odotti toinen, yhtä toivottava kuolemanjälkeinen kohtalo: Tlalocan. Tätä eloisaa ja vehreää paratiisia hallitsi Tlaloc, sateen, salaman ja maan hedelmällisyyden atsteekkijumala. Tlocin omiksi vaatimat ihmiset, jotka hukkuivat, saivat salaman iskemästä, menehtyivät veteen liittyviin sairauksiin, kuten vesitautiin, spitaaliin tai podagraan, tai kuolivat ihotauteihin tai syömällä homeista ruokaa, pääsivät hänen runsaaseen valtakuntaansa. Tlalocan kuvattiin ikuisen kevään maana, mikä oli jyrkkä vastakohta atsteekkien ylänköilmaston usein ankaralle todellisuudelle. Se oli ääretöntä runsautta, jossa kukat kukkivat ympäri vuoden ja lukemattomat perhoset lepattivat vihreissä maisemissa. Atsteekkien elämän perusravinto, maissi, kasvoi korkeaksi ja runsaaksi ilman istuttamista tai viljelyä, mikä kuvasti täydellistä hedelmällisyyttä ja helppoutta. Kaikenlaiset ruoat ilmestyivät itsestään, joten nälkää tai puutetta ei ollut. Toisin kuin raskas matka Mictlaniin, Tlalocan tarjosi välittömän ja iloisen olemassaolon, pysyvän tyytyväisyyden ja aistillisen nautinnon tilan niille, jotka Tlaloc oli onnekkaasti valinnut. Tlalocanin runsaus ja helppous korostavat atsteekkien kunnioitusta vettä kohtaan elämää antavana voimana sekä erityistä asemaa, joka annettiin niille, joiden kuolema oli kiinteästi sidoksissa siihen. Se oli paratiisi, joka heijasti ihannoitua maatalouden hedelmällisyyttä, joka ylläpiti heidän sivilisaatiotaan.",
+      "keyTerms": [
+        "Tlaloc",
+        "Tlalocan",
+        "Ikuinen kevät",
+        "Vedestä johtuvat kuolemat",
+        "Hedelmällisyys",
+        "Runsaus"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q2-1",
+          "type": "multipleChoice",
+          "question": "Kuka pääsi Tlalocaniin?",
+          "options": [
+            "Taisteluissa kaatuneet soturit",
+            "Synnytykseen kuolleet naiset",
+            "Veteen liittyvien syiden vuoksi kuolleet",
+            "Kuka tahansa, joka eli hyveellisesti"
+          ],
+          "correctAnswer": "Veteen liittyvien syiden vuoksi kuolleet",
+          "explanation": "Tlocin omiksi vaatimat ihmiset, jotka hukkuivat, saivat salaman iskemästä tai menehtyivät veteen liittyviin sairauksiin, pääsivät vuoriparatiisiin Tlalocaniin."
+        },
+        {
+          "id": "aztec-q2-2",
+          "type": "trueFalse",
+          "question": "Tlalocan oli ankara ja karu maa.",
+          "correctAnswer": "false",
+          "explanation": "Siellä ikuinen kevät tuotti ääretöntä kukkaloistoa ja perhosia. Maissi kasvoi korkeaksi ilman istutusta, ja kaikenlaiset ruoat ilmestyivät itsestään."
+        },
+        {
+          "id": "aztec-q2-3",
+          "type": "multipleChoice",
+          "question": "Mikä jumala hallitsi Tlalocania?",
+          "options": [
+            "Huitzilopochtli",
+            "Quetzalcoatl",
+            "Tlaloc",
+            "Mictlantecuhtli"
+          ],
+          "correctAnswer": "Tlaloc",
+          "explanation": "Tätä eloisaa ja vehreää paratiisia hallitsi Tlaloc, sateen, salaman ja maan hedelmällisyyden jumala."
+        },
+        {
+          "id": "aztec-q2-4",
+          "type": "trueFalse",
+          "question": "Tlalocaniin pääsy vaati pitkän ja vaikean matkan.",
+          "correctAnswer": "false",
+          "explanation": "Toisin kuin raskas matka Mictlaniin, Tlalocan tarjosi välittömän ja iloisen olemassaolon."
+        },
+        {
+          "id": "aztec-q2-5",
+          "type": "multipleChoice",
+          "question": "Mikä oli tapa joutua Tlocin omaksi?",
+          "options": [
+            "Kaatuminen taistelussa",
+            "Salaman isku",
+            "Vanhuus",
+            "Synnytys"
+          ],
+          "correctAnswer": "Salaman isku",
+          "explanation": "Tlocin omiksi vaatimat ihmiset, jotka hukkuivat, saivat salaman iskemästä tai menehtyivät veteen liittyviin sairauksiin."
+        },
+        {
+          "id": "aztec-q2-6",
+          "type": "trueFalse",
+          "question": "Tlalocanissa maissi kasvoi korkeaksi ilman istuttamista tai viljelyä.",
+          "correctAnswer": "true",
+          "explanation": "Atsteekkien elämän perusravinto, maissi, kasvoi korkeaksi ja runsaaksi ilman istuttamista tai viljelyä, mikä kuvasti täydellistä hedelmällisyyttä."
+        }
+      ]
+    },
+    {
+      "id": "aztec-mictlan-journey-1",
+      "title": "Matka Mictlaniin: ensimmäiset tasot",
+      "order": 3,
+      "content": "Suurimmalle osalle atsteekkeja, jotka kuolivat tavallisista syistä, kuten sairauteen, vanhuuteen tai muuhun kuin uhrikuolemaan, kohtalo oli Mictlan, ”lihattomien paikka”. Tämä alamaailma ei ollut synnin rangaistuspaikka vaan neutraali tila, välttämätön viimeinen lepopaikka. Matka Mictlaniin oli vaivalloinen ja pitkä. Se kesti neljä vuotta, ja vainajan sielun täytyi selviytyä yhdeksän vaarallisen tason koettelemuksista. Mictlanin hallitsijoita olivat pelottavat jumalat Mictlantecuhtli, Mictlanin herra, joka kuvattiin kallonaamaisena tai paljastamassa maksaansa, sekä hänen puolisonsa Mictlancihuatl, Mictlanin rouva. Heidän läsnäolonsa korosti tämän valtakunnan kolkkoa ja luisevaa luonnetta. Tämän pelottavan matkan ensimmäinen taso oli Itzcuintlan, joka tarkoittaa ”koirien paikkaa”. Täällä sielut saapuivat leveän ja myrskyisen Chicunauhco-joen rannalle. Tämän esteen ylittämiseen tarvittiin tietty seuralainen: punainen tai keltainen koira. Näiden koirien, joita usein haudattiin vainajan kanssa opastamaan häntä tuonpuoleisessa, uskottiin näkevän näkymättömän joen ja kuljettavan sielun selässään yli. Ilman tällaista seuralaista ylitys oli mahdoton, ja sielu jäi jumiin. Toinen taso tarjosi aivan erilaisen vaaran: Tepeme Monamictlanin, ”Missä vuoret törmäävät yhteen”. Tässä kauhistuttavassa maisemassa sielujen oli ajoitettava kulkunsa täydellisesti kahden valtavan vuoren välistä, jotka törmäsivät jatkuvasti yhteen ja uhkasivat murskata kaiken väliin jääneen. Tämä taso edusti maan murskaavia voimia ja tarvetta tarkkuuteen ja nopeaan ajatteluun myös tuonpuoleisessa. Jokainen Mictlanin taso oli suunniteltu riisumaan sielulta maallisen olemassaolon jäänteet ja valmistamaan sitä lopulliseen hajoamiseen.",
+      "keyTerms": [
+        "Mictlan",
+        "Mictlantecuhtli",
+        "Mictlancihuatl",
+        "Itzcuintlan",
+        "Chicunauhco",
+        "Tepeme Monamictlan",
+        "Yhdeksän tasoa",
+        "Tavalliset kuolemat"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q3-1",
+          "type": "multipleChoice",
+          "question": "Kuinka pitkä oli matka Mictlaniin?",
+          "options": [
+            "Yksi vuosi",
+            "Kaksi vuotta",
+            "Neljä vuotta",
+            "Kymmenen vuotta"
+          ],
+          "correctAnswer": "Neljä vuotta",
+          "explanation": "Matka kesti neljä vuotta yhdeksän koettelemuksen tason läpi."
+        },
+        {
+          "id": "aztec-q3-2",
+          "type": "trueFalse",
+          "question": "Mictlan oli rangaistuspaikka moraalisista virheistä.",
+          "correctAnswer": "false",
+          "explanation": "Kyse ei ollut rangaistuksesta vaan yksinkertaisesti tavallisen kuoleman kohteesta."
+        },
+        {
+          "id": "aztec-q3-3",
+          "type": "multipleChoice",
+          "question": "Mikä oli leveän joen nimi, jonka sielut joutuivat ylittämään Itzcuintlanissa?",
+          "options": [
+            "Xibalba",
+            "Acheron",
+            "Chicunauhco",
+            "Styx"
+          ],
+          "correctAnswer": "Chicunauhco",
+          "explanation": "Ensimmäinen taso oli Itzcuintlan (”koirien paikka”), jossa sielu saapui leveän Chicunauhco-joen rannalle."
+        },
+        {
+          "id": "aztec-q3-4",
+          "type": "trueFalse",
+          "question": "Punaiset tai keltaiset koirat olivat ainoat eläimet, jotka pystyivät auttamaan sieluja joen ylityksessä.",
+          "correctAnswer": "true",
+          "explanation": "Tämän esteen ylittämiseen tarvittiin tietty seuralainen: punainen tai keltainen koira."
+        },
+        {
+          "id": "aztec-q3-5",
+          "type": "multipleChoice",
+          "question": "Mitä tapahtui Tepeme Monamictlanissa?",
+          "options": [
+            "Mictlantecuhtli tuomitsi sielut",
+            "Sielujen täytyi kulkea törmäävien vuorten välistä",
+            "Sielut saivat ikuisen levon",
+            "Sielut muuttuivat eläimiksi"
+          ],
+          "correctAnswer": "Sielujen täytyi kulkea törmäävien vuorten välistä",
+          "explanation": "Tässä kauhistuttavassa maisemassa sielujen oli ajoitettava kulkunsa täydellisesti kahden vuoren välistä, jotka törmäsivät jatkuvasti yhteen."
+        },
+        {
+          "id": "aztec-q3-6",
+          "type": "trueFalse",
+          "question": "Jokainen Mictlanin taso oli suunniteltu riisumaan sielulta maallisen olemassaolon jäänteet.",
+          "correctAnswer": "true",
+          "explanation": "Jokainen Mictlanin taso oli suunniteltu riisumaan sielulta maallisen olemassaolon jäänteet ja valmistamaan sitä lopulliseen hajoamiseen."
+        }
+      ]
+    },
+    {
+      "id": "aztec-mictlan-journey-2",
+      "title": "Matka Mictlaniin: keskitasot",
+      "order": 4,
+      "content": "Kun sielut jatkoivat vaivalloista matkaansa Mictlanin keskitasojen läpi, koettelemukset muuttuivat yhä abstraktimmiksi ja haastavammiksi. Niiden tarkoitus oli riisua sielulta kaikki jäljellä olevat maalliset kiintymykset. Kolmas taso oli Iztepeme, ”Obsidiaanitikkuvuori”. Tie ei ollut vain vaikea kulkea, vaan sitä reunustivat näkymättömät obsidiaaniterät, jotka viiltelivät ja nylkivät jatkuvasti kulkevien sielujen henkistä lihaa. Koettelemus kuvasti fyysisen muodon repeytymistä ja sen menettämisen tuskaa. Tämän jälkeen sielut saapuivat Cehueloyaniin, ”Missä tuuli viiltää kuin terät”. Tämä kylmä ja autio seutu oli tunnettu pistävän kylmistä tuulistaan, joiden kuvattiin kantavan mukanaan terävän teräviä obsidiaanisirpaleita. Ne nylkivät ja kiduttivat lakkaamatta sieluja, jotka eivät löytäneet suojaa. Taso kuvasti alamaailman armotonta ja viiltävää luonnetta, jossa jopa ilma oli vihamielinen. Viides taso oli Pancuetlacayan, ”Missä joku lentää kuin nuoli”. Se kuvattiin laajana, autiona aavikkona, jossa sielut menettivät kaiken kontrollin liikkeistään. Tuuli kuljetti niitä mukanaan, ne kiertyivät ja kääntyivät näkymättömien voimien heitteillä eivätkä kyenneet ohjaamaan omaa kulkuaan. Tämä vaihe edusti yksilöllisen toimijuuden täydellistä menetystä ja antautumista Mictlanin ylivoimaiselle voimalle. Lopuksi sielut kohtasivat Teocoylqualoan, ”Missä pedot syövät sydämiä”. Tässä kauhistuttavassa vaiheessa jaguaarit ja muut hirviömäiset, varjomaiset olennot kulkivat ympäriinsä ja yrittivät syödä henkistä sydäntä, teyoliaa, jota atsteekkien uskossa pidettiin tunteiden, tietoisuuden ja yksilöllisen olemuksen istuimena. Tämä koettelemus oli suora hyökkäys sielun identiteetin ytimeen ja kuvasti yksilöllisyydestä luopumista ennen lopullista hajoamista. Jokainen keskitaso purki sielua askel askeleelta ja valmisti sitä lopulliseen kohtaloonsa Chicunamictlanissa.",
+      "keyTerms": [
+        "Iztepeme",
+        "Cehueloyan",
+        "Pancuetlacayan",
+        "Teocoylqualoa",
+        "Teyolia",
+        "Obsidiaaniterät",
+        "Toimijuuden menetys"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q4-1",
+          "type": "multipleChoice",
+          "question": "Mitä Iztepemessa tapahtui sieluille?",
+          "options": [
+            "Ne saivat ikuisen levon",
+            "Näkymättömät obsidiaaniterät viiltelivät niitä",
+            "Ne muuttuivat eläimiksi",
+            "Ne saivat toivomuksia"
+          ],
+          "correctAnswer": "Näkymättömät obsidiaaniterät viiltelivät niitä",
+          "explanation": "Iztepeme (”Obsidiaanitikkuvuori”): tietä reunustivat näkymättömät obsidiaaniterät, jotka viiltelivät henkistä lihaa jokaisella askeleella."
+        },
+        {
+          "id": "aztec-q4-2",
+          "type": "trueFalse",
+          "question": "Teocoylqualoassa sielut löysivät turvapaikan kaikilta olennoilta.",
+          "correctAnswer": "false",
+          "explanation": "Teocoylqualoassa (”Missä pedot syövät sydämiä”) jaguaarit ja hirviömäiset olennot yrittivät syödä henkisen sydämen."
+        },
+        {
+          "id": "aztec-q4-3",
+          "type": "multipleChoice",
+          "question": "Mikä oli Cehueloyanin ominaispiirre?",
+          "options": [
+            "Lämpimät lähteet ja puutarhat",
+            "Jäätyneet tuulet, joissa oli obsidiaanisirpaleita",
+            "Tiheät metsät",
+            "Hiljaiset, rauhalliset tasangot"
+          ],
+          "correctAnswer": "Jäätyneet tuulet, joissa oli obsidiaanisirpaleita",
+          "explanation": "Seuraava taso oli Cehueloyan (”Missä tuuli viiltää kuin terät”), jossa jäätyneet tuulet kantoivat obsidiaanisirpaleita, jotka nylkivät sieluja, jotka eivät löytäneet suojaa."
+        },
+        {
+          "id": "aztec-q4-4",
+          "type": "trueFalse",
+          "question": "Pancuetlacayanissa sielut säilyttivät täyden hallinnan liikkeistään.",
+          "correctAnswer": "false",
+          "explanation": "Tämä kuvattiin laajana, autiona aavikkona, jossa sielut menettivät kaiken hallinnan liikkeistään."
+        },
+        {
+          "id": "aztec-q4-5",
+          "type": "multipleChoice",
+          "question": "Mitä jaguaarit yrittivät syödä Teocoylqualoassa?",
+          "options": [
+            "Sielun muistot",
+            "Fyysisen ruumiin",
+            "Henkisen sydämen (teyolian)",
+            "Sielun nimen"
+          ],
+          "correctAnswer": "Henkisen sydämen (teyolian)",
+          "explanation": "Jaguaarit ja muut hirviömäiset, varjomaiset olennot kulkivat ympäriinsä ja yrittivät syödä henkistä sydäntä, teyoliaa."
+        },
+        {
+          "id": "aztec-q4-6",
+          "type": "trueFalse",
+          "question": "Mictlanin keskitasot edustivat yksilöllisen toimijuuden asteittaista menetystä.",
+          "correctAnswer": "true",
+          "explanation": "Tämä vaihe edusti yksilöllisen toimijuuden täydellistä menetystä ja antautumista Mictlanin ylivoimaiselle voimalle."
+        }
+      ]
+    },
+    {
+      "id": "aztec-mictlan-final",
+      "title": "Matka Mictlaniin: viimeiset tasot ja hajoaminen",
+      "order": 5,
+      "content": "Neljän vuoden matkan viimeisillä vaiheilla sielut saavuttivat lopullisen kohtalonsa. Kuudes taso oli Teocuitlauia, paikka äärimmäisen kylmyyden ja pimeyden keskellä. Siellä sielut kohtasivat ”mustan lammen” tai ”mätien vesien järven”, laajan ja sameen veden. Seitsemäs taso oli Itzmiquitlatoac, jossa varjomaiset, luiset hahmot ajoivat sieluja takaa ja pyrkivät jatkuvasti vangitsemaan ne. Tämä kuvasti maallisen pelon ja kiintymyksen viimeisiä jäänteitä. Kahdeksas vaihe oli Apanohuaia, ”Missä joku ylittää veden”. Se oli leveä ja vaarallinen joki, jota täynnä olivat myös liskot ja hirviömäiset olennot, jotka haastoivat sielun kulkua entisestään. Koettelemusten jatkuessa yhdeksäs ja viimeinen paikka ennen lopullista päämäärää oli Xochitonal, joka tarkoittaa ”kukkien omistaminen on kohtalo”. Paradoksaalisesti valtavan kärsimyksen ja riisumisen jälkeen tämä nähtiin lyhyenä, rauhallisena hengähdystauko, tasona, jota koristivat kukat ja joka tarjosi hetken lepoa ja kauneutta. Tämä väliaikainen helpotus ennen loppua toimi viimeisenä puhdistuksena, hetkenä rauhaa ennen lopullista hajoamista. Lopulta neljän vuoden armottoman matkan ja puhdistumisen jälkeen sielut saavuttivat Chicunamictlanin, ”Yhdeksännen lihattoman paikan”. Se oli alamaailman sisin ja pimein valtakunta, Mictlantecuhtlin ja Mictlancihuatlin valtaistuinsali. Saapuessaan sielut esittivät hautajaisissa maan päällä vainajan mukaan haudatut lahjat, paperikääröt, jadehelmet, kopaliturit tai jopa ruokaa, viimeisenä kunnianosoituksena kuolemanherroille. Näiden lahjojen myötä Mictlantecuhtli, kuoleman herra, myönsi heille lopullisen levon. Tämä lepo ei kuitenkaan ollut ikuinen paratiisi eikä yksilöllisen autuuden tila. Se merkitsi täydellistä hajoamista: sielu sulautui Mictlanin syvään pimeyteen ja yhtyi alamaailman olemukseen. Tila ei ollut kärsimystä eikä iloa, vaan yksinkertaisesti loppu, yksilöllisen tietoisuuden ja olemassaolon lakkaaminen. Atsteekit eivät pitäneet tätä traagisena loppuna vaan luonnollisena ja täydellisenä muutoksena, paluuna alkuperäiseen kosmiseen aineeseen. Se oli elämän ja kuoleman kierron täydellinen päätös, olennainen osa maailmankaikkeuden suurta suunnitelmaa.",
+      "keyTerms": [
+        "Teocuitlauia",
+        "Itzmiquitlatoac",
+        "Apanohuaia",
+        "Xochitonal",
+        "Chicunamictlan",
+        "Mictlantecuhtli",
+        "Hajoaminen",
+        "Täydellisyys",
+        "Lahjat"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q5-1",
+          "type": "multipleChoice",
+          "question": "Mikä oli Mictlanin matkan viimeinen vaihe?",
+          "options": [
+            "Tulinen joki",
+            "Chicunamictlan, Mictlantecuhtlin valtaistuin",
+            "Valon paratiisi",
+            "Jälleensyntymä"
+          ],
+          "correctAnswer": "Chicunamictlan, Mictlantecuhtlin valtaistuin",
+          "explanation": "Saavuttuaan Mictlantecuhtlin valtaistuimelle sielut esittivät hautaan mukaan annetut lahjat ja saivat lopullisen levon."
+        },
+        {
+          "id": "aztec-q5-2",
+          "type": "trueFalse",
+          "question": "Mictlanin lopullinen lepo oli ikuisen kärsimyksen tila.",
+          "correctAnswer": "false",
+          "explanation": "Lepo merkitsi hajoamista: sielu sulautui pimeyteen, eikä se ollut kärsimystä eikä iloa vaan yksinkertaisesti loppu."
+        },
+        {
+          "id": "aztec-q5-3",
+          "type": "multipleChoice",
+          "question": "Mikä oli rauhallinen taso ennen viimeistä laskeutumista?",
+          "options": [
+            "Itzcuintlan",
+            "Cehueloyan",
+            "Xochitonal",
+            "Apanohuaia"
+          ],
+          "correctAnswer": "Xochitonal",
+          "explanation": "Paradoksaalisesti seuraava taso oli Xochitonal (”kukkien omistaminen on kohtalo”), rauhallinen kukkien ja levon taso ennen viimeistä laskeutumista."
+        },
+        {
+          "id": "aztec-q5-4",
+          "type": "trueFalse",
+          "question": "Sielut esittivät lahjoja Mictlantecuhtlille saavuttaessaan Chicunamictlanin.",
+          "correctAnswer": "true",
+          "explanation": "Saapuessaan sielut esittivät hautajaisissa maan päällä vainajan mukaan haudatut lahjat."
+        },
+        {
+          "id": "aztec-q5-5",
+          "type": "multipleChoice",
+          "question": "Mitä ”lopullinen lepo” tarkoitti Mictlanissa?",
+          "options": [
+            "Ikuista paratiisia",
+            "Jälleensyntymää",
+            "Täydellistä hajoamista ja sulautumista pimeyteen",
+            "Jumalaksi tulemista"
+          ],
+          "correctAnswer": "Täydellistä hajoamista ja sulautumista pimeyteen",
+          "explanation": "Tämä lepo ei ollut ikuinen paratiisi eikä yksilöllisen autuuden tila. Se merkitsi täydellistä hajoamista."
+        },
+        {
+          "id": "aztec-q5-6",
+          "type": "trueFalse",
+          "question": "Atsteekit pitivät Mictlanin hajoamista traagisena loppuna.",
+          "correctAnswer": "false",
+          "explanation": "Atsteekit eivät pitäneet tätä traagisena loppuna vaan luonnollisena ja täydellisenä muutoksena."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "aztec-mastery",
+    "title": "Atsteekkien Mictlanin hallintakoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "aztec-mt-q1",
+        "type": "multipleChoice",
+        "question": "Mikä atsteekkien uskon mukaan ratkaisi kuoleman jälkeisen kohteen?",
+        "options": [
+          "Moraalinen käytös elämän aikana",
+          "Kuoleman olosuhteet",
+          "Suku",
+          "Jumalille tehdyt uhrit"
+        ],
+        "correctAnswer": "Kuoleman olosuhteet",
+        "explanation": "Kuoleman tapa, ei elämäntapa, ratkaisi kuoleman jälkeisen kohteen."
+      },
+      {
+        "id": "aztec-mt-q2",
+        "type": "trueFalse",
+        "question": "Tlalocan oli ikuisen kylmyyden ja pimeyden maa.",
+        "correctAnswer": "false",
+        "explanation": "Tlalocan oli vuoriparatiisi, jossa oli ikuinen kevät."
+      },
+      {
+        "id": "aztec-mt-q3",
+        "type": "multipleChoice",
+        "question": "Mikä oli punaisen tai keltaisen koiran hautaamisen tarkoitus vainajan mukana Mictlanin matkalle?",
+        "options": [
+          "Uhri Mictlantecuhtlille",
+          "Seuralaisuus",
+          "Auttaa sielua ylittämään Chicunauhco",
+          "Karkottaa pahat henget"
+        ],
+        "correctAnswer": "Auttaa sielua ylittämään Chicunauhco",
+        "explanation": "Vain punaisen tai keltaisen koiran avulla sielu pystyi ylittämään joen."
+      },
+      {
+        "id": "aztec-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä atsteekkien kuoleman jälkeinen käsite sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Cihuateteo",
+            "right": "Synnytykseen kuolleet naiset"
+          },
+          {
+            "left": "Tlalocan",
+            "right": "Paratiisi veteen liittyville kuolemille"
+          },
+          {
+            "left": "Itzcuintlan",
+            "right": "Mictlanin ensimmäinen taso, koirien kanssa"
+          },
+          {
+            "left": "Chicunamictlan",
+            "right": "Mictlanin yhdeksäs ja viimeinen taso"
+          }
+        ],
+        "correctAnswer": [
+          "Cihuateteo",
+          "Synnytykseen kuolleet naiset",
+          "Tlalocan",
+          "Paratiisi veteen liittyville kuolemille",
+          "Itzcuintlan",
+          "Mictlanin ensimmäinen taso, koirien kanssa",
+          "Chicunamictlan",
+          "Mictlanin yhdeksäs ja viimeinen taso"
+        ],
+        "explanation": "Nämä ovat keskeisiä elementtejä atsteekkien kuoleman jälkeisessä uskossa."
+      },
+      {
+        "id": "aztec-mt-q5",
+        "type": "multipleChoice",
+        "question": "Mikä Mictlanin taso sisälsi näkymättömien obsidiaaniterien viiltelyn?",
+        "options": [
+          "Tepeme Monamictlan",
+          "Iztepeme",
+          "Pancuetlacayan",
+          "Xochitonal"
+        ],
+        "correctAnswer": "Iztepeme",
+        "explanation": "Kolmas taso oli Iztepeme, ”Obsidiaanitikkuvuori”. Tietä reunustivat näkymättömät obsidiaaniterät, jotka viiltelivät jatkuvasti kulkevien sielujen henkistä lihaa."
+      },
+      {
+        "id": "aztec-mt-q6",
+        "type": "trueFalse",
+        "question": "Atsteekit pitivät kuolemaa ensisijaisesti moraalisena tuomiona elämäntavasta.",
+        "correctAnswer": "false",
+        "explanation": "Atsteekit eivät pitäneet kuolemaa moraalisena tuomiona vaan kosmisena välttämättömyytenä."
+      },
+      {
+        "id": "aztec-mt-q7",
+        "type": "multipleChoice",
+        "question": "Mikä oli Chicunamictlaniin saapuneiden sielujen lopullinen kohtalo?",
+        "options": [
+          "Jälleensyntymä uuteen elämään",
+          "Ikuinen autuus taivaallisessa paratiisissa",
+          "Hajoaminen ja sulautuminen pimeyteen",
+          "Auringonjumalan palvelijana toimiminen"
+        ],
+        "correctAnswer": "Hajoaminen ja sulautuminen pimeyteen",
+        "explanation": "Lepo merkitsi täydellistä hajoamista: sielu sulautui Mictlanin syvään pimeyteen ja yhtyi alamaailman olemukseen."
+      },
+      {
+        "id": "aztec-mt-q8",
+        "type": "multipleChoice",
+        "question": "Mikä ei ollut kuolinsyy, joka johti Tlalocaniin?",
+        "options": [
+          "Hukkuminen",
+          "Salaman isku",
+          "Vanhuus",
+          "Veteen liittyvät sairaudet"
+        ],
+        "correctAnswer": "Vanhuus",
+        "explanation": "Tlocin omiksi vaatimat ihmiset, jotka hukkuivat, saivat salaman iskemästä tai menehtyivät veteen liittyviin sairauksiin."
+      }
+    ]
+  }
+}

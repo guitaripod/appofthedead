@@ -1,0 +1,712 @@
+{
+  "id": "taoism",
+  "name": "Taoizm",
+  "description": "Poznaj taoistyczne spojrzenie na śmierć jako naturalną przemianę w wiecznym tańcu yin i yang, rozproszenie wielu dusz oraz dążenie do nieśmiertelności lub powrotu do Tao.",
+  "icon": "yin_yang",
+  "color": "#000000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "taoism-intro",
+      "title": "Taoizm: Powrót do źródła i rozproszenie dusz",
+      "order": 1,
+      "content": "Taoizm traktuje śmierć jako naturalną przemianę w wiecznym tańcu yin i yang, proces rozpadu i ponownego scalenia, a nie nagły koniec. Uważa się, że ciało ludzkie składa się ze splotu energii życiowych, zwłaszcza 'qi', która rozprasza się w chwili śmierci. Dokładniej, wierzy się, że ciało zawiera wiele dusz, które rozpraszają się w różny sposób. Dusze 'hun' (trzy eteryczne, jangowe aspekty) wiążą się ze świadomością, intelektem i osobowością; po śmierci mają wznosić się ku niebu, kontynuując swoje istnienie w niebiańskich sferach. Dusze 'po' (siedem cielesnych, yinowych aspektów) są natomiast związane z ciałem fizycznym i jego doznaniami; mówi się, że opadają ku ziemi, ożywiając zwłoki i mogąc stać się kłopotliwe, jeśli nie zostaną odpowiednio potraktowane podczas właściwych obrzędów pogrzebowych. To złożone rozumienie rozproszenia dusz leży u podstaw rozbudowanych taoistycznych praktyk pogrzebowych, które zaprojektowano tak, by zapewnić spokój dusz po, zapobiegając ich przekształceniu w niespokojne duchy, a jednocześnie wspierać wznoszenie się dusz hun i ich spokojną drogę do przeznaczonych niebiańskich siedzib. Równowaga yin i yang ma znaczenie nawet w śmierci, kierując właściwym rozpadem i przejściem tych części duszy.",
+      "keyTerms": [
+        "Yin i yang",
+        "Dusze hun",
+        "Dusze po",
+        "Qi",
+        "Tao",
+        "Rozproszenie duszy",
+        "Obrzędy pogrzebowe"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q1-1",
+          "type": "multipleChoice",
+          "question": "Jak taoizm przede wszystkim postrzega śmierć?",
+          "options": [
+            "Jako karę",
+            "Jako koniec istnienia",
+            "Jako naturalną przemianę w obrębie yin i yang",
+            "Jako sąd moralny"
+          ],
+          "correctAnswer": "Jako naturalną przemianę w obrębie yin i yang",
+          "explanation": "Taoizm postrzega śmierć jako naturalną przemianę w wiecznym tańcu yin i yang."
+        },
+        {
+          "id": "taoism-q1-2",
+          "type": "trueFalse",
+          "question": "Dusze 'hun' uważa się za cielesne aspekty, które po śmierci opadają ku ziemi.",
+          "correctAnswer": "false",
+          "explanation": "Dusze 'hun' (trzy eteryczne aspekty) wznoszą się ku niebu, a dusze 'po' (siedem cielesnych aspektów) opadają ku ziemi."
+        },
+        {
+          "id": "taoism-q1-3",
+          "type": "multipleChoice",
+          "question": "Jaki jest cel rozbudowanych taoistycznych obrzędów pogrzebowych w odniesieniu do dusz 'po'?",
+          "options": [
+            "Wysłanie ich do wyższego nieba",
+            "Zapewnienie im spokoju i zapobieżenie kłopotom, które mogą sprawiać",
+            "Natychmiastowe ponowne wcielenie",
+            "Połączenie ich z duszami 'hun'"
+          ],
+          "correctAnswer": "Zapewnienie im spokoju i zapobieżenie kłopotom, które mogą sprawiać",
+          "explanation": "Obrzędy pogrzebowe mają zapewnić spokój dusz po i jednocześnie wspierać wznoszenie się dusz hun."
+        },
+        {
+          "id": "taoism-q1-4",
+          "type": "trueFalse",
+          "question": "Według taoistycznych wierzeń człowiek ma tylko jedną duszę.",
+          "correctAnswer": "false",
+          "explanation": "Uważa się, że ciało zawiera wiele dusz, które rozpraszają się w różny sposób: dusze hun i dusze po."
+        },
+        {
+          "id": "taoism-q1-5",
+          "type": "multipleChoice",
+          "question": "Ile dusz hun i dusz po ma człowiek?",
+          "options": [
+            "Jedną hun i jedną po",
+            "Trzy hun i siedem po",
+            "Siedem hun i trzy po",
+            "Po pięć każdego rodzaju"
+          ],
+          "correctAnswer": "Trzy hun i siedem po",
+          "explanation": "Dusze hun (trzy eteryczne, jangowe aspekty) i dusze po (siedem cielesnych, yinowych aspektów)."
+        },
+        {
+          "id": "taoism-q1-6",
+          "type": "trueFalse",
+          "question": "Dusze hun wiążą się ze świadomością, intelektem i osobowością.",
+          "correctAnswer": "true",
+          "explanation": "Dusze hun wiążą się ze świadomością, intelektem i osobowością; po śmierci mają wznosić się ku niebu."
+        }
+      ]
+    },
+    {
+      "id": "taoism-realms",
+      "title": "Geografia zaświatów w taoizmie: Niebiosa, więzienia i sprawiedliwość",
+      "order": 2,
+      "content": "Taoistyczna geografia zaświatów jest bogata i złożona, obejmuje wiele miejsc przeznaczenia dla dusz. Niebiańskie sfery, czyli Trzydzieści Sześć Niebios, rozciągają się ponad płaszczyzną ziemską, a każdym ich poziomem rządzą różne bóstwa niebieskie, w tym Cesarz Jadeitowy i Trzej Czyści. Niebiosa te nie są jedynie miejscami fizycznymi, lecz stanami wyższej egzystencji duchowej, do których dusze wznoszą się zależnie od swojej cnoty, praktyki duchowej i zasług zgromadzonych w ziemskim życiu. Najwyższe niebiosa wykraczają poza formę i istnieją jako sfery czystego 'qi' (kosmicznej energii) i światła, zarezerwowane dla najbardziej dokonanych nieśmiertelnych i oświeconych istot. W przeciwieństwie do wznoszących się niebios, pod ziemią znajdują się Więzienia Ziemskie (albo Podziemie Dizang Wanga), opisywane zwykle jako osiemnaście poziomów. Nie odpowiadają one zachodniemu pojęciu wiecznego potępienia, lecz służą jako miejsca oczyszczenia, moralnego naprawiania i przejściowej kary dla dusz obciążonych negatywną karmą. Tutaj dusze przechodzą przez różne próby i lekcje, by oczyścić się z nieczystości, zanim będą mogły się odrodzić. Król Yama, postać, której pochodzenie sięga mitologii buddyjskiej, ale która w pełni weszła do kosmologii taoistycznej, przewodniczy sądowi w tych więzieniach, nadzorując skrupulatne bilansowanie zasług i przewin. Dusze są oceniane według swoich czynów, a ich doświadczenia w tych sferach są bezpośrednio proporcjonalne do długu karmicznego, co zapewnia pełny system boskiej sprawiedliwości i moralnego rozliczenia przed kolejną transmigracją.",
+      "keyTerms": [
+        "Sfery niebieskie",
+        "Trzydzieści Sześć Niebios",
+        "Więzienia Ziemskie",
+        "Król Yama",
+        "Cesarz Jadeitowy",
+        "Trzej Czyści",
+        "Qi",
+        "Praktyka duchowa",
+        "Oczyszczenie",
+        "Dług karmiczny"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q2-1",
+          "type": "multipleChoice",
+          "question": "Ile poziomów mają niebiańskie sfery w taoizmie?",
+          "options": [
+            "Dwanaście",
+            "Osiemnaście",
+            "Trzydzieści sześć",
+            "Siedemdziesiąt dwa"
+          ],
+          "correctAnswer": "Trzydzieści sześć",
+          "explanation": "Sfery niebieskie: trzydzieści sześć niebios rozciąga się ponad ziemią."
+        },
+        {
+          "id": "taoism-q2-2",
+          "type": "trueFalse",
+          "question": "Taoistyczne 'Więzienia Ziemskie' są miejscem wiecznego potępienia.",
+          "correctAnswer": "false",
+          "explanation": "Pod ziemią leży osiemnaście poziomów Więzień Ziemskich (nie do końca piekieł), w których dusze przechodzą oczyszczenie przed odrodzeniem."
+        },
+        {
+          "id": "taoism-q2-3",
+          "type": "multipleChoice",
+          "question": "Kto nadzoruje sąd w taoistycznych Więzieniach Ziemskich?",
+          "options": [
+            "Cesarz Jadeitowy",
+            "Król Yama",
+            "Trzej Czyści",
+            "Penglai"
+          ],
+          "correctAnswer": "Król Yama",
+          "explanation": "Król Yama nadzoruje sąd w tych więzieniach."
+        },
+        {
+          "id": "taoism-q2-4",
+          "type": "trueFalse",
+          "question": "Najwyższe niebiosa to miejsca fizyczne o solidnych strukturach.",
+          "correctAnswer": "false",
+          "explanation": "Najwyższe niebiosa wykraczają poza formę i istnieją jako czyste 'qi' (energia)."
+        },
+        {
+          "id": "taoism-q2-5",
+          "type": "multipleChoice",
+          "question": "Ile poziomów Więzień Ziemskich zwykle się opisuje w taoizmie?",
+          "options": [
+            "Dziewięć",
+            "Dwanaście",
+            "Osiemnaście",
+            "Trzydzieści sześć"
+          ],
+          "correctAnswer": "Osiemnaście",
+          "explanation": "Pod ziemią znajdują się Więzienia Ziemskie (albo Podziemie Dizang Wanga), opisywane zwykle jako osiemnaście poziomów."
+        },
+        {
+          "id": "taoism-q2-6",
+          "type": "trueFalse",
+          "question": "Dusze wznoszą się do wyższych niebios wyłącznie na podstawie bogactwa zgromadzonego za życia.",
+          "correctAnswer": "false",
+          "explanation": "Dusze wznoszą się zależnie od swojej cnoty, praktyki duchowej i zasług zgromadzonych w ziemskim życiu."
+        }
+      ]
+    },
+    {
+      "id": "taoism-immortal-realms",
+      "title": "Krainy nieśmiertelnych, alchemia i dążenie do długowieczności",
+      "order": 3,
+      "content": "Dla tych, którzy osiągną rzadki stan nieśmiertelności w taoizmie, typowe cykle życia pozagrobowego, czyli odrodzenia i oczyszczenia, zostają przekroczone. Ci dokonani nieśmiertelni (xian) nie po prostu umierają, lecz się przemieniają, przebywając w określonych, często mitycznych miejscach. Przykładami są Penglai, legendarna pływająca wyspa na wschodnim morzu; Kunlun, kosmiczna góra na zachodzie, siedziba Królowej Matki Zachodu; albo ukryte groty i raje w obrębie świętych gór. Niektórzy mogą nawet osiągnąć najwyższe duchowe przejście, stapiając się z samym Tao. Dążenie do nieśmiertelności jest centralnym tematem praktyki taoistycznej, przede wszystkim poprzez alchemię wewnętrzną (neidan). Polega ona na pielęgnowaniu 'złotego eliksiru' (jindan) wewnątrz ciała dzięki misternej medytacji, ćwiczeniom oddechowym (qigong), a czasem także praktykom seksualnym. Celem jest oczyszczenie i przemiana esencji życiowej (jing), energii życiowej (qi) i ducha (shen) w duchowy zarodek, prowadząc do fizycznego i duchowego przejścia. Historycznie alchemia zewnętrzna (waidan) poszukiwała dosłownych eliksirów nieśmiertelności z użyciem minerałów, takich jak rtęć i cynobr. Ironicznie, te niebezpieczne mikstury często prowadziły do przedwczesnej śmierci wielu cesarzy i praktykujących, na skutek zatrucia rtęcią, co uwypukla zagrożenia wynikające z mylnego rozumienia celów duchowych jako czysto fizycznych. Z czasem uwaga przesunęła się z alchemii zewnętrznej na wewnętrzną, uznając, że prawdziwa nieśmiertelność to stan duchowy harmonii z Tao, wykraczający poza ograniczenia śmiertelnego ciała.",
+      "keyTerms": [
+        "Krainy nieśmiertelnych",
+        "Penglai",
+        "Kunlun",
+        "Alchemia wewnętrzna",
+        "Złoty eliksir",
+        "Alchemia zewnętrzna",
+        "Xian",
+        "Qi",
+        "Jing",
+        "Shen"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q3-1",
+          "type": "multipleChoice",
+          "question": "Czym jest 'alchemia wewnętrzna' w taoizmie?",
+          "options": [
+            "Przemianą ołowiu w złoto",
+            "Pielęgnowaniem wewnątrz 'złotego eliksiru' dzięki medytacji i ćwiczeniom oddechowym",
+            "Warzeniem eliksirów nieśmiertelności z minerałów",
+            "Studiowaniem starożytnych tekstów w poszukiwaniu sekretów"
+          ],
+          "correctAnswer": "Pielęgnowaniem wewnątrz 'złotego eliksiru' dzięki medytacji i ćwiczeniom oddechowym",
+          "explanation": "Alchemia wewnętrzna pielęgnuje 'złoty eliksir' wewnątrz ciała dzięki medytacji, ćwiczeniom oddechowym i czasem praktykom seksualnym."
+        },
+        {
+          "id": "taoism-q3-2",
+          "type": "trueFalse",
+          "question": "Alchemia zewnętrzna zawsze prowadziła do osiągnięcia fizycznej nieśmiertelności.",
+          "correctAnswer": "false",
+          "explanation": "Alchemia zewnętrzna poszukiwała dosłownych eliksirów nieśmiertelności, a ironicznie zabijała wielu cesarzy zatruciem rtęcią."
+        },
+        {
+          "id": "taoism-q3-3",
+          "type": "multipleChoice",
+          "question": "Które z tych miejsc jest legendarną krainą nieśmiertelnych w taoizmie?",
+          "options": [
+            "Mount Everest",
+            "Penglai",
+            "Hades",
+            "Atlantyda"
+          ],
+          "correctAnswer": "Penglai",
+          "explanation": "Dokonani nieśmiertelni wykraczają poza zwykłe cykle życia pozagrobowego, przebywając w miejscach takich jak Penglai, pływająca wyspa na wschodnim morzu."
+        },
+        {
+          "id": "taoism-q3-4",
+          "type": "multipleChoice",
+          "question": "Jaki jest główny cel alchemii wewnętrznej w taoizmie?",
+          "options": [
+            "Gromadzenie bogactwa",
+            "Osiągnięcie duchowego przejścia i harmonii z Tao",
+            "Przedłużenie życia w nieskończoność środkami fizycznymi",
+            "Kontrolowanie pogody"
+          ],
+          "correctAnswer": "Osiągnięcie duchowego przejścia i harmonii z Tao",
+          "explanation": "Z czasem uwaga przesunęła się z alchemii zewnętrznej na wewnętrzną, uznając, że prawdziwa nieśmiertelność to stan duchowy harmonii z Tao."
+        },
+        {
+          "id": "taoism-q3-5",
+          "type": "trueFalse",
+          "question": "Xian to dokonani nieśmiertelni w taoizmie.",
+          "correctAnswer": "true",
+          "explanation": "Ci dokonani nieśmiertelni (xian) nie po prostu umierają, lecz się przemieniają."
+        },
+        {
+          "id": "taoism-q3-6",
+          "type": "multipleChoice",
+          "question": "Jakie trzy esencje przemienia się w alchemii wewnętrznej?",
+          "options": [
+            "Ciało, umysł i dusza",
+            "Jing (esencja), qi (energia) i shen (duch)",
+            "Ziemia, woda i ogień",
+            "Przeszłość, teraźniejszość i przyszłość"
+          ],
+          "correctAnswer": "Jing (esencja), qi (energia) i shen (duch)",
+          "explanation": "Celem jest oczyszczenie i przemiana esencji życiowej (jing), energii życiowej (qi) i ducha (shen) w duchowy zarodek."
+        }
+      ]
+    },
+    {
+      "id": "taoism-return-to-tao",
+      "title": "Najwyższy ideał: Powrót do Tao i wyzwolone istnienie",
+      "order": 4,
+      "content": "Najwyższym ideałem taoizmu pozostaje powrót do Tao, stan ostatecznego wyzwolenia, który wykracza poza osobiste przetrwanie czy indywidualistyczną nieśmiertelność. Ta głęboka koncepcja filozoficzna oznacza uznanie, że indywidualne istnienie, z jego przemijającymi radościami i smutkami, zawsze było w pewnym sensie iluzoryczne, chwilowym przejawem w obrębie bezgranicznego i wiecznego Tao. Podobnie jak fala uświadamiająca sobie, że zawsze była nierozdzielną częścią oceanu, dokonany taoista wita śmierć nie jako koniec, lecz jako świadomy powrót do nierozróżnionego źródła, od którego nigdy naprawdę się nie oddzielił. Ten ostateczny stan oznacza wyzwolenie z cyklu indywidualnego istnienia, z biegu karmy i z potrzeby odrodzenia. To całkowite stopienie się z uniwersalnym przepływem kosmicznej energii i świadomości, stawanie się jednym z podstawowej zasady leżącej u podstaw całej rzeczywistości. Takie stopienie nie oznacza utraty tożsamości w zachodnim rozumieniu, lecz rozszerzenie świadomości, by objąć całość Tao. To ostateczna wolność od cierpienia i przywiązania, stan doskonałej harmonii i jedności z leżącymi u podstaw wzorcami kosmosu, będący ukoronowaniem duchowej praktyki.",
+      "keyTerms": [
+        "Powrót do Tao",
+        "Iluzoryczne istnienie",
+        "Uniwersalny przepływ",
+        "Wyzwolenie",
+        "Kosmiczne Tao",
+        "Praktyka duchowa",
+        "Stopienie ze źródłem"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q4-1",
+          "type": "multipleChoice",
+          "question": "Co przede wszystkim oznacza 'powrót do Tao'?",
+          "options": [
+            "Osobiste przetrwanie po śmierci",
+            "Odrodzenie w wyższej formie",
+            "Uznanie, że indywidualne istnienie zawsze było iluzoryczne, i stopienie się ze źródłem",
+            "Osiągnięcie określonego nieba"
+          ],
+          "correctAnswer": "Uznanie, że indywidualne istnienie zawsze było iluzoryczne, i stopienie się ze źródłem",
+          "explanation": "Najwyższym ideałem pozostaje powrót do Tao, czyli nie osobiste przetrwanie, lecz uznanie, że indywidualne istnienie zawsze było iluzoryczne."
+        },
+        {
+          "id": "taoism-q4-2",
+          "type": "trueFalse",
+          "question": "Ostatecznym celem taoizmu jest osiągnięcie osobistej nieśmiertelności w niebiańskiej sferze, odrębnej od Tao.",
+          "correctAnswer": "false",
+          "explanation": "Najwyższym ideałem pozostaje powrót do Tao, a nie osobiste przetrwanie czy indywidualistyczna nieśmiertelność."
+        },
+        {
+          "id": "taoism-q4-3",
+          "type": "multipleChoice",
+          "question": "Jak w taoizmie rozumie się 'stopienie się z uniwersalnym przepływem'?",
+          "options": [
+            "Jako utratę wszelkiej tożsamości",
+            "Jako rozszerzenie świadomości, by objąć całość Tao",
+            "Jako chwilowy stan przed odrodzeniem",
+            "Jako uzyskanie nowego ciała fizycznego"
+          ],
+          "correctAnswer": "Jako rozszerzenie świadomości, by objąć całość Tao",
+          "explanation": "Takie stopienie nie oznacza utraty tożsamości w zachodnim rozumieniu, lecz rozszerzenie świadomości, by objąć całość Tao."
+        },
+        {
+          "id": "taoism-q4-4",
+          "type": "trueFalse",
+          "question": "Powrót do Tao oznacza całkowite unicestwienie świadomości.",
+          "correctAnswer": "false",
+          "explanation": "To całkowite stopienie się z uniwersalnym przepływem kosmicznej energii i świadomości, stawanie się jednym z podstawowej zasady leżącej u podstaw całej rzeczywistości."
+        },
+        {
+          "id": "taoism-q4-5",
+          "type": "multipleChoice",
+          "question": "Metafora fali i oceanu w taoizmie ilustruje:",
+          "options": [
+            "Niebezpieczeństwo utonięcia",
+            "Przemijający charakter wody",
+            "Indywidualne istnienie jako chwilowo oddzielone od wiecznego Tao",
+            "Potrzebę łodzi w zaświatach"
+          ],
+          "correctAnswer": "Indywidualne istnienie jako chwilowo oddzielone od wiecznego Tao",
+          "explanation": "Podobnie jak fala uświadamiająca sobie, że zawsze była nierozdzielną częścią oceanu, dokonany taoista wita śmierć jako świadomy powrót do nierozróżnionego źródła."
+        },
+        {
+          "id": "taoism-q4-6",
+          "type": "trueFalse",
+          "question": "Powrót do Tao oznacza wyzwolenie z cyklu indywidualnego istnienia.",
+          "correctAnswer": "true",
+          "explanation": "Ten ostateczny stan oznacza wyzwolenie z cyklu indywidualnego istnienia, z biegu karmy i z potrzeby odrodzenia."
+        }
+      ]
+    },
+    {
+      "id": "taoism-ancestor-veneration",
+      "title": "Kult przodków i pobożność synowska w życiu pozagrobowym",
+      "order": 5,
+      "content": "Kult przodków jest filarem praktyki taoistycznej, głęboko splecionym z wierzeniami o życiu pozagrobowym i dobrem zarówno żywych, jak i zmarłych. Jest wyrazem pobożności synowskiej (xiao), podstawowej cnoty w kulturze chińskiej. Wierzy się, że zmarli przodkowie nadal istnieją w sferze duchowej i mogą wpływać na losy swoich żyjących potomków. Właściwe obrzędy pogrzebowe, regularne ofiary i szacunek w pamięci zapewniają przodkom komfort i dobrostan w świecie duchów. W zamian przodkowie mają udzielać błogosławieństw, ochrony i dobrobytu członkom rodziny. Jeśli o przodków się zaniedba albo ich duchy zostaną poruszone (na przykład przez niewłaściwy pochówek lub brak ofiar), mogą stać się złośliwymi duchami, sprowadzając na rodzinę nieszczęście. Ta wzajemna relacja podkreśla ciągły, współzależny związek między żywymi a zmarłymi, w którym życie pozagrobowe nie jest odległą i odłączoną sferą, lecz aktywną częścią porządku rodzinnego i kosmicznego. Ofiary obejmują zwykle jedzenie, kadzidło, papierowe pieniądze i inne symboliczne przedmioty, palone po to, by dotarły do sfery duchowej i służyły przodkom, zapewniając zaspokojenie ich potrzeb w obecnym istnieniu.",
+      "keyTerms": [
+        "Kult przodków",
+        "Pobożność synowska (xiao)",
+        "Ofiary",
+        "Relacja wzajemna",
+        "Złośliwe duchy",
+        "Sfera duchowa",
+        "Obrzędy pogrzebowe"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q5-1",
+          "type": "multipleChoice",
+          "question": "Przez co przede wszystkim wyraża się pobożność synowska (xiao) w taoistycznych praktykach pozagrobowych?",
+          "options": [
+            "Ignorowanie przodków po śmierci",
+            "Kult przodków i właściwe obrzędy pogrzebowe",
+            "Skupienie wyłącznie na osobistej nieśmiertelności",
+            "Walka z duchami zmarłych"
+          ],
+          "correctAnswer": "Kult przodków i właściwe obrzędy pogrzebowe",
+          "explanation": "Kult przodków jest filarem praktyki taoistycznej i wyrazem pobożności synowskiej (xiao)."
+        },
+        {
+          "id": "taoism-q5-2",
+          "type": "trueFalse",
+          "question": "W taoistycznych wierzeniach zaniedbani przodkowie mogą przynieść dobrą fortunę swoim potomkom.",
+          "correctAnswer": "false",
+          "explanation": "Jeśli przodkowie są zaniedbywani lub ich duchy zostaną poruszone, mogą stać się złośliwymi duchami, sprowadzając nieszczęście na rodzinę."
+        },
+        {
+          "id": "taoism-q5-3",
+          "type": "multipleChoice",
+          "question": "Jakie rodzaje ofiar składa się zwykle przodkom w taoizmie?",
+          "options": [
+            "Wyłącznie złoto i klejnoty",
+            "Jedzenie, kadzidło i papierowe pieniądze",
+            "Żywe zwierzęta",
+            "Rzadkie księgi"
+          ],
+          "correctAnswer": "Jedzenie, kadzidło i papierowe pieniądze",
+          "explanation": "Ofiary obejmują zwykle jedzenie, kadzidło, papierowe pieniądze i inne symboliczne przedmioty, palone po to, by służyły przodkom."
+        },
+        {
+          "id": "taoism-q5-4",
+          "type": "trueFalse",
+          "question": "Relacja między żywymi a zmarłymi w taoizmie jest jednokierunkowa.",
+          "correctAnswer": "false",
+          "explanation": "Ta wzajemna relacja podkreśla ciągły, współzależny związek między żywymi a zmarłymi."
+        },
+        {
+          "id": "taoism-q5-5",
+          "type": "multipleChoice",
+          "question": "Co przodkowie dają w zamian za właściwy kult?",
+          "options": [
+            "Nic, są całkowicie odłączeni",
+            "Klątwy i nieszczęścia",
+            "Błogosławieństwa, ochronę i dobrobyt",
+            "Natychmiastowe odrodzenie"
+          ],
+          "correctAnswer": "Błogosławieństwa, ochronę i dobrobyt",
+          "explanation": "W zamian przodkowie mają udzielać błogosławieństw, ochrony i dobrobytu członkom rodziny."
+        },
+        {
+          "id": "taoism-q5-6",
+          "type": "trueFalse",
+          "question": "Papierowe ofiary pali się, by dotarły do sfery duchowej.",
+          "correctAnswer": "true",
+          "explanation": "Ofiary, takie jak papierowe pieniądze i inne symboliczne przedmioty, pali się, by dotarły do sfery duchowej i służyły przodkom."
+        }
+      ]
+    },
+    {
+      "id": "taoism-reincarnation-karma",
+      "title": "Reinkarnacja i cykle karmy w myśli taoistycznej",
+      "order": 6,
+      "content": "Choć nie tak mocno akcentowane jak w buddyzmie, koncepcja reinkarnacji i karmicznego odpłacania istnieje w różnych szkołach taoistycznych, szczególnie tych ukształtowanych pod wpływem myśli buddyjskiej. W tych tradycjach droga duszy po śmierci nie zawsze prowadzi wprost do niebios ani do stopienia się z Tao; dla wielu obejmuje cykl odrodzeń (samsarę). To, jaki charakter mają czyny, myśli i uczynki w życiu, czyli ich karma, określa naturę kolejnego wcielenia. Dobra karma może prowadzić do odrodzenia w korzystniejszym położeniu, na przykład w zamożnej rodzinie, w dobrym zdrowiu, a nawet w sferze niebieskiej. Zła karma natomiast może skutkować odrodzeniem w mniej pożądanych okolicznościach lub nawet w jednym z Więzień Ziemskich, gdzie dusza oczyszcza się przed nowym życiem. Ten cykl nie jest koniecznie postrzegany jako system karzący, lecz jako naturalna konsekwencja uniwersalnej równowagi yin i yang, w której czyny nieuchronnie pociągają za sobą reakcje. Ostatecznym celem wielu taoistów pozostaje wyzwolenie z tego cyklu, czy to przez osiągnięcie nieśmiertelności, czy przez powrót do Tao. Jednak dla większości ludzi zrozumienie przyczynowości karmicznej i możliwość odrodzenia stanowią ramy moralne, zachęcając do cnotliwego postępowania i gromadzenia zasług, by zapewnić korzystną przyszłość i stopniowy postęp duchowy.",
+      "keyTerms": [
+        "Reinkarnacja",
+        "Karma",
+        "Samsara",
+        "Karmiczne odpłacanie",
+        "Cykl odrodzeń",
+        "Więzienia Ziemskie",
+        "Wyzwolenie",
+        "Postęp duchowy"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "taoism-q6-1",
+          "type": "multipleChoice",
+          "question": "Co określa naturę kolejnego wcielenia w taoistycznych ujęciach obejmujących karmę?",
+          "options": [
+            "Przypadek",
+            "Charakter czynów, myśli i uczynków w życiu",
+            "Wyłącznie boski dekret",
+            "Bogactwo zgromadzone w poprzednim życiu"
+          ],
+          "correctAnswer": "Charakter czynów, myśli i uczynków w życiu",
+          "explanation": "To, jaki charakter mają czyny, myśli i uczynki w życiu, czyli ich karma, określa naturę kolejnego wcielenia."
+        },
+        {
+          "id": "taoism-q6-2",
+          "type": "trueFalse",
+          "question": "Reinkarnacja jest centralną i powszechnie przyjętą doktryną we wszystkich szkołach taoizmu, na równi z buddyzmem.",
+          "correctAnswer": "false",
+          "explanation": "Choć nie tak mocno akcentowana jak w buddyzmie, koncepcja reinkarnacji i karmicznego odpłacania istnieje w różnych szkołach taoistycznych."
+        },
+        {
+          "id": "taoism-q6-3",
+          "type": "multipleChoice",
+          "question": "Jaki jest ostateczny cel wielu taoistów wobec cyklu odrodzeń?",
+          "options": [
+            "Doświadczać nieskończonych odrodzeń",
+            "Osiągnąć najwyższą pozycję w Więzieniach Ziemskich",
+            "Osiągnąć wyzwolenie z cyklu, przez nieśmiertelność lub powrót do Tao",
+            "Zgromadzić jak najwięcej negatywnej karmy"
+          ],
+          "correctAnswer": "Osiągnąć wyzwolenie z cyklu, przez nieśmiertelność lub powrót do Tao",
+          "explanation": "Ostatecznym celem wielu taoistów pozostaje wyzwolenie z tego cyklu, czy to przez osiągnięcie nieśmiertelności, czy przez powrót do Tao."
+        },
+        {
+          "id": "taoism-q6-4",
+          "type": "trueFalse",
+          "question": "Negatywna karma zawsze prowadzi do wiecznej kary.",
+          "correctAnswer": "false",
+          "explanation": "Negatywna karma może skutkować odrodzeniem w mniej pożądanych okolicznościach lub w Więzieniach Ziemskich dla oczyszczenia przed nowym życiem."
+        },
+        {
+          "id": "taoism-q6-5",
+          "type": "multipleChoice",
+          "question": "Jak postrzega się system karmiczny w taoizmie?",
+          "options": [
+            "Jako system karzący, zaprojektowany do torturowania dusz",
+            "Jako naturalną konsekwencję uniwersalnej równowagi yin i yang",
+            "Jako całkowicie przypadkowy i niesprawiedliwy",
+            "Jako kontrolowany przez złe demony"
+          ],
+          "correctAnswer": "Jako naturalną konsekwencję uniwersalnej równowagi yin i yang",
+          "explanation": "Ten cykl nie jest koniecznie postrzegany jako system karzący, lecz jako naturalna konsekwencja uniwersalnej równowagi yin i yang."
+        },
+        {
+          "id": "taoism-q6-6",
+          "type": "trueFalse",
+          "question": "Rozumienie karmy pełni w taoizmie rolę ram moralnych.",
+          "correctAnswer": "true",
+          "explanation": "Zrozumienie przyczynowości karmicznej i możliwość odrodzenia stanowią ramy moralne, zachęcając do cnotliwego postępowania."
+        }
+      ]
+    },
+    {
+      "id": "taoism-funerary-practices",
+      "title": "Taoistyczne obrzędy pogrzebowe i przejście w zaświaty",
+      "order": 7,
+      "content": "Taoistyczne praktyki pogrzebowe są rozbudowane i silnie zrytualizowane. Mają ułatwić gładkie przejście duszy zmarłego w życie pozagrobowe i utrzymać harmonię między żywymi a zmarłymi. Obrzędy te są kluczowe dla regulowania rozproszenia dusz hun i po. W przypadku dusz hun rytuały mają wspierać ich wznoszenie się ku sferom niebieskim, często poprzez modlitwy, inwokacje i palenie kadzidła, które mają prowadzić i oczyszczać je, by mogły zostać przyjęte przez bóstwa. Dusze po, które pozostają bliżej ziemskiej sfery i zwłok, wymagają rytuałów uspokajających. Obejmują one właściwe pochowanie lub kremację, czasem połączone z określonymi talizmanami lub amuletami, by dusze po nie stały się niespokojnymi, mściwymi duchami (gui), które mogłyby sprowadzić nieszczęście na żyjących. Egzorcyzmy lub specjalne ceremonie mogą zostać przeprowadzone, jeśli śmierć uznano za niepomyślną albo jeśli duch sprawia kłopoty. Ponadto podczas pogrzebów i w kolejnych dniach wspomnień pali się papierowe ofiary, takie jak papierowe pieniądze, domy, samochody i służba. Wierzy się, że ofiary te docierają do zmarłego w sferze duchowej, zapewniając mu materialny komfort i status w życiu pozagrobowym, co odzwierciedla kontynuację potrzeb świata ziemskiego w świecie duchów. Ścisłe przestrzeganie tych praktyk podkreśla taoistyczne przekonanie o wzajemnym powiązaniu sfer i nieustannym wpływie zmarłych na żywych.",
+      "keyTerms": [
+        "Praktyki pogrzebowe",
+        "Dusze hun",
+        "Dusze po",
+        "Duchy (gui)",
+        "Papierowe ofiary",
+        "Sfery niebieskie",
+        "Uspokojenie",
+        "Egzorcyzmy"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "taoism-q7-1",
+          "type": "multipleChoice",
+          "question": "Jaki jest główny cel taoistycznych obrzędów pogrzebowych dla dusz 'hun'?",
+          "options": [
+            "Utrzymanie ich przywiązanych do zwłok",
+            "Wspieranie ich wznoszenia się do sfer niebieskich",
+            "Zamienienie ich w duchy",
+            "Natychmiastowe ponowne wcielenie"
+          ],
+          "correctAnswer": "Wspieranie ich wznoszenia się do sfer niebieskich",
+          "explanation": "W przypadku dusz hun rytuały mają wspierać ich wznoszenie się ku sferom niebieskim."
+        },
+        {
+          "id": "taoism-q7-2",
+          "type": "trueFalse",
+          "question": "Papierowe ofiary w taoizmie są czysto symboliczne i nie mają żadnego wpływu na zmarłego w życiu pozagrobowym.",
+          "correctAnswer": "false",
+          "explanation": "Wierzy się, że ofiary te docierają do zmarłego w sferze duchowej, zapewniając mu materialny komfort i status w życiu pozagrobowym."
+        },
+        {
+          "id": "taoism-q7-3",
+          "type": "multipleChoice",
+          "question": "Kim mogą się stać dusze 'po', jeśli nie zostaną właściwie potraktowane po śmierci?",
+          "options": [
+            "Niebiańskimi nieśmiertelnymi",
+            "Buddami",
+            "Niespokojnymi, mściwymi duchami (gui)",
+            "Oświeconymi istotami"
+          ],
+          "correctAnswer": "Niespokojnymi, mściwymi duchami (gui)",
+          "explanation": "Dla dusz po rytuały mają na celu uspokojenie, by zapobiec ich przemianie w niespokojne, mściwe duchy (gui), które mogłyby sprowadzić nieszczęście na żyjących."
+        },
+        {
+          "id": "taoism-q7-4",
+          "type": "trueFalse",
+          "question": "Taoistyczne praktyki pogrzebowe są proste i minimalistyczne.",
+          "correctAnswer": "false",
+          "explanation": "Taoistyczne praktyki pogrzebowe są rozbudowane i silnie zrytualizowane, zaprojektowane tak, by ułatwić gładkie przejście duszy."
+        },
+        {
+          "id": "taoism-q7-5",
+          "type": "multipleChoice",
+          "question": "Jakie rodzaje papierowych ofiar mogą być palone podczas taoistycznych pogrzebów?",
+          "options": [
+            "Wyłącznie papierowe pieniądze",
+            "Religijne teksty i pisma",
+            "Papierowe pieniądze, domy, samochody i służba",
+            "Osobiste listy do zmarłego"
+          ],
+          "correctAnswer": "Papierowe pieniądze, domy, samochody i służba",
+          "explanation": "Papierowe ofiary, takie jak papierowe pieniądze, domy, samochody i służba, pali się podczas pogrzebów i w kolejnych dniach wspomnień."
+        },
+        {
+          "id": "taoism-q7-6",
+          "type": "trueFalse",
+          "question": "Egzorcyzmy mogą zostać przeprowadzone, jeśli śmierć uznano za niepomyślną.",
+          "correctAnswer": "true",
+          "explanation": "Egzorcyzmy lub specjalne ceremonie mogą zostać przeprowadzone, jeśli śmierć uznano za niepomyślną albo jeśli duch sprawia kłopoty."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "taoism-mastery",
+    "title": "Test mistrzowski: Taoizm",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "taoism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Który aspekt duszy, według taoizmu, po śmierci opada ku ziemi?",
+        "options": [
+          "Dusze hun",
+          "Qi",
+          "Dusze po",
+          "Tao"
+        ],
+        "correctAnswer": "Dusze po",
+        "explanation": "Dusze po (siedem cielesnych aspektów) opadają ku ziemi."
+      },
+      {
+        "id": "taoism-mt-q2",
+        "type": "trueFalse",
+        "question": "Taoistyczne Więzienia Ziemskie są miejscami wiecznego potępienia.",
+        "correctAnswer": "false",
+        "explanation": "Pod ziemią leży osiemnaście poziomów Więzień Ziemskich (nie do końca piekieł), w których dusze przechodzą oczyszczenie przed odrodzeniem."
+      },
+      {
+        "id": "taoism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Jaki jest najwyższy ideał dla dokonanego taoisty?",
+        "options": [
+          "Osiągnięcie zewnętrznej nieśmiertelności",
+          "Przebywanie w Penglai",
+          "Powrót do Tao",
+          "Zostanie Królem Yamą"
+        ],
+        "correctAnswer": "Powrót do Tao",
+        "explanation": "Najwyższym ideałem pozostaje powrót do Tao."
+      },
+      {
+        "id": "taoism-mt-q4",
+        "type": "matching",
+        "question": "Dopasuj pojęcie taoistyczne do jego opisu:",
+        "pairs": [
+          {
+            "left": "Dusze hun",
+            "right": "Eteryczne aspekty wznoszące się do nieba"
+          },
+          {
+            "left": "Dusze po",
+            "right": "Cielesne aspekty opadające ku ziemi"
+          },
+          {
+            "left": "Penglai",
+            "right": "Pływająca wyspa nieśmiertelnych"
+          },
+          {
+            "left": "Alchemia wewnętrzna",
+            "right": "Pielęgnowanie 'złotego eliksiru' wewnątrz"
+          }
+        ],
+        "correctAnswer": [
+          "Dusze hun",
+          "Eteryczne aspekty wznoszące się do nieba",
+          "Dusze po",
+          "Cielesne aspekty opadające ku ziemi",
+          "Penglai",
+          "Pływająca wyspa nieśmiertelnych",
+          "Alchemia wewnętrzna",
+          "Pielęgnowanie 'złotego eliksiru' wewnątrz"
+        ],
+        "explanation": "To kluczowe pojęcia taoistycznych wierzeń o życiu pozagrobowym."
+      },
+      {
+        "id": "taoism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Kto nadzoruje sąd w taoistycznych Więzieniach Ziemskich?",
+        "options": [
+          "Cesarz Jadeitowy",
+          "Król Yama",
+          "Trzej Czyści",
+          "Nieśmiertelni z Penglai"
+        ],
+        "correctAnswer": "Król Yama",
+        "explanation": "Król Yama nadzoruje sąd w tych więzieniach."
+      },
+      {
+        "id": "taoism-mt-q6",
+        "type": "trueFalse",
+        "question": "Kult przodków w taoizmie nie ma żadnego wpływu na losy żyjących potomków.",
+        "correctAnswer": "false",
+        "explanation": "Jeśli przodkowie są zaniedbywani lub ich duchy zostaną poruszone, mogą stać się złośliwymi duchami, sprowadzając nieszczęście na rodzinę."
+      },
+      {
+        "id": "taoism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Czym są papierowe ofiary palone podczas taoistycznych pogrzebów?",
+        "options": [
+          "Czysto symbolicznymi gestami",
+          "Materialnymi przedmiotami przekazywanymi zmarłemu w sferze duchowej",
+          "Paliwem dla Więzień Ziemskich",
+          "Formą alchemii zewnętrznej"
+        ],
+        "correctAnswer": "Materialnymi przedmiotami przekazywanymi zmarłemu w sferze duchowej",
+        "explanation": "Wierzy się, że papierowe ofiary docierają do zmarłego w sferze duchowej, zapewniając mu materialny komfort i status w życiu pozagrobowym."
+      },
+      {
+        "id": "taoism-mt-q8",
+        "type": "matching",
+        "question": "Dopasuj pojęcie taoistyczne dotyczące życia pozagrobowego do jego opisu:",
+        "pairs": [
+          {
+            "left": "Sfery niebieskie",
+            "right": "Trzydzieści sześć niebios rozciągających się nad ziemią"
+          },
+          {
+            "left": "Karmiczne odpłacanie",
+            "right": "Czyny określające naturę kolejnego wcielenia"
+          },
+          {
+            "left": "Gui",
+            "right": "Niespokojne, mściwe duchy"
+          },
+          {
+            "left": "Neidan",
+            "right": "Alchemia wewnętrzna prowadząca do duchowego przejścia"
+          }
+        ],
+        "correctAnswer": [
+          "Sfery niebieskie",
+          "Trzydzieści sześć niebios rozciągających się nad ziemią",
+          "Karmiczne odpłacanie",
+          "Czyny określające naturę kolejnego wcielenia",
+          "Gui",
+          "Niespokojne, mściwe duchy",
+          "Neidan",
+          "Alchemia wewnętrzna prowadząca do duchowego przejścia"
+        ],
+        "explanation": "Te pojęcia ukazują różne aspekty taoistycznych wierzeń i praktyk dotyczących życia pozagrobowego."
+      }
+    ]
+  }
+}

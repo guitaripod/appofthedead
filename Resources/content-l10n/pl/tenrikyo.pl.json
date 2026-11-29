@@ -1,0 +1,543 @@
+{
+  "id": "tenrikyo",
+  "name": "Tenrikyo",
+  "description": "Poznaj niepowtarzalne spojrzenie Tenrikyo na śmierć jako zwrot pożyczonego ciała Bogu Rodzicowi, prowadzący do odrodzenia i kolejnej szansy na „Radosne życie”, oraz skupienie na zbiorowej ewolucji duchowej.",
+  "icon": "sacred_fan",
+  "color": "#DC143C",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "tenrikyo-intro",
+      "title": "Tenrikyo: radosny powrót i pożyczone ciało",
+      "order": 1,
+      "content": "Tenrikyo przedstawia głębokie i odrębne rozumienie ludzkiej egzystencji, osadzone w pojęciu „pożyczonego ciała”. Z perspektywy Boga Rodzica, ostatecznego źródła i podtrzymującego wszelkie życie, nasze ciała fizyczne nie są naprawdę nasze, lecz zostały nam łaskawie użyczone na określony czas, według nauk Tenrikyo dokładnie 115 lat, choć jest to raczej ideał niż ścisły limit. To „pożyczone ciało” jest cennym narzędziem do realizowania boskiego zamysłu Boga. Śmierć nie jest więc końcem, którego należy się lękać, lecz naturalnym i koniecznym aktem zwrócenia tego pożyczonego naczynia Bogu Rodzicowi. Jest to „odejście ku odrodzeniu”, sygnalizujące ciągły cykl odnowy i postępu duchowego. Kluczowym czynnikiem wpływającym na długość i jakość życia jest gromadzenie się „pyłu umysłu”. „Pył” oznacza negatywne myśli, postawy i zachowania, takie jak chciwość, arogancja, nienawiść, egoizm, skąpstwo, mściwość i zachłanność. Te zanieczyszczenia umysłu zasłaniają naszą wrodzoną boską naturę i utrudniają harmonijne działanie pożyczonych ciał. Gdy pyłu nagromadzi się dużo, może to prowadzić do choroby, nieszczęść, a nawet przedwczesnej śmierci. I odwrotnie, aktywne zmiatanie tego pyłu poprzez szczerą introspekcję, skruchę i praktykowanie cnotliwych czynów (takich jak dawanie, pomaganie innym i okazywanie wdzięczności) pozwala żyć w większej zgodzie z wolą Boga, zapewniając zdrowsze, radośniejsze życie i łagodniejsze przejście z powrotem do Boga Rodzica. Ta koncepcja podkreśla ludzką odpowiedzialność za własne dobro duchowe oraz nieustanną szansę na samodoskonalenie w obrębie cyklu istnienia.",
+      "keyTerms": [
+        "Bóg Rodzic",
+        "Pożyczone ciało",
+        "Pył umysłu",
+        "Radosne życie",
+        "Odejście ku odrodzeniu",
+        "Boski zamysł",
+        "Zanieczyszczenia umysłu"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q1-1",
+          "type": "multipleChoice",
+          "question": "Jak Tenrikyo postrzega przede wszystkim śmierć?",
+          "options": [
+            "Jako ostateczny sąd",
+            "Jako zwrot pożyczonego ciała Bogu Rodzicowi",
+            "Jako karę za grzechy",
+            "Jako koniec istnienia"
+          ],
+          "correctAnswer": "Jako zwrot pożyczonego ciała Bogu Rodzicowi",
+          "explanation": "Tenrikyo widzi w śmierci zwrot „pożyczonego ciała” Bogu Rodzicowi, tymczasowy powrót i przygotowanie do nowego początku."
+        },
+        {
+          "id": "tenrikyo-q1-2",
+          "type": "multipleChoice",
+          "question": "Do czego w Tenrikyo odnosi się „pył umysłu”?",
+          "options": [
+            "Do fizycznego brudu",
+            "Do negatywnych myśli i postaw",
+            "Do braku wiedzy",
+            "Do nadmiaru bogactwa"
+          ],
+          "correctAnswer": "Do negatywnych myśli i postaw",
+          "explanation": "„Pył umysłu” oznacza negatywne myśli, postawy i zachowania, takie jak chciwość, arogancja, nienawiść i egoizm."
+        },
+        {
+          "id": "tenrikyo-q1-3",
+          "type": "multipleChoice",
+          "question": "Według Tenrikyo, jaki jest wzorcowy wiek pożyczonego ciała?",
+          "options": [
+            "70 lat",
+            "100 lat",
+            "115 lat",
+            "Bez ograniczeń"
+          ],
+          "correctAnswer": "115 lat",
+          "explanation": "Nauki Tenrikyo podają 115 lat jako wzorcowy wiek pożyczonego ciała, choć jest to raczej ideał niż ścisły limit."
+        },
+        {
+          "id": "tenrikyo-q1-4",
+          "type": "trueFalse",
+          "question": "Przedwczesną śmierć w Tenrikyo przypisuje się przypadkowi.",
+          "correctAnswer": "false",
+          "explanation": "Przedwczesna śmierć wynika z gromadzenia się „pyłu” w umyśle, czyli negatywnych myśli i postaw, które psują boski dar."
+        },
+        {
+          "id": "tenrikyo-q1-5",
+          "type": "trueFalse",
+          "question": "W Tenrikyo nasze ciała fizyczne uważa się za naprawdę nasz własny majątek.",
+          "correctAnswer": "false",
+          "explanation": "Z perspektywy Boga Rodzica nasze ciała fizyczne nie są naprawdę nasze, lecz zostały nam łaskawie użyczone – są „pożyczonymi ciałami”."
+        },
+        {
+          "id": "tenrikyo-q1-6",
+          "type": "trueFalse",
+          "question": "Zmiatanie „pyłu umysłu” poprzez dobre uczynki może prowadzić do zdrowszego i radośniejszego życia w Tenrikyo.",
+          "correctAnswer": "true",
+          "explanation": "Aktywne zmiatanie pyłu umysłu poprzez szczerą introspekcję, skruchę i praktykowanie cnotliwych czynów pozwala żyć w większej zgodzie z wolą Boga, zapewniając zdrowsze, radośniejsze życie."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-transition",
+      "title": "Przejście: odejście ku odrodzeniu i ciągłość duchowa",
+      "order": 2,
+      "content": "Dla Tenrikyo chwila śmierci, czyli „odejście”, jest płynnym i naturalnym przejściem, a nie gwałtownym zerwaniem. Opisuje się ją jako oddzielanie się duszy (lub „tamy”) od ciała fizycznego, które następnie wraca do Boga Rodzica. To oddzielenie nie jest unicestwieniem, lecz łaskawym uwolnieniem, podobnym do liścia spadającego z drzewa albo dziecka wracającego do domu do kochającego rodzica. Okres bezpośrednio po śmierci fizycznej często charakteryzuje się stanem ciągłości duchowej, w którym zmarła dusza pozostaje pod bezpośrednią, życzliwą opieką i przewodnictwem Boga Rodzica. Nie ma tu pojęcia sądu ani stałego miejsca przeznaczenia po życiu, takiego jak niebo czy piekło w tradycyjnym rozumieniu. Zamiast tego dusza jest pielęgnowana i przygotowywana do kolejnego wcielenia. Bóg Rodzic, w nieskończonej miłości i mądrości rodzicielskiej, organizuje warunki następnego odrodzenia duszy, zapewniając jej ciało i okoliczności najbardziej sprzyjające jej rozwojowi duchowemu i spełnieniu boskiego zamysłu wobec ludzkości. Dzięki temu każda jednostka otrzymuje nieustanne szanse na zmiecenie nagromadzonego „pyłu” i zbliżenie się do ideału „Radosnego życia”. Ostatecznym celem nie jest ucieczka od cyklu odrodzeń, lecz oczyszczenie i udoskonalenie ducha przez kolejne życia, co w końcu przyczynia się do zbiorowej ewolucji duchowej ludzkości. Ta perspektywa przekształca śmierć z lękanego końca w pełną nadziei chwilę odnowy, istotny krok w trwającej wędrówce nauki i duchowego udoskonalania, zawsze w objęciach Boga Rodzica.",
+      "keyTerms": [
+        "Tama (dusza)",
+        "Ciągłość duchowa",
+        "Odrodzenie",
+        "Boskie prowadzenie",
+        "Wzrost duchowy",
+        "Brak nieba i piekła (w tradycyjnym rozumieniu)",
+        "Trwająca wędrówka"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q2-1",
+          "type": "multipleChoice",
+          "question": "Co dzieje się z duszą zaraz po śmierci w Tenrikyo?",
+          "options": [
+            "Trafia do określonego nieba lub piekła",
+            "Zostaje unicestwiona",
+            "Pozostaje pod bezpośrednią opieką i przewodnictwem Boga Rodzica",
+            "Błąka się bez celu"
+          ],
+          "correctAnswer": "Pozostaje pod bezpośrednią opieką i przewodnictwem Boga Rodzica",
+          "explanation": "Zmarła dusza pozostaje pod bezpośrednią, życzliwą opieką i przewodnictwem Boga Rodzica."
+        },
+        {
+          "id": "tenrikyo-q2-2",
+          "type": "multipleChoice",
+          "question": "Jaki jest ostateczny cel kolejnych odrodzeń w Tenrikyo?",
+          "options": [
+            "Całkowite wyrwanie się z cyklu",
+            "Zgromadzenie większego majątku",
+            "Oczyszczenie i udoskonalenie ducha oraz wkład w zbiorową ewolucję duchową",
+            "Zdobycie większej władzy"
+          ],
+          "correctAnswer": "Oczyszczenie i udoskonalenie ducha oraz wkład w zbiorową ewolucję duchową",
+          "explanation": "Ostatecznym celem nie jest ucieczka od cyklu odrodzeń, lecz oczyszczenie i udoskonalenie ducha przez kolejne życia, co przyczynia się do zbiorowej ewolucji duchowej ludzkości."
+        },
+        {
+          "id": "tenrikyo-q2-3",
+          "type": "multipleChoice",
+          "question": "Jak opisuje się chwilę śmierci w Tenrikyo?",
+          "options": [
+            "Jako gwałtowne zerwanie",
+            "Jako karę",
+            "Jako płynne i naturalne przejście, jak liść spadający z drzewa",
+            "Jako całkowite unicestwienie"
+          ],
+          "correctAnswer": "Jako płynne i naturalne przejście, jak liść spadający z drzewa",
+          "explanation": "Śmierć opisuje się jako płynne i naturalne przejście, podobne do liścia spadającego z drzewa albo dziecka wracającego do domu do kochającego rodzica."
+        },
+        {
+          "id": "tenrikyo-q2-4",
+          "type": "trueFalse",
+          "question": "Tenrikyo wierzy w stałe niebo lub piekło dla dusz po śmierci.",
+          "correctAnswer": "false",
+          "explanation": "Nie ma tu pojęcia sądu ani stałego miejsca przeznaczenia po życiu, takiego jak niebo czy piekło w tradycyjnym rozumieniu."
+        },
+        {
+          "id": "tenrikyo-q2-5",
+          "type": "trueFalse",
+          "question": "Bóg Rodzic organizuje warunki odrodzenia każdej duszy tak, by najlepiej wspierały jej rozwój duchowy.",
+          "correctAnswer": "true",
+          "explanation": "Bóg Rodzic, w nieskończonej miłości i mądrości rodzicielskiej, organizuje warunki następnego odrodzenia duszy, zapewniając ciało i okoliczności najbardziej sprzyjające jej rozwojowi duchowemu."
+        },
+        {
+          "id": "tenrikyo-q2-6",
+          "type": "trueFalse",
+          "question": "Dusza, czyli „tama”, ulega zniszczeniu, gdy oddziela się od ciała fizycznego w chwili śmierci.",
+          "correctAnswer": "false",
+          "explanation": "Oddzielenie nie jest unicestwieniem, lecz łaskawym uwolnieniem. Dusza pozostaje pod opieką Boga i jest przygotowywana do kolejnego wcielenia."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-joyous-life",
+      "title": "Cel: Radosne życie na tym świecie",
+      "order": 3,
+      "content": "W przeciwieństwie do wielu religii, które koncentrują się na zbawieniu lub błogim życiu pozagrobowym w odległej krainie, Tenrikyo kładzie główny nacisk na urzeczywistnienie „Radosnego życia” (Yoki Gurashi) tu i teraz, na tym świecie. „Radosne życie” nie jest jedynie stanem osobistego szczęścia, lecz zbiorową, wspólnotową egzystencją, cechującą się wzajemną pomocą, uczciwością, szczerością i powszechną miłością (hinokishin). Jest to świat, w którym cała ludzkość żyje w doskonałej harmonii, uznając wspólne pochodzenie jako dzieci Boga Rodzica. Śmierć jest więc ściśle związana z tym ziemskim dążeniem. Powtarzające się cykle odrodzeń nie mają na celu przedłużania cierpienia, lecz zapewnienie niekończących się szans, by jednostki doskonaliły swój charakter, przezwyciężały swój „pył” i uczyły się żyć zgodnie z zamysłem Boga. Każde życie jest okazją do zbliżenia się do ideału Radosnego życia. Gromadzenie dobrych czynów, akty bezinteresownej służby (hinokishin) i szczere starania o oczyszczenie umysłu bezpośrednio przyczyniają się do tworzenia warunków dla Radosnego życia, nie tylko dla siebie, lecz dla całej ludzkości. Nawet gdy ludzie doświadczają cierpienia lub przedwczesnej śmierci, traktuje się to jako formę boskiego prowadzenia lub rodzicielskiego pouczenia, skłaniającego do refleksji nad własnym „pyłem” i dokonania duchowych korekt. Cierpienie samo w sobie nie jest karą, lecz życzliwym popchnięciem ku samopoznaniu i wzrostowi, ostatecznie zmierzającym do prowadzenia całej ludzkości ku urzeczywistnieniu tego doskonałego, harmonijnego świata na Ziemi. „Życie pozagrobowe” w Tenrikyo jest więc nieustannym cyklem powrotów do życia, aż do osiągnięcia tej zbiorowej przemiany.",
+      "keyTerms": [
+        "Radosne życie (Yoki Gurashi)",
+        "Hinokishin",
+        "Wzajemna pomoc",
+        "Powszechna miłość",
+        "Ten świat",
+        "Zbiorowa przemiana",
+        "Boskie prowadzenie",
+        "Samooczyszczenie"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q3-1",
+          "type": "multipleChoice",
+          "question": "Na czym przede wszystkim koncentruje się Tenrikyo, jeśli chodzi o cel życia?",
+          "options": [
+            "Osiągnięciu niebiańskiego życia pozagrobowego",
+            "Urzeczywistnieniu „Radosnego życia” na tym świecie",
+            "Wyrwaniu się z cyklu odrodzeń",
+            "Zdobywaniu osobistej władzy"
+          ],
+          "correctAnswer": "Urzeczywistnieniu „Radosnego życia” na tym świecie",
+          "explanation": "Tenrikyo kładzie główny nacisk na urzeczywistnienie „Radosnego życia” tu i teraz, na tym świecie."
+        },
+        {
+          "id": "tenrikyo-q3-2",
+          "type": "multipleChoice",
+          "question": "Do czego odnosi się „hinokishin” w Tenrikyo?",
+          "options": [
+            "Do rodzaju medytacji",
+            "Do świętego pisma",
+            "Do aktów bezinteresownej służby i powszechnej miłości",
+            "Do rytualnej modlitwy"
+          ],
+          "correctAnswer": "Do aktów bezinteresownej służby i powszechnej miłości",
+          "explanation": "Hinokishin odnosi się do aktów bezinteresownej służby i powszechnej miłości, które przyczyniają się do Radosnego życia."
+        },
+        {
+          "id": "tenrikyo-q3-3",
+          "type": "multipleChoice",
+          "question": "Co charakteryzuje „Radosne życie” (Yoki Gurashi) w Tenrikyo?",
+          "options": [
+            "Indywidualne bogactwo i sukces",
+            "Ucieczkę od spraw świata",
+            "Wzajemną pomoc, uczciwość, szczerość i powszechną miłość",
+            "Samotną medytację"
+          ],
+          "correctAnswer": "Wzajemną pomoc, uczciwość, szczerość i powszechną miłość",
+          "explanation": "„Radosne życie” to zbiorowa, wspólnotowa egzystencja, cechująca się wzajemną pomocą, uczciwością, szczerością i powszechną miłością."
+        },
+        {
+          "id": "tenrikyo-q3-4",
+          "type": "trueFalse",
+          "question": "Cierpienie i przedwczesna śmierć są w Tenrikyo postrzegane jako kary.",
+          "correctAnswer": "false",
+          "explanation": "Nawet gdy ludzie doświadczają cierpienia lub przedwczesnej śmierci, traktuje się to jako formę boskiego prowadzenia lub rodzicielskiego pouczenia, skłaniającego do refleksji nad „pyłem” i korekt duchowych."
+        },
+        {
+          "id": "tenrikyo-q3-5",
+          "type": "trueFalse",
+          "question": "Powtarzające się cykle odrodzeń w Tenrikyo mają na celu przedłużanie cierpienia.",
+          "correctAnswer": "false",
+          "explanation": "Powtarzające się cykle odrodzeń nie mają na celu przedłużania cierpienia, lecz zapewnienie niekończących się szans na doskonalenie charakteru, przezwyciężanie „pyłu” i życie zgodnie z zamysłem Boga."
+        },
+        {
+          "id": "tenrikyo-q3-6",
+          "type": "trueFalse",
+          "question": "Radosne życie dotyczy przede wszystkim osiągnięcia osobistego szczęścia.",
+          "correctAnswer": "false",
+          "explanation": "Radosne życie nie jest jedynie stanem osobistego szczęścia, lecz zbiorową egzystencją, w której cała ludzkość żyje w doskonałej harmonii."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-spiritual-evolution",
+      "title": "Ewolucja duchowa i Królestwo Boże",
+      "order": 4,
+      "content": "Kluczowym elementem eschatologii Tenrikyo jest pojęcie „zbiorowej ewolucji duchowej”. Nie chodzi tu wyłącznie o indywidualne oświecenie czy zbawienie, lecz o to, by cała ludzkość rozwijała się duchowo wspólnie, przekształcając świat w „królestwo boże” – świat „Kanrodai” (Słodkiej Rosy). Ten idealny świat, opisywany jako najpełniejsze urzeczywistnienie Radosnego życia, to miejsce, w którym wszyscy ludzie żyją w doskonałej harmonii, wolni od choroby, cierpienia i konfliktów, uznając Boga Rodzica za wspólne źródło. Każde indywidualne życie, w tym każde odrodzenie, stanowi niezbędny krok w tym wielkim, rozwijającym się planie Boga Rodzica. Kolejne odrodzenia traktuje się jako powtarzające się szanse dla duszy, by jeszcze bardziej się oczyściła, zrzuciła nagromadzony „pył” i pielęgnowała takie cnoty jak szczerość, uczciwość i wzajemna pomoc. Każde pozytywne działanie, każdy wysiłek, by zmieść zanieczyszczenia umysłu, przyczynia się nie tylko do osobistego udoskonalenia duchowego, ale – co najważniejsze – do zbiorowej dojrzałości duchowej ludzkości. Boski zamysł polega na tym, by ludzkość doszła do stanu, w którym będzie w pełni rozumieć wolę Boga i na nią odpowiadać, tworząc świat, w którym boska opatrzność płynie bez przeszkód. W tym kontekście śmierć jest po prostu chwilową pauzą, powrotem w objęcia Boga, zanim dusza zostanie ponownie wysłana z nowym ciałem i nowymi okolicznościami, optymalnie dostosowanymi do kontynuowania jej własnej i zbiorowej wędrówki duchowej. Życie pozagrobowe jest więc ciągłym, celowym cyklem uczestnictwa w trwającym dziele stworzenia Boga i urzeczywistnianiu doskonałego świata na Ziemi, a nie ucieczką do transcendentnej krainy.",
+      "keyTerms": [
+        "Zbiorowa ewolucja duchowa",
+        "Królestwo boże",
+        "Kanrodai (Słodka Rosa)",
+        "Dojrzałość duchowa",
+        "Kolejne odrodzenia",
+        "Boża opatrzność",
+        "Trwające dzieło stworzenia Boga"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q4-1",
+          "type": "multipleChoice",
+          "question": "Jaki jest ostateczny cel „zbiorowej ewolucji duchowej” w Tenrikyo?",
+          "options": [
+            "Indywidualne zbawienie w niebie",
+            "Ucieczka od wszelkiego cierpienia",
+            "Przekształcenie świata w „królestwo boże”",
+            "Osiągnięcie osobistego bogactwa"
+          ],
+          "correctAnswer": "Przekształcenie świata w „królestwo boże”",
+          "explanation": "Ostatecznym celem jest przekształcenie świata w „królestwo boże” – świat Kanrodai (Słodkiej Rosy), w którym wszyscy ludzie żyją w doskonałej harmonii."
+        },
+        {
+          "id": "tenrikyo-q4-2",
+          "type": "multipleChoice",
+          "question": "Czym jest „Kanrodai”?",
+          "options": [
+            "Świętym rytuałem",
+            "Rodzajem ofiary",
+            "Nazwą boskiego królestwa na Ziemi",
+            "Konkretnym świętym tekstem"
+          ],
+          "correctAnswer": "Nazwą boskiego królestwa na Ziemi",
+          "explanation": "Świat „Kanrodai” (Słodkiej Rosy) to idealny świat, opisywany jako najpełniejsze urzeczywistnienie Radosnego życia, w którym wszyscy żyją w doskonałej harmonii."
+        },
+        {
+          "id": "tenrikyo-q4-3",
+          "type": "multipleChoice",
+          "question": "Jak Tenrikyo postrzega cel kolejnych odrodzeń?",
+          "options": [
+            "Jako karę za dawne grzechy",
+            "Jako przypadkowe zdarzenia",
+            "Jako powtarzające się szanse na duchowe oczyszczenie i wzrost",
+            "Jako sposób na gromadzenie majątku"
+          ],
+          "correctAnswer": "Jako powtarzające się szanse na duchowe oczyszczenie i wzrost",
+          "explanation": "Kolejne odrodzenia traktuje się jako powtarzające się szanse dla duszy, by się oczyściła, zrzuciła nagromadzony „pył” i pielęgnowała cnoty."
+        },
+        {
+          "id": "tenrikyo-q4-4",
+          "type": "trueFalse",
+          "question": "Każde indywidualne życie uchodzi w Tenrikyo za nieistotne dla zbiorowej ewolucji duchowej.",
+          "correctAnswer": "false",
+          "explanation": "Każde indywidualne życie, w tym każde odrodzenie, stanowi niezbędny krok w wielkim, rozwijającym się planie Boga Rodzica, przyczyniając się do zbiorowej dojrzałości duchowej."
+        },
+        {
+          "id": "tenrikyo-q4-5",
+          "type": "trueFalse",
+          "question": "Królestwo boże w Tenrikyo będzie wolne od choroby, cierpienia i konfliktów.",
+          "correctAnswer": "true",
+          "explanation": "Idealny świat opisuje się jako miejsce, w którym wszyscy żyją w doskonałej harmonii, wolni od choroby, cierpienia i konfliktów, uznając Boga Rodzica za wspólne źródło."
+        },
+        {
+          "id": "tenrikyo-q4-6",
+          "type": "trueFalse",
+          "question": "W Tenrikyo śmierć jest postrzegana jako ucieczka do transcendentnej krainy.",
+          "correctAnswer": "false",
+          "explanation": "Śmierć jest po prostu chwilową pauzą, zanim dusza zostanie ponownie wysłana, by kontynuować uczestnictwo w dziele stworzenia Boga i urzeczywistnianiu doskonałego świata na Ziemi, a nie ucieczką do transcendentnej krainy."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-unseen-guidance",
+      "title": "Niewidzialne prowadzenie: cuda i boża opatrzność",
+      "order": 5,
+      "content": "W Tenrikyo droga ku Radosnemu życiu i szerszej zbiorowej ewolucji duchowej nie pozostawia się wyłącznie ludzkim wysiłkom. Jest ona głęboko kształtowana przez nieustanną, życzliwą interwencję Boga Rodzica, rozumianą jako „boża opatrzność” lub „niewidzialne prowadzenie”. To boże prowadzenie jest obecne w każdym aspekcie istnienia, przejawiając się zarówno w subtelny, jak i w wyraźny sposób. Każde zdarzenie, zarówno pozornie dobre, jak i złe, interpretuje się jako przejaw rodzicielskiej miłości Boga, służący jako lekcja lub popchnięcie ku duchowemu udoskonaleniu. Cuda, choć nie poszukuje się ich dla nich samych, uznaje się za wyraźne znaki aktywnego zaangażowania Boga i Jego życzliwości, ukazujące boską moc uzdrawiania, ochrony i prowadzenia. Nie są to nadprzyrodzone przerwania praw natury, lecz naturalne działania opatrzności Boga, postrzegane jako niezwykłe z powodu ludzkich ograniczeń w rozumieniu boskich dróg. Na przykład nagłe wyzdrowienie po szczerej modlitwie i introspekcji lub niespodziewane rozwiązanie trudnego problemu mogą być uznane za bezpośrednie przejawy Bożego prowadzenia. Nawet cierpienie, choroba czy niepowodzenia – łącznie z samym doświadczeniem śmierci – postrzega się zasadniczo jako „rodzicielskie prowadzenie” lub „ostrzeżenia” (oshie) od Boga Rodzica, mające skłaniać do samorefleksji i „zmiatania” „pyłu umysłu”. Nie są one karami, lecz współczującymi lekcjami, które pomagają ludziom korygować postawy i zachowania, przybliżając ich do drogi Radosnego życia i przyczyniając się do oczyszczenia świata. Takie rozumienie budzi głębokie poczucie wdzięczności i zaufania wobec Boga Rodzica, przemieniając wyzwania w szanse na rozwój duchowy i potwierdzając ciągłą, pełną miłości relację między ludzkością a jej boskim źródłem, nawet przez cykle odrodzeń.",
+      "keyTerms": [
+        "Boża opatrzność",
+        "Niewidzialne prowadzenie",
+        "Cuda",
+        "Rodzicielskie prowadzenie (oshie)",
+        "Duchowe udoskonalenie",
+        "Samorefleksja",
+        "Wdzięczność",
+        "Aktywne zaangażowanie Boga"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q5-1",
+          "type": "multipleChoice",
+          "question": "Jak w Tenrikyo postrzega się cuda?",
+          "options": [
+            "Jako nadprzyrodzone przerwania praw natury",
+            "Jako znaki ludzkiej mocy",
+            "Jako wyraźne znaki aktywnego zaangażowania Boga i Jego życzliwości",
+            "Jako przypadkowe zdarzenia"
+          ],
+          "correctAnswer": "Jako wyraźne znaki aktywnego zaangażowania Boga i Jego życzliwości",
+          "explanation": "Cuda uznaje się za wyraźne znaki aktywnego zaangażowania Boga i Jego życzliwości, ukazujące boską moc uzdrawiania, ochrony i prowadzenia."
+        },
+        {
+          "id": "tenrikyo-q5-2",
+          "type": "multipleChoice",
+          "question": "Czym jest „boża opatrzność” w Tenrikyo?",
+          "options": [
+            "Zbiorem surowych zasad do przestrzegania",
+            "Przypadkowymi zdarzeniami w życiu",
+            "Nieustanną, życzliwą interwencją Boga Rodzica w każdym aspekcie istnienia",
+            "Formą ludzkiego przeznaczenia"
+          ],
+          "correctAnswer": "Nieustanną, życzliwą interwencją Boga Rodzica w każdym aspekcie istnienia",
+          "explanation": "Boża opatrzność to nieustanna, życzliwa interwencja Boga Rodzica, obecna w każdym aspekcie istnienia, prowadząca ludzkość ku duchowemu udoskonaleniu."
+        },
+        {
+          "id": "tenrikyo-q5-3",
+          "type": "multipleChoice",
+          "question": "Jak nazywa się cierpienie i niepowodzenia, gdy są postrzegane jako boskie prowadzenie w Tenrikyo?",
+          "options": [
+            "Karma",
+            "Grzech",
+            "Oshie (rodzicielskie prowadzenie lub ostrzeżenia)",
+            "Pech"
+          ],
+          "correctAnswer": "Oshie (rodzicielskie prowadzenie lub ostrzeżenia)",
+          "explanation": "Cierpienie, choroba i niepowodzenia postrzega się zasadniczo jako „rodzicielskie prowadzenie” lub „ostrzeżenia” (oshie) od Boga Rodzica."
+        },
+        {
+          "id": "tenrikyo-q5-4",
+          "type": "trueFalse",
+          "question": "Cierpienie i choroba są w Tenrikyo uznawane za kary od Boga Rodzica.",
+          "correctAnswer": "false",
+          "explanation": "Nawet cierpienie, choroba czy niepowodzenia – łącznie z samym doświadczeniem śmierci – postrzega się jako „ostrzeżenia” (oshie) od Boga Rodzica, mające skłaniać do samorefleksji. Nie są one karami, lecz współczującymi lekcjami."
+        },
+        {
+          "id": "tenrikyo-q5-5",
+          "type": "trueFalse",
+          "question": "Cuda w Tenrikyo poszukuje się dla nich samych.",
+          "correctAnswer": "false",
+          "explanation": "Cudów, choć nie poszukuje się ich dla nich samych, uznaje się za wyraźne znaki aktywnego zaangażowania Boga i Jego życzliwości."
+        },
+        {
+          "id": "tenrikyo-q5-6",
+          "type": "trueFalse",
+          "question": "Każde zdarzenie w życiu, dobre czy złe, jest w Tenrikyo interpretowane jako przejaw rodzicielskiej miłości Boga.",
+          "correctAnswer": "true",
+          "explanation": "Każde zdarzenie, zarówno pozornie dobre, jak i złe, interpretuje się jako przejaw rodzicielskiej miłości Boga, służący jako lekcja lub popchnięcie ku duchowemu udoskonaleniu."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "tenrikyo-mastery",
+    "title": "Test mistrzowski: Tenrikyo",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "tenrikyo-mt-q1",
+        "type": "multipleChoice",
+        "question": "Jak Tenrikyo postrzega śmierć?",
+        "options": [
+          "Jako ostateczny sąd",
+          "Jako zwrot pożyczonego ciała Bogu Rodzicowi",
+          "Jako karę za grzechy",
+          "Jako koniec istnienia"
+        ],
+        "correctAnswer": "Jako zwrot pożyczonego ciała Bogu Rodzicowi",
+        "explanation": "Tenrikyo widzi w śmierci zwrot „pożyczonego ciała” Bogu Rodzicowi, tymczasowy powrót i przygotowanie do nowego początku."
+      },
+      {
+        "id": "tenrikyo-mt-q2",
+        "type": "trueFalse",
+        "question": "Przedwczesną śmierć w Tenrikyo przypisuje się przypadkowi.",
+        "correctAnswer": "false",
+        "explanation": "Przedwczesna śmierć wynika z gromadzenia się „pyłu” w umyśle, czyli negatywnych myśli i postaw, które psują boski dar."
+      },
+      {
+        "id": "tenrikyo-mt-q3",
+        "type": "multipleChoice",
+        "question": "Na czym przede wszystkim koncentruje się Tenrikyo, jeśli chodzi o sens życia?",
+        "options": [
+          "Na osiągnięciu niebiańskiego życia pozagrobowego",
+          "Na urzeczywistnieniu „Radosnego życia” na tym świecie",
+          "Na wyrwaniu się z cyklu odrodzeń",
+          "Na zdobywaniu osobistej władzy"
+        ],
+        "correctAnswer": "Na urzeczywistnieniu „Radosnego życia” na tym świecie",
+        "explanation": "Tenrikyo kładzie główny nacisk na urzeczywistnienie „Radosnego życia” tu i teraz, na tym świecie."
+      },
+      {
+        "id": "tenrikyo-mt-q4",
+        "type": "matching",
+        "question": "Dopasuj pojęcie Tenrikyo do jego opisu:",
+        "pairs": [
+          {
+            "left": "Pożyczone ciało",
+            "right": "Ludzka postać użyczona przez Boga Rodzica"
+          },
+          {
+            "left": "Pył umysłu",
+            "right": "Negatywne myśli powodujące przedwczesną śmierć"
+          },
+          {
+            "left": "Radosne życie",
+            "right": "Ludzkość żyjąca w harmonii, jak zamierzył Bóg"
+          },
+          {
+            "left": "Odejście ku odrodzeniu",
+            "right": "Powrót duszy w objęcia Boga po nowe ciało"
+          }
+        ],
+        "correctAnswer": [
+          "Pożyczone ciało",
+          "Ludzka postać użyczona przez Boga Rodzica",
+          "Pył umysłu",
+          "Negatywne myśli powodujące przedwczesną śmierć",
+          "Radosne życie",
+          "Ludzkość żyjąca w harmonii, jak zamierzył Bóg",
+          "Odejście ku odrodzeniu",
+          "Powrót duszy w objęcia Boga po nowe ciało"
+        ],
+        "explanation": "To kluczowe pojęcia w rozumieniu życia i śmierci w Tenrikyo."
+      },
+      {
+        "id": "tenrikyo-mt-q5",
+        "type": "multipleChoice",
+        "question": "Co dzieje się z duszą zaraz po śmierci w Tenrikyo?",
+        "options": [
+          "Trafia do określonego nieba lub piekła",
+          "Zostaje unicestwiona",
+          "Pozostaje pod bezpośrednią opieką i przewodnictwem Boga Rodzica",
+          "Błąka się bez celu"
+        ],
+        "correctAnswer": "Pozostaje pod bezpośrednią opieką i przewodnictwem Boga Rodzica",
+        "explanation": "Zmarła dusza pozostaje pod bezpośrednią, życzliwą opieką i przewodnictwem Boga Rodzica."
+      },
+      {
+        "id": "tenrikyo-mt-q6",
+        "type": "trueFalse",
+        "question": "Tenrikyo wierzy w stałe niebo lub piekło dla dusz po śmierci.",
+        "correctAnswer": "false",
+        "explanation": "Nie ma tu pojęcia sądu ani stałego miejsca przeznaczenia po życiu, takiego jak niebo czy piekło w tradycyjnym rozumieniu."
+      },
+      {
+        "id": "tenrikyo-mt-q7",
+        "type": "multipleChoice",
+        "question": "Jaki jest ostateczny cel „zbiorowej ewolucji duchowej” w Tenrikyo?",
+        "options": [
+          "Indywidualne zbawienie w niebie",
+          "Ucieczka od wszelkiego cierpienia",
+          "Przekształcenie świata w „królestwo boże”",
+          "Osiągnięcie osobistego bogactwa"
+        ],
+        "correctAnswer": "Przekształcenie świata w „królestwo boże”",
+        "explanation": "Ostatecznym celem jest przekształcenie świata w „królestwo boże” – świat Kanrodai (Słodkiej Rosy), gdzie wszyscy żyją w doskonałej harmonii."
+      },
+      {
+        "id": "tenrikyo-mt-q8",
+        "type": "trueFalse",
+        "question": "Cierpienie i choroba są w Tenrikyo uznawane za kary od Boga Rodzica.",
+        "correctAnswer": "false",
+        "explanation": "Nawet cierpienie, choroba czy niepowodzenia – łącznie z samym doświadczeniem śmierci – postrzega się jako „ostrzeżenia” (oshie) od Boga Rodzica, mające skłaniać do samorefleksji. Nie są one karami, lecz współczującymi lekcjami."
+      },
+      {
+        "id": "tenrikyo-mt-q9",
+        "type": "multipleChoice",
+        "question": "Jak w Tenrikyo postrzega się cuda?",
+        "options": [
+          "Jako nadprzyrodzone przerwania praw natury",
+          "Jako znaki ludzkiej mocy",
+          "Jako wyraźne znaki aktywnego zaangażowania Boga i Jego życzliwości",
+          "Jako przypadkowe zdarzenia"
+        ],
+        "correctAnswer": "Jako wyraźne znaki aktywnego zaangażowania Boga i Jego życzliwości",
+        "explanation": "Cuda uznaje się za wyraźne znaki aktywnego zaangażowania Boga i Jego życzliwości, ukazujące boską moc uzdrawiania, ochrony i prowadzenia."
+      },
+      {
+        "id": "tenrikyo-mt-q10",
+        "type": "multipleChoice",
+        "question": "Czym jest „boża opatrzność” w Tenrikyo?",
+        "options": [
+          "Zbiorem surowych zasad do przestrzegania",
+          "Przypadkowymi zdarzeniami w życiu",
+          "Nieustanną, życzliwą interwencją Boga Rodzica w każdym aspekcie istnienia",
+          "Formą ludzkiego przeznaczenia"
+        ],
+        "correctAnswer": "Nieustanną, życzliwą interwencją Boga Rodzica w każdym aspekcie istnienia",
+        "explanation": "Boża opatrzność to nieustanna, życzliwa interwencja Boga Rodzica, obecna w każdym aspekcie istnienia, prowadząca ludzkość ku duchowemu udoskonaleniu."
+      }
+    ]
+  }
+}

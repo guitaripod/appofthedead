@@ -1,0 +1,745 @@
+{
+  "id": "hinduism",
+  "name": "Hindúismi",
+  "description": "Kannaðu hina eilífu endurkomu í hindúisma, skildu hringrás Samsara, hlutverk karma, ferðina um mismunandi tilverusvið og endanlega frelsun, Moksha.",
+  "icon": "om",
+  "color": "#FF9933",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "hinduism-intro",
+      "title": "Hindúismi: Eilíf endurkoma og kosmíski dansinn",
+      "order": 1,
+      "content": "Hindúísk heimsfræði lítur á tilveruna sem óendanlegt, takmarkalaust haf meðvitundar (Brahman), þar sem einstakar sálir (Atman) rísa upp sem tímabundnar, aðgreindar öldur sem að lokum renna aftur saman við hafið mikla. Dauðinn er í þessu samhengi ekki tortíming heldur grundvallarskipti, þegar líkaminn er losaður og sálin heldur áfram för sinni. Leið þessarar ferðar mótast flókið af þremur lykilþáttum: uppsöfnuðu karma yfir óteljandi fyrri líf, ríkjandi meðvitundarástandi á þeirri nákvæmu stund sem dauðinn á sér stað og virkni ýmissa helgisiða sem ástvinir hinna látnu annast. Hin forna ritning, Garuda Purana, grundvallarrit í hindúískri dauðafræði, lýsir þrettán daga umskiptatímabili eftir andlátið. Á þessum mikilvæga tíma byggir sálin sem hefur losnað við líkamann, oft kölluð „preta“ eða draugur, nýjan fínan líkama (linga sharira) úr fórnum á borð við pindas (hrísgrjónakúlur) og vatn sem lifandi ættingjar færa. Talið er að þessar fórnir næri hina látnu sál og greiði för hennar um hin ósýnilegu tilverusvið, svo hún geti haldið áfram til nýrrar holdgunar. Gæði og einlægni þessara helgiathafna eftir dauðann eru talin skipta sköpum til að tryggja greiðari og hagstæðari leið hins látna. Þetta flókna kerfi undirstrikar djúp tengsl lifandi og dauðra og hversu mikil áhrif gjörðir og ásetningur, bæði í lífinu og eftir það, hafa á hið stöðuga ferðalag sálarinnar.",
+      "keyTerms": [
+        "Samsara",
+        "Karma",
+        "Moksha",
+        "Garuda Purana",
+        "Fínlíkami",
+        "Atman",
+        "Brahman",
+        "Preta",
+        "Linga Sharira",
+        "Pindas"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvað ákvarðar fyrst og fremst för sálarinnar eftir dauðann í hindúisma?",
+          "options": [
+            "Einungis karma",
+            "Einungis helgisiðir sem ástvinir framkvæma",
+            "Karma, meðvitundarástand við dauðann og helgisiðir sem ástvinir framkvæma",
+            "Auðurinn sem safnaðist á lífsleiðinni"
+          ],
+          "correctAnswer": "Karma, meðvitundarástand við dauðann og helgisiðir sem ástvinir framkvæma",
+          "explanation": "Við dauðann veltur för sálarinnar á mörgum þáttum: karma sem safnast yfir mörg líf, meðvitundarástandi á andlátsstundinni og helgisiðum sem ástvinir framkvæma."
+        },
+        {
+          "id": "hinduism-q1-2",
+          "type": "trueFalse",
+          "question": "Í hindúískri heimsfræði eru einstakar sálir varanlegar, óbreytanlegar einingar sem eru aðskildar frá Brahman.",
+          "correctAnswer": "false",
+          "explanation": "Hindúísk heimsfræði lítur á einstakar sálir sem öldur sem rísa tímabundið áður en þær renna aftur saman við heildina, sem sýnir óvarandi og samtengt eðli þeirra við Brahman."
+        },
+        {
+          "id": "hinduism-q1-3",
+          "type": "multipleChoice",
+          "question": "Samkvæmt Garuda Purana, hver er tilgangur þrettán daga umskiptatímabilsins eftir dauðann?",
+          "options": [
+            "Að sálin nái Moksha á augabragði",
+            "Að sálin byggi fínan líkama úr fórnum",
+            "Að Yama dæmi sálina strax",
+            "Að sálin gangi inn í eilíft paradís"
+          ],
+          "correctAnswer": "Að sálin byggi fínan líkama úr fórnum",
+          "explanation": "Garuda Purana lýsir þrettán daga umskiptum þar sem sálin byggir fínan líkama úr fórnum ættingja sinna, sem greiðir för hennar."
+        },
+        {
+          "id": "hinduism-q1-4",
+          "type": "trueFalse",
+          "question": "Dauðinn er í hindúisma talinn algjör tortíming sálarinnar.",
+          "correctAnswer": "false",
+          "explanation": "Dauðinn er í þessu samhengi ekki tortíming heldur grundvallarskipti, þegar líkaminn er losaður og sálin heldur áfram för sinni."
+        },
+        {
+          "id": "hinduism-q1-5",
+          "type": "multipleChoice",
+          "question": "Hvað eru „pindas“ í hindúískum dauðasiðum?",
+          "options": [
+            "Helgar möntrur",
+            "Hrísgrjónakúlur sem færðar eru hinum látna",
+            "Líkbál",
+            "Heilagt vatn"
+          ],
+          "correctAnswer": "Hrísgrjónakúlur sem færðar eru hinum látna",
+          "explanation": "Á þessum mikilvæga tíma byggir sálin sem hefur losnað við líkamann, oft kölluð „preta“ eða draugur, nýjan fínan líkama (linga sharira) úr fórnum á borð við pindas (hrísgrjónakúlur) og vatn."
+        },
+        {
+          "id": "hinduism-q1-6",
+          "type": "trueFalse",
+          "question": "Sálin (Atman) er talin tímabundin alda sem rís upp úr hafi meðvitundarinnar (Brahman).",
+          "correctAnswer": "true",
+          "explanation": "Hindúísk heimsfræði lítur á tilveruna sem óendanlegt, takmarkalaust haf meðvitundar (Brahman), þar sem einstakar sálir (Atman) rísa upp sem tímabundnar, aðgreindar öldur."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-yamas-court",
+      "title": "Dómur Yama og kosmísk úttekt dharma",
+      "order": 2,
+      "content": "Yama, sem er tignaður sem Vaivasvata, sonur Surya (sólguðsins), ber þann virðulega og ógnvekjandi titil að vera fyrsta dauðlega veran sem fór veginn til lífsins eftir dauðann. Þessi einstaka ferð veitti honum djúpa þekkingu á dauða og endurfæðingu og gerði hann að réttmætum stjórnanda hinna látnu. Í stranga dómstól hans í Yamaloka, bústað hinna dauðu, aðstoðar Yama nákvæman bókhaldara sinn, Chitragupta. Chitragupta er falin sú gríðarlega ábyrgð að halda fullkomnar kosmískar skrár, sem kallast „Akashic-skrárnar“ eða „Bók Chitragupta“, og skrá hverja einustu gjörð, hugsun og orð (karma) allra skynjandi vera á allri þeirra ævi. Við andlátið leggur sálin af stað í hættulega ferð til Yamaloka, sem oft er lýst sem fullri af áskorunum. Ein þekktasta hindrunin er Vaitarani-fljótið, ógurlegt og hræðilegt fljót úr blóði, gröftur og óhreinindum, fullt af rándýrum skepnum. Dyggar sálir, sem skráin yfir karma þeirra er hrein, eiga að komast yfir fljótið með einstakri auðveldni, oft með aðstoð guðlegra leiðsögumanna eða jafnvel með því að breytast í fugla og fljúga yfir það. Syndarar hins vegar berjast þar af mikilli áreynslu, drukkna oft eða eru pyndaðir af íbúum fljótsins, og ferð þeirra endurspeglar beint þau misgjörðir sem þeir hafa safnað. Þegar sálin er komin fyrir dómstól Yama fær hún óhlutdrægan dóm. Þar er henni sýndur „Sannleiksspegillinn“ (Dharma-darshana), dularfullur gripur sem endurspeglar af fullkominni nákvæmni alla fortíð sálarinnar, afhjúpar hverja hugsun, hverja leyndu löngun og hverja gjörð og sviptir burt alla sjálfsblekkingu. Þessi kosmíska úttekt fer fram af algjörri sanngirni, án fordóma og tilfinninga. Út frá þessari ítarlegu og óbreytanlegu skrá, og þeirri sjálfsvitund sem spegillinn vekur, er ákvörðuð sú áfangastaður sálarinnar sem síðar verður innan hins flókna vefjar Samsara. Þessi áfangastaður getur verið allt frá tímabundinni dvöl í Svarga (himneskum tilverusviðum) eða Naraka (helvítislegum tilverusviðum) til tafarlausrar endurfæðingar í nýju jarðnesku formi, allt eftir nákvæmu jafnvægi verðleika og misgjörða í karma.",
+      "keyTerms": [
+        "Yama",
+        "Chitragupta",
+        "Yamaloka",
+        "Vaitarani-fljótið",
+        "Sannleiksspegillinn (Dharma-darshana)",
+        "Akashic-skrárnar",
+        "Karma",
+        "Dharma"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q2-1",
+          "type": "multipleChoice",
+          "question": "Hver er nákvæmi bókhaldarinn sem heldur fullkomnar kosmískar skrár í dómstól Yama?",
+          "options": [
+            "Yama sjálfur",
+            "Chitragupta",
+            "Indra",
+            "Brahma"
+          ],
+          "correctAnswer": "Chitragupta",
+          "explanation": "Yama stýrir dómi hinna dauðu ásamt bókhaldara sínum Chitragupta, sem heldur fullkomnar skrár í kosmísku bókinni."
+        },
+        {
+          "id": "hinduism-q2-2",
+          "type": "trueFalse",
+          "question": "Vaitarani-fljótið er auðvelt yfirferðar fyrir allar sálir, óháð fyrri gjörðum þeirra.",
+          "correctAnswer": "false",
+          "explanation": "Dyggar sálir komast yfir Vaitarani-fljótið með auðveldum hætti, en syndarar berjast í gegnum blóð og gröft, sem sýnir beina afleiðingu karma."
+        },
+        {
+          "id": "hinduism-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvað er „Sannleiksspegillinn“ (Dharma-darshana) notaður við í dómstól Yama?",
+          "options": [
+            "Til að endurspegla framtíðarlíf",
+            "Til að sýna sálinni fortíð hennar og hverja hugsun og leynda löngun",
+            "Til að veita hinum látnu óskir",
+            "Til að ákvarða hver sé verðugur eilífs lífs"
+          ],
+          "correctAnswer": "Til að sýna sálinni fortíð hennar og hverja hugsun og leynda löngun",
+          "explanation": "Í dómstól Yama sér sálin alla ævi sína í sannleiksspeglinum, þar sem hver hugsun og leynd löngun kemur í ljós."
+        },
+        {
+          "id": "hinduism-q2-4",
+          "type": "trueFalse",
+          "question": "Yama var fyrsta dauðlega veran sem fór veginn til lífsins eftir dauðann.",
+          "correctAnswer": "true",
+          "explanation": "Yama, sem er tignaður sem Vaivasvata, sonur Surya (sólguðsins), ber þann virðulega og ógnvekjandi titil að vera fyrsta dauðlega veran sem fór veginn til lífsins eftir dauðann."
+        },
+        {
+          "id": "hinduism-q2-5",
+          "type": "multipleChoice",
+          "question": "Hvað gerist um dyggar sálir þegar þær fara yfir Vaitarani-fljótið?",
+          "options": [
+            "Þær berjast af mikilli áreynslu",
+            "Þær drukkna í fljótinu",
+            "Þær komast yfir með auðveldum hætti, oft með aðstoð eða breyttar í fugla",
+            "Þær verða að bíða eftir dómi"
+          ],
+          "correctAnswer": "Þær komast yfir með auðveldum hætti, oft með aðstoð eða breyttar í fugla",
+          "explanation": "Dyggar sálir, sem skráin yfir karma þeirra er hrein, eiga að komast yfir fljótið með einstakri auðveldni, oft með aðstoð guðlegra leiðsögumanna eða jafnvel með því að breytast í fugla."
+        },
+        {
+          "id": "hinduism-q2-6",
+          "type": "trueFalse",
+          "question": "Hægt er að breyta eða lagfæra skrár Chitragupta eftir að þær hafa verið skrifaðar.",
+          "correctAnswer": "false",
+          "explanation": "Út frá þessari ítarlegu og óbreytanlegu skrá, og þeirri sjálfsvitund sem spegillinn vekur, er ákvörðuð sú áfangastaður sálarinnar sem síðar verður innan hins flókna vefjar Samsara."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-svarga-naraka",
+      "title": "Svarga og Naraka: Tímabundin tilverusvið karmísks gagnkvæmis",
+      "order": 3,
+      "content": "Í hindúisma eru Svarga (himneskir tilverusvið) og Naraka (helvítislegir tilverusvið) ekki eilífir áfangastaðir heldur tímabundnir bústaðir, líkt og kosmískar biðstofur eða hreinsunarmiðstöðvar, þar sem sálir upplifa hlutfallslegar afleiðingar góðs eða slæms karma. Svarga spannar mörg stig paradísar, hvert með sífellt fágaðri og tignarlegri upplifunum í samræmi við uppsafnaða andlega verðleika. Þekktast er Himnaríki Indra (Indraloka eða Svargaloka), tilverusvið óendanlegrar skynjunar, guðdómlegrar tónlistar, himneskra nymfa (Apsaras) og gnægðar gleði, sem þeir njóta sem unnu góð verk, gáfu ölmusu og fylgdu dharma. Hærri tilverusvið, eins og Mahar-loka, Jana-loka, Tapo-loka og loks Brahmaloka (bústaður Brahma), bjóða upp á sífellt lúmskari og vitsmunalegri gleði, og bjóða að lokum upp á að dvelja nærri skaparanum og njóta mikils friðar og þekkingar. Mikilvægur þáttur hindúískrar dauðafræði er þó sá að jafnvel þessi blessuðu ástand eru forgengileg. Sálir dvelja í Svarga aðeins þar til jákvæðir verðleikar þeirra (punya) eru fullkomlega uppurnir. Þegar karma-jafnvægið snýst, sökkva þær niður, oft til að fæðast á jörðinni eða jafnvel á lægri tilverusviðum, sem endurspeglar hringrásareðli tilverunnar. Á móti kemur að Naraka samanstendur af tuttugu og átta ólíkum helvítum, sem hvert er nákvæmlega sniðið að tilteknum syndum, þannig að afleiðingar hverrar misgjörðar eru nákvæmar og réttlátar. Kumbhipaka er til dæmis óttalegt helvíti ætlað þeim sem hafa framið öfgafullt grimmdarverk, eins og að sjóða dýr lifandi, og þar eru sálirnar sjálfar soðnar í olíu. Önnur Naraka eru meðal annars Raurava fyrir lygara, Maharaurava fyrir eigingjarna, Tamisra fyrir þá sem stálu auði annarra og Andhatamisra fyrir svikula. Þessi helvíti eru ekki staðir eilífrar fordæmingar í skilningi Abrahamstrúarbragða, heldur leiðréttingarstofnanir þar sem sálir þjást ákaflega til að hreinsa sig af neikvæðum karmískum skuldum. Lengd og styrkur þjáningarinnar í hverju Naraka er beint í hlutfalli við alvarleika misgjörðanna. Þegar neikvæða karmað (papa) hefur verið hreinsað út er sálin leyst úr Naraka og fæðist venjulega aftur til nýrrar jarðnesku tilveru, oft við verri aðstæður, til að halda áfram karmískri för sinni. Bæði Svarga og Naraka þjóna sem öflug fælingarmátt gegn ranglátu athæfi og hvatning til dyggðugs lífernis, og þau undirstrika óumflýjanleg lögmál karma.",
+      "keyTerms": [
+        "Svarga",
+        "Naraka",
+        "Himnaríki Indra (Indraloka)",
+        "Brahmaloka",
+        "Kumbhipaka",
+        "Tímabundin helvíti",
+        "Karmísk skuld",
+        "Punya",
+        "Papa",
+        "Apsaras",
+        "Mahar-loka",
+        "Jana-loka",
+        "Tapo-loka",
+        "Raurava",
+        "Maharaurava",
+        "Tamisra",
+        "Andhatamisra"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q3-1",
+          "type": "multipleChoice",
+          "question": "Eru paradísir Svarga eilífir áfangastaðir í hindúisma?",
+          "options": [
+            "Já, alltaf",
+            "Nei, þær enda þegar uppsafnaðir verðleikar eru uppurnir",
+            "Aðeins fyrir dyggustu sálirnar",
+            "Aðeins í Brahmaloka"
+          ],
+          "correctAnswer": "Nei, þær enda þegar uppsafnaðir verðleikar eru uppurnir",
+          "explanation": "Jafnvel þessi blessuðu ástand (Svarga) enda þegar verðleikarnir eru uppurnir, sem undirstrikar tímabundið eðli þeirra."
+        },
+        {
+          "id": "hinduism-q3-2",
+          "type": "trueFalse",
+          "question": "Helvíti hindúa (Naraka) eru eilífir staðir fordæmingar þar sem sálir dvelja að eilífu.",
+          "correctAnswer": "false",
+          "explanation": "Helvítin í Naraka eru tímabundin og vara aðeins þar til karmískum skuldum er lokið, og þjóna sem hreinsunarmiðstöðvar frekar en eilíf fordæming."
+        },
+        {
+          "id": "hinduism-q3-3",
+          "type": "multipleChoice",
+          "question": "Fyrir hvaða tiltekna synd er Naraka sem kallast Kumbhipaka ætlað?",
+          "options": [
+            "Lygi",
+            "Þjófnað",
+            "Að sjóða dýr lifandi",
+            "Að vera eigingjarn"
+          ],
+          "correctAnswer": "Að sjóða dýr lifandi",
+          "explanation": "Naraka telur tuttugu og átta helvíti, hvert nákvæmlega sniðið að tilteknum syndum, svo sem Kumbhipaka fyrir þá sem sutu dýr lifandi."
+        },
+        {
+          "id": "hinduism-q3-4",
+          "type": "multipleChoice",
+          "question": "Hvað gerist um sál eftir að neikvæða karmað hennar hefur verið hreinsað í Naraka?",
+          "options": [
+            "Hún nær Moksha samstundis",
+            "Hún fæðist aftur til nýrrar jarðnesku tilveru",
+            "Hún dvelur í Naraka að eilífu",
+            "Hún verður að guði"
+          ],
+          "correctAnswer": "Hún fæðist aftur til nýrrar jarðnesku tilveru",
+          "explanation": "Þegar neikvæða karmað (papa) hefur verið hreinsað út er sálin leyst úr Naraka og fæðist venjulega aftur til nýrrar jarðnesku tilveru."
+        },
+        {
+          "id": "hinduism-q3-5",
+          "type": "trueFalse",
+          "question": "Himnaríki Indra (Indraloka) er hæsta tilverusvið Svarga.",
+          "correctAnswer": "false",
+          "explanation": "Hærri tilverusvið, eins og Mahar-loka, Jana-loka, Tapo-loka og loks Brahmaloka (bústaður Brahma), bjóða upp á sífellt lúmskari og vitsmunalegri gleði."
+        },
+        {
+          "id": "hinduism-q3-6",
+          "type": "multipleChoice",
+          "question": "Hversu mörg ólík helvíti er lýst í Naraka?",
+          "options": [
+            "Sjö",
+            "Fjórtán",
+            "Tuttugu og átta",
+            "Fjörutíu og níu"
+          ],
+          "correctAnswer": "Tuttugu og átta",
+          "explanation": "Á móti kemur að Naraka samanstendur af tuttugu og átta ólíkum helvítum, sem hvert er nákvæmlega sniðið að tilteknum syndum."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-reincarnation",
+      "title": "Endurholdgun og Pretas: Fæðingarhjólið og svöngu draugarnir",
+      "order": 4,
+      "content": "Flestar sálir í hindúisma dvelja ekki lengi á millitilverusviðum heldur endurholdgast nær strax, ferli sem stjórnast af áhrifum karma og, sem mestu skiptir, meðvitundarástandinu á andlátsstundinni. Eins og segir í Bhagavad Gita (8. kafli, 6. vers) er það hugurinn eða það ástand sem maður man þegar maður yfirgefur líkamann sem ræður endanlega næstu fæðingu: „Hvaða ástand sem maður man þegar hann yfirgefur líkama sinn, það ástand mun hann öðlast án undantekninga.“ Þetta þýðir að djúpstæðar langanir, tengsl og ríkjandi hugarástand við lok lífsins móta beint aðstæður næstu holdgunar. Ef hugur deyjandi manns er til dæmis bundinn hugsunum um Guð eða andlega frelsun, er líklegt að hann öðlist guðleg tilverusvið eða fæðingu sem stuðlar betur að andlegum þroska. Á móti kemur að sterk jarðnesk tengsl, óuppfylltar langanir eða neikvæðar tilfinningar geta leitt til endurfæðingar við svipaðar, oft erfiðar, aðstæður. Hringrás endurfæðingarinnar nær yfir ótrúlega fjölbreytni forma, sem oft er sögð vera 8,4 milljónir tegunda (yoni), allt frá hlutum án lífs og plöntum til dýra, manna og ýmissa guðlegra vera. Innan þessa gífurlega stigveldis er mannsfæðing talin afar sjaldgæf og ómetanleg. Ástæðan er sú að aðeins mannslíkaminn býr yfir einstakri getu til sjálfsvitundar, siðferðilegs greinarmunar (viveka) og þeirrar vitsmunalegu og andlegu hæfni sem þarf til að skilja dharma (rétta breytni), stunda andlegar æfingar (sadhana) og að lokum öðlast Moksha (frelsun). Að sóa mannsfæðingu í einungis efnislegar eða lágkúrulegar fýsnir er talið djúpstæður harmleikur. Sálir geta stigið upp í guðlega stöðu með stöðugri dyggð, óeigingjörnum gjörðum og andlegri hollustu, eða þær geta því miður fallið niður í lægri holdgun, eins og dýr eða jafnvel plöntur, vegna mikillar fáfræði (avidya), deyfðar eða endurtekinna gjörða gegn dharma (adharma). Sérstaklega átakanlegt og erfitt endurfæðingarástand er það sem kallast Pretas, eða svöngu draugar. Þessar verur búa í tvíræðu ríki og þjást stöðugt af kvalafullu hungri og þorsta. Þær eru oft sýndar með skelfilegt líkamlegt útlit: nálmjóar kverkar sem koma í veg fyrir að þær geti kyngt og gríðarlega þanda kviði sem aldrei verða fylltir, sem táknar óseðjandi girndir þeirra og endalausa gremju. Karmísku orsakir endurfæðingar sem Preta stafa oftast af öfgafullri ágirnd, nísku og smámunasemi og af því að ekki hafa verið framkvæmdir réttir útfararsiðir eða færð næring hinum látna. Þjáning þeirra þjónar sem skýr áminning um afleiðingar of mikillar viðhengingar og eigingirni. Þjáningu Pretas má þó stundum lina með sérstökum helgisiðum sem þeir sem lifa framkvæma, svo sem með því að færa vatn, mat eða ölmusu, sem getur flutt verðleika til þeirra og hjálpað þessum þjáðu sálum að losna undan kvöl sinni.",
+      "keyTerms": [
+        "Endurholdgun",
+        "Bhagavad Gita",
+        "Mannsfæðing",
+        "Pretas",
+        "Karma",
+        "Moksha",
+        "Yoni",
+        "Viveka",
+        "Dharma",
+        "Adharma",
+        "Avidya",
+        "Sadhana",
+        "Fínlíkami"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q4-1",
+          "type": "multipleChoice",
+          "question": "Samkvæmt Bhagavad Gita, hver er helsti þátturinn sem ákvarðar endurfæðingu deyjandi manns?",
+          "options": [
+            "Auður hans",
+            "Félagsleg staða hans",
+            "Ástandið sem hann man þegar hann yfirgefur líkama sinn",
+            "Líkamlegur styrkur hans"
+          ],
+          "correctAnswer": "Ástandið sem hann man þegar hann yfirgefur líkama sinn",
+          "explanation": "Bhagavad Gita lýsir því hvernig meðvitundin við dauðann ákvarðar endurfæðingu: „Hvaða ástand sem maður man þegar hann yfirgefur líkama sinn, það ástand mun hann öðlast án undantekninga.“"
+        },
+        {
+          "id": "hinduism-q4-2",
+          "type": "trueFalse",
+          "question": "Mannsfæðing er ekki talin sérstaklega dýrmæt í hindúisma, því frelsun er möguleg í hvaða formi sem er.",
+          "correctAnswer": "false",
+          "explanation": "Mannsfæðing er dýrmæt, því aðeins í mannslíki getur maður náð frelsun vegna einstakrar getu til andlegs skilnings."
+        },
+        {
+          "id": "hinduism-q4-3",
+          "type": "multipleChoice",
+          "question": "Hver er algeng karmísk orsök þess að sál verður „Preta“ eða svangur draugur?",
+          "options": [
+            "Öfgafull gjafmildi og óeigingirni",
+            "Öfgafull ágirnd, nísk og óréttir útfararsiðir sem ættingjar framkvæma",
+            "Að vinna góð verk og rækja trú",
+            "Að ná háu stigi andlegrar upplýsingar"
+          ],
+          "correctAnswer": "Öfgafull ágirnd, nísk og óréttir útfararsiðir sem ættingjar framkvæma",
+          "explanation": "Pretas verða til vegna öfgafullrar ágirndar, rangra orða eða þess að ættingjar framkvæma ekki réttu siðina, sem leiðir til stöðugs hungurs og þorsta."
+        },
+        {
+          "id": "hinduism-q4-4",
+          "type": "trueFalse",
+          "question": "Þjáning Pretas er eilíf og ekki er hægt að lina hana með neinum hætti.",
+          "correctAnswer": "false",
+          "explanation": "Þjáningu Pretas má stundum lina með sérstökum helgisiðum sem þeir sem lifa framkvæma, svo sem með því að færa vatn, mat eða ölmusu."
+        },
+        {
+          "id": "hinduism-q4-5",
+          "type": "multipleChoice",
+          "question": "Hversu margar tegundir (yoni) geta sálir hugsanlega endurfæðst í?",
+          "options": [
+            "108 þúsund",
+            "1,2 milljónir",
+            "8,4 milljónir",
+            "84 milljónir"
+          ],
+          "correctAnswer": "8,4 milljónir",
+          "explanation": "Hringrás endurfæðingarinnar nær yfir ótrúlega fjölbreytni forma, sem oft er sögð vera 8,4 milljónir tegunda (yoni)."
+        },
+        {
+          "id": "hinduism-q4-6",
+          "type": "trueFalse",
+          "question": "Aðeins menn geta náð andlegum skilningi og frelsun (viveka).",
+          "correctAnswer": "true",
+          "explanation": "Aðeins mannslíkaminn býr yfir einstakri getu til sjálfsvitundar, siðferðilegs greinarmunar (viveka) og þeirrar vitsmunalegu og andlegu hæfni sem þarf til að skilja dharma."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-moksha",
+      "title": "Moksha: Endanleg frelsun og leiðir til einingar",
+      "order": 5,
+      "content": "Handan endalausra hringrása fæðingar, dauða og endurfæðingar, hjóls Samsara sem snýst án afláts, bíður Moksha, endanleg frelsun í hindúisma. Moksha er ekki einungis lok þjáningar eða tímabundinn flótti frá lægri tilverusviðum; það er djúpt og algjört frelsi frá sjálfum kerfi endurholdgunar, sem merkir að sálin er varanlega laus úr efnisheiminum. Í kjarna sínum felur Moksha í sér að einstaklingssálin (Atman) skilur til fulls að hið sanna, eilífa eðli hennar er það sama og Brahman, hin alheimslega meðvitund eða æðsti veruleiki. Þessi skilningur er oft lýst fallega með líkingum: þetta er ekki tortíming einstaka „dropa“ meðvitundarinnar, heldur þvert á móti útvíkkun hennar og uppgötvun þess að hún var í raun alltaf hið óendanlega „haf“ Brahman. Þetta er losun allra blekkinga (maya) og yfirferð yfir tvíhyggju. Ýmsar andlegar iðkanir og heimspekiskólar innan hindúisma bjóða upp á ólíkar en samtengdar leiðir (Yogas) til að ná þessu æðsta ástandi frelsunar. Fjórar meginleiðirnar eru: \n\n1.  **Jnana Yoga (Þekkingarleiðin):** Þessi leið leggur áherslu á vitsmunalega glöggskyggni og kostgæfilega rannsókn helgra texta (Vedas, Upanishads) til að öðlast andlega visku (jnana) og skilja óskiptingu veruleikans. Hún felur í sér djúpa sjálfsskoðun, hugleiðslu og heimspekilega rannsókn til að greina hið eilífa (Atman/Brahman) frá hinu forgengilega (maya).\n2.  **Bhakti Yoga (Hollustuleiðin):** Fyrir þá sem hneigjast til tilfinningalegrar og hollustu tjáningar felur Bhakti Yoga í sér að rækta mikinn kærleika, uppgjöf og óbifanlega hollustu við persónulegan guð (Ishta-Devata) í hvaða mynd sem er (t.d. Vishnu, Shiva, Devi). Með óeigingjarnri þjónustu, söng (kirtan), bæn og helgisiðum leitast iðkandinn við að sameinast hinu guðlega af hreinni ást.\n3.  **Karma Yoga (Athafnaleiðin):** Þessi leið snýst um að sinna skyldum (dharma) og gjörðum (karma) í heiminum án viðhengis við ávextina eða niðurstöðurnar. Hún kennir óeigingjarna þjónustu, að breyta af alúð og færni, og að bjóða allar gjörðir fram sem fórn til hins guðlega, sem hreinsar eigin sjálf og rýfur hringrás uppsafnaðs karma.\n4.  **Raja Yoga (Konunglega hugleiðsluleiðin):** Oft tengd Yoga Sutras Patanjali, er Raja Yoga kerfisbundin nálgun til að stjórna huga og skynfærum í gegnum Ashtanga Yoga (átta þætti), þar á meðal siðferðilegt aðhald (yamas), reglur (niyamas), stellingar (asanas), öndunarstjórn (pranayama), skynjunarlosun (pratyahara), einbeitingu (dharana), hugleiðslu (dhyana) og loks sökkvun inn í æðri meðvitund (samadhi).\n\nÞegar Moksha hefur náðst er sagt að sálin lifi í ástandi eilífrar sælu, meðvitundar og sannleika, oft lýst sem *sat-chit-ananda* (tilvist-meðvitund-sæla). Þetta óskilyrta ástand einkennist af fullkomnum friði, lausn undan allri þjáningu og djúpri tilfinningu fyrir einingu við hið Algera, sem merkir endanleg lok þreytandi ferðar um Samsara og endurkomu til hins innra guðlega eðlis sálarinnar.",
+      "keyTerms": [
+        "Moksha",
+        "Brahman",
+        "Atman",
+        "Jnana Yoga",
+        "Bhakti Yoga",
+        "Karma Yoga",
+        "Raja Yoga",
+        "Sat-chit-ananda",
+        "Samsara",
+        "Maya",
+        "Vedas",
+        "Upanishads",
+        "Ishta-Devata",
+        "Dharma",
+        "Yoga Sutras Patanjali",
+        "Ashtanga Yoga",
+        "Samadhi"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvað er Moksha í hindúisma?",
+          "options": [
+            "Eilíf þjáning",
+            "Frelsun frá endurfæðingu og skilningur á einingu við Brahman",
+            "Tímabundin paradís fyrir góð verk",
+            "Endurfæðing í æðra dýraformi"
+          ],
+          "correctAnswer": "Frelsun frá endurfæðingu og skilningur á einingu við Brahman",
+          "explanation": "Handan allra hringrása bíður Moksha, sjálf frelsunin, þar sem einstaklingssálin skilur hið sanna eðli sitt sem það sama og Brahman."
+        },
+        {
+          "id": "hinduism-q5-2",
+          "type": "trueFalse",
+          "question": "Moksha er talin tortíming einstaklingssálarinnar.",
+          "correctAnswer": "false",
+          "explanation": "Moksha er ekki tortíming heldur útvíkkun: dropinn uppgötvar að hann hefur alltaf verið hafið."
+        },
+        {
+          "id": "hinduism-q5-3",
+          "type": "multipleChoice",
+          "question": "Hver af eftirfarandi leiðum er EKKI ein af meginleiðunum (Yogas) til Moksha?",
+          "options": [
+            "Jnana Yoga (Þekkingarleiðin)",
+            "Bhakti Yoga (Hollustuleiðin)",
+            "Loka Yoga (Leið efnislegrar söfnunar)",
+            "Karma Yoga (Athafnaleiðin)"
+          ],
+          "correctAnswer": "Loka Yoga (Leið efnislegrar söfnunar)",
+          "explanation": "Ýmsar leiðir leiða til Moksha: þekking (jnana), hollusta (bhakti), athöfn (karma) eða hugleiðsla (raja)."
+        },
+        {
+          "id": "hinduism-q5-4",
+          "type": "multipleChoice",
+          "question": "Hvaða ástand er náð við Moksha, lýst sem „tilvist-meðvitund-sæla“?",
+          "options": [
+            "Dukkha",
+            "Samsara",
+            "Sat-chit-ananda",
+            "Nirvana"
+          ],
+          "correctAnswer": "Sat-chit-ananda",
+          "explanation": "Þegar þessu ástandi er náð sleppur sálin við endurfæðingu að eilífu og lifir í sat-chit-ananda: tilvist, meðvitund, sæla."
+        },
+        {
+          "id": "hinduism-q5-5",
+          "type": "trueFalse",
+          "question": "Karma Yoga felur í sér að framkvæma athafnir með viðhengi við niðurstöðurnar.",
+          "correctAnswer": "false",
+          "explanation": "Karma Yoga (Athafnaleiðin): Þessi leið snýst um að sinna skyldum (dharma) og gjörðum (karma) í heiminum án viðhengis við ávextina eða niðurstöðurnar."
+        },
+        {
+          "id": "hinduism-q5-6",
+          "type": "multipleChoice",
+          "question": "Hvaða Yoga-leið leggur áherslu á vitsmunalega glöggskyggni og rannsókn helgra texta?",
+          "options": [
+            "Bhakti Yoga",
+            "Karma Yoga",
+            "Jnana Yoga",
+            "Raja Yoga"
+          ],
+          "correctAnswer": "Jnana Yoga",
+          "explanation": "Jnana Yoga (Þekkingarleiðin): Þessi leið leggur áherslu á vitsmunalega glöggskyggni og kostgæfilega rannsókn helgra texta (Vedas, Upanishads) til að öðlast andlega visku."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-death-rituals",
+      "title": "Hindúskar útfararsiðir: Leiðsögn sálarinnar í umskiptunum",
+      "order": 6,
+      "content": "Hindúskir útfararsiðir (Antyesti) eru flóknar og djúpstæðar athafnir sem ætlaðar eru til að aðstoða látna sál í umskiptunum frá jarðneska sviðinu til næsta áfangastaðar, og til að veita huggun og lok hinum syrgjandi fjölskyldumeðlimum. Þessir siðir eiga rætur sínar í fornum ritum eins og Vedunum og Purana, með svæðisbundnum afbrigðum um allt Indland. Aðalathöfnin er líkbrennsla (agnisanskara), því eldurinn er talinn hreinsa og vera boðberi til guðanna. Líkinu er komið fyrir á líkbáli, oftast nálægt á, og elsti sonurinn kveikir yfirleitt í bálinu. Fórnir á borð við ghee (hreinsað smjör), sandelvið og önnur ilmefni eru færðar við brennsluna. Trúin er sú að líkbrennsla losi sálina undan líkamlegum böndum, komi í veg fyrir að hún dvelji sem draugur (preta) og greiði för hennar. Eftir brennsluna er öskunni safnað og hún oft sökkt í helgar ár, einkum Ganges, sem talið er að hreinsi syndir og tryggi hagstætt líf eftir dauðann. Mikilvægur þáttur athafna eftir brennslu er framkvæmd Shraddha-athafna. Þetta eru helgiathafnir sem eru framkvæmdar reglulega (t.d. á 10. og 13. degi, mánaðarlega og árlega) af ættingjum sem lifa, einkum karlkyns afkomendum. Við Shraddha eru pindas (hrísgrjónakúlur blandaðar sesamfræjum og öðrum efnum) færðar forfeðrunum (pitrs). Talið er að þessar fórnir næri fínlíkama hins látna á meðan hann fer í gegnum preta-ástandið og hjálpi honum að ná æðra og þróaðra ástandi sem forfaðir í Pitru Loka (heimi forfeðranna) eða greiði fyrir endurfæðingu hans. Rétt framkvæmd þessara siða er talin afar mikilvæg, því að ef þeir eru vanræktir eða rangt framkvæmdir getur sálin orðið að óróaseggjum preta og ekki komist áfram. Þessir siðir uppfylla ekki einungis skyldur fjölskyldunnar heldur endurspegla þeir einnig hindúíska skilninginn á tengslum alls lífs og samfelldri hringrás orsaka og afleiðinga, jafnvel eftir dauðann.",
+      "keyTerms": [
+        "Antyesti",
+        "Agnisanskara",
+        "Líkbrennsla",
+        "Shraddha",
+        "Pindas",
+        "Pitrs",
+        "Pitru Loka",
+        "Preta",
+        "Ganges",
+        "Vedas",
+        "Purana"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "hinduism-q6-1",
+          "type": "multipleChoice",
+          "question": "Hver er helsta aðferðin við að losa sig við líkamann í hindúskum útfararsiðum?",
+          "options": [
+            "Greftrun",
+            "Smurning",
+            "Líkbrennsla",
+            "Múmíugerð"
+          ],
+          "correctAnswer": "Líkbrennsla",
+          "explanation": "Aðalathöfnin er líkbrennsla (agnisanskara), því eldurinn er talinn hreinsa og vera boðberi til guðanna."
+        },
+        {
+          "id": "hinduism-q6-2",
+          "type": "trueFalse",
+          "question": "Hindúskir útfararsiðir eru eingöngu til að syrgja hinn látna og hafa engin áhrif á för sálarinnar.",
+          "correctAnswer": "false",
+          "explanation": "Hindúskir útfararsiðir (Antyesti) eru flóknar og djúpstæðar athafnir sem ætlaðar eru til að aðstoða látna sál í umskiptunum til næsta áfangastaðar."
+        },
+        {
+          "id": "hinduism-q6-3",
+          "type": "multipleChoice",
+          "question": "Hvað eru „pindas“ sem færðar eru við Shraddha-athafnir?",
+          "options": [
+            "Ákveðin tegund blóma",
+            "Hrísgrjónakúlur blandaðar sesamfræjum og öðrum efnum",
+            "Ákveðin tegund helgrar tónlistar",
+            "Klæði handa hinum látna"
+          ],
+          "correctAnswer": "Hrísgrjónakúlur blandaðar sesamfræjum og öðrum efnum",
+          "explanation": "Við Shraddha eru pindas (hrísgrjónakúlur blandaðar sesamfræjum og öðrum efnum) færðar forfeðrunum (pitrs)."
+        },
+        {
+          "id": "hinduism-q6-4",
+          "type": "trueFalse",
+          "question": "Talið er að líkbrennsla komi í veg fyrir að sálin dvelji sem draugur (preta).",
+          "correctAnswer": "true",
+          "explanation": "Trúin er sú að líkbrennsla losi sálina undan líkamlegum böndum, komi í veg fyrir að hún dvelji sem draugur (preta) og greiði för hennar."
+        },
+        {
+          "id": "hinduism-q6-5",
+          "type": "multipleChoice",
+          "question": "Hvar er ösku líkbrennslu venjulega sökkt samkvæmt hindúskri hefð?",
+          "options": [
+            "Í hafinu",
+            "Í helgum ám, einkum Ganges",
+            "Í fjallavötnum",
+            "Hún er geymd heima"
+          ],
+          "correctAnswer": "Í helgum ám, einkum Ganges",
+          "explanation": "Eftir brennsluna er öskunni safnað og hún oft sökkt í helgar ár, einkum Ganges, sem talið er að hreinsi syndir og tryggi hagstætt líf eftir dauðann."
+        },
+        {
+          "id": "hinduism-q6-6",
+          "type": "trueFalse",
+          "question": "Rangt framkvæmdir útfararsiðir hafa engin áhrif á för sálarinnar.",
+          "correctAnswer": "false",
+          "explanation": "Rétt framkvæmd þessara siða er talin afar mikilvæg, því að ef þeir eru vanræktir eða rangt framkvæmdir getur sálin orðið að óróaseggjum preta og ekki komist áfram."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-ancestors-pitru-loka",
+      "title": "Forfeður og Pitru Loka: Heimur hinna látnu",
+      "order": 7,
+      "content": "Í hindúisma er sambandið við forfeðurna, sem kallast Pitrs, mjög í hávegum haft og er órjúfanlegur hluti af heimsfræði lífsins eftir dauðann. Pitrs eru ekki einungis látnir ættingjar heldur eru þeir taldir guðlegar verur sem búa í Pitru Loka, heimi forfeðranna. Þessi heimur er aðgreindur frá Svarga (himni) og Naraka (helvíti) og þjónar sem millibústaður fyrir sálir sem hafa lokið jarðnesku lífi sínu en hafa ekki enn náð Moksha eða verið endurfæddar strax. Sálir fara venjulega í Pitru Loka eftir að Antyesti (útfararsiðunum) og fyrstu Shraddha-athöfnunum hefur verið lokið með góðum árangri, en þær hjálpa þeim að komast yfir preta (svanga drauginn) ástandið. Í Pitru Loka er talið að forfeðurnir haldi áfram tilveru sinni, oft í fínum líkömum, njóti ávaxta góðverka sinna á jörðinni og bíði næstu endurfæðingar. Þeir eru taldir velviljaðar verur sem geta veitt lifandi afkomendum sínum blessun. Á móti kemur að ef tilhlýðileg virðing og framkvæmd Shraddha-helgisiða er vanrækt getur það valdið forfeðrunum angist og hugsanlega leitt til óhappa fyrir lifandi fjölskyldumeðlimi. Framkvæmd Tarpan (fórnar vatns með sesamfræjum) og ýmissa Shraddha-athafna á tilteknum tímum (t.d. á Pitru Paksha, hálfum mánuði helguðum forfeðrunum) er mikilvæg. Talið er að þessir helgisiðir veiti forfeðrunum næringu, frið og andlega upplyftingu, stuðli að velferð þeirra áfram í Pitru Loka og hjálpi þeim að þróast til æðra ástands eða að lokum til frelsunar. Þetta stöðuga gagnkvæma samband lifandi og látinna undirstrikar djúpstæða trú á samfellu fjölskyldunnar handan líkamlegs dauða og viðvarandi áhrif fyrri kynslóða á nútímann.",
+      "keyTerms": [
+        "Pitrs",
+        "Pitru Loka",
+        "Forfeður",
+        "Shraddha",
+        "Antyesti",
+        "Preta",
+        "Tarpan",
+        "Pitru Paksha",
+        "Fínlíkami"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "hinduism-q7-1",
+          "type": "multipleChoice",
+          "question": "Hvað eru „Pitrs“ í hindúisma?",
+          "options": [
+            "Illar verur",
+            "Guðlegir forfeður sem búa í ættarheimi",
+            "Nýfæddar sálir",
+            "Hindúískir guðir"
+          ],
+          "correctAnswer": "Guðlegir forfeður sem búa í ættarheimi",
+          "explanation": "Pitrs eru ekki einungis látnir ættingjar heldur eru þeir taldir guðlegar verur sem búa í Pitru Loka, heimi forfeðranna."
+        },
+        {
+          "id": "hinduism-q7-2",
+          "type": "trueFalse",
+          "question": "Pitru Loka er talinn lokaáfangastaður allra sála í hindúisma.",
+          "correctAnswer": "false",
+          "explanation": "Pitru Loka er millibústaður fyrir sálir sem hafa lokið jarðnesku lífi sínu en hafa ekki enn náð Moksha eða verið endurfæddar strax."
+        },
+        {
+          "id": "hinduism-q7-3",
+          "type": "multipleChoice",
+          "question": "Hver er þýðing þess að framkvæma Shraddha-athafnir fyrir forfeðurna?",
+          "options": [
+            "Að refsa þeim fyrir syndir fortíðarinnar",
+            "Að veita næringu og andlega upplyftingu og greiða för þeirra",
+            "Að vekja þá aftur til lífsins",
+            "Að gleyma þeim alveg"
+          ],
+          "correctAnswer": "Að veita næringu og andlega upplyftingu og greiða för þeirra",
+          "explanation": "Framkvæmd Tarpan (fórnar vatns með sesamfræjum) og ýmissa Shraddha-athafna á tilteknum tímum (t.d. á Pitru Paksha, hálfum mánuði helguðum forfeðrunum) er mikilvæg. Talið er að þessir helgisiðir veiti forfeðrunum næringu, frið og andlega upplyftingu og hjálpi þeim að þróast áfram."
+        },
+        {
+          "id": "hinduism-q7-4",
+          "type": "trueFalse",
+          "question": "Vanræksla á forfeðrunum getur leitt til óhappa fyrir lifandi fjölskyldumeðlimi.",
+          "correctAnswer": "true",
+          "explanation": "Á móti kemur að ef tilhlýðileg virðing og framkvæmd Shraddha-helgisiða er vanrækt getur það valdið forfeðrunum angist og hugsanlega leitt til óhappa fyrir lifandi fjölskyldumeðlimi."
+        },
+        {
+          "id": "hinduism-q7-5",
+          "type": "multipleChoice",
+          "question": "Hvað er „Pitru Paksha“ í hindúskri hefð?",
+          "options": [
+            "Hátíð fyrir börn",
+            "Hálfur mánuður helgaður forfeðrunum",
+            "Uppskeruhátíð",
+            "Áramótahátíð"
+          ],
+          "correctAnswer": "Hálfur mánuður helgaður forfeðrunum",
+          "explanation": "Framkvæmd Tarpan (fórnar vatns með sesamfræjum) og ýmissa Shraddha-athafna á tilteknum tímum (t.d. á Pitru Paksha, hálfum mánuði helguðum forfeðrunum) er mikilvæg."
+        },
+        {
+          "id": "hinduism-q7-6",
+          "type": "trueFalse",
+          "question": "Talið er að Pitrs hafi lokið för sinni og náð endanlegri frelsun.",
+          "correctAnswer": "false",
+          "explanation": "Þessi heimur er aðgreindur frá Svarga (himni) og Naraka (helvíti) og þjónar sem millibústaður fyrir sálir sem hafa lokið jarðnesku lífi sínu en hafa ekki enn náð Moksha eða verið endurfæddar strax."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "hinduism-mastery",
+    "title": "Lokapróf í hindúisma",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "hinduism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hver stýrir dómi hinna dauðu ásamt bókhaldara sínum Chitragupta í hindúisma?",
+        "options": [
+          "Indra",
+          "Brahma",
+          "Yama",
+          "Vishnu"
+        ],
+        "correctAnswer": "Yama",
+        "explanation": "Yama, fyrsta dauðlega veran sem fann veginn til lífsins eftir dauðann, stýrir dómi hinna dauðu ásamt bókhaldara sínum Chitragupta."
+      },
+      {
+        "id": "hinduism-mt-q2",
+        "type": "trueFalse",
+        "question": "Helvíti hindúa (Naraka) eru eilíf og endalaus.",
+        "correctAnswer": "false",
+        "explanation": "Helvíti hindúa eru tímabundin og vara aðeins þar til karmískum skuldum er lokið."
+      },
+      {
+        "id": "hinduism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hver er helsti þátturinn sem ákvarðar endurfæðingu í hindúisma, samkvæmt Bhagavad Gita?",
+        "options": [
+          "Líkamlegt útlit",
+          "Félagsleg staða",
+          "Meðvitundarástandið á andlátsstundinni",
+          "Hversu mikill auður hefur safnast"
+        ],
+        "correctAnswer": "Meðvitundarástandið á andlátsstundinni",
+        "explanation": "Bhagavad Gita lýsir því hvernig meðvitundin við dauðann ákvarðar endurfæðingu."
+      },
+      {
+        "id": "hinduism-mt-q4",
+        "type": "matching",
+        "question": "Paraðu hugtak úr hindúisma við lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Samsara",
+            "right": "Hringrás dauða og endurfæðingar"
+          },
+          {
+            "left": "Moksha",
+            "right": "Frelsun frá endurfæðingu"
+          },
+          {
+            "left": "Svarga",
+            "right": "Tímabundin paradís"
+          },
+          {
+            "left": "Naraka",
+            "right": "Tímabundin helvíti"
+          }
+        ],
+        "correctAnswer": [
+          "Samsara",
+          "Hringrás dauða og endurfæðingar",
+          "Moksha",
+          "Frelsun frá endurfæðingu",
+          "Svarga",
+          "Tímabundin paradís",
+          "Naraka",
+          "Tímabundin helvíti"
+        ],
+        "explanation": "Þetta eru kjarnahugtök í hindúskri trú um líf eftir dauðann."
+      },
+      {
+        "id": "hinduism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hver er tilgangur þrettán daga umskiptatímabilsins sem lýst er í Garuda Purana?",
+        "options": [
+          "Að sálin nái Moksha á augabragði",
+          "Að sálin byggi fínan líkama úr fórnum",
+          "Að Yama dæmi sálina strax",
+          "Að sálin gangi inn í eilíft paradís"
+        ],
+        "correctAnswer": "Að sálin byggi fínan líkama úr fórnum",
+        "explanation": "Garuda Purana lýsir þrettán daga umskiptum þar sem sálin byggir fínan líkama úr fórnum ættingja sinna."
+      },
+      {
+        "id": "hinduism-mt-q6",
+        "type": "trueFalse",
+        "question": "Vaitarani-fljótið er auðvelt yfirferðar fyrir allar sálir í dómstól Yama.",
+        "correctAnswer": "false",
+        "explanation": "Sálir komast yfir Vaitarani-fljótið með auðveldum hætti ef þær eru dyggar, en berjast í gegnum blóð og gröft ef þær eru syndugar."
+      },
+      {
+        "id": "hinduism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hver af eftirfarandi er EKKI ein af meginleiðunum (Yogas) til Moksha?",
+        "options": [
+          "Jnana Yoga",
+          "Bhakti Yoga",
+          "Raja Yoga",
+          "Roga Yoga"
+        ],
+        "correctAnswer": "Roga Yoga",
+        "explanation": "Meginleiðirnar fjórar til Moksha eru Jnana, Bhakti, Karma og Raja Yoga."
+      },
+      {
+        "id": "hinduism-mt-q8",
+        "type": "multipleChoice",
+        "question": "Hvaða ástand er lýst sem „tilvist-meðvitund-sæla“ við það að ná Moksha?",
+        "options": [
+          "Dukkha",
+          "Samsara",
+          "Sat-chit-ananda",
+          "Nirvana"
+        ],
+        "correctAnswer": "Sat-chit-ananda",
+        "explanation": "Þegar Moksha hefur náðst sleppur sálin við endurfæðingu að eilífu og lifir í sat-chit-ananda: tilvist, meðvitund, sæla."
+      },
+      {
+        "id": "hinduism-mt-q9",
+        "type": "trueFalse",
+        "question": "Ekki er hægt að lina þjáningu Pretas (svangra drauga) með neinum helgisiðum sem þeir sem lifa framkvæma.",
+        "correctAnswer": "false",
+        "explanation": "Þjáningu Pretas má stundum lina með sérstökum helgisiðum sem þeir sem lifa framkvæma, svo sem með því að færa vatn, mat eða ölmusu."
+      },
+      {
+        "id": "hinduism-mt-q10",
+        "type": "multipleChoice",
+        "question": "Hvað eru „pindas“ sem færðar eru við Shraddha-athafnir?",
+        "options": [
+          "Blóm",
+          "Hrísgrjónakúlur",
+          "Reykelsi",
+          "Kerti"
+        ],
+        "correctAnswer": "Hrísgrjónakúlur",
+        "explanation": "Við Shraddha eru pindas (hrísgrjónakúlur blandaðar sesamfræjum og öðrum efnum) færðar forfeðrunum (pitrs)."
+      }
+    ]
+  }
+}

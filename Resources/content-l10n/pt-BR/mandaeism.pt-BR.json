@@ -1,0 +1,560 @@
+{
+  "id": "mandaeism",
+  "name": "Mandaísmo",
+  "description": "Explore a visão gnóstica única do Mandaísmo, mapeando a jornada perigosa da alma pela escuridão cósmica e pelas casas de vigia, de volta ao Mundo da Luz, e os desafios dos arcontes demoníacos.",
+  "icon": "living_water",
+  "color": "#4B0082",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "mandaeism-intro",
+      "title": "A Alma Gnóstica: Luz Aprisionada na Escuridão",
+      "order": 1,
+      "content": "O Mandaísmo é uma religião gnóstica profundamente dualista, que afirma uma divisão nítida entre o 'Alma d-Nhura' (Mundo da Luz) e o 'Bit Tumia' (Mundo das Trevas). O Deus supremo, conhecido como 'Hayyi Rabbi' (A Grande Vida), preside a luz, enquanto o submundo é governado pelo Rei das Trevas ('Ur'). A situação do ser humano decorre desse embate cósmico. Cada ser humano carrega dentro de si uma centelha divina de luz, a alma ou 'nishimta', que foi capturada e aprisionada no mundo material. Esse mundo e o corpo físico ('pagra') são vistos como criações de uma divindade inferior e falha, chamada Ptahil, que trabalhou com as potências sombrias de Ruha e dos Sete Planetas. Por isso, a vida na Terra é um exílio, e a morte é o primeiro passo decisivo para a possível libertação do 'nishimta' e seu retorno à origem luminosa. Essa jornada de volta para casa é o drama central da escatologia mandeia.",
+      "keyTerms": [
+        "Mandaísmo",
+        "Gnosticismo",
+        "Nishimta",
+        "Alma d-Nhura",
+        "Bit Tumia",
+        "Hayyi Rabbi",
+        "Pagra",
+        "Ptahil"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q1-1",
+          "type": "multipleChoice",
+          "question": "Na crença mandeia, o que é o 'nishimta'?",
+          "options": [
+            "O corpo físico",
+            "O mundo material",
+            "Uma centelha divina de luz, a alma",
+            "Uma entidade demoníaca"
+          ],
+          "correctAnswer": "Uma centelha divina de luz, a alma",
+          "explanation": "O 'nishimta' é a alma divina, uma centelha de luz do Mundo da Luz que está aprisionada no mundo material."
+        },
+        {
+          "id": "mandaeism-q1-2",
+          "type": "multipleChoice",
+          "question": "Quem é a divindade suprema no Mundo da Luz mandeu?",
+          "options": [
+            "Ptahil",
+            "Ur",
+            "Hayyi Rabbi (A Grande Vida)",
+            "Ruha"
+          ],
+          "correctAnswer": "Hayyi Rabbi (A Grande Vida)",
+          "explanation": "Hayyi Rabbi, que significa 'A Grande Vida', é o Deus supremo que preside o Mundo da Luz na cosmologia mandeia."
+        },
+        {
+          "id": "mandaeism-q1-3",
+          "type": "multipleChoice",
+          "question": "Segundo o Mandaísmo, quem criou o mundo material e o corpo físico?",
+          "options": [
+            "Hayyi Rabbi diretamente",
+            "Os uthras",
+            "Ptahil, trabalhando com potências sombrias",
+            "Hibil Ziwa"
+          ],
+          "correctAnswer": "Ptahil, trabalhando com potências sombrias",
+          "explanation": "O mundo material e o corpo físico são vistos como criações de Ptahil, uma divindade inferior e falha que trabalhou com as potências sombrias de Ruha e dos Sete Planetas."
+        },
+        {
+          "id": "mandaeism-q1-4",
+          "type": "trueFalse",
+          "question": "O Mandaísmo vê o mundo material como uma criação perfeita e o lar definitivo da alma.",
+          "correctAnswer": "false",
+          "explanation": "O mundo material é visto como uma criação falha e uma prisão para a alma divina, que busca escapar e retornar ao Mundo da Luz."
+        },
+        {
+          "id": "mandaeism-q1-5",
+          "type": "trueFalse",
+          "question": "Na crença mandeia, a morte é vista como o primeiro passo para a libertação da alma.",
+          "correctAnswer": "true",
+          "explanation": "A morte é vista como o passo decisivo na possível libertação do nishimta e em seu retorno à origem luminosa, no Mundo da Luz."
+        },
+        {
+          "id": "mandaeism-q1-6",
+          "type": "trueFalse",
+          "question": "No Mandaísmo, o corpo físico ('pagra') é considerado sagrado e divino.",
+          "correctAnswer": "false",
+          "explanation": "O corpo físico ('pagra') é visto como parte da prisão material criada pela divindade falha Ptahil, e não como algo sagrado ou divino."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-messengers",
+      "title": "Os Mensageiros Divinos: Guias para a Luz",
+      "order": 2,
+      "content": "A alma aprisionada não fica sem esperança nem sem ajuda. O Mundo da Luz envia seres benevolentes, conhecidos como 'uthras' (seres de luz ou anjos), para guiar e auxiliar a humanidade. O mais importante deles é Hibil Ziwa, uma figura messiânica e redentora. Segundo as escrituras mandeias, Hibil Ziwa desceu ao Mundo das Trevas, subjugou seus governantes e abriu um caminho para que as almas seguissem em sua própria ascensão. Ele é o guia arquetípico, que possui o conhecimento secreto ('gnose') necessário para contornar os perigos da jornada. Outros uthras importantes incluem Anush Uthra e Sam Ziwa, que também atuam como auxiliares e reveladores do conhecimento divino. Essas figuras contrastam fortemente com a figura criadora, Ptahil, frequentemente vista como um demiurgo arrogante e ignorante, cuja criação falha aprisionou o 'nishimta' para início de conversa.",
+      "keyTerms": [
+        "Uthra",
+        "Hibil Ziwa",
+        "Anush Uthra",
+        "Gnose",
+        "Redentor"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q2-1",
+          "type": "multipleChoice",
+          "question": "Quem é a principal figura redentora e guia no Mandaísmo, que abriu um caminho para as almas?",
+          "options": [
+            "Ptahil",
+            "Ur",
+            "Hibil Ziwa",
+            "Abatur"
+          ],
+          "correctAnswer": "Hibil Ziwa",
+          "explanation": "Hibil Ziwa é a figura redentora central, que desceu ao Mundo das Trevas para criar um caminho de ascensão para as almas."
+        },
+        {
+          "id": "mandaeism-q2-2",
+          "type": "multipleChoice",
+          "question": "O que são os 'uthras' na cosmologia mandeia?",
+          "options": [
+            "Arcontes malignos que guardam as mataratas",
+            "Corpos físicos dos seres humanos",
+            "Seres de luz benevolentes ou anjos do Mundo da Luz",
+            "Os sete planetas"
+          ],
+          "correctAnswer": "Seres de luz benevolentes ou anjos do Mundo da Luz",
+          "explanation": "Os uthras são seres benevolentes enviados do Mundo da Luz para guiar e auxiliar a humanidade em sua jornada espiritual."
+        },
+        {
+          "id": "mandaeism-q2-3",
+          "type": "multipleChoice",
+          "question": "Que conhecimento essencial Hibil Ziwa possui e que ajuda as almas em sua jornada?",
+          "options": [
+            "Riqueza material",
+            "Força física",
+            "Conhecimento secreto ('gnose') para contornar perigos",
+            "Poder político"
+          ],
+          "correctAnswer": "Conhecimento secreto ('gnose') para contornar perigos",
+          "explanation": "Hibil Ziwa possui o conhecimento secreto (gnose) necessário para contornar os perigos da jornada pelos reinos cósmicos."
+        },
+        {
+          "id": "mandaeism-q2-4",
+          "type": "trueFalse",
+          "question": "Os 'uthras' são seres demoníacos que tentam aprisionar a alma.",
+          "correctAnswer": "false",
+          "explanation": "Os 'uthras' são seres de luz benevolentes do Mundo da Luz, enviados para ajudar e guiar a alma em sua jornada."
+        },
+        {
+          "id": "mandaeism-q2-5",
+          "type": "trueFalse",
+          "question": "No Mandaísmo, Ptahil é visto como um deus criador benevolente.",
+          "correctAnswer": "false",
+          "explanation": "Ptahil é visto como um demiurgo arrogante e ignorante, cuja criação falha aprisionou o nishimta no mundo material."
+        },
+        {
+          "id": "mandaeism-q2-6",
+          "type": "trueFalse",
+          "question": "Hibil Ziwa desceu ao Mundo das Trevas e subjugou seus governantes.",
+          "correctAnswer": "true",
+          "explanation": "Segundo as escrituras mandeias, Hibil Ziwa desceu ao Mundo das Trevas, subjugou seus governantes e abriu um caminho para as almas seguirem."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-dangers",
+      "title": "A Ascensão e Seus Guardiões: Atravessando as Mataratas",
+      "order": 3,
+      "content": "Após a morte, a ascensão da alma é perigosa, pois ela precisa atravessar uma série de 'mataratas', casas de vigia ou postos de pedágio que guardam o caminho para o Mundo da Luz. Geralmente há sete 'mataratas', cada uma correspondendo a um dos Sete Planetas, vistos como potências demoníacas. Elas são governadas por arcontes malignos que servem à sua mãe, Ruha, a personificação do espírito inferior e material. Além dos Sete Planetas, a alma também precisa contornar as doze forças demoníacas das constelações do Zodíaco. Em cada 'matarta', a alma é desafiada pelo arconte guardião. Para passar, a alma deve estar ritualmente pura e apresentar as senhas, sinais e orações corretos, ensinados em vida. A falha significa ser detida, atormentada ou até devolvida ao mundo material para outra reencarnação.",
+      "keyTerms": [
+        "Mataratas",
+        "Arcontes",
+        "Sete Planetas",
+        "Ruha",
+        "Doze Constelações",
+        "Senhas"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q3-1",
+          "type": "multipleChoice",
+          "question": "O que é necessário para que uma alma passe com sucesso por uma 'matarta'?",
+          "options": [
+            "Força física",
+            "Riqueza e oferendas",
+            "Pureza ritual e conhecimento secreto (senhas e orações)",
+            "Um pedido de misericórdia"
+          ],
+          "correctAnswer": "Pureza ritual e conhecimento secreto (senhas e orações)",
+          "explanation": "O sucesso em cada casa de vigia depende da pureza ritual da alma e de sua capacidade de recitar as senhas e orações secretas corretas."
+        },
+        {
+          "id": "mandaeism-q3-2",
+          "type": "multipleChoice",
+          "question": "Por quantas mataratas (casas de vigia) a alma normalmente precisa passar?",
+          "options": [
+            "Três",
+            "Cinco",
+            "Sete",
+            "Doze"
+          ],
+          "correctAnswer": "Sete",
+          "explanation": "Normalmente há sete mataratas, cada uma correspondendo a um dos Sete Planetas, vistos como potências demoníacas."
+        },
+        {
+          "id": "mandaeism-q3-3",
+          "type": "multipleChoice",
+          "question": "Quem é a mãe dos arcontes que guardam as mataratas?",
+          "options": [
+            "A Grande Vida",
+            "Ruha",
+            "Um uthra benevolente",
+            "A própria alma"
+          ],
+          "correctAnswer": "Ruha",
+          "explanation": "Ruha é a personificação do espírito inferior e material e a mãe dos arcontes malignos que atuam como guardiões."
+        },
+        {
+          "id": "mandaeism-q3-4",
+          "type": "trueFalse",
+          "question": "No Mandaísmo, os Sete Planetas e as Doze Constelações são vistos como guias benevolentes.",
+          "correctAnswer": "false",
+          "explanation": "Os Sete Planetas e as Doze Constelações são considerados potências demoníacas que representam uma ameaça significativa para a alma ascendente nas 'mataratas'."
+        },
+        {
+          "id": "mandaeism-q3-5",
+          "type": "trueFalse",
+          "question": "Uma alma que fracassa numa matarta pode ser devolvida ao mundo material para reencarnar.",
+          "correctAnswer": "true",
+          "explanation": "A falha numa matarta pode levar a alma a ser detida, atormentada ou devolvida ao mundo material para outra reencarnação."
+        },
+        {
+          "id": "mandaeism-q3-6",
+          "type": "trueFalse",
+          "question": "As senhas e orações necessárias para as mataratas são aprendidas durante a vida terrena.",
+          "correctAnswer": "true",
+          "explanation": "A alma deve apresentar as senhas, sinais e orações corretos, ensinados durante a vida, para passar com sucesso por cada matarta."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-judgment",
+      "title": "As Balanças de Abatur: O Julgamento no Purgatório",
+      "order": 4,
+      "content": "Depois de atravessar com sucesso as 'mataratas' inferiores, a alma chega a uma estação purgatorial crítica, presidida pelo 'uthra' Abatur. Esse reino costuma ser visualizado na fronteira mais distante do Mundo da Luz. Abatur é conhecido como o 'pesador de almas'. Ele se senta com uma balança e pesa a pureza e as boas ações da alma contra seus pecados e vínculos com o mundo material. O exame de Abatur é implacável e imparcial. As almas consideradas dignas podem prosseguir para o Mundo da Luz. Aquelas que não estão à altura, cujos pecados as pesam demais, são consideradas inaptas para entrar. Elas podem ser enviadas a um lugar de purificação ou, mais comumente, lançadas de volta ao mundo material para reencarnar em um novo corpo, obrigadas a suportar mais uma vez o ciclo de vida e morte para tentar novamente.",
+      "keyTerms": [
+        "Abatur",
+        "Pesagem da Alma",
+        "Purgatório",
+        "Balanças",
+        "Reencarnação"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q4-1",
+          "type": "multipleChoice",
+          "question": "Qual é o papel principal do 'uthra' Abatur?",
+          "options": [
+            "Guiar a alma por todas as mataratas",
+            "Pesar a alma numa balança para julgar sua pureza",
+            "Governar o Mundo das Trevas",
+            "Realizar o batismo final"
+          ],
+          "correctAnswer": "Pesar a alma numa balança para julgar sua pureza",
+          "explanation": "Abatur é o 'pesador de almas', que determina se a alma é pura o bastante para entrar no Mundo da Luz ou se deve ser devolvida."
+        },
+        {
+          "id": "mandaeism-q4-2",
+          "type": "multipleChoice",
+          "question": "Onde fica a estação purgatorial de Abatur?",
+          "options": [
+            "No ponto mais profundo do Mundo das Trevas",
+            "Na Terra",
+            "Na fronteira mais distante do Mundo da Luz",
+            "Dentro da primeira matarta"
+          ],
+          "correctAnswer": "Na fronteira mais distante do Mundo da Luz",
+          "explanation": "O reino de Abatur costuma ser visualizado na fronteira mais distante do Mundo da Luz, como uma estação purgatorial crítica."
+        },
+        {
+          "id": "mandaeism-q4-3",
+          "type": "multipleChoice",
+          "question": "O que Abatur pesa em sua balança?",
+          "options": [
+            "A riqueza da alma",
+            "A força física da alma",
+            "A pureza e as boas ações da alma contra seus pecados",
+            "O conhecimento das escrituras pela alma"
+          ],
+          "correctAnswer": "A pureza e as boas ações da alma contra seus pecados",
+          "explanation": "Abatur pesa a pureza e as boas ações da alma contra seus pecados e seus vínculos com o mundo material."
+        },
+        {
+          "id": "mandaeism-q4-4",
+          "type": "trueFalse",
+          "question": "Chegar à estação de Abatur garante a entrada no Mundo da Luz.",
+          "correctAnswer": "false",
+          "explanation": "Mesmo após atravessar as 'mataratas' inferiores, a alma pode ser julgada indigna por Abatur e enviada de volta para reencarnar."
+        },
+        {
+          "id": "mandaeism-q4-5",
+          "type": "trueFalse",
+          "question": "O exame das almas por Abatur é descrito como implacável e imparcial.",
+          "correctAnswer": "true",
+          "explanation": "O exame de Abatur é implacável e imparcial, pesando as almas sem favoritismo nem misericórdia."
+        },
+        {
+          "id": "mandaeism-q4-6",
+          "type": "trueFalse",
+          "question": "As almas consideradas indignas por Abatur são destruídas imediatamente.",
+          "correctAnswer": "false",
+          "explanation": "As almas consideradas inaptas costumam ser enviadas a um lugar de purificação ou lançadas de volta ao mundo material para reencarnar, e não destruídas."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-rituals",
+      "title": "Passaportes Rituais: O Masbuta e o Masiqta",
+      "order": 5,
+      "content": "Um mandeu não enfrenta o pós-vida despreparado. A participação ritual ao longo de toda a vida é essencial para a jornada da alma. O mais importante desses rituais é o 'masbuta', um batismo frequente em água corrente e viva ('yardna'). Não é um evento único, mas um rito regular de purificação que limpa a alma das impurezas do mundo e fortalece a luz interior. Após a morte, realiza-se uma série de cerimônias ainda mais decisiva e complexa: o 'masiqta'. O 'masiqta' é uma ascensão ritual, uma cerimônia de 'abertura do caminho' realizada por sacerdotes em favor do falecido. Ele envolve orações específicas, refeições para os mortos ('lofani') e rituais de unção que funcionam como um guia direto para a alma que partiu, ajudando-a a atravessar as 'mataratas', responder aos arcontes e chegar com sucesso às balanças de Abatur. Sem um 'masiqta' devidamente realizado, as chances de a alma ter uma jornada bem-sucedida são consideradas perigosamente baixas.",
+      "keyTerms": [
+        "Masbuta",
+        "Masiqta",
+        "Yardna",
+        "Lofani",
+        "Ascensão Ritual",
+        "Purificação"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q5-1",
+          "type": "multipleChoice",
+          "question": "O que é o 'masiqta'?",
+          "options": [
+            "Um batismo semanal para os vivos",
+            "Um texto com senhas secretas",
+            "Um complexo ritual pós-morte realizado por sacerdotes para guiar a alma",
+            "Uma vestimenta especial usada pelos mortos"
+          ],
+          "correctAnswer": "Um complexo ritual pós-morte realizado por sacerdotes para guiar a alma",
+          "explanation": "O 'masiqta' é uma série crucial de ritos fúnebres que funciona como um mapa ritual e um guia para a ascensão da alma pelas 'mataratas'."
+        },
+        {
+          "id": "mandaeism-q5-2",
+          "type": "multipleChoice",
+          "question": "O que é exigido para o batismo do masbuta?",
+          "options": [
+            "Água salgada do oceano",
+            "Óleo sagrado",
+            "Água corrente e viva ('yardna')",
+            "Água abençoada por sacerdotes"
+          ],
+          "correctAnswer": "Água corrente e viva ('yardna')",
+          "explanation": "O masbuta deve ser realizado em água corrente e viva, chamada 'yardna', que possui propriedades purificadoras."
+        },
+        {
+          "id": "mandaeism-q5-3",
+          "type": "multipleChoice",
+          "question": "Quais elementos estão incluídos no ritual fúnebre do masiqta?",
+          "options": [
+            "Apenas meditação silenciosa",
+            "Orações específicas, refeições para os mortos ('lofani') e rituais de unção",
+            "Sacrifício de animais",
+            "Queima do corpo"
+          ],
+          "correctAnswer": "Orações específicas, refeições para os mortos ('lofani') e rituais de unção",
+          "explanation": "O masiqta envolve orações específicas, refeições rituais para os mortos chamadas 'lofani' e rituais de unção para guiar a alma."
+        },
+        {
+          "id": "mandaeism-q5-4",
+          "type": "trueFalse",
+          "question": "O 'masbuta' (batismo) é um ritual realizado apenas uma vez na vida de um mandeu.",
+          "correctAnswer": "false",
+          "explanation": "O 'masbuta' é um ritual frequente de purificação realizado ao longo da vida de um mandeu para preparar a alma para sua jornada final."
+        },
+        {
+          "id": "mandaeism-q5-5",
+          "type": "trueFalse",
+          "question": "Sem um masiqta devidamente realizado, a jornada da alma é considerada muito mais difícil.",
+          "correctAnswer": "true",
+          "explanation": "Sem um masiqta devidamente realizado, as chances de a alma ter uma jornada bem-sucedida são consideradas perigosamente baixas."
+        },
+        {
+          "id": "mandaeism-q5-6",
+          "type": "trueFalse",
+          "question": "O batismo masbuta fortalece a luz interior da alma.",
+          "correctAnswer": "true",
+          "explanation": "O masbuta limpa a alma das impurezas do mundo e fortalece a luz interior, preparando-a para a jornada após a morte."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-destination",
+      "title": "O Destino Final: Luz ou Trevas",
+      "order": 6,
+      "content": "Para a alma que viveu uma vida pura, recebeu os ritos adequados e superou todas as provações, o destino final é o 'Alma d-Nhura', o Mundo da Luz. Isso não é um paraíso no sentido humano, mas um retorno à origem. A alma é recebida com alegria pelos 'uthras', banha-se na luz dos 'yardnas' cósmicos (rios de luz), é revestida por uma veste de resplendor e, por fim, reunida à Grande Vida, 'Hayyi Rabbi'. Nesse estado, o ego individual se dissolve na luz sem limites, encontrando paz e existência plenas. Para aqueles que falham, atolados nas trevas e no pecado, o destino é sombrio. São enviados ao 'Bit Tumia', a Casa das Trevas, um reino de tormento governado pelo grande dragão 'Ur'. Ali são punidos até uma redenção cósmica final, no fim do mundo, quando se profetiza que Hibil Ziwa resgatará todas as centelhas de luz das trevas.",
+      "keyTerms": [
+        "Alma d-Nhura",
+        "Bit Tumia",
+        "Hayyi Rabbi",
+        "Ur",
+        "Veste de Luz",
+        "Redenção Cósmica"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q6-1",
+          "type": "multipleChoice",
+          "question": "O que acontece com a alma ao entrar com sucesso no 'Alma d-Nhura' (Mundo da Luz)?",
+          "options": [
+            "Recebe um novo corpo e um reino para governar",
+            "Festeja e celebra por toda a eternidade",
+            "Dissolve sua identidade individual e se reúne à Grande Vida",
+            "É enviada de volta para ajudar outras almas"
+          ],
+          "correctAnswer": "Dissolve sua identidade individual e se reúne à Grande Vida",
+          "explanation": "O objetivo e a recompensa final é retornar à origem, 'Hayyi Rabbi', onde a alma individual se funde de novo ao Mundo da Luz cósmico."
+        },
+        {
+          "id": "mandaeism-q6-2",
+          "type": "multipleChoice",
+          "question": "O que a alma recebe ao entrar no Mundo da Luz?",
+          "options": [
+            "Bens materiais",
+            "Uma veste de resplendor",
+            "Um novo corpo físico",
+            "Poderes terrenos"
+          ],
+          "correctAnswer": "Uma veste de resplendor",
+          "explanation": "A alma é revestida por uma veste de resplendor ao ser acolhida no Mundo da Luz."
+        },
+        {
+          "id": "mandaeism-q6-3",
+          "type": "multipleChoice",
+          "question": "Quem governa o Bit Tumia (Casa das Trevas)?",
+          "options": [
+            "Ptahil",
+            "Abatur",
+            "O grande dragão Ur",
+            "Ruha"
+          ],
+          "correctAnswer": "O grande dragão Ur",
+          "explanation": "O Bit Tumia, ou Casa das Trevas, é um reino de tormento governado pelo grande dragão Ur."
+        },
+        {
+          "id": "mandaeism-q6-4",
+          "type": "trueFalse",
+          "question": "Na crença mandeia, as almas enviadas ao Mundo das Trevas ficam presas ali por toda a eternidade, sem nenhuma esperança de escapar.",
+          "correctAnswer": "false",
+          "explanation": "O Mandaísmo inclui a crença em uma redenção cósmica final, na qual até as almas do 'Bit Tumia' serão um dia resgatadas e levadas à luz."
+        },
+        {
+          "id": "mandaeism-q6-5",
+          "type": "trueFalse",
+          "question": "O Mundo da Luz é descrito como um paraíso de prazeres terrenos.",
+          "correctAnswer": "false",
+          "explanation": "O Mundo da Luz não é um paraíso no sentido humano, mas um retorno à origem, onde a alma se reúne à luz divina."
+        },
+        {
+          "id": "mandaeism-q6-6",
+          "type": "trueFalse",
+          "question": "Profetiza-se que Hibil Ziwa resgatará, por fim, todas as centelhas de luz das trevas.",
+          "correctAnswer": "true",
+          "explanation": "No fim do mundo, profetiza-se que Hibil Ziwa resgatará todas as centelhas de luz das trevas, numa redenção cósmica final."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "mandaeism-mastery",
+    "title": "Teste de Domínio do Mandaísmo",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "mandaeism-mt-q1",
+        "type": "multipleChoice",
+        "question": "O que são as 'mataratas' na crença mandeia?",
+        "options": [
+          "Banhos rituais de purificação",
+          "Guias angelicais benevolentes",
+          "Casas de vigia guardadas por arcontes demoníacos entre a terra e o Mundo da Luz",
+          "Senhas secretas para o pós-vida"
+        ],
+        "correctAnswer": "Casas de vigia guardadas por arcontes demoníacos entre a terra e o Mundo da Luz",
+        "explanation": "As 'mataratas' são uma série de casas de vigia ou postos de pedágio perigosos que a alma deve atravessar em sua jornada de volta ao Mundo da Luz."
+      },
+      {
+        "id": "mandaeism-mt-q2",
+        "type": "trueFalse",
+        "question": "O 'masiqta' é um ritual realizado para guiar a alma de uma pessoa falecida.",
+        "correctAnswer": "true",
+        "explanation": "O 'masiqta' é uma série crucial e complexa de rituais pós-morte realizados por sacerdotes, que serve como guia para a ascensão da alma."
+      },
+      {
+        "id": "mandaeism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Qual é o destino final de uma alma bem-sucedida no Mandaísmo?",
+        "options": [
+          "O domínio de Abatur",
+          "Uma reencarnação favorável",
+          "O Alma d-Nhura (Mundo da Luz)",
+          "A corte de Ptahil"
+        ],
+        "correctAnswer": "O Alma d-Nhura (Mundo da Luz)",
+        "explanation": "O objetivo final de uma alma purificada é superar todo o julgamento e se reunir à Grande Vida no Alma d-Nhura."
+      },
+      {
+        "id": "mandaeism-mt-q4",
+        "type": "matching",
+        "question": "Associe a figura mandeia ao seu papel:",
+        "pairs": [
+          {
+            "left": "Hibil Ziwa",
+            "right": "O principal redentor e guia das almas"
+          },
+          {
+            "left": "Abatur",
+            "right": "O pesador de almas numa estação purgatorial"
+          },
+          {
+            "left": "Ptahil",
+            "right": "O criador falho do mundo material"
+          },
+          {
+            "left": "Ruha",
+            "right": "A mãe dos governantes demoníacos dos planetas"
+          }
+        ],
+        "correctAnswer": [
+          "Hibil Ziwa",
+          "O principal redentor e guia das almas",
+          "Abatur",
+          "O pesador de almas numa estação purgatorial",
+          "Ptahil",
+          "O criador falho do mundo material",
+          "Ruha",
+          "A mãe dos governantes demoníacos dos planetas"
+        ],
+        "explanation": "Essas figuras desempenham papéis centrais no drama cósmico mandeu da criação, do aprisionamento e da jornada da alma até a libertação."
+      },
+      {
+        "id": "mandaeism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Se uma alma fracassa no julgamento nas balanças de Abatur, qual é seu destino mais provável?",
+        "options": [
+          "Destruição imediata",
+          "Entrada em um nível inferior do céu",
+          "Ser enviada para o Mundo das Trevas para sempre",
+          "Reencarnação no mundo material"
+        ],
+        "correctAnswer": "Reencarnação no mundo material",
+        "explanation": "As almas consideradas indignas por Abatur são normalmente lançadas de volta ao mundo material para outra vida, para repetir o ciclo."
+      }
+    ]
+  }
+}

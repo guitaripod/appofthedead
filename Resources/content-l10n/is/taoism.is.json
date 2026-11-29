@@ -1,0 +1,712 @@
+{
+  "id": "taoism",
+  "name": "Taóismi",
+  "description": "Kynntu þér taóíska sýn á dauðann sem náttúrulega umbreytingu innan hins eilífa dans yin og yang, dreifingu margra sála og leitina að ódauðleika eða endurkomu til Tao.",
+  "icon": "yin_yang",
+  "color": "#000000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "taoism-intro",
+      "title": "Taóismi: Endurkoma til uppsprettunnar og dreifing sálarinnar",
+      "order": 1,
+      "content": "Taóismi lítur á dauðann sem náttúrulega umbreytingu innan hins eilífa dans yin og yang, ferli upplausnar og endursameiningar frekar en skyndilegan endi. Talið er að mannslíkaminn sé flókið samspil lífsorku, einkum 'qi', sem dreifist við dauðann. Nánar tiltekið er talið að líkaminn geymi margar sálir sem dreifast með ólíkum hætti. 'Hun'-sálirnar (þrjár eterískar, yang-hliðar) tengjast meðvitund, greind og persónuleika; talið er að þær rísi upp til himins eftir dauðann og haldi áfram tilveru sinni í himneskum heimum. 'Po'-sálirnar (sjö líkamlegar, yin-hliðar) eru aftur á móti bundnar líkamanum og skynjun hans; sagt er að þær sökkvi til jarðar, lífgi upp líkið og geti orðið til vandræða ef ekki er rétt sinnt þeim með viðeigandi útfararsiðum. Þessi flókni skilningur á dreifingu sálarinnar liggur til grundvallar vandaðra taóískra útfararsiða, sem eru vandlega hannaðar til að tryggja friðsamlega hvíld po-sálanna og koma í veg fyrir að þær verði eirðarlausir andar, en styðja um leið uppstigningu hun-sálanna og greiða þeim leið til þeirra himnesku bústaða sem þeim eru ætlaðir. Jafnvægi yin og yang skiptir máli jafnvel í dauðanum og stýrir réttri upplausn og umskiptum þessara sálarhluta.",
+      "keyTerms": [
+        "Yin og yang",
+        "Hun-sálir",
+        "Po-sálir",
+        "Qi",
+        "Tao",
+        "Dreifing sálarinnar",
+        "Útfarasiðir"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvernig lítur taóismi fyrst og fremst á dauðann?",
+          "options": [
+            "Sem refsingu",
+            "Sem endi tilverunnar",
+            "Sem náttúrulega umbreytingu innan yin og yang",
+            "Sem siðferðilegan dóm"
+          ],
+          "correctAnswer": "Sem náttúrulega umbreytingu innan yin og yang",
+          "explanation": "Taóismi lítur á dauðann sem náttúrulega umbreytingu innan hins eilífa dans yin og yang."
+        },
+        {
+          "id": "taoism-q1-2",
+          "type": "trueFalse",
+          "question": "'Hun'-sálirnar eru taldar vera líkamlegu þættirnir sem sökkva til jarðar eftir dauðann.",
+          "correctAnswer": "false",
+          "explanation": "'Hun'-sálirnar (þrír eterískir þættir) rísa upp til himins, en 'po'-sálirnar (sjö líkamlegir þættir) sökkva til jarðar."
+        },
+        {
+          "id": "taoism-q1-3",
+          "type": "multipleChoice",
+          "question": "Hver er tilgangur vandaðra útfararsiða í taóisma varðandi 'po'-sálirnar?",
+          "options": [
+            "Að senda þær í æðri himin",
+            "Að tryggja friðsamlega hvíld þeirra og koma í veg fyrir að þær valdi vandræðum",
+            "Að endurholdga þær strax",
+            "Að láta þær renna saman við 'hun'-sálirnar"
+          ],
+          "correctAnswer": "Að tryggja friðsamlega hvíld þeirra og koma í veg fyrir að þær valdi vandræðum",
+          "explanation": "Útfararsiðirnir miða að því að halda po-sálunum friðsömum og styðja um leið uppstigningu hun-sálanna."
+        },
+        {
+          "id": "taoism-q1-4",
+          "type": "trueFalse",
+          "question": "Samkvæmt taóískri trú hefur maðurinn aðeins eina sál.",
+          "correctAnswer": "false",
+          "explanation": "Talið er að líkaminn geymi margar sálir sem dreifast með ólíkum hætti, hun-sálir og po-sálir."
+        },
+        {
+          "id": "taoism-q1-5",
+          "type": "multipleChoice",
+          "question": "Hve margar 'hun'-sálir og 'po'-sálir hefur maður?",
+          "options": [
+            "Ein hun og ein po",
+            "Þrjár hun og sjö po",
+            "Sjö hun og þrjár po",
+            "Fimm af hvorri"
+          ],
+          "correctAnswer": "Þrjár hun og sjö po",
+          "explanation": "'Hun'-sálirnar (þrjár eterískar, yang-hliðar) og 'po'-sálirnar (sjö líkamlegar, yin-hliðar)."
+        },
+        {
+          "id": "taoism-q1-6",
+          "type": "trueFalse",
+          "question": "Hun-sálirnar tengjast meðvitund, greind og persónuleika.",
+          "correctAnswer": "true",
+          "explanation": "'Hun'-sálirnar tengjast meðvitund, greind og persónuleika; talið er að þær rísi upp til himins eftir dauðann."
+        }
+      ]
+    },
+    {
+      "id": "taoism-realms",
+      "title": "Landafræði eftirlífsins í taóisma: himnar, fangelsi og réttlæti",
+      "order": 2,
+      "content": "Landafræði eftirlífsins í taóisma er auðug og flókin og tekur til margra áfangastaða fyrir sálirnar. Himneskir heimar, eða þrjátíu og sex himnar, eru lagðir hver ofan á annan fyrir ofan jarðneska sviðið, og hverju þrepi ráða ýmsir himneskir guðir, þar á meðal Jade-keisarinn og hinir þrír hreinu. Þessir himnar eru ekki aðeins staðir í efnislegum skilningi heldur ástand æðri andlegrar tilveru, þar sem sálir stíga upp eftir dyggð sinni, ræktun og þeim andlegu verðleikum sem þær hafa safnað í jarðlífinu. Æðstu himnarnir eru hafnir yfir form og eru heimkynni hreins 'qi' (alheimsorku) og ljóss, ætlaðir fullkomnustu ódauðlegu verunum og upplýstum verum. Andstætt himnunum sem stíga upp eru jarðnesku fangelsin (eða undirheimar Dizang Wang) fyrir neðan jörðina, og er þeim oftast lýst sem átján þrepum. Þau eru ekki sambærileg vestrænum hugmyndum um eilífa fordæmingu heldur þjóna þau sem staðir hreinsunar, siðferðilegrar leiðréttingar og tímabundinnar refsingar fyrir sálir sem eru þungar af neikvæðu karma. Þar ganga sálirnar í gegnum ýmsar raunir og lærdóma til að hreinsa burt óhreinindi sín áður en þær geta endurfæðst. Yama konungur, merkileg persóna sem á rætur í búddískri goðafræði en er að fullu felld inn í taóíska heimsmynd, stýrir dómi í þessum jarðnesku fangelsum og hefur umsjón með nákvæmri skráningu verðleika og synda. Sálir eru dæmdar eftir gjörðum sínum og reynsla þeirra í þessum heimum er í beinu hlutfalli við karmíska skuld þeirra, sem tryggir heildstætt kerfi guðlegs réttlætis og siðferðilegs uppgjörs áður en næsta holdgun hefst.",
+      "keyTerms": [
+        "Himneskir heimar",
+        "Þrjátíu og sex himnar",
+        "Jarðnesku fangelsin",
+        "Yama konungur",
+        "Jade-keisarinn",
+        "Hinir þrír hreinu",
+        "Qi",
+        "Ræktun",
+        "Hreinsun",
+        "Karmísk skuld"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q2-1",
+          "type": "multipleChoice",
+          "question": "Hve mörg þrep eru í himneskum heimum í taóisma?",
+          "options": [
+            "Tólf",
+            "Átján",
+            "Þrjátíu og sex",
+            "Sjötíu og tvö"
+          ],
+          "correctAnswer": "Þrjátíu og sex",
+          "explanation": "Himneskir heimar, þrjátíu og sex himnar, hlaðast ofan á jörðina."
+        },
+        {
+          "id": "taoism-q2-2",
+          "type": "trueFalse",
+          "question": "Taóísku 'jarðnesku fangelsin' eru staðir eilífrar fordæmingar.",
+          "correctAnswer": "false",
+          "explanation": "Fyrir neðan liggja átján þrep jarðneskra fangelsa (ekki beinlínis víti), þar sem sálir hreinsast áður en þær endurfæðast."
+        },
+        {
+          "id": "taoism-q2-3",
+          "type": "multipleChoice",
+          "question": "Hver hefur umsjón með dómi í taóísku jarðnesku fangelsunum?",
+          "options": [
+            "Jade-keisarinn",
+            "Yama konungur",
+            "Hinir þrír hreinu",
+            "Penglai"
+          ],
+          "correctAnswer": "Yama konungur",
+          "explanation": "Yama konungur hefur umsjón með dómi í þessum fangelsum."
+        },
+        {
+          "id": "taoism-q2-4",
+          "type": "trueFalse",
+          "question": "Æðstu himnar himneskra heima eru efnislegir staðir með traustum byggingum.",
+          "correctAnswer": "false",
+          "explanation": "Æðstu himnarnir eru hafnir yfir form og eru hreint 'qi' (orka)."
+        },
+        {
+          "id": "taoism-q2-5",
+          "type": "multipleChoice",
+          "question": "Hve mörg þrep jarðneskra fangelsa er oftast lýst í taóisma?",
+          "options": [
+            "Níu",
+            "Tólf",
+            "Átján",
+            "Þrjátíu og sex"
+          ],
+          "correctAnswer": "Átján",
+          "explanation": "Fyrir neðan jörðina liggja jarðnesku fangelsin (eða undirheimar Dizang Wang), sem oftast er lýst sem átján þrepum."
+        },
+        {
+          "id": "taoism-q2-6",
+          "type": "trueFalse",
+          "question": "Sálir stíga upp í æðri himna eingöngu eftir auði sínum í lífinu.",
+          "correctAnswer": "false",
+          "explanation": "Sálir stíga upp eftir dyggð sinni, ræktun og andlegum verðleikum sem þær hafa safnað í jarðlífinu."
+        }
+      ]
+    },
+    {
+      "id": "taoism-immortal-realms",
+      "title": "Ódauðlegir heimar, alkemía og leitin að langlífi",
+      "order": 3,
+      "content": "Þeir sem ná hinu sjaldgæfa ástandi ódauðleika í taóisma komast hjá hinum venjulegu hringrásum endurfæðingar og hreinsunar. Þessir fullkomnu ódauðlegu (xian) deyja ekki einfaldlega heldur umbreytast og búa á ákveðnum, oft goðsagnakenndum stöðum. Dæmi um þá eru Penglai, goðsagnakennd fljótandi eyja í austurhafinu; Kunlun, heilagt fjall í vestri, heimkynni Drottningar vesturs; eða falin hellaskot og paradísir innan helgra fjalla. Sumir ná jafnvel æðstu andlegu upphafningu og renna saman við Tao sjálft. Leitin að ódauðleika er meginstef í taóískri iðkun, einkum með innri alkemíu (neidan). Hún felst í að rækta 'gullna eliximið' (jindan) innra með líkamanum með nákvæmri hugleiðslu, öndunaræfingum (qigong) og stundum kynferðislegum iðkunum. Markmiðið er að hreinsa og umbreyta lífkjarna (jing), lífsorku (qi) og anda (shen) í andlegt fósturvísi sem leiðir til líkamlegrar og andlegrar upphafningar. Ytri alkemía (waidan) sóttist í sögulegu samhengi eftir bókstaflegum ódauðleikadrykkjum úr steinefnum á borð við kvikasilfur og sinnabrúnan. Kaldhæðnislega leiddu þessir hættulegu seyðir oft til ótímabærs dauða margra keisara og iðkenda vegna kvikasilfurseitrunar, sem sýnir hættuna af því að misskilja andleg markmið sem eingöngu líkamleg. Með tímanum færðist áherslan frá ytri yfir í innri alkemíu, þar sem viðurkennt var að sönn ódauðleiki er andlegt ástand samhljóms við Tao, sem fer yfir takmörk dauðlegs líkama.",
+      "keyTerms": [
+        "Ódauðlegir heimar",
+        "Penglai",
+        "Kunlun",
+        "Innri alkemía",
+        "Gullna eliximið",
+        "Ytri alkemía",
+        "Xian",
+        "Qi",
+        "Jing",
+        "Shen"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvað er 'innri alkemía' í taóisma?",
+          "options": [
+            "Að breyta blýi í gull",
+            "Að rækta 'gullna eliximið' innra með sér með hugleiðslu og öndunaræfingum",
+            "Að brugga ódauðleikadrykki úr steinefnum",
+            "Að rannsaka forn rit til að finna leyndarmál"
+          ],
+          "correctAnswer": "Að rækta 'gullna eliximið' innra með sér með hugleiðslu og öndunaræfingum",
+          "explanation": "Innri alkemía ræktar 'gullna eliximið' innra með sér með hugleiðslu, öndunaræfingum og kynferðislegum iðkunum."
+        },
+        {
+          "id": "taoism-q3-2",
+          "type": "trueFalse",
+          "question": "Ytri alkemía leiddi alltaf til árangursríks líkamlegs ódauðleika.",
+          "correctAnswer": "false",
+          "explanation": "Ytri alkemía sóttist eftir bókstaflegum ódauðleikadrykkjum og drap kaldhæðnislega marga keisara með kvikasilfurseitrun."
+        },
+        {
+          "id": "taoism-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvað af þessu er goðsagnakenndur ódauðleikaheimur í taóisma?",
+          "options": [
+            "Everest-fjall",
+            "Penglai",
+            "Hades",
+            "Atlantis"
+          ],
+          "correctAnswer": "Penglai",
+          "explanation": "Þeir sem hafa náð ódauðleika fara ekki gegnum venjulegar hringrásir eftirlífsins, heldur búa á sérstökum stöðum eins og Penglai, fljótandi eyju í austurhafinu."
+        },
+        {
+          "id": "taoism-q3-4",
+          "type": "multipleChoice",
+          "question": "Hvert er meginmarkmið innri alkemíu í taóisma?",
+          "options": [
+            "Að safna auði",
+            "Að ná andlegri upphafningu og samhljómi við Tao",
+            "Að lengja líf endalaust með líkamlegum ráðum",
+            "Að stjórna veðrinu"
+          ],
+          "correctAnswer": "Að ná andlegri upphafningu og samhljómi við Tao",
+          "explanation": "Áherslan færðist smám saman frá ytri yfir í innri alkemíu, þar sem viðurkennt var að sönn ódauðleiki er andlegt ástand samhljóms við Tao, sem fer yfir takmörk dauðlegs líkama."
+        },
+        {
+          "id": "taoism-q3-5",
+          "type": "trueFalse",
+          "question": "Xian eru fullkomnir ódauðlegir í taóisma.",
+          "correctAnswer": "true",
+          "explanation": "Þessir fullkomnu ódauðlegu (xian) deyja ekki einfaldlega heldur umbreytast."
+        },
+        {
+          "id": "taoism-q3-6",
+          "type": "multipleChoice",
+          "question": "Hvaða þrjú kjarnaatriði umbreytast í innri alkemíu?",
+          "options": [
+            "Líkami, hugur og sál",
+            "Jing (kjarni), qi (orka) og shen (andi)",
+            "Jörð, vatn og eldur",
+            "Fortíð, nútíð og framtíð"
+          ],
+          "correctAnswer": "Jing (kjarni), qi (orka) og shen (andi)",
+          "explanation": "Markmiðið er að hreinsa og umbreyta lífkjarna (jing), lífsorku (qi) og anda (shen) í andlegt fósturvísi."
+        }
+      ]
+    },
+    {
+      "id": "taoism-return-to-tao",
+      "title": "Æðsta hugsjónin: endurkoma til Tao og frjáls tilvera",
+      "order": 4,
+      "content": "Æðsta hugsjón taóismans er enn að snúa aftur til Tao, ástand æðstu frelsunar sem fer yfir persónulega tilveru eða einstaklingsbundinn ódauðleika. Þessi djúpstæða heimspekilega hugmynd felur í sér viðurkenningu á því að einstaklingstilvera, með sínum skammvinnu gleðistundum og sorgum, hafi alltaf verið að vissu leyti blekking, tímabundin birting innan hins takmarkalausa og eilífa Tao. Líkt og alda sem áttar sig á því að hún hafi alltaf verið óaðskiljanlegur hluti hafsins, mætir hinn fullkomni taóisti dauðanum ekki sem endi, heldur sem meðvitaðri endurkomu til hinnar ómótuðu uppsprettu sem hann hefur aldrei í raun skilið sig frá. Þetta æðsta ástand felur í sér frelsun úr hringrás einstaklingstilverunnar, straumi karma og þörfinni fyrir endurfæðingu. Það er algjör samruni við hinn almenna straum alheimsorku og vitundar, þar sem maður verður eitt með þeirri grundvallarmeginreglu sem liggur undir öllum veruleika. Þessi samruni felur ekki í sér tap á sjálfsmynd í vestrænum skilningi heldur víkkun vitundarinnar þannig að hún nær yfir heild Tao. Þetta er æðsta frelsi frá þjáningu og viðhengi, ástand fullkomins samhljóms og einingar við undirliggjandi mynstur alheimsins, og lokapunktur andlegrar ræktunar.",
+      "keyTerms": [
+        "Endurkoma til Tao",
+        "Blekkjandi tilvera",
+        "Almennur straumur",
+        "Frelsun",
+        "Alheims-Tao",
+        "Andleg ræktun",
+        "Samruni við uppsprettuna"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvað felst í því að 'snúa aftur til Tao'?",
+          "options": [
+            "Að lifa áfram eftir dauðann",
+            "Endurfæðing í æðra form",
+            "Að viðurkenna að einstaklingstilveran hafi alltaf verið blekking og renna saman við uppsprettuna",
+            "Að ná tilteknum himni"
+          ],
+          "correctAnswer": "Að viðurkenna að einstaklingstilveran hafi alltaf verið blekking og renna saman við uppsprettuna",
+          "explanation": "Æðsta hugsjónin er enn að snúa aftur til Tao, ekki persónulegt áframhald heldur viðurkenning á því að einstaklingstilveran hafi alltaf verið blekking."
+        },
+        {
+          "id": "taoism-q4-2",
+          "type": "trueFalse",
+          "question": "Æðsta markmið taóismans er að ná persónulegum ódauðleika í himneskum heimi, aðskildum frá Tao.",
+          "correctAnswer": "false",
+          "explanation": "Æðsta hugsjónin er enn að snúa aftur til Tao, ekki persónulegt áframhald eða einstaklingsbundinn ódauðleiki."
+        },
+        {
+          "id": "taoism-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvernig er 'samruni við hinn almenna straum' skilinn í taóisma?",
+          "options": [
+            "Sem tap á allri sjálfsmynd",
+            "Sem víkkun vitundarinnar þannig að hún nær yfir heild Tao",
+            "Sem tímabundið ástand fyrir endurfæðingu",
+            "Sem það að fá nýjan líkama"
+          ],
+          "correctAnswer": "Sem víkkun vitundarinnar þannig að hún nær yfir heild Tao",
+          "explanation": "Þessi samruni felur ekki í sér tap á sjálfsmynd í vestrænum skilningi heldur víkkun vitundarinnar þannig að hún nær yfir heild Tao."
+        },
+        {
+          "id": "taoism-q4-4",
+          "type": "trueFalse",
+          "question": "Að snúa aftur til Tao merkir algjöra eyðingu vitundarinnar.",
+          "correctAnswer": "false",
+          "explanation": "Þetta er algjör samruni við hinn almenna straum orku og vitundar, þar sem maður verður eitt með undirliggjandi meginreglu alls veruleika."
+        },
+        {
+          "id": "taoism-q4-5",
+          "type": "multipleChoice",
+          "question": "Líkingin um öldu og haf í taóisma varpar ljósi á:",
+          "options": [
+            "Hættuna á drukknun",
+            "Tímabundið eðli vatnsins",
+            "Einstaklingstilveru sem tímabundið aðskilda hinu eilífa Tao",
+            "Þörfina fyrir báta í eftirlífinu"
+          ],
+          "correctAnswer": "Einstaklingstilveru sem tímabundið aðskilda hinu eilífa Tao",
+          "explanation": "Eins og alda sem áttar sig á að hún hefur alltaf verið óaðskiljanlegur hluti hafsins, mætir hinn fullkomni taóisti dauðanum ekki sem endi, heldur sem meðvitaðri endurkomu til hinnar ómótuðu uppsprettu."
+        },
+        {
+          "id": "taoism-q4-6",
+          "type": "trueFalse",
+          "question": "Að snúa aftur til Tao felur í sér frelsun úr hringrás einstaklingstilverunnar.",
+          "correctAnswer": "true",
+          "explanation": "Þetta æðsta ástand merkir frelsun úr hringrás einstaklingstilverunnar, straumi karma og þörfinni fyrir endurfæðingu."
+        }
+      ]
+    },
+    {
+      "id": "taoism-ancestor-veneration",
+      "title": "Forfeðradýrkun og barnsrækni í eftirlífinu",
+      "order": 5,
+      "content": "Forfeðradýrkun er hornsteinn taóískrar iðkunar og er nátengd viðhorfum til eftirlífsins og velferðar bæði hinna lifandi og hinna dánu. Hún er birtingarmynd barnsræknar (xiao), grundvallardyggðar í kínverskri menningu. Talið er að látnir forfeður haldi áfram að vera til í andlegum heimi og geti haft áhrif á lífsgæði afkomenda sinna. Réttar útfararathafnir, reglulegar fórnir og virðingarfull minning tryggja þægindi og vellíðan forfeðranna í andaheiminum. Á móti er talið að forfeðurnir veiti ástvinum sínum á lífi blessun, vernd og velmegun. Ef forfeðrum er vanrækt eða andar þeirra raskaðir, til dæmis vegna óviðeigandi greftrunar eða skorts á fórnum, geta þeir orðið illgjarnir andar sem færa fjölskyldunni ógæfu. Þetta gagnkvæma samband undirstrikar stöðuga, samofna tengingu milli hinna lifandi og hinna dánu, þar sem eftirlífið er ekki fjarlægt og aðskilið svæði heldur virkur hluti af fjölskyldu- og heimsskipaninni. Fórnirnar eru oft matur, reykelsi, pappírspeningar og aðrir táknrænir hlutir sem eru brenndir til að berast til andaheimsins, svo að þarfir forfeðranna séu uppfylltar í núverandi tilveru þeirra.",
+      "keyTerms": [
+        "Forfeðradýrkun",
+        "Barnsrækni (xiao)",
+        "Fórnir",
+        "Gagnkvæmt samband",
+        "Illgjarnir andar",
+        "Andlegur heimur",
+        "Útfarasiðir"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvernig birtist barnsrækni (xiao) fyrst og fremst í eftirlífsiðum taóisma?",
+          "options": [
+            "Með því að hunsa forfeður eftir dauðann",
+            "Með forfeðradýrkun og réttum útfararsiðum",
+            "Með því að einblína eingöngu á persónulegan ódauðleika",
+            "Með því að berjast við anda hinna látnu"
+          ],
+          "correctAnswer": "Með forfeðradýrkun og réttum útfararsiðum",
+          "explanation": "Forfeðradýrkun er hornsteinn taóískrar iðkunar, nátengd trú á eftirlífið og velferð bæði hinna lifandi og hinna dánu. Hún er birtingarmynd barnsræknar (xiao)."
+        },
+        {
+          "id": "taoism-q5-2",
+          "type": "trueFalse",
+          "question": "Samkvæmt taóískri trú geta vanræktir forfeður fært afkomendum sínum gæfu.",
+          "correctAnswer": "false",
+          "explanation": "Ef forfeðrum er vanrækt eða andar þeirra raskaðir geta þeir orðið illgjarnir andar sem færa fjölskyldunni ógæfu."
+        },
+        {
+          "id": "taoism-q5-3",
+          "type": "multipleChoice",
+          "question": "Hvers konar fórnir eru algengastar til forfeðra í taóisma?",
+          "options": [
+            "Gull og gimsteinar eingöngu",
+            "Matur, reykelsi og pappírspeningar",
+            "Lifandi dýr",
+            "Sjaldgæfar bækur"
+          ],
+          "correctAnswer": "Matur, reykelsi og pappírspeningar",
+          "explanation": "Fórnirnar eru oft matur, reykelsi, pappírspeningar og aðrir táknrænir hlutir sem eru brenndir til að berast til andaheimsins og nýtast forfeðrunum."
+        },
+        {
+          "id": "taoism-q5-4",
+          "type": "trueFalse",
+          "question": "Samband hinna lifandi og hinna dánu í taóisma er einstefna.",
+          "correctAnswer": "false",
+          "explanation": "Þetta gagnkvæma samband lýsir stöðugri, samofinni tengingu milli hinna lifandi og hinna dánu."
+        },
+        {
+          "id": "taoism-q5-5",
+          "type": "multipleChoice",
+          "question": "Hvað veita forfeður í staðinn fyrir réttar virðingar?",
+          "options": [
+            "Ekkert, þeir eru algjörlega ótengdir",
+            "Bölvanir og ógæfu",
+            "Blessun, vernd og velmegun",
+            "Tafarlausa endurfæðingu"
+          ],
+          "correctAnswer": "Blessun, vernd og velmegun",
+          "explanation": "Í staðinn er talið að forfeðurnir veiti ástvinum sínum á lífi blessun, vernd og velmegun."
+        },
+        {
+          "id": "taoism-q5-6",
+          "type": "trueFalse",
+          "question": "Pappírsfórnir eru brenndar til að berast til andaheimsins.",
+          "correctAnswer": "true",
+          "explanation": "Fórnirnar eru oft matur, reykelsi, pappírspeningar og aðrir táknrænir hlutir sem eru brenndir til að berast til andaheimsins og nýtast forfeðrunum."
+        }
+      ]
+    },
+    {
+      "id": "taoism-reincarnation-karma",
+      "title": "Endurfæðing og karmahringrásir í taóískri hugsun",
+      "order": 6,
+      "content": "Þótt endurfæðing og karmísk refsing fái ekki eins mikla áherslu og í búddisma eru þessar hugmyndir til staðar í ýmsum taóískum skólum, einkum þeim sem hafa orðið fyrir áhrifum frá búddískri hugsun. Í þessum hefðum er ferð sálarinnar eftir dauðann ekki alltaf beinn vegur til himna eða sameining við Tao; hjá mörgum felur hún í sér hringrás endurfæðingar (samsara). Gæði gjörða, hugsana og verka í lífinu, karma þeirra, ákvarða eðli næstu holdgunar. Jákvætt karma getur leitt til endurfæðingar við hagstæðari aðstæður, til dæmis í auðugri fjölskyldu, með góða heilsu eða jafnvel í himneskum heimi. Neikvætt karma getur á hinn bóginn leitt til endurfæðingar við óæskilegri aðstæður, eða jafnvel í eitt af jarðnesku fangelsunum til hreinsunar áður en nýtt líf hefst. Þessi hringrás er ekki endilega talin refsikerfi heldur eðlileg afleiðing alheimsjafnvægis yin og yang, þar sem gjörðir leiða óhjákvæmilega til afleiðinga. Æðsta markmið margra taóista er enn frelsun úr þessari hringrás, hvort sem það er með því að ná ódauðleika eða snúa aftur til Tao. Fyrir flesta mannkynið þjónar hins vegar skilningurinn á orsök og afleiðingu karma og möguleikanum á endurfæðingu sem siðferðilegur rammi, sem hvetur til dyggðugrar breytni og söfnunar verðleika til að tryggja hagstæða framtíðartilveru og smám saman andlega framþróun.",
+      "keyTerms": [
+        "Endurfæðing",
+        "Karma",
+        "Samsara",
+        "Karmísk refsing",
+        "Hringrás endurfæðingar",
+        "Jarðnesku fangelsin",
+        "Frelsun",
+        "Andleg framþróun"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "taoism-q6-1",
+          "type": "multipleChoice",
+          "question": "Hvað ákvarðar eðli næstu holdgunar í taóískum viðhorfum sem fela í sér karma?",
+          "options": [
+            "Tilviljun",
+            "Gæði gjörða, hugsana og verka í lífinu",
+            "Guðleg tilskipun eingöngu",
+            "Auðurinn sem safnaðist í fyrra lífi"
+          ],
+          "correctAnswer": "Gæði gjörða, hugsana og verka í lífinu",
+          "explanation": "Gæði gjörða, hugsana og verka í lífinu, karma þeirra, ákvarða eðli næstu holdgunar."
+        },
+        {
+          "id": "taoism-q6-2",
+          "type": "trueFalse",
+          "question": "Endurfæðing er miðlægt og almennt viðurkennt trúaratriði í öllum taóískum skólum, til jafns við búddisma.",
+          "correctAnswer": "false",
+          "explanation": "Þótt endurfæðing sé ekki eins áberandi og í búddisma er hugmyndin um endurfæðingu og karmíska refsingu til í ýmsum taóískum skólum, einkum þeim sem búddísk hugsun hefur haft áhrif á."
+        },
+        {
+          "id": "taoism-q6-3",
+          "type": "multipleChoice",
+          "question": "Hvert er æðsta markmið margra taóista varðandi hringrás endurfæðingar?",
+          "options": [
+            "Að upplifa endalausar endurfæðingar",
+            "Að ná æðstu stöðu í jarðnesku fangelsunum",
+            "Að losna úr hringrásinni með ódauðleika eða endurkomu til Tao",
+            "Að safna sem mestu neikvæðu karma"
+          ],
+          "correctAnswer": "Að losna úr hringrásinni með ódauðleika eða endurkomu til Tao",
+          "explanation": "Æðsta markmið margra taóista er frelsun úr þessari hringrás, hvort sem það er með því að ná ódauðleika eða snúa aftur til Tao."
+        },
+        {
+          "id": "taoism-q6-4",
+          "type": "trueFalse",
+          "question": "Neikvætt karma leiðir alltaf til eilífrar refsingar.",
+          "correctAnswer": "false",
+          "explanation": "Neikvætt karma getur leitt til endurfæðingar við óæskilegri aðstæður, eða jafnvel í eitt af jarðnesku fangelsunum til hreinsunar áður en nýtt líf hefst."
+        },
+        {
+          "id": "taoism-q6-5",
+          "type": "multipleChoice",
+          "question": "Hvernig er karmakerfið litið í taóisma?",
+          "options": [
+            "Sem refsikerfi sem er hannað til að pína sálir",
+            "Sem eðlileg afleiðing alheimsjafnvægis yin og yang",
+            "Sem alveg handahófskennt og ósanngjarnt",
+            "Sem stjórnað af illum djöflum"
+          ],
+          "correctAnswer": "Sem eðlileg afleiðing alheimsjafnvægis yin og yang",
+          "explanation": "Þessi hringrás er ekki endilega talin refsikerfi heldur eðlileg afleiðing alheimsjafnvægis yin og yang."
+        },
+        {
+          "id": "taoism-q6-6",
+          "type": "trueFalse",
+          "question": "Skilningurinn á karma þjónar sem siðferðilegur rammi í taóisma.",
+          "correctAnswer": "true",
+          "explanation": "Skilningurinn á orsök og afleiðingu karma og möguleikanum á endurfæðingu þjónar sem siðferðilegur rammi sem hvetur til dyggðugrar breytni."
+        }
+      ]
+    },
+    {
+      "id": "taoism-funerary-practices",
+      "title": "Taóískir útfarasiðir og umskipti yfir í eftirlífið",
+      "order": 7,
+      "content": "Taóískir útfarasiðir eru vandaðir og mjög helgisiðabundnir og eiga að greiða sálu hins látna leið inn í eftirlífið og viðhalda samhljómi milli hinna lifandi og hinna dánu. Þessir siðir skipta sköpum við að stýra dreifingu hun- og po-sálanna. Fyrir hun-sálirnar miða helgisiðirnir að því að styðja uppstigningu þeirra til himneskra heima, oft með bænum, ákalli og reykelsisbrennslu sem leiðir þær og hreinsar fyrir guðlegar móttökur. Fyrir po-sálirnar, sem halda sig nær jarðneska sviðinu og líkinu, beinast helgisiðirnir að kyrrsetningu. Þar á meðal er viðeigandi greftrun eða bruni, stundum ásamt ákveðnum talisman eða verndargripum, til að koma í veg fyrir að po-sálirnar verði eirðarlausir, hefndarþyrstir draugar (gui) sem gætu fært hinum lifandi ógæfu. Særingar eða sérstakar athafnir geta farið fram ef dauðsfall er talið óheillavænlegt eða ef draugur veldur vandræðum. Auk þess eru pappírsfórnir, svo sem pappírspeningar, hús, bílar og þjónar, brenndar við útfarir og á síðari minningardögum. Talið er að fórnirnar berist hinum látnu í andaheiminum og tryggi þeim efnisleg þægindi og stöðu í eftirlífinu, sem endurspeglar áframhald veraldlegra þarfa í andaheiminum. Strangt fylgi þessara siða undirstrikar taóiska trú á samtengingu heimanna og áhrifin sem hinir dánu hafa áfram á hina lifandi.",
+      "keyTerms": [
+        "Útfarasiðir",
+        "Hun-sálir",
+        "Po-sálir",
+        "Draugar (gui)",
+        "Pappírsfórnir",
+        "Himneskir heimar",
+        "Kyrrsetning",
+        "Særingar"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "taoism-q7-1",
+          "type": "multipleChoice",
+          "question": "Hver er meginmarkmið taóískra útfarasiða fyrir 'hun'-sálirnar?",
+          "options": [
+            "Að halda þeim bundnum líkinu",
+            "Að styðja uppstigningu þeirra til himneskra heima",
+            "Að breyta þeim í drauga",
+            "Að endurholdga þær strax"
+          ],
+          "correctAnswer": "Að styðja uppstigningu þeirra til himneskra heima",
+          "explanation": "Fyrir hun-sálirnar miða helgisiðirnir að því að styðja uppstigningu þeirra til himneskra heima."
+        },
+        {
+          "id": "taoism-q7-2",
+          "type": "trueFalse",
+          "question": "Pappírsfórnir í taóisma eru eingöngu táknrænar og hafa engin áhrif á hinn látna í eftirlífinu.",
+          "correctAnswer": "false",
+          "explanation": "Talið er að pappírsfórnirnar berist hinum látnu í andaheiminum og tryggi þeim efnisleg þægindi og stöðu í eftirlífinu."
+        },
+        {
+          "id": "taoism-q7-3",
+          "type": "multipleChoice",
+          "question": "Hvað geta 'po'-sálirnar orðið ef ekki er rétt sinnt þeim eftir dauðann?",
+          "options": [
+            "Himneskir ódauðlegir",
+            "Búddar",
+            "Eirðarlausir, hefndarþyrstir draugar (gui)",
+            "Upplýstar verur"
+          ],
+          "correctAnswer": "Eirðarlausir, hefndarþyrstir draugar (gui)",
+          "explanation": "Fyrir po-sálirnar beinast helgisiðirnir að kyrrsetningu til að koma í veg fyrir að þær verði eirðarlausir, hefndarþyrstir draugar (gui) sem gætu fært hinum lifandi ógæfu."
+        },
+        {
+          "id": "taoism-q7-4",
+          "type": "trueFalse",
+          "question": "Taóískir útfarasiðir eru einfaldir og lausir við prjál.",
+          "correctAnswer": "false",
+          "explanation": "Taóískir útfarasiðir eru vandaðir og mjög helgisiðabundnir, hannaðir til að greiða sálu hins látna leið inn í eftirlífið."
+        },
+        {
+          "id": "taoism-q7-5",
+          "type": "multipleChoice",
+          "question": "Hvers konar pappírsfórnir gætu verið brenndar við taóískar útfarir?",
+          "options": [
+            "Aðeins pappírspeningar",
+            "Trúarrit og helgitextar",
+            "Pappírspeningar, hús, bílar og þjónar",
+            "Persónuleg bréf til hins látna"
+          ],
+          "correctAnswer": "Pappírspeningar, hús, bílar og þjónar",
+          "explanation": "Pappírsfórnir, eins og pappírspeningar, hús, bílar og þjónar, eru brenndar við útfarir og á síðari minningardögum."
+        },
+        {
+          "id": "taoism-q7-6",
+          "type": "trueFalse",
+          "question": "Særingar geta farið fram ef dauðsfall er talið óheillavænlegt.",
+          "correctAnswer": "true",
+          "explanation": "Særingar eða sérstakar athafnir geta farið fram ef dauðsfall er talið óheillavænlegt eða ef draugur veldur vandræðum."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "taoism-mastery",
+    "title": "Taóismi: lokapróf",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "taoism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvaða þáttur sálarinnar er talinn sökkva til jarðar eftir dauðann í taóisma?",
+        "options": [
+          "Hun-sálir",
+          "Qi",
+          "Po-sálir",
+          "Tao"
+        ],
+        "correctAnswer": "Po-sálir",
+        "explanation": "Po-sálirnar (sjö líkamlegu þættirnir) sökkva til jarðar."
+      },
+      {
+        "id": "taoism-mt-q2",
+        "type": "trueFalse",
+        "question": "Taóísku jarðnesku fangelsin eru staðir eilífrar fordæmingar.",
+        "correctAnswer": "false",
+        "explanation": "Fyrir neðan liggja átján þrep jarðneskra fangelsa (ekki beinlínis víti), þar sem sálir hreinsast áður en þær endurfæðast."
+      },
+      {
+        "id": "taoism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hver er æðsta hugsjón fullkomins taóista?",
+        "options": [
+          "Að ná ytri ódauðleika",
+          "Að búa á Penglai",
+          "Að snúa aftur til Tao",
+          "Að verða Yama konungur"
+        ],
+        "correctAnswer": "Að snúa aftur til Tao",
+        "explanation": "Æðsta hugsjónin er enn að snúa aftur til Tao."
+      },
+      {
+        "id": "taoism-mt-q4",
+        "type": "matching",
+        "question": "Paraðu saman taóíska hugtakið og lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Hun-sálir",
+            "right": "Eterískir þættir sem rísa til himins"
+          },
+          {
+            "left": "Po-sálir",
+            "right": "Líkamlegir þættir sem sökkva til jarðar"
+          },
+          {
+            "left": "Penglai",
+            "right": "Fljótandi ódauðleikaeyja"
+          },
+          {
+            "left": "Innri alkemía",
+            "right": "Ræktun 'gullna eliximisins' innra með sér"
+          }
+        ],
+        "correctAnswer": [
+          "Hun-sálir",
+          "Eterískir þættir sem rísa til himins",
+          "Po-sálir",
+          "Líkamlegir þættir sem sökkva til jarðar",
+          "Penglai",
+          "Fljótandi ódauðleikaeyja",
+          "Innri alkemía",
+          "Ræktun 'gullna eliximisins' innra með sér"
+        ],
+        "explanation": "Þetta eru lykilhugtök í taóískum viðhorfum um eftirlífið."
+      },
+      {
+        "id": "taoism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hver hefur umsjón með dómi í taóísku jarðnesku fangelsunum?",
+        "options": [
+          "Jade-keisarinn",
+          "Yama konungur",
+          "Hinir þrír hreinu",
+          "Penglai-ódauðlegir"
+        ],
+        "correctAnswer": "Yama konungur",
+        "explanation": "Yama konungur hefur umsjón með dómi í þessum fangelsum."
+      },
+      {
+        "id": "taoism-mt-q6",
+        "type": "trueFalse",
+        "question": "Forfeðradýrkun í taóisma hefur engin áhrif á afkomu afkomendanna.",
+        "correctAnswer": "false",
+        "explanation": "Ef forfeðrum er vanrækt eða andar þeirra raskaðir geta þeir orðið illgjarnir andar sem færa fjölskyldunni ógæfu."
+      },
+      {
+        "id": "taoism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hvað tákna pappírsfórnirnar sem eru brenndar við taóískar útfarir?",
+        "options": [
+          "Eingöngu táknrænar bendingar",
+          "Efnislega hluti sem berast hinum látnu í andaheiminum",
+          "Eldsneyti fyrir jarðnesku fangelsin",
+          "Form ytri alkemíu"
+        ],
+        "correctAnswer": "Efnislega hluti sem berast hinum látnu í andaheiminum",
+        "explanation": "Talið er að pappírsfórnirnar berist hinum látnu í andaheiminum og tryggi þeim efnisleg þægindi og stöðu í eftirlífinu."
+      },
+      {
+        "id": "taoism-mt-q8",
+        "type": "matching",
+        "question": "Paraðu saman taóískt eftirlífshugtak og lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Himneskir heimar",
+            "right": "Þrjátíu og sex himnar hlaðnir ofan á jörðina"
+          },
+          {
+            "left": "Karmísk refsing",
+            "right": "Gjörðir sem ákvarða eðli næstu holdgunar"
+          },
+          {
+            "left": "Gui",
+            "right": "Eirðarlausir, hefndarþyrstir draugar"
+          },
+          {
+            "left": "Neidan",
+            "right": "Innri alkemía fyrir andlega upphafningu"
+          }
+        ],
+        "correctAnswer": [
+          "Himneskir heimar",
+          "Þrjátíu og sex himnar hlaðnir ofan á jörðina",
+          "Karmísk refsing",
+          "Gjörðir sem ákvarða eðli næstu holdgunar",
+          "Gui",
+          "Eirðarlausir, hefndarþyrstir draugar",
+          "Neidan",
+          "Innri alkemía fyrir andlega upphafningu"
+        ],
+        "explanation": "Þessi hugtök varpa ljósi á ýmsa þætti taóískra viðhorfa og iðkunar varðandi eftirlífið."
+      }
+    ]
+  }
+}

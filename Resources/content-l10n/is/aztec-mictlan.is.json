@@ -1,0 +1,523 @@
+{
+  "id": "aztec-mictlan",
+  "name": "Mictlan Azteka",
+  "description": "Kynntu þér skilning Asteka á dauðanum sem kosmískri nauðsyn, þar sem örlögin ráðast af því hvernig maður dó: paradísum stríðsmanna, Tlalocan eða fjögurra ára ferðinni til Mictlan.",
+  "icon": "skull",
+  "color": "#800020",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "aztec-intro",
+      "title": "Mictlan Azteka: Landið án holds",
+      "order": 1,
+      "content": "Astekar litu á dauðann ekki sem siðferðilegan dóm heldur sem kosmíska nauðsyn, óaðskiljanlegan hluta af hringrásareðli alheimsins þar sem sköpun og eyðing skiptast á. Í þeirra augum var dauðinn ekki endir heldur umbreyting, nauðsynlegt skref í stöðugu streymi tilverunnar. Þessi sýn þýddi að gjörðir manns í lífinu, þótt þær skiptu máli fyrir samfélagslega sátt, réðu ekki beint eftirlífsörlögum hans. Mikilvægast var að hvernig maður dó, en ekki hvernig maður lifði, réð því hvert eftirlífið lá. Þessi sérstaka áhersla á aðstæður dauðans sýnir trú Asteka á fyrirákvörðun um eftirlífið. Stríðsmenn sem féllu í bardaga, hvort sem var á vígvellinum eða á fórnarsteininum, hlutu hið virtasta eftirlíf. Þeir gengu í austurhöll sólarinnar, sem nefnist Tonatiuhichan, og fylgdu sólarskífunni frá dögun til hádegis og tóku þátt í dýrðlegri, sífelldri orrustu við hlið sólarguðsins. Eftir fjögur ár er talið að þessir virtu stríðsmenn hafi breyst í kólibrífugla, fiðrildi eða aðra dýrmæta fugla, sem gátu heimsótt jörðina og sogið nektar úr blómum. Konur sem dóu í barnsnauð, taldar jafn óttalausar og hugdjarfar og stríðsmenn vegna lífs- eða dauðabaráttunnar sem þær háðu, urðu að guðdómlegum Cihuateteo, 'Guðdómlegum konum'. Talið var að þær fylgdu sólinni frá hástigi hennar um hádegi til sólseturs í vestri. Þær voru þó tvíeðlis: Þótt öflugar væru tengdust þær líka krossgötum á nóttunni, og stundum sneru þær aftur til jarðar á tilteknum dögum sem fyrirboðar, oft illir, sem færðu ógæfu eða sjúkdóma, einkum börnum. Þessi tvíeðli endurspeglar skilning Asteka á kosmískum öflum, þar sem jafnvel heilagar verur gátu haft bæði velviljaða og hættulega eiginleika.",
+      "keyTerms": [
+        "Mictlan",
+        "Cihuateteo",
+        "Tlalocan",
+        "Mictlantecuhtli",
+        "Kosmísk nauðsyn",
+        "Tonatiuhichan",
+        "Tvíeðli"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvað réð fyrst og fremst eftirlífsörlögum Asteka?",
+          "options": [
+            "Auður þeirra",
+            "Hvernig þeir lifðu",
+            "Hvernig þeir dóu",
+            "Félagsleg staða þeirra"
+          ],
+          "correctAnswer": "Hvernig þeir dóu",
+          "explanation": "Hvernig maður dó, ekki hvernig hann lifði, réð því hvert eftirlífið lá."
+        },
+        {
+          "id": "aztec-q1-2",
+          "type": "trueFalse",
+          "question": "Astekar töldu að konur sem dóu í barnsnauð yrðu velviljaðir andar sem færðu alltaf gæfu.",
+          "correctAnswer": "false",
+          "explanation": "Konur sem dóu í barnsnauð urðu að guðdómlegum Cihuateteo, sem stundum sneru aftur til jarðar sem fyrirboðar, oft illir."
+        },
+        {
+          "id": "aztec-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvað gerðist við stríðsmenn sem féllu í bardaga eftir fjögur ár í Tonatiuhichan?",
+          "options": [
+            "Þeir fæddust aftur sem menn",
+            "Þeir runnu saman við Mictlan",
+            "Þeir breyttust í kólibrífugla eða fiðrildi",
+            "Þeir urðu að stjörnum"
+          ],
+          "correctAnswer": "Þeir breyttust í kólibrífugla eða fiðrildi",
+          "explanation": "Eftir fjögur ár er talið að þessir virtu stríðsmenn hafi breyst í kólibrífugla, fiðrildi eða aðra dýrmæta fugla."
+        },
+        {
+          "id": "aztec-q1-4",
+          "type": "trueFalse",
+          "question": "Astekar litu á dauðann sem siðferðilegan dóm fyrir gjörðir manns í lífinu.",
+          "correctAnswer": "false",
+          "explanation": "Astekar litu á dauðann ekki sem siðferðilegan dóm heldur sem kosmíska nauðsyn, óaðskiljanlegan hluta af hringrásareðli alheimsins."
+        },
+        {
+          "id": "aztec-q1-5",
+          "type": "multipleChoice",
+          "question": "Hvar fylgdu stríðsmenn sólinni?",
+          "options": [
+            "Frá sólsetri til sólarupprásar",
+            "Frá dögun til hádegis",
+            "Frá hádegi til sólseturs",
+            "Allan daginn"
+          ],
+          "correctAnswer": "Frá dögun til hádegis",
+          "explanation": "Þeir gengu í austurhöll sólarinnar, sem nefnist Tonatiuhichan, og fylgdu sólarskífunni frá dögun til hádegis."
+        },
+        {
+          "id": "aztec-q1-6",
+          "type": "trueFalse",
+          "question": "Cihuateteo voru ávallt velviljaðir andar.",
+          "correctAnswer": "false",
+          "explanation": "Þótt þær væru öflugar tengdust þær krossgötum á nóttunni og sneru stundum aftur sem fyrirboðar, oft illir."
+        }
+      ]
+    },
+    {
+      "id": "aztec-tlalocan",
+      "title": "Tlalocan: fjallaparadísin",
+      "order": 2,
+      "content": "Fyrir þá sem líf þeirra tengdist vatni náið, eða sem dóu beint af völdum þess, beið annað eftirlíf jafn eftirsóknarvert: Tlalocan. Þessi iðjagræna og gróskumikla paradís var undir stjórn Tlaloc, guðs regnsins, eldingarinnar og frjósemi jarðarinnar. Þeir sem Tlaloc tók til sín, hvort sem það var með drukknun, eldingu, vatnstengdum sjúkdómum á borð við vatnssýki, holdsveiki eða gikt, eða með því að deyja úr húðsjúkdómum eða því að neyta myglaðrar fæðu, fengu inngöngu í hans gjöfula ríki. Tlalocan var sögð vera land eilífs vors, sem var mikil andstæða hinna oft hörðu loftslagsaðstæðna á hálendi Asteka. Þetta var staður óþrjótandi allsnægta, þar sem litskrúðug blóm blómstruðu allt árið og ótal fiðrildi flögruðu um grösug landslagið. Maís, undirstaða lífsins hjá Astekum, óx hár og gjöfull án sáningar og ræktunar, og það táknaði fullkomna frjósemi og léttleika. Allar tegundir matar birtust af sjálfu sér, svo að enginn skorti eða hungraði. Ólíkt hinni erfiðu ferð til Mictlan bauð Tlalocan upp á tafarlausa og gleðilega tilveru, ástand varanlegrar ánægju og skynjunargleði fyrir þá sem Tlaloc hafði valið. Gróskan og léttleikinn í Tlalocan undirstrika virðingu Asteka fyrir vatni sem lífgjafa og þá sérstöku stöðu sem þeir sem dóu vegna þess nutu. Þetta var paradís sem endurspeglaði hina hugsjónakenndu landbúnaðarfrjósemi sem hélt siðmenningu þeirra gangandi.",
+      "keyTerms": [
+        "Tlaloc",
+        "Tlalocan",
+        "Eilíft vor",
+        "Dauði af völdum vatns",
+        "Frjósemi",
+        "Allsnægtir"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q2-1",
+          "type": "multipleChoice",
+          "question": "Hverjir fengu inngöngu í Tlalocan?",
+          "options": [
+            "Stríðsmenn sem féllu í bardaga",
+            "Konur sem dóu í barnsnauð",
+            "Þeir sem dóu af völdum vatnstengdra orsaka",
+            "Hver sá sem lifði dyggðugu lífi"
+          ],
+          "correctAnswer": "Þeir sem dóu af völdum vatnstengdra orsaka",
+          "explanation": "Þeir sem Tlaloc tók til sín, með drukknun, eldingu eða vatnstengdum sjúkdómum, fengu inngöngu í fjallaparadís hans, Tlalocan."
+        },
+        {
+          "id": "aztec-q2-2",
+          "type": "trueFalse",
+          "question": "Tlalocan var harðneskjulegt og gróðurlaust land.",
+          "correctAnswer": "false",
+          "explanation": "Þar var eilíft vor, óteljandi blóm og fiðrildi, maís óx án sáningar og allar tegundir matar birtust af sjálfu sér."
+        },
+        {
+          "id": "aztec-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvaða guð stýrði Tlalocan?",
+          "options": [
+            "Huitzilopochtli",
+            "Quetzalcoatl",
+            "Tlaloc",
+            "Mictlantecuhtli"
+          ],
+          "correctAnswer": "Tlaloc",
+          "explanation": "Þessi iðjagræna og gróskumikla paradís var undir stjórn Tlaloc, guðs regnsins, eldingarinnar og frjósemi jarðarinnar."
+        },
+        {
+          "id": "aztec-q2-4",
+          "type": "trueFalse",
+          "question": "Það þurfti langa og erfiða ferð til að komast inn í Tlalocan.",
+          "correctAnswer": "false",
+          "explanation": "Ólíkt hinni erfiðu ferð til Mictlan bauð Tlalocan upp á tafarlausa og gleðilega tilveru."
+        },
+        {
+          "id": "aztec-q2-5",
+          "type": "multipleChoice",
+          "question": "Hvað af þessu var leið til að Tlaloc tæki mann til sín?",
+          "options": [
+            "Dauði í bardaga",
+            "Að verða fyrir eldingu",
+            "Elli",
+            "Barnsburður"
+          ],
+          "correctAnswer": "Að verða fyrir eldingu",
+          "explanation": "Þeir sem Tlaloc tók til sín, með drukknun, því að verða fyrir eldingu eða vatnstengdum sjúkdómum."
+        },
+        {
+          "id": "aztec-q2-6",
+          "type": "trueFalse",
+          "question": "Í Tlalocan óx maís hátt án þess að þurfa að sá honum eða rækta.",
+          "correctAnswer": "true",
+          "explanation": "Maís, undirstaða lífsins hjá Astekum, óx hár og gjöfull án sáningar og ræktunar, og það táknaði fullkomna frjósemi."
+        }
+      ]
+    },
+    {
+      "id": "aztec-mictlan-journey-1",
+      "title": "Ferðin til Mictlan: fyrstu stigin",
+      "order": 3,
+      "content": "Fyrir mikinn meirihluta Asteka sem dóu af venjulegum orsökum, svo sem sjúkdómum, elli eða dauða utan fórnar, var lokaáfangastaðurinn Mictlan, 'Staður hinna holdlausu'. Þessi undirheimur var ekki refsistaður fyrir syndir heldur hlutlaust svæði, nauðsynlegur lokastaður. Ferðin til Mictlan var torsótt og löng, fjögur ár, og látin sál þurfti að fara gegnum níu hættuleg stig af raunum og áskorunum. Stjórnendur Mictlan voru ægileg goð, Mictlantecuhtli, Herra Mictlan, sem var sýndur með höfuðkúpu í stað andlits eða með berar lifrar, og kona hans, Mictlancihuatl, Frú Mictlan. Nærvera þeirra undirstrikaði hið nakta, beinagrindarlega eðli þessa heims. Fyrsta stig þessarar ógnvekjandi ferðar var Itzcuintlan, sem merkir 'Staður hundanna'. Þar komu sálirnar að breiðu og úfnu fljóti, Chicunauhco. Til að komast yfir þennan ógurlega farartálma þurfti sérstakan fylgdarmann: rauðan eða gulan hund. Þessir hundar, sem oft voru grafnir með hinum látna til að vera leiðsögumenn í eftirlífinu, voru taldir geta séð ósýnilega fljótið og borið sálina yfir á bakinu. Án slíks fylgdarmanns var yfirferðin ómöguleg og sálin sat eftir föst. Annað stigið bauð upp á allt aðra tegund hættu: Tepeme Monamictlan, 'Þar sem hæðirnar skella saman'. Í þessu ógnvekjandi landslagi urðu sálirnar að tímasetja yfirferð sína fullkomlega á milli tveggja gríðarlegra fjalla sem stöðugt skullu saman og ógnuðu að kremja allt sem var fast á milli þeirra. Þetta stig táknaði kraftana sem kremja jörðina og þörfina fyrir nákvæmni og skjót viðbrögð jafnvel í eftirlífinu. Hvert stig Mictlan var hannað til að svipta sálina leifum jarðlífsins og búa hana undir endanlega upplausn.",
+      "keyTerms": [
+        "Mictlan",
+        "Mictlantecuhtli",
+        "Mictlancihuatl",
+        "Itzcuintlan",
+        "Chicunauhco",
+        "Tepeme Monamictlan",
+        "Níu stig",
+        "Venjulegur dauði"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q3-1",
+          "type": "multipleChoice",
+          "question": "Hversu löng var ferðin til Mictlan?",
+          "options": [
+            "Eitt ár",
+            "Tvö ár",
+            "Fjögur ár",
+            "Tíu ár"
+          ],
+          "correctAnswer": "Fjögur ár",
+          "explanation": "Ferðin tók fjögur ár í gegnum níu stig raunanna."
+        },
+        {
+          "id": "aztec-q3-2",
+          "type": "trueFalse",
+          "question": "Mictlan var refsistaður fyrir siðferðilega yfirsjón.",
+          "correctAnswer": "false",
+          "explanation": "Þetta var ekki refsing heldur einfaldlega áfangastaðurinn fyrir venjulegan dauða."
+        },
+        {
+          "id": "aztec-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvað hét breiða fljótið sem sálirnar þurftu að fara yfir í Itzcuintlan?",
+          "options": [
+            "Xibalba",
+            "Acheron",
+            "Chicunauhco",
+            "Styx"
+          ],
+          "correctAnswer": "Chicunauhco",
+          "explanation": "Fyrsta stigið var Itzcuintlan ('Staður hundanna'), þar sem sálin kom að breiða fljótinu Chicunauhco."
+        },
+        {
+          "id": "aztec-q3-4",
+          "type": "trueFalse",
+          "question": "Rauðir eða gulir hundar voru einu dýrin sem gátu hjálpað sálum yfir fljótið.",
+          "correctAnswer": "true",
+          "explanation": "Til að komast yfir þennan ógurlega farartálma þurfti sérstakan fylgdarmann: rauðan eða gulan hund."
+        },
+        {
+          "id": "aztec-q3-5",
+          "type": "multipleChoice",
+          "question": "Hvað gerðist í Tepeme Monamictlan?",
+          "options": [
+            "Sálirnar voru dæmdar af Mictlantecuhtli",
+            "Sálirnar þurftu að fara á milli fjalla sem skullu saman",
+            "Sálirnar fundu eilífa hvíld",
+            "Sálirnar breyttust í dýr"
+          ],
+          "correctAnswer": "Sálirnar þurftu að fara á milli fjalla sem skullu saman",
+          "explanation": "Í þessu ógnvekjandi landslagi urðu sálirnar að tímasetja yfirferð sína fullkomlega á milli tveggja gríðarlegra fjalla sem stöðugt skullu saman."
+        },
+        {
+          "id": "aztec-q3-6",
+          "type": "trueFalse",
+          "question": "Hvert stig Mictlan var hannað til að svipta sálina leifum jarðlífsins.",
+          "correctAnswer": "true",
+          "explanation": "Hvert stig Mictlan var hannað til að svipta sálina leifum jarðlífsins og búa hana undir endanlega upplausn."
+        }
+      ]
+    },
+    {
+      "id": "aztec-mictlan-journey-2",
+      "title": "Ferðin til Mictlan: miðstigin",
+      "order": 4,
+      "content": "Þegar sálirnar héldu áfram þungri göngu sinni um miðstig Mictlan urðu raunirnar sífellt óhlutbundnari og erfiðari, og þær voru hannaðar til að svipta sálirnar enn frekar öllum eftirstöðvum jarðneskra tengsla. Þriðja stigið var Iztepeme, sem nefnist 'Fjall obsidíanhnífsins'. Þar var stígurinn ekki aðeins erfiður yfirferðar, heldur var hann þakinn ósýnilegum obsidíanblöðum sem stöðugt skáru í sundur og flegnu andlegt hold hinna framliðnu. Þessi raun táknaði það að líkamlegt form var rifið í burtu og sársaukann sem fylgdi missinum. Þar á eftir gengu sálirnar inn í Cehueloyan, 'Þar sem vindurinn sker eins og blöð'. Þetta kalda og auðnarlega svæði einkenndist af napurum vindum, sem sagðir voru bera með sér hvassa obsidíanbrot og flá og kvelja sálir sem fundu hvorki skjól né vernd. Þetta stig táknaði miskunnarlaust og skerandi eðli undirheimanna, þar sem jafnvel loftið var fjandsamlegt. Fimmta stigið var Pancuetlacayan, 'Þar sem maður flýgur eins og ör'. Það var lýst sem víðáttumikilli og auðri eyðimörk, þar sem sálirnar misstu alla stjórn á hreyfingum sínum. Þær urðu alfarið vindbornar, þeyttust og snerust fyrir ósýnilegum öflum og gátu ekki stýrt eigin leið. Þetta stig táknaði algjört tap á sjálfræði einstaklingsins og uppgjöf fyrir yfirþyrmandi valdi Mictlan. Að lokum mættu sálirnar Teocoylqualoa, 'Þar sem skepnur éta hjörtu'. Á þessu ógnvekjandi stigi reikuðu jagúarar og aðrar ógnvænlegar, skuggalegar verur um og reyndu að éta andlega hjartað, 'teyolia', sem talið var vera setur tilfinninga, meðvitundar og einstaklingseðlis samkvæmt trú Asteka. Þessi raun var beinn atlaga að kjarna sjálfsmyndar sálarinnar og táknaði endanlega losun einstaklingseðlisins áður en upplausnin yrði. Hvert þessara miðstiga sundraði sálinni smám saman og undirbjó hana fyrir endanleg örlög sín í Chicunamictlan.",
+      "keyTerms": [
+        "Iztepeme",
+        "Cehueloyan",
+        "Pancuetlacayan",
+        "Teocoylqualoa",
+        "Teyolia",
+        "Obsidíanblöð",
+        "Tap á sjálfræði"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvað gerðist við sálir í Iztepeme?",
+          "options": [
+            "Þær fundu eilífa hvíld",
+            "Þær voru skornar af ósýnilegum obsidíanblöðum",
+            "Þær breyttust í dýr",
+            "Þeim voru veittar óskir"
+          ],
+          "correctAnswer": "Þær voru skornar af ósýnilegum obsidíanblöðum",
+          "explanation": "Iztepeme ('Fjall obsidíanhnífsins'): Stígur þakinn ósýnilegum obsidíanblöðum sem skáru andlegt hold í sundur með hverju skrefi."
+        },
+        {
+          "id": "aztec-q4-2",
+          "type": "trueFalse",
+          "question": "Í Teocoylqualoa fundu sálirnar öruggt skjól fyrir öllum skepnum.",
+          "correctAnswer": "false",
+          "explanation": "Í Teocoylqualoa ('Þar sem skepnur éta hjörtu') reyndu jagúarar og ógnvænlegar verur að éta andlega hjartað."
+        },
+        {
+          "id": "aztec-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvað einkenndi Cehueloyan?",
+          "options": [
+            "Heitar laugar og garðar",
+            "Frosnir vindar með obsidíanbrotum",
+            "Þéttir skógar",
+            "Þögul og friðsæl slétta"
+          ],
+          "correctAnswer": "Frosnir vindar með obsidíanbrotum",
+          "explanation": "Þar á eftir kom Cehueloyan ('Þar sem vindurinn sker eins og blöð'), með frosnum vindum sem báru obsidíanbrot og fluðu sálirnar sem fundu ekkert skjól."
+        },
+        {
+          "id": "aztec-q4-4",
+          "type": "trueFalse",
+          "question": "Í Pancuetlacayan höfðu sálirnar fulla stjórn á hreyfingum sínum.",
+          "correctAnswer": "false",
+          "explanation": "Þetta var lýst sem víðáttumikilli eyðimörk, þar sem sálirnar misstu alla stjórn á hreyfingum sínum."
+        },
+        {
+          "id": "aztec-q4-5",
+          "type": "multipleChoice",
+          "question": "Hvað reyndu jagúarar að éta í Teocoylqualoa?",
+          "options": [
+            "Minningar sálarinnar",
+            "Líkamann",
+            "Andlega hjartað (teyolia)",
+            "Nafn sálarinnar"
+          ],
+          "correctAnswer": "Andlega hjartað (teyolia)",
+          "explanation": "Jagúarar og aðrar ógnvænlegar, skuggalegar verur reikuðu um og reyndu að éta andlega hjartað, 'teyolia'."
+        },
+        {
+          "id": "aztec-q4-6",
+          "type": "trueFalse",
+          "question": "Miðstig Mictlan táknuðu vaxandi tap á einstaklingsbundnu sjálfræði.",
+          "correctAnswer": "true",
+          "explanation": "Þetta stig táknaði algjört tap á sjálfræði einstaklingsins og uppgjöf fyrir yfirþyrmandi valdi Mictlan."
+        }
+      ]
+    },
+    {
+      "id": "aztec-mictlan-final",
+      "title": "Ferðin til Mictlan: lokastigin og upplausnin",
+      "order": 5,
+      "content": "Næstsíðustu stig fjögurra ára ferðarinnar gegnum Mictlan leiddu sálirnar að endanlegum örlögum þeirra. Sjötta stigið var Teocuitlauia, staður ógurlegs kulda og myrkurs, þar sem sálirnar mættu 'Svarta lóninu' eða 'Vatninu rotnandi', stórum og drullugum vatnsfleti. Sjöunda stigið var Itzmiquitlatoac, þar sem skuggalegar, beinagrindalegar verur eltu sálirnar og reyndu stöðugt að flækja þær í sínum netum, og það táknaði hinar síðustu leifar jarðneskrar ótta og viðhengis. Áttunda stigið var Apanohuaia, 'Þar sem maður fer yfir vatn'. Þetta var breitt og hættulegt fljót, ekki aðeins víðáttumikið heldur líka iðandi af eðlum og skrímslum sem gerðu sálinni enn erfiðara fyrir. Þrátt fyrir raunirnar sem enn stóðu yfir var níunda og síðasta staðurinn fyrir lokaáfangastaðinn Xochitonal, sem merkir 'Blóm er örlög manns'. Þótt undarlegt sé, eftir mikla þjáningu og sviptingu, var þetta sýnt sem stutt og friðsælt hlé, stig prýtt blómum sem bauð upp á stund hvíldar og fegurðar. Þessi tímabundna hvíld fyrir endalokin þjónaði sem lokahreinsun, augnablik kyrrðar áður en endanleg upplausn kæmi. Loks, eftir fjögurra ára ferð án afláts og hreinsun, náðu sálirnar Chicunamictlan, 'Níunda stað hinna holdlausu'. Þetta var innsti og dimmasti hluti undirheimanna, hásæti Mictlantecuhtli og Mictlancihuatl sjálfra. Við komuna báru þreyttar sálirnar fram fórnirnar sem grafnar höfðu verið með þeim við útfarir þeirra á jörðinni: bundin pappírsblöð, jadeperlur, copal-reykelsi eða jafnvel mat, sem síðustu virðingu við Herra dauðans. Með þessum fórnum veitti Mictlantecuhtli, Herra dauðans, þeim lokahvíld. Þessi hvíld var hins vegar hvorki eilíf paradís né heimur einstaklingsbundinnar sælu. Hún var í staðinn algjör upplausn, sál sem varð eitt með hinu djúpa myrkri Mictlan og rann saman við kjarna undirheimanna. Þetta ástand einkenndist hvorki af þjáningu né gleði, heldur einungis endalokum, lokum einstaklingsbundinnar vitundar og tilveru. Fyrir Astekum var þetta ekki litið sem harmleikur heldur sem eðlileg og heildstæð umbreyting, endanleg endurkoma til frumefnis sköpunarinnar. Þetta var lokaður hringur lífs og dauða, óaðskiljanlegur hluti af hinni miklu hönnun alheimsins.",
+      "keyTerms": [
+        "Teocuitlauia",
+        "Itzmiquitlatoac",
+        "Apanohuaia",
+        "Xochitonal",
+        "Chicunamictlan",
+        "Mictlantecuhtli",
+        "Upplausn",
+        "Fullkomnun",
+        "Fórnir"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvað var lokastig ferðarinnar til Mictlan?",
+          "options": [
+            "Eldfljót",
+            "Chicunamictlan, hásæti Mictlantecuhtli",
+            "Paradís ljóssins",
+            "Endurholdgun"
+          ],
+          "correctAnswer": "Chicunamictlan, hásæti Mictlantecuhtli",
+          "explanation": "Þegar sálirnar náðu hásæti Mictlantecuhtli báru þær fram fórnirnar sem grafnar höfðu verið með þeim, og hlutu lokahvíld."
+        },
+        {
+          "id": "aztec-q5-2",
+          "type": "trueFalse",
+          "question": "Lokahvíldin í Mictlan var ástand eilífrar þjáningar.",
+          "correctAnswer": "false",
+          "explanation": "Þessi hvíld þýddi upplausn, að verða eitt með myrkrinu, hvorki þjáning né gleði heldur einfaldlega endalok."
+        },
+        {
+          "id": "aztec-q5-3",
+          "type": "multipleChoice",
+          "question": "Hvað var friðsæla stigið rétt fyrir lokaniðurgönguna?",
+          "options": [
+            "Itzcuintlan",
+            "Cehueloyan",
+            "Xochitonal",
+            "Apanohuaia"
+          ],
+          "correctAnswer": "Xochitonal",
+          "explanation": "Þótt undarlegt sé var næsta stig Xochitonal ('Blóm er örlög manns'), friðsælt stig blóma og hvíldar áður en lokaniðurgangan hófst."
+        },
+        {
+          "id": "aztec-q5-4",
+          "type": "trueFalse",
+          "question": "Sálirnar báru fram fórnir til Mictlantecuhtli þegar þær náðu Chicunamictlan.",
+          "correctAnswer": "true",
+          "explanation": "Við komuna báru þreyttar sálirnar fram fórnirnar sem grafnar höfðu verið með þeim við útfarir þeirra á jörðinni."
+        },
+        {
+          "id": "aztec-q5-5",
+          "type": "multipleChoice",
+          "question": "Hvað þýddi 'lokahvíld' í Mictlan?",
+          "options": [
+            "Eilíf paradís",
+            "Endurholdgun",
+            "Algjör upplausn og samruni við myrkrið",
+            "Að verða guð"
+          ],
+          "correctAnswer": "Algjör upplausn og samruni við myrkrið",
+          "explanation": "Þessi hvíld var hvorki eilíf paradís né heimur einstaklingsbundinnar sælu heldur algjör upplausn."
+        },
+        {
+          "id": "aztec-q5-6",
+          "type": "trueFalse",
+          "question": "Astekar litu á upplausnina í Mictlan sem harmleik.",
+          "correctAnswer": "false",
+          "explanation": "Fyrir Astekum var þetta ekki litið sem harmleikur heldur sem eðlileg og heildstæð umbreyting."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "aztec-mastery",
+    "title": "Mictlan Azteka: lokapróf",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "aztec-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvað réð eftirlífsörlögum manns samkvæmt trú Asteka?",
+        "options": [
+          "Siðferðileg breytni í lífinu",
+          "Aðstæður dauða manns",
+          "Ætterni",
+          "Fórnir til guðanna"
+        ],
+        "correctAnswer": "Aðstæður dauða manns",
+        "explanation": "Hvernig maður dó, ekki hvernig hann lifði, réð því hvert eftirlífið lá."
+      },
+      {
+        "id": "aztec-mt-q2",
+        "type": "trueFalse",
+        "question": "Tlalocan var ríki eilífs kulda og myrkurs.",
+        "correctAnswer": "false",
+        "explanation": "Tlalocan var fjallaparadís eilífs vors."
+      },
+      {
+        "id": "aztec-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hver var tilgangurinn með því að grafa rauðan eða gulan hund með hinum látna fyrir ferðina til Mictlan?",
+        "options": [
+          "Sem fórn til Mictlantecuhtli",
+          "Til að veita félagsskap",
+          "Til að hjálpa sálinni að komast yfir Chicunauhco",
+          "Til að verjast illum öndum"
+        ],
+        "correctAnswer": "Til að hjálpa sálinni að komast yfir Chicunauhco",
+        "explanation": "Aðeins með hjálp rauðs eða guls hunds gátu sálirnar komist yfir fljótið."
+      },
+      {
+        "id": "aztec-mt-q4",
+        "type": "matching",
+        "question": "Paraðu saman hugtak úr eftirlífi Asteka og lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Cihuateteo",
+            "right": "Konur sem dóu í barnsnauð"
+          },
+          {
+            "left": "Tlalocan",
+            "right": "Paradís þeirra sem dóu af völdum vatns"
+          },
+          {
+            "left": "Itzcuintlan",
+            "right": "Fyrsta stig Mictlan, með hundum"
+          },
+          {
+            "left": "Chicunamictlan",
+            "right": "Níunda og síðasta stig Mictlan"
+          }
+        ],
+        "correctAnswer": [
+          "Cihuateteo",
+          "Konur sem dóu í barnsnauð",
+          "Tlalocan",
+          "Paradís þeirra sem dóu af völdum vatns",
+          "Itzcuintlan",
+          "Fyrsta stig Mictlan, með hundum",
+          "Chicunamictlan",
+          "Níunda og síðasta stig Mictlan"
+        ],
+        "explanation": "Þetta eru lykilatriði í eftirlífstrú Asteka."
+      },
+      {
+        "id": "aztec-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvaða stig Mictlan fól í sér að sálir voru skornar af ósýnilegum obsidíanblöðum?",
+        "options": [
+          "Tepeme Monamictlan",
+          "Iztepeme",
+          "Pancuetlacayan",
+          "Xochitonal"
+        ],
+        "correctAnswer": "Iztepeme",
+        "explanation": "Þriðja stigið var Iztepeme, 'Fjall obsidíanhnífsins'. Þar var stígurinn þakinn ósýnilegum obsidíanblöðum sem stöðugt skáru og flá andlegt hold hinna framliðnu."
+      },
+      {
+        "id": "aztec-mt-q6",
+        "type": "trueFalse",
+        "question": "Astekar litu á dauðann fyrst og fremst sem siðferðilegan dóm um hvernig maður lifði.",
+        "correctAnswer": "false",
+        "explanation": "Astekar litu á dauðann ekki sem siðferðilegan dóm heldur sem kosmíska nauðsyn."
+      },
+      {
+        "id": "aztec-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hvert var endanlegt hlutskipti sálna sem náðu Chicunamictlan?",
+        "options": [
+          "Endurfæðing í nýju lífi",
+          "Eilíf sæla í himneskri paradís",
+          "Upplausn og samruni við myrkrið",
+          "Þjónusta sem aðstoðarmenn sólguðsins"
+        ],
+        "correctAnswer": "Upplausn og samruni við myrkrið",
+        "explanation": "Þessi hvíld þýddi algjöra upplausn, sálin varð eitt með hinu djúpa myrkri Mictlan og rann saman við kjarna undirheimanna."
+      },
+      {
+        "id": "aztec-mt-q8",
+        "type": "multipleChoice",
+        "question": "Hvað af þessu var EKKI dánarorsök sem leiddi til Tlalocan?",
+        "options": [
+          "Drukknun",
+          "Að verða fyrir eldingu",
+          "Elli",
+          "Vatnstengdir sjúkdómar"
+        ],
+        "correctAnswer": "Elli",
+        "explanation": "Þeir sem Tlaloc tók til sín, með drukknun, eldingu eða vatnstengdum sjúkdómum."
+      }
+    ]
+  }
+}

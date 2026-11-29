@@ -1,0 +1,451 @@
+{
+  "id": "shinto",
+  "name": "Shintō",
+  "description": "Erkunde die Sicht des Shintō auf den Tod als Verunreinigung und Wandlung, von der Reise nach Yomi-no-kuni über die Reinigung des Geistes zu einem schützenden Kami und die fortdauernde Verbindung mit den Ahnengeistern.",
+  "icon": "torii_gate",
+  "color": "#8B0000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "shinto-intro",
+      "title": "Shintō: Die Verwandlung zum Kami und Kegare",
+      "order": 1,
+      "content": "Der Shintō sieht den Tod als die größte Verunreinigung ('Kegare') und erkennt zugleich an, dass er eine Verwandlung ist, die den Verstorbenen zu einem schützenden Kami macht. Dieses Paradox prägt die japanische Sicht auf die Sterblichkeit. Beim Tod löst sich das 'Tamashii' (Seele/Geist) vom Körper und beginnt seine Verwandlung in ein Kami, einen Prozess, der Zeit und die richtigen Rituale braucht. Der Begriff 'Kegare' reicht über den Tod hinaus und umfasst verschiedene Formen von Unreinheit oder Befleckung, sowohl körperlicher als auch geistiger Art. Solche Unreinheiten stören die Harmonie zwischen Menschen und Kami und müssen durch Rituale gereinigt werden, damit Gleichgewicht und Wohlergehen wiederhergestellt werden. Deshalb braucht der Tod als Quelle extremer Kegare besondere Rituale, um seinen störenden Einfluss zu bewältigen.",
+      "keyTerms": [
+        "Kami",
+        "Kegare (Verunreinigung)",
+        "Tamashii (Seele/Geist)",
+        "Onryō",
+        "Yomi-no-kuni",
+        "Reinigungsrituale"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q1-1",
+          "type": "multipleChoice",
+          "question": "Wie sieht der Shintō den Tod vor allem?",
+          "options": [
+            "Als freudiges Wiedersehen",
+            "Als größte Verunreinigung und Wandlung",
+            "Als Strafe für Sünden",
+            "Als vollständiges Ende der Existenz"
+          ],
+          "correctAnswer": "Als größte Verunreinigung und Wandlung",
+          "explanation": "Der Shintō sieht den Tod als größte Verunreinigung (Kegare), die zugleich den Verstorbenen in ein schützendes Kami verwandelt."
+        },
+        {
+          "id": "shinto-q1-2",
+          "type": "trueFalse",
+          "question": "Die Verwandlung des Tamashii in ein Kami geschieht im Moment des Todes sofort.",
+          "correctAnswer": "false",
+          "explanation": "Im Moment des Todes löst sich das Tamashii vollständig, und die Verwandlung in ein Kami beginnt, doch dieser Prozess braucht Zeit und die richtigen Rituale."
+        },
+        {
+          "id": "shinto-q1-3",
+          "type": "multipleChoice",
+          "question": "Was ist 'Kegare' im Shintō?",
+          "options": [
+            "Eine Form des Segens",
+            "Eine Art Opfergabe",
+            "Verunreinigung oder Befleckung",
+            "Ein göttlicher Geist"
+          ],
+          "correctAnswer": "Verunreinigung oder Befleckung",
+          "explanation": "Der Begriff 'Kegare' reicht über den Tod hinaus und umfasst verschiedene Formen von Unreinheit oder Befleckung, sowohl körperlicher als auch geistiger Art."
+        },
+        {
+          "id": "shinto-q1-4",
+          "type": "trueFalse",
+          "question": "Reinigungsrituale sind im Shintō wichtig, um Kegare zu begegnen.",
+          "correctAnswer": "true",
+          "explanation": "Solche Unreinheiten stören die Harmonie zwischen Menschen und Kami und müssen durch Rituale gereinigt werden, damit Gleichgewicht und Wohlergehen wiederhergestellt werden."
+        },
+        {
+          "id": "shinto-q1-5",
+          "type": "multipleChoice",
+          "question": "Was ist das 'Tamashii' im Shintō?",
+          "options": [
+            "Der physische Körper",
+            "Die Seele oder der Geist",
+            "Eine Art Ritual",
+            "Ein böses Wesen"
+          ],
+          "correctAnswer": "Die Seele oder der Geist",
+          "explanation": "Beim Tod löst sich das 'Tamashii' (Seele/Geist) vom Körper und beginnt seine Verwandlung in ein Kami."
+        },
+        {
+          "id": "shinto-q1-6",
+          "type": "trueFalse",
+          "question": "Der Tod gilt im Shintō als eine geringe Form von Kegare.",
+          "correctAnswer": "false",
+          "explanation": "Deshalb braucht der Tod als Quelle extremer Kegare besondere Rituale, um seinen störenden Einfluss zu bewältigen."
+        }
+      ]
+    },
+    {
+      "id": "shinto-souls-onryo",
+      "title": "Mehrere Seelen und Onryō: Der Umgang mit rachsüchtigen Geistern",
+      "order": 2,
+      "content": "Die traditionelle Lehre des Shintō besagt, dass ein Mensch mehrere Seelen besitzt: das 'Aramitama' (raue Geist) und das 'Nigimitama' (sanfte Geist). Ohne die richtigen Riten kann das Aramitama zu einem rachsüchtigen 'Onryō' werden, das die Lebenden heimsucht und Unheil bringt, etwa Naturkatastrophen, Krankheiten oder gesellschaftliche Unruhen. Das zeigt, wie sehr das Handeln der Menschen den Zustand des verstorbenen Geistes beeinflusst. Angemessene Zeremonien, darunter aufwendige Totenriten, Reinigungsrituale und fortgesetzte Opfergaben an den Ahnenaltären, sind entscheidend, um das Aramitama zu besänftigen, sodass das Nigimitama als schützender Ahn hervortreten kann. Der Unterschied zwischen diesen Seelenaspekten macht ein dynamisches Verhältnis zwischen Lebenden und Toten deutlich: Das Wohl der Gemeinschaft hängt davon ab, wie respektvoll mit den Ahnengeistern umgegangen wird. Erscheint ein Onryō, können Shintō-Priester besondere Exorzismusriten vollziehen, um es zu besänftigen oder zu vertreiben.",
+      "keyTerms": [
+        "Aramitama (raue Geist)",
+        "Nigimitama (sanfte Geist)",
+        "Onryō (rachsüchtiger Geist)",
+        "Schützender Ahn",
+        "Totenriten",
+        "Ahnenaltäre",
+        "Exorzismusriten"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q2-1",
+          "type": "multipleChoice",
+          "question": "Welcher Geist kann ohne die richtigen Riten zu einem rachsüchtigen 'Onryō' werden?",
+          "options": [
+            "Nigimitama",
+            "Tamashii",
+            "Aramitama",
+            "Kami"
+          ],
+          "correctAnswer": "Aramitama",
+          "explanation": "Ohne die richtigen Riten kann das Aramitama zu einem rachsüchtigen Onryō werden, das die Lebenden heimsucht."
+        },
+        {
+          "id": "shinto-q2-2",
+          "type": "trueFalse",
+          "question": "Das Nigimitama ist der raue Geist, der besänftigt werden muss.",
+          "correctAnswer": "false",
+          "explanation": "Das Aramitama ist der raue Geist, der ohne die richtigen Riten zu einem rachsüchtigen Onryō werden kann. Das Nigimitama tritt als schützender Ahn hervor."
+        },
+        {
+          "id": "shinto-q2-3",
+          "type": "multipleChoice",
+          "question": "Welche Folge hat ein nicht besänftigter Onryō?",
+          "options": [
+            "Er bringt Glück",
+            "Er verursacht Unheil und heimsucht die Lebenden",
+            "Er wird zu einem Schutzgeist",
+            "Er wird sofort wiedergeboren"
+          ],
+          "correctAnswer": "Er verursacht Unheil und heimsucht die Lebenden",
+          "explanation": "Ohne die richtigen Riten kann das Aramitama zu einem rachsüchtigen 'Onryō' werden, das die Lebenden heimsucht und Unheil wie Naturkatastrophen, Krankheiten oder gesellschaftliche Unruhen verursacht."
+        },
+        {
+          "id": "shinto-q2-4",
+          "type": "trueFalse",
+          "question": "Der Shintō betont, dass menschliches Handeln keinen Einfluss auf den Zustand verstorbener Geister hat.",
+          "correctAnswer": "false",
+          "explanation": "Das zeigt, wie sehr das Handeln der Menschen den Zustand des verstorbenen Geistes beeinflusst."
+        },
+        {
+          "id": "shinto-q2-5",
+          "type": "multipleChoice",
+          "question": "Was ermöglicht es dem Nigimitama, als schützender Ahn hervorzutreten?",
+          "options": [
+            "Der natürliche Verfall mit der Zeit",
+            "Der eigene Wille des Geistes",
+            "Angemessene Zeremonien und fortgesetzte Opfergaben",
+            "Ein Erlass der Regierung"
+          ],
+          "correctAnswer": "Angemessene Zeremonien und fortgesetzte Opfergaben",
+          "explanation": "Angemessene Zeremonien, darunter aufwendige Totenriten, Reinigungsrituale und fortgesetzte Opfergaben an den Ahnenaltären, sind entscheidend, um das Aramitama zu besänftigen, sodass das Nigimitama als schützender Ahn hervortreten kann."
+        },
+        {
+          "id": "shinto-q2-6",
+          "type": "trueFalse",
+          "question": "Wenn ein Onryō erscheint, kann man nichts dagegen tun.",
+          "correctAnswer": "false",
+          "explanation": "Erscheint ein Onryō, können Shintō-Priester besondere Exorzismusriten vollziehen, um es zu besänftigen oder zu vertreiben."
+        }
+      ]
+    },
+    {
+      "id": "shinto-yomi-no-kuni",
+      "title": "Yomi-no-Kuni: Das schattige Totenreich",
+      "order": 3,
+      "content": "Nach dem Tod reisen die Verstorbenen in der Regel in das 'Yomi-no-kuni', ein schattiges Totenreich oder eine Unterwelt. In alten japanischen Mythen wie dem Kojiki beschrieben, ist Yomi ein öder, verunreinigter und verfallender Ort, der oft mit Dunkelheit und Unreinheit verbunden wird. Es ist keine Strafstätte im westlichen Sinn einer ewigen Qual, sondern ein Reich ritueller Befleckung, aus dem man gereinigt zurückkehren sollte. Den Lebenden wird davon abgeraten, nach Yomi zu gehen, weil der Ort befleckt; das zeigt der Mythos von Izanagi, der Izanami aus Yomi zurückholen wollte und dessen Versuch damit endete, dass er sich nach seiner Rückkehr in die Welt der Lebenden rituell reinigen musste. Die Reise nach Yomi und der Aufenthalt dort sind Teil des Prozesses, durch den ein 'Tamashii' nach und nach seine irdischen Unreinheiten abstreift und sich in einen gereinigten Ahnengeist oder ein Kami verwandelt, der schließlich unter den gemeinsamen Ahnengeistern seinen Platz einnimmt.",
+      "keyTerms": [
+        "Yomi-no-kuni (Totenreich)",
+        "Kojiki (alter Text)",
+        "Öde/Verunreinigt",
+        "Rituelle Befleckung",
+        "Izanagi",
+        "Izanami",
+        "Ahnengeist"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q3-1",
+          "type": "multipleChoice",
+          "question": "Wohin reisen die frisch Verstorbenen im Glauben des Shintō in der Regel?",
+          "options": [
+            "Takamagahara",
+            "Tokoyo-no-kuni",
+            "Yomi-no-kuni",
+            "Ne-no-kuni"
+          ],
+          "correctAnswer": "Yomi-no-kuni",
+          "explanation": "Die Verstorbenen reisen in das Yomi-no-kuni, das schattige Totenreich."
+        },
+        {
+          "id": "shinto-q3-2",
+          "type": "trueFalse",
+          "question": "Yomi-no-kuni wird als Ort lebendiger Schönheit und Freude beschrieben.",
+          "correctAnswer": "false",
+          "explanation": "Yomi ist ein öder, verunreinigter und verfallender Ort, der oft mit Dunkelheit und Unreinheit verbunden wird."
+        },
+        {
+          "id": "shinto-q3-3",
+          "type": "multipleChoice",
+          "question": "Was ist das wichtigste Merkmal von Yomi-no-kuni in seiner Wirkung auf die Geister?",
+          "options": [
+            "Es bietet ewige Seligkeit",
+            "Es reinigt die Geister sofort",
+            "Es ist ein Reich ritueller Befleckung",
+            "Es bietet die Wiedergeburt"
+          ],
+          "correctAnswer": "Es ist ein Reich ritueller Befleckung",
+          "explanation": "Es ist keine Strafstätte im westlichen Sinn einer ewigen Qual, sondern ein Reich ritueller Befleckung, aus dem man gereinigt zurückkehren sollte."
+        },
+        {
+          "id": "shinto-q3-4",
+          "type": "trueFalse",
+          "question": "Der Mythos von Izanagi und Izanami zeigt die einladende, verlockende Natur von Yomi-no-kuni.",
+          "correctAnswer": "false",
+          "explanation": "Den Lebenden wird davon abgeraten, nach Yomi zu gehen, weil der Ort befleckt; das zeigt der Mythos von Izanagi, der Izanami aus Yomi zurückholen wollte und dessen Versuch damit endete, dass er sich nach seiner Rückkehr in die Welt der Lebenden rituell reinigen musste."
+        },
+        {
+          "id": "shinto-q3-5",
+          "type": "multipleChoice",
+          "question": "In welchem alten Text wird Yomi-no-kuni beschrieben?",
+          "options": [
+            "Die Geschichte des Genji",
+            "Das Kojiki",
+            "Nur das Nihon Shoki",
+            "Das Buch vom Tee"
+          ],
+          "correctAnswer": "Das Kojiki",
+          "explanation": "In alten japanischen Mythen wie dem Kojiki beschrieben, ist Yomi ein öder, verunreinigter und verfallender Ort."
+        },
+        {
+          "id": "shinto-q3-6",
+          "type": "trueFalse",
+          "question": "Die Reise nach Yomi ist Teil der allmählichen Verwandlung des Geistes in ein Kami.",
+          "correctAnswer": "true",
+          "explanation": "Die Reise nach Yomi und der Aufenthalt dort sind Teil des Prozesses, durch den ein 'Tamashii' nach und nach seine irdischen Unreinheiten abstreift und sich in einen gereinigten Ahnengeist oder ein Kami verwandelt."
+        }
+      ]
+    },
+    {
+      "id": "shinto-ancestor-worship-obon",
+      "title": "Ahnen als Kami und das Obon-Fest",
+      "order": 4,
+      "content": "Im Shintō werden Ahnengeister nicht bloß erinnert; sie werden aktiv verehrt und können zu 'Kami' werden, göttlichen Geistern, die das Leben ihrer Nachkommen weiterhin beeinflussen. Familienschreine ('Kamidana') stehen im Zentrum dieser Praxis. Sie dienen als Mittelpunkte für tägliche Opfergaben und Gebete und festigen die fortdauernde Verbindung zwischen Lebenden und Toten. Die Verwandlung eines Verstorbenen in einen geehrten Ahnen-Kami vollzieht sich in der Regel über mehrere Generationen hinweg, durch beständige Totenriten und Verehrung; sie bedeutet Reinigung und Erhebung in einen heiligen Stand. Diese fortdauernde Beziehung sorgt dafür, dass die Ahnen ihren lebenden Familien Schutz, Rat und Segen bringen. Das jährliche Obon-Fest (meist im August) ist ein bedeutendes Ereignis, bei dem japanische Familien die Geister ihrer Ahnen wieder in ihr Zuhause willkommen heißen. Laternen werden entzündet, um den Geistern den Weg zu weisen, besondere Speisen werden zubereitet, und Familientreffen stärken den Zusammenhalt. Das Fest hebt die freudige Seite der Ahnenverehrung hervor und den Glauben an die fortdauernde Gegenwart und das wohlwollende Wirken der Verstorbenen.",
+      "keyTerms": [
+        "Ahnen-Kami",
+        "Kamidana (Familienschreine)",
+        "Opfergaben/Gebete",
+        "Obon-Fest",
+        "Fortdauernde Gegenwart",
+        "Wohlwollender Einfluss",
+        "Verwandlung in ein Kami"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q4-1",
+          "type": "multipleChoice",
+          "question": "Was sind 'Kamidana' im Shintō?",
+          "options": [
+            "Heilige Berge",
+            "Familienschreine für Ahnengeister",
+            "Arten von Reinigungsritualen",
+            "Rachsüchtige Geister"
+          ],
+          "correctAnswer": "Familienschreine für Ahnengeister",
+          "explanation": "Familienschreine ('Kamidana') stehen im Zentrum dieser Praxis und dienen als Mittelpunkte für tägliche Opfergaben und Gebete."
+        },
+        {
+          "id": "shinto-q4-2",
+          "type": "trueFalse",
+          "question": "Ahnengeister haben im Shintō angeblich keinen Einfluss auf die Lebenden.",
+          "correctAnswer": "false",
+          "explanation": "Ahnengeister werden aktiv verehrt und können zu 'Kami' werden, göttlichen Geistern, die das Leben ihrer Nachkommen weiterhin beeinflussen."
+        },
+        {
+          "id": "shinto-q4-3",
+          "type": "multipleChoice",
+          "question": "Was ist der Hauptzweck des Obon-Festes?",
+          "options": [
+            "Böse Geister zu vertreiben",
+            "Die neue Ernte zu feiern",
+            "Die Geister der Ahnen wieder willkommen zu heißen",
+            "Exorzismusriten durchzuführen"
+          ],
+          "correctAnswer": "Die Geister der Ahnen wieder willkommen zu heißen",
+          "explanation": "Das jährliche Obon-Fest ist ein bedeutendes Ereignis, bei dem japanische Familien die Geister ihrer Ahnen wieder in ihr Zuhause willkommen heißen."
+        },
+        {
+          "id": "shinto-q4-4",
+          "type": "trueFalse",
+          "question": "Die Verwandlung in ein Ahnen-Kami geschieht sofort nach dem Tod.",
+          "correctAnswer": "false",
+          "explanation": "Die Verwandlung eines Verstorbenen in einen geehrten Ahnen-Kami vollzieht sich in der Regel über mehrere Generationen hinweg, durch beständige Totenriten und Verehrung."
+        },
+        {
+          "id": "shinto-q4-5",
+          "type": "multipleChoice",
+          "question": "Was wird beim Obon verwendet, um den Geistern den Weg zu weisen?",
+          "options": [
+            "Glocken und Trommeln",
+            "Laternen",
+            "Heilige Schriften",
+            "Blütenblätter"
+          ],
+          "correctAnswer": "Laternen",
+          "explanation": "Laternen werden entzündet, um den Geistern den Weg zu weisen, besondere Speisen werden zubereitet, und Familientreffen stärken den Zusammenhalt."
+        },
+        {
+          "id": "shinto-q4-6",
+          "type": "trueFalse",
+          "question": "Ahnen-Kami bringen ihren lebenden Familien Schutz, Rat und Segen.",
+          "correctAnswer": "true",
+          "explanation": "Diese fortdauernde Beziehung sorgt dafür, dass die Ahnen ihren lebenden Familien Schutz, Rat und Segen bringen."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "shinto-mastery",
+    "title": "Shintō-Test zum Leben nach dem Tod",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "shinto-mt-q1",
+        "type": "multipleChoice",
+        "question": "Was ist im Shintō die größte Verunreinigung?",
+        "options": [
+          "Lügen",
+          "Stehlen",
+          "Tod (Kegare)",
+          "Respektlosigkeit gegenüber Älteren"
+        ],
+        "correctAnswer": "Tod (Kegare)",
+        "explanation": "Der Shintō sieht den Tod als größte Verunreinigung ('Kegare')."
+      },
+      {
+        "id": "shinto-mt-q2",
+        "type": "trueFalse",
+        "question": "Das 'Nigimitama' ist der raue Geist, der zu einem 'Onryō' werden kann.",
+        "correctAnswer": "false",
+        "explanation": "Ohne die richtigen Riten kann das 'Aramitama' (raue Geist) zu einem rachsüchtigen 'Onryō' werden."
+      },
+      {
+        "id": "shinto-mt-q3",
+        "type": "multipleChoice",
+        "question": "Wodurch ist Yomi-no-kuni vor allem gekennzeichnet?",
+        "options": [
+          "Ewige Seligkeit",
+          "Lebendige Landschaften",
+          "Schattige und verunreinigte Öde",
+          "Kreisläufe der Wiedergeburt"
+        ],
+        "correctAnswer": "Schattige und verunreinigte Öde",
+        "explanation": "Yomi ist ein öder, verunreinigter und verfallender Ort, der oft mit Dunkelheit und Unreinheit verbunden wird."
+      },
+      {
+        "id": "shinto-mt-q4",
+        "type": "matching",
+        "question": "Ordne das Konzept des Shintō seiner Beschreibung zu:",
+        "pairs": [
+          {
+            "left": "Tamashii",
+            "right": "Seele/Geist"
+          },
+          {
+            "left": "Onryō",
+            "right": "Rachsüchtiger Geist"
+          },
+          {
+            "left": "Kamidana",
+            "right": "Familienschreine"
+          },
+          {
+            "left": "Obon",
+            "right": "Fest zur Willkommensfeier der Ahnen"
+          }
+        ],
+        "correctAnswer": [
+          "Tamashii",
+          "Seele/Geist",
+          "Onryō",
+          "Rachsüchtiger Geist",
+          "Kamidana",
+          "Familienschreine",
+          "Obon",
+          "Fest zur Willkommensfeier der Ahnen"
+        ],
+        "explanation": "Dies sind zentrale Begriffe in den Glaubensvorstellungen und Praktiken des Shintō."
+      },
+      {
+        "id": "shinto-mt-q5",
+        "type": "multipleChoice",
+        "question": "Was geschieht mit dem Geist eines Verstorbenen nach mehreren Generationen angemessener Verehrung?",
+        "options": [
+          "Er verschwindet vollständig",
+          "Er wird zu einem geehrten Ahnen-Kami",
+          "Er wird zu einem Onryō",
+          "Er wird wiedergeboren"
+        ],
+        "correctAnswer": "Er wird zu einem geehrten Ahnen-Kami",
+        "explanation": "Die Verwandlung eines Verstorbenen in einen geehrten Ahnen-Kami vollzieht sich in der Regel über mehrere Generationen hinweg, durch beständige Totenriten und Verehrung."
+      },
+      {
+        "id": "shinto-mt-q6",
+        "type": "trueFalse",
+        "question": "Yomi-no-kuni gilt als Ort ewiger Strafe für die Bösen.",
+        "correctAnswer": "false",
+        "explanation": "Es ist keine Strafstätte im westlichen Sinn einer ewigen Qual, sondern ein Reich ritueller Befleckung, aus dem man gereinigt zurückkehren sollte."
+      },
+      {
+        "id": "shinto-mt-q7",
+        "type": "multipleChoice",
+        "question": "Was ist die wichtigste Rolle der Ahnen-Kami für die Lebenden?",
+        "options": [
+          "Unglück zu bringen",
+          "Schutz, Rat und Segen zu spenden",
+          "Opfer zu fordern",
+          "Den irdischen Angelegenheiten fernzubleiben"
+        ],
+        "correctAnswer": "Schutz, Rat und Segen zu spenden",
+        "explanation": "Diese fortdauernde Beziehung sorgt dafür, dass die Ahnen ihren lebenden Familien Schutz, Rat und Segen bringen."
+      },
+      {
+        "id": "shinto-mt-q8",
+        "type": "matching",
+        "question": "Ordne den Seelenaspekt des Shintō seinem Merkmal zu:",
+        "pairs": [
+          {
+            "left": "Aramitama",
+            "right": "Rauer Geist, möglicherweise rachsüchtig"
+          },
+          {
+            "left": "Nigimitama",
+            "right": "Sanfter Geist, schützender Ahn"
+          }
+        ],
+        "correctAnswer": [
+          "Aramitama",
+          "Rauer Geist, möglicherweise rachsüchtig",
+          "Nigimitama",
+          "Sanfter Geist, schützender Ahn"
+        ],
+        "explanation": "Dies sind die beiden Aspekte der Seele in der traditionellen Lehre des Shintō."
+      }
+    ]
+  }
+}

@@ -1,0 +1,544 @@
+{
+  "id": "bahai",
+  "name": "Baháʼí",
+  "description": "Entdecke die Sicht des Baháʼí-Glaubens auf den Tod als Geburt in eine größere Existenz, ein unendliches Voranschreiten durch geistige Welten und die Vorstellung von Himmel und Hölle als Zustände der Nähe oder Ferne zu Gott.",
+  "icon": "nine_pointed_star",
+  "color": "#FFC0CB",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "bahai-intro",
+      "title": "Baháʼí: Der Tod als Bote der Freude und geistige Geburt",
+      "order": 1,
+      "content": "Der Baháʼí-Glaube vertritt ein einzigartiges und tiefgründiges Verständnis des Todes. Er sieht ihn nicht als Ende, sondern als Geburt in eine größere und ewige Existenz. Das irdische Leben gleicht einem Mutterleib: Es ist eine notwendige Zeit der Vorbereitung und Entwicklung der Seele, bevor sie in die nächste Welt übergeht. So wie ein Fötus im Mutterleib Organe und Fähigkeiten ausbildet, die für sein Leben in der physischen Welt unverzichtbar sind, soll die menschliche Seele in diesem irdischen Dasein geistige Eigenschaften pflegen und verfeinern. Diese Tugenden, zu denen Liebe, Gerechtigkeit, Mitgefühl, Ehrlichkeit, Wahrhaftigkeit, Vertrauenswürdigkeit und die Loslösung von materiellen Dingen gehören, sind nicht bloß ethische Richtlinien. Sie gelten als wesentliche geistige „Werkzeuge“ oder Fähigkeiten. Sie bilden den wahren „Reichtum“ der Seele und bestimmen unmittelbar, wie gut sie nach dem Tod in den rein geistigen Sphären gedeihen und vorankommen kann. Der Tod wird als Befreiung der Seele von den Grenzen und Zwängen des physischen Körpers betrachtet, als Übergang von der Welt der Form in die Welt des Geistes. Baháʼuʼlláh, der Prophet-Begründer des Baháʼí-Glaubens, hat diese Sicht eindrucksvoll ausgedrückt, als er sagte: „Ich habe den Tod zu einem Boten der Freude für dich gemacht. Warum trauerst du?“ Damit wird betont, dass die natürliche Trauer um die Verstorbenen zwar anerkannt, aber durch das Verständnis ihrer geistigen Befreiung und den Beginn einer großartigen, unendlichen Reise gemildert werden soll. Von der Empfängnis an wird die Seele erschaffen und beginnt ihre Reise. Das irdische Leben dient dazu, diese geistigen Eigenschaften zu pflegen und zu verfeinern, denn von ihnen hängt ihr Fortschritt und ihr Gedeihen in der nächsten, rein geistigen Welt ab. Der physische Körper ist nur das Werkzeug, durch das sich die Seele in dieser Welt ausdrückt. Sein Ende erlaubt der Seele, ihre Reise ungehindert fortzusetzen.",
+      "keyTerms": [
+        "Geistige Geburt",
+        "Vergleich mit dem Mutterleib",
+        "Geistige Eigenschaften",
+        "Befreiung der Seele",
+        "Baháʼuʼlláh",
+        "Bote der Freude",
+        "Geistige Werkzeuge"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q1-1",
+          "type": "multipleChoice",
+          "question": "Wie betrachtet der Baháʼí-Glaube den Tod in erster Linie?",
+          "options": [
+            "Als Ende der Existenz",
+            "Als Strafe für Sünden",
+            "Als Geburt in eine größere Existenz",
+            "Als tiefer Schlaf"
+          ],
+          "correctAnswer": "Als Geburt in eine größere Existenz",
+          "explanation": "Der Baháʼí-Glaube sieht den Tod als Geburt in eine größere und ewige Existenz, als Befreiung der Seele von den Grenzen des physischen Körpers."
+        },
+        {
+          "id": "bahai-q1-2",
+          "type": "trueFalse",
+          "question": "Im Baháʼí-Glauben gilt das irdische Leben als Zeit der Bestrafung.",
+          "correctAnswer": "false",
+          "explanation": "Das irdische Leben gleicht einem Mutterleib: Es ist eine notwendige Zeit der Vorbereitung und Entwicklung der Seele, bevor sie in die nächste Welt übergeht."
+        },
+        {
+          "id": "bahai-q1-3",
+          "type": "multipleChoice",
+          "question": "Was gilt für die Reise der Seele in der nächsten Welt als ihr „wahrer Reichtum“?",
+          "options": [
+            "Materieller Besitz",
+            "Im irdischen Leben gepflegte geistige Eigenschaften",
+            "Körperliche Schönheit",
+            "Gesellschaftlicher Status"
+          ],
+          "correctAnswer": "Im irdischen Leben gepflegte geistige Eigenschaften",
+          "explanation": "Geistige Eigenschaften wie Liebe, Gerechtigkeit, Mitgefühl und Ehrlichkeit gelten als wesentliche geistige „Werkzeuge“ oder Fähigkeiten, die den wahren „Reichtum“ der Seele bilden."
+        },
+        {
+          "id": "bahai-q1-4",
+          "type": "trueFalse",
+          "question": "Baháʼuʼlláh beschrieb den Tod in den Baháʼí-Schriften als „Boten der Freude“.",
+          "correctAnswer": "true",
+          "explanation": "Baháʼuʼlláh, der Prophet-Begründer des Baháʼí-Glaubens, sagte: „Ich habe den Tod zu einem Boten der Freude für dich gemacht. Warum trauerst du?“"
+        },
+        {
+          "id": "bahai-q1-5",
+          "type": "multipleChoice",
+          "question": "Wann beginnt nach dem Baháʼí-Glauben die Reise der Seele?",
+          "options": [
+            "Bei der Geburt",
+            "Im Moment der Empfängnis",
+            "Mit der geistigen Reife im Alter von 15 Jahren",
+            "Wenn man seinen Glauben bekennt"
+          ],
+          "correctAnswer": "Im Moment der Empfängnis",
+          "explanation": "Von der Empfängnis an wird die Seele erschaffen und beginnt ihre Reise, indem sie das irdische Leben nutzt, um geistige Eigenschaften zu pflegen und zu verfeinern."
+        },
+        {
+          "id": "bahai-q1-6",
+          "type": "trueFalse",
+          "question": "Im Baháʼí-Glauben ist der physische Körper wichtiger als die Seele.",
+          "correctAnswer": "false",
+          "explanation": "Der physische Körper ist nur das Werkzeug, durch das sich die Seele in dieser Welt ausdrückt. Sein Ende erlaubt der Seele, ihre Reise ungehindert fortzusetzen."
+        }
+      ]
+    },
+    {
+      "id": "bahai-spiritual-worlds",
+      "title": "Die geistigen Welten: Unendlicher Fortschritt und enthüllte Geheimnisse",
+      "order": 2,
+      "content": "Die Lehren des Baháʼí-Glaubens beschreiben das Leben nach dem Tod als unendliches Voranschreiten durch verschiedene geistige Welten und nicht als einen einzigen, unveränderlichen Bestimmungsort. Diese Reise ist ein fortwährendes Wachstum und eine immer größere Nähe zu Gott. Der Fortschritt der Seele kennt keine letzte Grenze. Sie entfaltet ihre verborgenen geistigen Fähigkeiten und vertieft ihr Verständnis der göttlichen Geheimnisse in alle Ewigkeit. Nach dem Tod legt die Seele die Begrenzungen von Zeit und Raum ab, die Merkmale der materiellen Welt sind. Sie gelangt in ein Reich, in dem Verstehen nicht mehr von der Sinneswahrnehmung abhängt, sondern von geistiger Einsicht und Erleuchtung. Die geistigen Welten sind keine physischen Orte im Sinne unseres materiellen Universums. Sie sind vielmehr Sphären des Bewusstseins, des Wissens und der göttlichen Eigenschaften. Die Stellung der Seele in der nächsten Welt richtet sich nach der geistigen Entwicklung, die sie im irdischen Leben erreicht hat. Je mehr Tugenden jemand gepflegt hat und je näher er dem Willen Gottes gelebt hat, desto größer sind seine Fähigkeit zum Fortschritt und seine Freude in den geistigen Sphären. Umgekehrt wird eine Seele, die diese geistigen Fähigkeiten auf der Erde nicht entwickelt hat, die geistigen Wirklichkeiten der nächsten Welt nicht vollständig erfassen oder an ihnen teilhaben können. Sie erlebt einen Mangel im Vergleich zu ihrem Potenzial. Die Reise ist zwar unendlich, doch jede Seele schreitet in ihrem eigenen Tempo und gemäß ihrer eigenen geistigen Vorbereitung voran. Die Schriften des Baháʼí-Glaubens betonen, dass die geistigen Welten im gegenwärtigen Zustand über das menschliche Begreifen hinausgehen. Doch sie sind Reiche von unvorstellbarer Schönheit, Licht und Freude für jene Seelen, die bereit sind, sie zu betreten. Es sind Reiche des reinen Geistes, in denen die Seele wahre Freiheit und grenzenlose Möglichkeiten zu Erkenntnis und geistiger Gemeinschaft findet.",
+      "keyTerms": [
+        "Unendliches Voranschreiten",
+        "Geistige Welten",
+        "Nähe zu Gott",
+        "Verborgene geistige Fähigkeiten",
+        "Ablegen von Zeit und Raum",
+        "Sphären des Bewusstseins",
+        "Göttliche Eigenschaften"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q2-1",
+          "type": "multipleChoice",
+          "question": "Wie gestaltet sich nach den Lehren des Baháʼí-Glaubens die Reise der Seele im Jenseits?",
+          "options": [
+            "Als unveränderlicher Bestimmungsort",
+            "Als unendliches Voranschreiten durch geistige Welten",
+            "Als Rückkehr ins Nichts",
+            "Als Wiedergeburt in einen anderen physischen Körper"
+          ],
+          "correctAnswer": "Als unendliches Voranschreiten durch geistige Welten",
+          "explanation": "Die Lehren des Baháʼí-Glaubens beschreiben das Jenseits als unendliches Voranschreiten durch verschiedene geistige Welten, ohne letzte Grenze für den Fortschritt der Seele."
+        },
+        {
+          "id": "bahai-q2-2",
+          "type": "trueFalse",
+          "question": "Die geistigen Welten sind physische Orte, die sich im Raum festlegen lassen.",
+          "correctAnswer": "false",
+          "explanation": "Die geistigen Welten sind keine physischen Orte, sondern Sphären des Bewusstseins, des Wissens und der göttlichen Eigenschaften, in denen Verstehen auf geistiger Einsicht beruht."
+        },
+        {
+          "id": "bahai-q2-3",
+          "type": "multipleChoice",
+          "question": "Was bestimmt die Stellung der Seele in der nächsten Welt?",
+          "options": [
+            "Der auf der Erde angehäufte Reichtum",
+            "Körperliche Schönheit",
+            "Die im irdischen Leben erreichte geistige Entwicklung",
+            "Gesellschaftlicher Status"
+          ],
+          "correctAnswer": "Die im irdischen Leben erreichte geistige Entwicklung",
+          "explanation": "Die Stellung der Seele in der nächsten Welt richtet sich nach der geistigen Entwicklung, die sie im irdischen Leben erreicht hat."
+        },
+        {
+          "id": "bahai-q2-4",
+          "type": "trueFalse",
+          "question": "Im Baháʼí-Glauben gibt es für den Fortschritt der Seele im Jenseits eine letzte Grenze.",
+          "correctAnswer": "false",
+          "explanation": "Der Fortschritt der Seele kennt keine letzte Grenze. Sie entfaltet ihre verborgenen geistigen Fähigkeiten und vertieft ihr Verständnis der göttlichen Geheimnisse in alle Ewigkeit."
+        },
+        {
+          "id": "bahai-q2-5",
+          "type": "multipleChoice",
+          "question": "Was geschieht nach dem Tod mit dem Verhältnis der Seele zu Zeit und Raum?",
+          "options": [
+            "Sie erstarrt in der Zeit",
+            "Sie legt die Begrenzungen von Zeit und Raum ab",
+            "Sie erlebt die Zeit langsamer",
+            "Sie bewegt sich rückwärts durch die Zeit"
+          ],
+          "correctAnswer": "Sie legt die Begrenzungen von Zeit und Raum ab",
+          "explanation": "Nach dem Tod legt die Seele die Begrenzungen von Zeit und Raum ab, die Merkmale der materiellen Welt sind."
+        },
+        {
+          "id": "bahai-q2-6",
+          "type": "trueFalse",
+          "question": "Alle Seelen schreiten in den geistigen Welten im gleichen Tempo voran.",
+          "correctAnswer": "false",
+          "explanation": "Die Reise ist zwar unendlich, doch jede Seele schreitet in ihrem eigenen Tempo und gemäß ihrer eigenen geistigen Vorbereitung voran."
+        }
+      ]
+    },
+    {
+      "id": "bahai-heaven-hell",
+      "title": "Himmel und Hölle: Zustände der Nähe oder Ferne zu Gott",
+      "order": 3,
+      "content": "Im Baháʼí-Glauben werden Himmel und Hölle nicht als wörtliche physische Orte der Belohnung oder Bestrafung verstanden, sondern als geistige Zustände oder Seinsweisen, die das Verhältnis der Seele zu Gott widerspiegeln. **Der Himmel (Paradies)** ist ein Zustand der Nähe zu Gott, geprägt von Freude, geistigem Verstehen, Erleuchtung und Gedeihen. Diesen Zustand erleben Seelen, die während ihres irdischen Lebens göttliche Tugenden gepflegt haben, die danach strebten, nach dem Willen Gottes zu leben, und seine Eigenschaften sichtbar machten. Die „Belohnungen“ des Himmels sind somit geistiger Art: ein immer tieferes Bewusstsein für Gottes Liebe, Schönheit und Weisheit und die fortwährende Entfaltung der angeborenen Vollkommenheiten der Seele. Er ist ein Zustand geistiger Zufriedenheit und Fortschritts, in dem sich die Seele über ihre Nähe zu ihrem Schöpfer freut. Umgekehrt ist **die Hölle (Dschahannam)** ein Zustand der geistigen Ferne von Gott, geprägt von geistigem Mangel, Kummer, Unwissenheit und der Entfernung von göttlichen Eigenschaften. Diesen Zustand erleben Seelen, die im irdischen Leben versäumt haben, geistige Eigenschaften zu entwickeln, sich stattdessen materiellen Bestrebungen und selbstbezogenen Wünschen zugewandt haben und sich so von Gott abwandten. Die „Strafe“ der Hölle ist keine äußere Qual, die von einem zornigen Gott verhängt wird. Sie ist das innere Leiden, das aus dem unentwickelten Zustand der Seele entsteht und daraus, dass sie die geistigen Wirklichkeiten, die wahres Glück ausmachen, weder wahrnehmen noch an ihnen teilhaben kann. Sie ist ein Zustand des Bedauerns über verpasste Gelegenheiten und die natürliche Folge geistiger Mängel. Himmel und Hölle sind somit beides innere Zustände, die in dieser Welt entstehen und in der nächsten vollständiger zutage treten. Das Ziel des Lebens im Baháʼí-Glauben ist es, sich durch Gebet, Meditation, Dienst an der Menschheit und die Einhaltung geistiger Gesetze Schritt für Schritt Gott zu nähern. So tritt man schon auf der Erde in einen Zustand des „Himmels“ ein und setzt diesen Fortschritt in den geistigen Welten unendlich fort.",
+      "keyTerms": [
+        "Himmel (Paradies)",
+        "Hölle (Dschahannam)",
+        "Seinszustände",
+        "Nähe zu Gott",
+        "Ferne von Gott",
+        "Geistiger Mangel",
+        "Göttliche Tugenden",
+        "Geistige Zufriedenheit"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q3-1",
+          "type": "multipleChoice",
+          "question": "Wie werden Himmel und Hölle im Baháʼí-Glauben verstanden?",
+          "options": [
+            "Als wörtliche physische Orte der Belohnung oder Bestrafung",
+            "Als Zustände des Träumens",
+            "Als geistige Zustände oder Seinsweisen im Verhältnis zu Gott",
+            "Als vorübergehende Täuschungen"
+          ],
+          "correctAnswer": "Als geistige Zustände oder Seinsweisen im Verhältnis zu Gott",
+          "explanation": "Himmel und Hölle werden als geistige Zustände oder Seinsweisen verstanden, die das Verhältnis der Seele zu Gott widerspiegeln, nicht als physische Orte."
+        },
+        {
+          "id": "bahai-q3-2",
+          "type": "trueFalse",
+          "question": "Die „Strafe“ der Hölle im Baháʼí-Glauben ist vor allem eine äußere Qual, die Gott verhängt.",
+          "correctAnswer": "false",
+          "explanation": "Die „Strafe“ der Hölle ist keine äußere Qual, die von einem zornigen Gott verhängt wird, sondern das innere Leiden aus dem unentwickelten Zustand der Seele und ihrer Unfähigkeit, geistige Wirklichkeiten wahrzunehmen."
+        },
+        {
+          "id": "bahai-q3-3",
+          "type": "multipleChoice",
+          "question": "Wodurch ist der „Himmel“ im Baháʼí-Glauben bestimmt?",
+          "options": [
+            "Dadurch, dass man an einem schönen physischen Ort ist",
+            "Durch einen Zustand völliger Ruhe und Untätigkeit",
+            "Durch einen Zustand der Nähe zu Gott, geprägt von Freude und geistigem Verstehen",
+            "Durch die Anhäufung materieller Reichtümer"
+          ],
+          "correctAnswer": "Durch einen Zustand der Nähe zu Gott, geprägt von Freude und geistigem Verstehen",
+          "explanation": "Der Himmel ist ein Zustand der Nähe zu Gott, geprägt von Freude, geistigem Verstehen, Erleuchtung und Gedeihen."
+        },
+        {
+          "id": "bahai-q3-4",
+          "type": "trueFalse",
+          "question": "Himmel und Hölle sind beides innere Zustände, die bereits in dieser Welt entstehen.",
+          "correctAnswer": "true",
+          "explanation": "Himmel und Hölle sind beides innere Zustände, die in dieser Welt entstehen und in der nächsten vollständiger zutage treten."
+        },
+        {
+          "id": "bahai-q3-5",
+          "type": "multipleChoice",
+          "question": "Wodurch ist der Zustand der Hölle (Dschahannam) in den Lehren des Baháʼí-Glaubens gekennzeichnet?",
+          "options": [
+            "Körperliche Folter und Feuer",
+            "Völlige Vernichtung der Seele",
+            "Geistige Ferne von Gott und Unfähigkeit, geistige Wirklichkeiten wahrzunehmen",
+            "Ewiger Schlaf"
+          ],
+          "correctAnswer": "Geistige Ferne von Gott und Unfähigkeit, geistige Wirklichkeiten wahrzunehmen",
+          "explanation": "Die Hölle ist ein Zustand der geistigen Ferne von Gott, gekennzeichnet durch geistigen Mangel und die Unfähigkeit der Seele, die geistigen Wirklichkeiten wahrzunehmen, die wahres Glück ausmachen."
+        },
+        {
+          "id": "bahai-q3-6",
+          "type": "trueFalse",
+          "question": "Die „Belohnungen“ des Himmels im Baháʼí-Glauben sind vor allem materielle Freuden.",
+          "correctAnswer": "false",
+          "explanation": "Die „Belohnungen“ des Himmels sind geistiger Art: ein immer tieferes Bewusstsein für Gottes Liebe, Schönheit und Weisheit und die fortwährende Entfaltung der angeborenen Vollkommenheiten der Seele."
+        }
+      ]
+    },
+    {
+      "id": "bahai-prayers-deeds",
+      "title": "Die Rolle von Gebeten und Taten für die Verstorbenen",
+      "order": 4,
+      "content": "Im Baháʼí-Glauben wird die Stellung der Seele im Jenseits vor allem durch ihre geistige Entwicklung im irdischen Leben bestimmt. Dennoch können die Lebenden den Verstorbenen helfen. Die Lehren des Baháʼí-Glaubens betonen die große Bedeutung der **Gebete, die die Lebenden für die Verstorbenen sprechen**. Man glaubt, dass diese Gebete den Fortschritt der verstorbenen Seele in den geistigen Welten stark unterstützen. Sie sollen Gottes Ratschluss nicht ändern und eine Seele nicht aus einem „höllischen“ Zustand herausholen. Vielmehr wirken sie als Katalysator, der geistige Kraft und Licht spendet und es der Seele ermöglicht, ihren Aufstieg mit größerer Leichtigkeit und Freude fortzusetzen. Solche Gebete sind Ausdruck von Liebe, Erinnerung und einer fortbestehenden geistigen Verbundenheit. Baháʼuʼlláh und ʻAbdu’l-Bahá, die zentralen Gestalten des Glaubens, haben bestimmte Gebete für die Toten offenbart und ihre Wirksamkeit und Kraft betont. Darüber hinaus gelten die im irdischen Leben gepflegten Tugenden und guten Taten als geistige „Werkzeuge“ oder Fähigkeiten, die die Seele in die nächste Welt mitnimmt. Es handelt sich dabei nicht bloß um ethische Richtlinien, sondern um innere geistige Eigenschaften wie Liebe, Weisheit, Mitgefühl, Gerechtigkeit und Aufrichtigkeit. Sie sind entscheidend für den Fortschritt der Seele und ihr Gedeihen in der rein geistigen Sphäre. Sie befähigen die Seele, geistige Wirklichkeiten zu erfassen, tiefe Freude zu erleben und Gott immer näher zu kommen. Umgekehrt können geistige Mängel oder ungelöste negative Eigenschaften aus dem irdischen Leben als Hindernisse wirken und den Weg der Seele beschwerlicher machen, bis diese Mängel durch göttliche Gnade und eigene Anstrengung überwunden sind. Daher hängt die Bedeutung, die der Baháʼí-Glaube rechtschaffenem Verhalten, selbstlosem Dienst und fortwährendem geistigem Wachstum im Leben beimisst, unmittelbar damit zusammen, wie gut die Seele nach dem Tod in den geistigen Welten bestehen und gedeihen kann. Die liebevollen Gebete der Lebenden bieten dabei zusätzlichen Beistand.",
+      "keyTerms": [
+        "Gebete für die Verstorbenen",
+        "Geistiger Fortschritt",
+        "Baháʼuʼlláh",
+        "ʻAbdu’l-Bahá",
+        "Geistige Werkzeuge",
+        "Göttliche Gnade",
+        "Selbstloser Dienst",
+        "Geistiges Wachstum"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q4-1",
+          "type": "multipleChoice",
+          "question": "Welche Bedeutung haben im Baháʼí-Glauben die Gebete, die die Lebenden für die Verstorbenen sprechen?",
+          "options": [
+            "Sie können Gottes Ratschluss für die Seele ändern",
+            "Man glaubt, dass sie den geistigen Fortschritt der Seele stark unterstützen",
+            "Sie sind rein symbolisch und ohne echte Wirkung",
+            "Sie bestimmen das endgültige Ziel der Seele"
+          ],
+          "correctAnswer": "Man glaubt, dass sie den geistigen Fortschritt der Seele stark unterstützen",
+          "explanation": "Die Gebete der Lebenden sollen den Fortschritt der verstorbenen Seele in den geistigen Welten stark unterstützen, indem sie geistige Kraft und Licht spenden."
+        },
+        {
+          "id": "bahai-q4-2",
+          "type": "trueFalse",
+          "question": "Geistige Mängel aus dem irdischen Leben haben keinen Einfluss auf die Reise der Seele im Jenseits.",
+          "correctAnswer": "false",
+          "explanation": "Geistige Mängel oder ungelöste negative Eigenschaften aus dem irdischen Leben können als Hindernisse wirken und den Weg der Seele beschwerlicher machen, bis sie überwunden sind."
+        },
+        {
+          "id": "bahai-q4-3",
+          "type": "multipleChoice",
+          "question": "Was sind die im irdischen Leben gepflegten guten Taten und Tugenden für die Seele in der nächsten Welt?",
+          "options": [
+            "Vorübergehende Ablenkungen",
+            "Materieller Besitz",
+            "Geistige „Werkzeuge“ oder Fähigkeiten für den Fortschritt",
+            "Gedächtnisstützen"
+          ],
+          "correctAnswer": "Geistige „Werkzeuge“ oder Fähigkeiten für den Fortschritt",
+          "explanation": "Die im irdischen Leben gepflegten Tugenden und guten Taten gelten als geistige „Werkzeuge“ oder Fähigkeiten, die die Seele in die nächste Welt mitnimmt und die für ihren Fortschritt entscheidend sind."
+        },
+        {
+          "id": "bahai-q4-4",
+          "type": "trueFalse",
+          "question": "Gebete für die Verstorbenen sollen Gottes Ratschluss ändern oder eine Seele aus der Hölle herausholen.",
+          "correctAnswer": "false",
+          "explanation": "Die Gebete sollen Gottes Ratschluss nicht ändern und eine Seele nicht aus einem „höllischen“ Zustand herausholen, sondern als Katalysator wirken, der es der Seele ermöglicht, ihren Aufstieg fortzusetzen."
+        },
+        {
+          "id": "bahai-q4-5",
+          "type": "multipleChoice",
+          "question": "Welche geistigen Eigenschaften werden als entscheidend für den Fortschritt der Seele im Jenseits genannt?",
+          "options": [
+            "Körperliche Stärke und Schönheit",
+            "Liebe, Weisheit, Mitgefühl, Gerechtigkeit und Aufrichtigkeit",
+            "Reichtum und gesellschaftliche Verbindungen",
+            "Nur intellektuelles Wissen"
+          ],
+          "correctAnswer": "Liebe, Weisheit, Mitgefühl, Gerechtigkeit und Aufrichtigkeit",
+          "explanation": "Diese inneren geistigen Eigenschaften befähigen die Seele, geistige Wirklichkeiten zu erfassen, tiefe Freude zu erleben und Gott immer näher zu kommen."
+        },
+        {
+          "id": "bahai-q4-6",
+          "type": "trueFalse",
+          "question": "Baháʼuʼlláh und ʻAbdu’l-Bahá haben bestimmte Gebete für die Toten offenbart.",
+          "correctAnswer": "true",
+          "explanation": "Baháʼuʼlláh und ʻAbdu’l-Bahá, die zentralen Gestalten des Glaubens, haben bestimmte Gebete für die Toten offenbart und deren Wirksamkeit betont."
+        }
+      ]
+    },
+    {
+      "id": "bahai-interconnectedness",
+      "title": "Die Verbundenheit der Welten und die Manifestationen Gottes",
+      "order": 5,
+      "content": "Der Baháʼí-Glaube betont eine tiefe Verbundenheit aller Welten: der materiellen, der menschlichen und der geistigen. Diese sind keine getrennten, abgeschotteten Bereiche, sondern verschiedene Dimensionen einer einzigen Wirklichkeit, die alle aus der einen göttlichen Quelle hervorgehen. Die geistigen Welten, in denen die Seele nach dem Tod voranschreitet, sind eng mit unserem irdischen Dasein verbunden. Diese Verbindung wird vor allem durch die fortwährende Offenbarung des Willens und der Eigenschaften Gottes durch seine auserwählten Gesandten aufrechterhalten, die als **Manifestationen Gottes** bezeichnet werden. Gestalten wie Baháʼuʼlláh, der Báb, Jesus Christus, Mose, Muhammad, Zoroaster, Buddha, Krishna und andere gelten als vollkommene Spiegel, die das Licht Gottes in die menschliche Welt werfen. Ihre Lehren und ihr Beispiel geben die geistigen Gesetze, Grundsätze und Wegweisungen, die Seelen brauchen, um die Tugenden zu entwickeln, die ihren Fortschritt in diesem Leben und im nächsten sichern. Die Manifestationen Gottes sind die Brücke zwischen der menschlichen und der göttlichen Sphäre. Sie ermöglichen es der Menschheit, Gottes Absicht zu verstehen und die geistigen Fähigkeiten zu pflegen, die für den Fortschritt im Jenseits unerlässlich sind. Ihr Einfluss beschränkt sich nicht auf die physische Ebene. Ihre geistige Wirklichkeit überdauert den Tod und leitet und inspiriert die Seelen in den geistigen Welten weiter. Durch ihre Lehren gewinnen die Seelen im Jenseits ein tieferes Verständnis für die Geheimnisse, denen sie begegnen, und werden befähigt, ihre Reise zu Gott fortzusetzen. Das geistige Fundament, das eine Seele in dieser Welt durch die Befolgung der Lehren der Manifestationen Gottes legt, bestimmt daher unmittelbar ihre Fähigkeit zu Freude und Verstehen in den geistigen Welten. Die Vorstellung des Baháʼí-Glaubens vom Jenseits ist daher ein dynamisches, fortwährendes Zusammenwirken innerhalb eines weiten, miteinander verbundenen geistigen Kosmos, der von der grenzenlosen Liebe und Weisheit Gottes ewig geleitet und getragen wird, die durch seine göttlichen Erzieher offenbart wird.",
+      "keyTerms": [
+        "Verbundenheit der Welten",
+        "Manifestationen Gottes",
+        "Göttliche Quelle",
+        "Baháʼuʼlláh",
+        "Geistige Gesetze",
+        "Geistige Fähigkeiten",
+        "Göttliche Erzieher",
+        "Einheitliche Wirklichkeit"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q5-1",
+          "type": "multipleChoice",
+          "question": "Wer sind die „Manifestationen Gottes“ im Baháʼí-Glauben?",
+          "options": [
+            "Nur Baháʼuʼlláh",
+            "Gewöhnliche Menschen mit geistiger Einsicht",
+            "Göttliche Gesandte, die das Licht Gottes vollkommen widerspiegeln und die Menschheit leiten",
+            "Engel, die den Seelen nach dem Tod beistehen"
+          ],
+          "correctAnswer": "Göttliche Gesandte, die das Licht Gottes vollkommen widerspiegeln und die Menschheit leiten",
+          "explanation": "Die Manifestationen Gottes sind göttliche Gesandte, die das Licht Gottes vollkommen widerspiegeln und die Menschheit leiten, etwa Baháʼuʼlláh, der Báb, Jesus Christus, Mose und andere."
+        },
+        {
+          "id": "bahai-q5-2",
+          "type": "trueFalse",
+          "question": "Die geistigen Welten sind völlig getrennt und abgeschottet von der materiellen Welt.",
+          "correctAnswer": "false",
+          "explanation": "Der Baháʼí-Glaube betont eine tiefe Verbundenheit aller Welten, der materiellen, der menschlichen und der geistigen, als verschiedene Dimensionen einer einzigen Wirklichkeit."
+        },
+        {
+          "id": "bahai-q5-3",
+          "type": "multipleChoice",
+          "question": "Was ist die zentrale Aufgabe der Manifestationen Gottes in Bezug auf das Jenseits?",
+          "options": [
+            "Die Seelen nach dem Tod zu richten",
+            "Geistige Gesetze und Wegweisung zu geben, damit die Seelen in diesem und im nächsten Leben voranschreiten",
+            "Die Seelen physisch in den Himmel zu bringen",
+            "Neue geistige Welten zu erschaffen"
+          ],
+          "correctAnswer": "Geistige Gesetze und Wegweisung zu geben, damit die Seelen in diesem und im nächsten Leben voranschreiten",
+          "explanation": "Ihre Lehren und ihr Beispiel geben die geistigen Gesetze, Grundsätze und Wegweisungen, die Seelen brauchen, um die Tugenden zu entwickeln, die ihren Fortschritt in diesem und im nächsten Leben sichern."
+        },
+        {
+          "id": "bahai-q5-4",
+          "type": "trueFalse",
+          "question": "Der Einfluss der Manifestationen Gottes beschränkt sich auf die physische Ebene und endet mit ihrem Tod.",
+          "correctAnswer": "false",
+          "explanation": "Ihr Einfluss beschränkt sich nicht auf die physische Ebene. Ihre geistige Wirklichkeit überdauert den Tod und leitet und inspiriert die Seelen in den geistigen Welten weiter."
+        },
+        {
+          "id": "bahai-q5-5",
+          "type": "multipleChoice",
+          "question": "Welche religiösen Gestalten werden als Beispiele für Manifestationen Gottes genannt?",
+          "options": [
+            "Nur Baháʼuʼlláh und der Báb",
+            "Heilige und Mystiker aus verschiedenen Traditionen",
+            "Baháʼuʼlláh, der Báb, Jesus, Mose, Muhammad, Zoroaster, Buddha und Krishna",
+            "Politische und soziale Reformer"
+          ],
+          "correctAnswer": "Baháʼuʼlláh, der Báb, Jesus, Mose, Muhammad, Zoroaster, Buddha und Krishna",
+          "explanation": "Gestalten wie Baháʼuʼlláh, der Báb, Jesus Christus, Mose, Muhammad, Zoroaster, Buddha, Krishna und andere gelten als vollkommene Spiegel, die das Licht Gottes in die menschliche Welt werfen."
+        },
+        {
+          "id": "bahai-q5-6",
+          "type": "trueFalse",
+          "question": "Die Vorstellung des Baháʼí-Glaubens vom Jenseits ist ein statisches, unveränderliches geistiges Dasein.",
+          "correctAnswer": "false",
+          "explanation": "Die Vorstellung vom Jenseits ist ein dynamisches, fortwährendes Zusammenwirken innerhalb eines weiten, miteinander verbundenen geistigen Kosmos, der von der Liebe und Weisheit Gottes getragen wird."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "bahai-mastery",
+    "title": "Baháʼí-Test zur Meisterschaft",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "bahai-mt-q1",
+        "type": "multipleChoice",
+        "question": "Wie betrachtet der Baháʼí-Glaube den Tod in erster Linie?",
+        "options": [
+          "Als Ende der Existenz",
+          "Als Strafe für Sünden",
+          "Als Geburt in eine größere Existenz",
+          "Als tiefer Schlaf"
+        ],
+        "correctAnswer": "Als Geburt in eine größere Existenz",
+        "explanation": "Der Baháʼí-Glaube sieht den Tod als Geburt in eine größere und ewige Existenz, als Befreiung der Seele von den Grenzen des physischen Körpers."
+      },
+      {
+        "id": "bahai-mt-q2",
+        "type": "trueFalse",
+        "question": "Im Baháʼí-Glauben gilt das irdische Leben als Zeit der Bestrafung.",
+        "correctAnswer": "false",
+        "explanation": "Das irdische Leben gleicht einem Mutterleib: Es ist eine notwendige Zeit der Vorbereitung und Entwicklung der Seele, bevor sie in die nächste Welt übergeht."
+      },
+      {
+        "id": "bahai-mt-q3",
+        "type": "multipleChoice",
+        "question": "Wie gestaltet sich nach den Lehren des Baháʼí-Glaubens die Reise der Seele im Jenseits?",
+        "options": [
+          "Als unveränderlicher Bestimmungsort",
+          "Als unendliches Voranschreiten durch geistige Welten",
+          "Als Rückkehr ins Nichts",
+          "Als Wiedergeburt in einen anderen physischen Körper"
+        ],
+        "correctAnswer": "Als unendliches Voranschreiten durch geistige Welten",
+        "explanation": "Die Lehren des Baháʼí-Glaubens beschreiben das Jenseits als unendliches Voranschreiten durch verschiedene geistige Welten, ohne letzte Grenze für den Fortschritt der Seele."
+      },
+      {
+        "id": "bahai-mt-q4",
+        "type": "matching",
+        "question": "Ordne jedem Begriff des Baháʼí-Glaubens seine Beschreibung zu:",
+        "pairs": [
+          {
+            "left": "Himmel",
+            "right": "Zustand der Nähe zu Gott"
+          },
+          {
+            "left": "Hölle",
+            "right": "Zustand der Ferne von Gott"
+          },
+          {
+            "left": "Geistige Eigenschaften",
+            "right": "Werkzeuge für den Fortschritt in der nächsten Welt"
+          },
+          {
+            "left": "Manifestationen Gottes",
+            "right": "Göttliche Gesandte, die das Licht Gottes widerspiegeln"
+          }
+        ],
+        "correctAnswer": [
+          "Himmel",
+          "Zustand der Nähe zu Gott",
+          "Hölle",
+          "Zustand der Ferne von Gott",
+          "Geistige Eigenschaften",
+          "Werkzeuge für den Fortschritt in der nächsten Welt",
+          "Manifestationen Gottes",
+          "Göttliche Gesandte, die das Licht Gottes widerspiegeln"
+        ],
+        "explanation": "Dies sind zentrale Begriffe der Vorstellungen des Baháʼí-Glaubens vom Jenseits."
+      },
+      {
+        "id": "bahai-mt-q5",
+        "type": "multipleChoice",
+        "question": "Wie werden Himmel und Hölle im Baháʼí-Glauben verstanden?",
+        "options": [
+          "Als wörtliche physische Orte der Belohnung oder Bestrafung",
+          "Als Zustände des Träumens",
+          "Als geistige Zustände oder Seinsweisen im Verhältnis zu Gott",
+          "Als vorübergehende Täuschungen"
+        ],
+        "correctAnswer": "Als geistige Zustände oder Seinsweisen im Verhältnis zu Gott",
+        "explanation": "Himmel und Hölle werden als geistige Zustände oder Seinsweisen verstanden, die das Verhältnis der Seele zu Gott widerspiegeln, nicht als physische Orte."
+      },
+      {
+        "id": "bahai-mt-q6",
+        "type": "trueFalse",
+        "question": "Die „Strafe“ der Hölle im Baháʼí-Glauben ist vor allem eine äußere Qual, die Gott verhängt.",
+        "correctAnswer": "false",
+        "explanation": "Die „Strafe“ der Hölle ist keine äußere Qual, die von einem zornigen Gott verhängt wird, sondern das innere Leiden aus dem unentwickelten Zustand der Seele und ihrer Unfähigkeit, geistige Wirklichkeiten wahrzunehmen."
+      },
+      {
+        "id": "bahai-mt-q7",
+        "type": "multipleChoice",
+        "question": "Welche Bedeutung haben im Baháʼí-Glauben die Gebete, die die Lebenden für die Verstorbenen sprechen?",
+        "options": [
+          "Sie können Gottes Ratschluss für die Seele ändern",
+          "Man glaubt, dass sie den geistigen Fortschritt der Seele stark unterstützen",
+          "Sie sind rein symbolisch und ohne echte Wirkung",
+          "Sie bestimmen das endgültige Ziel der Seele"
+        ],
+        "correctAnswer": "Man glaubt, dass sie den geistigen Fortschritt der Seele stark unterstützen",
+        "explanation": "Die Gebete der Lebenden sollen den Fortschritt der verstorbenen Seele in den geistigen Welten stark unterstützen, indem sie geistige Kraft und Licht spenden."
+      },
+      {
+        "id": "bahai-mt-q8",
+        "type": "multipleChoice",
+        "question": "Wer sind die „Manifestationen Gottes“ im Baháʼí-Glauben?",
+        "options": [
+          "Nur Baháʼuʼlláh",
+          "Gewöhnliche Menschen mit geistiger Einsicht",
+          "Göttliche Gesandte, die das Licht Gottes vollkommen widerspiegeln und die Menschheit leiten",
+          "Engel, die den Seelen nach dem Tod beistehen"
+        ],
+        "correctAnswer": "Göttliche Gesandte, die das Licht Gottes vollkommen widerspiegeln und die Menschheit leiten",
+        "explanation": "Die Manifestationen Gottes sind göttliche Gesandte, die das Licht Gottes vollkommen widerspiegeln und die Menschheit leiten, etwa Baháʼuʼlláh, der Báb, Jesus Christus, Mose und andere."
+      },
+      {
+        "id": "bahai-mt-q9",
+        "type": "trueFalse",
+        "question": "Die geistigen Welten sind völlig getrennt und abgeschottet von der materiellen Welt.",
+        "correctAnswer": "false",
+        "explanation": "Der Baháʼí-Glaube betont eine tiefe Verbundenheit aller Welten, der materiellen, der menschlichen und der geistigen, als verschiedene Dimensionen einer einzigen Wirklichkeit."
+      },
+      {
+        "id": "bahai-mt-q10",
+        "type": "multipleChoice",
+        "question": "Was ist die zentrale Aufgabe der Manifestationen Gottes in Bezug auf das Jenseits?",
+        "options": [
+          "Die Seelen nach dem Tod zu richten",
+          "Geistige Gesetze und Wegweisung zu geben, damit die Seelen in diesem und im nächsten Leben voranschreiten",
+          "Die Seelen physisch in den Himmel zu bringen",
+          "Neue geistige Welten zu erschaffen"
+        ],
+        "correctAnswer": "Geistige Gesetze und Wegweisung zu geben, damit die Seelen in diesem und im nächsten Leben voranschreiten",
+        "explanation": "Ihre Lehren und ihr Beispiel geben die geistigen Gesetze, Grundsätze und Wegweisungen, die Seelen brauchen, um die Tugenden zu entwickeln, die ihren Fortschritt in diesem und im nächsten Leben sichern."
+      }
+    ]
+  }
+}

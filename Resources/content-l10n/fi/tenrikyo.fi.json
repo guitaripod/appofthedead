@@ -1,0 +1,543 @@
+{
+  "id": "tenrikyo",
+  "name": "Tenrikyo",
+  "description": "Tutustu Tenrikyon omaleimaiseen näkemykseen kuolemasta: lainatun ruumiin palauttamiseen Jumala Vanhemmalle, jota seuraa uudelleensyntymä 'Iloisen elämän' uutta yritystä varten, sekä yhteisen hengellisen kehityksen painottamiseen.",
+  "icon": "sacred_fan",
+  "color": "#DC143C",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "tenrikyo-intro",
+      "title": "Tenrikyo: iloinen paluu ja lainattu ruumis",
+      "order": 1,
+      "content": "Tenrikyo esittää syvällisen ja omaleimaisen käsityksen ihmisen olemassaolosta, jonka ydin on 'lainatun ruumiin' käsite. Jumala Vanhemman, kaiken elämän perimmäisen lähteen ja ylläpitäjän, näkökulmasta fyysiset muotomme eivät todellisuudessa ole omiamme vaan ne on armollisesti lainattu meille rajalliseksi ajaksi. Tenrikyon opetuksen mukaan tämä aika on täsmälleen 115 vuotta, vaikka se on ihanne eikä ehdoton raja. Tämä 'lainattu ruumis' on arvokas väline elää Jumalan jumalallisen tahdon mukaan. Kuolema ei siis ole pelättävä loppu vaan luonnollinen ja välttämätön teko, jossa tämä lainattu astia palautetaan Jumala Vanhemmalle. Se on 'poistuminen uudelleensyntymää varten', ja se merkitsee jatkuvaa uudistumisen ja hengellisen etenemisen kiertoa. Elämän kestoon ja laatuun vaikuttaa ratkaisevasti 'mielen pöly', kertyvä kielteinen ajattelu, asenne ja käytös, kuten ahneus, ylimielisyys, viha, itserakkaus, nuukuus, kostonhimo ja himo. Nämä mielen epäpuhtaudet peittävät synnynnäisen jumalallisen luonteemme ja estävät lainattujen ruumiittemme sopusoinnun toimintaa. Kun pölyä kertyy paljon, se voi johtaa sairauteen, onnettomuuteen ja jopa ennenaikaiseen kuolemaan. Päinvastoin pölyn aktiivinen pyyhkiminen pois vilpittömän itsetutkiskelun, katumuksen ja hyveellisten tekojen kautta (kuten antamisen, muiden auttamisen ja kiitollisuuden osoittamisen) auttaa meitä elämään yhä paremmin Jumalan tahdon mukaan. Se takaa terveemmän, iloisemman elämän ja sujuvamman paluun Jumala Vanhemman luo. Tämä käsite korostaa ihmisen vastuuta hengellisestä hyvinvoinnistaan ja jatkuvaa mahdollisuutta itsensä kehittämiseen olemassaolon kierrossa.",
+      "keyTerms": [
+        "Jumala Vanhempi",
+        "Lainattu ruumis",
+        "Mielen pöly",
+        "Iloinen elämä",
+        "Poistuminen uudelleensyntymää varten",
+        "Jumalallinen tahto",
+        "Mielen epäpuhtaudet"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q1-1",
+          "type": "multipleChoice",
+          "question": "Miten Tenrikyo näkee ensisijaisesti kuoleman?",
+          "options": [
+            "Viimeisenä tuomiona",
+            "Lainatun ruumiin palauttamisena Jumala Vanhemmalle",
+            "Syntien rangaistuksena",
+            "Olemassaolon loppuna"
+          ],
+          "correctAnswer": "Lainatun ruumiin palauttamisena Jumala Vanhemmalle",
+          "explanation": "Tenrikyo näkee kuoleman 'lainatun ruumiin' palauttamisena Jumala Vanhemmalle, tilapäisenä paluuna ja valmisteluna uudelle alulle."
+        },
+        {
+          "id": "tenrikyo-q1-2",
+          "type": "multipleChoice",
+          "question": "Mihin 'mielen pöly' Tenrikyossa viittaa?",
+          "options": [
+            "Fyysiseen likaan",
+            "Kielteisiin ajatuksiin ja asenteisiin",
+            "Tiedon puutteeseen",
+            "Liialliseen varallisuuteen"
+          ],
+          "correctAnswer": "Kielteisiin ajatuksiin ja asenteisiin",
+          "explanation": " 'Mielen pöly' viittaa kielteisiin ajatuksiin, asenteisiin ja käytöstapoihin, kuten ahneuteen, ylimielisyyteen, vihaan ja itserakkauteen."
+        },
+        {
+          "id": "tenrikyo-q1-3",
+          "type": "multipleChoice",
+          "question": "Mikä on Tenrikyon mukaan lainatun ruumiin ihanteellinen elinikä?",
+          "options": [
+            "70 vuotta",
+            "100 vuotta",
+            "115 vuotta",
+            "Rajaton"
+          ],
+          "correctAnswer": "115 vuotta",
+          "explanation": "Tenrikyon opetuksissa mainitaan 115 vuotta lainatun ruumiin ihanteellisena ikänä, vaikka se on ihanne eikä ehdoton raja."
+        },
+        {
+          "id": "tenrikyo-q1-4",
+          "type": "trueFalse",
+          "question": "Tenrikyossa ennenaikainen kuolema johtuu sattumasta.",
+          "correctAnswer": "false",
+          "explanation": "Ennenaikainen kuolema johtuu 'pölyn' kertymisestä mieleen, kielteisistä ajatuksista ja asenteista, jotka turmelevat jumalallisen lahjan."
+        },
+        {
+          "id": "tenrikyo-q1-5",
+          "type": "trueFalse",
+          "question": "Tenrikyossa fyysiset ruumiimme katsotaan todellisuudessa omaisuudeksemme.",
+          "correctAnswer": "false",
+          "explanation": "Jumala Vanhemman näkökulmasta fyysiset muotomme eivät ole todella meidän omiamme, vaan ne on armollisesti lainattu meille, ne ovat 'lainattuja ruumiita'."
+        },
+        {
+          "id": "tenrikyo-q1-6",
+          "type": "trueFalse",
+          "question": "Mielen pölyn pyyhkiminen pois hyvien tekojen kautta voi johtaa terveempään ja iloisempaan elämään Tenrikyossa.",
+          "correctAnswer": "true",
+          "explanation": "Mielen pölyn aktiivinen pyyhkiminen pois vilpittömän itsetutkiskelun, katumuksen ja hyveellisten tekojen kautta auttaa elämään yhä paremmin Jumalan tahdon mukaan ja takaa terveemmän, iloisemman elämän."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-transition",
+      "title": "Siirtymä: poistuminen uudelleensyntymää varten ja hengellinen jatkuvuus",
+      "order": 2,
+      "content": "Tenrikyolle kuoleman hetki eli 'poistuminen' on saumaton ja luonnollinen siirtymä eikä jyrkkä katkos. Sitä kuvataan siten, että sielu (tama) irrottautuu fyysisestä ruumiista, joka palautetaan sitten Jumala Vanhemmalle. Tämä irtautuminen ei ole tuhoutumista vaan armollinen vapautuminen, samankaltainen kuin lehden putoaminen puusta tai lapsen paluu rakastavan vanhemman luo. Fyysistä kuolemaa välittömästi seuraavaa aikaa leimaa usein hengellinen jatkuvuus: lähtenyt sielu pysyy Jumala Vanhemman suorassa, hyväntahtoisessa huolenpidossa ja ohjauksessa. Tenrikyossa ei ole perinteisessä mielessä tuomion käsitettä eikä kiinteää tuonpuoleista määränpäätä, kuten taivasta tai helvettiä. Sen sijaan sielu hoivataan ja valmistellaan seuraavaa inkarnaatiotaan varten. Jumala Vanhempi järjestää äärettömällä vanhemmuuden rakkaudellaan ja viisaudellaan sielun seuraavan jälleensyntymän olosuhteet ja varmistaa, että se saa ruumiin ja olosuhteet, jotka edistävät parhaiten sen hengellistä kasvua ja jumalallisen tahdon toteutumista ihmisille. Näin jokaisella yksilöllä on jatkuvasti mahdollisuus pyyhkiä kertynyt 'pöly' pois ja tulla lähemmäs 'Iloisen elämän' ihannetta. Päämääränä ei ole paeta jälleensyntymän kehää vaan puhdistaa ja täydentää henkeään peräkkäisten elämien kautta ja lopulta edistää ihmiskunnan yhteistä hengellistä kehitystä. Tämä näkemys muuttaa kuoleman pelätystä lopusta toivorikkaaksi uudistumisen hetkeksi, joka on tärkeä askel jatkuvalla oppimisen ja hengellisen jalostumisen matkalla, aina Jumala Vanhemman syleilyssä.",
+      "keyTerms": [
+        "Tama (sielu)",
+        "Hengellinen jatkuvuus",
+        "Jälleensyntymä",
+        "Jumalallinen ohjaus",
+        "Hengellinen kasvu",
+        "Ei taivasta eikä helvettiä (perinteinen)",
+        "Jatkuva matka"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q2-1",
+          "type": "multipleChoice",
+          "question": "Mitä sielulle tapahtuu välittömästi kuoleman jälkeen Tenrikyossa?",
+          "options": [
+            "Se menee tiettyyn taivaaseen tai helvettiin",
+            "Se tuhoutuu",
+            "Se pysyy Jumala Vanhemman suorassa huolenpidossa ja ohjauksessa",
+            "Se vaeltaa päämäärättömästi"
+          ],
+          "correctAnswer": "Se pysyy Jumala Vanhemman suorassa huolenpidossa ja ohjauksessa",
+          "explanation": "Lähtenyt sielu pysyy Jumala Vanhemman suorassa, hyväntahtoisessa huolenpidossa ja ohjauksessa."
+        },
+        {
+          "id": "tenrikyo-q2-2",
+          "type": "multipleChoice",
+          "question": "Mikä on peräkkäisten jälleensyntymien lopullinen tavoite Tenrikyossa?",
+          "options": [
+            "Paeta kehää kokonaan",
+            "Kerätä lisää varallisuutta",
+            "Puhdistaa ja täydentää henkensä sekä edistää ihmiskunnan yhteistä hengellistä kehitystä",
+            "Saada lisää valtaa"
+          ],
+          "correctAnswer": "Puhdistaa ja täydentää henkensä sekä edistää ihmiskunnan yhteistä hengellistä kehitystä",
+          "explanation": "Päämääränä ei ole paeta jälleensyntymän kehää vaan puhdistaa ja täydentää henkeään peräkkäisten elämien kautta ja lopulta edistää ihmiskunnan yhteistä hengellistä kehitystä."
+        },
+        {
+          "id": "tenrikyo-q2-3",
+          "type": "multipleChoice",
+          "question": "Miten kuoleman hetki kuvataan Tenrikyossa?",
+          "options": [
+            "Jyrkkänä katkoksena",
+            "Rangaistuksena",
+            "Saumattomana ja luonnollisena siirtymänä, kuten lehden putoamisena puusta",
+            "Täydellisenä tuhoutumisena"
+          ],
+          "correctAnswer": "Saumattomana ja luonnollisena siirtymänä, kuten lehden putoamisena puusta",
+          "explanation": "Kuolema kuvataan saumattomana ja luonnollisena siirtymänä, samankaltaisena kuin lehden putoaminen puusta tai lapsen paluu rakastavan vanhemman luo."
+        },
+        {
+          "id": "tenrikyo-q2-4",
+          "type": "trueFalse",
+          "question": "Tenrikyo uskoo, että sielut joutuvat kiinteään taivaaseen tai helvettiin kuoleman jälkeen.",
+          "correctAnswer": "false",
+          "explanation": "Tenrikyossa ei ole perinteisessä mielessä tuomion käsitettä eikä kiinteää tuonpuoleista määränpäätä, kuten taivasta tai helvettiä."
+        },
+        {
+          "id": "tenrikyo-q2-5",
+          "type": "trueFalse",
+          "question": "Jumala Vanhempi järjestää kunkin sielun jälleensyntymän olosuhteet niin, että ne tukevat parhaiten sen hengellistä kasvua.",
+          "correctAnswer": "true",
+          "explanation": "Jumala Vanhempi järjestää äärettömällä vanhemmuuden rakkaudellaan ja viisaudellaan sielun seuraavan jälleensyntymän olosuhteet, jotka edistävät parhaiten sen hengellistä kasvua."
+        },
+        {
+          "id": "tenrikyo-q2-6",
+          "type": "trueFalse",
+          "question": "Sielu tai 'tama' tuhoutuu, kun se irtautuu fyysisestä ruumiista kuoleman hetkellä.",
+          "correctAnswer": "false",
+          "explanation": "Irtautuminen ei ole tuhoutumista vaan armollinen vapautuminen. Sielu jatkaa Jumalan hoivassa ja valmistellaan seuraavaa inkarnaatiotaan varten."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-joyous-life",
+      "title": "Tavoite: Iloinen elämä tässä maailmassa",
+      "order": 3,
+      "content": "Toisin kuin monet uskonnot, jotka keskittyvät pelastukseen tai siunattuun tuonpuoleiseen kaukaisessa todellisuudessa, Tenrikyo asettaa ensisijaisen painon 'Iloisen elämän' (Yoki Gurashi) toteuttamiseen täällä ja nyt, tässä maailmassa. 'Iloinen elämä' ei ole pelkkä henkilökohtaisen onnellisuuden tila vaan yhteisöllinen, kollektiivinen olemassaolo, jolle ovat ominaisia keskinäinen apu, rehellisyys, vilpittömyys ja yleismaailmallinen rakkaus (hinokishin). Se on maailma, jossa koko ihmiskunta elää täydellisessä sopusoinnussa ja tunnustaa yhteisen alkuperänsä Jumala Vanhemman lapsina. Kuolema liittyy siis läheisesti tähän maalliseen pyrkimykseen. Toistuvat jälleensyntymän kierrot eivät ole tarkoitettuja kärsimyksen pitkittämiseen vaan ne antavat yksilöille loputtomasti mahdollisuuksia jalostaa luonnettaan, voittaa 'pölynsä' ja oppia elämään Jumalan tahdon mukaan. Jokainen elämä on mahdollisuus päästä lähemmäs Iloisen elämän ihannetta. Hyvien tekojen kerääminen, epäitsekkäät palvelutyöt (hinokishin) ja vilpitön pyrkimys puhdistaa mieli edistävät suoraan edellytyksiä Iloiselle elämälle, ei vain itselle vaan koko ihmiskunnalle. Kun yksilöt kokevat kärsimystä tai ennenaikaista kuolemaa, se nähdään jumalallisena ohjauksena tai vanhemman opetuksena, joka kannustaa heitä pohtimaan pölyään ja tekemään hengellisiä muutoksia. Kärsimys ei itsessään ole rangaistus vaan hyväntahtoinen kannustus itsetutkiskeluun ja kasvuun, ja sen lopullisena tavoitteena on ohjata koko ihmiskuntaa kohti tämän täydellisen, sopusointuisen maailman toteutumista Maan päällä. Tenrikyon 'tuonpuoleinen' on siis jatkuva jälleensyntymän kierto, kunnes tämä yhteisöllinen muutos on saavutettu.",
+      "keyTerms": [
+        "Iloinen elämä (Yoki Gurashi)",
+        "Hinokishin",
+        "Keskinäinen apu",
+        "Yleismaailmallinen rakkaus",
+        "Tämä maailma",
+        "Yhteisöllinen muutos",
+        "Jumalallinen ohjaus",
+        "Itsensä puhdistaminen"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q3-1",
+          "type": "multipleChoice",
+          "question": "Mikä on Tenrikyon ensisijainen painopiste elämän tarkoituksen suhteen?",
+          "options": [
+            "Taivaallisen tuonpuoleisen saavuttaminen",
+            "'Iloisen elämän' toteuttaminen tässä maailmassa",
+            "Jälleensyntymän kehästä pääseminen",
+            "Henkilökohtaisen vallan saavuttaminen"
+          ],
+          "correctAnswer": "'Iloisen elämän' toteuttaminen tässä maailmassa",
+          "explanation": "Tenrikyo asettaa ensisijaisen painon 'Iloisen elämän' toteuttamiseen täällä ja nyt, tässä maailmassa."
+        },
+        {
+          "id": "tenrikyo-q3-2",
+          "type": "multipleChoice",
+          "question": "Mitä 'hinokishin' tarkoittaa Tenrikyossa?",
+          "options": [
+            "Eräänlaista meditaatiota",
+            "Pyhää kirjoitusta",
+            "Epäitsekkäitä palvelutöitä ja yleismaailmallista rakkautta",
+            "Rukousriittiä"
+          ],
+          "correctAnswer": "Epäitsekkäitä palvelutöitä ja yleismaailmallista rakkautta",
+          "explanation": "Hinokishin tarkoittaa epäitsekkäitä palvelutöitä ja yleismaailmallista rakkautta, jotka edistävät Iloista elämää."
+        },
+        {
+          "id": "tenrikyo-q3-3",
+          "type": "multipleChoice",
+          "question": "Mikä luonnehtii Tenrikyon 'Iloista elämää' (Yoki Gurashi)?",
+          "options": [
+            "Yksilöllinen varallisuus ja menestys",
+            "Pakeneminen maallisista huolista",
+            "Keskinäinen apu, rehellisyys, vilpittömyys ja yleismaailmallinen rakkaus",
+            "Yksinäinen meditaatio"
+          ],
+          "correctAnswer": "Keskinäinen apu, rehellisyys, vilpittömyys ja yleismaailmallinen rakkaus",
+          "explanation": "'Iloinen elämä' on yhteisöllinen olemassaolo, jolle ovat ominaisia keskinäinen apu, rehellisyys, vilpittömyys ja yleismaailmallinen rakkaus."
+        },
+        {
+          "id": "tenrikyo-q3-4",
+          "type": "trueFalse",
+          "question": "Kärsimystä ja ennenaikaista kuolemaa pidetään Tenrikyossa rangaistuksina.",
+          "correctAnswer": "false",
+          "explanation": "Silloinkin, kun yksilöt kokevat kärsimystä tai ennenaikaista kuolemaa, se nähdään jumalallisena ohjauksena tai vanhemman opetuksena, joka kannustaa pohtimaan pölyään ja tekemään hengellisiä muutoksia."
+        },
+        {
+          "id": "tenrikyo-q3-5",
+          "type": "trueFalse",
+          "question": "Tenrikyon toistuvien jälleensyntymien kierrot on tarkoitettu kärsimyksen pitkittämiseen.",
+          "correctAnswer": "false",
+          "explanation": "Toistuvat jälleensyntymän kierrot eivät ole tarkoitettuja kärsimyksen pitkittämiseen vaan antavat loputtomasti mahdollisuuksia jalostaa luonnetta, voittaa pöly ja oppia elämään Jumalan tahdon mukaan."
+        },
+        {
+          "id": "tenrikyo-q3-6",
+          "type": "trueFalse",
+          "question": "Iloinen elämä koskee pääasiassa henkilökohtaisen onnellisuuden saavuttamista.",
+          "correctAnswer": "false",
+          "explanation": "'Iloinen elämä' ei ole pelkkä henkilökohtaisen onnellisuuden tila vaan yhteisöllinen, kollektiivinen olemassaolo, jossa koko ihmiskunta elää täydellisessä sopusoinnussa."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-spiritual-evolution",
+      "title": "Hengellinen kehitys ja jumalallinen valtakunta",
+      "order": 4,
+      "content": "Tenrikyon eskatologian keskeinen käsite on 'yhteisöllinen hengellinen kehitys'. Kyse ei ole pelkästään yksilöllisestä valaistumisesta tai pelastuksesta vaan koko ihmiskunnan yhteisestä hengellisestä etenemisestä, jonka tavoitteena on muuttaa maailma 'jumalalliseksi valtakunnaksi', eli 'Kanrodain' (Makean kasteen jalustan) maailmaksi. Tämä ihanteellinen maailma, joka kuvataan Iloisen elämän perimmäisenä ilmentymänä, on paikka, jossa kaikki ihmiset elävät täydellisessä sopusoinnussa, vapaina sairaudesta, kärsimyksestä ja konflikteista, ja tunnustavat Jumala Vanhemman yhteisenä alkuperänään. Jokainen yksilöllinen elämä, mukaan lukien jokainen jälleensyntymä, on korvaamaton askel Jumala Vanhemman suuressa ja avautuvassa suunnitelmassa. Peräkkäiset jälleensyntymät nähdään toistuvina mahdollisuuksina sielulle puhdistautua entisestään, pudottaa kertynyt 'pöly' pois ja vaalia hyveitä, kuten vilpittömyyttä, rehellisyyttä ja keskinäistä apua. Jokainen myönteinen teko ja jokainen ponnistus mielen epäpuhtauksien pyyhkimiseksi pois edistää paitsi henkilökohtaista hengellistä jalostumista myös, ratkaisevasti, ihmiskunnan yhteistä hengellistä kypsyyttä. Jumalallinen tarkoitus on, että ihmiskunta saavuttaa tilan, jossa se voi täysin ymmärtää Jumalan tahdon ja vastata siihen, ja luoda maailman, jossa jumalallinen huolenpito virtaa esteettömästi. Tässä yhteydessä kuolema on yksinkertaisesti hetkellinen tauko, paluu Jumalan syleilyyn, ennen kuin sielu lähetetään jälleen liikkeelle uudella ruumiilla ja uusilla olosuhteilla, jotka sopivat optimaalisesti sen henkilökohtaisen ja yhteisen hengellisen matkan jatkamiseen. Tuonpuoleinen on siis jatkuva, tarkoituksellinen kierto, jossa osallistutaan Jumalan jatkuvaan luomistyöhön ja täydellisen maailman toteuttamiseen Maan päällä, eikä pakoa transsendenttiin todellisuuteen.",
+      "keyTerms": [
+        "Yhteisöllinen hengellinen kehitys",
+        "Jumalallinen valtakunta",
+        "Kanrodai (Makean kasteen jalusta)",
+        "Hengellinen kypsyys",
+        "Peräkkäiset jälleensyntymät",
+        "Jumalallinen huolenpito",
+        "Jumalan jatkuva luomistyö"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q4-1",
+          "type": "multipleChoice",
+          "question": "Mikä on 'yhteisöllisen hengellisen kehityksen' perimmäinen tavoite Tenrikyossa?",
+          "options": [
+            "Yksilöllinen pelastus taivaassa",
+            "Kaiken kärsimyksen pakeneminen",
+            "Maailman muuttaminen 'jumalalliseksi valtakunnaksi'",
+            "Henkilökohtaisen varallisuuden saavuttaminen"
+          ],
+          "correctAnswer": "Maailman muuttaminen 'jumalalliseksi valtakunnaksi'",
+          "explanation": "Perimmäinen tavoite on muuttaa maailma 'jumalalliseksi valtakunnaksi', eli 'Kanrodain' maailmaksi, jossa kaikki ihmiset elävät täydellisessä sopusoinnussa."
+        },
+        {
+          "id": "tenrikyo-q4-2",
+          "type": "multipleChoice",
+          "question": "Mikä on 'Kanrodai'?",
+          "options": [
+            "Pyhä riitti",
+            "Eräänlainen uhri",
+            "Nimitys jumalalliselle valtakunnalle Maan päällä",
+            "Tietty pyhä teksti"
+          ],
+          "correctAnswer": "Nimitys jumalalliselle valtakunnalle Maan päällä",
+          "explanation": "'Kanrodai' (Makean kasteen jalusta) -maailma on ihanteellinen maailma, joka kuvataan Iloisen elämän perimmäisenä ilmentymänä ja jossa kaikki ihmiset elävät täydellisessä sopusoinnussa."
+        },
+        {
+          "id": "tenrikyo-q4-3",
+          "type": "multipleChoice",
+          "question": "Miten Tenrikyo näkee peräkkäisten jälleensyntymien tarkoituksen?",
+          "options": [
+            "Rangaistuksena menneistä synneistä",
+            "Satunnaisina tapahtumina",
+            "Toistuvina mahdollisuuksina hengelliseen puhdistautumiseen ja kasvuun",
+            "Keinona kerätä aineellista varallisuutta"
+          ],
+          "correctAnswer": "Toistuvina mahdollisuuksina hengelliseen puhdistautumiseen ja kasvuun",
+          "explanation": "Peräkkäiset jälleensyntymät nähdään toistuvina mahdollisuuksina sielulle puhdistautua entisestään, pudottaa kertynyt 'pöly' pois ja vaalia hyveitä, kuten vilpittömyyttä, rehellisyyttä ja keskinäistä apua."
+        },
+        {
+          "id": "tenrikyo-q4-4",
+          "type": "trueFalse",
+          "question": "Jokainen yksilöllinen elämä on Tenrikyossa merkityksetön yhteisölliselle hengelliselle kehitykselle.",
+          "correctAnswer": "false",
+          "explanation": "Jokainen yksilöllinen elämä, mukaan lukien jokainen jälleensyntymä, on korvaamaton askel Jumala Vanhemman suunnitelmassa ja edistää ihmiskunnan yhteistä hengellistä kypsyyttä."
+        },
+        {
+          "id": "tenrikyo-q4-5",
+          "type": "trueFalse",
+          "question": "Tenrikyon jumalallinen valtakunta on vapaa sairaudesta, kärsimyksestä ja konflikteista.",
+          "correctAnswer": "true",
+          "explanation": "Ihanteellinen maailma kuvataan paikaksi, jossa kaikki ihmiset elävät täydellisessä sopusoinnussa, vapaina sairaudesta, kärsimyksestä ja konflikteista."
+        },
+        {
+          "id": "tenrikyo-q4-6",
+          "type": "trueFalse",
+          "question": "Tenrikyossa kuolema nähdään pakona transsendenttiin todellisuuteen.",
+          "correctAnswer": "false",
+          "explanation": "Kuolema on yksinkertaisesti hetkellinen tauko, jonka jälkeen sielu lähetetään jälleen liikkeelle osallistumaan Jumalan jatkuvaan luomistyöhön ja täydellisen maailman toteuttamiseen Maan päällä, eikä pakoon transsendenttiin todellisuuteen."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-unseen-guidance",
+      "title": "Näkymätön ohjaus: ihmeet ja jumalallinen huolenpito",
+      "order": 5,
+      "content": "Tenrikyossa matka kohti Iloista elämää ja laajempaa yhteisöllistä hengellistä kehitystä ei jää pelkästään ihmisen varaan. Sen muovaa syvästi Jumala Vanhemman jatkuva, hyväntahtoinen puuttuminen asioihin, jota ymmärretään 'jumalallisena huolenpitona' tai 'näkymättömänä ohjauksena'. Tämä jumalallinen ohjaus on läsnä kaikilla elämän osa-alueilla ja ilmenee sekä hienovaraisesti että näkyvästi. Jokainen tapahtuma, olipa se näennäisesti hyvä tai paha, tulkitaan Jumalan vanhemman rakkauden ilmentymäksi, joka toimii opetuksena tai kannustuksena ohjata ihmiskuntaa kohti hengellistä jalostumista. Ihmeitä, joita ei etsitä niiden itsensä vuoksi, pidetään selvinä merkkeinä Jumalan aktiivisesta läsnäolosta ja hyvyydestä, ja ne osoittavat jumalallisen voiman parantaa, suojella ja ohjata. Ne eivät ole yliluonnollisia keskeytyksiä luonnonlaille vaan Jumalan huolenpidon luonnollisia toimintoja, joita pidetään poikkeuksellisina ihmisen ymmärryksen rajallisuuden vuoksi. Esimerkiksi nopea toipuminen sairaudesta vilpittömän rukouksen ja itsetutkiskelun jälkeen tai odottamaton ratkaisu vaikeaan ongelmaan voidaan nähdä suorina ilmentyminä Jumalan ohjauksesta. Jopa kärsimys, sairaus ja takaiskut, kuolema itsekin mukaan lukien, nähdään perustavanlaatuisesti Jumala Vanhemman 'vanhemmallisena ohjauksena' tai 'varoituksina' (oshie), joiden tarkoitus on kannustaa itsetutkiskeluun ja 'mielen pölyn' pyyhkimiseen pois. Ne eivät ole rangaistuksia vaan myötätuntoisia opetuksia, jotka auttavat yksilöitä korjaamaan asenteitaan ja käytöstään ja vievät heitä lähemmäs Iloisen elämän tietä ja edistävät maailman puhdistumista. Tämä ymmärrys herättää syvän kiitollisuuden ja luottamuksen Jumala Vanhempaan, muuttaa haasteet hengellisen kasvun mahdollisuuksiksi ja vahvistaa ihmiskunnan ja sen jumalallisen lähteen välisen jatkuvan, rakastavan suhteen, jopa jälleensyntymän kierrosta toiseen.",
+      "keyTerms": [
+        "Jumalallinen huolenpito",
+        "Näkymätön ohjaus",
+        "Ihmeet",
+        "Vanhemmallinen ohjaus (oshie)",
+        "Hengellinen jalostuminen",
+        "Itsetutkiskelu",
+        "Kiitollisuus",
+        "Jumalan aktiivinen läsnäolo"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q5-1",
+          "type": "multipleChoice",
+          "question": "Miten ihmeitä katsotaan Tenrikyossa?",
+          "options": [
+            "Luonnonlain yliluonnollisina keskeytyksinä",
+            "Ihmisvallan merkkeinä",
+            "Selvinä merkkeinä Jumalan aktiivisesta läsnäolosta ja hyvyydestä",
+            "Satunnaisina tapahtumina"
+          ],
+          "correctAnswer": "Selvinä merkkeinä Jumalan aktiivisesta läsnäolosta ja hyvyydestä",
+          "explanation": "Ihmeet ovat selviä merkkejä Jumalan aktiivisesta läsnäolosta ja hyvyydestä, ja ne osoittavat jumalallisen voiman parantaa, suojella ja ohjata."
+        },
+        {
+          "id": "tenrikyo-q5-2",
+          "type": "multipleChoice",
+          "question": "Mitä 'jumalallinen huolenpito' on Tenrikyossa?",
+          "options": [
+            "Joukko tiukkoja sääntöjä, joita on noudatettava",
+            "Satunnaisia tapahtumia elämässä",
+            "Jumala Vanhemman jatkuva, hyväntahtoinen puuttuminen kaikkiin elämän osa-alueisiin",
+            "Eräänlainen ihmiskohtalo"
+          ],
+          "correctAnswer": "Jumala Vanhemman jatkuva, hyväntahtoinen puuttuminen kaikkiin elämän osa-alueisiin",
+          "explanation": "Jumalallinen huolenpito on Jumala Vanhemman jatkuva, hyväntahtoinen puuttuminen, joka on läsnä kaikilla elämän osa-alueilla ja ohjaa ihmiskuntaa kohti hengellistä jalostumista."
+        },
+        {
+          "id": "tenrikyo-q5-3",
+          "type": "multipleChoice",
+          "question": "Mitä kärsimys ja takaiskut kutsutaan, kun ne nähdään jumalallisena ohjauksena Tenrikyossa?",
+          "options": [
+            "Karmaksi",
+            "Synniksi",
+            "Oshieksi (vanhemmalliseksi ohjaukseksi tai varoituksiksi)",
+            "Huonoksi onneksi"
+          ],
+          "correctAnswer": "Oshieksi (vanhemmalliseksi ohjaukseksi tai varoituksiksi)",
+          "explanation": "Kärsimys, sairaus ja takaiskut nähdään perustavanlaatuisesti Jumala Vanhemman 'vanhemmallisena ohjauksena' tai 'varoituksina' (oshie)."
+        },
+        {
+          "id": "tenrikyo-q5-4",
+          "type": "trueFalse",
+          "question": "Kärsimystä ja sairautta pidetään Tenrikyossa Jumala Vanhemman rangaistuksina.",
+          "correctAnswer": "false",
+          "explanation": "Kärsimys, sairaus ja takaiskut, kuolema itsekin mukaan lukien, nähdään 'vanhemmallisena ohjauksena' tai 'varoituksina' (oshie), jotka kannustavat itsetutkiskeluun ja 'mielen pölyn' pyyhkimiseen pois. Ne eivät ole rangaistuksia vaan myötätuntoisia opetuksia."
+        },
+        {
+          "id": "tenrikyo-q5-5",
+          "type": "trueFalse",
+          "question": "Tenrikyossa ihmeitä etsitään niiden itsensä vuoksi.",
+          "correctAnswer": "false",
+          "explanation": "Ihmeitä ei etsitä niiden itsensä vuoksi, mutta niitä pidetään selvinä merkkeinä Jumalan aktiivisesta läsnäolosta ja hyvyydestä."
+        },
+        {
+          "id": "tenrikyo-q5-6",
+          "type": "trueFalse",
+          "question": "Jokainen tapahtuma elämässä, sekä hyvä että paha, tulkitaan Tenrikyossa Jumalan vanhemman rakkauden ilmentymäksi.",
+          "correctAnswer": "true",
+          "explanation": "Jokainen tapahtuma, olipa se näennäisesti hyvä tai paha, tulkitaan Jumalan vanhemman rakkauden ilmentymäksi, joka toimii opetuksena tai kannustuksena hengelliseen jalostumiseen."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "tenrikyo-mastery",
+    "title": "Tenrikyon taitokoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "tenrikyo-mt-q1",
+        "type": "multipleChoice",
+        "question": "Miten Tenrikyo näkee kuoleman?",
+        "options": [
+          "Viimeisenä tuomiona",
+          "Lainatun ruumiin palauttamisena Jumala Vanhemmalle",
+          "Syntien rangaistuksena",
+          "Olemassaolon loppuna"
+        ],
+        "correctAnswer": "Lainatun ruumiin palauttamisena Jumala Vanhemmalle",
+        "explanation": "Tenrikyo näkee kuoleman 'lainatun ruumiin' palauttamisena Jumala Vanhemmalle, tilapäisenä paluuna ja valmisteluna uudelle alulle."
+      },
+      {
+        "id": "tenrikyo-mt-q2",
+        "type": "trueFalse",
+        "question": "Tenrikyossa ennenaikainen kuolema johtuu sattumasta.",
+        "correctAnswer": "false",
+        "explanation": "Ennenaikainen kuolema johtuu 'pölyn' kertymisestä mieleen, kielteisistä ajatuksista ja asenteista, jotka turmelevat jumalallisen lahjan."
+      },
+      {
+        "id": "tenrikyo-mt-q3",
+        "type": "multipleChoice",
+        "question": "Mikä on Tenrikyon ensisijainen painopiste elämän tarkoituksen suhteen?",
+        "options": [
+          "Taivaallisen tuonpuoleisen saavuttaminen",
+          "'Iloisen elämän' toteuttaminen tässä maailmassa",
+          "Jälleensyntymän kehästä pääseminen",
+          "Henkilökohtaisen vallan saavuttaminen"
+        ],
+        "correctAnswer": "'Iloisen elämän' toteuttaminen tässä maailmassa",
+        "explanation": "Tenrikyo asettaa ensisijaisen painon 'Iloisen elämän' toteuttamiseen täällä ja nyt, tässä maailmassa."
+      },
+      {
+        "id": "tenrikyo-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä Tenrikyon käsite sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Lainattu ruumis",
+            "right": "Jumala Vanhemman lainaama ihmismuoto"
+          },
+          {
+            "left": "Mielen pöly",
+            "right": "Kielteiset ajatukset, jotka aiheuttavat ennenaikaisen kuoleman"
+          },
+          {
+            "left": "Iloinen elämä",
+            "right": "Ihmiskunta elää sopusoinnussa, kuten Jumala tarkoitti"
+          },
+          {
+            "left": "Poistuminen uudelleensyntymää varten",
+            "right": "Sielu palaa Jumalan syleilyyn saamaan uuden ruumiin"
+          }
+        ],
+        "correctAnswer": [
+          "Lainattu ruumis",
+          "Jumala Vanhemman lainaama ihmismuoto",
+          "Mielen pöly",
+          "Kielteiset ajatukset, jotka aiheuttavat ennenaikaisen kuoleman",
+          "Iloinen elämä",
+          "Ihmiskunta elää sopusoinnussa, kuten Jumala tarkoitti",
+          "Poistuminen uudelleensyntymää varten",
+          "Sielu palaa Jumalan syleilyyn saamaan uuden ruumiin"
+        ],
+        "explanation": "Nämä ovat keskeisiä termejä Tenrikyon käsityksessä elämästä ja kuolemasta."
+      },
+      {
+        "id": "tenrikyo-mt-q5",
+        "type": "multipleChoice",
+        "question": "Mitä sielulle tapahtuu välittömästi kuoleman jälkeen Tenrikyossa?",
+        "options": [
+          "Se menee tiettyyn taivaaseen tai helvettiin",
+          "Se tuhoutuu",
+          "Se pysyy Jumala Vanhemman suorassa huolenpidossa ja ohjauksessa",
+          "Se vaeltaa päämäärättömästi"
+        ],
+        "correctAnswer": "Se pysyy Jumala Vanhemman suorassa huolenpidossa ja ohjauksessa",
+        "explanation": "Lähtenyt sielu pysyy Jumala Vanhemman suorassa, hyväntahtoisessa huolenpidossa ja ohjauksessa."
+      },
+      {
+        "id": "tenrikyo-mt-q6",
+        "type": "trueFalse",
+        "question": "Tenrikyo uskoo kiinteään taivaaseen tai helvettiin kuoleman jälkeen.",
+        "correctAnswer": "false",
+        "explanation": "Tenrikyossa ei ole perinteisessä mielessä tuomion käsitettä eikä kiinteää tuonpuoleista määränpäätä, kuten taivasta tai helvettiä."
+      },
+      {
+        "id": "tenrikyo-mt-q7",
+        "type": "multipleChoice",
+        "question": "Mikä on Tenrikyon 'yhteisöllisen hengellisen kehityksen' perimmäinen tavoite?",
+        "options": [
+          "Yksilöllinen pelastus taivaassa",
+          "Kaiken kärsimyksen pakeneminen",
+          "Maailman muuttaminen 'jumalalliseksi valtakunnaksi'",
+          "Henkilökohtaisen varallisuuden saavuttaminen"
+        ],
+        "correctAnswer": "Maailman muuttaminen 'jumalalliseksi valtakunnaksi'",
+        "explanation": "Perimmäinen tavoite on muuttaa maailma 'jumalalliseksi valtakunnaksi', eli 'Kanrodain' maailmaksi, jossa kaikki ihmiset elävät täydellisessä sopusoinnussa."
+      },
+      {
+        "id": "tenrikyo-mt-q8",
+        "type": "trueFalse",
+        "question": "Kärsimystä ja sairautta pidetään Tenrikyossa Jumala Vanhemman rangaistuksina.",
+        "correctAnswer": "false",
+        "explanation": "Kärsimys, sairaus ja takaiskut, kuolema itsekin mukaan lukien, nähdään 'vanhemmallisena ohjauksena' tai 'varoituksina' (oshie), jotka kannustavat itsetutkiskeluun ja 'mielen pölyn' pyyhkimiseen pois. Ne eivät ole rangaistuksia vaan myötätuntoisia opetuksia."
+      },
+      {
+        "id": "tenrikyo-mt-q9",
+        "type": "multipleChoice",
+        "question": "Miten ihmeitä katsotaan Tenrikyossa?",
+        "options": [
+          "Luonnonlain yliluonnollisina keskeytyksinä",
+          "Ihmisvallan merkkeinä",
+          "Selvinä merkkeinä Jumalan aktiivisesta läsnäolosta ja hyvyydestä",
+          "Satunnaisina tapahtumina"
+        ],
+        "correctAnswer": "Selvinä merkkeinä Jumalan aktiivisesta läsnäolosta ja hyvyydestä",
+        "explanation": "Ihmeet ovat selviä merkkejä Jumalan aktiivisesta läsnäolosta ja hyvyydestä, ja ne osoittavat jumalallisen voiman parantaa, suojella ja ohjata."
+      },
+      {
+        "id": "tenrikyo-mt-q10",
+        "type": "multipleChoice",
+        "question": "Mitä 'jumalallinen huolenpito' on Tenrikyossa?",
+        "options": [
+          "Joukko tiukkoja sääntöjä, joita on noudatettava",
+          "Satunnaisia tapahtumia elämässä",
+          "Jumala Vanhemman jatkuva, hyväntahtoinen puuttuminen kaikkiin elämän osa-alueisiin",
+          "Eräänlainen ihmiskohtalo"
+        ],
+        "correctAnswer": "Jumala Vanhemman jatkuva, hyväntahtoinen puuttuminen kaikkiin elämän osa-alueisiin",
+        "explanation": "Jumalallinen huolenpito on Jumala Vanhemman jatkuva, hyväntahtoinen puuttuminen, joka on läsnä kaikilla elämän osa-alueilla ja ohjaa ihmiskuntaa kohti hengellistä jalostumista."
+      }
+    ]
+  }
+}

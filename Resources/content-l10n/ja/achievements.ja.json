@@ -1,0 +1,102 @@
+[
+  {
+    "id": "scholar_of_sheol",
+    "name": "シェオールの学者",
+    "description": "ユダヤ教の道を修了します。",
+    "icon": "flag.fill",
+    "criteria": {
+      "type": "completePath",
+      "value": "judaism"
+    }
+  },
+  {
+    "id": "eternal_student",
+    "name": "永遠の学徒",
+    "description": "3つの信仰体系の道を修了します。",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeMultiplePaths",
+      "value": 3
+    }
+  },
+  {
+    "id": "perfect_understanding",
+    "name": "完全なる理解",
+    "description": "いずれかの習熟テストで100%を取得します。",
+    "icon": "medal.fill",
+    "criteria": {
+      "type": "perfectMasteryTest",
+      "value": 1
+    }
+  },
+  {
+    "id": "wisdom_seeker",
+    "name": "知恵を求める者",
+    "description": "合計1000XPを獲得します。",
+    "icon": "star.fill",
+    "criteria": {
+      "type": "totalXP",
+      "value": 1000
+    }
+  },
+  {
+    "id": "cosmic_explorer",
+    "name": "宇宙の探究者",
+    "description": "5つの信仰体系の道を修了します。",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeMultiplePaths",
+      "value": 5
+    }
+  },
+  {
+    "id": "afterlife_master",
+    "name": "来世の達人",
+    "description": "すべての信仰体系の道を修了します。",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeAllPaths",
+      "value": true
+    }
+  },
+  {
+    "id": "quiz_whiz",
+    "name": "クイズの達人",
+    "description": "50問に正解します。",
+    "icon": "checkmark.circle.fill",
+    "criteria": {
+      "type": "correctQuestions",
+      "value": 50
+    }
+  },
+  {
+    "id": "first_step",
+    "name": "第一歩",
+    "description": "最初のレッスンを修了します。",
+    "icon": "book.fill",
+    "criteria": {
+      "type": "completeLesson",
+      "value": 1
+    }
+  },
+  {
+    "id": "enlightened_one",
+    "name": "悟りを得た者",
+    "description": "合計500XPを獲得します。",
+    "icon": "star.fill",
+    "criteria": {
+      "type": "totalXP",
+      "value": 500
+    }
+  },
+  {
+    "id": "journey_through_duat",
+    "name": "ドゥアトへの旅",
+    "description": "古代エジプトの来世の道を修了します。",
+    "icon": "flag.fill",
+    "criteria": {
+      "type": "completePath",
+      "value": "egyptian-afterlife"
+    }
+  }
+]

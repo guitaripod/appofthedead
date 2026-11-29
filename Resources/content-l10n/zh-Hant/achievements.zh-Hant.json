@@ -1,0 +1,102 @@
+[
+  {
+    "id": "scholar_of_sheol",
+    "name": "陰間學者",
+    "description": "完成猶太教路線。",
+    "icon": "flag.fill",
+    "criteria": {
+      "type": "completePath",
+      "value": "judaism"
+    }
+  },
+  {
+    "id": "eternal_student",
+    "name": "永恆的學子",
+    "description": "完成 3 條信仰路線。",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeMultiplePaths",
+      "value": 3
+    }
+  },
+  {
+    "id": "perfect_understanding",
+    "name": "完美領悟",
+    "description": "在任一場結業測驗中取得 100 分。",
+    "icon": "medal.fill",
+    "criteria": {
+      "type": "perfectMasteryTest",
+      "value": 1
+    }
+  },
+  {
+    "id": "wisdom_seeker",
+    "name": "求智者",
+    "description": "累積獲得 1000 點總經驗值。",
+    "icon": "star.fill",
+    "criteria": {
+      "type": "totalXP",
+      "value": 1000
+    }
+  },
+  {
+    "id": "cosmic_explorer",
+    "name": "宇宙探索者",
+    "description": "完成 5 條信仰路線。",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeMultiplePaths",
+      "value": 5
+    }
+  },
+  {
+    "id": "afterlife_master",
+    "name": "來世大師",
+    "description": "完成所有信仰路線。",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeAllPaths",
+      "value": true
+    }
+  },
+  {
+    "id": "quiz_whiz",
+    "name": "測驗高手",
+    "description": "答對 50 題。",
+    "icon": "checkmark.circle.fill",
+    "criteria": {
+      "type": "correctQuestions",
+      "value": 50
+    }
+  },
+  {
+    "id": "first_step",
+    "name": "第一步",
+    "description": "完成你的第一堂課。",
+    "icon": "book.fill",
+    "criteria": {
+      "type": "completeLesson",
+      "value": 1
+    }
+  },
+  {
+    "id": "enlightened_one",
+    "name": "開悟者",
+    "description": "累積獲得 500 點總經驗值。",
+    "icon": "star.fill",
+    "criteria": {
+      "type": "totalXP",
+      "value": 500
+    }
+  },
+  {
+    "id": "journey_through_duat",
+    "name": "杜埃特之旅",
+    "description": "完成古埃及來世路線。",
+    "icon": "flag.fill",
+    "criteria": {
+      "type": "completePath",
+      "value": "egyptian-afterlife"
+    }
+  }
+]

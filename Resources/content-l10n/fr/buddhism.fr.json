@@ -1,0 +1,645 @@
+{
+  "id": "buddhism",
+  "name": "Bouddhisme",
+  "description": "Découvrez les mécanismes de la souffrance et de la libération dans le bouddhisme, en particulier le cycle du Samsara, la dissolution des éléments, les Six Royaumes, le Bardo et le but ultime, le Nirvana.",
+  "icon": "dharma_wheel",
+  "color": "#FF8C00",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "buddhism-intro",
+      "title": "Bouddhisme : l'architecture de la souffrance et la dissolution des éléments",
+      "order": 1,
+      "content": "Le bouddhisme, à la différence de nombreuses autres traditions spirituelles, ne centre pas son enseignement sur un créateur cosmique ni sur un jugement unique, mais sur les mécanismes complexes de la souffrance (dukkha) et sur la voie de la libération (Nirvana). Dans ce cadre, la mort n'est pas une fin ultime, mais simplement une transition profonde de plus dans l'errance sans commencement à travers le Samsara, le cycle incessant de l'existence, de la renaissance et de la nouvelle mort. Ce cycle est entretenu par le désir, l'aversion et l'ignorance, qui lient les êtres à différents mondes d'existence. Le Bouddha, avec une grande profondeur de vue, a décrit le moment de la mort avec une précision clinique remarquable, en détaillant la dissolution progressive des éléments qui constituent un être vivant. D'abord, l'élément « terre » (solidité, fonctions corporelles) se dissout dans l'élément « eau » (fluidité, humidité), ce qui provoque des sensations d'enfoncement ou d'écrasement. Ensuite, l'élément « eau » se dissout dans l'élément « feu » (chaleur, métabolisme), entraînant une perte de la chaleur corporelle et l'incapacité de percevoir la soif ou la faim. Puis, l'élément « feu » se dissout dans l'élément « air » (mouvement, souffle), ce qui conduit à l'arrêt de la respiration et à l'impression de vents violents ou de tumulte intérieur. Après cela, l'élément « air » se dissout dans la « conscience » (perception sensorielle), et les sensations externes et internes s'estompent. Enfin, la conscience elle-même se dissout dans l'« espace », culminant dans une luminosité profonde et insondable. Chaque étape s'accompagne de visions et d'expériences intérieures et extérieures spécifiques, offrant une dernière occasion de compréhension et de libération à ceux qui y ont été préparés par la méditation et la compréhension. Cette déconstruction précise du processus de la mort souligne l'impermanence de tous les phénomènes composés et la nature continue, animée par le karma, de l'existence dans le Samsara.",
+      "keyTerms": [
+        "Samsara",
+        "Nirvana",
+        "Dissolution des éléments",
+        "Dukkha",
+        "Impermanence",
+        "Karma"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q1-1",
+          "type": "multipleChoice",
+          "question": "Que marque principalement la mort dans le bouddhisme ?",
+          "options": [
+            "La fin de l'existence",
+            "Le début d'une félicité éternelle",
+            "Une nouvelle transition dans le Samsara",
+            "Un chemin direct vers le Nirvana"
+          ],
+          "correctAnswer": "Une nouvelle transition dans le Samsara",
+          "explanation": "La mort marque simplement une transition de plus dans l'errance sans commencement à travers le Samsara."
+        },
+        {
+          "id": "buddhism-q1-2",
+          "type": "trueFalse",
+          "question": "Le Bouddha n'a pas décrit en détail le moment de la mort.",
+          "correctAnswer": "false",
+          "explanation": "Le Bouddha a décrit le moment de la mort avec une précision clinique, en détaillant la dissolution des éléments."
+        },
+        {
+          "id": "buddhism-q1-3",
+          "type": "multipleChoice",
+          "question": "Selon les enseignements bouddhistes, quel élément se dissout en premier dans le processus de la mort ?",
+          "options": [
+            "L'eau",
+            "Le feu",
+            "La terre",
+            "L'air"
+          ],
+          "correctAnswer": "La terre",
+          "explanation": "L'élément « terre » (solidité, fonctions corporelles) se dissout en premier dans l'élément « eau »."
+        },
+        {
+          "id": "buddhism-q1-4",
+          "type": "trueFalse",
+          "question": "Le Samsara désigne le cycle incessant de l'existence, de la renaissance et de la nouvelle mort.",
+          "correctAnswer": "true",
+          "explanation": "Ce cycle est entretenu par le désir, l'aversion et l'ignorance, qui lient les êtres à différents mondes d'existence."
+        },
+        {
+          "id": "buddhism-q1-5",
+          "type": "multipleChoice",
+          "question": "Qu'est-ce qui entretient le cycle du Samsara selon le bouddhisme ?",
+          "options": [
+            "La volonté divine",
+            "Le hasard",
+            "Le désir, l'aversion et l'ignorance",
+            "Les seules lois de la nature"
+          ],
+          "correctAnswer": "Le désir, l'aversion et l'ignorance",
+          "explanation": "Ce cycle est entretenu par le désir, l'aversion et l'ignorance, qui lient les êtres à différents mondes d'existence."
+        },
+        {
+          "id": "buddhism-q1-6",
+          "type": "trueFalse",
+          "question": "La conscience se dissout dans l'espace comme dernière étape du processus de la mort.",
+          "correctAnswer": "true",
+          "explanation": "Enfin, la « conscience » elle-même se dissout dans l'« espace », culminant dans une luminosité profonde et insondable."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-god-asura",
+      "title": "Les mondes des dieux et des asuras : plaisir, conflit et impermanence",
+      "order": 2,
+      "content": "Les Six Royaumes d'existence (ou de renaissance), qui couvrent toutes les possibilités à l'intérieur du Samsara, ne sont pas de simples destinations littérales : ils sont aussi profondément liés aux états de conscience et aux empreintes karmiques. Les mondes des dieux (Deva Loka) resplendissent d'un plaisir inconcevable et d'un confort sans limites. Là, des êtres appelés devas vivent pendant des durées inimaginablement longues, parfois pendant des millions d'années, habitant des corps subtils de lumière pure, leurs moindres désirs semblant comblés sans effort. Ils possèdent un immense pouvoir et demeurent dans de magnifiques palais célestes, éprouvant une joie continue et des délices sensorielles. Toutefois, ce confort même constitue un obstacle spirituel profond : le progrès spirituel, comme la pratique du dharma ou la culture de la sagesse, est extrêmement difficile, voire impossible, dans un état dépourvu de souffrance et d'urgence. Absorbés par leurs plaisirs, les devas oublient souvent la nature impermanente de leur existence. Lorsque leur immense accumulation de karma positif s'épuise enfin, ils connaissent une « chute » dévastatrice, prenant conscience de la fin imminente de leur existence bienheureuse, ce qui conduit souvent à une grande détresse, puis à une renaissance dans des mondes inférieurs, en raison de leur attachement et de leur cramponnement. Les mondes des asuras sont peuplés d'asuras, des demi-dieux puissants, dotés d'une force et d'une longévité presque divines, qui habitent souvent de somptueuses cités. Pourtant, ils sont constamment rongés par une jalousie, une envie et un orgueil immenses. Leur monde se caractérise par des conflits incessants et une guerre éternelle contre les devas, qu'ils envient. Malgré leur puissance, les asuras gaspillent leurs énergies magnifiques dans des querelles sans fin et une insatisfaction permanente, sans jamais trouver de paix véritable ni de contentement. La renaissance dans le monde des asuras résulte en général d'actes passés motivés par une compétitivité intense, la jalousie, l'arrogance et le désir de dominer autrui. Les mondes des dieux et des asuras, malgré leur apparente grandeur ou leur puissance, restent en fin de compte des destinations impermanentes au sein du Samsara, qui n'offrent aucune libération durable de la souffrance.",
+      "keyTerms": [
+        "Six Royaumes",
+        "Mondes des dieux (Deva Loka)",
+        "Devas",
+        "Asuras",
+        "Épuisement karmique",
+        "Impermanence",
+        "Jalousie",
+        "Orgueil"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q2-1",
+          "type": "multipleChoice",
+          "question": "Pourquoi le progrès spirituel est-il difficile dans les mondes des dieux ?",
+          "options": [
+            "Il y a trop de souffrance",
+            "Il y a trop de confort",
+            "Il y a un manque de désir",
+            "Il y a un manque de connaissance"
+          ],
+          "correctAnswer": "Il y a trop de confort",
+          "explanation": "Dans les mondes des dieux, le progrès spirituel s'avère impossible au milieu d'un tel confort."
+        },
+        {
+          "id": "buddhism-q2-2",
+          "type": "trueFalse",
+          "question": "Les asuras sont connus pour leur nature paisible et coopérative.",
+          "correctAnswer": "false",
+          "explanation": "Les asuras brûlent de jalousie et mènent une guerre éternelle contre les dieux."
+        },
+        {
+          "id": "buddhism-q2-3",
+          "type": "multipleChoice",
+          "question": "Que se passe-t-il pour les devas lorsque leur karma positif s'épuise ?",
+          "options": [
+            "Ils atteignent le Nirvana",
+            "Ils deviennent des asuras",
+            "Ils connaissent une chute dévastatrice et renaissent dans des mondes inférieurs",
+            "Ils restent éternellement dans les mondes des dieux"
+          ],
+          "correctAnswer": "Ils connaissent une chute dévastatrice et renaissent dans des mondes inférieurs",
+          "explanation": "Lorsque leur immense accumulation de karma positif s'épuise enfin, ils connaissent une « chute » dévastatrice, ce qui conduit souvent à une grande détresse, puis à une renaissance dans des mondes inférieurs."
+        },
+        {
+          "id": "buddhism-q2-4",
+          "type": "trueFalse",
+          "question": "Les devas peuvent vivre pendant des millions d'années dans des palais célestes.",
+          "correctAnswer": "true",
+          "explanation": "Là, des êtres appelés devas vivent pendant des durées inimaginablement longues, parfois pendant des millions d'années, habitant des corps subtils de lumière pure."
+        },
+        {
+          "id": "buddhism-q2-5",
+          "type": "multipleChoice",
+          "question": "Qu'est-ce qui caractérise principalement le monde des asuras ?",
+          "options": [
+            "Une paix parfaite et le contentement",
+            "Des conflits incessants et une guerre éternelle",
+            "Une méditation profonde et la sagesse",
+            "Une pauvreté et une faim extrêmes"
+          ],
+          "correctAnswer": "Des conflits incessants et une guerre éternelle",
+          "explanation": "Leur monde se caractérise par des conflits incessants et une guerre éternelle contre les devas, qu'ils envient."
+        },
+        {
+          "id": "buddhism-q2-6",
+          "type": "trueFalse",
+          "question": "Les mondes des dieux et des asuras offrent tous deux une libération permanente de la souffrance.",
+          "correctAnswer": "false",
+          "explanation": "Les mondes des dieux et des asuras, malgré leur apparente grandeur ou leur puissance, restent des destinations impermanentes au sein du Samsara, qui n'offrent aucune libération durable de la souffrance."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-human-animal",
+      "title": "Les mondes humain et animal : occasion et entrave",
+      "order": 3,
+      "content": "Le monde humain (Manusya Loka) est considéré comme unique en son genre et particulièrement propice au développement spirituel au sein du cycle du Samsara. C'est le seul monde où l'éveil (bodhi), et finalement le Nirvana, sont réellement accessibles. En effet, l'expérience humaine offre un équilibre délicat et crucial entre souffrance et bonheur. Contrairement aux extrêmes des mondes des dieux, où le confort rend la quête spirituelle superflue, ou des mondes inférieurs, où la souffrance est trop accablante pour une pratique concentrée, la condition humaine offre juste assez de souffrance pour susciter la recherche de la libération, et assez de liberté et d'intelligence pour la poursuivre. Ainsi, une « naissance humaine précieuse » est souvent comparée à un joyau rare, une occasion fugace qu'il ne faut pas gaspiller. C'est le terrain idéal pour comprendre les Quatre Nobles Vérités et pratiquer le Noble Octuple Sentier. La renaissance dans le monde humain résulte d'un équilibre entre le karma salutaire et le karma non salutaire, combiné à des aspirations à une future existence humaine. Le monde animal (Tiryak Yoni) se caractérise par une conscience largement obscurcie par l'ignorance, l'instinct, et une incapacité généralisée à comprendre ou à pratiquer le dharma. Les animaux endurent d'immenses souffrances à cause de la prédation, de l'exploitation par les humains et d'une peur constante. Leur existence est largement dictée par des pulsions primaires comme la faim, la survie et la reproduction, ce qui laisse peu de place à la contemplation spirituelle ou au discernement éthique. Les textes du bouddhisme tibétain offrent des récits détaillés des causes karmiques spécifiques pouvant mener à une renaissance dans le monde animal. Par exemple, une grave inconduite sexuelle, en particulier l'adultère ou l'exploitation, est censée conduire à renaître en vers, en insectes ou en oiseaux. Voler autrui peut entraîner une renaissance en animal domestique, exploité sans relâche pour le travail ou la consommation. Tuer peut conduire à renaître en animal-proie, constamment chassé. Ces descriptions mettent en lumière le lien direct et causal entre les actes (karma) et les états d'existence qui en découlent, et soulignent l'urgence d'une conduite éthique dans le monde humain, afin d'éviter de telles renaissances malheureuses.",
+      "keyTerms": [
+        "Monde humain",
+        "Éveil (Bodhi)",
+        "Naissance humaine précieuse",
+        "Monde animal",
+        "Dharma",
+        "Quatre Nobles Vérités",
+        "Noble Octuple Sentier",
+        "Causes karmiques"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q3-1",
+          "type": "multipleChoice",
+          "question": "Quel monde est considéré comme le plus propice au développement spirituel et à l'éveil dans le bouddhisme ?",
+          "options": [
+            "Le monde des dieux",
+            "Le monde animal",
+            "Le monde humain",
+            "Le monde infernal"
+          ],
+          "correctAnswer": "Le monde humain",
+          "explanation": "Le monde humain équilibre au mieux souffrance et bonheur pour le développement spirituel, ce qui rend l'éveil possible ici."
+        },
+        {
+          "id": "buddhism-q3-2",
+          "type": "trueFalse",
+          "question": "Les animaux du monde animal sont capables de comprendre le dharma.",
+          "correctAnswer": "false",
+          "explanation": "Les animaux connaissent une conscience obscurcie par l'ignorance et une incapacité à comprendre le dharma."
+        },
+        {
+          "id": "buddhism-q3-3",
+          "type": "multipleChoice",
+          "question": "Pourquoi la naissance humaine est-elle considérée comme « précieuse » dans le bouddhisme ?",
+          "options": [
+            "Les humains ont la plus longue durée de vie",
+            "Les humains sont les êtres les plus puissants",
+            "Elle offre l'équilibre idéal pour la libération spirituelle",
+            "Les humains ne connaissent pas la souffrance"
+          ],
+          "correctAnswer": "Elle offre l'équilibre idéal pour la libération spirituelle",
+          "explanation": "L'expérience humaine offre un équilibre délicat et crucial entre souffrance et bonheur, ce qui en fait le seul monde où l'éveil est possible."
+        },
+        {
+          "id": "buddhism-q3-4",
+          "type": "trueFalse",
+          "question": "Une « naissance humaine précieuse » est courante et facile à obtenir.",
+          "correctAnswer": "false",
+          "explanation": "Une « naissance humaine précieuse » est souvent comparée à un joyau rare, une occasion fugace qu'il ne faut pas gaspiller."
+        },
+        {
+          "id": "buddhism-q3-5",
+          "type": "multipleChoice",
+          "question": "Selon les textes tibétains, qu'est-ce qui peut conduire à une renaissance en animal domestique ?",
+          "options": [
+            "La pratique de la méditation",
+            "Voler autrui",
+            "Les actes de charité",
+            "La quête de la sagesse"
+          ],
+          "correctAnswer": "Voler autrui",
+          "explanation": "Voler autrui peut entraîner une renaissance en animal domestique, exploité sans relâche pour le travail ou la consommation."
+        },
+        {
+          "id": "buddhism-q3-6",
+          "type": "trueFalse",
+          "question": "Le monde animal se caractérise par une conscience guidée surtout par l'instinct et les pulsions primaires.",
+          "correctAnswer": "true",
+          "explanation": "Leur existence est largement dictée par des pulsions primaires comme la faim, la survie et la reproduction, ce qui laisse peu de place à la contemplation spirituelle ou au discernement éthique."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-hungry-ghosts",
+      "title": "Le monde des fantômes affamés : désir perpétuel et privation",
+      "order": 4,
+      "content": "Le monde des fantômes affamés (Preta Loka) est un état d'existence particulièrement poignant et douloureux au sein du Samsara, caractérisé par une soif insatiable et une privation perpétuelle. Les fantômes affamés (pretas) habitent un royaume crépusculaire, dit se superposer parfois à notre monde humain, restant invisibles mais toujours présents. Leurs caractéristiques physiques les plus frappantes sont une gorge fine comme une aiguille, souvent aussi étroite que le chas d'une aiguille, et un ventre énorme comme une montagne, constamment gonflé et pourtant vide. Cette difformité physique symbolise parfaitement leur état intérieur : une faim et une soif inextinguibles, qui ne peuvent jamais être apaisées, quelle que soit la quantité consommée. Ils peuvent trouver de la nourriture ou de l'eau, mais celles-ci se transforment souvent en feu, en pus ou en d'autres substances repoussantes en atteignant leur bouche, ou traversent simplement leur minuscule gorge sans rien apporter. La souffrance des pretas est intense : ils sont tourmentés par une faim qui ronge sans cesse, une soif extrême, l'épuisement d'une recherche incessante de nourriture, et une profonde frustration et un profond désespoir. Ils peuvent aussi souffrir de l'exposition à des éléments rudes et à des températures extrêmes. La renaissance dans le monde des fantômes affamés résulte principalement d'actes enracinés dans l'avidité extrême, la radinerie, l'avarice et l'accumulation dans des vies antérieures. Ceux qui se sont excessivement cramponnés à leurs biens, ont refusé de partager avec autrui ou ont exploité les autres pour un gain matériel finissent souvent piégés dans ce monde, éprouvant précisément la privation qu'ils ont infligée ou redoutée. Par exemple, refuser de faire l'aumône, accumuler des ressources ou manipuler autrui pour un profit personnel sont des causes karmiques qui mènent à cet état pénible. Ce monde illustre de manière saisissante le principe bouddhiste selon lequel les états mentaux et les actes non salutaires se manifestent directement sous forme de souffrances correspondantes dans les existences futures.",
+      "keyTerms": [
+        "Fantômes affamés (pretas)",
+        "Preta Loka",
+        "Désir insatiable",
+        "Privation perpétuelle",
+        "Avidité",
+        "Radinerie",
+        "Accumulation",
+        "Cause karmique"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q4-1",
+          "type": "multipleChoice",
+          "question": "Quelle est une caractéristique principale d'un fantôme affamé ?",
+          "options": [
+            "Une sagesse parfaite",
+            "Une joie éternelle",
+            "Une gorge fine comme une aiguille et un ventre énorme",
+            "Une force exceptionnelle"
+          ],
+          "correctAnswer": "Une gorge fine comme une aiguille et un ventre énorme",
+          "explanation": "Les fantômes affamés sont décrits avec une gorge fine comme une aiguille et un ventre énorme comme une montagne, éternellement affamés."
+        },
+        {
+          "id": "buddhism-q4-2",
+          "type": "multipleChoice",
+          "question": "Quelle est la principale cause karmique de la renaissance dans le monde des fantômes affamés ?",
+          "options": [
+            "Une générosité extrême",
+            "Une avidité extrême et la radinerie",
+            "Accomplir de bonnes actions",
+            "Rechercher l'illumination"
+          ],
+          "correctAnswer": "Une avidité extrême et la radinerie",
+          "explanation": "La renaissance dans le monde des fantômes affamés résulte principalement d'actes enracinés dans l'avidité extrême, la radinerie, l'avarice et l'accumulation dans des vies antérieures."
+        },
+        {
+          "id": "buddhism-q4-3",
+          "type": "trueFalse",
+          "question": "Les fantômes affamés peuvent facilement trouver de quoi apaiser leur faim et leur soif.",
+          "correctAnswer": "false",
+          "explanation": "Ils peuvent trouver de la nourriture ou de l'eau, mais celles-ci se transforment souvent en feu, en pus ou en substances repoussantes en atteignant leur bouche, ou traversent leur gorge sans nourrir."
+        },
+        {
+          "id": "buddhism-q4-4",
+          "type": "trueFalse",
+          "question": "Le monde des fantômes affamés est entièrement séparé du monde humain.",
+          "correctAnswer": "false",
+          "explanation": "Les fantômes affamés (pretas) habitent un royaume crépusculaire, dit se superposer parfois à notre monde humain, restant invisibles mais toujours présents."
+        },
+        {
+          "id": "buddhism-q4-5",
+          "type": "multipleChoice",
+          "question": "En quoi la nourriture peut-elle se transformer en atteignant la bouche d'un fantôme affamé ?",
+          "options": [
+            "En or et en joyaux",
+            "En nectar sucré",
+            "En feu, en pus ou en substances repoussantes",
+            "En eau pure"
+          ],
+          "correctAnswer": "En feu, en pus ou en substances repoussantes",
+          "explanation": "Ils peuvent trouver de la nourriture ou de l'eau, mais celle-ci se transforme souvent en feu, en pus ou en autres substances repoussantes en atteignant leur bouche."
+        },
+        {
+          "id": "buddhism-q4-6",
+          "type": "trueFalse",
+          "question": "Refuser de faire l'aumône dans une vie antérieure peut conduire à une renaissance en fantôme affamé.",
+          "correctAnswer": "true",
+          "explanation": "Refuser de faire l'aumône, accumuler des ressources ou manipuler autrui pour un profit personnel sont des causes karmiques qui mènent à cet état pénible."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-hell",
+      "title": "Les mondes infernaux : souffrance intense et purification karmique",
+      "order": 5,
+      "content": "Les mondes infernaux (Naraka Loka) représentent les états d'existence les plus bas et les plus tourmentés au sein du Samsara, caractérisés par une souffrance intense et prolongée. Ces mondes ne sont pas des lieux de damnation éternelle au sens abrahamique, mais des états où les êtres connaissent la pleine maturation d'un karma extrêmement négatif, jusqu'à l'épuisement de cette dette karmique. Même si leur durée peut se compter en éons, elle reste finie. La cosmologie bouddhiste détaille longuement divers types d'enfers, répartis principalement en huit Enfers chauds et huit Enfers froids, auxquels s'ajoutent de nombreux enfers périphériques. Les huit Enfers chauds infligent leurs souffrances par une chaleur extrême et par le feu : 1. **Sanjiva (enfer de la renaissance) :** Les êtres sont sans cesse tués puis ramenés à la vie pour subir de nouveau la torture. 2. **Kala Sutra (enfer du fil noir) :** Les corps sont marqués de lignes noires et sciés le long de ces traces. 3. **Sanghata (enfer de l'écrasement) :** Les êtres sont broyés entre des montagnes ou des presses de fer. 4. **Raurava (enfer des cris) :** Les habitants poussent des cris de douleur atroces. 5. **Maha Raurava (grand enfer des cris) :** Des cris et une souffrance encore plus intenses. 6. **Tapana (enfer de la chaleur) :** Les êtres sont empalés sur des pieux de fer brûlants. 7. **Pratapana (enfer de la chaleur intense) :** Un empalement encore plus brûlant. 8. **Avici (enfer ininterrompu) :** Le plus terrible des enfers chauds, où la souffrance est constante et ininterrompue pendant des périodes inimaginablement longues. Les huit Enfers froids infligent leurs souffrances par un froid extrême : 1. **Arbuda (enfer des ampoules) :** Le corps se couvre d'ampoules. 2. **Nirarbuda (enfer des ampoules éclatées) :** Les ampoules éclatent. 3. **Atata (enfer des frissons) :** Des frissons continus accompagnés de sons. 4. **Hahava (enfer des lamentations) :** Les souffrants poussent des cris plaintifs. 5. **Huhuva (enfer des gémissements) :** Des gémissements dus au froid extrême. 6. **Utpala (enfer du lotus bleu) :** Le corps devient bleu et se fend comme un lotus bleu. 7. **Padma (enfer du lotus) :** Le corps devient rouge et s'ouvre comme un lotus rouge. 8. **Maha Padma (grand enfer du lotus) :** Le corps se fend en d'innombrables morceaux, comme un grand lotus. Ces enfers résultent directement d'actes motivés par une haine intense, la colère, la cruauté et la violence. Par exemple, le meurtre, les violences physiques graves ou une intention malveillante prolongée peuvent entraîner une renaissance dans ces mondes terrifiants. Malgré leur nature effroyable, ces enfers ont pour but la purification par la souffrance : ils permettent aux empreintes karmiques de s'épuiser, menant finalement à une renaissance dans des mondes supérieurs une fois le karma négatif épuisé.",
+      "keyTerms": [
+        "Mondes infernaux (Naraka Loka)",
+        "Enfers chauds",
+        "Enfers froids",
+        "Enfer Sanjiva",
+        "Enfer Avici",
+        "Dette karmique",
+        "Souffrance finie",
+        "Haine",
+        "Cruauté"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q5-1",
+          "type": "multipleChoice",
+          "question": "Lequel de ces enfers n'est PAS l'un des huit Enfers chauds ?",
+          "options": [
+            "Sanjiva",
+            "Avici",
+            "Kala Sutra",
+            "Arbuda"
+          ],
+          "correctAnswer": "Arbuda",
+          "explanation": "Arbuda est l'un des huit Enfers froids, et non des Enfers chauds."
+        },
+        {
+          "id": "buddhism-q5-2",
+          "type": "trueFalse",
+          "question": "Les enfers bouddhistes sont considérés comme une damnation éternelle.",
+          "correctAnswer": "false",
+          "explanation": "Contrairement à une damnation éternelle, ces états durent exactement aussi longtemps que le karma le dicte, peut-être des éons, mais toujours de façon finie."
+        },
+        {
+          "id": "buddhism-q5-3",
+          "type": "multipleChoice",
+          "question": "Quelle est la principale cause karmique de la renaissance dans les mondes infernaux ?",
+          "options": [
+            "Une générosité extrême",
+            "Une haine intense, la colère et la cruauté",
+            "La recherche de l'illumination",
+            "L'orgueil intellectuel"
+          ],
+          "correctAnswer": "Une haine intense, la colère et la cruauté",
+          "explanation": "Ces enfers résultent directement d'actes motivés par une haine intense, la colère, la cruauté et la violence."
+        },
+        {
+          "id": "buddhism-q5-4",
+          "type": "multipleChoice",
+          "question": "Dans quel Enfer chaud les êtres sont-ils sans cesse tués puis ramenés à la vie pour subir de nouveau la torture ?",
+          "options": [
+            "Avici",
+            "Sanghata",
+            "Sanjiva",
+            "Tapana"
+          ],
+          "correctAnswer": "Sanjiva",
+          "explanation": "Sanjiva (enfer de la renaissance) est l'enfer où les êtres sont sans cesse tués puis ramenés à la vie pour subir de nouveau la torture."
+        },
+        {
+          "id": "buddhism-q5-5",
+          "type": "trueFalse",
+          "question": "L'enfer Avici est connu pour des périodes intermittentes de répit face à la souffrance.",
+          "correctAnswer": "false",
+          "explanation": "Avici (enfer ininterrompu) : le plus terrible des enfers chauds, où la souffrance est constante et ininterrompue pendant des périodes inimaginablement longues."
+        },
+        {
+          "id": "buddhism-q5-6",
+          "type": "multipleChoice",
+          "question": "Dans quel Enfer froid le corps devient-il bleu et se fend-il comme un lotus bleu ?",
+          "options": [
+            "Arbuda",
+            "Atata",
+            "Utpala",
+            "Padma"
+          ],
+          "correctAnswer": "Utpala",
+          "explanation": "Utpala (enfer du lotus bleu) : le corps devient bleu et se fend comme un lotus bleu."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-bardo-nirvana",
+      "title": "Le Bardo et le Nirvana : transition, libération et l'inconditionné",
+      "order": 6,
+      "content": "Dans la tradition bouddhiste tibétaine, le Bardo, ou état intermédiaire après la mort, est une période cruciale et profonde qui peut durer jusqu'à quarante-neuf jours, offrant d'importantes occasions de libération ou déterminant la renaissance suivante. Il se divise en trois grandes phases : 1. **Chikhai Bardo (Bardo de l'instant de la mort) :** À l'instant précis de la mort, le niveau de conscience le plus subtil se manifeste comme la « lumière claire de la réalité », la conscience pure et fondamentale. Pour un pratiquant hautement accompli, reconnaître cette lumière claire conduit à une libération immédiate dans le Nirvana. 2. **Chonyid Bardo (Bardo de la réalité vécue, Dharmata) :** Après la lumière claire, la conscience entre dans une phase vibrante, souvent accablante, où elle rencontre des visions et des sons lumineux, notamment des divinités paisibles et courroucées. Ces divinités ne sont pas des êtres extérieurs, mais des projections dynamiques et énergétiques de son propre esprit, issues des empreintes karmiques passées. Les reconnaître comme telles, plutôt que comme des menaces ou des sauveurs extérieurs, est la clé de la libération. Ne pas les reconnaître conduit à la peur et à la confusion. 3. **Sidpa Bardo (Bardo du devenir, de la renaissance) :** Si la libération n'est pas atteinte aux étapes précédentes, la conscience entre dans cette dernière phase du Bardo, poussée par les « vents karmiques ». On y éprouve de fortes pulsions et des visions liées aux renaissances futures, apercevant souvent des parents potentiels ou de nouveaux environnements. L'esprit, très malléable, peut encore influer sur sa destination. Le but ultime des enseignements sur le Bardo est de guider la conscience à travers ces étapes, de minimiser la peur et la confusion, et de maximiser les chances d'une renaissance favorable ou, idéalement, d'une libération complète. Au-delà de tous les mondes du Samsara, au-delà de l'existence et de la non-existence, se trouve le Nirvana. Ce but ultime du bouddhisme n'est pas un lieu, un paradis ou un état d'être au sens conventionnel. Il s'agit de la cessation complète de la souffrance (dukkha), du désir et du cycle de la renaissance. Le Bouddha a refusé, c'est célèbre, de répondre à la question de savoir si les êtres éveillés existent après la mort, la comparant à une « flamme éteinte » : elle s'éteint simplement, indénombrable et au-delà de toute description conventionnelle. Certaines écoles bouddhistes décrivent le Nirvana comme une cessation profonde, le « soufflement » des feux de l'avidité, de la haine et de l'ignorance. D'autres insistent sur un état inconditionné et non composé de félicité suprême, de tranquillité et de liberté, qui transcende toutes les constructions mentales et toutes les dualités. Toutes s'accordent toutefois pour dire que le Nirvana représente la fin complète et irréversible du cycle las de la renaissance et de la souffrance, la liberté ultime à l'égard du Samsara.",
+      "keyTerms": [
+        "Bardo",
+        "Chikhai Bardo",
+        "Chonyid Bardo",
+        "Sidpa Bardo",
+        "Lumière claire de la réalité",
+        "Divinités paisibles et courroucées",
+        "Vents karmiques",
+        "Nirvana",
+        "Cessation de la souffrance",
+        "Félicité inconditionnée",
+        "Samsara"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q6-1",
+          "type": "multipleChoice",
+          "question": "Combien de temps peut durer l'état de Bardo ?",
+          "options": [
+            "Sept jours",
+            "Vingt et un jours",
+            "Quarante-neuf jours",
+            "Éternellement"
+          ],
+          "correctAnswer": "Quarante-neuf jours",
+          "explanation": "Selon la tradition tibétaine, l'état intermédiaire de la mort dure jusqu'à quarante-neuf jours."
+        },
+        {
+          "id": "buddhism-q6-2",
+          "type": "trueFalse",
+          "question": "Le Nirvana est considéré comme un royaume d'existence littéral, comparable à un paradis.",
+          "correctAnswer": "false",
+          "explanation": "Le Nirvana transcende tous les mondes : il n'est ni existence ni non-existence, au-delà de toutes les catégories."
+        },
+        {
+          "id": "buddhism-q6-3",
+          "type": "multipleChoice",
+          "question": "Qu'est-ce que la « lumière claire de la réalité » dans le Bardo ?",
+          "options": [
+            "Une hallucination",
+            "Une chance de libération immédiate",
+            "Une vision de l'enfer",
+            "Un signe de renaissance"
+          ],
+          "correctAnswer": "Une chance de libération immédiate",
+          "explanation": "Au moment de la mort apparaît la lumière claire de la réalité, une chance de libération immédiate si elle est reconnue."
+        },
+        {
+          "id": "buddhism-q6-4",
+          "type": "multipleChoice",
+          "question": "Quelle phase du Bardo implique la rencontre avec des divinités paisibles et courroucées ?",
+          "options": [
+            "Chikhai Bardo",
+            "Chonyid Bardo",
+            "Sidpa Bardo",
+            "Bardo du Nirvana"
+          ],
+          "correctAnswer": "Chonyid Bardo",
+          "explanation": "Dans le Chonyid Bardo, la conscience rencontre des visions et des sons lumineux, notamment des divinités paisibles et courroucées."
+        },
+        {
+          "id": "buddhism-q6-5",
+          "type": "trueFalse",
+          "question": "Les divinités paisibles et courroucées du Bardo sont des êtres extérieurs envoyés pour juger l'âme.",
+          "correctAnswer": "false",
+          "explanation": "Ces divinités ne sont pas des êtres extérieurs, mais des projections dynamiques et énergétiques de son propre esprit, issues des empreintes karmiques passées."
+        },
+        {
+          "id": "buddhism-q6-6",
+          "type": "multipleChoice",
+          "question": "Qu'est-ce qui pousse la conscience dans le Sidpa Bardo ?",
+          "options": [
+            "Une guidance divine",
+            "Les vents karmiques",
+            "Le hasard",
+            "Des divinités extérieures"
+          ],
+          "correctAnswer": "Les vents karmiques",
+          "explanation": "Si la libération n'est pas atteinte aux étapes précédentes, la conscience entre dans cette dernière phase du Bardo, poussée par les « vents karmiques »."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "buddhism-mastery",
+    "title": "Test de maîtrise du bouddhisme",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "buddhism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Lequel de ces mondes est considéré comme le plus propice au développement spirituel dans le bouddhisme ?",
+        "options": [
+          "Le monde des dieux",
+          "Le monde animal",
+          "Le monde humain",
+          "Le monde des fantômes affamés"
+        ],
+        "correctAnswer": "Le monde humain",
+        "explanation": "Le monde humain équilibre au mieux souffrance et bonheur pour le développement spirituel."
+      },
+      {
+        "id": "buddhism-mt-q2",
+        "type": "trueFalse",
+        "question": "Les mondes infernaux bouddhistes sont éternels.",
+        "correctAnswer": "false",
+        "explanation": "Les mondes infernaux bouddhistes durent exactement aussi longtemps que le karma le dicte, peut-être des éons, mais toujours de façon finie."
+      },
+      {
+        "id": "buddhism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Qu'est-ce que le « Bardo » dans le bouddhisme tibétain ?",
+        "options": [
+          "Un état de félicité éternelle",
+          "Le cycle de la renaissance",
+          "Un état intermédiaire après la mort",
+          "Un type de méditation"
+        ],
+        "correctAnswer": "Un état intermédiaire après la mort",
+        "explanation": "Le Bardo est l'état intermédiaire de la mort, qui dure jusqu'à quarante-neuf jours."
+      },
+      {
+        "id": "buddhism-mt-q4",
+        "type": "matching",
+        "question": "Associez le concept bouddhiste à sa description :",
+        "pairs": [
+          {
+            "left": "Samsara",
+            "right": "Cycle de la mort et de la renaissance"
+          },
+          {
+            "left": "Nirvana",
+            "right": "Transcendance de tous les mondes, fin de la renaissance"
+          },
+          {
+            "left": "Devas",
+            "right": "Êtres des mondes des dieux"
+          },
+          {
+            "left": "Pretas",
+            "right": "Fantômes affamés"
+          }
+        ],
+        "correctAnswer": [
+          "Samsara",
+          "Cycle de la mort et de la renaissance",
+          "Nirvana",
+          "Transcendance de tous les mondes, fin de la renaissance",
+          "Devas",
+          "Êtres des mondes des dieux",
+          "Pretas",
+          "Fantômes affamés"
+        ],
+        "explanation": "Ce sont des notions clés des croyances bouddhistes sur l'au-delà."
+      },
+      {
+        "id": "buddhism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Selon les enseignements bouddhistes, quel élément se dissout en premier dans le processus de la mort ?",
+        "options": [
+          "L'eau",
+          "Le feu",
+          "La terre",
+          "L'air"
+        ],
+        "correctAnswer": "La terre",
+        "explanation": "L'élément « terre » (solidité, fonctions corporelles) se dissout en premier dans l'élément « eau »."
+      },
+      {
+        "id": "buddhism-mt-q6",
+        "type": "multipleChoice",
+        "question": "Que se passe-t-il pour les devas lorsque leur karma positif s'épuise ?",
+        "options": [
+          "Ils atteignent le Nirvana",
+          "Ils deviennent des asuras",
+          "Ils connaissent une chute dévastatrice et renaissent dans des mondes inférieurs",
+          "Ils restent éternellement dans les mondes des dieux"
+        ],
+        "correctAnswer": "Ils connaissent une chute dévastatrice et renaissent dans des mondes inférieurs",
+        "explanation": "Lorsque leur immense accumulation de karma positif s'épuise enfin, ils connaissent une « chute » dévastatrice, ce qui conduit souvent à une grande détresse, puis à une renaissance dans des mondes inférieurs."
+      },
+      {
+        "id": "buddhism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Quelle est la principale cause karmique de la renaissance dans le monde des fantômes affamés ?",
+        "options": [
+          "Une générosité extrême",
+          "Une avidité extrême et la radinerie",
+          "Accomplir de bonnes actions",
+          "Rechercher l'illumination"
+        ],
+        "correctAnswer": "Une avidité extrême et la radinerie",
+        "explanation": "La renaissance dans le monde des fantômes affamés résulte principalement d'actes enracinés dans l'avidité extrême, la radinerie, l'avarice et l'accumulation dans des vies antérieures."
+      },
+      {
+        "id": "buddhism-mt-q8",
+        "type": "multipleChoice",
+        "question": "Quel Enfer chaud se caractérise par des êtres sans cesse tués puis ramenés à la vie pour subir la torture ?",
+        "options": [
+          "Avici",
+          "Sanghata",
+          "Sanjiva",
+          "Tapana"
+        ],
+        "correctAnswer": "Sanjiva",
+        "explanation": "Sanjiva (enfer de la renaissance) est l'enfer où les êtres sont sans cesse tués puis ramenés à la vie pour subir de nouveau la torture."
+      },
+      {
+        "id": "buddhism-mt-q9",
+        "type": "multipleChoice",
+        "question": "Quelle phase du Bardo implique la rencontre avec des divinités paisibles et courroucées ?",
+        "options": [
+          "Chikhai Bardo",
+          "Chonyid Bardo",
+          "Sidpa Bardo",
+          "Bardo du Nirvana"
+        ],
+        "correctAnswer": "Chonyid Bardo",
+        "explanation": "Dans le Chonyid Bardo, la conscience rencontre des visions et des sons lumineux, notamment des divinités paisibles et courroucées."
+      },
+      {
+        "id": "buddhism-mt-q10",
+        "type": "trueFalse",
+        "question": "Le monde humain est considéré comme impropre au développement spirituel en raison d'une souffrance excessive.",
+        "correctAnswer": "false",
+        "explanation": "Le monde humain équilibre de manière unique souffrance et bonheur, ce qui le rend particulièrement propice au développement spirituel et à l'éveil."
+      }
+    ]
+  }
+}

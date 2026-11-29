@@ -1,0 +1,102 @@
+[
+  {
+    "id": "scholar_of_sheol",
+    "name": "Sheols lärde",
+    "description": "Slutför judendomens väg.",
+    "icon": "flag.fill",
+    "criteria": {
+      "type": "completePath",
+      "value": "judaism"
+    }
+  },
+  {
+    "id": "eternal_student",
+    "name": "Evig student",
+    "description": "Slutför 3 trossystemvägar.",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeMultiplePaths",
+      "value": 3
+    }
+  },
+  {
+    "id": "perfect_understanding",
+    "name": "Perfekt förståelse",
+    "description": "Få 100 % på ett mästarprov.",
+    "icon": "medal.fill",
+    "criteria": {
+      "type": "perfectMasteryTest",
+      "value": 1
+    }
+  },
+  {
+    "id": "wisdom_seeker",
+    "name": "Visdomssökare",
+    "description": "Samla 1000 totala XP.",
+    "icon": "star.fill",
+    "criteria": {
+      "type": "totalXP",
+      "value": 1000
+    }
+  },
+  {
+    "id": "cosmic_explorer",
+    "name": "Kosmisk upptäcktsresande",
+    "description": "Slutför 5 trossystemvägar.",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeMultiplePaths",
+      "value": 5
+    }
+  },
+  {
+    "id": "afterlife_master",
+    "name": "Efterlivets mästare",
+    "description": "Slutför alla trossystemvägar.",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeAllPaths",
+      "value": true
+    }
+  },
+  {
+    "id": "quiz_whiz",
+    "name": "Quizmästare",
+    "description": "Besvara 50 frågor rätt.",
+    "icon": "checkmark.circle.fill",
+    "criteria": {
+      "type": "correctQuestions",
+      "value": 50
+    }
+  },
+  {
+    "id": "first_step",
+    "name": "Första steget",
+    "description": "Slutför din första lektion.",
+    "icon": "book.fill",
+    "criteria": {
+      "type": "completeLesson",
+      "value": 1
+    }
+  },
+  {
+    "id": "enlightened_one",
+    "name": "Den upplyste",
+    "description": "Samla 500 totala XP.",
+    "icon": "star.fill",
+    "criteria": {
+      "type": "totalXP",
+      "value": 500
+    }
+  },
+  {
+    "id": "journey_through_duat",
+    "name": "Resan genom Duat",
+    "description": "Slutför den egyptiska efterlivsvägen.",
+    "icon": "flag.fill",
+    "criteria": {
+      "type": "completePath",
+      "value": "egyptian-afterlife"
+    }
+  }
+]

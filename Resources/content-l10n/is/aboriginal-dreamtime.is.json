@@ -1,0 +1,1194 @@
+{
+  "id": "aboriginal-dreamtime",
+  "name": "Dreamtime frumbyggja Ástralíu",
+  "description": "Kynntu þér skilning frumbyggja Ástralíu á dauðanum sem endurkomu til Draumatímans, hins tímalausa heims þar sem einstaklingssálir renna saman við forfeðraveruna og landið sjálft. Lögð er áhersla á mikilvægi réttra athafna.",
+  "icon": "boomerang",
+  "color": "#800000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "aboriginal-intro",
+      "title": "Dreamtime frumbyggja: endurkoma til Draumatímans",
+      "order": 1,
+      "content": "Frumbyggjar Ástralíu skilja dauðann sem endurkomu til Draumatímans (Dreaming), hins tímalausa heims þar sem öll tilvera á uppruna sinn og heldur áfram að vera. Draumatíminn er ekki liðinn atburður heldur eilíft 'núna'. Forfeður sköpunarinnar halda áfram að ganga þar, og ferðir þeirra mynda landslagið og viðhalda því. Þegar einstaklingar deyja, snúa sálir þeirra aftur í þennan eilífa sögutíma, þar sem þær renna saman við forfeðraverurnar og landið sjálft.",
+      "keyTerms": [
+        "Draumatíminn (Dreaming)",
+        "Eilíft núna",
+        "Forfeður sköpunarinnar",
+        "Mokoi",
+        "Jarnpa"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvað er 'Draumatíminn' (Dreaming) í trú frumbyggja Ástralíu?",
+          "options": [
+            "Framtíðarparadís",
+            "Liðið sögulegt tímabil",
+            "Tímalaus heimur þar sem öll tilvera á uppruna sinn og heldur áfram að vera",
+            "Tegund refsingar eftir dauðann"
+          ],
+          "correctAnswer": "Tímalaus heimur þar sem öll tilvera á uppruna sinn og heldur áfram að vera",
+          "explanation": "Frumbyggjar Ástralíu skilja dauðann sem endurkomu til Draumatímans, hins tímalausa heims þar sem öll tilvera á uppruna sinn og heldur áfram að vera."
+        },
+        {
+          "id": "aboriginal-q1-2",
+          "type": "trueFalse",
+          "question": "Draumatíminn er talinn vera sögulegur atburður sem lauk fyrir löngu.",
+          "correctAnswer": "false",
+          "explanation": "Draumatíminn er hvorki fortíð, nútíð né framtíð heldur eilíft 'núna'."
+        },
+        {
+          "id": "aboriginal-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvernig tengjast forfeður sköpunarinnar landslaginu?",
+          "options": [
+            "Þeir eyðilögðu það við sköpunina",
+            "Ferðir þeirra mynduðu það og viðhalda því enn",
+            "Þeir hafa enga tengingu við efnisheiminn",
+            "Þeir voru aðeins til áður en landið myndaðist"
+          ],
+          "correctAnswer": "Ferðir þeirra mynduðu það og viðhalda því enn",
+          "explanation": "Forfeður sköpunarinnar halda áfram að ganga í Draumatímanum og ferðir þeirra mynda landslagið og viðhalda því."
+        },
+        {
+          "id": "aboriginal-q1-4",
+          "type": "trueFalse",
+          "question": "Dauðinn er í trú frumbyggja endir frekar en umbreyting.",
+          "correctAnswer": "false",
+          "explanation": "Þegar einstaklingar deyja snúa sálir þeirra aftur í hinn eilífa sögutíma og renna saman við forfeðraverurnar og landið sjálft."
+        },
+        {
+          "id": "aboriginal-q1-5",
+          "type": "multipleChoice",
+          "question": "Hvað gerist við einstaklingssálir þegar þær deyja?",
+          "options": [
+            "Þær hætta að vera til",
+            "Þær renna saman við forfeðraverurnar og landið",
+            "Þær verða að stjörnum á himni",
+            "Þær eru dæmdar og sendar til himna eða helvítis"
+          ],
+          "correctAnswer": "Þær renna saman við forfeðraverurnar og landið",
+          "explanation": "Þegar einstaklingar deyja snúa sálir þeirra aftur í þennan eilífa sögutíma og renna saman við forfeðraverurnar og landið sjálft."
+        },
+        {
+          "id": "aboriginal-q1-6",
+          "type": "trueFalse",
+          "question": "Draumatíminn er til sem fortíð, nútíð og framtíð samtímis sem eilíft 'núna'.",
+          "correctAnswer": "true",
+          "explanation": "Draumatíminn er ekki liðinn atburður heldur eilíft 'núna'."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-ceremonies-ghosts",
+      "title": "Athafnir og andar",
+      "order": 2,
+      "content": "Réttar athafnir skipta sköpum til að tryggja öruggt ferðalag anda aftur í Draumatímann. Án þeirra geta andarnir orðið að 'mokoi' eða 'jarnpa', hættulegum draugum sem geta fært hinum lifandi sjúkdóma og ógæfu. Útfarasiðir eru mismunandi meðal hundruða hópa frumbyggja, en þeir fela algengast í sér reykathafnir til að leiða andana, bann við að nefna nöfn og snerta eigur hins látna, og loks athafnir sem gera hinum dánu kleift að renna að fullu inn í Draumatímann.",
+      "keyTerms": [
+        "Mokoi",
+        "Jarnpa",
+        "Reykathafnir",
+        "Bönn við nöfnum og eigum",
+        "Útfarasiðir"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvað geta andarnir orðið án réttra athafna?",
+          "options": [
+            "Forfeður sköpunarinnar",
+            "Verndandi kami",
+            "Mokoi eða jarnpa (hættulegir draugar)",
+            "Stjörnur"
+          ],
+          "correctAnswer": "Mokoi eða jarnpa (hættulegir draugar)",
+          "explanation": "Án réttra athafna verða andarnir að mokoi eða jarnpa, hættulegum draugum sem færa sjúkdóma og ógæfu."
+        },
+        {
+          "id": "aboriginal-q2-2",
+          "type": "trueFalse",
+          "question": "Útfarasiðir eru eins hjá öllum hópum frumbyggja Ástralíu.",
+          "correctAnswer": "false",
+          "explanation": "Útfarasiðir eru mismunandi meðal hundruða hópa, en eiga sameiginlega þætti."
+        },
+        {
+          "id": "aboriginal-q2-3",
+          "type": "matching",
+          "question": "Paraðu saman athöfn og tilgang hennar:",
+          "pairs": [
+            {
+              "left": "Reykathafnir",
+              "right": "Leiða andana örugglega"
+            },
+            {
+              "left": "Bönn við nöfnum og eigum",
+              "right": "Virðing við hinn látna"
+            },
+            {
+              "left": "Lausnarathafnir",
+              "right": "Leyfa fulla samruna við Draumatímann"
+            }
+          ],
+          "correctAnswer": [
+            "Reykathafnir",
+            "Leiða andana örugglega",
+            "Bönn við nöfnum og eigum",
+            "Virðing við hinn látna",
+            "Lausnarathafnir",
+            "Leyfa fulla samruna við Draumatímann"
+          ],
+          "explanation": "Þessir þættir helgisiða vinna saman að því að tryggja rétt andleg umskipti."
+        },
+        {
+          "id": "aboriginal-q2-4",
+          "type": "trueFalse",
+          "question": "Mokoi og jarnpa eru góðviljaðir andar sem vernda hina lifandi.",
+          "correctAnswer": "false",
+          "explanation": "Án réttra athafna geta andarnir orðið að 'mokoi' eða 'jarnpa', hættulegum draugum sem geta fært hinum lifandi sjúkdóma og ógæfu."
+        },
+        {
+          "id": "aboriginal-q2-5",
+          "type": "multipleChoice",
+          "question": "Hver er tilgangur bannanna við að nefna nöfn og snerta eigur í útfarasiðum?",
+          "options": [
+            "Að gleyma hinum látna fljótt",
+            "Að sýna hinum látna virðingu",
+            "Að koma í veg fyrir að aðrir deyi",
+            "Að spara peninga í athöfnum"
+          ],
+          "correctAnswer": "Að sýna hinum látna virðingu",
+          "explanation": "Bönn við nöfnum og eigum sýna hinum látna virðingu."
+        },
+        {
+          "id": "aboriginal-q2-6",
+          "type": "trueFalse",
+          "question": "Lausnarathafnir gera hinum dánu kleift að renna að fullu inn í Draumatímann.",
+          "correctAnswer": "true",
+          "explanation": "Að lokum leyfa lausnarathafnir hinum dánu að renna að fullu inn í Draumatímann."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-integration",
+      "title": "Samruni við landið og forfeðurna",
+      "order": 3,
+      "content": "Þegar sálin hefur runnið að fullu saman við heiminn, fara sumir andar inn í ákveðin einkenni landslagsins, svo sem steina, tré eða vatnsból, og verða að 'vaxtarstöðum' þar sem kjarni þeirra styrkir totemtegund þeirra. Aðrir andar slást í för með forfeðraverunum á eilífum ferðum þeirra, og einstaklingsvitund þeirra rennur saman við meiri frumkrafta. Þessi djúpu tengsl sýna að dauðinn er ekki endir heldur umbreyting, þar sem einstaklingurinn verður hluti af stærri, tímalausum vef Draumatímans og landsins sjálfs.",
+      "keyTerms": [
+        "Vaxtarstaðir",
+        "Totemtegund",
+        "Frumkraftar",
+        "Umbreyting"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvað eru 'vaxtarstaðir' (increase sites)?",
+          "options": [
+            "Staðir þar sem andar eru refsaðir",
+            "Staðir þar sem kjarni anda styrkir totemtegund",
+            "Tímabundnir hvíldarstaðir fyrir anda",
+            "Svæði þar sem athafnir eru bannaðar"
+          ],
+          "correctAnswer": "Staðir þar sem kjarni anda styrkir totemtegund",
+          "explanation": "Sumir andar fara inn í ákveðin einkenni landslagsins, steina, tré eða vatnsból, og verða að vaxtarstöðum þar sem kjarni þeirra styrkir totemtegund þeirra."
+        },
+        {
+          "id": "aboriginal-q3-2",
+          "type": "trueFalse",
+          "question": "Einstaklingsvitund er alltaf varðveitt aðskilin frá forfeðraverunum í Draumatímanum.",
+          "correctAnswer": "false",
+          "explanation": "Aðrir andar slást í för með forfeðraverunum á eilífum ferðum þeirra og einstaklingsvitund þeirra rennur saman við meiri frumkrafta."
+        },
+        {
+          "id": "aboriginal-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvernig leggja andar sem fara inn í einkenni landslagsins sitt af mörkum til náttúrunnar?",
+          "options": [
+            "Þeir eyðileggja landslagið",
+            "Þeir hafa engin áhrif á náttúruna",
+            "Kjarni þeirra styrkir totemtegund",
+            "Þeir koma í veg fyrir að aðrir heimsæki staðinn"
+          ],
+          "correctAnswer": "Kjarni þeirra styrkir totemtegund",
+          "explanation": "Sumir andar fara inn í ákveðin einkenni landslagsins, svo sem steina, tré eða vatnsból, og verða að vaxtarstöðum þar sem kjarni þeirra styrkir totemtegund þeirra."
+        },
+        {
+          "id": "aboriginal-q3-4",
+          "type": "trueFalse",
+          "question": "Dauðinn er í kosmfræði frumbyggja talinn endir.",
+          "correctAnswer": "false",
+          "explanation": "Þessi djúpu tengsl sýna að dauðinn er ekki endir heldur umbreyting, þar sem einstaklingurinn verður hluti af stærri, tímalausum vef Draumatímans og landsins."
+        },
+        {
+          "id": "aboriginal-q3-5",
+          "type": "multipleChoice",
+          "question": "Hvað gerist þegar andar slást í för með forfeðraverunum?",
+          "options": [
+            "Þeir halda fullri einstaklingsvitund",
+            "Þeir eru refsaðir fyrir syndir á jörðinni",
+            "Einstaklingsvitund þeirra rennur saman við meiri frumkrafta",
+            "Þeir verða aftur að mönnum samstundis"
+          ],
+          "correctAnswer": "Einstaklingsvitund þeirra rennur saman við meiri frumkrafta",
+          "explanation": "Aðrir andar slást í för með forfeðraverunum á eilífum ferðum þeirra og einstaklingsvitund þeirra rennur saman við meiri frumkrafta."
+        },
+        {
+          "id": "aboriginal-q3-6",
+          "type": "trueFalse",
+          "question": "Vaxtarstaðir eru staðir þar sem andar styrkja totemtegund sína.",
+          "correctAnswer": "true",
+          "explanation": "Sumir andar fara inn í ákveðin einkenni landslagsins og verða að vaxtarstöðum þar sem kjarni þeirra styrkir totemtegund þeirra."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-regional-variations",
+      "title": "Svæðisbundinn breytileiki í trú á eftirlífið",
+      "order": 4,
+      "content": "Þótt Draumatíminn sé sameinandi hugtak eru trúarhugmyndir um eftirlífið mjög mismunandi meðal þeirra 250 og fleiri tungumálahópa sem búa í álfunni. Í Arnhem-landi trúa Yolngu-fólkið því að andarnir ferðist til eyjunnar Burralku, hinnar dauðu eyju, í kanó sem andar morgunstjörnunnar draga. Fólk í Miðeyðimörkinni talar oft um að andarnir snúi aftur að ákveðnum vatnsbólum eða bergmyndunum. Hópar við strendur sjá fyrir sér að andarnir sigli yfir hafið til fjarlægra landa. Þessi afbrigði endurspegla djúp tengsl við staðbundið landslag og sýna hvernig landfræðin mótar andlegan skilning. Þrátt fyrir mismuninn deila allir þeirri grundvallartrú að dauðinn skili andanum aftur í hinn heilaga vídd tilverunnar.",
+      "keyTerms": [
+        "Burralku",
+        "Andar morgunstjörnunnar",
+        "Svæðisbundinn fjölbreytileiki",
+        "Heilög landafræði",
+        "Ferðalög andanna"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvað er Burralku í trú Yolngu-fólksins?",
+          "options": [
+            "Tegund útfarathafnar",
+            "Eyja hinna dauðu",
+            "Hættulegur draugur",
+            "Forfaðir sköpunarinnar"
+          ],
+          "correctAnswer": "Eyja hinna dauðu",
+          "explanation": "Yolngu-fólkið trúir því að andarnir ferðist til Burralku, eyju hinna dauðu, í kanó sem andar morgunstjörnunnar draga."
+        },
+        {
+          "id": "aboriginal-q4-2",
+          "type": "trueFalse",
+          "question": "Allir hópar frumbyggja hafa sömu sérstöku trú á það hvert andarnir fara eftir dauðann.",
+          "correctAnswer": "false",
+          "explanation": "Trúin á eftirlífið er mjög mismunandi meðal þeirra 250 og fleiri tungumálahópa í álfunni, þótt allir deili trúnni á endurkomu til hins heilaga heims."
+        },
+        {
+          "id": "aboriginal-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvernig hefur landafræðin áhrif á trú frumbyggja á eftirlífið?",
+          "options": [
+            "Hún hefur engin áhrif á trúarhugmyndir",
+            "Mismunandi landslag móta mismunandi andlegan skilning",
+            "Aðeins eyðimerkurfólk hefur trú á eftirlífið",
+            "Landafræðin ræður því hverjir mega halda athafnir"
+          ],
+          "correctAnswer": "Mismunandi landslag móta mismunandi andlegan skilning",
+          "explanation": "Afbrigðin endurspegla djúp tengsl við staðbundið landslag og sýna hvernig landfræðin mótar andlegan skilning."
+        },
+        {
+          "id": "aboriginal-q4-4",
+          "type": "trueFalse",
+          "question": "Andar morgunstjörnunnar draga kanóinn til Burralku í trú Yolngu-fólksins.",
+          "correctAnswer": "true",
+          "explanation": "Yolngu-fólkið trúir því að andarnir ferðist til eyjunnar Burralku í kanó sem andar morgunstjörnunnar draga."
+        },
+        {
+          "id": "aboriginal-q4-5",
+          "type": "multipleChoice",
+          "question": "Hvert trúa fólk í Miðeyðimörkinni oft að andarnir snúi aftur?",
+          "options": [
+            "Í hafið",
+            "Á fjallatinda",
+            "Að ákveðnum vatnsbólum eða bergmyndunum",
+            "Í neðanjarðarhella"
+          ],
+          "correctAnswer": "Að ákveðnum vatnsbólum eða bergmyndunum",
+          "explanation": "Fólk í Miðeyðimörkinni talar oft um að andarnir snúi aftur að ákveðnum vatnsbólum eða bergmyndunum."
+        },
+        {
+          "id": "aboriginal-q4-6",
+          "type": "trueFalse",
+          "question": "Þrátt fyrir svæðisbundinn mun deila allir hópar frumbyggja trúnni á endurkomu til hins heilaga heims.",
+          "correctAnswer": "true",
+          "explanation": "Þrátt fyrir mismuninn deila allir þeirri grundvallartrú að dauðinn skili andanum aftur í hina heilögu vídd tilverunnar."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-ancestral-kinship",
+      "title": "Forfeður, ættartengsl og áframhaldandi sambönd",
+      "order": 5,
+      "content": "Dauðinn slítur ekki ættartengslin í skilningi frumbyggja. Hinir látnu eru áfram virkir meðlimir fjölskyldu og ættbálks og þurfa stöðuga viðurkenningu og virðingu. Ættingjar á lífi viðhalda sambandinu í gegnum drauma, athafnir og með því að viðurkenna nærveru forfeðranna í landinu. Forfeðurnir hafa samskipti í gegnum náttúruleg tákn, svo sem óvenjulega hegðun dýra, veðurfar eða drauma, og leiðbeina afkomendum sínum eða vara þá stundum við. Hugtakið 'sorry business' nær ekki aðeins yfir útfarasiði heldur einnig stöðuga ábyrgð á því að heiðra tengslin við forfeðurna. Ættfræðikerfi ákvarða sérstakar helgisiðaskyldur, og móðurættingjar og föðurættingjar hafa oft ólík hlutverk í athöfnum. Þetta áframhaldandi samband undirstrikar að dauðinn umbreytir félagslegum böndum en ekki endar þau.",
+      "keyTerms": [
+        "Sorry business (sorgarskyldur)",
+        "Skyldur tengdar ættartengslum",
+        "Samskipti forfeðra",
+        "Vitjun í draumi",
+        "Helgisiðaskyldur"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvað er 'sorry business' í menningu frumbyggja?",
+          "options": [
+            "Formleg afsökunarathöfn",
+            "Viðskipti full af sorg",
+            "Útfarasiðir og stöðugar skyldur við að heiðra forfeðurna",
+            "Tegund hugleiðslu"
+          ],
+          "correctAnswer": "Útfarasiðir og stöðugar skyldur við að heiðra forfeðurna",
+          "explanation": "'Sorry business' nær ekki aðeins yfir útfarasiði heldur einnig stöðuga ábyrgð á því að heiðra tengslin við forfeðurna."
+        },
+        {
+          "id": "aboriginal-q5-2",
+          "type": "trueFalse",
+          "question": "Forfeður geta haft samskipti við ættingja á lífi í gegnum náttúruleg tákn og drauma.",
+          "correctAnswer": "true",
+          "explanation": "Forfeðurnir hafa samskipti í gegnum náttúruleg tákn, óvenjulega hegðun dýra, veðurfar og drauma, og leiðbeina afkomendum sínum eða vara þá við."
+        },
+        {
+          "id": "aboriginal-q5-3",
+          "type": "matching",
+          "question": "Paraðu saman hugtak og merkingu þess:",
+          "pairs": [
+            {
+              "left": "Skyldur tengdar ættartengslum",
+              "right": "Ákvarða helgisiðaskyldur"
+            },
+            {
+              "left": "Vitjun í draumi",
+              "right": "Aðferð til samskipta við forfeðurna"
+            },
+            {
+              "left": "Náttúruleg tákn",
+              "right": "Skilaboð frá veðri og dýrum"
+            },
+            {
+              "left": "Sorry business",
+              "right": "Stöðug virðing við forfeðurna"
+            }
+          ],
+          "correctAnswer": [
+            "Skyldur tengdar ættartengslum",
+            "Ákvarða helgisiðaskyldur",
+            "Vitjun í draumi",
+            "Aðferð til samskipta við forfeðurna",
+            "Náttúruleg tákn",
+            "Skilaboð frá veðri og dýrum",
+            "Sorry business",
+            "Stöðug virðing við forfeðurna"
+          ],
+          "explanation": "Þessi atriði mynda flókinn vef áframhaldandi tengsla milli hinna lifandi og hinna dánu."
+        },
+        {
+          "id": "aboriginal-q5-4",
+          "type": "trueFalse",
+          "question": "Dauðinn slítur öll ættartengsl í skilningi frumbyggja.",
+          "correctAnswer": "false",
+          "explanation": "Dauðinn slítur ekki ættartengslin í skilningi frumbyggja. Hinir látnu eru áfram virkir meðlimir fjölskyldu og ættbálks."
+        },
+        {
+          "id": "aboriginal-q5-5",
+          "type": "multipleChoice",
+          "question": "Hvernig viðhalda ættingjar á lífi sambandinu við hina látnu?",
+          "options": [
+            "Með því að gleyma þeim alveg",
+            "Í gegnum drauma, athafnir og viðurkenningu á nærveru forfeðranna",
+            "Aðeins í gegnum skriflegar heimildir",
+            "Með því að forðast allt tal um þá"
+          ],
+          "correctAnswer": "Í gegnum drauma, athafnir og viðurkenningu á nærveru forfeðranna",
+          "explanation": "Ættingjar á lífi viðhalda sambandinu í gegnum drauma, athafnir og með því að viðurkenna nærveru forfeðranna í landinu."
+        },
+        {
+          "id": "aboriginal-q5-6",
+          "type": "trueFalse",
+          "question": "Ættfræðikerfi ákvarða sérstakar helgisiðaskyldur þar sem móðurættingjar og föðurættingjar hafa ólík hlutverk.",
+          "correctAnswer": "true",
+          "explanation": "Ættfræðikerfi ákvarða sérstakar helgisiðaskyldur og móðurættingjar og föðurættingjar hafa oft ólík athafnahlutverk."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-sacred-sites",
+      "title": "Helgir staðir og andaland",
+      "order": 6,
+      "content": "Helgir staðir þjóna sem gáttir milli efnisheimsins og Draumatímans, staðir þar sem mörkin milli lífs og dauða verða gegndræp. Þessir staðir, oft áberandi jarðfræðileg einkenni, marka þar sem forfeður sköpunarinnar komu fram, unnu merkileg verk eða gengu inn í jörðina. Úluru, til dæmis, geymir fjölmarga staði tengda athöfnum forfeðranna og andlegum umskiptum. Margir helgir staðir eru 'getnaðarstaðir' þar sem andar bíða eftir að fæðast, en aðrir eru áfangastaðir nýlátinna. Aðgangur að þessum stöðum er strangt stjórnaður af hefðbundnum lögum, og sumir staðir eru bannaðir ákveðnum kynjum eða þeim sem ekki hafa farið í gegnum vígslu. Það að eyðileggja eða vanhelga helga staði er talið raska bæði forfeðraöndunum og sjálfri kosmísku reglunni. Að skilja og vernda þessa staði er nauðsynlegt til að viðhalda andlegri heilsu bæði landsins og fólksins.",
+      "keyTerms": [
+        "Helgir staðir",
+        "Getnaðarstaðir",
+        "Andaland",
+        "Hefðbundin lög",
+        "Kosmísk regla"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q6-1",
+          "type": "multipleChoice",
+          "question": "Hvaða hlutverki gegna helgir staðir í andlegu lífi frumbyggja?",
+          "options": [
+            "Þeir eru ferðamannastaðir",
+            "Gáttir milli efnisheimsins og Draumatímans",
+            "Staðir sem ber að forðast í hvívetna",
+            "Nútímaleg helgisiðauppfinning"
+          ],
+          "correctAnswer": "Gáttir milli efnisheimsins og Draumatímans",
+          "explanation": "Helgir staðir þjóna sem gáttir milli efnisheimsins og Draumatímans, þar sem mörkin milli lífs og dauða verða gegndræp."
+        },
+        {
+          "id": "aboriginal-q6-2",
+          "type": "trueFalse",
+          "question": "Allir geta gengið óhindrað inn á alla helga staði frumbyggja.",
+          "correctAnswer": "false",
+          "explanation": "Aðgangur að þessum stöðum er strangt stjórnaður af hefðbundnum lögum, og sumir staðir eru bannaðir ákveðnum kynjum eða þeim sem ekki hafa verið vígðir."
+        },
+        {
+          "id": "aboriginal-q6-3",
+          "type": "multipleChoice",
+          "question": "Hvað eru 'getnaðarstaðir' (conception sites)?",
+          "options": [
+            "Nútímaleg læknisaðstaða",
+            "Staðir þar sem hugmyndir verða til",
+            "Staðir þar sem andar bíða eftir að fæðast",
+            "Staðir til að skipuleggja athafnir"
+          ],
+          "correctAnswer": "Staðir þar sem andar bíða eftir að fæðast",
+          "explanation": "Margir helgir staðir eru 'getnaðarstaðir' þar sem andar bíða eftir að fæðast."
+        },
+        {
+          "id": "aboriginal-q6-4",
+          "type": "trueFalse",
+          "question": "Að eyðileggja helga staði er talið raska kosmísku reglunni.",
+          "correctAnswer": "true",
+          "explanation": "Það að eyðileggja eða vanhelga helga staði er talið raska bæði forfeðraöndunum og sjálfri kosmísku reglunni."
+        },
+        {
+          "id": "aboriginal-q6-5",
+          "type": "multipleChoice",
+          "question": "Hvaða jarðfræðileg einkenni þjóna oft sem helgir staðir?",
+          "options": [
+            "Aðeins mannvirki",
+            "Bílastæði",
+            "Áberandi jarðfræðileg einkenni",
+            "Nútímabyggingar"
+          ],
+          "correctAnswer": "Áberandi jarðfræðileg einkenni",
+          "explanation": "Þessir staðir, oft áberandi jarðfræðileg einkenni, marka þar sem forfeður sköpunarinnar komu fram, unnu merkileg verk eða gengu inn í jörðina."
+        },
+        {
+          "id": "aboriginal-q6-6",
+          "type": "trueFalse",
+          "question": "Að skilja og vernda helga staði er nauðsynlegt fyrir andlega heilsu lands og fólks.",
+          "correctAnswer": "true",
+          "explanation": "Að skilja og vernda þessa staði er nauðsynlegt til að viðhalda andlegri heilsu bæði landsins og fólksins."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-time-eternity",
+      "title": "Tími, eilífð og eðli tilverunnar",
+      "order": 7,
+      "content": "Hugmyndir frumbyggja um tímann eru í grundvallaratriðum ólíkar línulegum vestrænum skilningi. Draumatíminn er eilíf nútíð þar sem fortíð, nútíð og framtíð renna saman. Dauðinn er ekki hreyfing frá einum tíma til annars heldur breyting á víddarskynjun. Sköpunaratburðir eru ekki sögulegir heldur gerast þeir eilíflega: forfeðurnir skapa heiminn og búa í honum á sama tíma. Þessi hringrásartími merkir að einstaklingar hafa alltaf verið til í Draumatímanum og munu alltaf vera þar. Lífið er stutt útlit í efnislegu formi áður en það hverfur aftur til hinnar eilífu víddar. Sumir hópar lýsa mörgum sálum eða andlegum þáttum, þar sem mismunandi hlutar hafa mismunandi áfangastaði eftir dauðann. Þessi flókna tímaheimspeki ögrar vestrænum hugmyndum um dauðleika og gefur til kynna að dauðinn sé aðeins breyting á háttum hinnar eilífu tilveru.",
+      "keyTerms": [
+        "Eilíf nútíð",
+        "Hringrásartími",
+        "Víddarskynjun",
+        "Margar sálir",
+        "Eilíf tilvera"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q7-1",
+          "type": "multipleChoice",
+          "question": "Hvernig er hugmynd frumbyggja um tímann frábrugðin línulegum vestrænum tíma?",
+          "options": [
+            "Hann gengur aftur á bak í stað áfram",
+            "Fortíð, nútíð og framtíð renna saman í eilífa nútíð",
+            "Tíminn líður hraðar í Draumatímanum",
+            "Ekkert hugtak um tíma er til"
+          ],
+          "correctAnswer": "Fortíð, nútíð og framtíð renna saman í eilífa nútíð",
+          "explanation": "Draumatíminn er eilíf nútíð þar sem fortíð, nútíð og framtíð renna saman."
+        },
+        {
+          "id": "aboriginal-q7-2",
+          "type": "trueFalse",
+          "question": "Sköpunaratburðir í trú frumbyggja eru sögulegir atburðir sem gerðust einu sinni í fortíðinni.",
+          "correctAnswer": "false",
+          "explanation": "Sköpunaratburðir eru ekki sögulegir heldur gerast þeir eilíflega, því forfeðurnir skapa heiminn og búa í honum á sama tíma."
+        },
+        {
+          "id": "aboriginal-q7-3",
+          "type": "multipleChoice",
+          "question": "Hvað táknar dauðinn í þessum tímaramma?",
+          "options": [
+            "Endi tilverunnar",
+            "Hreyfingu til framtíðarinnar",
+            "Breytingu á víddarskynjun",
+            "Refsingu fyrir misgjörðir"
+          ],
+          "correctAnswer": "Breytingu á víddarskynjun",
+          "explanation": "Dauðinn er ekki hreyfing frá einum tíma til annars heldur breyting á víddarskynjun."
+        },
+        {
+          "id": "aboriginal-q7-4",
+          "type": "trueFalse",
+          "question": "Sumir hópar frumbyggja trúa á margar sálir með mismunandi áfangastaði eftir dauðann.",
+          "correctAnswer": "true",
+          "explanation": "Sumir hópar lýsa mörgum sálum eða andlegum þáttum, þar sem mismunandi hlutar hafa mismunandi áfangastaði eftir dauðann."
+        },
+        {
+          "id": "aboriginal-q7-5",
+          "type": "multipleChoice",
+          "question": "Hvað þýðir hringrásartíminn fyrir tilveru einstaklingsins?",
+          "options": [
+            "Einstaklingar eru aðeins til einu sinni",
+            "Einstaklingar hafa alltaf verið til og munu alltaf vera í Draumatímanum",
+            "Tíminn gengur aftur á bak fyrir andana",
+            "Tilveran er takmörkuð við jarðlífið"
+          ],
+          "correctAnswer": "Einstaklingar hafa alltaf verið til og munu alltaf vera í Draumatímanum",
+          "explanation": "Þessi hringrásartími merkir að einstaklingar hafa alltaf verið til í Draumatímanum og munu alltaf vera þar."
+        },
+        {
+          "id": "aboriginal-q7-6",
+          "type": "trueFalse",
+          "question": "Lífið er varanlegt ástand en dauðinn er tímabundinn í trú frumbyggja.",
+          "correctAnswer": "false",
+          "explanation": "Lífið er stutt útlit í efnislegu formi áður en það hverfur aftur til hinnar eilífu víddar."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-death-rituals",
+      "title": "Útfarasiðir mismunandi hópa",
+      "order": 8,
+      "content": "Útfarasiðir eru afar fjölbreyttir í Ástralíu frumbyggja og endurspegla menningarlega fjölbreytni og aðlögun að umhverfinu. Tiwi-fólkið á eyjunum Bathurst og Melville heldur vandaðar Pukumani-athafnir með útskornum staurum og mánaða löngum helgisiðaskyldum. Sumir hópar í Miðeyðimörkinni stunda aukagrafir, þar sem beinin eru tekin upp eftir rotnun og veitt lokahelgiathöfn. Fólk við norðurströndina notar stundum grafarpalla, þar sem náttúran hreinsar beinin áður en þau eru grafin endanlega. Sorgarsiðir fela í sér að skera hár, hylja líkamann með leir eða ösku og valda sjálfum sér sára til að sýna sorg. Lengd sorgartímabilsins er breytileg frá vikum upp í ár, og ekkjur halda stundum bann við tali. Margir hópar eyða eigum hins látna eða dreifa þeim, endurnefna staði sem tengjast honum og forðast að nota nafn hans. Allir þessir fjölbreyttu siðir þjóna því að aðskilja hina lifandi og hina dánu á réttan hátt en viðhalda þó viðeigandi andlegum tengslum.",
+      "keyTerms": [
+        "Pukumani-athafnir",
+        "Aukagröf",
+        "Grafarpallar",
+        "Sorgarsiðir",
+        "Talbönn"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q8-1",
+          "type": "multipleChoice",
+          "question": "Hvað eru Pukumani-athafnir?",
+          "options": [
+            "Daglegar bænaathafnir",
+            "Uppskeruhátíðir",
+            "Vandaðir útfarasiðir Tiwi-fólksins",
+            "Athafnir við fullorðinsár"
+          ],
+          "correctAnswer": "Vandaðir útfarasiðir Tiwi-fólksins",
+          "explanation": "Tiwi-fólkið á eyjunum Bathurst og Melville heldur vandaðar Pukumani-athafnir með útskornum staurum og mánaða löngum helgisiðaskyldum."
+        },
+        {
+          "id": "aboriginal-q8-2",
+          "type": "trueFalse",
+          "question": "Allir hópar frumbyggja Ástralíu hafa nákvæmlega eins útfararsiði.",
+          "correctAnswer": "false",
+          "explanation": "Útfarasiðir eru afar fjölbreyttir í Ástralíu frumbyggja og endurspegla menningarlega fjölbreytni og aðlögun að umhverfinu."
+        },
+        {
+          "id": "aboriginal-q8-3",
+          "type": "matching",
+          "question": "Paraðu saman helgisiðaathöfn og lýsingu hennar:",
+          "pairs": [
+            {
+              "left": "Aukagröf",
+              "right": "Bein tekin upp eftir rotnun"
+            },
+            {
+              "left": "Grafarpallar",
+              "right": "Náttúran hreinsar beinin fyrir grafreit"
+            },
+            {
+              "left": "Leirhúðun",
+              "right": "Sorgarsiður sem sýnir sorg"
+            },
+            {
+              "left": "Talbönn",
+              "right": "Ekkjur forðast ákveðin orð"
+            }
+          ],
+          "correctAnswer": [
+            "Aukagröf",
+            "Bein tekin upp eftir rotnun",
+            "Grafarpallar",
+            "Náttúran hreinsar beinin fyrir grafreit",
+            "Leirhúðun",
+            "Sorgarsiður sem sýnir sorg",
+            "Talbönn",
+            "Ekkjur forðast ákveðin orð"
+          ],
+          "explanation": "Þessir fjölbreyttu siðir þjóna allir því að aðskilja hina lifandi og hina dánu á réttan hátt."
+        },
+        {
+          "id": "aboriginal-q8-4",
+          "type": "trueFalse",
+          "question": "Sorgartímabil eru stöðluð hjá öllum hópum frumbyggja.",
+          "correctAnswer": "false",
+          "explanation": "Lengd sorgartímabilsins er breytileg frá vikum upp í ár, og ekkjur halda stundum bann við tali."
+        },
+        {
+          "id": "aboriginal-q8-5",
+          "type": "multipleChoice",
+          "question": "Hvað gerist oft við eigur hins látna?",
+          "options": [
+            "Þær eru varðveittar að eilífu",
+            "Þær eru seldar til ágóða",
+            "Þeim er eytt eða þær dreifðar",
+            "Þær eru grafnar með líkinu"
+          ],
+          "correctAnswer": "Þeim er eytt eða þær dreifðar",
+          "explanation": "Margir hópar eyða eigum hins látna eða dreifa þeim, endurnefna staði sem tengjast honum og forðast að nota nafn hans."
+        },
+        {
+          "id": "aboriginal-q8-6",
+          "type": "trueFalse",
+          "question": "Útfarasiðir þjóna því að aðskilja hina lifandi og hina dánu en viðhalda andlegum tengslum.",
+          "correctAnswer": "true",
+          "explanation": "Allir þessir fjölbreyttu siðir þjóna því að aðskilja hina lifandi og hina dánu á réttan hátt en viðhalda viðeigandi andlegum tengslum."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-land-spirit-identity",
+      "title": "Hinn heilagi þríhyrningur: land, andi og sjálfsmynd",
+      "order": 9,
+      "content": "Andleg trú frumbyggja tengir saman land, anda og persónulega sjálfsmynd órjúfanlega. Sérhver manneskja tengist ákveðnu 'landi' í gegnum getnaðardraum, þeim stað þar sem andi hennar kom inn í móðurkviðinn. Þetta skapar óslítandi bönd milli einstaklingsins, forfeðraanda og tiltekins landslags. Orðtakið 'landið á þig' lýsir því hvernig landið mótar sjálfsmyndina, frekar en að menn eigi landsvæði. Dauðinn skilar öndum aftur til lands síns og lokar hringrás tilverunnar. Brottflutningur frá hefðbundnu landi veldur djúpri andlegri kreppu, því hann aðskilur fólk frá forfeðrum sínum og eigin andlegu kjarna. Kröfur um landréttindi í dag eru því ekki aðeins pólitískar heldur djúpt andlegar og miða að því að viðhalda þessum nauðsynlegu tengslum. Heilsa landsins, samfélagsins og andans er litin sem eitt samþætt kerfi þar sem skaði á einum þætti hefur áhrif á alla hina.",
+      "keyTerms": [
+        "Getnaðardraumur",
+        "Land",
+        "Andleg kreppa",
+        "Landréttindi",
+        "Samþætt kerfi"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q9-1",
+          "type": "multipleChoice",
+          "question": "Hvað er 'getnaðardraumur' (conception dreaming)?",
+          "options": [
+            "Að ætla sér að eignast börn",
+            "Staðurinn þar sem andi fór inn í móðurkviðinn",
+            "Draumar á meðgöngu",
+            "Nútímaleg læknisfræðileg hugtök"
+          ],
+          "correctAnswer": "Staðurinn þar sem andi fór inn í móðurkviðinn",
+          "explanation": "Sérhver manneskja tengist ákveðnu 'landi' í gegnum getnaðardraum, þeim stað þar sem andi hennar kom inn í móðurkviðinn."
+        },
+        {
+          "id": "aboriginal-q9-2",
+          "type": "trueFalse",
+          "question": "Orðtakið 'landið á þig' merkir að menn eigi og stjórni landsvæði.",
+          "correctAnswer": "false",
+          "explanation": "Orðtakið 'landið á þig' lýsir því hvernig landið mótar sjálfsmyndina, frekar en að menn eigi landsvæði."
+        },
+        {
+          "id": "aboriginal-q9-3",
+          "type": "multipleChoice",
+          "question": "Af hverju veldur brottflutningur frá hefðbundnu landi andlegri kreppu?",
+          "options": [
+            "Tap á efnahagslegum auðlindum",
+            "Erfiðleikar við að læra ný tungumál",
+            "Aðskilnaður frá forfeðrum og eigin andlega kjarna",
+            "Breytingar á veðurfari"
+          ],
+          "correctAnswer": "Aðskilnaður frá forfeðrum og eigin andlega kjarna",
+          "explanation": "Brottflutningur frá hefðbundnu landi veldur djúpri andlegri kreppu, því hann aðskilur fólk frá forfeðrum sínum og eigin andlega kjarna."
+        },
+        {
+          "id": "aboriginal-q9-4",
+          "type": "trueFalse",
+          "question": "Land, samfélag og andi eru talin vera aðskilin, sjálfstæð kerfi.",
+          "correctAnswer": "false",
+          "explanation": "Heilsa landsins, samfélagsins og andans er litin sem eitt samþætt kerfi þar sem skaði á einum þætti hefur áhrif á alla hina."
+        },
+        {
+          "id": "aboriginal-q9-5",
+          "type": "multipleChoice",
+          "question": "Af hverju teljast nútímahreyfingar um landréttindi andlegar?",
+          "options": [
+            "Þær snúast aðeins um eignarhald",
+            "Þær miða að því að viðhalda nauðsynlegum andlegum tengslum",
+            "Þær hafa enga andlega vídd",
+            "Þær snúast eingöngu um efnahagslegan ávinning"
+          ],
+          "correctAnswer": "Þær miða að því að viðhalda nauðsynlegum andlegum tengslum",
+          "explanation": "Kröfur um landréttindi í dag eru ekki aðeins pólitískar heldur djúpt andlegar og miða að því að viðhalda þessum nauðsynlegu tengslum."
+        },
+        {
+          "id": "aboriginal-q9-6",
+          "type": "trueFalse",
+          "question": "Dauðinn skilar öndum aftur til lands síns og lokar hringrás tilverunnar.",
+          "correctAnswer": "true",
+          "explanation": "Dauðinn skilar öndum aftur til lands síns og lokar hringrás tilverunnar."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-taboos-restrictions",
+      "title": "Bönn og takmarkanir við dauðann",
+      "order": 10,
+      "content": "Flókin bannakerfi umlykja dauðann í menningu frumbyggja og vernda bæði hina lifandi og hina dánu fyrir andlegum skaða. Nafnabönn banna að tala um nafn hins látna, stundum í mörg ár eða að eilífu, og þá þarf að finna tilbrigði í tungumálinu eða breyta nafni lifandi einstaklinga sem bera sama nafn. Myndabönn banna að skoða ljósmyndir eða upptökur af hinum látnu, og af þeim sökum stendur oft í viðvörun í sjónvarpi: 'Þessi þáttur inniheldur myndir af látnum einstaklingum.' Staðabönn geta gert ákveðna staði tímabundið eða varanlega óaðgengilega. Kynbundin bönn takmarka þátttöku karla og kvenna í ákveðnum þáttum útfararsiða eða í þekkingu um dauðann. Þessar takmarkanir eru ekki handahófskenndar heldur taldar nauðsynlegar til að koma í veg fyrir andlega mengun eða til að forðast að reita anda hins látna til reiði. Brot á banni getur leitt til sjúkdóma, ógæfu eða andlegrar árásar. Nútímasamfélög frumbyggja þurfa að viðhalda þessari hefðbundnu vernd meðan þau lifa í heimi sem stöðugt ögrar henni í gegnum fjölmiðla og tækni.",
+      "keyTerms": [
+        "Nafnabönn",
+        "Myndabönn",
+        "Staðabönn",
+        "Kynbundnar takmarkanir",
+        "Andleg mengun"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q10-1",
+          "type": "multipleChoice",
+          "question": "Af hverju er nöfnum látinna forðast í mörgum menningarheimum frumbyggja?",
+          "options": [
+            "Til að gleyma þeim fljótt",
+            "Nafnabönn vernda gegn andlegum skaða",
+            "Nöfn eru talin einkaeign",
+            "Til að rugla illa anda"
+          ],
+          "correctAnswer": "Nafnabönn vernda gegn andlegum skaða",
+          "explanation": "Nafnabönn banna að tala um nafn hins látna til að vernda bæði hina lifandi og hina dánu fyrir andlegum skaða."
+        },
+        {
+          "id": "aboriginal-q10-2",
+          "type": "trueFalse",
+          "question": "Myndabönn gilda aðeins um handteiknaðar myndir, ekki ljósmyndir eða myndbönd.",
+          "correctAnswer": "false",
+          "explanation": "Myndabönn banna að skoða ljósmyndir eða upptökur af hinum látnu, og því stendur oft viðvörun um látna einstaklinga í fjölmiðlum."
+        },
+        {
+          "id": "aboriginal-q10-3",
+          "type": "multipleChoice",
+          "question": "Hvað getur gerst ef dauðabönn eru brotin?",
+          "options": [
+            "Ekkert markvert",
+            "Lögsókn",
+            "Sjúkdómar, ógæfa eða andleg árás",
+            "Sjálfkrafa fyrirgefning"
+          ],
+          "correctAnswer": "Sjúkdómar, ógæfa eða andleg árás",
+          "explanation": "Brot á banni getur leitt til sjúkdóma, ógæfu eða andlegrar árásar."
+        },
+        {
+          "id": "aboriginal-q10-4",
+          "type": "matching",
+          "question": "Paraðu saman tegund banns og takmörkun þess:",
+          "pairs": [
+            {
+              "left": "Nafnabönn",
+              "right": "Ekki má nefna nafn hins látna"
+            },
+            {
+              "left": "Myndabönn",
+              "right": "Ekki má skoða myndir af hinum látnu"
+            },
+            {
+              "left": "Staðabönn",
+              "right": "Ákveðnir staðir eru óaðgengilegir"
+            },
+            {
+              "left": "Kynbundin bönn",
+              "right": "Takmörkuð þátttaka í útför"
+            }
+          ],
+          "correctAnswer": [
+            "Nafnabönn",
+            "Ekki má nefna nafn hins látna",
+            "Myndabönn",
+            "Ekki má skoða myndir af hinum látnu",
+            "Staðabönn",
+            "Ákveðnir staðir eru óaðgengilegir",
+            "Kynbundin bönn",
+            "Takmörkuð þátttaka í útför"
+          ],
+          "explanation": "Þessi bannakerfi vernda bæði hina lifandi og hina dánu fyrir andlegum skaða."
+        },
+        {
+          "id": "aboriginal-q10-5",
+          "type": "trueFalse",
+          "question": "Nafnabönn geta krafist þess að lifandi fólk breyti nafni sínu ef það ber sama nafn og hinn látni.",
+          "correctAnswer": "true",
+          "explanation": "Nafnabönn banna að tala um nafn hins látna, stundum í mörg ár eða að eilífu, og þá þarf að finna tilbrigði í tungumálinu eða breyta nafni lifandi einstaklinga sem bera sama nafn."
+        },
+        {
+          "id": "aboriginal-q10-6",
+          "type": "multipleChoice",
+          "question": "Hvernig takast nútímasamfélög frumbyggja á við hefðbundin bönn?",
+          "options": [
+            "Þau hafna öllum hefðbundnum takmörkunum",
+            "Þau forðast nútímatækni alfarið",
+            "Þau viðhalda verndinni og lifa í nútímaheimi",
+            "Þau framfylgja banninu með lögsókn"
+          ],
+          "correctAnswer": "Þau viðhalda verndinni og lifa í nútímaheimi",
+          "explanation": "Nútímasamfélög frumbyggja þurfa að viðhalda hefðbundinni vernd meðan þau lifa í heimi sem stöðugt ögrar henni í gegnum fjölmiðla og tækni."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-elders-knowledge",
+      "title": "Öldungar, þekkingarberar og helg viska",
+      "order": 11,
+      "content": "Öldungar gegna lykilhlutverki sem brú milli efnislegs og andlegs heims. Þeir búa yfir þekkingu um dauðann, athafnir og samskipti við forfeðurna sem tryggir áframhald menningarinnar. Ekki verða allir eldri einstaklingar öldungar, því til þess þarf djúpa menningarlega þekkingu, andlegt vald og viðurkenningu samfélagsins. Öldungar túlka merki frá látnum forfeðrum, stýra útfararathöfnum og ákveða hvenær sorgartímabilum lýkur. Þeir búa yfir 'innri þekkingu' um leyndardóma dauðans, sem er opinberuð smám saman á vígsluþrepum. Sumir öldungar sérhæfa sig sem 'snjallt fólk' (clever people) eða hefðbundnir græðarar sem geta átt bein samskipti við anda og ferðast á milli heima. Missir öldungs er sérstaklega sár, því hann felur ekki aðeins í sér persónulega sorg heldur hugsanlegt tap á óbætanlegri helgri þekkingu. Nútíma áskoranir felast í því að tryggja miðlun þekkingarinnar þegar hefðbundin vígslukerfi standa frammi fyrir röskun. Ungt fólk leitar í auknum mæli til öldunga til að skilja dauðann og viðhalda andlegum tengslum í samtímanum.",
+      "keyTerms": [
+        "Öldungar",
+        "Innri þekking",
+        "Snjallt fólk (clever people)",
+        "Miðlun þekkingar",
+        "Andlegt vald"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q11-1",
+          "type": "multipleChoice",
+          "question": "Hvað greinir öldung frá því að vera einfaldlega eldri manneskja?",
+          "options": [
+            "Aldurinn einn og sér ræður öldungastöðu",
+            "Skipun frá stjórnvöldum",
+            "Djúp menningarleg þekking og andlegt vald",
+            "Auður og eignir"
+          ],
+          "correctAnswer": "Djúp menningarleg þekking og andlegt vald",
+          "explanation": "Ekki verða allir eldri einstaklingar öldungar, því til þess þarf djúpa menningarlega þekkingu, andlegt vald og viðurkenningu samfélagsins."
+        },
+        {
+          "id": "aboriginal-q11-2",
+          "type": "trueFalse",
+          "question": "Öll helg þekking um dauðann er frjálslega deilt með öllum í samfélaginu.",
+          "correctAnswer": "false",
+          "explanation": "Öldungar búa yfir 'innri þekkingu' um leyndardóma dauðans, sem er opinberuð smám saman á vígsluþrepum."
+        },
+        {
+          "id": "aboriginal-q11-3",
+          "type": "multipleChoice",
+          "question": "Hverjir eru 'snjallt fólk' (clever people) í menningu frumbyggja?",
+          "options": [
+            "Háskólamenntaðir einstaklingar",
+            "Hæfir handverksmenn",
+            "Hefðbundnir græðarar sem eiga samskipti við anda",
+            "Stjórnmálaleiðtogar"
+          ],
+          "correctAnswer": "Hefðbundnir græðarar sem eiga samskipti við anda",
+          "explanation": "Sumir öldungar sérhæfa sig sem 'snjallt fólk' eða hefðbundnir græðarar sem geta átt bein samskipti við anda og ferðast á milli heima."
+        },
+        {
+          "id": "aboriginal-q11-4",
+          "type": "trueFalse",
+          "question": "Missir öldungs hefur aðeins áhrif á nánustu fjölskyldu hans.",
+          "correctAnswer": "false",
+          "explanation": "Missir öldungs er sérstaklega sár því hann felur í sér hugsanlegt tap á óbætanlegri helgri þekkingu."
+        },
+        {
+          "id": "aboriginal-q11-5",
+          "type": "multipleChoice",
+          "question": "Hvaða nútímaáskorun blasir við miðlun þekkingar öldunga?",
+          "options": [
+            "Of margir öldungar",
+            "Of mikil skjölun",
+            "Hefðbundin vígslukerfi standa frammi fyrir röskun",
+            "Áhugaleysi öldunga"
+          ],
+          "correctAnswer": "Hefðbundin vígslukerfi standa frammi fyrir röskun",
+          "explanation": "Nútíma áskoranir felast í því að tryggja miðlun þekkingarinnar þegar hefðbundin vígslukerfi standa frammi fyrir röskun."
+        },
+        {
+          "id": "aboriginal-q11-6",
+          "type": "trueFalse",
+          "question": "Ungt fólk leitar í auknum mæli til öldunga til að skilja dauðann og viðhalda andlegum tengslum.",
+          "correctAnswer": "true",
+          "explanation": "Ungt fólk leitar í auknum mæli til öldunga til að skilja dauðann og viðhalda andlegum tengslum í samtímanum."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-contemporary-challenges",
+      "title": "Samtímaáskoranir og aðlögun",
+      "order": 12,
+      "content": "Nútímasamfélög frumbyggja standa frammi fyrir einstökum áskorunum við að viðhalda hefðbundnum útfarasiðum í nútíma ástralsku samfélagi. Frumbyggjar í þéttbýli eiga stundum erfitt með að flytja látna ættingja aftur til landsins síns til réttrar greftrunar og grípa þá til skapandi aðlögunar, svo sem að bera mold frá heimaslóðum í þéttbýlisútfarir. Stafrænöldin skapar vanda með samfélagsmiðlasíðum látinna og minningarsíðum á netinu, sem stangast á við myndabönn. Sum samfélög hafa þróað reglur um 'stafræna sorgarskyldu', það er að sjá um viðveru látinna á netinu eftir andlát. Loftslagsbreytingar ógna helgum stöðum og raska árstíðabundnum athafnahringjum. Lagakerfi rekast oft á hefðbundna siði varðandi staði og tímasetningu greftrunar. Þrátt fyrir þetta einkennist nútímalegt viðhorf af ótrúlegri seiglu og nýsköpun. Samfélögin blanda saman hefðbundnum og nútímalegum þáttum og nota tækni til að viðhalda tengslum þvert yfir víðáttumiklar vegalengdir en varðveita þó nauðsynlega andlega þætti. Ungt fólk af frumbyggjaættum endurheimtir í vaxandi mæli hefðbundna þekkingu um dauðann og lítur á hana sem lykilatriði fyrir menningarlega sjálfsmynd og andlega vellíðan.",
+      "keyTerms": [
+        "Aðlögun í þéttbýli",
+        "Stafræn sorgarskylda",
+        "Loftslagsbreytingar",
+        "Lagalegir árekstrar",
+        "Menningarleg seigla"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q12-1",
+          "type": "multipleChoice",
+          "question": "Hvernig aðlagast frumbyggjar í þéttbýli útfararsiðum?",
+          "options": [
+            "Þeir hætta alveg við hefðbundna siði",
+            "Þeir bera mold frá heimaslóðum í þéttbýlisútfarir",
+            "Þeir nota eingöngu vestrænar aðferðir",
+            "Þeir forðast útfarir alveg"
+          ],
+          "correctAnswer": "Þeir bera mold frá heimaslóðum í þéttbýlisútfarir",
+          "explanation": "Frumbyggjar í þéttbýli eiga stundum erfitt með að flytja látna ættingja aftur til landsins síns og grípa þá til aðlögunar, svo sem að bera mold frá heimaslóðum í þéttbýlisútfarir."
+        },
+        {
+          "id": "aboriginal-q12-2",
+          "type": "trueFalse",
+          "question": "Samfélagsmiðlar og stafrænar minningarsíður valda engum árekstrum við hefðbundna útfarasiði frumbyggja.",
+          "correctAnswer": "false",
+          "explanation": "Stafræna öldin skapar vanda með samfélagsmiðlasíðum látinna og minningarsíðum á netinu, sem stangast á við myndabönn."
+        },
+        {
+          "id": "aboriginal-q12-3",
+          "type": "multipleChoice",
+          "question": "Hvað er 'stafræn sorgarskylda' (digital sorry business)?",
+          "options": [
+            "Netverslun með útfararvörur",
+            "Tölvuleikur um dauðann",
+            "Að sjá um viðveru látinna á netinu eftir andlát",
+            "Stafrænar greiðslur fyrir athafnir"
+          ],
+          "correctAnswer": "Að sjá um viðveru látinna á netinu eftir andlát",
+          "explanation": "Sum samfélög hafa þróað reglur um 'stafræna sorgarskyldu', það er að sjá um viðveru látinna á netinu eftir andlát."
+        },
+        {
+          "id": "aboriginal-q12-4",
+          "type": "matching",
+          "question": "Paraðu saman samtímaáskorun og afleiðingu hennar:",
+          "pairs": [
+            {
+              "left": "Loftslagsbreytingar",
+              "right": "Ógna helgum stöðum"
+            },
+            {
+              "left": "Lagakerfi",
+              "right": "Rekast á greftrunarsiði"
+            },
+            {
+              "left": "Samfélagsmiðlar",
+              "right": "Ögra myndabönnum"
+            },
+            {
+              "left": "Búseta í þéttbýli",
+              "right": "Fjarlægð frá landinu"
+            }
+          ],
+          "correctAnswer": [
+            "Loftslagsbreytingar",
+            "Ógna helgum stöðum",
+            "Lagakerfi",
+            "Rekast á greftrunarsiði",
+            "Samfélagsmiðlar",
+            "Ögra myndabönnum",
+            "Búseta í þéttbýli",
+            "Fjarlægð frá landinu"
+          ],
+          "explanation": "Nútímalífið felur í sér margar áskoranir sem kalla á skapandi aðlögun."
+        },
+        {
+          "id": "aboriginal-q12-5",
+          "type": "trueFalse",
+          "question": "Ungt fólk af frumbyggjaættum sýnir vaxandi áhuga á hefðbundinni þekkingu um dauðann.",
+          "correctAnswer": "true",
+          "explanation": "Ungt fólk af frumbyggjaættum endurheimtir í vaxandi mæli hefðbundna þekkingu um dauðann, sem það lítur á sem lykilatriði fyrir menningarlega sjálfsmynd og andlega vellíðan."
+        },
+        {
+          "id": "aboriginal-q12-6",
+          "type": "multipleChoice",
+          "question": "Hvernig blanda samfélög saman hefðbundnum og nútímalegum nálgunum við dauðann?",
+          "options": [
+            "Með því að hafna öðru hvoru alfarið",
+            "Með tækni sem viðheldur tengslum og varðveitir andlega þætti",
+            "Með því að halda þeim algjörlega aðskildum",
+            "Með því að líta fram hjá samtímaáskorunum"
+          ],
+          "correctAnswer": "Með tækni sem viðheldur tengslum og varðveitir andlega þætti",
+          "explanation": "Samfélögin blanda saman hefðbundnum og nútímalegum þáttum og nota tækni til að viðhalda tengslum þvert yfir víðáttumiklar vegalengdir en varðveita nauðsynlega andlega þætti."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "aboriginal-mastery",
+    "title": "Dreamtime frumbyggja Ástralíu: lokapróf",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "aboriginal-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvernig er Draumatíminn oft lýstur?",
+        "options": [
+          "Sem sögulegt tímabil",
+          "Sem framtíðarparadís",
+          "Sem eilíft 'núna'",
+          "Sem goðsagnakenndur draumur"
+        ],
+        "correctAnswer": "Sem eilíft 'núna'",
+        "explanation": "Draumatíminn er hvorki fortíð, nútíð né framtíð heldur eilíft 'núna'."
+      },
+      {
+        "id": "aboriginal-mt-q2",
+        "type": "trueFalse",
+        "question": "Réttar athafnir skipta engu máli fyrir örugga för anda inn í Draumatímann.",
+        "correctAnswer": "false",
+        "explanation": "Réttar athafnir tryggja örugga för. Án þeirra verða andarnir að mokoi eða jarnpa, hættulegum draugum."
+      },
+      {
+        "id": "aboriginal-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hvað gerist við anda einstaklinga sem deyja samkvæmt trú frumbyggja?",
+        "options": [
+          "Þeir fæðast aftur sem menn",
+          "Þeir eru dæmdir fyrir gjörðir sínar",
+          "Þeir snúa aftur í Draumatímann og renna saman við forfeðraverur og land",
+          "Þeir eyðast"
+        ],
+        "correctAnswer": "Þeir snúa aftur í Draumatímann og renna saman við forfeðraverur og land",
+        "explanation": "Þegar einstaklingar deyja snúa sálir þeirra aftur í þennan eilífa sögutíma og renna saman við forfeðraverurnar og landið sjálft."
+      },
+      {
+        "id": "aboriginal-mt-q4",
+        "type": "matching",
+        "question": "Paraðu saman hugtak frumbyggja og lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Draumatíminn",
+            "right": "Tímalaus tilvera"
+          },
+          {
+            "left": "Mokoi/jarnpa",
+            "right": "Hættulegir draugar"
+          },
+          {
+            "left": "Vaxtarstaðir",
+            "right": "Landslag þar sem andar styrkja totemtegund"
+          },
+          {
+            "left": "Reykathafnir",
+            "right": "Athafnir til að leiða anda"
+          }
+        ],
+        "correctAnswer": [
+          "Draumatíminn",
+          "Tímalaus tilvera",
+          "Mokoi/jarnpa",
+          "Hættulegir draugar",
+          "Vaxtarstaðir",
+          "Landslag þar sem andar styrkja totemtegund",
+          "Reykathafnir",
+          "Athafnir til að leiða anda"
+        ],
+        "explanation": "Þetta eru lykilhugtök í trú frumbyggja Ástralíu."
+      },
+      {
+        "id": "aboriginal-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvernig líta frumbyggjar á tengsl lands og sjálfsmyndar?",
+        "options": [
+          "Land er einfaldlega eign sem menn geta átt",
+          "Landið á þig, land mótar sjálfsmyndina",
+          "Engin tenging er milli lands og anda",
+          "Aðeins ákveðnir ættbálkar tengjast landinu"
+        ],
+        "correctAnswer": "Landið á þig, land mótar sjálfsmyndina",
+        "explanation": "Orðtakið 'landið á þig' lýsir því hvernig landið mótar sjálfsmyndina, frekar en að menn eigi landsvæði."
+      },
+      {
+        "id": "aboriginal-mt-q6",
+        "type": "trueFalse",
+        "question": "Dauðabönn, svo sem að forðast nöfn og myndir af hinum látnu, eru handahófskenndar félagslegar venjur án andlegrar merkingar.",
+        "correctAnswer": "false",
+        "explanation": "Þessar takmarkanir eru taldar nauðsynlegar til að koma í veg fyrir andlega mengun eða reita anda hins látna til reiði."
+      },
+      {
+        "id": "aboriginal-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hvaða hlutverki gegna öldungar í málefnum tengdum dauðanum?",
+        "options": [
+          "Engu sérstöku hlutverki umfram aldur sinn",
+          "Aðeins skipulagningu útfara",
+          "Brú milli efnislegs og andlegs heims með helgri þekkingu",
+          "Eingöngu fjárhagslegum skyldum"
+        ],
+        "correctAnswer": "Brú milli efnislegs og andlegs heims með helgri þekkingu",
+        "explanation": "Öldungar gegna lykilhlutverki sem brú milli efnislegs og andlegs heims og búa yfir þekkingu um dauðann, athafnir og samskipti við forfeðurna."
+      },
+      {
+        "id": "aboriginal-mt-q8",
+        "type": "matching",
+        "question": "Paraðu saman svæðisbundin afbrigði og trúarhugmyndir:",
+        "pairs": [
+          {
+            "left": "Yolngu-fólkið",
+            "right": "Andar ferðast til eyjunnar Burralku"
+          },
+          {
+            "left": "Fólk í Miðeyðimörkinni",
+            "right": "Andar snúa aftur að vatnsbólum"
+          },
+          {
+            "left": "Hópar við strendur",
+            "right": "Andar ferðast yfir hafið"
+          },
+          {
+            "left": "Allir hópar",
+            "right": "Endurkoma til hins heilaga heims"
+          }
+        ],
+        "correctAnswer": [
+          "Yolngu-fólkið",
+          "Andar ferðast til eyjunnar Burralku",
+          "Fólk í Miðeyðimörkinni",
+          "Andar snúa aftur að vatnsbólum",
+          "Hópar við strendur",
+          "Andar ferðast yfir hafið",
+          "Allir hópar",
+          "Endurkoma til hins heilaga heims"
+        ],
+        "explanation": "Þótt sérstakar trúarhugmyndir séu mismunandi eftir svæðum deila allir grundvallartrúnni á endurkomu til hins heilaga heims."
+      },
+      {
+        "id": "aboriginal-mt-q9",
+        "type": "trueFalse",
+        "question": "Samtímasamfélög frumbyggja hverfa alveg frá hefðbundnum útfarasiðum í þéttbýli.",
+        "correctAnswer": "false",
+        "explanation": "Samfélögin blanda saman hefðbundnum og nútímalegum þáttum og sýna ótrúlega seiglu og nýsköpun í nútímanálgun sinni."
+      },
+      {
+        "id": "aboriginal-mt-q10",
+        "type": "multipleChoice",
+        "question": "Hvað er 'getnaðardraumur' (conception dreaming)?",
+        "options": [
+          "Draumar á meðgöngu",
+          "Áform um að eignast börn",
+          "Staðurinn þar sem andi fór inn í móðurkviðinn",
+          "Nútímaleg frjósemismeðferð"
+        ],
+        "correctAnswer": "Staðurinn þar sem andi fór inn í móðurkviðinn",
+        "explanation": "Sérhver manneskja tengist ákveðnu 'landi' í gegnum getnaðardraum, þeim stað þar sem andi hennar kom inn í móðurkviðinn."
+      }
+    ]
+  }
+}

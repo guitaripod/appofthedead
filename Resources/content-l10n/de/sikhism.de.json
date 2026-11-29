@@ -1,0 +1,469 @@
+{
+  "id": "sikhism",
+  "name": "Sikhismus",
+  "description": "Erkunde den eigenständigen Weg des Sikhismus durch die indische Kosmologie, mit Betonung der göttlichen Gnade, der Rolle des Nam Simran, des Dharam Raj und des letztendlichen Ziels Sachkhand.",
+  "icon": "khanda",
+  "color": "#DDA0DD",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "sikhism-intro",
+      "title": "Sikhismus: Der souveräne Weg und die Reise der Seele",
+      "order": 1,
+      "content": "Der Sikhismus bietet einen eigenständigen und tiefgründigen Weg durch die indische Kosmologie. Er legt großen Wert auf die göttliche Gnade (Nadar) und setzt sie über die starre, mechanische Anwendung des Karma. Zwar erkennt die Sikh-Philosophie das Konzept der Wiedergeburt an, weicht davon aber deutlich ab, indem sie die einzigartige Chance hervorhebt, die die menschliche Geburt bietet. Man glaubt, dass die Seele 8,4 Millionen Lebensformen durchwandert (eine symbolische Zahl für die Weite der Schöpfung), bevor sie die menschliche Geburt erreicht, die als einzige Form gilt, in der Nam Simran (Gedenken an den Namen Gottes oder Meditation über die göttlichen Eigenschaften) möglich ist. Diese Praxis steht im Zentrum des spirituellen Lebens der Sikhs, denn sie ermöglicht der Seele, sich aus dem Kreislauf der Wiedergeburt (Chaurasi Lakh Joon) zu befreien und mit dem Göttlichen zu verschmelzen. Der Tod wird weder an sich als gut noch als böse betrachtet, und er ist auch kein Anlass für übermäßige Trauer. Vielmehr wird er als Hukam verstanden, als göttlicher Wille, ein natürlicher und unausweichlicher Übergang, den der Schöpfer lenkt. Guru Nanak, der Begründer des Sikhismus, hat diese Sichtweise eindrucksvoll formuliert: „Die Morgenröte eines neuen Tages ist der Vorbote eines Sonnenuntergangs. Die Erde ist nicht dein dauerhaftes Zuhause.“ Dieser Satz fasst die Vergänglichkeit des irdischen Daseins zusammen und lenkt den Blick auf die spirituelle Befreiung. Der Sinn des menschlichen Lebens besteht daher darin, durch Nam Simran und ein rechtschaffenes Leben eine tiefe Beziehung zu Gott aufzubauen und die Seele auf ihre endgültige Rückkehr zu ihrem göttlichen Ursprung vorzubereiten.",
+      "keyTerms": [
+        "Nam Simran",
+        "Hukam",
+        "Dharam Raj",
+        "Sachkhand",
+        "Guru Nanak",
+        "Göttliche Gnade (Nadar)",
+        "Chaurasi Lakh Joon",
+        "Befreiung"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q1-1",
+          "type": "multipleChoice",
+          "question": "Was ist „Nam Simran“ im Sikhismus?",
+          "options": [
+            "Eine Form der Meditation",
+            "Eine Form der Bestrafung",
+            "Das Gedenken an Gott",
+            "Eine rituelle Opfergabe"
+          ],
+          "correctAnswer": "Das Gedenken an Gott",
+          "explanation": "Nam Simran ist das Gedenken an Gott, eine zentrale Praxis im Sikhismus."
+        },
+        {
+          "id": "sikhism-q1-2",
+          "type": "trueFalse",
+          "question": "Der Sikhismus betont mechanisches Karma gegenüber der göttlichen Gnade.",
+          "correctAnswer": "false",
+          "explanation": "Der Sikhismus legt großen Wert auf die göttliche Gnade (Nadar) und setzt sie über das mechanische Karma."
+        },
+        {
+          "id": "sikhism-q1-3",
+          "type": "multipleChoice",
+          "question": "Was bedeutet „Hukam“ im sikhischen Verständnis des Todes?",
+          "options": [
+            "Ein Fluch",
+            "Göttliche Strafe",
+            "Göttlicher Wille und natürlicher Übergang",
+            "Ein zufälliges Ereignis"
+          ],
+          "correctAnswer": "Göttlicher Wille und natürlicher Übergang",
+          "explanation": "Der Tod wird als „Hukam“ verstanden, als göttlicher Wille, ein natürlicher und unausweichlicher Übergang."
+        },
+        {
+          "id": "sikhism-q1-4",
+          "type": "trueFalse",
+          "question": "Im Sikhismus durchwandert die Seele vor der menschlichen Geburt eine unendliche Zahl von Lebensformen.",
+          "correctAnswer": "false",
+          "explanation": "Man glaubt, dass die Seele 8,4 Millionen Lebensformen (eine symbolische Zahl) durchwandert, bevor sie die menschliche Geburt erreicht."
+        },
+        {
+          "id": "sikhism-q1-5",
+          "type": "multipleChoice",
+          "question": "Was kündigt laut Guru Nanak die Morgenröte eines neuen Tages an?",
+          "options": [
+            "Ewiges Leben",
+            "Einen Sonnenuntergang",
+            "Das göttliche Gericht",
+            "Sofortige Befreiung"
+          ],
+          "correctAnswer": "Einen Sonnenuntergang",
+          "explanation": "Guru Nanak, der Begründer des Sikhismus, hat diese Sichtweise eindrucksvoll formuliert: „Die Morgenröte eines neuen Tages ist der Vorbote eines Sonnenuntergangs. Die Erde ist nicht dein dauerhaftes Zuhause.“"
+        },
+        {
+          "id": "sikhism-q1-6",
+          "type": "trueFalse",
+          "question": "Die menschliche Geburt ist im Sikhismus die einzige Form, die zur spirituellen Befreiung führen kann.",
+          "correctAnswer": "true",
+          "explanation": "Die menschliche Geburt gilt als die einzige Form, in der „Nam Simran“ (Gedenken an den Namen Gottes oder Meditation über die göttlichen Eigenschaften) möglich ist."
+        }
+      ]
+    },
+    {
+      "id": "sikhism-dharam-raj-seva",
+      "title": "Der Dharam Raj, das Gericht und die Gnade des Gurus",
+      "order": 2,
+      "content": "Nach dem Tod tritt die Seele in eine Übergangsphase ein, in der sie dem Dharam Raj gegenübertritt, oft als „Richter der Rechtschaffenheit“ bezeichnet, am Hof Yamas. Dieses Konzept stammt aus der hinduistisch-buddhistischen Kosmologie, wird im Sikhismus aber durch die Linse der göttlichen Gnade neu gedeutet. Anders als die strenge Buchführung über gute und schlechte Taten in anderen Traditionen wird das Gericht für einen „Sikh des Gurus“ grundlegend verwandelt. Gemeint ist jemand, der nach den Lehren der Gurus gelebt, Nam Simran praktiziert und selbstlosen Dienst (Seva) geleistet hat. Man glaubt, dass Guru Nanak selbst oder die gemeinsame Gnade der Gurus für solche Gläubigen eintritt. Dieses Eintreten ist nicht bloß symbolisch; man glaubt, dass es enormes geistiges Gewicht hat und die Last eines ganzen Lebens an angesammeltem Karma (Karam Khand) aufwiegt. Dieser tiefe Glaube unterstreicht die überragende Bedeutung von Hingabe, rechtschaffenem Leben und selbstlosem Dienst (Seva) in der sikhischen Theologie. Er macht deutlich, dass aufrichtige spirituelle Praxis und Gottes Gnade mächtiger sind als die mechanische Anhäufung karmischer Schuld. Der „Wahre Name“ bezeichnet das göttliche Wesen Gottes, das durch die Lehren der Gurus offenbart wird. Über ihn zu meditieren gilt als höchste Form der spirituellen Praxis und sichert der Seele einen friedlichen Übergang.",
+      "keyTerms": [
+        "Dharam Raj",
+        "Yamas Hof",
+        "Fürsprache Guru Nanaks",
+        "Göttliche Gnade",
+        "Wahrer Name",
+        "Seva (selbstloser Dienst)",
+        "Karam Khand (Reich des Handelns)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q2-1",
+          "type": "multipleChoice",
+          "question": "Wer tritt am Hof Yamas für die Sikhs des Gurus ein?",
+          "options": [
+            "Yama selbst",
+            "Chitragupta",
+            "Guru Nanak",
+            "Jeder heilige Mensch"
+          ],
+          "correctAnswer": "Guru Nanak",
+          "explanation": "Diejenigen, die über den Wahren Namen meditiert haben, erleben, dass Guru Nanak selbst für sie eintritt, und man glaubt, dass seine Fürsprache die Last ganzer Leben an Karma aufwiegt."
+        },
+        {
+          "id": "sikhism-q2-2",
+          "type": "trueFalse",
+          "question": "Im Sikhismus ist selbstloser Dienst (Seva) für den Weg der Seele unwichtig.",
+          "correctAnswer": "false",
+          "explanation": "Dieser tiefe Glaube unterstreicht die überragende Bedeutung von Hingabe, rechtschaffenem Leben und selbstlosem Dienst (Seva) in der sikhischen Theologie."
+        },
+        {
+          "id": "sikhism-q2-3",
+          "type": "multipleChoice",
+          "question": "Wofür steht der Dharam Raj im Sikhismus?",
+          "options": [
+            "Göttliches Mitgefühl",
+            "Göttliche Gerechtigkeit",
+            "Göttlicher Zorn",
+            "Göttliche Schöpfung"
+          ],
+          "correctAnswer": "Göttliche Gerechtigkeit",
+          "explanation": "Beim Tod tritt die Seele am Hof Yamas dem Dharam Raj (der göttlichen Gerechtigkeit) gegenüber."
+        },
+        {
+          "id": "sikhism-q2-4",
+          "type": "trueFalse",
+          "question": "Das Konzept des Karma wird im Sikhismus vollständig verworfen.",
+          "correctAnswer": "false",
+          "explanation": "Zwar erkennt die Sikh-Philosophie das Konzept der Wiedergeburt an, weicht aber deutlich ab, indem sie die einzigartige Chance hervorhebt, die die menschliche Geburt bietet."
+        },
+        {
+          "id": "sikhism-q2-5",
+          "type": "multipleChoice",
+          "question": "Was ist im Sikhismus mächtiger als die mechanische Anhäufung von Karma?",
+          "options": [
+            "Reichtum und Macht",
+            "Aufrichtige spirituelle Praxis und Gottes Gnade",
+            "Gesellschaftlicher Status",
+            "Körperliche Kraft"
+          ],
+          "correctAnswer": "Aufrichtige spirituelle Praxis und Gottes Gnade",
+          "explanation": "Dieser tiefe Glaube unterstreicht die überragende Bedeutung von Hingabe, rechtschaffenem Leben und selbstlosem Dienst (Seva) in der sikhischen Theologie. Er macht deutlich, dass aufrichtige spirituelle Praxis und Gottes Gnade mächtiger sind als die mechanische Anhäufung karmischer Schuld."
+        },
+        {
+          "id": "sikhism-q2-6",
+          "type": "trueFalse",
+          "question": "Der Wahre Name im Sikhismus bezeichnet ein geheimes Wort, das nur den Gurus bekannt ist.",
+          "correctAnswer": "false",
+          "explanation": "Der „Wahre Name“ bezeichnet das göttliche Wesen Gottes, das durch die Lehren der Gurus offenbart wird, und über ihn zu meditieren gilt als höchste Form der spirituellen Praxis."
+        }
+      ]
+    },
+    {
+      "id": "sikhism-sachkhand-realms",
+      "title": "Sachkhand und die spirituellen Reiche",
+      "order": 3,
+      "content": "Die letzten spirituellen Ziele im Sikhismus weisen Parallelen zur hinduistisch-buddhistischen Kosmologie auf, unterscheiden sich aber in wichtigen Punkten deutlich. Sachkhand, oft als „Reich der Wahrheit“ oder „Wohnstätte Gottes“ übersetzt, ist die höchste spirituelle Sphäre, die eine Seele erreichen kann. Es ersetzt das Konzept des Moksha (des Aufgehens im Absoluten), das in manchen indischen Traditionen vorkommt. Betont wird dabei nicht die Auflösung, sondern das ewige Dasein in der unmittelbaren, liebenden Gegenwart Gottes bei Bewahrung der eigenen individuellen Identität. Es ist ein Zustand tiefer Seligkeit, vollkommener Vereinigung und vollständiger Harmonie mit dem Göttlichen Willen. Im Sikhismus verläuft der Weg nach Sachkhand stufenweise und wird in verschiedenen spirituellen Stufen oder „Khands“ (Bereiche des spirituellen Strebens) beschrieben, wie sie im Japji Sahib dargelegt sind, der grundlegenden Komposition Guru Nanaks. Dazu gehören Dharam Khand (Reich der Rechtschaffenheit), Gyan Khand (Reich des Wissens), Saram Khand (Reich des Strebens und der Anstrengung) und Karam Khand (Reich der Gnade bzw. des Handelns). Jede dieser Stufen steht für ein höheres Maß an spiritueller Erkenntnis und Verbundenheit mit dem Göttlichen. Darüber hinaus werden die herkömmlichen Vorstellungen von Hölle und Himmel als dauerhafte körperliche Orte der Qual oder der Seligkeit neu gedeutet. Im Sikhismus gelten sie als vorübergehende Seinszustände oder Bewusstseinszustände, die durch die eigenen Taten (Karma) und die spirituelle Entwicklung entstehen. Eine Seele erlebt die „Hölle“ als Zustand der Trennung von Gott, als Leiden, das aus Ego und Anhaftung entspringt, während der „Himmel“ ein Zustand der Nähe und Freude ist, der aus der göttlichen Verbindung erwächst. Diese Zustände sind nicht ewig. Sie spiegeln die gegenwärtige spirituelle Reife der Seele wider und lassen weiteres Fortschreiten und Läuterung zu.",
+      "keyTerms": [
+        "Sachkhand",
+        "Moksha (sikhische Neudeutung)",
+        "Ewiges Dasein in Gottes Gegenwart",
+        "Individuelle Identität",
+        "Vorübergehende Hölle/Himmel (Seinszustände)",
+        "Japji Sahib",
+        "Dharam Khand",
+        "Gyan Khand",
+        "Saram Khand",
+        "Karam Khand"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q3-1",
+          "type": "multipleChoice",
+          "question": "Was bedeutet Sachkhand im Sikhismus?",
+          "options": [
+            "Die Auflösung der Seele",
+            "Ewiges Dasein in Gottes Gegenwart unter Bewahrung der Identität",
+            "Eine vorübergehende Hölle zur Läuterung",
+            "Ein Reich der Wiedergeburt"
+          ],
+          "correctAnswer": "Ewiges Dasein in Gottes Gegenwart unter Bewahrung der Identität",
+          "explanation": "Sachkhand (Reich der Wahrheit) ersetzt das Moksha: nicht Auflösung, sondern ewiges Dasein in Gottes Gegenwart bei Bewahrung der Identität."
+        },
+        {
+          "id": "sikhism-q3-2",
+          "type": "trueFalse",
+          "question": "Im Sikhismus ist die Hölle eine ewige Strafe.",
+          "correctAnswer": "false",
+          "explanation": "Hölle und Himmel sind vorübergehende Zustände, die durch die eigenen Taten und das eigene Bewusstsein entstehen."
+        },
+        {
+          "id": "sikhism-q3-3",
+          "type": "multipleChoice",
+          "question": "Welches dieser Elemente ist KEIN Khand (spirituelles Reich bzw. Stufe) im Sikhismus?",
+          "options": [
+            "Dharam Khand",
+            "Karma Khand",
+            "Sukh Khand",
+            "Gyan Khand"
+          ],
+          "correctAnswer": "Sukh Khand",
+          "explanation": "Zu den Khands gehören Dharam Khand, Gyan Khand, Saram Khand und Karam Khand. Sukh Khand gehört nicht dazu."
+        },
+        {
+          "id": "sikhism-q3-4",
+          "type": "trueFalse",
+          "question": "Seelen lösen ihre individuelle Identität beim Erreichen von Sachkhand vollständig auf.",
+          "correctAnswer": "false",
+          "explanation": "Sachkhand bedeutet ewiges Dasein in Gottes Gegenwart unter Bewahrung der individuellen Identität."
+        },
+        {
+          "id": "sikhism-q3-5",
+          "type": "multipleChoice",
+          "question": "In welchem Text der Sikhs werden die spirituellen Khands (Reiche) beschrieben?",
+          "options": [
+            "Nur im Guru Granth Sahib",
+            "Im Japji Sahib",
+            "Im Dasam Granth",
+            "Im Rehat Maryada"
+          ],
+          "correctAnswer": "Im Japji Sahib",
+          "explanation": "Im Sikhismus verläuft der Weg nach Sachkhand stufenweise und wird in den „Khands“ (Bereichen des spirituellen Strebens) beschrieben, wie sie im Japji Sahib dargelegt sind, der grundlegenden Komposition Guru Nanaks."
+        },
+        {
+          "id": "sikhism-q3-6",
+          "type": "trueFalse",
+          "question": "Das Erleben der „Hölle“ im Sikhismus ist ein Zustand der Trennung von Gott.",
+          "correctAnswer": "true",
+          "explanation": "Eine Seele erlebt die „Hölle“ als Zustand der Trennung von Gott, als Leiden, das aus Ego und Anhaftung entspringt."
+        }
+      ]
+    },
+    {
+      "id": "sikhism-rituals-support",
+      "title": "Sikhistische Totenrituale und Unterstützung der Gemeinschaft",
+      "order": 4,
+      "content": "Die sikhischen Totenrituale sind zutiefst spirituell. Sie sollen den friedlichen Übergang der Seele ermöglichen und zugleich Trost und Kraft für die trauernde Familie bieten. Wenn ein Mensch im Sterben liegt, ist es ein verbreiteter und tröstlicher Brauch, dass er, sofern er ein getaufter Sikh ist, einige Schlucke Amrit (geweihtes Wasser) trinkt, oder dass in seiner Gegenwart Gurbani (Hymnen aus dem Guru Granth Sahib, der heiligen Schrift) rezitiert wird. In dieser Zeit und nach dem Tod liegt der Schwerpunkt nicht auf Wehklagen, Klagegesang oder übermäßiger Trauer. Diese gelten als Ausdruck der Anhaftung, die den Weg der Seele behindert. Stattdessen steht das Kirtan (gottesdienstlicher Gesang von Gurbani) im Mittelpunkt. Dieser heilige Gesang feiert die Heimkehr der Seele zu Waheguru (Gott) und verwandelt Trauer in Annahme und spirituelle Erhebung. Der Leichnam wird in der Regel eingeäschert, was die Rückkehr der materiellen Elemente zu ihrem Ursprung symbolisiert. Diese Praxis beruht auf dem Glauben, dass der Körper nur ein vorübergehendes Gefäß ist. Seine Rückkehr zu den Elementen erlaubt dem göttlichen Funken, der Seele, ihren Weg ungehindert durch den göttlichen Willen fortzusetzen. Die Asche wird meist in einem Fluss verstreut oder begraben, oft in einer schlichten Zeremonie. Die förmliche Trauerzeit endet mit dem Akhand Path, einer ununterbrochenen Lesung des gesamten Guru Granth Sahib, die in der Regel innerhalb von 48 Stunden abgeschlossen wird. Die Lesung wird von Familienmitgliedern oder von professionellen Vorlesern übernommen. Sie gilt als kraftvoller Akt der Hingabe, der dem Verstorbenen geistiges Verdienst verschafft und den Hinterbliebenen Trost und spirituelle Stärke schenkt. Während dieser ganzen Zeit spielt die Gemeinschaft (Sangat) eine wichtige Rolle, indem sie emotionale und praktische Hilfe leistet und so das sikhische Prinzip der gemeinschaftlichen Solidarität verkörpert.",
+      "keyTerms": [
+        "Amrit (geweihtes Wasser)",
+        "Kirtan (gottesdienstlicher Gesang)",
+        "Einäscherung",
+        "Göttlicher Funke (Seele)",
+        "Gurbani",
+        "Waheguru",
+        "Akhand Path",
+        "Sangat (Gemeinschaft)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q4-1",
+          "type": "multipleChoice",
+          "question": "Was ist „Amrit“ bei sikhischen Totenritualen?",
+          "options": [
+            "Eine Art Speise",
+            "Ein heiliger Gesang",
+            "Geweihtes Wasser",
+            "Ein Totengewand"
+          ],
+          "correctAnswer": "Geweihtes Wasser",
+          "explanation": "Die sterbende Person trinkt einige Schlucke „Amrit“ (geweihtes Wasser), während Gebete erklingen."
+        },
+        {
+          "id": "sikhism-q4-2",
+          "type": "trueFalse",
+          "question": "Wehklagen ist bei sikhischen Beerdigungen ein üblicher Brauch.",
+          "correctAnswer": "false",
+          "explanation": "Wehklagen begleitet den Tod in der Regel nicht. Stattdessen feiert das „Kirtan“ (gottesdienstlicher Gesang) die Heimkehr der Seele."
+        },
+        {
+          "id": "sikhism-q4-3",
+          "type": "multipleChoice",
+          "question": "Was ist der Hauptzweck des „Kirtan“ bei sikhischen Totenritualen?",
+          "options": [
+            "Ausdruck großer Trauer",
+            "Die Seele zurückzurufen",
+            "Die Heimkehr der Seele zu feiern und spirituelle Erhebung zu schenken",
+            "Die Gäste zu beeindrucken"
+          ],
+          "correctAnswer": "Die Heimkehr der Seele zu feiern und spirituelle Erhebung zu schenken",
+          "explanation": "Das „Kirtan“ (gottesdienstlicher Gesang) feiert die Heimkehr der Seele zu Waheguru (Gott) und verwandelt Trauer in Annahme und spirituelle Erhebung."
+        },
+        {
+          "id": "sikhism-q4-4",
+          "type": "trueFalse",
+          "question": "Der „Akhand Path“ ist eine kurze, einstündige Lesung des Guru Granth Sahib.",
+          "correctAnswer": "false",
+          "explanation": "Die förmliche Trauerzeit endet mit dem „Akhand Path“, einer ununterbrochenen Lesung des gesamten Guru Granth Sahib, die in der Regel innerhalb von 48 Stunden abgeschlossen wird."
+        },
+        {
+          "id": "sikhism-q4-5",
+          "type": "multipleChoice",
+          "question": "Warum wird der Leichnam im sikhischen Brauch eingeäschert?",
+          "options": [
+            "Um die Seele zu bestrafen",
+            "Um die Auferstehung zu verhindern",
+            "Um die Rückkehr der materiellen Elemente zu symbolisieren und die Seele zu befreien",
+            "Um Begräbnisfläche zu sparen"
+          ],
+          "correctAnswer": "Um die Rückkehr der materiellen Elemente zu symbolisieren und die Seele zu befreien",
+          "explanation": "Diese Praxis beruht auf dem Glauben, dass der Körper nur ein vorübergehendes Gefäß ist. Seine Rückkehr zu den Elementen erlaubt dem göttlichen Funken, der Seele, ihren Weg ungehindert durch den göttlichen Willen fortzusetzen."
+        },
+        {
+          "id": "sikhism-q4-6",
+          "type": "trueFalse",
+          "question": "Die Sangat (Gemeinschaft) spielt im Sikhismus eine wichtige Rolle bei der Unterstützung trauernder Familien.",
+          "correctAnswer": "true",
+          "explanation": "Während dieser ganzen Zeit spielt die Gemeinschaft (Sangat) eine wichtige Rolle, indem sie emotionale und praktische Hilfe leistet und so das sikhische Prinzip der gemeinschaftlichen Solidarität verkörpert."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "sikhism-mastery",
+    "title": "Sikhismus-Abschlusstest",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "sikhism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Wozu gilt die menschliche Geburt im Sikhismus als fähig?",
+        "options": [
+          "Das Erreichen des Moksha",
+          "Das Vollziehen aufwendiger Rituale",
+          "Nam Simran (Gedenken an Gott)",
+          "Das Anhäufen großen Reichtums"
+        ],
+        "correctAnswer": "Nam Simran (Gedenken an Gott)",
+        "explanation": "Die Seele durchwandert 8,4 Millionen Lebensformen, bevor sie die menschliche Geburt erreicht, die als einzige Form zu „Nam Simran“ (Gedenken an Gott) fähig ist."
+      },
+      {
+        "id": "sikhism-mt-q2",
+        "type": "trueFalse",
+        "question": "Der Sikhismus betrachtet den Tod als böses Ereignis.",
+        "correctAnswer": "false",
+        "explanation": "Der Tod wird als Hukam verstanden, als göttlicher Wille, ein natürlicher Übergang, der weder an sich gut noch böse ist."
+      },
+      {
+        "id": "sikhism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Was bedeutet Sachkhand im Sikhismus?",
+        "options": [
+          "Die Auflösung der Seele",
+          "Ewiges Dasein in Gottes Gegenwart unter Bewahrung der Identität",
+          "Eine vorübergehende Hölle zur Läuterung",
+          "Ein Reich der Wiedergeburt"
+        ],
+        "correctAnswer": "Ewiges Dasein in Gottes Gegenwart unter Bewahrung der Identität",
+        "explanation": "Sachkhand (Reich der Wahrheit) ersetzt das Moksha: nicht Auflösung, sondern ewiges Dasein in Gottes Gegenwart bei Bewahrung der Identität."
+      },
+      {
+        "id": "sikhism-mt-q4",
+        "type": "matching",
+        "question": "Ordne das sikhische Konzept seiner Beschreibung zu:",
+        "pairs": [
+          {
+            "left": "Hukam",
+            "right": "Göttlicher Wille"
+          },
+          {
+            "left": "Dharam Raj",
+            "right": "Göttliche Gerechtigkeit"
+          },
+          {
+            "left": "Kirtan",
+            "right": "Gottesdienstlicher Gesang"
+          },
+          {
+            "left": "Amrit",
+            "right": "Geweihtes Wasser"
+          }
+        ],
+        "correctAnswer": [
+          "Hukam",
+          "Göttlicher Wille",
+          "Dharam Raj",
+          "Göttliche Gerechtigkeit",
+          "Kirtan",
+          "Gottesdienstlicher Gesang",
+          "Amrit",
+          "Geweihtes Wasser"
+        ],
+        "explanation": "Dies sind zentrale Begriffe der sikhischen Lehre und Praxis."
+      },
+      {
+        "id": "sikhism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Welche Hauptwirkung hat die Fürsprache Guru Nanaks am Hof Yamas für einen Sikh des Gurus?",
+        "options": [
+          "Sie verzögert das Gericht um 100 Jahre",
+          "Sie sichert sofortige Wiedergeburt",
+          "Sie wiegt die Last ganzer Leben an angesammeltem Karma auf",
+          "Sie gewährt nur Zugang zu vorübergehenden Himmeln"
+        ],
+        "correctAnswer": "Sie wiegt die Last ganzer Leben an angesammeltem Karma auf",
+        "explanation": "Man glaubt, dass seine Fürsprache die Last ganzer Leben an angesammeltem Karma aufwiegt."
+      },
+      {
+        "id": "sikhism-mt-q6",
+        "type": "trueFalse",
+        "question": "Der Sikhismus betrachtet Himmel und Hölle als dauerhafte körperliche Orte.",
+        "correctAnswer": "false",
+        "explanation": "Hölle und Himmel gelten als vorübergehende Zustände, die durch die eigenen Taten und das eigene Bewusstsein entstehen, nicht als dauerhafte Orte der Qual oder Seligkeit."
+      },
+      {
+        "id": "sikhism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Welche spirituelle Praxis gilt im Sikhismus als höchste, um den Kreislauf der Wiedergeburt zu durchbrechen?",
+        "options": [
+          "Das Vollziehen aufwendiger Rituale",
+          "Pilgerreisen zu heiligen Stätten",
+          "Nam Simran (Gedenken an den Namen Gottes)",
+          "Das Anhäufen materiellen Reichtums"
+        ],
+        "correctAnswer": "Nam Simran (Gedenken an den Namen Gottes)",
+        "explanation": "Die Praxis des „Nam Simran“ steht im Zentrum des sikhischen spirituellen Lebens, weil sie der Seele ermöglicht, sich aus dem Kreislauf der Wiedergeburt zu befreien."
+      },
+      {
+        "id": "sikhism-mt-q8",
+        "type": "matching",
+        "question": "Ordne die sikhische spirituelle Stufe (Khand) ihrem Konzept zu:",
+        "pairs": [
+          {
+            "left": "Dharam Khand",
+            "right": "Reich der Rechtschaffenheit"
+          },
+          {
+            "left": "Gyan Khand",
+            "right": "Reich des Wissens"
+          },
+          {
+            "left": "Saram Khand",
+            "right": "Reich des Strebens/der Anstrengung"
+          },
+          {
+            "left": "Karam Khand",
+            "right": "Reich der Gnade/des Handelns"
+          }
+        ],
+        "correctAnswer": [
+          "Dharam Khand",
+          "Reich der Rechtschaffenheit",
+          "Gyan Khand",
+          "Reich des Wissens",
+          "Saram Khand",
+          "Reich des Strebens/der Anstrengung",
+          "Karam Khand",
+          "Reich der Gnade/des Handelns"
+        ],
+        "explanation": "Dies sind die spirituellen Stufen oder „Khands“, die im Japji Sahib beschrieben werden."
+      }
+    ]
+  }
+}

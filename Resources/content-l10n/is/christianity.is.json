@@ -1,0 +1,848 @@
+{
+  "id": "christianity",
+  "name": "Kristni",
+  "description": "Kannaðu fjölbreyttar kristnar sýnir á hjálpræði og glötun, allt frá kaþólskum kenningum um himnaríki, hreinsunareld og helvíti til mótmælendaafbrigða og dulhyggju austurkirkjunnar.",
+  "icon": "cross",
+  "color": "#FFD700",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "christianity-intro",
+      "title": "Kristni: Tvöfaldur dómur eilífðarinnar",
+      "order": 1,
+      "content": "Kristni víkkaði verulega út gyðinglegar hugmyndir um líf eftir dauðann og setti fram víðtækt og djúpstætt kosmískt drama með eilífum afleiðingum. Um leið og dauðinn ber að garði gengst sálin undir það sem nefnt er Sérstakur dómur. Það er einstaklingsbundið mat þar sem sérhver gjörð, orð og hugsun sem framin var í jarðlífinu er vegin frammi fyrir Kristi. Þessi tafarlausi og persónulegi dómur ákvarðar upphafsáfangastað sálarinnar: himnaríki, hreinsunareldinn (í kaþólskri hefð) eða helvíti. Auk þessa tafarlausa dóms gerir kristin guðfræði ráð fyrir Almennum dómi, eða lokadómi, sem mun eiga sér stað við lok tímans og falla saman við endurkomu Krists og upprisu hinna dauðu. Þessi alhliða dómur mun opinbera allan umfang réttlætis og miskunnar Guðs, staðfesta sérstöku dómana og leiða til algerrar endurreisnar sköpunarinnar í „Nýjum himnum og nýrri jörð“. Á meðan Sérstaki dómurinn fjallar um einstakar sálir varðar Almenni dómurinn sameiginleg örlög mannkynsins og endanlegan sigur áætlunar Guðs.",
+      "keyTerms": [
+        "Sérstakur dómur",
+        "Almennur dómur",
+        "Hjálpræði",
+        "Glötun",
+        "Endurkoma Krists",
+        "Nýir himnar og ný jörð"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvað gerist strax eftir dauðann samkvæmt kaþólskri kenningu?",
+          "options": [
+            "Almennur dómur",
+            "Endurholdgun",
+            "Sérstakur dómur",
+            "Tortíming"
+          ],
+          "correctAnswer": "Sérstakur dómur",
+          "explanation": "Samkvæmt kaþólskri kenningu stendur sálin við dauðann frammi fyrir tafarlausum sérstökum dómi."
+        },
+        {
+          "id": "christianity-q1-2",
+          "type": "multipleChoice",
+          "question": "Hvenær er gert ráð fyrir að Almenni dómurinn eigi sér stað?",
+          "options": [
+            "Strax eftir dauðann",
+            "Við getnaðarstundu",
+            "Við lok tímans með endurkomu Krists",
+            "Aðeins fyrir ákveðna einstaklinga"
+          ],
+          "correctAnswer": "Við lok tímans með endurkomu Krists",
+          "explanation": "Almenni dómurinn mun eiga sér stað við lok tímans og falla saman við endurkomu Krists og upprisu hinna dauðu."
+        },
+        {
+          "id": "christianity-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvað metur Sérstakur dómur?",
+          "options": [
+            "Aðeins alvarlegar syndir",
+            "Aðeins hugsanir, ekki gjörðir",
+            "Sérhverja gjörð, orð og hugsun úr jarðlífinu",
+            "Aðeins síðustu augnablik fyrir dauðann"
+          ],
+          "correctAnswer": "Sérhverja gjörð, orð og hugsun úr jarðlífinu",
+          "explanation": "Sérstakur dómur er einstaklingsbundið mat þar sem sérhver gjörð, orð og hugsun sem framin var í jarðlífinu er vegin frammi fyrir Kristi."
+        },
+        {
+          "id": "christianity-q1-4",
+          "type": "trueFalse",
+          "question": "Kristni takmarkar sýn sína á líf eftir dauðann við gyðinglegar hugmyndir einar.",
+          "correctAnswer": "false",
+          "explanation": "Kristni víkkaði gyðinglega sýnina út í víðtækt kosmískt drama um hjálpræði og glötun."
+        },
+        {
+          "id": "christianity-q1-5",
+          "type": "trueFalse",
+          "question": "Almenni dómurinn mun opinbera allan umfang réttlætis og miskunnar Guðs.",
+          "correctAnswer": "true",
+          "explanation": "Almenni dómurinn mun opinbera allan umfang réttlætis og miskunnar Guðs, staðfesta sérstöku dómana og leiða til algerrar endurreisnar sköpunarinnar."
+        },
+        {
+          "id": "christianity-q1-6",
+          "type": "trueFalse",
+          "question": "Sérstakur dómur og Almennur dómur þjóna sama tilgangi.",
+          "correctAnswer": "false",
+          "explanation": "Á meðan Sérstaki dómurinn fjallar um einstakar sálir strax eftir dauðann varðar Almenni dómurinn sameiginleg örlög mannkynsins og endanlegan sigur áætlunar Guðs."
+        }
+      ]
+    },
+    {
+      "id": "christianity-catholic-heaven",
+      "title": "Kaþólskar ráðgátur: Himnaríki og sæla sýnin",
+      "order": 2,
+      "content": "Himnaríki er í kaþólskri kenningu ekki aðeins staður heldur ástand fullkomins samfélags og endalausrar gleði með Guði, Maríu mey, englunum og öllum dýrlingunum. Það er lýst sem þróun í stigveldum dýrðar, þar sem sérhver sál upplifir hið guðlega í samræmi við getu sína og verðleika. Hápunktur þessarar reynslu er Sæla sýnin, bein og milliliðalaus vitsmunaleg og andleg fundur með veru Guðs. Þessi sýn er hin æðsta uppfylling mannlegrar tilveru, seður allar þrár og leiðir til eilífrar hamingju umfram skilning dauðlegra manna. Hinir sælu í himnaríki eru sameinaðir Kristi og munu, við almenna upprisuna, upplifa endurfund sálna sinna við fullkomnaða og dýrðlega upprisna líkami. Þessir líkamar eru ódauðlegir, lausir við þjáningu og gæddir yfirnáttúrulegum eiginleikum, sem gerir kleift að eiga fullkomna og samhljóma tilveru. Samfélag dýrlinganna á himnum elur af sér fullkomna andlega samstöðu, þar sem kærleikur, gleði og skilningur er deilt meðal allra hinna hólpnu, sem lifa í sífelldri tilbeiðslu hinnar heilögu þrenningar.",
+      "keyTerms": [
+        "Himnaríki",
+        "Sæla sýnin",
+        "Samfélag dýrlinganna",
+        "Dýrðlegir líkamar",
+        "Upprisa"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q2-1",
+          "type": "multipleChoice",
+          "question": "Hver er hin æðsta uppfylling í kaþólsku himnaríki?",
+          "options": [
+            "Skynnautnir",
+            "Bein samfélag við Guð",
+            "Endurholdgun",
+            "Eilífur svefn"
+          ],
+          "correctAnswer": "Bein samfélag við Guð",
+          "explanation": "Sæla sýnin, bein samfélag við Guð, táknar hina æðstu uppfyllingu mannlegrar tilveru í kaþólsku himnaríki."
+        },
+        {
+          "id": "christianity-q2-2",
+          "type": "multipleChoice",
+          "question": "Hver af eftirfarandi lýsingum á við upprisnu líkamana í kaþólsku himnaríki?",
+          "options": [
+            "Dauðlegir og viðkvæmir fyrir þjáningu",
+            "Hverfulir og ósýnilegir",
+            "Fullkomnaðir, dýrðlegir og ódauðlegir",
+            "Ekki til, því sálirnar eru líkamslausar"
+          ],
+          "correctAnswer": "Fullkomnaðir, dýrðlegir og ódauðlegir",
+          "explanation": "Við almenna upprisuna sameinast sálirnar fullkomnuðum og dýrðlegum upprisnum líkömum, sem eru ódauðlegir og lausir við þjáningu."
+        },
+        {
+          "id": "christianity-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvers eðlis er himnaríki samkvæmt kaþólskri kenningu?",
+          "options": [
+            "Aðeins líkamlegur staður",
+            "Tímabundinn hvíldarstaður",
+            "Ástand fullkomins samfélags við Guð",
+            "Staður áframhaldandi reynslu"
+          ],
+          "correctAnswer": "Ástand fullkomins samfélags við Guð",
+          "explanation": "Himnaríki er í kaþólskri kenningu ekki aðeins staður heldur ástand fullkomins samfélags og endalausrar gleði með Guði."
+        },
+        {
+          "id": "christianity-q2-4",
+          "type": "trueFalse",
+          "question": "Í kaþólskri trú hafa sálir á himnum ófullkomna líkama.",
+          "correctAnswer": "false",
+          "explanation": "Hinir sælu búa í upprisnum líkömum, fullkomnuðum og dýrðlegum, á himnum."
+        },
+        {
+          "id": "christianity-q2-5",
+          "type": "trueFalse",
+          "question": "Samfélag dýrlinganna á himnum felur í sér fullkomna andlega samstöðu.",
+          "correctAnswer": "true",
+          "explanation": "Samfélag dýrlinganna á himnum elur af sér fullkomna andlega samstöðu, þar sem kærleikur, gleði og skilningur er deilt meðal allra hinna hólpnu."
+        },
+        {
+          "id": "christianity-q2-6",
+          "type": "trueFalse",
+          "question": "Sérhver sál á himnum upplifir dýrð Guðs á nákvæmlega sama hátt.",
+          "correctAnswer": "false",
+          "explanation": "Himnaríki er lýst sem þróun í stigveldum dýrðar, þar sem sérhver sál upplifir hið guðlega í samræmi við getu sína og verðleika."
+        }
+      ]
+    },
+    {
+      "id": "christianity-catholic-purgatory",
+      "title": "Kaþólskar ráðgátur: Hreinsunareldurinn og eldur guðlegs kærleika",
+      "order": 3,
+      "content": "Hreinsunareldurinn, sérstök kenning innan kaþólskrar trúar, er ekki skilinn sem þriðji áfangastaður heldur sem millistig hreinsunar fyrir sálir sem ætlaðar eru himnaríki en þurfa enn hreinsun af léttvægum syndum eða tímabundinni refsingu vegna iðrunarlausra dauðasynda. Þetta er ástand virkrar þjáningar, en þjáning sem fæðist af kærleika og von, ekki örvæntingu. „Eldur“ hreinsunareldsins er oft lýstur myndrænt sem umbreytandi logi guðlegs kærleika, afar sársaukafullur því hann afhjúpar ófullkomleika sálarinnar og aðskilnað hennar frá Guði, en leiðir þó að lokum til lækningar og hreinsunar. Sálir í hreinsunareldinum þrá himnaríki af svo mikilli ákefð að það hreinsar þær, og þær þjást af birtingarmynd eigin ófullkomleika. Þessi aðskilnaður frá guðlegri nærveru er bæði kvöl og nauðsynlegt skref að sælunni. Kenningin um hreinsunareldinn undirstrikar samfélagið milli Baráttukirkjunnar (þeirrar sem lifir á jörðu), Þjáningarkirkjunnar (í hreinsunareldinum) og Sigurkirkjunnar (á himnum). Hinir lifandi trúuðu geta, með bænum, messum, ölmusum og aflátum, aðstoðað og flýtt för sálnanna í hreinsunareldinum, en það er andlegt hagkerfi sem byggist á ofgnóttarverðleikum Krists og dýrlinganna. Lengd hreinsunareldsins er ákvörðuð af miskunn og réttlæti Guðs, út frá þeirri tímabundnu refsingu sem syndir kalla á, og hann lýkur við Almenna dóminn hjá öllum sálum. Hann er vitnisburður um vilja Guðs til fullkominnar heilagleika þeirra sem ganga fram fyrir hans auglit.",
+      "keyTerms": [
+        "Hreinsunareldurinn",
+        "Guðlegur kærleikur",
+        "Hreinsun",
+        "Baráttukirkjan",
+        "Þjáningarkirkjan",
+        "Aflát",
+        "Tímabundin refsing"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvers eðlis er „eldurinn“ í hreinsunareldinum?",
+          "options": [
+            "Líkamlegur eldur",
+            "Geimgeislar",
+            "Umbreytandi logi guðlegs kærleika",
+            "Eldvirkur hiti"
+          ],
+          "correctAnswer": "Umbreytandi logi guðlegs kærleika",
+          "explanation": "Hreinsunareldurinn brennur ekki með líkamlegum eldi, heldur með umbreytandi loga guðlegs kærleika."
+        },
+        {
+          "id": "christianity-q3-2",
+          "type": "multipleChoice",
+          "question": "Hvernig getur Baráttukirkjan á jörðu hjálpað sálum í hreinsunareldinum?",
+          "options": [
+            "Með því að senda þeim peninga",
+            "Með bænum, messum og aflátum",
+            "Með því að bjarga þeim líkamlega",
+            "Með því að hunsa þær"
+          ],
+          "correctAnswer": "Með bænum, messum og aflátum",
+          "explanation": "Baráttukirkjan á jörðu flýtir för þeirra með bænum, messum og aflátum."
+        },
+        {
+          "id": "christianity-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvað ákvarðar hve lengi sál dvelur í hreinsunareldinum?",
+          "options": [
+            "Tilviljun",
+            "Félagsleg staða sálarinnar á jörðu",
+            "Miskunn og réttlæti Guðs, út frá tímabundinni refsingu sem skuldað er",
+            "Fastur tími, 100 ár"
+          ],
+          "correctAnswer": "Miskunn og réttlæti Guðs, út frá tímabundinni refsingu sem skuldað er",
+          "explanation": "Lengd hreinsunareldsins er ákvörðuð af miskunn og réttlæti Guðs, út frá þeirri tímabundnu refsingu sem syndir kalla á."
+        },
+        {
+          "id": "christianity-q3-4",
+          "type": "trueFalse",
+          "question": "Sálir í hreinsunareldinum þjást vegna reiði Guðs.",
+          "correctAnswer": "false",
+          "explanation": "Sálir í hreinsunareldinum þjást ekki vegna reiði Guðs, heldur vegna eigin ófullkomleika sem verður augljós."
+        },
+        {
+          "id": "christianity-q3-5",
+          "type": "trueFalse",
+          "question": "Hreinsunareldurinn er talinn þriðji eilífi áfangastaðurinn við hlið himnaríkis og helvítis.",
+          "correctAnswer": "false",
+          "explanation": "Hreinsunareldurinn er ekki skilinn sem þriðji áfangastaður heldur sem millistig hreinsunar fyrir sálir sem ætlaðar eru himnaríki."
+        },
+        {
+          "id": "christianity-q3-6",
+          "type": "trueFalse",
+          "question": "Þjáningin í hreinsunareldinum fæðist af kærleika og von, ekki örvæntingu.",
+          "correctAnswer": "true",
+          "explanation": "Þetta er ástand virkrar þjáningar, en þjáning sem fæðist af kærleika og von, ekki örvæntingu."
+        }
+      ]
+    },
+    {
+      "id": "christianity-catholic-hell",
+      "title": "Kaþólskar ráðgátur: Helvíti og eilíf aðskilnaður",
+      "order": 4,
+      "content": "Helvíti er í kaþólskri guðfræði endanleg sjálfsútilokun frá samfélagi við Guð, endanleg afleiðing frjálslega valinnar og iðrunarlausrar dauðasyndar. Það er lýst sem algerri fjarveru Guðs, uppsprettu alls góðs, kærleika og hamingju. Þjáningin í helvíti er tvíþætt: „sársauki missisins“ (poena damni), sem er aðalkvölin af því að vera eilíflega aðskilinn frá Guði, og „skynjunarsársaukinn“ (poena sensus), sem vísar til jákvæðrar kvalar, oft lýst sem eldi. Þótt sérstakar myndir af helvíti, eins og níu hringir Dantes, séu að miklu leyti táknrænar, helst kjarni þess: eilíf og óafturkræf aðskilnaður frá uppsprettu alls góðs. Þessi aðskilnaður er ekki refsing sem óréttlátur Guð leggur á, heldur náttúruleg og réttlát afleiðing endanlegrar höfnunar skepnunnar á kærleika og náð Guðs. Kirkjan kennir að helvíti sé raunverulegt og eilíft, ástand sem þeir sem halda áfram í dauðasynd til dauðadags hafa valið frjálslega. Tilvist helvítis undirstrikar alvöru frjáls vilja mannsins og óendanlegt gildi þess tilboðs Guðs um hjálpræði. Guðfræðilegar umræður um eðli helvítis halda áfram, en kjarnakenningin staðfestir raunveruleika þess sem ástands eilífra kvala fyrir þá sem deyja óiðrandi í dauðasynd, og það er ólíkt tímabundnu hreinsuninni í hreinsunareldinum.",
+      "keyTerms": [
+        "Helvíti",
+        "Fjarvera Guðs",
+        "Sársauki missisins",
+        "Skynjunarsársaukinn",
+        "Eilíf aðskilnaður",
+        "Dauðasynd"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvað er kjarni helvítis í kaþólskri guðfræði?",
+          "options": [
+            "Tímabundin kvöl",
+            "Endurholdgun",
+            "Algjör fjarvera Guðs",
+            "Staður endurfunda"
+          ],
+          "correctAnswer": "Algjör fjarvera Guðs",
+          "explanation": "Helvíti er lýst sem algerri fjarveru Guðs."
+        },
+        {
+          "id": "christianity-q4-2",
+          "type": "multipleChoice",
+          "question": "Hvaða tvær megingerðir þjáningar eru lýstar í kaþólsku helvíti?",
+          "options": [
+            "Líkamleg og tilfinningaleg",
+            "Hugræn og andleg",
+            "Sársauki missisins og skynjunarsársaukinn",
+            "Fortíð og framtíð"
+          ],
+          "correctAnswer": "Sársauki missisins og skynjunarsársaukinn",
+          "explanation": "Kaþólskir guðfræðingar lýsa tvíþættri þjáningu: sársauka missisins (aðskilnaði frá Guði) og skynjunarsársaukanum (jákvæðri kvöl)."
+        },
+        {
+          "id": "christianity-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvernig lenda sálir í helvíti samkvæmt kaþólskri guðfræði?",
+          "options": [
+            "Með geðþóttaákvörðun Guðs",
+            "Vegna óheppni",
+            "Með því að velja frjálslega iðrunarlausa dauðasynd",
+            "Vegna smávægilegra mistaka"
+          ],
+          "correctAnswer": "Með því að velja frjálslega iðrunarlausa dauðasynd",
+          "explanation": "Helvíti er endanleg sjálfsútilokun frá samfélagi við Guð, endanleg afleiðing frjálslega valinnar og iðrunarlausrar dauðasyndar."
+        },
+        {
+          "id": "christianity-q4-4",
+          "type": "trueFalse",
+          "question": "Í kaþólskri trú er þjáningin í helvíti alltaf afturkræf.",
+          "correctAnswer": "false",
+          "explanation": "Kjarni helvítis helst: eilíf og óafturkræf aðskilnaður frá uppsprettu alls góðs."
+        },
+        {
+          "id": "christianity-q4-5",
+          "type": "trueFalse",
+          "question": "Kirkjan kennir að helvíti sé eingöngu táknrænt og ekki raunverulegt.",
+          "correctAnswer": "false",
+          "explanation": "Kirkjan kennir að helvíti sé raunverulegt og eilíft, ástand sem þeir sem halda áfram í dauðasynd til dauðadags hafa valið frjálslega."
+        },
+        {
+          "id": "christianity-q4-6",
+          "type": "trueFalse",
+          "question": "Helvíti er refsing sem Guð leggur á fremur en náttúruleg afleiðing höfnunar hans.",
+          "correctAnswer": "false",
+          "explanation": "Þessi aðskilnaður er ekki refsing sem óréttlátur Guð leggur á, heldur náttúruleg og réttlát afleiðing endanlegrar höfnunar skepnunnar á kærleika og náð Guðs."
+        }
+      ]
+    },
+    {
+      "id": "christianity-protestant",
+      "title": "Mótmælendaafbrigði um lífið eftir dauðann",
+      "order": 5,
+      "content": "Mótmælendatrú víkur verulega frá kaþólskri kenningu, einkum með því að afneita almennt hugmyndinni um hreinsunareldinn. Það gerir valið milli himnaríkis og helvítis við dauðann enn skarpara. Innan mótmælendatrúar er breitt litróf skoðana um forákvörðun og eðli hjálpræðisins. Siðbótarguðfræði, einkum kalvínismi, leggur áherslu á kenningar á borð við „tvöfalda forákvörðun“, þar sem Guð hefur frá eilífð valið suma til hjálpræðis (hina útvöldu) og aðra til glötunar, oft áður en tíminn hófst, aðeins út frá fullveldisvilja sínum en ekki á grundvelli fyrirsjáanlegra verðleika. Þetta stendur í andstöðu við arminíanisma, sem leggur áherslu á frjálsan vilja mannsins og getuna til að taka við eða hafna náð Guðs, og gerir hjálpræðið háð persónulegri trú og vali. Evangelískir kristnir leggja jafnan áherslu á persónulega ákvörðun um að taka Krist sem Drottin og frelsara sem hinn afgerandi þátt fyrir eilíf örlög, og að dauðinn leiði til tafarlausrar þýðingar til eilíf heimkynna. Sumar mótmælendaskoðanir, þótt þær séu sjaldgæfari, fela í sér „sálarsvefn“, þar sem sálin er meðvitundarlaus frá dauðanum og þar til upprisan á sér stað, eða „tortímingarkenninguna“, þar sem hinir illu eru að lokum tortímdir í stað þess að þjást af eilífum meðvituðum kvölum. Þrátt fyrir þessi afbrigði er sameiginlegur þráður sá sannfæring að dauðinn marki óafturkræf umskipti og að eilíf örlög manns séu innsigluð út frá sambandi hans við Guð á jarðlífinu, án millistigs hreinsunar.",
+      "keyTerms": [
+        "Mótmælendatrú",
+        "Tvöföld forákvörðun",
+        "Persónulegt hjálpræði",
+        "Sálarsvefn",
+        "Tortímingarkenningin",
+        "Kalvínismi",
+        "Arminíanismi"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvaða hugtak vantar almennt í trú mótmælenda um líf eftir dauðann miðað við kaþólska trú?",
+          "options": [
+            "Himnaríki",
+            "Helvíti",
+            "Sérstakur dómur",
+            "Hreinsunareldurinn"
+          ],
+          "correctAnswer": "Hreinsunareldurinn",
+          "explanation": "Mótmælendur afnema hreinsunareldinn."
+        },
+        {
+          "id": "christianity-q5-2",
+          "type": "multipleChoice",
+          "question": "Hvað er „sálarsvefn“ í sumum mótmælendaskoðunum?",
+          "options": [
+            "Eilíf meðvitundarleysi eftir dauðann",
+            "Tímabundið hvíldarástand allra sála",
+            "Sálin er meðvitundarlaus þar til upprisan á sér stað",
+            "Myndhverfing fyrir andlegt áhugaleysi"
+          ],
+          "correctAnswer": "Sálin er meðvitundarlaus þar til upprisan á sér stað",
+          "explanation": "Sumar mótmælendaskoðanir fela í sér sálarsvefn, þar sem sálin er meðvitundarlaus frá dauðanum og þar til upprisan á sér stað."
+        },
+        {
+          "id": "christianity-q5-3",
+          "type": "multipleChoice",
+          "question": "Hvað leggur arminíanismi áherslu á varðandi hjálpræðið?",
+          "options": [
+            "Forákvörðun fyrir upphaf tímans",
+            "Frjálsan vilja mannsins og getuna til að taka við eða hafna náð",
+            "Hjálpræði eingöngu fyrir verk",
+            "Sjálfvirkt hjálpræði fyrir alla"
+          ],
+          "correctAnswer": "Frjálsan vilja mannsins og getuna til að taka við eða hafna náð",
+          "explanation": "Arminíanismi leggur áherslu á frjálsan vilja mannsins og getuna til að taka við eða hafna náð Guðs, og gerir hjálpræðið háð persónulegri trú og vali."
+        },
+        {
+          "id": "christianity-q5-4",
+          "type": "trueFalse",
+          "question": "Siðbótarguðfræði leggur áherslu á einstaklingsbundið val við dauðastundina um eilíf örlög.",
+          "correctAnswer": "false",
+          "explanation": "Siðbótarguðfræði talar um tvöfalda forákvörðun, það er að sálir séu merktar til dýrðar eða glötunar fyrir upphaf tímans."
+        },
+        {
+          "id": "christianity-q5-5",
+          "type": "trueFalse",
+          "question": "Evangelískir kristnir leggja jafnan áherslu á persónulega ákvörðun um að taka Krist sem hinn afgerandi þátt fyrir eilíf örlög.",
+          "correctAnswer": "true",
+          "explanation": "Evangelískir kristnir leggja jafnan áherslu á persónulega ákvörðun um að taka Krist sem Drottin og frelsara sem hinn afgerandi þátt fyrir eilíf örlög."
+        },
+        {
+          "id": "christianity-q5-6",
+          "type": "trueFalse",
+          "question": "Allar mótmælendakirkjudeildir trúa á eilífar meðvitaðar kvalir hinna illu.",
+          "correctAnswer": "false",
+          "explanation": "Sumar mótmælendaskoðanir fela í sér tortímingarkenninguna, þar sem hinir illu eru að lokum tortímdir í stað þess að þjást af eilífum meðvituðum kvölum."
+        }
+      ]
+    },
+    {
+      "id": "christianity-orthodox",
+      "title": "Dulhyggja austurkirkjunnar: Guðvæðing og tollhúsin",
+      "order": 6,
+      "content": "Austurkirkjan í rétttrúnaði býður upp á sérstaka sýn, sem miðast við hugtakið Theosis, eða „guðvæðingu“. Það er ferlið þar sem manneskjan, í samvinnu við náð Guðs, tekur þátt í guðlegum orkum hans en varðveitir þó persónuleika sinn, verður líkari Guði, en rennur aldrei saman við veru hans. Himnaríki er því skilið sem ástand vaxandi þátttöku í ósköpuðum orkum Guðs, frekar en einfaldur landfræðilegur staður. Einstakt og oft misskilið atriði í eskatólógíu rétttrúnaðarins er hugmyndin um „tollhúsin“, eða „loftollhúsin“. Eftir dauðann er sagt að för sálarinnar til Guðs liggi um ýmis loftsvið sem stjórnað er af illum öndum. Þessir djöflar ákæra nýlátna sálina fyrir tiltekna synd og koma fram sem „tollverðir“ eða „ákærendur“. Englar eru þó nærstaddir til að verja sálina og bera fram góð verk hennar og bænir. Þessi andlega raun ákvarðar stefnu sálarinnar í átt að millibilsástandinu sínu þar til lokadómurinn kemur. Þetta er ekki staður hreinsunar eins og hreinsunareldurinn, heldur andleg þrenging þar sem tengsl sálarinnar við syndina eru afhjúpuð og mætt af illum öflum, og þar sem fyrirbæn engla og bænir hinna lifandi eru lykilatriði til öruggs ferðalags. Útkoma tollhúsanna hefur áhrif á upplifun sálarinnar fram að Almenna dóminum og upprisu líkamans, þegar endanleg örlög hennar opinberast.",
+      "keyTerms": [
+        "Rétttrúnaðarkirkjan",
+        "Theosis (guðvæðing)",
+        "Guðvæðing",
+        "Tollhúsin",
+        "Loftollhúsin",
+        "Guðlegar orkur",
+        "Lokadómur"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q6-1",
+          "type": "multipleChoice",
+          "question": "Hvað er „Theosis“ í austurkirkju rétttrúnaðarins?",
+          "options": [
+            "Tortíming",
+            "Guðvæðing",
+            "Endurholdgun",
+            "Eilífar kvalir"
+          ],
+          "correctAnswer": "Guðvæðing",
+          "explanation": "Rétttrúnaðarkirkjan sér Theosis, guðvæðingu, sem æðstu örlög mannkynsins."
+        },
+        {
+          "id": "christianity-q6-2",
+          "type": "multipleChoice",
+          "question": "Hvert er meginhlutverk „tollhúsanna“ í rétttrúnaðinum?",
+          "options": [
+            "Staður hreinsunar eins og hreinsunareldurinn",
+            "Andleg raun þar sem djöflar ákæra sálina og englar verja hana",
+            "Biðstofa fyrir himnaríki",
+            "Staður þar sem sálir velja næsta holdgerving"
+          ],
+          "correctAnswer": "Andleg raun þar sem djöflar ákæra sálina og englar verja hana",
+          "explanation": "Tollhúsin eru andleg raun þar sem djöflar ákæra nýlátna sálina fyrir tilteknar syndir á meðan englar verja hana, og ákvarða stefnu sálarinnar fram að lokadómi."
+        },
+        {
+          "id": "christianity-q6-3",
+          "type": "multipleChoice",
+          "question": "Hvað gerist í Theosis við samband mannsins við Guð?",
+          "options": [
+            "Menn renna algjörlega saman við veru Guðs",
+            "Menn tortímast",
+            "Menn taka þátt í guðlegum orkum hans en varðveita persónuleika sinn",
+            "Menn verða að sjálfstæðum guðum"
+          ],
+          "correctAnswer": "Menn taka þátt í guðlegum orkum hans en varðveita persónuleika sinn",
+          "explanation": "Í samvinnu við náð Guðs tekur manneskjan þátt í guðlegum orkum hans, varðveitir persónuleika sinn og verður líkari Guði, en rennur aldrei saman við veru hans."
+        },
+        {
+          "id": "christianity-q6-4",
+          "type": "trueFalse",
+          "question": "Í austurkirkju rétttrúnaðarins ákæra englar hina nýlátnu í tollhúsunum.",
+          "correctAnswer": "false",
+          "explanation": "Í tollhúsunum ákæra djöflar hina nýlátnu fyrir tilteknar syndir, en englar verja þá."
+        },
+        {
+          "id": "christianity-q6-5",
+          "type": "trueFalse",
+          "question": "Tollhúsin ákvarða endanleg og óafturkræf örlög sálarinnar.",
+          "correctAnswer": "false",
+          "explanation": "Útkoma tollhúsanna hefur áhrif á upplifun sálarinnar fram að Almenna dóminum og upprisu líkamans, þegar endanleg örlög hennar opinberast."
+        },
+        {
+          "id": "christianity-q6-6",
+          "type": "trueFalse",
+          "question": "Himnaríki í rétttrúnaðinum er skilið sem vaxandi þátttaka í ósköpuðum orkum Guðs.",
+          "correctAnswer": "true",
+          "explanation": "Himnaríki er skilið sem ástand vaxandi þátttöku í ósköpuðum orkum Guðs, frekar en einfaldur landfræðilegur staður."
+        }
+      ]
+    },
+    {
+      "id": "christianity-resurrection-judgment",
+      "title": "Almenna upprisan og lokadómurinn",
+      "order": 7,
+      "content": "Grundvallarhugmynd nær allra kristinna kirkjudeilda er almenn upprisa hinna dauðu, sem mun eiga sér stað við lok tímans og á undan lokadómnum (eða Almenna dómnum). Þessi kenning gerir ráð fyrir að við endurkomu Krists verði allir mannlegir einstaklingar sem nokkurn tíma hafa lifað, bæði hinir réttlátu og hinir ranglátu, reistir upp frá dauðum með líkömum sínum sem sameinast sálum þeirra á ný. Þessir upprisnu líkamar verða umbreyttir og dýrðlegir hjá hinum réttlátu, gerðir óforgengilegir og hæfir eilífu lífi í Nýjum himnum og nýrri jörð. Hjá hinum ranglátu verða upprisnu líkamarnir einnig eilífir, en ætlaðir eilífri refsingu. Eftir upprisuna fer lokadómurinn fram. Þetta er opinber og alhliða dómur, þar sem líf hvers einstaklings, þar með taldar allar huldar hugsanir og gjörðir, verður opinberað fyrir Guði og allri mannkynssögunni. Hann staðfestir sérstöku dómana, opinberar réttlæti vegna Guðs og fullkomnar sögu hjálpræðisins. Þeir sem dæmdir eru réttlátir munu ganga inn í eilíft líf í návist Guðs, en þeir sem dæmdir eru ranglátir munu mæta eilífri fordæmingu. Þessi dómur leiðir til komu „Nýju himnanna og nýju jarðarinnar“, endurnýjaðs alheims þar sem réttlæti býr og nærvera Guðs birtist að fullu meðal fólks hans, og markar hámark endurlausnaráætlunar Guðs.",
+      "keyTerms": [
+        "Almenna upprisan",
+        "Lokadómurinn",
+        "Endurkoma Krists",
+        "Nýir himnar og ný jörð",
+        "Dýrðlegir líkamar",
+        "Óforgengileiki"
+      ],
+      "xpReward": 66,
+      "questions": [
+        {
+          "id": "christianity-q7-1",
+          "type": "multipleChoice",
+          "question": "Hvenær er gert ráð fyrir að Almenna upprisan eigi sér stað?",
+          "options": [
+            "Strax eftir dauða hvers einstaklings",
+            "Við getnaðarstundu",
+            "Við lok tímans, á undan lokadóminum",
+            "Aldrei, þetta er táknrænt hugtak"
+          ],
+          "correctAnswer": "Við lok tímans, á undan lokadóminum",
+          "explanation": "Almenna upprisa hinna dauðu mun eiga sér stað við lok tímans, á undan lokadóminum (eða Almenna dóminum)."
+        },
+        {
+          "id": "christianity-q7-2",
+          "type": "multipleChoice",
+          "question": "Hver er niðurstaða lokadómsins fyrir hina réttlátu?",
+          "options": [
+            "Eilíf fordæming",
+            "Endurholdgun",
+            "Innganga í eilíft líf í návist Guðs",
+            "Tortíming"
+          ],
+          "correctAnswer": "Innganga í eilíft líf í návist Guðs",
+          "explanation": "Þeir sem dæmdir eru réttlátir munu ganga inn í eilíft líf í návist Guðs, en þeir sem dæmdir eru ranglátir munu mæta eilífri fordæmingu."
+        },
+        {
+          "id": "christianity-q7-3",
+          "type": "multipleChoice",
+          "question": "Hvers eðlis er lokadómurinn?",
+          "options": [
+            "Einkamat á hverri sál",
+            "Opinber og alhliða dómur sem opinberar allar huldar hugsanir og gjörðir",
+            "Dómur aðeins fyrir þá sem trúa ekki",
+            "Táknrænn helgisiður án raunverulegra afleiðinga"
+          ],
+          "correctAnswer": "Opinber og alhliða dómur sem opinberar allar huldar hugsanir og gjörðir",
+          "explanation": "Þetta er opinber og alhliða dómur, þar sem líf hvers einstaklings, þar með taldar allar huldar hugsanir og gjörðir, verður opinberað fyrir Guði og allri mannkynssögunni."
+        },
+        {
+          "id": "christianity-q7-4",
+          "type": "trueFalse",
+          "question": "Aðeins hinir réttlátu munu rísa upp með líkömum sínum.",
+          "correctAnswer": "false",
+          "explanation": "Allir mannlegir einstaklingar sem nokkurn tíma hafa lifað, bæði hinir réttlátu og hinir ranglátu, verða reistir upp frá dauðum með líkömum sínum, sem sameinast sálum þeirra á ný."
+        },
+        {
+          "id": "christianity-q7-5",
+          "type": "trueFalse",
+          "question": "Upprisnir líkamar hinna réttlátu verða umbreyttir og dýrðlegir.",
+          "correctAnswer": "true",
+          "explanation": "Þessir upprisnu líkamar verða umbreyttir og dýrðlegir hjá hinum réttlátu, gerðir óforgengilegir og hæfir eilífu lífi í Nýjum himnum og nýrri jörð."
+        },
+        {
+          "id": "christianity-q7-6",
+          "type": "trueFalse",
+          "question": "Lokadómurinn þjónar því að hrekja sérstöku dómana.",
+          "correctAnswer": "false",
+          "explanation": "Lokadómurinn staðfestir sérstöku dómana, opinberar réttlæti vegna Guðs og fullkomnar sögu hjálpræðisins."
+        }
+      ]
+    },
+    {
+      "id": "christianity-heaven-hell-interpretations",
+      "title": "Fjölbreyttar túlkanir á himnaríki og helvíti",
+      "order": 8,
+      "content": "Þótt kjarnahugtök himnaríkis og helvítis séu sameiginleg í kristni eru sérstakar túlkanir þeirra og myndmál mismunandi eftir kirkjudeildum og guðfræðiskólum. Himnaríki er oft lýst sem himnesk borg, endurreistur Edengarður eða einfaldlega nærvera Guðs. Sumir leggja áherslu á sameiginlega þætti, en aðrir á persónulega andlega uppfyllingu. Almennt er talið að „gleðin á himnum“ sé yfir allt jarðneskt hafin og snúist um andlega fullkomnun, tilbeiðslu og endalaust samfélag. Hvað helvíti varðar er túlkunin allt frá bókstaflegum eldkvölum til myndræns ástands algerrar aðskilnaðar frá Guði. Tortímingarkenningin, minnihlutaskoðun, gerir ráð fyrir að hinir illu séu algerlega tortímdir eftir dóminn, í stað þess að þjást af eilífum meðvituðum kvölum. Þetta stendur í andstöðu við hina hefðbundnu kenningu um eilífar meðvitaðar kvalir, sem heldur því fram að þjáning vari um alla eilífð. Alheimshyggjan, önnur minnihlutaskoðun, heldur því fram að allir verði að lokum hólpnir, þótt það feli oft í sér eftirdauðahreinsun eða leiðréttingartímabil. Þessar fjölbreyttu túlkanir endurspegla guðfræðilegar umræður um guðlegt réttlæti, frjálsan vilja mannsins og eðli kærleika Guðs. Engu að síður helst grundvallartilgangur þessara kenninga: að undirstrika mikilvægi jarðlífsins, siðferðilegra vala og trúar við ákvörðun eilífra örlaga manns, og að hvetja trúaða til réttlátrar breytni og til að taka við náð Guðs.",
+      "keyTerms": [
+        "Túlkanir á himnaríki",
+        "Túlkanir á helvíti",
+        "Tortímingarkenningin",
+        "Alheimshyggja",
+        "Eilífar meðvitaðar kvalir",
+        "Guðfræðilegar umræður"
+      ],
+      "xpReward": 66,
+      "questions": [
+        {
+          "id": "christianity-q8-1",
+          "type": "multipleChoice",
+          "question": "Hvaða túlkun á helvíti gerir ráð fyrir að hinir illu séu algerlega tortímdir eftir dóminn?",
+          "options": [
+            "Eilífar meðvitaðar kvalir",
+            "Alheimshyggja",
+            "Tortímingarkenningin",
+            "Hreinsunareldurinn"
+          ],
+          "correctAnswer": "Tortímingarkenningin",
+          "explanation": "Tortímingarkenningin, minnihlutaskoðun, gerir ráð fyrir að hinir illu séu algerlega tortímdir eftir dóminn, í stað þess að þjást af eilífum meðvituðum kvölum."
+        },
+        {
+          "id": "christianity-q8-2",
+          "type": "multipleChoice",
+          "question": "Hvað gerir alheimshyggjan ráð fyrir varðandi hjálpræðið?",
+          "options": [
+            "Aðeins fáeinir verða hólpnir",
+            "Allir verða að lokum hólpnir",
+            "Hjálpræðið byggist eingöngu á góðum verkum",
+            "Hjálpræðið næst með endurholdgun"
+          ],
+          "correctAnswer": "Allir verða að lokum hólpnir",
+          "explanation": "Alheimshyggjan, önnur minnihlutaskoðun, heldur því fram að allir verði að lokum hólpnir, þótt það feli oft í sér eftirdauðahreinsun eða leiðréttingartímabil."
+        },
+        {
+          "id": "christianity-q8-3",
+          "type": "multipleChoice",
+          "question": "Hvernig er himnaríki oft lýst í kristinni hefð?",
+          "options": [
+            "Aðeins sem líkamlegur staður með gullnum stræti",
+            "Í ýmsum myndum, þar á meðal himneskri borg, endurreistum Eden eða nærveru Guðs",
+            "Eingöngu sem ský og hörpur",
+            "Sem framhald af jarðlífinu"
+          ],
+          "correctAnswer": "Í ýmsum myndum, þar á meðal himneskri borg, endurreistum Eden eða nærveru Guðs",
+          "explanation": "Himnaríki er oft lýst sem himneskri borg, endurreistum Edengarði eða einfaldlega nærveru Guðs."
+        },
+        {
+          "id": "christianity-q8-4",
+          "type": "trueFalse",
+          "question": "Allar kristnar kirkjudeildir eru sammála um bókstaflegar eldkvalir í helvíti.",
+          "correctAnswer": "false",
+          "explanation": "Túlkanirnar eru mismunandi, allt frá bókstaflegum eldkvölum til myndræns ástands algerrar aðskilnaðar frá Guði."
+        },
+        {
+          "id": "christianity-q8-5",
+          "type": "trueFalse",
+          "question": "Gleðin á himnum er talin fyrst og fremst líkamleg unaðssemd.",
+          "correctAnswer": "false",
+          "explanation": "Almennt er talið að „gleðin á himnum“ sé yfir allt jarðneskt hafin og snúist um andlega fullkomnun, tilbeiðslu og endalaust samfélag."
+        },
+        {
+          "id": "christianity-q8-6",
+          "type": "trueFalse",
+          "question": "Þessar fjölbreyttu túlkanir hvetja samt trúaða til réttlátrar breytni.",
+          "correctAnswer": "true",
+          "explanation": "Grundvallartilgangur þessara kenninga helst: að undirstrika mikilvægi jarðlífsins, siðferðilegra vala og trúar og að hvetja trúaða til réttlátrar breytni."
+        }
+      ]
+    },
+    {
+      "id": "christianity-intercession-saints",
+      "title": "Fyrirbæn, helgigripir og lífið eftir dauðann",
+      "order": 9,
+      "content": "Í mörgum kristnum hefðum, einkum í kaþólskri trú og austurkirkju rétttrúnaðarins, gegnir fyrirbænin mikilvægu hlutverki í lífinu eftir dauðann. Trúin er sú að dýrlingar á himnum, sem eru í fullkomnu samfélagi við Guð, geti borið fram fyrirbæn fyrir þá sem enn eru á jörðu eða í hreinsunareldinum. Þetta tengist oft lotningu dýrlinga og notkun helgigripa. Helgigripir, svo sem jarðneskar leifar eða persónulegir munir dýrlinga, eru taldir halda andlegum tengslum við hina heilögu persónu og geta verið farvegir náðar Guðs eða auðveldað kraftaverk. Þótt dýrkun dýrlinga og helgigripa sé ekki bein leið til hjálpræðis er litið á hana sem leið til að nálgast Guð með þeim sem þegar hafa náð heilagleika. Í mótmælendatrú er lögð áhersla á bænir beint til Guðs fyrir milligöngu Krists og fyrirbæn dýrlinga (umfram Krist) og lotning helgigripa er almennt ekki stunduð. Þessi aðgreining sýnir mismunandi skilning á „samfélagi heilagra“ og virkni guðlegrar náðar. Sameiginleg trú allra kristinna hefða er þó sú að dauðinn slíti ekki kærleiksbönd og bænasamfélag milli trúaðra, hvort sem þeir lifa eða eru látnir, þótt einstakar aðferðir fyrirbænar séu mismunandi.",
+      "keyTerms": [
+        "Fyrirbæn dýrlinga",
+        "Helgigripir",
+        "Lotning dýrlinga",
+        "Kaþólska kirkjan",
+        "Rétttrúnaðarkirkjan",
+        "Mótmælendatrú",
+        "Samfélag heilagra"
+      ],
+      "xpReward": 66,
+      "questions": [
+        {
+          "id": "christianity-q9-1",
+          "type": "multipleChoice",
+          "question": "Hvaða kristnar hefðir stunda almennt fyrirbæn dýrlinga og lotningu helgigripa?",
+          "options": [
+            "Aðeins mótmælendatrú",
+            "Aðeins evangelísk trú",
+            "Kaþólska kirkjan og austurkirkjan",
+            "Allar kristnar kirkjudeildir jafnt"
+          ],
+          "correctAnswer": "Kaþólska kirkjan og austurkirkjan",
+          "explanation": "Í mörgum kristnum hefðum, einkum í kaþólskri trú og austurkirkju rétttrúnaðarins, gegnir fyrirbænin mikilvægu hlutverki, oft tengd lotningu dýrlinga og notkun helgigripa."
+        },
+        {
+          "id": "christianity-q9-2",
+          "type": "multipleChoice",
+          "question": "Hverju leggja mótmælendahefðir áherslu á varðandi bænir?",
+          "options": [
+            "Bænir í gegnum dýrlinga eingöngu",
+            "Bænir beint til Guðs fyrir milligöngu Krists",
+            "Lotningu helgigripa til bænar",
+            "Bænir eru ekki nauðsynlegar eftir dauðann"
+          ],
+          "correctAnswer": "Bænir beint til Guðs fyrir milligöngu Krists",
+          "explanation": "Í mótmælendatrú er lögð áhersla á bænir beint til Guðs fyrir milligöngu Krists, og fyrirbæn dýrlinga (umfram Krist) og lotning helgigripa er almennt ekki stunduð."
+        },
+        {
+          "id": "christianity-q9-3",
+          "type": "multipleChoice",
+          "question": "Hvað eru helgigripir taldir vera í kaþólskri og rétttrúnaðartrú?",
+          "options": [
+            "Töfragripir sem tryggja hjálpræði",
+            "Farvegir náðar Guðs sem geta auðveldað kraftaverk",
+            "Hreinir táknmyndir án andlegs máttar",
+            "Hlutir sem koma í stað trúarinnar"
+          ],
+          "correctAnswer": "Farvegir náðar Guðs sem geta auðveldað kraftaverk",
+          "explanation": "Helgigripir eru taldir halda andlegum tengslum við hina heilögu persónu og geta verið farvegir náðar Guðs eða auðveldað kraftaverk."
+        },
+        {
+          "id": "christianity-q9-4",
+          "type": "trueFalse",
+          "question": "Helgigripir eru taldir vera bein leið til hjálpræðis í kaþólskri trú.",
+          "correctAnswer": "false",
+          "explanation": "Þótt dýrkun dýrlinga og helgigripa sé ekki bein leið til hjálpræðis er litið á hana sem leið til að nálgast Guð með þeim sem þegar hafa náð heilagleika."
+        },
+        {
+          "id": "christianity-q9-5",
+          "type": "trueFalse",
+          "question": "Dýrlingar á himnum geta borið fram fyrirbæn fyrir þá sem eru á jörðu eða í hreinsunareldinum.",
+          "correctAnswer": "true",
+          "explanation": "Trúin er sú að dýrlingar á himnum, sem eru í fullkomnu samfélagi við Guð, geti borið fram fyrirbæn fyrir þá sem eru á jörðu eða í hreinsunareldinum."
+        },
+        {
+          "id": "christianity-q9-6",
+          "type": "trueFalse",
+          "question": "Dauðinn slítur kærleiksbönd og bænasamfélag milli trúaðra í öllum kristnum hefðum.",
+          "correctAnswer": "false",
+          "explanation": "Sameiginleg trú allra kristinna hefða er að dauðinn slíti ekki kærleiksbönd og bænasamfélag milli trúaðra, hvort sem þeir lifa eða eru látnir, þótt einstakar aðferðir fyrirbænar séu mismunandi."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "christianity-mastery",
+    "title": "Lokapróf í kristni",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "christianity-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvaða kristin hefð leggur áherslu á „Theosis“ sem æðstu örlög mannkynsins?",
+        "options": [
+          "Kaþólska kirkjan",
+          "Mótmælendatrú",
+          "Rétttrúnaðarkirkjan",
+          "Evangelísk trú"
+        ],
+        "correctAnswer": "Rétttrúnaðarkirkjan",
+        "explanation": "Rétttrúnaðarkirkjan sér Theosis, guðvæðingu, sem æðstu örlög mannkynsins."
+      },
+      {
+        "id": "christianity-mt-q2",
+        "type": "trueFalse",
+        "question": "Í kaþólskri trú þjást sálir í hreinsunareldinum vegna reiði Guðs.",
+        "correctAnswer": "false",
+        "explanation": "Þær þjást ekki vegna reiði Guðs, heldur vegna eigin ófullkomleika sem verður augljós."
+      },
+      {
+        "id": "christianity-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hvað er „Sæla sýnin“ í kaþólskri trú?",
+        "options": [
+          "Sýn af helvíti",
+          "Bein samfélag við Guð",
+          "Að sjá fyrri líf",
+          "Draumkennt ástand"
+        ],
+        "correctAnswer": "Bein samfélag við Guð",
+        "explanation": "Sæla sýnin, bein samfélag við Guð, táknar hina æðstu uppfyllingu mannlegrar tilveru."
+      },
+      {
+        "id": "christianity-mt-q4",
+        "type": "matching",
+        "question": "Paraðu hugtak kristninnar við lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Sérstakur dómur",
+            "right": "Tafarlaus dómur eftir dauðann"
+          },
+          {
+            "left": "Hreinsunareldurinn",
+            "right": "Hreinsun fyrir guðlegan kærleika"
+          },
+          {
+            "left": "Tvöföld forákvörðun",
+            "right": "Sálir merktar til dýrðar eða glötunar fyrir upphaf tímans"
+          },
+          {
+            "left": "Theosis",
+            "right": "Guðvæðing, þátttaka í guðlegum orkum Guðs"
+          }
+        ],
+        "correctAnswer": [
+          "Sérstakur dómur",
+          "Tafarlaus dómur eftir dauðann",
+          "Hreinsunareldurinn",
+          "Hreinsun fyrir guðlegan kærleika",
+          "Tvöföld forákvörðun",
+          "Sálir merktar til dýrðar eða glötunar fyrir upphaf tímans",
+          "Theosis",
+          "Guðvæðing, þátttaka í guðlegum orkum Guðs"
+        ],
+        "explanation": "Þessi hugtök sýna ólíkar nálganir kristinna hefða á lífinu eftir dauðann."
+      },
+      {
+        "id": "christianity-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvaða mótmælendahugtak lýsir því að sálin sé meðvitundarlaus þar til upprisan á sér stað?",
+        "options": [
+          "Tortímingarkenningin",
+          "Alheimshyggja",
+          "Sálarsvefn",
+          "Forákvörðun"
+        ],
+        "correctAnswer": "Sálarsvefn",
+        "explanation": "Sumar mótmælendaskoðanir fela í sér sálarsvefn, þar sem sálin er meðvitundarlaus frá dauðanum og þar til upprisan á sér stað."
+      },
+      {
+        "id": "christianity-mt-q6",
+        "type": "trueFalse",
+        "question": "Almenni dómurinn er einkamat á sálu einstaklings eftir dauðann.",
+        "correctAnswer": "false",
+        "explanation": "Almenni dómurinn er opinber og alhliða dómur sem fer fram við lok tímans."
+      },
+      {
+        "id": "christianity-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hver er tilgangur „tollhúsanna“ í rétttrúnaðinum?",
+        "options": [
+          "Staður til að safna verðleikum",
+          "Andleg raun þar sem djöflar ákæra sálina",
+          "Tímabundin paradís",
+          "Svið endurholdgunar"
+        ],
+        "correctAnswer": "Andleg raun þar sem djöflar ákæra sálina",
+        "explanation": "Tollhúsin eru andleg raun þar sem djöflar ákæra nýlátna sálina fyrir tilteknar syndir, en englar verja hana, og ákvarða stefnu sálarinnar fram að lokadómi."
+      },
+      {
+        "id": "christianity-mt-q8",
+        "type": "matching",
+        "question": "Paraðu kristið hugtak um líf eftir dauðann við lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Sársauki missisins",
+            "right": "Eilíf aðskilnaður frá Guði"
+          },
+          {
+            "left": "Nýir himnar og ný jörð",
+            "right": "Endurnýjaður alheimur þar sem réttlæti býr"
+          },
+          {
+            "left": "Fyrirbæn dýrlinga",
+            "right": "Dýrlingar á himnum biðja fyrir hinum lifandi"
+          },
+          {
+            "left": "Tortímingarkenningin",
+            "right": "Hinir illu eru algerlega tortímdir eftir dóminn"
+          }
+        ],
+        "correctAnswer": [
+          "Sársauki missisins",
+          "Eilíf aðskilnaður frá Guði",
+          "Nýir himnar og ný jörð",
+          "Endurnýjaður alheimur þar sem réttlæti býr",
+          "Fyrirbæn dýrlinga",
+          "Dýrlingar á himnum biðja fyrir hinum lifandi",
+          "Tortímingarkenningin",
+          "Hinir illu eru algerlega tortímdir eftir dóminn"
+        ],
+        "explanation": "Þessi hugtök sýna ýmsar hliðar kristinnar trúar um lífið eftir dauðann, allt frá þjáningu í helvíti til endurnýjunar sköpunarinnar og andlegra iðkana."
+      }
+    ]
+  }
+}

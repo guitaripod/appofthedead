@@ -1,0 +1,102 @@
+[
+  {
+    "id": "scholar_of_sheol",
+    "name": "Fræðimaður Seóls",
+    "description": "Ljúktu gyðingdómsleiðinni.",
+    "icon": "flag.fill",
+    "criteria": {
+      "type": "completePath",
+      "value": "judaism"
+    }
+  },
+  {
+    "id": "eternal_student",
+    "name": "Eilífðarnemandinn",
+    "description": "Ljúktu 3 trúarleiðum.",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeMultiplePaths",
+      "value": 3
+    }
+  },
+  {
+    "id": "perfect_understanding",
+    "name": "Fullkominn skilningur",
+    "description": "Fáðu 100% á hvaða meistaraprófi sem er.",
+    "icon": "medal.fill",
+    "criteria": {
+      "type": "perfectMasteryTest",
+      "value": 1
+    }
+  },
+  {
+    "id": "wisdom_seeker",
+    "name": "Leitandi visku",
+    "description": "Aflaðu 1000 XP alls.",
+    "icon": "star.fill",
+    "criteria": {
+      "type": "totalXP",
+      "value": 1000
+    }
+  },
+  {
+    "id": "cosmic_explorer",
+    "name": "Alheimskönnuður",
+    "description": "Ljúktu 5 trúarleiðum.",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeMultiplePaths",
+      "value": 5
+    }
+  },
+  {
+    "id": "afterlife_master",
+    "name": "Meistari annars lífs",
+    "description": "Ljúktu öllum trúarleiðum.",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeAllPaths",
+      "value": true
+    }
+  },
+  {
+    "id": "quiz_whiz",
+    "name": "Spurningasnillingur",
+    "description": "Svaraðu 50 spurningum rétt.",
+    "icon": "checkmark.circle.fill",
+    "criteria": {
+      "type": "correctQuestions",
+      "value": 50
+    }
+  },
+  {
+    "id": "first_step",
+    "name": "Fyrsta skrefið",
+    "description": "Ljúktu fyrstu lexíunni þinni.",
+    "icon": "book.fill",
+    "criteria": {
+      "type": "completeLesson",
+      "value": 1
+    }
+  },
+  {
+    "id": "enlightened_one",
+    "name": "Upplýstur",
+    "description": "Aflaðu 500 XP alls.",
+    "icon": "star.fill",
+    "criteria": {
+      "type": "totalXP",
+      "value": 500
+    }
+  },
+  {
+    "id": "journey_through_duat",
+    "name": "Ferðin um Duat",
+    "description": "Ljúktu egypsku leiðinni um líf eftir dauðann.",
+    "icon": "flag.fill",
+    "criteria": {
+      "type": "completePath",
+      "value": "egyptian-afterlife"
+    }
+  }
+]

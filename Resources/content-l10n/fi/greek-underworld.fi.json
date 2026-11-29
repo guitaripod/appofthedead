@@ -1,0 +1,730 @@
+{
+  "id": "greek-underworld",
+  "name": "Kreikkalainen alamaailma",
+  "description": "Matka varjoisaan kreikkalaiseen alamaailmaan, jota hallitsee Hades. Matkalla ylitetään Styx, kohdataan Kerberos ja tutustutaan eri valtakuntiin asfodeloksen niityistä Elysioniin ja Tartarokseen.",
+  "icon": "owl",
+  "color": "#6A0DAD",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "greek-intro",
+      "title": "Kreikkalainen alamaailma: Hadeksen valtakuntaan väistämätön matka",
+      "order": 1,
+      "content": "Kreikkalainen mytologia kuvasi kuoleman jälkeisen elämän ei tuomion paikkana abrahamilaisessa mielessä, vaan varjoisana ja väistämättömänä valtakuntana, jossa kaikki sielut maallisista teoistaan riippumatta muuttuivat kalpeiksi, aineettomiksi varjoiksi entisestä itsestään. Elämästä kuolemaan siirtymän käynnisti Thanatos, kuoleman personifikaatio, joka kuvattiin usein lempeänä siivekkäänä nuorukaisena ja joka oli unen, Hypnoksen, veli. Hänen tehtävänsä oli katkaista ”hopeanuora”, joka sitoi sielun fyysiseen ruumiiseen, mikä oli useimmille rauhallinen teko. Sotureille, jotka kohtasivat väkivaltaisen kuoleman taistelukentällä, odotti kuitenkin raaempi saattaja: keret. Nämä pelottavat, pimeät henget kuvattiin veriterävin kynsin ja siivin. Ne nauttivat väkivaltaisesta kuolemasta ja join kiihkeästi kuolevien verta ja raahasivat sieluja väkivaltaisesti Hadeksen valtakuntaan. Kun sielu oli erotettu ruumiista, sitä ohjasi Hermes Psykopompos, ”sielujen saattaja”. Jumalallisena sanansaattajana Hermes laskeutui kuolevaisten maailmaan johdattamaan vainajan kiemurtelevia polkuja ja piilotettuja sisäänkäyntejä pitkin Styx-joen rannoille. Joki oli läpäisemätön raja elävien maailman ja kuolleiden laajan, synkän valtakunnan välillä. Matkan tämä alkuvaihe osoitti kuoleman yleismaailmallisuuden: kukaan kuolevainen, sankari tai tavallinen ihminen, ei ollut vapaa astumasta Hadeksen valtakuntaan.",
+      "keyTerms": [
+        "Hades",
+        "Thanatos",
+        "Keret",
+        "Hermes Psykopompos",
+        "Styx-joki",
+        "Psyyke",
+        "Hopeanuora",
+        "Hypnos"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q1-1",
+          "type": "multipleChoice",
+          "question": "Mikä oli Thanatoksen tehtävä?",
+          "options": [
+            "Ohjata sieluja",
+            "Katkaista sielun hopeanuora",
+            "Kiduttaa vainajia",
+            "Vartioida Hadeksen portteja"
+          ],
+          "correctAnswer": "Katkaista sielun hopeanuora",
+          "explanation": "Kuolema alkoi, kun Thanatos, unen lempeä veli, katkaisi sielun hopeanuoran."
+        },
+        {
+          "id": "greek-q1-2",
+          "type": "trueFalse",
+          "question": "Kreikkalainen kuoleman jälkeinen elämä oli eloisa ja värikäs valtakunta.",
+          "correctAnswer": "false",
+          "explanation": "Kreikkalainen mytologia kuvasi kuoleman jälkeisen elämän harmaina sävyinä, varjoisana valtakuntana, jossa sekä sankarit että pelkurit muuttuivat kalpeiksi varjoiksi entisestä itsestään."
+        },
+        {
+          "id": "greek-q1-3",
+          "type": "multipleChoice",
+          "question": "Kuka vastasi vainajien johdattamisesta Styx-joelle?",
+          "options": [
+            "Thanatos",
+            "Kharon",
+            "Hermes Psykopompos",
+            "Kerberos"
+          ],
+          "correctAnswer": "Hermes Psykopompos",
+          "explanation": "Hermes Psykopompos johdatti sitten vainajat Styx-joen rannoille, elävien ja kuolleiden maailmojen rajalle."
+        },
+        {
+          "id": "greek-q1-4",
+          "type": "trueFalse",
+          "question": "Kerit olivat lempeitä henkiä, jotka johdattivat kaikki sielut Hadekseen.",
+          "correctAnswer": "false",
+          "explanation": "Sotureille väkivaltainen kuolema saattoi houkutella keret, pimeitä henkiä, jotka söivät verta ja raahasivat sieluja Hadekseen."
+        },
+        {
+          "id": "greek-q1-5",
+          "type": "multipleChoice",
+          "question": "Mikä oli kreikankielinen sana sielulle?",
+          "options": [
+            "Eidolon",
+            "Psyyke",
+            "Pneuma",
+            "Soma"
+          ],
+          "correctAnswer": "Psyyke",
+          "explanation": "Kun sielu, eli ”psyyke”, oli erotettu ruumiista, sitä ohjasi Hermes Psykopompos."
+        },
+        {
+          "id": "greek-q1-6",
+          "type": "trueFalse",
+          "question": "Thanatos ja Hypnos olivat veljiä kreikkalaisessa mytologiassa.",
+          "correctAnswer": "true",
+          "explanation": "Thanatos, kuoleman personifikaatio, kuvattiin usein lempeänä siivekkäänä nuorukaisena, joka oli unen, Hypnoksen, veli."
+        }
+      ]
+    },
+    {
+      "id": "greek-rivers-charon",
+      "title": "Alamaailman joet ja Kharonin maksu",
+      "order": 2,
+      "content": "Alamaailman monimutkaista maantiedettä määrittivät viisi mystistä jokea, joilla kullakin oli omat ominaisuutensa ja merkityksensä. Kuuluisin niistä oli Styx, jonka nimi tarkoittaa kirjaimellisesti ”vihaa”. Se oli synkkä ja pyörteinen virta, joka muodosti Hadeksen valtakunnan pääasiallisen rajan. Joki oli niin pyhä ja loukkaamaton, että jopa olympolaiset jumalat vannoivat sen vesien päällä vaikeimmat valansa, ja jokaista, joka uskalsi rikkoa lupauksensa, odotti kohtalokas seuraus. Styxin toisella puolella, tai joidenkin kertomusten mukaan sen sivujoen Akeronin (”murheen joki”) takana, asui Kharon, synkkä ja vanha lauttamies. Pitkä ja rento parta sekä repaleinen viitta tekivät hänestä ainoan sielujen kuljettajan. Palvelusta oli kuitenkin maksettava tiukka hinta: obolos, yksi kolikko, joka asetettiin vainajan silmille tai suuhun hautajaisriittien aikana. Tämä hautaustapa oli ratkaiseva, sillä ne onnettomat sielut, jotka saapuivat joen rannalle ilman vaadittua maksua, tuomittiin vaeltamaan sen autioilla rannoilla tuskallisen sata vuotta, jatkuvasti kaivaten kulkuluvan perään. Se oli todella tuskallinen kohtalo. Muita tärkeitä jokia olivat Lete, ”unohduksen joki”, jonka vedet, jos niitä joi, pyyhkivät peruuttamattomasti pois kaikki muistot kuolevaisesta elämästä ja tarjosivat joillekin varjoille surumielisen rauhan. Flegetonti, ”tulen joki”, hehkui sulan tulen voimalla ja virtasi suoraan Tartaroksen syvimpään kuiluun, toimien tulisena rajana. Lopuksi Kokytos, ”valituksen joki”, sanottiin muodostuvan kadotettujen ja surullisten sielujen loputtomista kyynelistä ja valituksista, jotka oli tuomittu sen rannoille, ja se lisäsi alamaailman vallitsevaa synkkyyttä.",
+      "keyTerms": [
+        "Styx",
+        "Akeron",
+        "Lete",
+        "Flegetonti",
+        "Kokytos",
+        "Kharon",
+        "Obolos",
+        "Vala",
+        "Hautaustapa"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q2-1",
+          "type": "multipleChoice",
+          "question": "Mikä oli Lete-joen tarkoitus?",
+          "options": [
+            "Polttaa sieluja",
+            "Pyyhkiä pois kuolevaisten muistot",
+            "Kuljettaa sieluja yli",
+            "Tarjota parantavaa vettä"
+          ],
+          "correctAnswer": "Pyyhkiä pois kuolevaisten muistot",
+          "explanation": "Lete on unohduksen joki, joka pyyhkii pois kuolevaisen elämän muistot."
+        },
+        {
+          "id": "greek-q2-2",
+          "type": "trueFalse",
+          "question": "Kharon hyväksyi minkä tahansa maksutavan kulkuluvasta.",
+          "correctAnswer": "false",
+          "explanation": "Kharon vaati obolosta, kolikkoa kulkuluvasta."
+        },
+        {
+          "id": "greek-q2-3",
+          "type": "multipleChoice",
+          "question": "Mitä jokea jumalat käyttivät peruuttamattomien valojensa vannomiseen?",
+          "options": [
+            "Akeron",
+            "Lete",
+            "Flegetonti",
+            "Styx"
+          ],
+          "correctAnswer": "Styx",
+          "explanation": "Styx (viha, jolla jumalat vannoivat peruuttamattomia valoja)."
+        },
+        {
+          "id": "greek-q2-4",
+          "type": "trueFalse",
+          "question": "Ilman obolosta olevat sielut pääsivät lyhyen odotuksen jälkeen heti kulkuun.",
+          "correctAnswer": "false",
+          "explanation": "Ne, joilla ei ollut maksua, vaelsivat rannoilla sata vuotta. Siksi kreikkalaiset asettivat kolikoita kuolleittensa silmille tai suuhun."
+        },
+        {
+          "id": "greek-q2-5",
+          "type": "multipleChoice",
+          "question": "Mikä joki tunnettiin ”tulen jokena”?",
+          "options": [
+            "Styx",
+            "Kokytos",
+            "Flegetonti",
+            "Lete"
+          ],
+          "correctAnswer": "Flegetonti",
+          "explanation": "Flegetonti, ”tulen joki”, hehkui sulan tulen voimalla ja virtasi suoraan Tartaroksen syvimpään kuiluun."
+        },
+        {
+          "id": "greek-q2-6",
+          "type": "trueFalse",
+          "question": "Kokytos-joki muodostui kadotettujen kyynelistä.",
+          "correctAnswer": "true",
+          "explanation": "Lopuksi Kokytos, ”valituksen joki”, sanottiin muodostuvan kadotettujen ja surullisten sielujen loputtomista kyynelistä ja valituksista."
+        }
+      ]
+    },
+    {
+      "id": "greek-cerberus",
+      "title": "Kerberos: sulkujen horjumaton vartija",
+      "order": 3,
+      "content": "Jokien ja lauttamiehen maksun takana, alamaailman varsinaisella kynnyksellä, seisoi pelottava vartija: Kerberos. Tämä hirviömäinen kolmipäinen koira oli pelottavien jättiläisten Typhonin ja Echidnan jälkeläinen. Samat vanhemmat synnyttivät myös Lernaian hydran ja Khimaiiran. Kerberos oli Hadeksen uskollinen ja pelottava vahtikoira. Hänen pääasiallinen tehtävänsä ei ollut estää uusien sielujen saapumista, sillä kuolema oli kaikille kuolevaisille väistämätön matka. Hänen valtavana tehtävänään oli varmistaa, ettei kukaan sisään päästetty sielu koskaan pääsisi takaisin elävien maailmaan. Toisaalta hänen tehtävänsä oli estää elävää kuolevaista tunkeutumasta kuolleiden pyhään valtakuntaan ilman lupaa. Hänen kolme päätään eivät olleet pelkkää pelottavaa ulkonäköä. Kullakin päällä oli oma kykynsä, minkä ansiosta hän pystyi havaitsemaan menneisyyden, nykyisyyden ja tulevaisuuden samanaikaisesti. Tämä kaikkitietävä valppaus teki petoksesta täysin mahdotonta, sillä mikään juoni tai naamio ei päässyt hänen havainnoistaan läpi. Harva uskalsi edes lähestyä hänen luolaansa, ja vielä harvempi elävä sankari onnistui ohittamaan hänet. Kuuluisat hahmot, kuten Orfeus, jonka lumoava musiikki kykeni rauhoittamaan jopa villeimmät pedot, onnistuivat lumoamaan Kerberoksen tilapäiseen uneen. Herakles suoritti kahdennentoista ja viimeisen työnsä kohtaamalla koiran suoraan ja alistamalla hänet puhtaalla voimalla. Hän raahasi koiran hetkellisesti maan päälle todisteeksi sankaritekonsa onnistumisesta. Nämä harvinaiset tapaukset korostivat vain Kerberoksen ylivoimaista voimaa ja horjumatonta sitoutumista vartijan tehtäväänsä, ja ne vahvistivat hänen maineensa perimmäisenä esteenä kaikille yrityksille palata kuoleman otteesta.",
+      "keyTerms": [
+        "Kerberos",
+        "Kolmipäinen koira",
+        "Orfeus",
+        "Herakles",
+        "Typhon",
+        "Echidna",
+        "Vartija",
+        "Paon estäminen"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q3-1",
+          "type": "multipleChoice",
+          "question": "Mikä oli Kerberoksen pääasiallinen tehtävä?",
+          "options": [
+            "Ohjata sieluja Hadekseen",
+            "Estää sieluja pakenemasta alamaailmasta",
+            "Tuomita vainajat",
+            "Kuljettaa sieluja joen yli"
+          ],
+          "correctAnswer": "Estää sieluja pakenemasta alamaailmasta",
+          "explanation": "Kolmipäinen Kerberos vartioi portteja, ei pitääkseen sieluja ulkona vaan estääkseen niiden pakenemisen."
+        },
+        {
+          "id": "greek-q3-2",
+          "type": "trueFalse",
+          "question": "Kuolevaiset pettivät Kerberoksen helposti.",
+          "correctAnswer": "false",
+          "explanation": "Jokainen pää näki menneisyyteen, nykyisyyteen ja tulevaisuuteen, mikä teki petoksesta Kerberokselle mahdotonta."
+        },
+        {
+          "id": "greek-q3-3",
+          "type": "multipleChoice",
+          "question": "Keitä Kerberoksen vanhemmat olivat?",
+          "options": [
+            "Hades ja Persefone",
+            "Zeus ja Hera",
+            "Typhon ja Echidna",
+            "Kronos ja Rhea"
+          ],
+          "correctAnswer": "Typhon ja Echidna",
+          "explanation": "Tämä hirviömäinen kolmipäinen koira oli pelottavien jättiläisten Typhonin ja Echidnan jälkeläinen."
+        },
+        {
+          "id": "greek-q3-4",
+          "type": "trueFalse",
+          "question": "Kerberoksen pääasiallinen tehtävä oli estää uusia sieluja pääsemästä alamaailmaan.",
+          "correctAnswer": "false",
+          "explanation": "Kerberoksen pääasiallinen tehtävä ei ollut estää uusien sielujen saapumista. Hänen valtavana tehtävänään oli varmistaa, ettei kukaan sisään päästetty sielu koskaan pääsisi pakenemaan."
+        },
+        {
+          "id": "greek-q3-5",
+          "type": "multipleChoice",
+          "question": "Miten Herakles voitti Kerberoksen kahdennentoista työnsä aikana?",
+          "options": [
+            "Lumoavalla musiikilla",
+            "Taikajuomalla",
+            "Puhtaalla voimalla",
+            "Älykkäillä naamioilla"
+          ],
+          "correctAnswer": "Puhtaalla voimalla",
+          "explanation": "Herakles suoritti kahdennentoista ja viimeisen työnsä kohtaamalla koiran suoraan ja alistamalla hänet puhtaalla voimalla."
+        },
+        {
+          "id": "greek-q3-6",
+          "type": "trueFalse",
+          "question": "Kerberoksen kolme päätä pystyivät näkemään menneisyyden, nykyisyyden ja tulevaisuuden samanaikaisesti.",
+          "correctAnswer": "true",
+          "explanation": "Kolme päätä eivät olleet pelkkää pelottavaa ulkonäköä. Kullakin päällä oli oma kykynsä, minkä ansiosta hän pystyi havaitsemaan menneisyyden, nykyisyyden ja tulevaisuuden samanaikaisesti."
+        }
+      ]
+    },
+    {
+      "id": "greek-erebus-asphodel",
+      "title": "Erebos ja harmaat asfodeloksen niityt",
+      "order": 4,
+      "content": "Kun Kerberos oli ohitettu, sielut saapuivat laajalle Erebos-alueelle, jota pidetään usein alamaailman ulkoeteisenä. Tämä hämärä ja varjoisa valtakunta oli paikka, jossa vastikään kuolleet odottivat tuomiota kolmelta alamaailman tuomarilta: Minokselta, Rhadamanthyksiltä ja Aiakokselta, jotka olivat Zeuksen poikia ja punnitsivat heidän maallista elämäänsä. Tuomion lisäksi Erebos toimi myös synkkänä asuinpaikkana tietyille sieluille, jotka olivat kuolleet ennenaikaisesti tai vääryydellä. Tähän kuuluivat ennen aikojaan viedyt lapset, itsensä surmanneet, jotka olivat uhmanneet kuolemaa, ja vääryydellä teloitetut, joiden kohtalo katkesi traagisesti. Suurimman osan sieluista maisemana oli laaja asfodeloksen niitty, käsittämättömän suuri ja piirteetön tasanko, jota peittivät haamumaiset, kalpeat asfodeloskukat. Täällä tavalliset sielut, jotka eivät olleet poikkeuksellisen hyveellisiä eivätkä mielettömän pahoja, vaelsivat päämäärättöminä. He olivat heikkoja ja velttoja kaikuja entisestä itsestään, joilta puuttui vahva tunne ja selkeä persoonallisuus ja jotka oli tuomittu ikuiseen harmaaseen yksitoikkoisuuteen. Heidän olemassaolonsa oli jatkuvaa unohduksen ja hiljaisen epätoivon tilaa, mikä oli jyrkässä ristiriidassa siihen eloisaan elämään, jonka he olivat aiemmin tunteneet. Homeroksen Odysseiassa sankari Odysseus kohtasi tämän surkean varjojoukon matkallaan alamaailmaan. Puhuakseen heidän kanssaan ja saadakseen ennustuksia hänen täytyi suorittaa uhritoimitus, jossa varjot joivat uhrattua verta. Tämä teko palautti hetkeksi heidän muistinsa, ja he pystyivät puhumaan jollakin tavoin entisen itsensä kaltaisesti. Se osoitti, kuinka perusteellisesti identiteetti ja elinvoima olivat tässä valtakunnassa kadonneet.",
+      "keyTerms": [
+        "Erebos",
+        "Asfodeloksen niityt",
+        "Odysseus",
+        "Varjot",
+        "Minos",
+        "Rhadamanthys",
+        "Aiakos",
+        "Tuomio",
+        "Ennenaikainen kuolema",
+        "Yksitoikkoisuus"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q4-1",
+          "type": "multipleChoice",
+          "question": "Kuka viipyi Erebos-alueella?",
+          "options": [
+            "Vain sankarit",
+            "Vain jumalattomat",
+            "Ne, jotka kuolivat ennen aikojaan",
+            "Jumalat"
+          ],
+          "correctAnswer": "Ne, jotka kuolivat ennen aikojaan",
+          "explanation": "Täällä asuivat ne, jotka kuolivat ennen aikojaan: lapset, itsemurhan tehneet ja vääryydellä teloitetut."
+        },
+        {
+          "id": "greek-q4-2",
+          "type": "trueFalse",
+          "question": "Asfodeloksen niityt olivat eloisa paratiisi.",
+          "correctAnswer": "false",
+          "explanation": "Sielut elivät täällä heikkoina kaikuina ja viettivät ikuisuuden harmaassa yksitoikkoisuudessa."
+        },
+        {
+          "id": "greek-q4-3",
+          "type": "multipleChoice",
+          "question": "Mitä asfodeloksen niittyjen varjojen piti juoda, jotta ne muistaisivat elämän tuntemuksia?",
+          "options": [
+            "Vettä Lete-joesta",
+            "Jumalten nektaria",
+            "Uhrattua verta",
+            "Viiniä"
+          ],
+          "correctAnswer": "Uhrattua verta",
+          "explanation": "Kun Odysseus vieraili alamaailmassa, nämä varjot joivat halukkaasti uhrattua verta, jotta ne muistaisivat hetkeksi elämän tuntemuksia."
+        },
+        {
+          "id": "greek-q4-4",
+          "type": "trueFalse",
+          "question": "Erebos oli kaikkien sielujen lopullinen määränpää.",
+          "correctAnswer": "false",
+          "explanation": "Erebos toimi sisääntuloeteisenä, jossa sielut odottivat tuomiota."
+        },
+        {
+          "id": "greek-q4-5",
+          "type": "multipleChoice",
+          "question": "Keitä olivat kolme alamaailman tuomaria?",
+          "options": [
+            "Zeus, Poseidon ja Hades",
+            "Minos, Rhadamanthys ja Aiakos",
+            "Thanatos, Hypnos ja Morfeus",
+            "Kloto, Lakhesis ja Atropos"
+          ],
+          "correctAnswer": "Minos, Rhadamanthys ja Aiakos",
+          "explanation": "Tämä hämärä ja varjoisa valtakunta oli paikka, jossa vastikään kuolleet odottivat tuomiota kolmelta tuomarilta: Minokselta, Rhadamanthyksiltä ja Aiakokselta, jotka olivat Zeuksen poikia."
+        },
+        {
+          "id": "greek-q4-6",
+          "type": "trueFalse",
+          "question": "Asfodeloksen niittyjen varjot säilyttivät täyden persoonallisuutensa ja tunteensa.",
+          "correctAnswer": "false",
+          "explanation": "Ne olivat heikkoja, velttoja kaikuja entisestä itsestään, joilta puuttui vahva tunne ja selkeä persoonallisuus, ja jotka oli tuomittu ikuiseen harmaaseen yksitoikkoisuuteen."
+        }
+      ]
+    },
+    {
+      "id": "greek-elysium-tartarus",
+      "title": "Elysion ja Tartaros: palkinnon ja rangaistuksen valtakunnat",
+      "order": 5,
+      "content": "Vaikka asfodeloksen niityt olivat useimpien sielujen asuinpaikka, kreikkalainen alamaailma sisälsi myös erillisiä palkinnon ja rangaistuksen valtakuntia. Elysion, joka tunnetaan myös nimellä Elysionin kentät, oli autuas paratiisi, joka oli varattu sankareille, poikkeuksellisen hyveellisille ja jumalten suosimille. Se oli ikuisen kevään valtakunta, jonka valaisi pehmeä valo ja jossa vainajat nauttivat loputtomista iloista: juhlimisesta, musiikin soittamisesta, urheilukilpailuista ja rauhallisesta levosta. Osa myyteistä sijoitti Elysionin maan läntiseen reunaan, kaukaiseksi paratiisiksi, johon laskeva aurinko kosketti. Toiset taas asettivat sen syvälle alamaailman sisään valoisana vastapainona ympäröivälle synkkyydelle. Todella siunatuille ja kolmesti syntyneille odotti vielä korkeampi kohtalo: Autuuden saaret. Ne olivat ihanteellisia saaria, kaukana kuolevaisten kärsimyksistä, ja näissä poikkeuksellisissa sieluissa hallitsi oma täydellinen paratiisinsa vertaansa vailla olevan rauhan ja ilon olemassaolossa. Elysionin vastakohtana oli Tartaros, alamaailman syvin ja pimein kuilu, joka ulottui maan alle syvemmälle kuin Hades itse. Tämä kuilu toimi vankilana ennen kaikkea kukistetuille titaaneille, muinaisille alkujumalille, jotka olivat sotineet olympolaisia vastaan, sekä kuolevaisten pahimmille ja jumalattomimmille sieluille. Tartaroksen rangaistukset olivat ikuisia, ja ne oli räätälöity rikoksen mukaan, mikä heijasti syvää kosmista ironiaa. Kuuluisia asukkaita olivat Tantalos, jota ikuisesti kidutti sammumaton nälkä ja jano, ja ruoka ja vesi olivat aina juuri ulottumattomissa. Sisyfos tuomittiin ikuiseen sisyfosmaiseen työhön, jossa hän työnsi suurta kiveä ylämäkeen vain nähdäkseen sen vierivän takaisin alas juuri ennen huippua. Ixion, joka uskalsi himoita Heraa, sidottiin ikuisesti pyörivään tulipyörään, joka paloi ja kiersi loputtomasti. Nämä tunnetut kidutukset toimivat kauhistuttavina varoituksina ylimielisyyttä ja jumalattomuutta vastaan ja havainnollistivat jumalallisen järjestyksen uhmaamisen vakavia ja ikuisia seurauksia.",
+      "keyTerms": [
+        "Elysion",
+        "Autuuden saaret",
+        "Tartaros",
+        "Tantalos",
+        "Sisyfos",
+        "Ixion",
+        "Hyveellinen",
+        "Titaanit",
+        "Kosminen ironia",
+        "Ikuinen rangaistus"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q5-1",
+          "type": "multipleChoice",
+          "question": "Kuka otettiin vastaan Elysionissa?",
+          "options": [
+            "Vain jumalattomat",
+            "Tavalliset sielut",
+            "Sankarit ja hyveelliset",
+            "Titaanit"
+          ],
+          "correctAnswer": "Sankarit ja hyveelliset",
+          "explanation": "Elysion (tai Elysionin kentät) otti vastaan sankarit ja hyveelliset."
+        },
+        {
+          "id": "greek-q5-2",
+          "type": "trueFalse",
+          "question": "Tartaros oli tilapäisen puhdistumisen paikka.",
+          "correctAnswer": "false",
+          "explanation": "Tartaros oli vankila titaaneille ja pahimmille sieluille, ja siellä rangaistukset olivat ikuisia."
+        },
+        {
+          "id": "greek-q5-3",
+          "type": "multipleChoice",
+          "question": "Kuka tuomittiin ikuisesti työntämään kiveä ylämäkeen Tartaroksessa?",
+          "options": [
+            "Tantalos",
+            "Ixion",
+            "Sisyfos",
+            "Orfeus"
+          ],
+          "correctAnswer": "Sisyfos",
+          "explanation": "Sisyfos tuomittiin työntämään kiveään ikuisesti."
+        },
+        {
+          "id": "greek-q5-4",
+          "type": "multipleChoice",
+          "question": "Millainen oli Elysionin tyypillinen ympäristö?",
+          "options": [
+            "Tulinen ja autio",
+            "Ikuinen pimeys ja hiljaisuus",
+            "Ikuinen kevät, peleinä ja musiikkina",
+            "Loputtomien käytävien labyrintti"
+          ],
+          "correctAnswer": "Ikuinen kevät, peleinä ja musiikkina",
+          "explanation": "Elysion (tai Elysionin kentät) otti vastaan sankarit ja hyveelliset, ikuisen kevään paikkana, jossa oli pelejä, juhlia ja musiikkia."
+        },
+        {
+          "id": "greek-q5-5",
+          "type": "trueFalse",
+          "question": "Autuuden saaret olivat vähäisempi palkinto kuin Elysion.",
+          "correctAnswer": "false",
+          "explanation": "Todella siunatut saattoivat päästä Autuuden saarille, joissa he hallitsivat omaa paratiisisaartaan."
+        },
+        {
+          "id": "greek-q5-6",
+          "type": "trueFalse",
+          "question": "Tantalos kärsi ikuisesta nälästä ja janosta, ruoan ja veden ollessa juuri ulottumattomissa.",
+          "correctAnswer": "true",
+          "explanation": "Kuuluisia asukkaita olivat Tantalos, jota ikuisesti kidutti sammumaton nälkä ja jano, ja ruoka ja vesi olivat aina juuri ulottumattomissa."
+        }
+      ]
+    },
+    {
+      "id": "greek-hades-persephone",
+      "title": "Hades ja Persefone: alamaailman hallitsijat",
+      "order": 6,
+      "content": "Kreikkalaista alamaailmaa hallitsi vankasti Hades, vakava ja joustamaton kuolleiden kuningas, sekä hänen arvoituksellinen kuningattarensa Persefone. Hades oli yksi kolmesta suuresta olympolaisesta veljeksestä Zeuksen ja Poseidonin rinnalla. Kosmoksen jaossa hän veti lyhimmän oljen ja sai näkymättömän valtakunnan hallintaansa. Hän oli ankara ja joustamaton jumala, joka harvoin poistui pimeästä valtakunnastaan ja joka oli enemmän huolissaan kuolleiden järjestyksen ylläpitämisestä kuin elävien asioihin puuttumisesta. Hänen nimensä muuttui pian hänen valtakuntansa synonyymiksi. Persefone, Demeterin (viljan jumalattaren) säteilevä tytär, Hades siepattiin, ja hänestä tuli lopulta hänen kuningattarensa. Hänen vuosittainen paluunsa maan päälle, jossa hän kohtasi äitinsä, kuvasi vuodenaikojen kiertokulkua ja maatalouden uudistumista. Kuningattarena Persefonella oli huomattava valta alamaailmassa. Kuolevaiset kutsuivat häntä usein Hadeksen rinnalla, ja hänellä oli valtaa varjoihin. Joskus hän myös suostui pyyntöihin kuolleiden palauttamiseksi, kuten Orfeuksen myytissä. Heidän suhteensa, joka oli syntynyt sieppauksesta, muodostui lopulta vankaksi kumppanuudeksi, joka hallitsi kuolleiden laajaa ja monimutkaista henkimaailmaa. Heidän valtansa varmisti, että kuoleman muuttumattomat lait pysyivät voimassa, ja tämä ajatus oli keskeinen kreikkalaisessa kosmologiassa.",
+      "keyTerms": [
+        "Hades",
+        "Persefone",
+        "Kuolleiden kuningas",
+        "Alamaailman kuningatar",
+        "Demeter",
+        "Sieppaus",
+        "Kosmoksen jako",
+        "Kuoleman muuttumattomuus"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q6-1",
+          "type": "multipleChoice",
+          "question": "Kuka oli kreikkalaisen mytologian kuolleiden kuningas?",
+          "options": [
+            "Zeus",
+            "Poseidon",
+            "Hades",
+            "Thanatos"
+          ],
+          "correctAnswer": "Hades",
+          "explanation": "Kreikkalaista alamaailmaa hallitsi vankasti Hades, vakava ja joustamaton kuolleiden kuningas."
+        },
+        {
+          "id": "greek-q6-2",
+          "type": "trueFalse",
+          "question": "Persefonella ei ollut valtaa alamaailmassa.",
+          "correctAnswer": "false",
+          "explanation": "Kuningattarena Persefonella oli huomattava valta alamaailmassa. Kuolevaiset kutsuivat häntä usein Hadeksen rinnalla, ja hänellä oli valtaa varjoihin, joskus hän suostui pyyntöihin kuolleiden palauttamiseksi."
+        },
+        {
+          "id": "greek-q6-3",
+          "type": "multipleChoice",
+          "question": "Mitä Persefonen vuosittainen paluu maan päälle symboloi?",
+          "options": [
+            "Talven tuloa",
+            "Kaiken elämän loppua",
+            "Vuodenaikojen kiertokulkua ja maatalouden uudistumista",
+            "Jumalten voittoa titaaneista"
+          ],
+          "correctAnswer": "Vuodenaikojen kiertokulkua ja maatalouden uudistumista",
+          "explanation": "Hänen vuosittainen paluunsa maan päälle, jossa hän kohtasi äitinsä, kuvasi vuodenaikojen kiertokulkua ja maatalouden uudistumista."
+        },
+        {
+          "id": "greek-q6-4",
+          "type": "trueFalse",
+          "question": "Hades poistui usein alamaailmasta häiritäkseen elävien elämää.",
+          "correctAnswer": "false",
+          "explanation": "Hän oli ankara ja joustamaton jumala, joka harvoin poistui pimeästä valtakunnastaan ja joka oli enemmän huolissaan kuolleiden järjestyksen ylläpitämisestä kuin elävien asioihin puuttumisesta."
+        },
+        {
+          "id": "greek-q6-5",
+          "type": "multipleChoice",
+          "question": "Keitä olivat Hadeksen veljet kosmoksen jaossa?",
+          "options": [
+            "Apollon ja Artemis",
+            "Zeus ja Poseidon",
+            "Ares ja Hefaistos",
+            "Hermes ja Dionysos"
+          ],
+          "correctAnswer": "Zeus ja Poseidon",
+          "explanation": "Hades oli yksi kolmesta suuresta olympolaisesta veljeksestä Zeuksen ja Poseidonin rinnalla. Kosmoksen jaossa hän veti lyhimmän oljen."
+        },
+        {
+          "id": "greek-q6-6",
+          "type": "trueFalse",
+          "question": "Persefone oli Demeterin, viljan jumalattaren, tytär.",
+          "correctAnswer": "true",
+          "explanation": "Persefone, Demeterin (viljan jumalattaren) säteilevä tytär, Hades siepattiin, ja hänestä tuli lopulta hänen kuningattarensa."
+        }
+      ]
+    },
+    {
+      "id": "greek-return",
+      "title": "Kuolevaisten paluut: kuoleman lakien uhmaaminen (lyhyesti)",
+      "order": 7,
+      "content": "Alamaailman mahtavista vartijoista ja muuttumattomista laeista huolimatta kreikkalainen mytologia on täynnä tarinoita rohkeista kuolevaisista, jotka vastoin kaikkea uskoa onnistuivat laskeutumaan kuolleiden valtakuntaan ja jopa palaamaan takaisin. Nämä matkat olivat kuitenkin täynnä vaaroja, ja ne päättyivät usein katkeran onnistumisen tai traagisen epäonnistumisen kautta. Ne toimivat voimakkaina varoittavina tarinoina kuoleman valtakunnan loukkaamattomuudesta. Yksi koskettavimmista tarinoista on musiikkimestari Orfeuksen tarina. Kun hänen rakastettunsa, Eurydike, kuoli käärmeen puremaan, Orfeus suri murtuneena ja lähti rohkeasti alamaailmaan. Hänen lyyransa, jota hän soitti poikkeuksellisella taidolla ja surulla, lumosi jopa Hadeksen ja Persefonen joustamattoman sydämen. Liikuttuneina hänen musiikistaan he suostuivat vapauttamaan Eurydiken yhdellä ankaralla ehdolla: kun Orfeus nousisi alamaailmasta, hän ei saisi katsoa vaimoonsa ennen kuin molemmat olisivat saavuttaneet ylämaailman valon. Tuskallisen epäröinnin ja pelon hetkellä, juuri ennen elävien maailman kynnystä, Orfeus vilkaisi taakseen, ja Eurydike katosi välittömästi, tuomittuna jäämään varjoihin ikuisesti. Tämä traaginen lopputulos osoitti voimakkaasti, että kuoleman lait eivät voineet tulla täysin peruutetuiksi tai niitä ei voinut kohdella kevyesti ilman vakavia seurauksia. Toinen sankari, joka hetkellisesti uhmasi kuolemaa, oli Herakles. Hänen kahdennentoista työnsä oli tuoda Kerberos maan päälle. Hän onnistui puhtaalla voimalla ja jumalallisella suosiolla, mutta palautti pedon kuitenkin heti. Nämä kertomukset, vaikka ne osoittivat sankareiden poikkeuksellisia kykyjä, vahvistivat kreikkalaisessa maailmankuvassa kuoleman lopullisuutta. Ne korostivat, että jopa jumalallinen väliintulo tuli usein kalliilla hinnalla tai tiukkoine ehdoin.",
+      "keyTerms": [
+        "Orfeus",
+        "Eurydike",
+        "Hades",
+        "Persefone",
+        "Alamaailman lait",
+        "Herakles",
+        "Varoittava tarina",
+        "Kuoleman lopullisuus"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q7-1",
+          "type": "multipleChoice",
+          "question": "Mikä oli ehto Eurydiken vapauttamiselle alamaailmasta?",
+          "options": [
+            "Orfeuksen ei saa koskaan puhua uudelleen",
+            "Orfeuksen ei saa katsoa taakseen noustessaan",
+            "Orfeuksen on uhrattava jumala",
+            "Orfeuksen on voitettava Hades taistelussa"
+          ],
+          "correctAnswer": "Orfeuksen ei saa katsoa taakseen noustessaan",
+          "explanation": "He suostuivat vapauttamaan hänet yhdellä ehdolla: Orfeus ei saisi katsoa taakseen noustessaan."
+        },
+        {
+          "id": "greek-q7-2",
+          "type": "trueFalse",
+          "question": "Orfeus onnistui tuomaan Eurydiken takaisin alamaailmasta.",
+          "correctAnswer": "false",
+          "explanation": "Hänen epäröintinsä kynnyksellä tuomitsi morsiamensa jäämään varjoihin ikuisesti."
+        },
+        {
+          "id": "greek-q7-3",
+          "type": "multipleChoice",
+          "question": "Kuka sankari tehtiin vastuuseen Kerberoksen tuomisesta maan päälle?",
+          "options": [
+            "Odysseus",
+            "Perseus",
+            "Herakles",
+            "Iason"
+          ],
+          "correctAnswer": "Herakles",
+          "explanation": "Toinen sankari, joka hetkellisesti uhmasi kuolemaa, oli Herakles, jonka kahdennentoista työn tehtävänä oli tuoda Kerberos maan päälle."
+        },
+        {
+          "id": "greek-q7-4",
+          "type": "trueFalse",
+          "question": "Tarinat kuolevaisista, jotka palasivat alamaailmasta, osoittavat, että kuoleman lait voitiin ohittaa helposti.",
+          "correctAnswer": "false",
+          "explanation": "Nämä matkat olivat täynnä vaaroja, ja ne päättyivät usein katkeran onnistumisen tai traagisen epäonnistumisen kautta, ja ne toimivat varoittavina tarinoina kuoleman valtakunnan loukkaamattomuudesta."
+        },
+        {
+          "id": "greek-q7-5",
+          "type": "multipleChoice",
+          "question": "Mikä lumosi Hadeksen ja Persefonen vapauttamaan Eurydiken?",
+          "options": [
+            "Orfeuksen fyysinen voima",
+            "Zeuksen jumalallinen käsky",
+            "Orfeuksen musiikki ja suru",
+            "Taikajuoma"
+          ],
+          "correctAnswer": "Orfeuksen musiikki ja suru",
+          "explanation": "Hänen lyyransa, jota hän soitti poikkeuksellisella taidolla ja surulla, lumosi jopa Hadeksen ja Persefonen joustamattoman sydämen."
+        },
+        {
+          "id": "greek-q7-6",
+          "type": "trueFalse",
+          "question": "Herakles piti Kerberoksen maan päällä vangitsemisensa jälkeen.",
+          "correctAnswer": "false",
+          "explanation": "Hän onnistui puhtaalla voimalla ja jumalallisella suosiolla, mutta palautti pedon kuitenkin heti."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "greek-mastery",
+    "title": "Kreikkalaisen alamaailman hallintakoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "greek-mt-q1",
+        "type": "multipleChoice",
+        "question": "Mikä alamaailman joki yhdistettiin unohtamiseen?",
+        "options": [
+          "Styx",
+          "Akeron",
+          "Lete",
+          "Flegetonti"
+        ],
+        "correctAnswer": "Lete",
+        "explanation": "Lete on unohduksen joki, joka pyyhkii pois kuolevaisten muistot."
+      },
+      {
+        "id": "greek-mt-q2",
+        "type": "trueFalse",
+        "question": "Kerberos vartioi alamaailman portteja estääkseen sieluja tulemasta sisään.",
+        "correctAnswer": "false",
+        "explanation": "Kerberos vartioi portteja, ei pitääkseen sieluja ulkona vaan estääkseen niiden pakenemisen."
+      },
+      {
+        "id": "greek-mt-q3",
+        "type": "multipleChoice",
+        "question": "Missä tavalliset sielut vaelsivat ikuisessa yksitoikkoisuudessa?",
+        "options": [
+          "Elysionissa",
+          "Tartaroksessa",
+          "Asfodeloksen niityillä",
+          "Autuuden saarilla"
+        ],
+        "correctAnswer": "Asfodeloksen niityillä",
+        "explanation": "Asfodeloksen niityt levittäytyivät loputtomasti, ja niillä vaelsivat tavalliset sielut."
+      },
+      {
+        "id": "greek-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä kreikkalaisen alamaailman hahmo tai paikka sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Kharon",
+            "right": "Kuolleiden lauttamies"
+          },
+          {
+            "left": "Elysion",
+            "right": "Paratiisi sankareille ja hyveellisille"
+          },
+          {
+            "left": "Tartaros",
+            "right": "Vankila titaaneille ja pahimmille sieluille"
+          },
+          {
+            "left": "Thanatos",
+            "right": "Kuoleman jumala, unen veli"
+          }
+        ],
+        "correctAnswer": [
+          "Kharon",
+          "Kuolleiden lauttamies",
+          "Elysion",
+          "Paratiisi sankareille ja hyveellisille",
+          "Tartaros",
+          "Vankila titaaneille ja pahimmille sieluille",
+          "Thanatos",
+          "Kuoleman jumala, unen veli"
+        ],
+        "explanation": "Nämä ovat keskeisiä hahmoja ja paikkoja kreikkalaisessa alamaailmassa."
+      },
+      {
+        "id": "greek-mt-q5",
+        "type": "multipleChoice",
+        "question": "Keitä kerit olivat?",
+        "options": [
+          "Lempeitä unen henkiä",
+          "Pimeitä henkiä, jotka söivät verta ja raahasivat sieluja Hadekseen",
+          "Jumalten sanansaattajia",
+          "Styx-joen vartijoita"
+        ],
+        "correctAnswer": "Pimeitä henkiä, jotka söivät verta ja raahasivat sieluja Hadekseen",
+        "explanation": "Sotureille väkivaltainen kuolema saattoi houkutella keret, pimeitä henkiä, jotka söivät verta ja raahasivat sieluja Hadekseen."
+      },
+      {
+        "id": "greek-mt-q6",
+        "type": "trueFalse",
+        "question": "Kaikki kreikkalaisen kuoleman jälkeisen elämän sielut säilyttivät täydelliset muistonsa ja persoonallisuutensa.",
+        "correctAnswer": "false",
+        "explanation": "Kreikkalainen mytologia kuvasi kuoleman jälkeisen elämän varjoisana valtakuntana, jossa kaikki sielut, sekä sankarit että tavalliset ihmiset, muuttuivat kalpeiksi varjoiksi entisestä itsestään."
+      },
+      {
+        "id": "greek-mt-q7",
+        "type": "multipleChoice",
+        "question": "Mikä oli Kharonin lauttapalvelun vaadittu maksu?",
+        "options": [
+          "Jalokivi",
+          "Uhri",
+          "Obolos",
+          "Hiustupsu"
+        ],
+        "correctAnswer": "Obolos",
+        "explanation": "Kharon, synkkä lauttamies, vaati obolosta, kolikkoa kulkuluvasta."
+      },
+      {
+        "id": "greek-mt-q8",
+        "type": "matching",
+        "question": "Yhdistä alamaailman joki sen ominaisuuteen:",
+        "pairs": [
+          {
+            "left": "Akeron",
+            "right": "Murhe"
+          },
+          {
+            "left": "Flegetonti",
+            "right": "Tuli"
+          },
+          {
+            "left": "Kokytos",
+            "right": "Valitus"
+          },
+          {
+            "left": "Styx",
+            "right": "Viha; jolla jumalat vannoivat valoja"
+          }
+        ],
+        "correctAnswer": [
+          "Akeron",
+          "Murhe",
+          "Flegetonti",
+          "Tuli",
+          "Kokytos",
+          "Valitus",
+          "Styx",
+          "Viha; jolla jumalat vannoivat valoja"
+        ],
+        "explanation": "Nämä ovat alamaailman viisi jokea ja niihin liittyvät merkitykset."
+      },
+      {
+        "id": "greek-mt-q9",
+        "type": "multipleChoice",
+        "question": "Kuka oli alamaailman kuningatar, jonka Hades siepasi?",
+        "options": [
+          "Hera",
+          "Demeter",
+          "Persefone",
+          "Afrodite"
+        ],
+        "correctAnswer": "Persefone",
+        "explanation": "Persefone, Demeterin (viljan jumalattaren) säteilevä tytär, Hades siepattiin, ja hänestä tuli lopulta hänen kuningattarensa."
+      },
+      {
+        "id": "greek-mt-q10",
+        "type": "trueFalse",
+        "question": "Orfeus onnistui palauttamaan Eurydiken alamaailmasta pysyvästi.",
+        "correctAnswer": "false",
+        "explanation": "Hänen epäröintinsä kynnyksellä tuomitsi morsiamensa jäämään varjoihin ikuisesti."
+      }
+    ]
+  }
+}

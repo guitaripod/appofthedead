@@ -1,0 +1,102 @@
+[
+  {
+    "id": "scholar_of_sheol",
+    "name": "Gelehrter der Scheol",
+    "description": "Schließe den Pfad des Judentums ab.",
+    "icon": "flag.fill",
+    "criteria": {
+      "type": "completePath",
+      "value": "judaism"
+    }
+  },
+  {
+    "id": "eternal_student",
+    "name": "Ewiger Student",
+    "description": "Schließe 3 Glaubenspfade ab.",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeMultiplePaths",
+      "value": 3
+    }
+  },
+  {
+    "id": "perfect_understanding",
+    "name": "Vollkommenes Verständnis",
+    "description": "Erziele bei einem Meisterschaftstest 100 %.",
+    "icon": "medal.fill",
+    "criteria": {
+      "type": "perfectMasteryTest",
+      "value": 1
+    }
+  },
+  {
+    "id": "wisdom_seeker",
+    "name": "Suchender der Weisheit",
+    "description": "Sammle insgesamt 1000 XP.",
+    "icon": "star.fill",
+    "criteria": {
+      "type": "totalXP",
+      "value": 1000
+    }
+  },
+  {
+    "id": "cosmic_explorer",
+    "name": "Kosmischer Entdecker",
+    "description": "Schließe 5 Glaubenspfade ab.",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeMultiplePaths",
+      "value": 5
+    }
+  },
+  {
+    "id": "afterlife_master",
+    "name": "Meister des Jenseits",
+    "description": "Schließe alle Glaubenspfade ab.",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeAllPaths",
+      "value": true
+    }
+  },
+  {
+    "id": "quiz_whiz",
+    "name": "Quiz-Ass",
+    "description": "Beantworte 50 Fragen richtig.",
+    "icon": "checkmark.circle.fill",
+    "criteria": {
+      "type": "correctQuestions",
+      "value": 50
+    }
+  },
+  {
+    "id": "first_step",
+    "name": "Erster Schritt",
+    "description": "Schließe deine erste Lektion ab.",
+    "icon": "book.fill",
+    "criteria": {
+      "type": "completeLesson",
+      "value": 1
+    }
+  },
+  {
+    "id": "enlightened_one",
+    "name": "Erleuchteter",
+    "description": "Sammle insgesamt 500 XP.",
+    "icon": "star.fill",
+    "criteria": {
+      "type": "totalXP",
+      "value": 500
+    }
+  },
+  {
+    "id": "journey_through_duat",
+    "name": "Reise durch die Duat",
+    "description": "Schließe den Pfad des ägyptischen Jenseits ab.",
+    "icon": "flag.fill",
+    "criteria": {
+      "type": "completePath",
+      "value": "egyptian-afterlife"
+    }
+  }
+]

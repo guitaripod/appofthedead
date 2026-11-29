@@ -770,6 +770,14 @@ nonisolated final class DatabaseManager: @unchecked Sendable {
         }
     }
     
+    /// Writes `book` over the stored book with the same id, or adds it; reading progress and highlights are kept.
+    func replaceBook(_ book: Book) throws {
+        var mutableBook = book
+        try dbQueue.write { db in
+            try mutableBook.save(db)
+        }
+    }
+
     func getUserBooks(userId: String) throws -> [(book: Book, progress: BookProgress?)] {
         return try dbQueue.read { db in
             let books = try Book.fetchAll(db)

@@ -1,0 +1,623 @@
+{
+  "id": "islam",
+  "name": "Islam",
+  "description": "Entdecke die präzise und detaillierte Landkarte von Todes Reise im Islam, vom Todesengel bis zum Grab, von der Letzten Stunde bis zur Überquerung der As-Sirat zur Jannah oder zur Jahannam.",
+  "icon": "star_and_crescent",
+  "color": "#009000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "islam-intro",
+      "title": "Islam: Die präzise Landkarte des Verborgenen und der Todesengel",
+      "order": 1,
+      "content": "Die islamische Eschatologie, die Lehre von den Endzeiten und dem Jenseits, bietet eine außergewöhnlich verzweigte und genau beschriebene Landkarte der Reise nach dem Tod. Jede Stufe, vom Moment der Trennung der Seele bis zur ewigen Wohnstatt, wird in den maßgeblichen Quellen des Islam sorgfältig beschrieben und erläutert: im Heiligen Koran, dem unmittelbaren Wort Allahs, und im Hadith, den Aussprüchen und Überlieferungen des Propheten Muhammad (Friede sei mit ihm). Wenn sich die letzten Augenblicke des irdischen Lebens nähern, erhält der Sterbende einen tiefen Einblick in sein bevorstehendes Schicksal. In diesem entscheidenden Augenblick erscheint Azrael, der gewaltige Todesengel, auch Malak al-Maut genannt. Die Gestalt, in der Azrael erscheint, spiegelt unmittelbar den geistigen Zustand des Sterbenden wider: Den Rechtschaffenen zeigt er sich in einer schönen, friedvollen und tröstlichen Gestalt, während er den Frevlern in einer furchterregenden und abstoßenden Form begegnet. Beim rechtschaffenen Gläubigen erfüllt Azrael seine Aufgabe mit größter Sanftheit und zieht die Seele mühelos heraus, vergleichbar mit einem Wassertropfen, der aus einem Wasserschlauch gleitet, oder einem Haar, das aus dem Teig gezogen wird. Dieser schmerzlose Abschied gilt als Zeichen göttlicher Barmherzigkeit und Annahme. Beim Frevler dagegen wird das Herausziehen als gewaltsam und qualvoll beschrieben, wie ein dorniger Zweig, der durch nasse Wolle gezogen wird. Das Bild steht für den tiefen Widerwillen der Seele und für die Folgen eines Lebens in Auflehnung gegen die göttlichen Gebote. Diese erste Begegnung bestimmt den Ton für die weiteren Erfahrungen der Seele im Jenseits und macht deutlich, wie unmittelbar und tiefgreifend sich die irdischen Taten und der Glaube auswirken.",
+      "keyTerms": [
+        "Azrael (Malak al-Maut)",
+        "Koran",
+        "Hadith",
+        "Eschatologie",
+        "Herausziehen der Seele",
+        "Rechtschaffene",
+        "Frevler"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q1-1",
+          "type": "multipleChoice",
+          "question": "Welche Rolle hat Azrael im islamischen Glauben?",
+          "options": [
+            "Engel der Schöpfung",
+            "Engel des Todes",
+            "Engel der Barmherzigkeit",
+            "Engel des Gerichts"
+          ],
+          "correctAnswer": "Engel des Todes",
+          "explanation": "Azrael ist in der islamischen Überlieferung als Engel des Todes bekannt."
+        },
+        {
+          "id": "islam-q1-2",
+          "type": "multipleChoice",
+          "question": "Wie erscheint Azrael dem sterbenden Rechtschaffenen?",
+          "options": [
+            "Furchterregend und abstoßend",
+            "Schön und friedvoll",
+            "Als blendendes Licht",
+            "Unsichtbar"
+          ],
+          "correctAnswer": "Schön und friedvoll",
+          "explanation": "Den Rechtschaffenen zeigt sich Azrael in einer schönen, friedvollen und tröstlichen Gestalt."
+        },
+        {
+          "id": "islam-q1-3",
+          "type": "multipleChoice",
+          "question": "Wie wird das Herausziehen der Seele beim Frevler beschrieben?",
+          "options": [
+            "Wie Wasser aus einem Wasserschlauch",
+            "Wie ein Haar aus dem Teig",
+            "Wie ein dorniger Zweig durch nasse Wolle",
+            "Wie ein sanfter Windhauch"
+          ],
+          "correctAnswer": "Wie ein dorniger Zweig durch nasse Wolle",
+          "explanation": "Beim Frevler wird das Herausziehen als gewaltsam und qualvoll beschrieben, wie ein dorniger Zweig, der durch nasse Wolle gezogen wird."
+        },
+        {
+          "id": "islam-q1-4",
+          "type": "trueFalse",
+          "question": "Die islamische Eschatologie enthält kaum genaue Beschreibungen des Jenseits.",
+          "correctAnswer": "false",
+          "explanation": "Die islamische Eschatologie bietet vielleicht die genaueste Landkarte der Reise nach dem Tod, wie sie im Koran und im Hadith beschrieben wird."
+        },
+        {
+          "id": "islam-q1-5",
+          "type": "trueFalse",
+          "question": "Dem Sterbenden wird ein Einblick in sein bevorstehendes Schicksal gewährt.",
+          "correctAnswer": "true",
+          "explanation": "Wenn sich die letzten Augenblicke des irdischen Lebens nähern, erhält der Sterbende einen tiefen Einblick in sein bevorstehendes Schicksal."
+        },
+        {
+          "id": "islam-q1-6",
+          "type": "trueFalse",
+          "question": "Die Gestalt Azraels ist für alle Sterbenden dieselbe.",
+          "correctAnswer": "false",
+          "explanation": "Die Gestalt, in der Azrael erscheint, spiegelt den geistigen Zustand des Sterbenden wider: schön für die Rechtschaffenen, furchterregend für die Frevler."
+        }
+      ]
+    },
+    {
+      "id": "islam-ascension",
+      "title": "Aufstieg und die Prüfung im Grab (Barzakh)",
+      "order": 2,
+      "content": "Unmittelbar nach dem Herausziehen der Seele tritt sie eine himmlische Reise an und steigt durch die Schichten der sieben Himmel auf, von denen jeder ein eigenes Reich göttlicher Schöpfung ist. Für die Seelen der Rechtschaffenen, die mit Reinheit und guten Taten geschmückt sind, öffnen sich die Tore jedes Himmels bereitwillig, begleitet von den Grüßen und Gebeten der Engel. Ihre Reise verläuft schnell und friedlich und mündet in einen vorläufigen Ruheort in den höchsten Himmeln. Manchmal werden sie auch bis zum Tag des Gerichts in ihre Gräber zurückgebracht, jedoch in einem Zustand der Geborgenheit. Die Seelen der Frevler dagegen erfahren sofort eine vernichtende Zurückweisung: Die Tore des Himmels bleiben verschlossen, und sie werden zur Erde zurückgeschleudert, ohne Einlass in die himmlischen Sphären. Mit der Rückkehr zur Erde beginnt im Grab eine neue Phase des Jenseits, die Barzakh genannt wird. Dieser Zeitraum, der oft als „Trennung“ oder „Zwischenzeit“ übersetzt wird, bildet das Übergangsreich zwischen Tod und endgültiger Auferstehung. Der Verstorbene behält, auch wenn sein Körper bereits begraben ist, eine Form bewusster Wahrnehmung und kann die sich entfernenden Schritte seiner Trauernden hören. Bald darauf erscheinen im Grab zwei furchterregende und gewaltige Engel, Munkar und Nakir, mit schreckenerregenden Gesichtern und Stimmen wie Donner. Sie stellen drei entscheidende Grundfragen, deren Antworten sofort über das Schicksal der Seele in der Barzakh entscheiden: „Wer ist dein Herr?“, „Was ist deine Religion?“ und „Wer ist dein Prophet?“ Der rechtschaffene Gläubige, gestärkt durch seinen Glauben und seine Taten, antwortet zuversichtlich: „Allah ist mein Herr, der Islam ist meine Religion, und Muhammad ist mein Prophet.“ Daraufhin weitet sich sein Grab auf wundersame Weise, wird geräumig und mit göttlichem Licht erfüllt, von himmlischen Winden durchweht und bleibt bis zur Auferstehung ein friedlicher Garten. Dem Frevler jedoch, der wegen fehlenden Glaubens oder Heuchelei keine richtigen Antworten geben kann, drückt sich das Grab gewaltsam zusammen, presst seine Rippen aneinander und füllt sich mit erstickender Dunkelheit und sengender Hitze. Es ist ein schmerzhafter Vorgeschmack auf die größere Qual des Höllenfeuers. Diese Prüfung im Grab macht deutlich, wie unmittelbar die Verantwortung ist und welche große Bedeutung die Kernüberzeugungen und Taten im Islam haben.",
+      "keyTerms": [
+        "Sieben Himmel",
+        "Barzakh",
+        "Munkar und Nakir",
+        "Qual im Grab",
+        "Trost im Grab",
+        "Qiyamah (Auferstehung)"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q2-1",
+          "type": "multipleChoice",
+          "question": "Was ist die „Barzakh“ im islamischen Glauben?",
+          "options": [
+            "Eine Brücke über die Hölle",
+            "Der Todesengel",
+            "Die Trennung zwischen Tod und Auferstehung",
+            "Ein Paradies für Seelen"
+          ],
+          "correctAnswer": "Die Trennung zwischen Tod und Auferstehung",
+          "explanation": "Im Grab beginnt die Barzakh, die Trennung zwischen Tod und Auferstehung."
+        },
+        {
+          "id": "islam-q2-2",
+          "type": "multipleChoice",
+          "question": "Was geschieht mit dem Grab des Frevlers nach der Befragung durch Munkar und Nakir?",
+          "options": [
+            "Es weitet sich und füllt sich mit Licht",
+            "Es wird zu einem schönen Garten",
+            "Es drückt sich gewaltsam zusammen und füllt sich mit Dunkelheit und Hitze",
+            "Es bleibt unverändert"
+          ],
+          "correctAnswer": "Es drückt sich gewaltsam zusammen und füllt sich mit Dunkelheit und Hitze",
+          "explanation": "Dem Frevler drückt sich das Grab gewaltsam zusammen und füllt sich mit erstickender Dunkelheit und sengender Hitze, ein schmerzhafter Vorgeschmack auf das Höllenfeuer."
+        },
+        {
+          "id": "islam-q2-3",
+          "type": "multipleChoice",
+          "question": "Was geschieht mit den Seelen der Rechtschaffenen auf ihrer himmlischen Reise?",
+          "options": [
+            "Sie werden an jedem Himmel abgewiesen",
+            "Die Tore jedes Himmels öffnen sich bereitwillig, begleitet von Grüßen der Engel",
+            "Sie bleiben auf der Erde",
+            "Sie gelangen sofort in die Hölle"
+          ],
+          "correctAnswer": "Die Tore jedes Himmels öffnen sich bereitwillig, begleitet von Grüßen der Engel",
+          "explanation": "Für die Seelen der Rechtschaffenen öffnen sich die Tore jedes Himmels bereitwillig, begleitet von den Grüßen und Gebeten der Engel."
+        },
+        {
+          "id": "islam-q2-4",
+          "type": "trueFalse",
+          "question": "Munkar und Nakir sind Engel, die die Rechtschaffenen im Grab verteidigen.",
+          "correctAnswer": "false",
+          "explanation": "Munkar und Nakir sind furchterregende Engel, die drei Fragen stellen, um das unmittelbare Schicksal zu bestimmen."
+        },
+        {
+          "id": "islam-q2-5",
+          "type": "trueFalse",
+          "question": "Der Verstorbene kann die sich entfernenden Schritte seiner Trauernden hören.",
+          "correctAnswer": "true",
+          "explanation": "Der Verstorbene behält, auch wenn er bereits begraben ist, eine Form bewusster Wahrnehmung und kann die sich entfernenden Schritte seiner Trauernden hören."
+        },
+        {
+          "id": "islam-q2-6",
+          "type": "trueFalse",
+          "question": "Die Seelen der Frevler werden beim Aufstieg in den Himmeln willkommen geheißen.",
+          "correctAnswer": "false",
+          "explanation": "Die Seelen der Frevler erfahren eine sofortige, vernichtende Zurückweisung: Die Tore des Himmels bleiben verschlossen, und sie werden zur Erde zurückgeschleudert."
+        }
+      ]
+    },
+    {
+      "id": "islam-final-hour",
+      "title": "Die Letzte Stunde: Kosmischer Umsturz und Auferstehung",
+      "order": 3,
+      "content": "Das Kommen der Letzten Stunde (Yawm al-Qiyamah), des Tages der Auferstehung, wird durch eine Reihe beispielloser und katastrophaler Zeichen am Himmel angekündigt, wie es die islamischen Prophezeiungen vorhersagen. Zu diesen Zeichen gehören gewaltige Ereignisse wie der Sonnenaufgang im Westen, das Erscheinen des Dadschal (Antichrist), die Herabkunft des Propheten Isa, das Hervorbrechen von Gog und Magog (Ya’dschudsch und Ma’dschudsch) und das Kommen des Imam Mahdi. Den endgültigen Auslöser der Letzten Stunde bildet das Blasen des Horns (Sur) durch den großen Engel Israfil, einen der vier Erzengel. Israfil wird zweimal in das Horn stoßen. Der erste Stoß, furchterregend und ohrenbetäubend, lässt alle lebenden Wesen sterben, von den Menschen über die Tiere bis zu den Engeln, und bringt so die gesamte Schöpfung zum Ende. Nach einer Zeit von unbekannter Dauer bläst Israfil ein zweites Mal ins Horn, und damit beginnt die wundersame Auferstehung. In diesem Augenblick steigen die Menschen aus ihren Gräbern, nackt und unbeschnitten, genau so, wie sie bei der Geburt waren, angetrieben von einem unwiderstehlichen Drang, zur Ebene der Versammlung (Yawm al-Haschr) zu eilen. Diese weite, flache Fläche ohne jeden Schutz oder Zufluchtsort wird der Schauplatz für die erste Versammlung aller Seelen sein, von Adam bis zum letzten Menschen. Die Sonne, die zuvor im Westen aufgegangen ist, wird bis auf eine Meile über den Köpfen herabsinken und die Hitze unvorstellbar steigern. Die Menschen werden in ihrem eigenen Schweiß versinken, dessen Tiefe der Last ihrer angesammelten Sünden entspricht. Die Rechtschaffenen Gläubigen dagegen finden wundersamen Schatten unter dem majestätischen Thron Allahs und sind vor der sengenden Hitze geschützt. Die Wartezeit auf dieser Ebene kann unermesslich lang dauern. In einigen Überlieferungen werden bis zu 50.000 Jahre genannt. In dieser Zeit erleidet die Menschheit große Not und Angst und sehnt den Beginn der Abrechnung und die Fürbitte des Propheten Muhammad (Friede sei mit ihm) herbei.",
+      "keyTerms": [
+        "Letzte Stunde (Yawm al-Qiyamah)",
+        "Israfil",
+        "Horn (Sur)",
+        "Ebene der Versammlung (Yawm al-Haschr)",
+        "Thron Allahs",
+        "Dadschal",
+        "Imam Mahdi",
+        "Gog und Magog",
+        "Fürbitte"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q3-1",
+          "type": "multipleChoice",
+          "question": "Welches himmlische Ereignis geht der Letzten Stunde im Islam voraus?",
+          "options": [
+            "Der Mond wird blau",
+            "Die Sonne geht im Westen auf",
+            "Ein neuer Stern erscheint",
+            "Ein Komet schlägt auf der Erde ein"
+          ],
+          "correctAnswer": "Die Sonne geht im Westen auf",
+          "explanation": "Der Letzten Stunde gehen kosmische Zeichen voraus, darunter der Sonnenaufgang im Westen."
+        },
+        {
+          "id": "islam-q3-2",
+          "type": "multipleChoice",
+          "question": "Wer bläst das Horn, um die Letzte Stunde und die Auferstehung einzuleiten?",
+          "options": [
+            "Dschibril",
+            "Mikail",
+            "Azrael",
+            "Israfil"
+          ],
+          "correctAnswer": "Israfil",
+          "explanation": "Israfil bläst in das Horn, wodurch die gesamte Schöpfung stirbt und dann wieder ins Leben tritt."
+        },
+        {
+          "id": "islam-q3-3",
+          "type": "multipleChoice",
+          "question": "Wie steigen die Menschen bei der Auferstehung aus ihren Gräbern?",
+          "options": [
+            "Vollständig bekleidet in ihren Totenhemden",
+            "Als körperlose Geister",
+            "Nackt und unbeschnitten, wie bei der Geburt",
+            "In verklärten Körpern"
+          ],
+          "correctAnswer": "Nackt und unbeschnitten, wie bei der Geburt",
+          "explanation": "Die Menschheit steigt aus ihren Gräbern, nackt und unbeschnitten, genau so, wie sie bei der Geburt waren."
+        },
+        {
+          "id": "islam-q3-4",
+          "type": "trueFalse",
+          "question": "Die Wartezeit auf der Ebene der Versammlung ist für alle kurz.",
+          "correctAnswer": "false",
+          "explanation": "Die Wartezeit auf der Ebene der Versammlung ist lang; manche Überlieferungen nennen 50.000 Jahre."
+        },
+        {
+          "id": "islam-q3-5",
+          "type": "trueFalse",
+          "question": "Die Rechtschaffenen Gläubigen finden Schatten unter dem Thron Allahs auf der Ebene der Versammlung.",
+          "correctAnswer": "true",
+          "explanation": "Die Rechtschaffenen Gläubigen finden wundersamen Schatten unter dem majestätischen Thron Allahs und sind vor der sengenden Hitze geschützt."
+        },
+        {
+          "id": "islam-q3-6",
+          "type": "trueFalse",
+          "question": "Der Schweiß auf der Ebene der Versammlung reicht bei allen gleich tief.",
+          "correctAnswer": "false",
+          "explanation": "Die Menschen werden in ihrem eigenen Schweiß versinken, dessen Tiefe der Last ihrer angesammelten Sünden entspricht."
+        }
+      ]
+    },
+    {
+      "id": "islam-judgment",
+      "title": "Der Tag des Gerichts: Abrechnung und Fürbitte",
+      "order": 4,
+      "content": "Nach dem mühsamen Warten auf der Ebene der Versammlung beginnt der Tag des Gerichts (Yawm al-Hisab), ein Tag genauer Abrechnung, an dem jede Seele für ihre Taten zur Rechenschaft gezogen wird. Der Prozess beginnt mit der Vorlage des Buches der Taten, einer lückenlosen Aufzeichnung jedes Gedankens, Wortes und jeder Handlung im irdischen Leben. Die Rechtschaffenen erhalten ihr Buch in die rechte Hand, als Zeichen ihres Erfolgs und ihrer Annahme durch Allah. Die Frevler dagegen erhalten es in die linke Hand oder von hinter dem Rücken, als Zeichen ihrer Verurteilung und Reue. Danach werden die Taten auf der gewaltigen Waage (Mizan) gewogen, einem göttlichen Gerät, das das Gewicht guter und schlechter Taten genau misst. Selbst das Gewicht eines winzigen Atoms an Gutem oder Bösem wird berücksichtigt. Das Gleichgewicht dieser Waage bestimmt das endgültige Ziel der Seele. Zentral in diesem Prozess ist die Fürbitte (Schafa’a). Obwohl Allah der oberste Richter ist, wird dem Propheten Muhammad (Friede sei mit ihm) an diesem Tag die „Große Fürbitte“ (Schafa’a al-Kubra) gewährt. Er tritt für seine Umma (Gemeinschaft) ein, um das Gericht zu beschleunigen und um Vergebung für ihre Sünden zu bitten. Auch andere Propheten, Märtyrer und Rechtschaffene dürfen für jene eintreten, die sie kennen, jedoch nur mit der ausdrücklichen Erlaubnis Allahs. Diese Fürbitte ist ein Zeugnis der Barmherzigkeit Allahs und des hohen Ranges des Propheten Muhammad. Der Tag des Gerichts ist ein Tag tiefer Wahrheit und Gerechtigkeit, an dem keiner Seele Unrecht geschieht und jede Tat ihre gerechte Vergeltung erhält, bevor der endgültige Übergang entweder zur ewigen Seligkeit oder zur ewigen Qual erfolgt.",
+      "keyTerms": [
+        "Tag des Gerichts (Yawm al-Hisab)",
+        "Buch der Taten",
+        "Waage (Mizan)",
+        "Fürbitte (Schafa’a)",
+        "Schafa’a al-Kubra",
+        "Umma",
+        "Abrechnung"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q4-1",
+          "type": "multipleChoice",
+          "question": "Was ist der „Mizan“ im islamischen Glauben?",
+          "options": [
+            "Eine Speise im Paradies",
+            "Die Waage, auf der die Taten gewogen werden",
+            "Eine Stufe der Hölle",
+            "Ein Engel"
+          ],
+          "correctAnswer": "Die Waage, auf der die Taten gewogen werden",
+          "explanation": "Die Taten werden auf der gewaltigen Waage (Mizan) gewogen, einem göttlichen Gerät, das das Gewicht guter und schlechter Taten genau misst."
+        },
+        {
+          "id": "islam-q4-2",
+          "type": "multipleChoice",
+          "question": "Wie erhalten die Rechtschaffenen am Tag des Gerichts ihr Buch der Taten?",
+          "options": [
+            "In die linke Hand",
+            "Von hinter dem Rücken",
+            "In die rechte Hand",
+            "Sie erhalten kein Buch"
+          ],
+          "correctAnswer": "In die rechte Hand",
+          "explanation": "Die Rechtschaffenen erhalten ihr Buch in die rechte Hand, als Zeichen ihres Erfolgs und ihrer Annahme durch Allah."
+        },
+        {
+          "id": "islam-q4-3",
+          "type": "multipleChoice",
+          "question": "Was ist die „Große Fürbitte“ (Schafa’a al-Kubra)?",
+          "options": [
+            "Eine Form des Gebets",
+            "Die Fürbitte des Propheten Muhammad für seine Gemeinschaft",
+            "Ein Gerichtsritual",
+            "Eine himmlische Belohnung"
+          ],
+          "correctAnswer": "Die Fürbitte des Propheten Muhammad für seine Gemeinschaft",
+          "explanation": "Dem Propheten Muhammad (Friede sei mit ihm) wird die „Große Fürbitte“ gewährt, um für seine Umma (Gemeinschaft) einzutreten und das Gericht zu beschleunigen."
+        },
+        {
+          "id": "islam-q4-4",
+          "type": "trueFalse",
+          "question": "Am Tag des Gerichts ist keine Fürbitte möglich.",
+          "correctAnswer": "false",
+          "explanation": "Dem Propheten Muhammad wird an diesem Tag die „Große Fürbitte“ (Schafa’a al-Kubra) gewährt, und er tritt für seine Umma (Gemeinschaft) ein."
+        },
+        {
+          "id": "islam-q4-5",
+          "type": "trueFalse",
+          "question": "Selbst das Gewicht eines winzigen Atoms an Gutem oder Bösem wird berücksichtigt.",
+          "correctAnswer": "true",
+          "explanation": "Selbst das Gewicht eines winzigen Atoms an Gutem oder Bösem wird auf der Waage (Mizan) berücksichtigt."
+        },
+        {
+          "id": "islam-q4-6",
+          "type": "trueFalse",
+          "question": "Nur der Prophet Muhammad kann am Tag des Gerichts Fürbitte einlegen.",
+          "correctAnswer": "false",
+          "explanation": "Auch andere Propheten, Märtyrer und Rechtschaffene dürfen für jene eintreten, die sie kennen, jedoch nur mit der ausdrücklichen Erlaubnis Allahs."
+        }
+      ]
+    },
+    {
+      "id": "islam-as-sirat",
+      "title": "As-Sirat: Die Brücke über die Hölle und die letzte Überquerung",
+      "order": 5,
+      "content": "Nach dem Gericht und der Abrechnung müssen alle Seelen, Rechtschaffene wie Frevler, die letzte und gefährlichste Prüfung bestehen: die Überquerung der As-Sirat, einer Brücke, die über das Inferno der Hölle (Jahannam) gespannt ist. Diese Brücke wird als dünner als ein Haar und schärfer als die Schneide eines Schwertes beschrieben, ein furchterregender und unergründlicher Pfad, der überquert werden muss, um die Jannah (das Paradies) zu erreichen. Die Art der Überquerung spiegelt unmittelbar die Reinheit des Glaubens und das Gewicht der guten Taten wider. Für die Rechtschaffenen wird die As-Sirat durch die Barmherzigkeit und das Licht Allahs breit und lässt sich mühelos begehen. Sie überqueren sie mit unglaublicher Geschwindigkeit: manche wie ein Blitz, andere wie starke Winde, wie schnelle Pferde oder sogar wie ein Vogel im Flug. Ihre guten Taten erleuchten ihren Weg und führen sie sicher über den furchterregenden Abgrund. Für die Frevler und Ungläubigen dagegen wird die Brücke zu einer unmöglich feinen Schneide, tückisch und unsicher. Schreckliche Haken und Enterhaken, die Kalaleeb genannt werden, erheben sich von unten und ziehen die Sünder in den Abgrund der Hölle. Auch manche Gläubige, die mit kleinen Sünden beladen sind, können straucheln oder fallen. Sie durchlaufen dann eine Zeit der Läuterung im Feuer, bevor sie durch die Barmherzigkeit Allahs oder die Fürbitte des Propheten Muhammad gerettet werden. Während dieser furchtbaren Prüfung steht der Prophet Muhammad (Friede sei mit ihm) am anderen Ende der Brücke und betet inständig. Er ruft: „Meine Umma! Meine Umma!“ (Meine Gemeinschaft! Meine Gemeinschaft!) und wacht über seine Anhänger, während sie den Übergang versuchen. Das zeugt von seinem tiefen Mitgefühl und seiner Sorge um seine Gefolgschaft. Diese Überquerung ist der letzte Filter, der sicherstellt, dass nur jene die Tore der Jannah erreichen, die wahrhaft für die ewige Seligkeit bestimmt sind.",
+      "keyTerms": [
+        "As-Sirat",
+        "Brücke über die Hölle",
+        "Prophet Muhammad",
+        "Umma",
+        "Kalaleeb",
+        "Jannah",
+        "Jahannam"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q5-1",
+          "type": "multipleChoice",
+          "question": "Was geschieht mit der Brücke As-Sirat für die Frevler?",
+          "options": [
+            "Sie wird breiter",
+            "Sie verschwindet",
+            "Sie wird zu einer Klingenschneide verengt",
+            "Sie wird zu einem weichen Pfad"
+          ],
+          "correctAnswer": "Sie wird zu einer Klingenschneide verengt",
+          "explanation": "Für die Frevler wird die Brücke As-Sirat zu einer Klingenschneide verengt."
+        },
+        {
+          "id": "islam-q5-2",
+          "type": "multipleChoice",
+          "question": "Wie überqueren die Rechtschaffenen die As-Sirat?",
+          "options": [
+            "Langsam und mit großer Mühe",
+            "Von Engeln getragen",
+            "Mit unglaublicher Geschwindigkeit, wie Blitz oder Wind",
+            "Sie überqueren sie nicht"
+          ],
+          "correctAnswer": "Mit unglaublicher Geschwindigkeit, wie Blitz oder Wind",
+          "explanation": "Für die Rechtschaffenen wird die As-Sirat breit, und sie überqueren sie mit unglaublicher Geschwindigkeit, manche wie ein Blitz, andere wie starke Winde."
+        },
+        {
+          "id": "islam-q5-3",
+          "type": "multipleChoice",
+          "question": "Was sind die „Kalaleeb“ auf der As-Sirat?",
+          "options": [
+            "Leitende Lichter",
+            "Schützende Engel",
+            "Schreckliche Haken, die Sünder in die Hölle ziehen",
+            "Stufen zum Hinaufsteigen"
+          ],
+          "correctAnswer": "Schreckliche Haken, die Sünder in die Hölle ziehen",
+          "explanation": "Schreckliche Haken und Enterhaken, die Kalaleeb genannt werden, erheben sich von unten und ziehen die Sünder in den Abgrund der Hölle."
+        },
+        {
+          "id": "islam-q5-4",
+          "type": "trueFalse",
+          "question": "Der Prophet Muhammad schreit für die Frevler, während sie die As-Sirat überqueren.",
+          "correctAnswer": "false",
+          "explanation": "Der Prophet Muhammad steht an der Brücke und ruft „Meine Umma! Meine Umma!“, während er seine Anhänger (die Gläubigen) bei der Überquerung beobachtet."
+        },
+        {
+          "id": "islam-q5-5",
+          "type": "trueFalse",
+          "question": "Die As-Sirat wird als dünner als ein Haar und schärfer als ein Schwert beschrieben.",
+          "correctAnswer": "true",
+          "explanation": "Diese Brücke wird als dünner als ein Haar und schärfer als die Schneide eines Schwertes beschrieben, ein furchterregender und unergründlicher Pfad."
+        },
+        {
+          "id": "islam-q5-6",
+          "type": "trueFalse",
+          "question": "Alle Seelen müssen die As-Sirat überqueren, Rechtschaffene wie Frevler.",
+          "correctAnswer": "true",
+          "explanation": "Nach dem Gericht und der Abrechnung müssen alle Seelen, Rechtschaffene wie Frevler, die As-Sirat überqueren."
+        }
+      ]
+    },
+    {
+      "id": "islam-jannah-jahannam",
+      "title": "Jannah und Jahannam: ewige Wohnstätten von Lohn und Strafe",
+      "order": 6,
+      "content": "Nachdem sie die As-Sirat erfolgreich überquert haben, betreten die Seelen ihre ewigen Wohnstätten: entweder die Jannah (Paradies) für die Rechtschaffenen oder die Jahannam (Hölle) für die Frevler. Die Jannah, die höchste Belohnung für die Gläubigen, ist ein Reich unvorstellbarer Seligkeit und grenzenloser Schönheit. Sie entfaltet sich in acht herrlichen Stufen, deren jede prachtvoller und weiter ist als die vorherige. Die höchste Stufe ist das Firdaws, das den Frommsten vorbehalten ist. Die Jannah wird mit Flüssen aus reinem Wasser, köstlicher Milch, berauschendem Wein, der nicht berauscht, und reinem Honig beschrieben, die unter prächtigen Palästen aus Gold, Silber, Perlen und Edelsteinen dahinfließen. Die Gläubigen erhalten unvorstellbare Belohnungen, darunter ewige Jugend, Gewänder aus Seide und Brokat und zahllose Segnungen. Sie werden von Huris bedient, schönen Gefährtinnen, die eigens für das Paradies erschaffen wurden, und von Ghilman, jungen Dienern. Die größte Belohnung in der Jannah aber übersteigt alle körperlichen Freuden: Es ist die beseligende Schau, die unvergleichliche Freude, das glorreiche Antlitz Allahs unmittelbar zu schauen, frei von jedem Schleier oder Hindernis. Diese Schau gilt als so erhaben, dass alle anderen Freuden des Paradieses dagegen verblassen. Die Jahannam dagegen ist das ewige Haus der Strafe, ein furchterregendes Reich intensiven Leidens. Sie erstreckt sich über sieben Tore oder Stufen, deren jede für bestimmte Arten der Sünde bestimmt ist. Ihre Flammen brennen siebzigmal heißer als jedes irdische Feuer, ein sengendes Inferno, das läutern oder strafen soll. Die Verdammten tragen Gewänder aus flüssigem Teer oder geschmolzenem Kupfer, die sich an ihre Haut heften. Ihre Haut wird ständig verbrannt, regeneriert sich aber auf wundersame Weise augenblicklich, sodass ein endloser Kreislauf des Leidens entsteht. Sie müssen vom Baum Zaqqum essen, einem dornigen, bitteren Baum, dessen Frucht wie geschmolzenes Messing ist und in ihren Bäuchen wie Öl brodelt. Ihr Getränk ist siedend heißes Wasser (Hamim) und Eiter (Ghassaq), der ihre Eingeweide zerreißt. Trotz ihrer Qual wird ihnen der Tod als Erlösung verweigert. Ihre Bitte um Vernichtung wird mit dem kalten göttlichen Ausspruch beantwortet: „Ihr werdet weder sterben noch leben.“ Diese ewige Qual ist die unmittelbare Folge ihres Unglaubens, ihrer Auflehnung und ihrer unbereuten Sünden im irdischen Leben. Sie dient als eindringliche Abschreckung und als Ausdruck göttlicher Gerechtigkeit.",
+      "keyTerms": [
+        "Jannah",
+        "Jahannam",
+        "Beseligende Schau",
+        "Huris",
+        "Zaqqum",
+        "Firdaws",
+        "Hamim",
+        "Ghassaq",
+        "Ewige Belohnung",
+        "Ewige Strafe"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q6-1",
+          "type": "multipleChoice",
+          "question": "Was gilt als die größte Belohnung in der Jannah?",
+          "options": [
+            "Paläste aus Gold und Silber",
+            "Flüsse aus Milch und Honig",
+            "Zweiundsiebzig Huris",
+            "Das Schauen des Antlitzes Allahs"
+          ],
+          "correctAnswer": "Das Schauen des Antlitzes Allahs",
+          "explanation": "Die größte Belohnung bleibt die beseligende Schau, das Schauen des Antlitzes Allahs."
+        },
+        {
+          "id": "islam-q6-2",
+          "type": "multipleChoice",
+          "question": "In wie vielen Stufen entfaltet sich die Jannah?",
+          "options": [
+            "Fünf",
+            "Sieben",
+            "Acht",
+            "Zehn"
+          ],
+          "correctAnswer": "Acht",
+          "explanation": "Die Jannah entfaltet sich in acht Stufen."
+        },
+        {
+          "id": "islam-q6-3",
+          "type": "multipleChoice",
+          "question": "Was ist der Baum Zaqqum, der in der Jahannam zu finden ist?",
+          "options": [
+            "Ein Baum mit süßen Früchten",
+            "Ein dorniger, bitterer Baum, dessen Frucht wie geschmolzenes Messing ist",
+            "Ein Baum, der Schatten spendet",
+            "Ein Baum, der Wünsche erfüllt"
+          ],
+          "correctAnswer": "Ein dorniger, bitterer Baum, dessen Frucht wie geschmolzenes Messing ist",
+          "explanation": "Sie müssen vom Baum Zaqqum essen, einem dornigen, bitteren Baum, dessen Frucht wie geschmolzenes Messing ist und in ihren Bäuchen wie Öl brodelt."
+        },
+        {
+          "id": "islam-q6-4",
+          "type": "trueFalse",
+          "question": "In der Jahannam regeneriert sich die Haut der Verdammten nicht, sodass das Leiden rasch endet.",
+          "correctAnswer": "false",
+          "explanation": "In der Jahannam regeneriert sich die Haut der Verdammten nach dem Verbrennen und sorgt so für ewiges Leiden."
+        },
+        {
+          "id": "islam-q6-5",
+          "type": "trueFalse",
+          "question": "Die höchste Stufe der Jannah heißt Firdaws.",
+          "correctAnswer": "true",
+          "explanation": "Die höchste Stufe ist das Firdaws, das den Frommsten vorbehalten ist."
+        },
+        {
+          "id": "islam-q6-6",
+          "type": "trueFalse",
+          "question": "Den Verdammten in der Jahannam wird die Erlösung durch den Tod gewährt.",
+          "correctAnswer": "false",
+          "explanation": "Trotz ihrer Qual wird ihnen der Tod verweigert; ihre Bitte um Vernichtung wird mit dem Ausspruch „Ihr werdet weder sterben noch leben“ beantwortet."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "islam-mastery",
+    "title": "Islam-Abschlusstest",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "islam-mt-q1",
+        "type": "multipleChoice",
+        "question": "Wer sind Munkar und Nakir?",
+        "options": [
+          "Engel, die die Seelen ins Paradies führen",
+          "Engel, die den Verstorbenen im Grab befragen",
+          "Engel, die die Tore der Hölle bewachen",
+          "Engel, die im Paradies Belohnungen austeilen"
+        ],
+        "correctAnswer": "Engel, die den Verstorbenen im Grab befragen",
+        "explanation": "Munkar und Nakir sind furchterregende Engel, die im Grab erscheinen, um den Verstorbenen zu befragen."
+      },
+      {
+        "id": "islam-mt-q2",
+        "type": "trueFalse",
+        "question": "Die Überquerung der As-Sirat ist für alle leicht.",
+        "correctAnswer": "false",
+        "explanation": "Für die Frevler wird die Brücke zu einer Klingenschneide verengt, und Haken ziehen die Sünder in den Abgrund."
+      },
+      {
+        "id": "islam-mt-q3",
+        "type": "multipleChoice",
+        "question": "Wie heißt der Engel des Todes im islamischen Glauben?",
+        "options": [
+          "Israfil",
+          "Dschibril",
+          "Azrael",
+          "Mikail"
+        ],
+        "correctAnswer": "Azrael",
+        "explanation": "Azrael ist in der islamischen Überlieferung der Engel des Todes."
+      },
+      {
+        "id": "islam-mt-q4",
+        "type": "matching",
+        "question": "Ordne den islamischen Begriff seiner Beschreibung zu:",
+        "pairs": [
+          {
+            "left": "Barzakh",
+            "right": "Trennung zwischen Tod und Auferstehung"
+          },
+          {
+            "left": "As-Sirat",
+            "right": "Brücke über die Hölle"
+          },
+          {
+            "left": "Jannah",
+            "right": "Paradies"
+          },
+          {
+            "left": "Jahannam",
+            "right": "Hölle"
+          }
+        ],
+        "correctAnswer": [
+          "Barzakh",
+          "Trennung zwischen Tod und Auferstehung",
+          "As-Sirat",
+          "Brücke über die Hölle",
+          "Jannah",
+          "Paradies",
+          "Jahannam",
+          "Hölle"
+        ],
+        "explanation": "Dies sind zentrale Begriffe der islamischen Eschatologie."
+      },
+      {
+        "id": "islam-mt-q5",
+        "type": "multipleChoice",
+        "question": "Wer bläst das Horn, um die Letzte Stunde und die Auferstehung einzuleiten?",
+        "options": [
+          "Dschibril",
+          "Mikail",
+          "Azrael",
+          "Israfil"
+        ],
+        "correctAnswer": "Israfil",
+        "explanation": "Israfil bläst in das Horn, wodurch die gesamte Schöpfung stirbt und dann wieder ins Leben tritt."
+      },
+      {
+        "id": "islam-mt-q6",
+        "type": "trueFalse",
+        "question": "Der Sonnenaufgang im Westen gehört zu den großen Zeichen der Letzten Stunde im Islam.",
+        "correctAnswer": "true",
+        "explanation": "Der Letzten Stunde gehen kosmische Zeichen voraus, darunter der Sonnenaufgang im Westen."
+      },
+      {
+        "id": "islam-mt-q7",
+        "type": "multipleChoice",
+        "question": "Was gilt als die größte Belohnung in der Jannah?",
+        "options": [
+          "Paläste aus Gold und Silber",
+          "Flüsse aus Milch und Honig",
+          "Zweiundsiebzig Huris",
+          "Das Schauen des Antlitzes Allahs"
+        ],
+        "correctAnswer": "Das Schauen des Antlitzes Allahs",
+        "explanation": "Die größte Belohnung bleibt die beseligende Schau, das Schauen des Antlitzes Allahs."
+      },
+      {
+        "id": "islam-mt-q8",
+        "type": "trueFalse",
+        "question": "In der Jahannam regeneriert sich die Haut der Verdammten nicht, was ihr Leiden rasch beendet.",
+        "correctAnswer": "false",
+        "explanation": "In der Jahannam regeneriert sich die Haut der Verdammten nach dem Verbrennen und sorgt so für ewiges Leiden."
+      },
+      {
+        "id": "islam-mt-q9",
+        "type": "multipleChoice",
+        "question": "Wie erhalten die Rechtschaffenen ihr Buch der Taten am Tag des Gerichts?",
+        "options": [
+          "In die linke Hand",
+          "Von hinter dem Rücken",
+          "In die rechte Hand",
+          "Sie erhalten kein Buch"
+        ],
+        "correctAnswer": "In die rechte Hand",
+        "explanation": "Die Rechtschaffenen erhalten ihr Buch in die rechte Hand, als Zeichen ihres Erfolgs und ihrer Annahme durch Allah."
+      },
+      {
+        "id": "islam-mt-q10",
+        "type": "multipleChoice",
+        "question": "Wie heißt der dornige, bittere Baum, dessen Frucht die Verdammten in der Jahannam essen müssen?",
+        "options": [
+          "Sidr",
+          "Zaqqum",
+          "Tuba",
+          "Lote"
+        ],
+        "correctAnswer": "Zaqqum",
+        "explanation": "Sie müssen vom Baum Zaqqum essen, einem dornigen, bitteren Baum, dessen Frucht wie geschmolzenes Messing ist und in ihren Bäuchen wie Öl brodelt."
+      }
+    ]
+  }
+}

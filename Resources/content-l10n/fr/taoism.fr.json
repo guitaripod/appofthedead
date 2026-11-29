@@ -1,0 +1,712 @@
+{
+  "id": "taoism",
+  "name": "Taoïsme",
+  "description": "Découvrez la vision taoïste de la mort comme transformation naturelle au sein de la danse éternelle du yin et du yang, la dispersion des multiples âmes, et la quête de l'immortalité ou le retour au Tao.",
+  "icon": "yin_yang",
+  "color": "#000000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "taoism-intro",
+      "title": "Taoïsme : le retour à la source et la dispersion de l'âme",
+      "order": 1,
+      "content": "Le taoïsme considère la mort comme une transformation naturelle au sein de la danse éternelle du yin et du yang, un processus de dissolution et de réintégration plutôt qu'une fin brutale. On croit que le corps humain est le siège d'un jeu complexe d'énergies vitales, en particulier le « Qi », qui se disperse à la mort. Plus précisément, le corps renfermerait plusieurs âmes, qui se dispersent chacune à sa manière. Les âmes « hun » (trois aspects éthérés, de nature yang) sont associées à la conscience, à l'intellect et à la personnalité ; on croit qu'après la mort elles s'élèvent vers le ciel et poursuivent leur existence dans les royaumes célestes. À l'inverse, les âmes « po » (sept aspects corporels, de nature yin) sont liées au corps physique et à ses sensations ; elles descendraient vers la terre, animant le cadavre et pouvant devenir gênantes si elles ne sont pas correctement prises en charge par des rites funéraires appropriés. Cette compréhension subtile de la dispersion des âmes sous-tend des pratiques funéraires taoïstes élaborées, minutieusement conçues pour assurer le repos paisible des âmes po, en les empêchant de devenir des esprits errants, tout en aidant les âmes hun à monter et à rejoindre sans encombre les demeures célestes qui leur sont destinées. L'équilibre du yin et du yang reste crucial jusque dans la mort, et guide la dissolution et la transition propres à chacune de ces composantes de l'âme.",
+      "keyTerms": [
+        "Yin et yang",
+        "Âmes hun",
+        "Âmes po",
+        "Qi",
+        "Le Tao",
+        "Dispersion de l'âme",
+        "Rites funéraires"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q1-1",
+          "type": "multipleChoice",
+          "question": "Comment le taoïsme considère-t-il principalement la mort ?",
+          "options": [
+            "Comme un châtiment",
+            "Comme une fin de l'existence",
+            "Comme une transformation naturelle au sein du yin et du yang",
+            "Comme un jugement moral"
+          ],
+          "correctAnswer": "Comme une transformation naturelle au sein du yin et du yang",
+          "explanation": "Le taoïsme considère la mort comme une transformation naturelle au sein de la danse éternelle du yin et du yang."
+        },
+        {
+          "id": "taoism-q1-2",
+          "type": "trueFalse",
+          "question": "Les âmes « hun » sont considérées comme les aspects corporels qui descendent vers la terre après la mort.",
+          "correctAnswer": "false",
+          "explanation": "Les âmes « hun » (trois aspects éthérés) s'élèvent vers le ciel, tandis que les âmes « po » (sept aspects corporels) descendent vers la terre."
+        },
+        {
+          "id": "taoism-q1-3",
+          "type": "multipleChoice",
+          "question": "Quel est le but des rites funéraires élaborés du taoïsme concernant les âmes « po » ?",
+          "options": [
+            "Les envoyer dans un ciel plus élevé",
+            "Assurer leur repos paisible et les empêcher de devenir gênantes",
+            "Les réincarner immédiatement",
+            "Leur permettre de se fondre avec les âmes « hun »"
+          ],
+          "correctAnswer": "Assurer leur repos paisible et les empêcher de devenir gênantes",
+          "explanation": "Les rites funéraires visent à maintenir les âmes po dans la paix tout en aidant l'ascension des âmes hun."
+        },
+        {
+          "id": "taoism-q1-4",
+          "type": "trueFalse",
+          "question": "Selon la croyance taoïste, l'être humain ne possède qu'une seule âme.",
+          "correctAnswer": "false",
+          "explanation": "On croit que le corps renferme plusieurs âmes, qui se dispersent chacune à leur manière : les âmes hun et les âmes po."
+        },
+        {
+          "id": "taoism-q1-5",
+          "type": "multipleChoice",
+          "question": "Combien d'âmes « hun » et d'âmes « po » une personne possède-t-elle ?",
+          "options": [
+            "Une hun et une po",
+            "Trois hun et sept po",
+            "Sept hun et trois po",
+            "Cinq de chaque"
+          ],
+          "correctAnswer": "Trois hun et sept po",
+          "explanation": "Les âmes hun (trois aspects éthérés, de nature yang) et les âmes po (sept aspects corporels, de nature yin)."
+        },
+        {
+          "id": "taoism-q1-6",
+          "type": "trueFalse",
+          "question": "Les âmes hun sont associées à la conscience, à l'intellect et à la personnalité.",
+          "correctAnswer": "true",
+          "explanation": "Les âmes hun sont associées à la conscience, à l'intellect et à la personnalité ; on croit qu'après la mort elles s'élèvent vers le ciel."
+        }
+      ]
+    },
+    {
+      "id": "taoism-realms",
+      "title": "Géographie taoïste de l'au-delà : cieux, prisons et justice",
+      "order": 2,
+      "content": "La géographie taoïste de l'au-delà est riche et complexe, et comprend une multitude de destinations pour les âmes. Les royaumes célestes, ou Trente-Six Cieux, s'étagent au-dessus du plan terrestre, chaque niveau étant gouverné par diverses divinités célestes, dont l'Empereur de jade et les Trois Purs. Ces cieux ne sont pas de simples lieux physiques, mais des états d'existence spirituelle plus élevée, où les âmes s'élèvent selon leur vertu, leur cultivation et les mérites spirituels accumulés au cours de leur vie terrestre. Les cieux les plus hauts transcendent la forme : ce sont des royaumes de pur « qi » (énergie cosmique) et de lumière, réservés aux immortels les plus accomplis et aux êtres éveillés. À l'opposé des cieux ascendants, sous la terre s'étendent les Prisons terrestres (ou Monde souterrain de Dizang Wang), généralement décrites comme comptant dix-huit niveaux. Elles ne correspondent pas à la notion occidentale de damnation éternelle, mais servent plutôt de lieux de purification, de rectification morale et de châtiment temporaire pour les âmes chargées de karma négatif. Là, les âmes traversent diverses épreuves et leçons pour se purifier de leurs impuretés avant de pouvoir renaître. Le roi Yama, figure importante dont les origines remontent à la mythologie bouddhiste, mais qui est pleinement intégré à la cosmologie taoïste, préside le jugement dans ces prisons terrestres, en veillant à la comptabilisation minutieuse des mérites et des démérites. Les âmes sont jugées selon leurs actes, et leur expérience dans ces royaumes est directement proportionnelle à leur dette karmique, garantissant un système complet de justice divine et de reddition des comptes morale avant leur prochaine transmigration.",
+      "keyTerms": [
+        "Royaumes célestes",
+        "Trente-Six Cieux",
+        "Prisons terrestres",
+        "Le roi Yama",
+        "Empereur de jade",
+        "Les Trois Purs",
+        "Qi",
+        "Cultivation",
+        "Purification",
+        "Dette karmique"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q2-1",
+          "type": "multipleChoice",
+          "question": "Combien de niveaux comptent les royaumes célestes dans le taoïsme ?",
+          "options": [
+            "Douze",
+            "Dix-huit",
+            "Trente-six",
+            "Soixante-douze"
+          ],
+          "correctAnswer": "Trente-six",
+          "explanation": "Les royaumes célestes : trente-six cieux s'étagent au-dessus de la terre."
+        },
+        {
+          "id": "taoism-q2-2",
+          "type": "trueFalse",
+          "question": "Les « Prisons terrestres » du taoïsme sont des lieux de damnation éternelle.",
+          "correctAnswer": "false",
+          "explanation": "Sous la terre s'étendent dix-huit niveaux de prisons (qui ne sont pas vraiment des enfers), où les âmes se purifient avant de renaître."
+        },
+        {
+          "id": "taoism-q2-3",
+          "type": "multipleChoice",
+          "question": "Qui préside au jugement dans les Prisons terrestres taoïstes ?",
+          "options": [
+            "L'Empereur de jade",
+            "Le roi Yama",
+            "Les Trois Purs",
+            "Penglai"
+          ],
+          "correctAnswer": "Le roi Yama",
+          "explanation": "Le roi Yama préside au jugement dans ces prisons."
+        },
+        {
+          "id": "taoism-q2-4",
+          "type": "trueFalse",
+          "question": "Les cieux les plus élevés sont des lieux physiques aux structures solides.",
+          "correctAnswer": "false",
+          "explanation": "Les cieux les plus hauts transcendent la forme : ce sont des royaumes de pur qi (énergie)."
+        },
+        {
+          "id": "taoism-q2-5",
+          "type": "multipleChoice",
+          "question": "Combien de niveaux les Prisons terrestres comptent-elles généralement dans le taoïsme ?",
+          "options": [
+            "Neuf",
+            "Douze",
+            "Dix-huit",
+            "Trente-six"
+          ],
+          "correctAnswer": "Dix-huit",
+          "explanation": "Sous la terre s'étendent les Prisons terrestres (ou Monde souterrain de Dizang Wang), généralement décrites comme comptant dix-huit niveaux."
+        },
+        {
+          "id": "taoism-q2-6",
+          "type": "trueFalse",
+          "question": "Les âmes s'élèvent vers des cieux plus hauts uniquement en fonction de leur richesse au cours de la vie.",
+          "correctAnswer": "false",
+          "explanation": "Les âmes s'élèvent selon leur vertu, leur cultivation et les mérites spirituels accumulés au cours de leur vie terrestre."
+        }
+      ]
+    },
+    {
+      "id": "taoism-immortal-realms",
+      "title": "Royaumes des immortels, alchimie et quête de longévité",
+      "order": 3,
+      "content": "Pour ceux qui atteignent le rare état d'immortalité dans le taoïsme, les cycles habituels de renaissance et de purification sont dépassés. Ces immortels accomplis (xian) ne meurent pas simplement, mais se transforment, et demeurent en des lieux précis, souvent mythiques. Citons Penglai, une île légendaire flottant dans la mer orientale ; le Kunlun, montagne cosmique de l'Occident, où réside la Reine-Mère de l'Ouest ; ou encore des grottes cachées et des paradis au sein de montagnes sacrées. Certains peuvent même atteindre la transcendance spirituelle ultime, en se fondant de nouveau dans le Tao lui-même. La quête de l'immortalité est un thème central de la pratique taoïste, principalement à travers l'alchimie intérieure (neidan). Elle consiste à cultiver, au sein du corps, le « élixir d'or » (jindan) par une méditation minutieuse, des exercices de respiration (qigong) et, parfois, des pratiques sexuelles. Le but est de purifier et de transformer l'essence vitale (jing), l'énergie vitale (qi) et l'esprit (shen) en un embryon spirituel, menant à la transcendance physique et spirituelle. Historiquement, l'alchimie extérieure (waidan) cherchait de véritables potions ou élixirs d'immortalité à base de minéraux comme le mercure et le cinabre. Ironiquement, ces préparations dangereuses ont souvent causé la mort prématurée de nombreux empereurs et praticiens, par empoisonnement au mercure, ce qui illustre les périls qu'il y a à prendre pour des objectifs purement physiques ce qui relève du spirituel. L'accent s'est déplacé avec le temps de l'alchimie extérieure vers l'alchimie intérieure, en reconnaissant que la véritable immortalité est un état spirituel d'harmonie avec le Tao, qui transcende les limites du corps mortel.",
+      "keyTerms": [
+        "Royaumes des immortels",
+        "Penglai",
+        "Kunlun",
+        "Alchimie intérieure",
+        "Élixir d'or",
+        "Alchimie extérieure",
+        "Xian",
+        "Qi",
+        "Jing",
+        "Shen"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q3-1",
+          "type": "multipleChoice",
+          "question": "Qu'est-ce que « l'alchimie intérieure » dans le taoïsme ?",
+          "options": [
+            "Transformer le plomb en or",
+            "Cultiver en soi l'« élixir d'or » par la méditation et les exercices de respiration",
+            "Préparer des potions d'immortalité à partir de minéraux",
+            "Étudier d'anciens textes pour découvrir des secrets"
+          ],
+          "correctAnswer": "Cultiver en soi l'« élixir d'or » par la méditation et les exercices de respiration",
+          "explanation": "L'alchimie intérieure cultive l'« élixir d'or » en soi par la méditation, les exercices de respiration et, parfois, des pratiques sexuelles."
+        },
+        {
+          "id": "taoism-q3-2",
+          "type": "trueFalse",
+          "question": "L'alchimie extérieure a toujours mené à une immortalité physique réussie.",
+          "correctAnswer": "false",
+          "explanation": "L'alchimie extérieure cherchait de véritables élixirs d'immortalité, et tua ironiquement de nombreux empereurs par empoisonnement au mercure."
+        },
+        {
+          "id": "taoism-q3-3",
+          "type": "multipleChoice",
+          "question": "Lequel de ces lieux est un royaume légendaire des immortels dans le taoïsme ?",
+          "options": [
+            "Le mont Everest",
+            "Penglai",
+            "Hadès",
+            "Atlantide"
+          ],
+          "correctAnswer": "Penglai",
+          "explanation": "Les immortels accomplis transcendent les cycles ordinaires de l'au-delà et demeurent en des lieux comme Penglai, une île flottante de la mer orientale."
+        },
+        {
+          "id": "taoism-q3-4",
+          "type": "multipleChoice",
+          "question": "Quel est le but principal de l'alchimie intérieure dans le taoïsme ?",
+          "options": [
+            "Accumuler des richesses",
+            "Atteindre la transcendance spirituelle et l'harmonie avec le Tao",
+            "Prolonger la vie indéfiniment par des moyens physiques",
+            "Maîtriser la météo"
+          ],
+          "correctAnswer": "Atteindre la transcendance spirituelle et l'harmonie avec le Tao",
+          "explanation": "L'accent s'est déplacé avec le temps de l'alchimie extérieure vers l'alchimie intérieure, en reconnaissant que la véritable immortalité est un état spirituel d'harmonie avec le Tao."
+        },
+        {
+          "id": "taoism-q3-5",
+          "type": "trueFalse",
+          "question": "Les xian sont des immortels accomplis dans le taoïsme.",
+          "correctAnswer": "true",
+          "explanation": "Ces immortels accomplis (xian) ne meurent pas simplement, mais se transforment."
+        },
+        {
+          "id": "taoism-q3-6",
+          "type": "multipleChoice",
+          "question": "Quelles sont les trois essences transformées par l'alchimie intérieure ?",
+          "options": [
+            "Le corps, l'esprit et l'âme",
+            "Jing (essence), qi (énergie vitale) et shen (esprit)",
+            "La terre, l'eau et le feu",
+            "Le passé, le présent et l'avenir"
+          ],
+          "correctAnswer": "Jing (essence), qi (énergie vitale) et shen (esprit)",
+          "explanation": "Le but est de purifier et de transformer l'essence vitale (jing), l'énergie vitale (qi) et l'esprit (shen) en un embryon spirituel."
+        }
+      ]
+    },
+    {
+      "id": "taoism-return-to-tao",
+      "title": "L'idéal suprême : le retour au Tao et l'existence libérée",
+      "order": 4,
+      "content": "L'idéal suprême du taoïsme demeure le retour au Tao, un état de libération ultime qui transcende la simple survie personnelle ou l'immortalité individuelle. Ce concept philosophique profond signifie que l'existence individuelle, avec ses joies et ses peines passagères, a toujours été en un certain sens illusoire, simple manifestation temporaire au sein du Tao illimité et éternel. Comme une vague qui découvrirait qu'elle a toujours fait partie intégrante de l'océan, le taoïste accompli affronte la mort non comme une fin, mais comme un retour conscient à la source indifférenciée dont il ne s'est jamais véritablement séparé. Cet état ultime signifie la libération du cycle de l'existence individuelle, du flux du karma et de la nécessité de renaître. C'est une fusion complète avec le flux universel de l'énergie et de la conscience cosmiques, une union avec le principe fondamental qui sous-tend toute réalité. Cette fusion n'implique pas une perte d'identité au sens occidental, mais plutôt une expansion de la conscience pour embrasser la totalité du Tao. C'est la liberté ultime de la souffrance et de l'attachement, un état d'harmonie et d'unité parfaites avec les schémas sous-jacents du cosmos, qui marque l'aboutissement de la cultivation spirituelle.",
+      "keyTerms": [
+        "Retour au Tao",
+        "Existence illusoire",
+        "Flux universel",
+        "Libération",
+        "Tao cosmique",
+        "Cultivation spirituelle",
+        "Fusion avec la source"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q4-1",
+          "type": "multipleChoice",
+          "question": "Que signifie principalement « le retour au Tao » ?",
+          "options": [
+            "La survie personnelle après la mort",
+            "La réincarnation dans une forme supérieure",
+            "La reconnaissance que l'existence individuelle a toujours été illusoire, et la fusion avec la source",
+            "L'accès à un ciel précis"
+          ],
+          "correctAnswer": "La reconnaissance que l'existence individuelle a toujours été illusoire, et la fusion avec la source",
+          "explanation": "L'idéal suprême demeure le retour au Tao, non la survie personnelle, mais la reconnaissance que l'existence individuelle a toujours été illusoire."
+        },
+        {
+          "id": "taoism-q4-2",
+          "type": "trueFalse",
+          "question": "Le but ultime du taoïsme est d'atteindre une immortalité personnelle dans un royaume céleste, distinct du Tao.",
+          "correctAnswer": "false",
+          "explanation": "L'idéal suprême demeure le retour au Tao, et non la survie personnelle ou l'immortalité individuelle."
+        },
+        {
+          "id": "taoism-q4-3",
+          "type": "multipleChoice",
+          "question": "Comment la « fusion avec le flux universel » est-elle comprise dans le taoïsme ?",
+          "options": [
+            "Comme une perte de toute identité",
+            "Comme une expansion de la conscience pour embrasser la totalité du Tao",
+            "Comme un état temporaire avant la renaissance",
+            "Comme l'obtention d'un nouveau corps physique"
+          ],
+          "correctAnswer": "Comme une expansion de la conscience pour embrasser la totalité du Tao",
+          "explanation": "Cette fusion n'implique pas une perte d'identité au sens occidental, mais plutôt une expansion de la conscience pour embrasser la totalité du Tao."
+        },
+        {
+          "id": "taoism-q4-4",
+          "type": "trueFalse",
+          "question": "Revenir au Tao signifie l'anéantissement complet de la conscience.",
+          "correctAnswer": "false",
+          "explanation": "Il s'agit d'une fusion complète avec le flux universel de l'énergie et de la conscience cosmiques, en union avec le principe fondamental de toute réalité."
+        },
+        {
+          "id": "taoism-q4-5",
+          "type": "multipleChoice",
+          "question": "La métaphore de la vague et de l'océan, dans le taoïsme, illustre :",
+          "options": [
+            "Le danger de la noyade",
+            "La nature passagère de l'eau",
+            "L'existence individuelle comme temporairement séparée du Tao éternel",
+            "La nécessité de bateaux dans l'au-delà"
+          ],
+          "correctAnswer": "L'existence individuelle comme temporairement séparée du Tao éternel",
+          "explanation": "Comme une vague qui découvrirait qu'elle a toujours fait partie intégrante de l'océan, le taoïste accompli affronte la mort comme un retour conscient à la source indifférenciée."
+        },
+        {
+          "id": "taoism-q4-6",
+          "type": "trueFalse",
+          "question": "Revenir au Tao représente la libération du cycle de l'existence individuelle.",
+          "correctAnswer": "true",
+          "explanation": "Cet état ultime signifie la libération du cycle de l'existence individuelle, du flux du karma et de la nécessité de renaître."
+        }
+      ]
+    },
+    {
+      "id": "taoism-ancestor-veneration",
+      "title": "Vénération des ancêtres et piété filiale dans l'au-delà",
+      "order": 5,
+      "content": "La vénération des ancêtres est une pierre angulaire de la pratique taoïste, profondément liée aux croyances sur l'au-delà et au bien-être des vivants comme des morts. Elle exprime la piété filiale (xiao), vertu fondamentale de la culture chinoise. On croit que les ancêtres défunts continuent d'exister dans un royaume spirituel et peuvent influencer le destin de leurs descendants vivants. Des rites funéraires appropriés, des offrandes régulières et un souvenir respectueux assurent le confort et le bien-être des ancêtres dans le monde des esprits. En retour, les ancêtres sont censés accorder leurs bénédictions, leur protection et leur prospérité aux membres vivants de leur famille. Si les ancêtres sont négligés ou si leurs esprits sont troublés (par exemple par une sépulture inappropriée ou par l'absence d'offrandes), ils peuvent devenir des esprits malveillants et attirer le malheur sur la famille. Cette relation réciproque met en lumière un lien continu et interdépendant entre les vivants et les morts, où l'au-delà n'est pas un royaume lointain et déconnecté, mais une partie active de l'ordre familial et cosmique. Les offrandes comprennent souvent de la nourriture, de l'encens, de la monnaie en papier et d'autres objets symboliques, brûlés pour être transmis au royaume spirituel et répondre aux besoins des ancêtres dans leur existence présente.",
+      "keyTerms": [
+        "Vénération des ancêtres",
+        "Piété filiale (xiao)",
+        "Offrandes",
+        "Relation réciproque",
+        "Esprits malveillants",
+        "Royaume spirituel",
+        "Rites funéraires"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q5-1",
+          "type": "multipleChoice",
+          "question": "Comment la piété filiale (xiao) s'exprime-t-elle principalement dans les pratiques taoïstes de l'au-delà ?",
+          "options": [
+            "En ignorant les ancêtres après la mort",
+            "Par la vénération des ancêtres et les rites funéraires appropriés",
+            "En se concentrant uniquement sur l'immortalité personnelle",
+            "En combattant les esprits des défunts"
+          ],
+          "correctAnswer": "Par la vénération des ancêtres et les rites funéraires appropriés",
+          "explanation": "La vénération des ancêtres est une pierre angulaire de la pratique taoïste, profondément liée aux croyances sur l'au-delà et au bien-être des vivants comme des morts. Elle exprime la piété filiale (xiao)."
+        },
+        {
+          "id": "taoism-q5-2",
+          "type": "trueFalse",
+          "question": "Dans la croyance taoïste, des ancêtres négligés peuvent apporter la chance à leurs descendants.",
+          "correctAnswer": "false",
+          "explanation": "Si les ancêtres sont négligés ou si leurs esprits sont troublés, ils peuvent devenir des esprits malveillants et attirer le malheur sur la famille."
+        },
+        {
+          "id": "taoism-q5-3",
+          "type": "multipleChoice",
+          "question": "Quels types d'offrandes sont couramment faits aux ancêtres dans le taoïsme ?",
+          "options": [
+            "De l'or et des bijoux uniquement",
+            "De la nourriture, de l'encens et de la monnaie en papier",
+            "Des animaux vivants",
+            "Des livres rares"
+          ],
+          "correctAnswer": "De la nourriture, de l'encens et de la monnaie en papier",
+          "explanation": "Les offrandes comprennent souvent de la nourriture, de l'encens, de la monnaie en papier et d'autres objets symboliques, brûlés pour être transmis au royaume spirituel."
+        },
+        {
+          "id": "taoism-q5-4",
+          "type": "trueFalse",
+          "question": "Dans le taoïsme, la relation entre les vivants et les morts est à sens unique.",
+          "correctAnswer": "false",
+          "explanation": "Cette relation réciproque met en lumière un lien continu et interdépendant entre les vivants et les morts."
+        },
+        {
+          "id": "taoism-q5-5",
+          "type": "multipleChoice",
+          "question": "Que donnent les ancêtres en retour d'une vénération appropriée ?",
+          "options": [
+            "Rien : ils sont totalement détachés",
+            "Des malédictions et le malheur",
+            "Bénédictions, protection et prospérité",
+            "Une réincarnation immédiate"
+          ],
+          "correctAnswer": "Bénédictions, protection et prospérité",
+          "explanation": "En retour, les ancêtres sont censés accorder leurs bénédictions, leur protection et leur prospérité aux membres vivants de leur famille."
+        },
+        {
+          "id": "taoism-q5-6",
+          "type": "trueFalse",
+          "question": "Les offrandes de papier sont brûlées pour être transmises au royaume spirituel.",
+          "correctAnswer": "true",
+          "explanation": "Les offrandes comprennent souvent de la nourriture, de l'encens, de la monnaie en papier et d'autres objets symboliques, brûlés pour être transmis au royaume spirituel."
+        }
+      ]
+    },
+    {
+      "id": "taoism-reincarnation-karma",
+      "title": "Réincarnation et cycles karmiques dans la pensée taoïste",
+      "order": 6,
+      "content": "Bien que moins mise en avant que dans le bouddhisme, la notion de réincarnation et de rétribution karmique existe au sein de diverses écoles taoïstes, en particulier celles qui ont été influencées par la pensée bouddhiste. Dans ces traditions, le parcours de l'âme après la mort ne suit pas toujours une voie directe vers les cieux ni une fusion avec le Tao ; pour beaucoup, il implique un cycle de renaissances (saṃsāra). La qualité des actes, des pensées et des œuvres accomplis pendant la vie, c'est-à-dire leur karma, détermine la nature de la prochaine incarnation. Un karma positif peut conduire à une renaissance dans une existence plus favorable, peut-être dans une famille plus aisée, avec une bonne santé, ou même dans un royaume céleste. Un karma négatif, à l'inverse, peut entraîner une renaissance dans des conditions moins désirables, voire dans l'une des Prisons terrestres, pour une purification avant une nouvelle vie. Ce cycle n'est pas nécessairement perçu comme un système punitif, mais comme une conséquence naturelle de l'équilibre universel du yin et du yang, où les actes entraînent inévitablement des réactions. Le but ultime pour beaucoup de taoïstes reste la libération de ce cycle, par l'immortalité ou par le retour au Tao. Toutefois, pour la plupart des humains, la compréhension de la causalité karmique et la possibilité de renaître servent de cadre moral, encourageant une conduite vertueuse et l'accumulation de mérites afin d'assurer une existence future plus favorable et un progrès spirituel graduel.",
+      "keyTerms": [
+        "Réincarnation",
+        "Karma",
+        "Saṃsāra",
+        "Rétribution karmique",
+        "Cycle des renaissances",
+        "Prisons terrestres",
+        "Libération",
+        "Progrès spirituel"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "taoism-q6-1",
+          "type": "multipleChoice",
+          "question": "Qu'est-ce qui détermine la nature de la prochaine incarnation selon les conceptions taoïstes qui intègrent le karma ?",
+          "options": [
+            "Le hasard",
+            "La qualité des actes, des pensées et des œuvres accomplis dans la vie",
+            "Le seul décret divin",
+            "La richesse accumulée dans la vie précédente"
+          ],
+          "correctAnswer": "La qualité des actes, des pensées et des œuvres accomplis dans la vie",
+          "explanation": "La qualité des actes, des pensées et des œuvres accomplis pendant la vie, c'est-à-dire leur karma, détermine la nature de la prochaine incarnation."
+        },
+        {
+          "id": "taoism-q6-2",
+          "type": "trueFalse",
+          "question": "La réincarnation est une doctrine centrale et universellement admise dans toutes les écoles taoïstes, au même titre que dans le bouddhisme.",
+          "correctAnswer": "false",
+          "explanation": "Bien que moins mise en avant que dans le bouddhisme, la notion de réincarnation et de rétribution karmique existe au sein de diverses écoles taoïstes, en particulier celles influencées par la pensée bouddhiste."
+        },
+        {
+          "id": "taoism-q6-3",
+          "type": "multipleChoice",
+          "question": "Quel est le but ultime de nombreux taoïstes concernant le cycle des renaissances ?",
+          "options": [
+            "Connaître des renaissances sans fin",
+            "Atteindre le rang le plus élevé dans les Prisons terrestres",
+            "Se libérer du cycle, par l'immortalité ou le retour au Tao",
+            "Accumuler le plus de karma négatif possible"
+          ],
+          "correctAnswer": "Se libérer du cycle, par l'immortalité ou le retour au Tao",
+          "explanation": "Le but ultime pour beaucoup de taoïstes reste la libération de ce cycle, par l'immortalité ou par le retour au Tao."
+        },
+        {
+          "id": "taoism-q6-4",
+          "type": "trueFalse",
+          "question": "Un karma négatif entraîne toujours un châtiment éternel.",
+          "correctAnswer": "false",
+          "explanation": "Un karma négatif peut entraîner une renaissance dans des conditions moins désirables, ou même dans l'une des Prisons terrestres pour une purification avant une nouvelle vie."
+        },
+        {
+          "id": "taoism-q6-5",
+          "type": "multipleChoice",
+          "question": "Comment le système karmique est-il perçu dans le taoïsme ?",
+          "options": [
+            "Comme un système punitif destiné à torturer les âmes",
+            "Comme une conséquence naturelle de l'équilibre universel du yin et du yang",
+            "Comme totalement aléatoire et injuste",
+            "Comme contrôlé par des démons malfaisants"
+          ],
+          "correctAnswer": "Comme une conséquence naturelle de l'équilibre universel du yin et du yang",
+          "explanation": "Ce cycle n'est pas nécessairement perçu comme un système punitif, mais comme une conséquence naturelle de l'équilibre universel du yin et du yang."
+        },
+        {
+          "id": "taoism-q6-6",
+          "type": "trueFalse",
+          "question": "La compréhension du karma sert de cadre moral dans le taoïsme.",
+          "correctAnswer": "true",
+          "explanation": "La compréhension de la causalité karmique et la possibilité de renaître servent de cadre moral, encourageant une conduite vertueuse."
+        }
+      ]
+    },
+    {
+      "id": "taoism-funerary-practices",
+      "title": "Rites funéraires taoïstes et passage vers l'au-delà",
+      "order": 7,
+      "content": "Les pratiques funéraires taoïstes sont élaborées et très ritualisées ; elles visent à faciliter le passage de l'âme du défunt vers l'au-delà et à préserver l'harmonie entre les vivants et les morts. Ces rites sont essentiels pour gérer la dispersion des âmes hun et po. Pour les âmes hun, les rituels visent à soutenir leur ascension vers les royaumes célestes, à travers des prières, des invocations et la combustion d'encens pour les guider et les purifier en vue de leur accueil divin. Pour les âmes po, qui restent plus proches du monde terrestre et du cadavre, les rituels se concentrent sur l'apaisement. Cela comprend un enterrement ou une crémation conforme aux usages, parfois accompagnés de talismans ou d'amulettes spécifiques, afin d'empêcher les âmes po de devenir des fantômes agités et vengeurs (gui) susceptibles d'apporter le malheur aux vivants. Des exorcismes ou des cérémonies particulières peuvent être accomplis si un décès est jugé néfaste ou si un fantôme cause des troubles. Par ailleurs, des offrandes en papier, telles que de la monnaie, des maisons, des voitures et des serviteurs en papier, sont brûlées pendant les funérailles et lors des journées de commémoration qui suivent. On croit que ces offrandes sont transmises au défunt dans le royaume spirituel, assurant son confort matériel et son rang dans l'au-delà, et traduisant la continuité des besoins terrestres dans le monde des esprits. La rigueur avec laquelle ces pratiques sont observées illustre la conviction taoïste d'une interdépendance entre les mondes et de l'influence continue des morts sur les vivants.",
+      "keyTerms": [
+        "Pratiques funéraires",
+        "Âmes hun",
+        "Âmes po",
+        "Fantômes (gui)",
+        "Offrandes en papier",
+        "Royaumes célestes",
+        "Apaisement",
+        "Exorcismes"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "taoism-q7-1",
+          "type": "multipleChoice",
+          "question": "Quel est le but principal des rites funéraires taoïstes pour les âmes « hun » ?",
+          "options": [
+            "Les maintenir liées au cadavre",
+            "Soutenir leur ascension vers les royaumes célestes",
+            "Les transformer en fantômes",
+            "Les réincarner immédiatement"
+          ],
+          "correctAnswer": "Soutenir leur ascension vers les royaumes célestes",
+          "explanation": "Pour les âmes hun, les rituels visent à soutenir leur ascension vers les royaumes célestes."
+        },
+        {
+          "id": "taoism-q7-2",
+          "type": "trueFalse",
+          "question": "Dans le taoïsme, les offrandes en papier sont purement symboliques et n'ont aucun effet perceptible sur le défunt dans l'au-delà.",
+          "correctAnswer": "false",
+          "explanation": "On croit que les offrandes en papier sont transmises au défunt dans le royaume spirituel, assurant son confort matériel et son rang dans l'au-delà."
+        },
+        {
+          "id": "taoism-q7-3",
+          "type": "multipleChoice",
+          "question": "Que peuvent devenir les âmes « po » si elles ne sont pas correctement prises en charge après la mort ?",
+          "options": [
+            "Des immortels célestes",
+            "Des bouddhas",
+            "Des fantômes agités et vengeurs (gui)",
+            "Des êtres éveillés"
+          ],
+          "correctAnswer": "Des fantômes agités et vengeurs (gui)",
+          "explanation": "Pour les âmes po, les rituels se concentrent sur l'apaisement, afin d'empêcher qu'elles ne deviennent des fantômes agités et vengeurs (gui) susceptibles d'apporter le malheur aux vivants."
+        },
+        {
+          "id": "taoism-q7-4",
+          "type": "trueFalse",
+          "question": "Les pratiques funéraires taoïstes sont simples et minimalistes.",
+          "correctAnswer": "false",
+          "explanation": "Les pratiques funéraires taoïstes sont élaborées et très ritualisées, conçues pour faciliter le passage paisible de l'âme du défunt."
+        },
+        {
+          "id": "taoism-q7-5",
+          "type": "multipleChoice",
+          "question": "Quels types d'offrandes en papier peuvent être brûlés lors des funérailles taoïstes ?",
+          "options": [
+            "De la monnaie en papier uniquement",
+            "Des textes religieux et des écritures",
+            "De la monnaie, des maisons, des voitures et des serviteurs en papier",
+            "Des lettres personnelles adressées au défunt"
+          ],
+          "correctAnswer": "De la monnaie, des maisons, des voitures et des serviteurs en papier",
+          "explanation": "Des offrandes en papier, telles que de la monnaie, des maisons, des voitures et des serviteurs, sont brûlées pendant les funérailles et lors des journées de commémoration."
+        },
+        {
+          "id": "taoism-q7-6",
+          "type": "trueFalse",
+          "question": "Des exorcismes peuvent être accomplis si un décès est jugé néfaste.",
+          "correctAnswer": "true",
+          "explanation": "Des exorcismes ou des cérémonies particulières peuvent être accomplis si un décès est jugé néfaste ou si un fantôme cause des troubles."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "taoism-mastery",
+    "title": "Test de maîtrise du taoïsme",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "taoism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Quel aspect de l'âme, selon le taoïsme, descend vers la terre après la mort ?",
+        "options": [
+          "Les âmes hun",
+          "Le qi",
+          "Les âmes po",
+          "Le Tao"
+        ],
+        "correctAnswer": "Les âmes po",
+        "explanation": "Les âmes po (sept aspects corporels) descendent vers la terre."
+      },
+      {
+        "id": "taoism-mt-q2",
+        "type": "trueFalse",
+        "question": "Les Prisons terrestres taoïstes sont des lieux de damnation éternelle.",
+        "correctAnswer": "false",
+        "explanation": "Sous la terre s'étendent dix-huit niveaux de prisons (qui ne sont pas vraiment des enfers), où les âmes se purifient avant de renaître."
+      },
+      {
+        "id": "taoism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Quel est l'idéal suprême pour un taoïste accompli ?",
+        "options": [
+          "Atteindre l'immortalité extérieure",
+          "Demeurer à Penglai",
+          "Revenir au Tao",
+          "Devenir le roi Yama"
+        ],
+        "correctAnswer": "Revenir au Tao",
+        "explanation": "L'idéal suprême demeure le retour au Tao."
+      },
+      {
+        "id": "taoism-mt-q4",
+        "type": "matching",
+        "question": "Associez le concept taoïste à sa description :",
+        "pairs": [
+          {
+            "left": "Âmes hun",
+            "right": "Aspects éthérés qui montent au ciel"
+          },
+          {
+            "left": "Âmes po",
+            "right": "Aspects corporels qui descendent vers la terre"
+          },
+          {
+            "left": "Penglai",
+            "right": "Île immortelle flottante"
+          },
+          {
+            "left": "Alchimie intérieure",
+            "right": "Cultiver l'« élixir d'or » en soi"
+          }
+        ],
+        "correctAnswer": [
+          "Âmes hun",
+          "Aspects éthérés qui montent au ciel",
+          "Âmes po",
+          "Aspects corporels qui descendent vers la terre",
+          "Penglai",
+          "Île immortelle flottante",
+          "Alchimie intérieure",
+          "Cultiver l'« élixir d'or » en soi"
+        ],
+        "explanation": "Ce sont des concepts clés des croyances taoïstes sur l'au-delà."
+      },
+      {
+        "id": "taoism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Qui préside au jugement dans les Prisons terrestres taoïstes ?",
+        "options": [
+          "L'Empereur de jade",
+          "Le roi Yama",
+          "Les Trois Purs",
+          "Les immortels de Penglai"
+        ],
+        "correctAnswer": "Le roi Yama",
+        "explanation": "Le roi Yama préside au jugement dans ces prisons."
+      },
+      {
+        "id": "taoism-mt-q6",
+        "type": "trueFalse",
+        "question": "La vénération des ancêtres, dans le taoïsme, n'a aucune incidence sur le destin des descendants vivants.",
+        "correctAnswer": "false",
+        "explanation": "Si les ancêtres sont négligés ou si leurs esprits sont troublés, ils peuvent devenir des esprits malveillants et attirer le malheur sur la famille."
+      },
+      {
+        "id": "taoism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Que représentent les offrandes en papier brûlées lors des funérailles taoïstes ?",
+        "options": [
+          "Des gestes purement symboliques",
+          "Des biens matériels transmis au défunt dans le royaume spirituel",
+          "Du combustible pour les Prisons terrestres",
+          "Une forme d'alchimie extérieure"
+        ],
+        "correctAnswer": "Des biens matériels transmis au défunt dans le royaume spirituel",
+        "explanation": "On croit que les offrandes en papier sont transmises au défunt dans le royaume spirituel, assurant son confort matériel et son rang dans l'au-delà."
+      },
+      {
+        "id": "taoism-mt-q8",
+        "type": "matching",
+        "question": "Associez le concept taoïste de l'au-delà à sa description :",
+        "pairs": [
+          {
+            "left": "Royaumes célestes",
+            "right": "Trente-six cieux superposés au-dessus de la terre"
+          },
+          {
+            "left": "Rétribution karmique",
+            "right": "Actes déterminant la nature de la prochaine incarnation"
+          },
+          {
+            "left": "Gui",
+            "right": "Fantômes agités et vengeurs"
+          },
+          {
+            "left": "Neidan",
+            "right": "Alchimie intérieure pour la transcendance spirituelle"
+          }
+        ],
+        "correctAnswer": [
+          "Royaumes célestes",
+          "Trente-six cieux superposés au-dessus de la terre",
+          "Rétribution karmique",
+          "Actes déterminant la nature de la prochaine incarnation",
+          "Gui",
+          "Fantômes agités et vengeurs",
+          "Neidan",
+          "Alchimie intérieure pour la transcendance spirituelle"
+        ],
+        "explanation": "Ces concepts éclairent différents aspects des croyances et pratiques taoïstes concernant l'au-delà."
+      }
+    ]
+  }
+}

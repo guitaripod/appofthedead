@@ -1,0 +1,797 @@
+{
+  "id": "norse",
+  "name": "Nordycki",
+  "description": "Wędruj przez nordyckie życie pozagrobowe, w którym śmierć w bitwie prowadzi do wiecznej uczty w Walhalli, a większość dusz wędruje do mglistej krainy Hel, czekając na ostateczną przemianę Ragnaroka.",
+  "icon": "mjolnir",
+  "color": "#4B0082",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "norse-intro",
+      "title": "Nordycki: życie pozagrobowe wojownika",
+      "order": 1,
+      "content": "Mitologia nordycka nie traktuje śmierci jako końca, lecz jako przejście do krain odzwierciedlających sposób, w jaki ktoś umarł. To sposób śmierci, a nie moralne postępowanie, w największym stopniu decydował o tym, dokąd trafi po śmierci. Wojownicy, którzy zginęli chwalebnie w walce, zostawali wybierani przez walkirie Odyna i trafiali do Walhalli, ci, którzy utonęli, należeli do Rán, a większość pozostałych wędrowała do domeny Hel. Ten kosmologiczny układ podkreślał, że dzielna śmierć przynosi największe nagrody, co kształtowało nieustraszone podejście kultury Wikingów do wojny i wypraw. Z tej perspektywy okoliczności czyjejś śmierci miały kluczowe znaczenie, wpływając nie tylko na miejsce spoczynku, lecz także na dalszą rolę w kosmicznym dramacie prowadzącym do Ragnaroka i poza niego. Świat nordycki głęboko wplatał śmierć w tkankę życia, postrzegając ją jako ciąg dalszy istnienia, choć w innej formie, często z nowymi obowiązkami lub możliwościami. Centralne znaczenie miała idea „honoru w śmierci”, która wynosiła ponad innych tych, którzy polegli dzielnie w walce lub stawili czoło końcowi z odwagą, zapewniając, że ich pamięć przetrwa w sagach i pieśniach, co samo w sobie było formą nieśmiertelności.",
+      "keyTerms": [
+        "Walhalla",
+        "Walkirie",
+        "Hel",
+        "Rán",
+        "Odyn",
+        "Ragnarok",
+        "Honor w śmierci"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q1-1",
+          "type": "multipleChoice",
+          "question": "Co decydowało o miejscu przeznaczenia po śmierci w wierzeniach nordyckich?",
+          "options": [
+            "Moralne postępowanie za życia",
+            "Sposób śmierci",
+            "Bogactwo i status",
+            "Religijne oddanie"
+          ],
+          "correctAnswer": "Sposób śmierci",
+          "explanation": "Sposób śmierci decydował o miejscu przeznaczenia po śmierci w większym stopniu niż moralne postępowanie."
+        },
+        {
+          "id": "norse-q1-2",
+          "type": "trueFalse",
+          "question": "Wszyscy nordyccy wojownicy automatycznie trafiali po śmierci do Walhalli.",
+          "correctAnswer": "false",
+          "explanation": "Do Walhalli wybierano przez walkirie tylko wojowników, którzy zginęli chwalebnie w bitwie."
+        },
+        {
+          "id": "norse-q1-3",
+          "type": "multipleChoice",
+          "question": "Kto wybierał wojowników do Walhalli?",
+          "options": [
+            "Sam Odyn",
+            "Norny",
+            "Walkirie",
+            "Thor"
+          ],
+          "correctAnswer": "Walkirie",
+          "explanation": "Wojownicy, którzy zginęli chwalebnie w bitwie, byli wybierani przez walkirie Odyna."
+        },
+        {
+          "id": "norse-q1-4",
+          "type": "multipleChoice",
+          "question": "Jakie pojęcie było centralne dla światopoglądu nordyckiego w kwestii śmierci?",
+          "options": [
+            "Kara za grzechy",
+            "Wieczny spokój i odpoczynek",
+            "Honor w śmierci i ciągłość istnienia",
+            "Reinkarnacja w ludzkiej postaci"
+          ],
+          "correctAnswer": "Honor w śmierci i ciągłość istnienia",
+          "explanation": "Świat nordycki głęboko wplatał śmierć w tkankę życia, postrzegając ją jako ciąg dalszy istnienia, choć w innej formie, często z nowymi obowiązkami lub możliwościami. Centralne znaczenie miała idea „honoru w śmierci”."
+        },
+        {
+          "id": "norse-q1-5",
+          "type": "trueFalse",
+          "question": "W wierzeniach nordyckich śmierć była uważana za całkowity koniec bez dalszego ciągu.",
+          "correctAnswer": "false",
+          "explanation": "Mitologia nordycka traktuje śmierć nie jako koniec, lecz jako przejście do krain odzwierciedlających sposób, w jaki ktoś umarł."
+        },
+        {
+          "id": "norse-q1-6",
+          "type": "trueFalse",
+          "question": "Nordyccy wierni wierzyli, że osoby, które utonęły, należały do bogini Rán.",
+          "correctAnswer": "true",
+          "explanation": "Ci, którzy utonęli, należeli do Rán, a większość pozostałych wędrowała do domeny Hel."
+        }
+      ]
+    },
+    {
+      "id": "norse-valhalla",
+      "title": "Walhalla: Sala Poległych",
+      "order": 2,
+      "content": "Walhalla, „Sala Poległych”, była rajem wojownika w Asgardzie, krainie bogów Asów. Jej wspaniała architektura odzwierciedlała wojenny charakter: krokwie wykonano z drzewc włóczni, dach pokryto misternie tarczami lśniącymi w blasku, a rozległe ławy wewnątrz zasłano kolczugami, gotowymi do użytku wojowników. Tu einherjarowie (bohaterscy zmarli) prowadzili chwalebne życie. Dni spędzali w nieustannej, porywającej walce, zaciekle bijąc się na śmierć w wielkich, ćwiczebnych bitwach. Cudem, o zmierzchu, wszystkie rany się goiły, a poległi powstawali, gotowi, by przyłączyć się do nocnych uczt. Pili niekończące się strumienie mocnego miodu, który płynął bez przerwy z wymion mistycznej kozy Heiðrún, żywiącej się liśćmi Yggdrasila, Drzewa Świata. Ich pożywienie pochodziło także z nieustannie odradzającego się mięsa dzika Sæhrímnira, gotowanego każdego dnia przez boskiego kucharza Andhrímnira w kotle Eldhrímnir. Ten wieczny cykl walki, umierania i ucztowania nie był czystą zabawą, lecz kluczowym treningiem. Starannie przygotowywał wojowników do nieuniknionej, ostatecznej bitwy Ragnaroka, kiedy mieli wymaszerować z pięciuset czterdziestu drzwi Walhalli, by walczyć u boku Odyna i pozostałych bogów przeciwko siłom chaosu. Odyn, Praojciec Wszystkich, wspaniale przewodniczył sali, dzieląc się swoją głęboką mądrością i otrzymując istotne informacje od dwóch kruków, Huginna (Myśl) i Muninna (Pamięć), które każdego dnia latały nad dziewięcioma światami. Obecność tych kruków podkreślała stałe czuwanie Odyna i jego strategiczne przygotowania na koniec czasów. Walhalla nie była więc miejscem spokojnego spoczynku, lecz tętniącym życiem, hałaśliwym i celowym życiem pozagrobowym, które uosabiało najwyższe ideały kultury nordyckich wojowników.",
+      "keyTerms": [
+        "Einherjarowie",
+        "Heiðrún",
+        "Sæhrímnir",
+        "Ragnarok",
+        "Huginn i Muninn",
+        "Asgard",
+        "Yggdrasil",
+        "Andhrímnir",
+        "Eldhrímnir",
+        "Odyn"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q2-1",
+          "type": "multipleChoice",
+          "question": "Jaki był codzienny rytm życia wojowników w Walhalli?",
+          "options": [
+            "Wieczny spokój i pokój",
+            "Walka za dnia, uczta w nocy",
+            "Nieustanna modlitwa do Odyna",
+            "Budowa fortyfikacji"
+          ],
+          "correctAnswer": "Walka za dnia, uczta w nocy",
+          "explanation": "Einherjarowie spędzali dni na walce na śmierć i życie, by o zmierzchu powstać i wziąć udział w nocnych ucztach."
+        },
+        {
+          "id": "norse-q2-2",
+          "type": "trueFalse",
+          "question": "Mięso dzika Sæhrímnira było każdej nocy zjadane bez reszty.",
+          "correctAnswer": "false",
+          "explanation": "Jedli mięso dzika Sæhrímnira, które odradzało się każdego dnia."
+        },
+        {
+          "id": "norse-q2-3",
+          "type": "multipleChoice",
+          "question": "Dlaczego wojownicy w Walhalli ćwiczyli bez końca?",
+          "options": [
+            "Dla rozrywki",
+            "Aby zaimponować Odynowi",
+            "Aby przygotować się do Ragnaroka",
+            "Aby zdobyć lepszy miód"
+          ],
+          "correctAnswer": "Aby przygotować się do Ragnaroka",
+          "explanation": "Ten wieczny cykl przygotowywał ich do Ragnaroka, kiedy mieli walczyć u boku bogów w ostatniej bitwie."
+        },
+        {
+          "id": "norse-q2-4",
+          "type": "multipleChoice",
+          "question": "Skąd w Walhalli bez przerwy płynął miód?",
+          "options": [
+            "Z magicznej studni",
+            "Z kozy Heiðrún",
+            "Z kotła Eldhrímnir",
+            "Z rzeki Gjöll"
+          ],
+          "correctAnswer": "Z kozy Heiðrún",
+          "explanation": "Pili niekończący się miód, który płynął z wymion kozy Heiðrún."
+        },
+        {
+          "id": "norse-q2-5",
+          "type": "trueFalse",
+          "question": "Walhalla znajdowała się w Midgardzie, krainie ludzi.",
+          "correctAnswer": "false",
+          "explanation": "Walhalla była rajem wojownika w Asgardzie, krainie bogów Asów."
+        },
+        {
+          "id": "norse-q2-6",
+          "type": "trueFalse",
+          "question": "Einherjarowie wstawali każdego wieczoru do życia po poległych w ciągu dnia walkach.",
+          "correctAnswer": "true",
+          "explanation": "O zmierzchu wszystkie rany się goiły, a poległi powstawali, gotowi, by przyłączyć się do nocnych uczt."
+        }
+      ]
+    },
+    {
+      "id": "norse-hel-realm",
+      "title": "Domena Hel: wspólny los",
+      "order": 3,
+      "content": "Dla zdecydowanej większości zmarłych Norsów, czyli tych, którzy nie zginęli chwalebnie w bitwie ani w wodzie, droga prowadziła do Hel, krainy nazwanej od bogini Hel, która nią władała. Ten mroczny świat nie był miejscem udręki dla występnych ani rajem dla prawych, lecz raczej zimną, przyćmioną egzystencją zwykłych dusz. Bogini Hel, córka Lokiego i olbrzymki Angrboði, rządziła tą domeną żelazną ręką. Przedstawiano ją w budzącej grozę dwoistości: jedna strona jej twarzy była piękna i żywa, druga rozkładała się jak u trupa, symbolizując jej władzę nad życiem i śmiercią. Jej sala, Éljúðnir („Wilgotna od deszczu ze śniegiem”), leżała głęboko w jej krainie, za potężnym mostem Gjallarbrú, który rozpinał się nad rzeką Gjöll. Most ten słynął z tego, że strzegła go dziewica Móðguðr, która przepuszczała tylko zmarłych i żądała jasnego sprawozdania z ich drogi. Ciężka wędrówka do krainy Hel trwała zazwyczaj dziewięć dni, prowadząc dusze na północ i w dół, przez ponure, mgliste doliny. Choć dla większości Hel oferowała spokojne życie pozagrobowe, pozwalając na spotkanie z zmarłymi krewnymi w jej rozległych, zimnych salach, niektórzy przestępcy czekał surowszy los w jej domenie. Mordercy, krzywoprzysiężcy i ci, którzy popełnili szczególnie haniebne zbrodnie, przebywali w Niflhel, a dokładniej w Nastrond („Brzegu Trupów”). Była to posępna sala, której ściany utkano z węży, ociekających jadem. Tam smok Níðhöggr obgryzał ciała zhańbionych zmarłych, nieustannie pożerając ich szczątki. Kraina Hel podkreślała nordyckie przekonanie, że nawet po śmierci istnieją różne stopnie egzystencji, a niektóre losy są bardziej ponure od innych, choć żadne nie były wieczną karą w sensie abrahamowym.",
+      "keyTerms": [
+        "Hel",
+        "Éljúðnir",
+        "Gjallarbrú",
+        "Móðguðr",
+        "Nastrond",
+        "Níðhöggr",
+        "Córka Lokiego",
+        "Niflhel",
+        "Rzeka Gjöll"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q3-1",
+          "type": "multipleChoice",
+          "question": "Jak opisano fizycznie boginię Hel?",
+          "options": [
+            "Całkowicie szkieletowa",
+            "Piękna i promienna",
+            "Na pół żywa, na pół trup",
+            "Jako olbrzymi wąż"
+          ],
+          "correctAnswer": "Na pół żywa, na pół trup",
+          "explanation": "Bogini Hel rządziła tą domeną z ciałem na pół żywym, na pół martwym."
+        },
+        {
+          "id": "norse-q3-2",
+          "type": "trueFalse",
+          "question": "Domena Hel była przede wszystkim miejscem udręki i kary.",
+          "correctAnswer": "false",
+          "explanation": "Hel nie była ani miejscem kary, ani nagrody, lecz krainą mrocznej egzystencji."
+        },
+        {
+          "id": "norse-q3-3",
+          "type": "multipleChoice",
+          "question": "Gdzie w domenie Hel przebywali mordercy i krzywoprzysiężcy?",
+          "options": [
+            "Éljúðnir",
+            "Walhalla",
+            "Nastrond",
+            "Gjallarbrú"
+          ],
+          "correctAnswer": "Nastrond",
+          "explanation": "Mordercy i krzywoprzysiężcy przebywali w Nastrond („Brzegu Trupów”)."
+        },
+        {
+          "id": "norse-q3-4",
+          "type": "multipleChoice",
+          "question": "Kto strzegł mostu do domeny Hel?",
+          "options": [
+            "Fenrir",
+            "Jörmungandr",
+            "Móðguðr",
+            "Sleipnir"
+          ],
+          "correctAnswer": "Móðguðr",
+          "explanation": "Jej sala Éljúðnir leżała za mostem Gjallarbrú, strzeżonym przez dziewicę Móðguðr."
+        },
+        {
+          "id": "norse-q3-5",
+          "type": "trueFalse",
+          "question": "Podróż do domeny Hel trwała zazwyczaj dziewięć dni.",
+          "correctAnswer": "true",
+          "explanation": "Ciężka wędrówka do krainy Hel trwała zazwyczaj dziewięć dni, prowadząc dusze na północ i w dół, przez ponure, mgliste doliny."
+        },
+        {
+          "id": "norse-q3-6",
+          "type": "trueFalse",
+          "question": "Hel była siostrą Węża Świata, Jörmungandra.",
+          "correctAnswer": "true",
+          "explanation": "Bogini Hel była córką Lokiego i olbrzymki Angrboði, co czyniło ją siostrą Węża Świata i wilka Fenrira."
+        }
+      ]
+    },
+    {
+      "id": "norse-other-deaths",
+      "title": "Inne zaświaty i boskie przeznaczenia",
+      "order": 4,
+      "content": "Poza Walhallą i Hel nordyckie wyobrażenia kosmosu znały wiele wyspecjalizowanych miejsc pozagrobowych, z których każde było określone przez konkretne okoliczności śmierci lub życia. Ci, którzy zginęli w morzu lub w innym nieszczęściu związanym z żeglugą, nie trafiali do Hel, lecz byli zabierani przez potężną boginię morza, Rán. Wraz z dziewięcioma córkami rządziła ona siecią rozpiętą salą pod falami, gdzie przebywały dusze utonęłych, czasem przedstawiane jako cieszące się spokojnym, wodnym bytowaniem w jej domenie. Wyjątkowym i ważnym miejscem był Fólkvangr, czyli „Pole Zastępu” lub „Pole Ludu”, którym władała bogini Freyja. Ta pogodna i piękna sala, zwana Sessrúmnir („Pokojem Siedzeń”), była miejscem, do którego Freyja przyjmowała połowę poległych w bitwie, dzieląc się tymi szanowanymi wojownikami z Odynem. Fólkvangr często postrzegano jako łagodniejszą, a jednak równie zaszczytną alternatywę dla Walhalli, podkreślającą rolę Freyi jako bóstwa miłości, wojny i płodności, a także zapewniającą inny rodzaj pośmiertnej chwały. Kolejną ważną ideą był Gimlé, promienna sala wspomniana w niektórych pieśniach eddaicznych. Opisywany jako „jaśniejszy niż słońce” i „lśniący”, Gimlé miał być przystanią dla sprawiedliwych i dobrych ludzi, którzy przetrwają Ragnarok. Reprezentował nowy, oczyszczony świat po zniszczeniu i odrodzeniu kosmosu, oferując przyszłość wiecznego pokoju i szczęścia, wolną od cykli konfliktów. Śmierć umiłowanego boga Baldra ujawniła również inny aspekt nordyckiego życia pozagrobowego: nawet bogowie mogli umrzeć i przebywać w domenie Hel. Podróż Baldra do podziemi oraz nieudane próby bogów, by go odzyskać, podkreśliły nieprzejednaną naturę władzy Hel. Przepowiadano jednak, że po odrodzeniu świata po Ragnaroku Baldr ponownie powróci z Hel, co symbolizowało nadzieję i odnowę. Te różnorodne przeznaczenia odzwierciedlały złożone, wielowarstwowe nordyckie rozumienie tego, że śmierć, podobnie jak życie, kryje wiele możliwości i służy różnym celom kosmicznym.",
+      "keyTerms": [
+        "Rán",
+        "Fólkvangr",
+        "Freyja",
+        "Gimlé",
+        "Baldr",
+        "Sessrúmnir",
+        "Śmierci w morzu",
+        "Ocaleni z Ragnaroka"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q4-1",
+          "type": "multipleChoice",
+          "question": "Dokąd trafiali po śmierci ci, którzy utonęli?",
+          "options": [
+            "Do Walhalli",
+            "Do Hel",
+            "Do podwodnych sal Rán",
+            "Do Fólkvangr"
+          ],
+          "correctAnswer": "Do podwodnych sal Rán",
+          "explanation": "Ci, którzy utonęli, byli zabierani przez boginię morza Rán i przebywali w jej salach pod falami."
+        },
+        {
+          "id": "norse-q4-2",
+          "type": "trueFalse",
+          "question": "Freyja przyjmowała w swojej sali część poległych w bitwie.",
+          "correctAnswer": "true",
+          "explanation": "Kobiety, które zginęły szlachetnie, mogły dołączyć do Freyi w Fólkvangr, gdzie przyjmowała połowę poległych w bitwie."
+        },
+        {
+          "id": "norse-q4-3",
+          "type": "multipleChoice",
+          "question": "Jak opisywano Gimlé?",
+          "options": [
+            "Jako ciemne więzienie",
+            "Jako salę jaśniejszą niż słońce",
+            "Jako podwodny pałac",
+            "Jako pole bitwy"
+          ],
+          "correctAnswer": "Jako salę jaśniejszą niż słońce",
+          "explanation": "Gimlé, sala jaśniejsza niż słońce, miała być miejscem, w którym sprawiedliwi mężczyźni będą żyć po Ragnaroku."
+        },
+        {
+          "id": "norse-q4-4",
+          "type": "multipleChoice",
+          "question": "Jak nazywała się sala Freyi w Fólkvangr?",
+          "options": [
+            "Éljúðnir",
+            "Sessrúmnir",
+            "Valaskjálf",
+            "Bilskirnir"
+          ],
+          "correctAnswer": "Sessrúmnir",
+          "explanation": "Ta pogodna i piękna sala, zwana Sessrúmnir („Pokojem Siedzeń”), była miejscem, do którego Freyja przyjmowała połowę poległych w bitwie."
+        },
+        {
+          "id": "norse-q4-5",
+          "type": "trueFalse",
+          "question": "Śmierć Baldra dowiodła, że nawet bogowie mogli przebywać w domenie Hel.",
+          "correctAnswer": "true",
+          "explanation": "Śmierć umiłowanego boga Baldra ujawniła, że nawet bogowie mogli umrzeć i przebywać w domenie Hel."
+        },
+        {
+          "id": "norse-q4-6",
+          "type": "trueFalse",
+          "question": "Gimlé został zniszczony podczas Ragnaroka i nigdy nie został odbudowany.",
+          "correctAnswer": "false",
+          "explanation": "Gimlé miał być przystanią dla sprawiedliwych i dobrych ludzi, którzy przetrwają Ragnarok, reprezentując nowy, oczyszczony świat po zniszczeniu."
+        }
+      ]
+    },
+    {
+      "id": "norse-funeral-rites",
+      "title": "Obrzędy pogrzebowe i dobra grobowe: przygotowanie do podróży",
+      "order": 5,
+      "content": "Nordyckie praktyki pogrzebowe były głęboko związane z wierzeniami o życiu pozagrobowym i służyły jako istotne rytuały, mające zapewnić zmarłemu pomyślne przejście i godny status w zaświatach. Te kunsztowne ceremonie odzwierciedlały praktyczne przygotowania do czekającej drogi. Pochówki w łodziach, prominentna i ikoniczna praktyka Wikingów, obejmujące zarówno rzeczywiste statki podpalane na brzegu, jak i ogromne kamienne kręgi w kształcie łodzi wyznaczające grób, symbolizowały niebezpieczną podróż do krain życia pozagrobowego, stanowiąc metaforyczny (a czasem dosłowny) środek transportu dla zmarłego. Zmarłych starannie wyposażano w różnorodne dobra grobowe, dobrane do ich ziemskiego statusu i przewidywanych potrzeb w życiu pozagrobowym. Wojowników chowano z ich bronią (mieczami, włóczniami, tarczami), zbroją, a nawet końmi; rzemieślników z ich narzędziami, a bogatych z misterną biżuterią, przedmiotami gospodarstwa domowego i cennymi przedmiotami. Ta praktyka dowodziła przekonania, że te przedmioty będą przydatne lub niezbędne w kolejnym życiu. Tragicznie, w niektórych pochówkach osób wysokiego stanu, niewolników (thralls) składano w ofierze i chowano razem z ich panami, aby kontynuowali służbę także po śmierci, co uwidaczniało społeczne rozwarstwienie, sięgające poza życie. Wybór między kremacją (spaleniem) a inhumacją (pochówkiem ciała) również miał istotne znaczenie. Wierzono, że spalenie ciała uwalnia duszę szybciej, a dym unosi ją ku niebiosom lub konkretnym boskim krainom. Z kolei pochówek utrzymywał silniejszy związek z ziemią i przodkami, zapewniając, że zmarły pozostaje związany ze swym rodem i ojczyzną. Umieszczanie w grobach jedzenia, napojów i innych zapasów dodatkowo podkreślało praktyczny i ciągły charakter podróży w zaświaty. Po pogrzebie wznoszono wysokie kamienie runiczne, będące trwałymi pomnikami, które sprawiały, że imię zmarłego i jego czyny przetrwały wśród żywych. Dla Norsów bycie zapomnianym uchodziło za głęboką tragedię, „drugą śmierć”, znacznie gorszą niż sama fizyczna śmierć, gdyż oznaczało całkowite wymazanie z pamięci zbiorowej, a tym samym z istotnego aspektu wiecznego istnienia. Te praktyki nie były jedynie aktami żałoby, lecz aktywnymi staraniami o zabezpieczenie i uhonorowanie miejsca zmarłego w trwającej narracji kosmicznej.",
+      "keyTerms": [
+        "Pochówki w łodziach",
+        "Dobra grobowe",
+        "Thralls",
+        "Kamienie runiczne",
+        "Druga śmierć",
+        "Kremacja",
+        "Inhumacja",
+        "Przodkowie",
+        "Pomniki"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q5-1",
+          "type": "multipleChoice",
+          "question": "Co symbolizowały pochówki w łodziach?",
+          "options": [
+            "Wyłącznie bogactwo i status",
+            "Podróż do krain życia pozagrobowego",
+            "Strach przed morzem",
+            "Karę za przestępstwa"
+          ],
+          "correctAnswer": "Podróż do krain życia pozagrobowego",
+          "explanation": "Pochówki w łodziach symbolizowały podróż do krain życia pozagrobowego."
+        },
+        {
+          "id": "norse-q5-2",
+          "type": "trueFalse",
+          "question": "Wszyscy nordyccy zmarli według ich wierzeń byli kremowani.",
+          "correctAnswer": "false",
+          "explanation": "Spalenie uwalniało duszę szybciej, a pochówek utrzymywał związek z ziemią i przodkami."
+        },
+        {
+          "id": "norse-q5-3",
+          "type": "multipleChoice",
+          "question": "Co uchodziło w kulturze nordyckiej za „drugą śmierć”?",
+          "options": [
+            "Śmierć w bitwie",
+            "Bycie kremowanym",
+            "Bycie zapomnianym",
+            "Utonięcie w morzu"
+          ],
+          "correctAnswer": "Bycie zapomnianym",
+          "explanation": "Bycie zapomnianym uchodziło za drugą, gorszą śmierć."
+        },
+        {
+          "id": "norse-q5-4",
+          "type": "multipleChoice",
+          "question": "Jaki był cel chowania niewolników razem z ich panami?",
+          "options": [
+            "Aby ich ukarać",
+            "Aby zapewnić towarzystwo",
+            "Aby służyli swym panom po śmierci",
+            "Jako znak bogactwa"
+          ],
+          "correctAnswer": "Aby służyli swym panom po śmierci",
+          "explanation": "Niewolnicy mogli zostać złożeni w ofierze, aby służyć swym panom po śmierci."
+        },
+        {
+          "id": "norse-q5-5",
+          "type": "trueFalse",
+          "question": "Kamienie runiczne służyły jako trwałe pomniki, mające zapobiegać „drugiej śmierci” zapomnienia.",
+          "correctAnswer": "true",
+          "explanation": "Po pogrzebie wznoszono wysokie kamienie runiczne jako trwałe pomniki, które sprawiały, że imię zmarłego i jego czyny przetrwały wśród żywych."
+        },
+        {
+          "id": "norse-q5-6",
+          "type": "trueFalse",
+          "question": "Nordyckie praktyki pogrzebowe koncentrowały się wyłącznie na żałobie i nie miały praktycznego celu.",
+          "correctAnswer": "false",
+          "explanation": "Te praktyki nie były jedynie aktami żałoby, lecz aktywnymi staraniami o zabezpieczenie i uhonorowanie miejsca zmarłego w trwającej narracji kosmicznej."
+        }
+      ]
+    },
+    {
+      "id": "norse-ragnarok-renewal",
+      "title": "Ragnarok i cykl odnowy",
+      "order": 6,
+      "content": "Ragnarok, często tłumaczony jako „Zmierzch Bogów”, nie był jedynie apokaliptycznym końcem, lecz kataklizmicznym wydarzeniem prowadzącym do głębokiej kosmicznej przemiany i odnowy. Przepowiadana ostateczna bitwa miała sprawić, że einherjarowie, chwalebni wojownicy Walhalli, wymaszerują z jej pięciuset czterdziestu drzwi, by walczyć u boku bogów Asów przeciwko potężnym siłom chaosu: olbrzymom, potwornym bestiom i zastępom Hel. Choć znali swój przeznaczony los, walczyliby dzielnie, ucieleśniając najwyższy nordycki ideał odwagi wobec losu. Ikoniczne postacie były przeznaczone do upadku: kolosalny wilk Fenrir miał się uwolnić i słynnie pożreć Odyna, Praojca Wszystkich. Thor, bóg gromu, miał zabić potwornego Węża Świata (Jörmungandra), lecz ulec jego jadowi, po zrobieniu dziewięciu kroków przed upadkiem. Bóg-strażnik Heimdall i bóg-oszust Loki mieli stoczyć nawzajem niszczycielski pojedynek, w którym obaj zginą. Sama struktura kosmosu miała zostać rozdarta; ogień olbrzyma Surta pochłonąłby Drzewo Świata Yggdrasil, pogrążając światy najpierw w płomieniach, a potem w morzu. Jednak z tej totalnej zagłady miał wyłonić się nowy świat. Ziemia miała wynurzyć się ponownie z praoceanu, zielona i czysta, zwiastując nowy początek. Nowe pokolenie bogów, w tym Baldr, umiłowany bóg światła i czystości, miało powrócić z krainy Hel wraz z kilkoma ocalałymi Asami. Dwoje ludzkich ocalałych, Líf i Lífþrasir, ukrytych w Yggdrasilu, miało ponownie zaludnić odrodzony świat. Ta cykliczna wizja podkreślała fundamentalne przekonanie Norsów: że śmierć, nawet w skali kosmicznej, nie była absolutnym końcem, lecz koniecznym preludium do odrodzenia i złotego wieku odnowy. Wszechświat, podobnie jak życie, miał przejść cykl zniszczenia i stworzenia, w którym nauki przeszłości miały kształtować czystszą przyszłość.",
+      "keyTerms": [
+        "Ragnarok",
+        "Fenrir",
+        "Wąż Świata",
+        "Yggdrasil",
+        "Powrót Baldra",
+        "Odnowa",
+        "Líf i Lífþrasir",
+        "Surtr",
+        "Jörmungandr",
+        "Heimdall",
+        "Loki"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q6-1",
+          "type": "multipleChoice",
+          "question": "Co mieli robić einherjarowie podczas Ragnaroka?",
+          "options": [
+            "Ukrywać się w Walhalli",
+            "Walczyć u boku bogów",
+            "Zdradzić bogów",
+            "Uciec do Midgardu"
+          ],
+          "correctAnswer": "Walczyć u boku bogów",
+          "explanation": "Einherjarowie mieli wymaszerować z Walhalli, by walczyć u boku bogów przeciwko olbrzymom i potworom."
+        },
+        {
+          "id": "norse-q6-2",
+          "type": "trueFalse",
+          "question": "Ragnarok oznaczał trwały koniec wszystkiego.",
+          "correctAnswer": "false",
+          "explanation": "Po zniszczeniu nadeszła odnowa: ziemia miała ponownie wynurzyć się z morza."
+        },
+        {
+          "id": "norse-q6-3",
+          "type": "multipleChoice",
+          "question": "Który bóg miał powrócić z Hel po Ragnaroku?",
+          "options": [
+            "Odyn",
+            "Thor",
+            "Loki",
+            "Baldr"
+          ],
+          "correctAnswer": "Baldr",
+          "explanation": "Baldr miał powrócić z Hel po Ragnaroku."
+        },
+        {
+          "id": "norse-q6-4",
+          "type": "multipleChoice",
+          "question": "Kto miał pożreć Odyna podczas Ragnaroka?",
+          "options": [
+            "Jörmungandr",
+            "Fenrir",
+            "Surtr",
+            "Loki"
+          ],
+          "correctAnswer": "Fenrir",
+          "explanation": "Wilk Fenrir miał pożreć Odyna."
+        },
+        {
+          "id": "norse-q6-5",
+          "type": "trueFalse",
+          "question": "Thor przeżyłby walkę z Wężem Świata, Jörmungandrem.",
+          "correctAnswer": "false",
+          "explanation": "Thor, bóg gromu, miał zabić potwornego Węża Świata, lecz ulec jego jadowi, po zrobieniu dziewięciu kroków przed upadkiem."
+        },
+        {
+          "id": "norse-q6-6",
+          "type": "trueFalse",
+          "question": "Dwoje ludzkich ocalałych miało ukryć się w Yggdrasilu podczas Ragnaroka.",
+          "correctAnswer": "true",
+          "explanation": "Dwoje ludzkich ocalałych, Líf i Lífþrasir, ukrytych w Yggdrasilu, miało ponownie zaludnić odrodzony świat."
+        }
+      ]
+    },
+    {
+      "id": "norse-soul-concepts",
+      "title": "Nordyckie pojęcia duszy",
+      "order": 7,
+      "content": "W przeciwieństwie do niektórych innych mitologii, które znają wyraźnie rozdzielone składniki duszy, takie jak egipskie Ka i Ba, wierzenia nordyckie opisywały istotę człowieka raczej w kategoriach płynnych i wzajemnie powiązanych, choć pewne elementy były konsekwentnie obecne. **Hugr** (myśl, umysł) był istotnym składnikiem duchowym, ściśle związanym ze świadomością, intelektem i pamięcią człowieka. Wierzono, że potrafi samodzielnie podróżować podczas snów lub transu, a nawet po śmierci. **Fylgja** (towarzyszka, „podążająca”) była duchem opiekuńczym, często przybierającym postać zwierzęcia odpowiadającego charakterowi danej osoby, lub postać kobiecą. Była ściśle związana z losem i przeznaczeniem człowieka i czasem postrzegana jako przejaw jego duszy. **Hamingja** (szczęście, pomyślność) człowieka była również uważana za integralną część jego istoty, osobistą aurę dobrego losu, która mogła być przekazywana w rodzinach. **Líkami** (ciało) było fizycznym naczyniem, niezbędnym za życia, lecz ostatecznie podatnym na rozkład. Pojęcie **Önd** (oddech, duch) oznaczało witalną siłę życiową, darowaną przez bogów, która podtrzymywała ciało. Ponadto **Minni** (pamięć) człowieka miało ogromne znaczenie: być wspominanym oznaczało dalsze istnienie w znaczący sposób, co łączyło się z wagą sag i kamieni runicznych. Te przenikające się pojęcia ukazują całościowe rozumienie jednostki, w którym duchowe i fizyczne aspekty były głęboko związane z przeznaczeniem, rodowodem i trwałą mocą reputacji. Kondycja tych elementów decydowała o witalności człowieka za życia i o jego potencjale dalszego istnienia w życiu pozagrobowym, czy to w salach bogów, w Hel, czy poprzez trwałą sławę.",
+      "keyTerms": [
+        "Hugr",
+        "Fylgja",
+        "Hamingja",
+        "Líkami",
+        "Önd",
+        "Minni",
+        "Składniki duszy",
+        "Szczęście",
+        "Pamięć"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q7-1",
+          "type": "multipleChoice",
+          "question": "Które nordyckie pojęcie duszy było związane ze świadomością i intelektem człowieka?",
+          "options": [
+            "Fylgja",
+            "Hamingja",
+            "Hugr",
+            "Önd"
+          ],
+          "correctAnswer": "Hugr",
+          "explanation": "Hugr (myśl, umysł) był istotnym składnikiem duchowym, ściśle związanym ze świadomością, intelektem i pamięcią człowieka."
+        },
+        {
+          "id": "norse-q7-2",
+          "type": "trueFalse",
+          "question": "Fylgja była przede wszystkim fizycznym aspektem człowieka.",
+          "correctAnswer": "false",
+          "explanation": "Fylgja była duchem opiekuńczym, często przybierającym postać zwierzęcia lub kobiety, ściśle związanym ze szczęściem i przeznaczeniem."
+        },
+        {
+          "id": "norse-q7-3",
+          "type": "multipleChoice",
+          "question": "Co reprezentowało pojęcie „Minni”?",
+          "options": [
+            "Siłę fizyczną",
+            "Odporność emocjonalną",
+            "Pamięć i znaczenie bycia wspominanym",
+            "Zdolności magiczne"
+          ],
+          "correctAnswer": "Pamięć i znaczenie bycia wspominanym",
+          "explanation": "Minni (pamięć) człowieka miało ogromne znaczenie: być wspominanym oznaczało dalsze istnienie w znaczący sposób."
+        },
+        {
+          "id": "norse-q7-4",
+          "type": "trueFalse",
+          "question": "Hamingja (szczęście) człowieka mogła być przekazywana w rodzinach.",
+          "correctAnswer": "true",
+          "explanation": "Hamingja (szczęście, pomyślność) była integralną częścią istoty człowieka, osobistą aurą dobrego losu, która mogła być przekazywana w rodzinach."
+        },
+        {
+          "id": "norse-q7-5",
+          "type": "trueFalse",
+          "question": "Koncepcja duszy w wierzeniach nordyckich była prosta i jednolita, bez wyraźnych składników.",
+          "correctAnswer": "false",
+          "explanation": "Wierzenia nordyckie opisywały istotę człowieka w płynnych, wzajemnie powiązanych kategoriach, z wieloma elementami, takimi jak Hugr, Fylgja, Hamingja i inne."
+        },
+        {
+          "id": "norse-q7-6",
+          "type": "multipleChoice",
+          "question": "Co reprezentowało Önd w nordyckich pojęciach duszy?",
+          "options": [
+            "Osobiste przeznaczenie",
+            "Opiekuńczego ducha w postaci zwierzęcia",
+            "Oddech i witalną siłę życiową",
+            "Pamięć przodków"
+          ],
+          "correctAnswer": "Oddech i witalną siłę życiową",
+          "explanation": "Pojęcie Önd (oddech, duch) oznaczało witalną siłę życiową, darowaną przez bogów, która podtrzymywała ciało."
+        }
+      ]
+    },
+    {
+      "id": "norse-ancestor-worship",
+      "title": "Przodkowie, mieszkańcy kopców i dísir",
+      "order": 8,
+      "content": "Kult przodków odgrywał kluczową rolę w wierzeniach nordyckich, zacierając granice między żywymi a umarłymi. Zmarli członkowie rodziny, szczególnie ci pochowani w kopcach grobowych, nazywani byli często „mieszkańcami kopców” (haugbúar). Przodkowie ci nie byli całkowicie odsunięci od świata żywych; wierzono, że zachowują pewien wpływ na swych potomków, oferując ochronę, mądrość, lub nawet sprawiając kłopoty, gdy byli niezadowoleni. Ofiary z jedzenia, napojów i cennych przedmiotów pozostawiano czasem przy kopcach, aby utrzymać dobre relacje i zyskać ich przychylność, zwłaszcza przed ważnymi przedsięwzięciami. Przodkowie byli uważani za część szerszej rodziny i wspólnoty, a ich obecność wzmacniała ciągłość rodu i tradycji. Oprócz pojedynczych przodków Norsowie znali także dísir (liczba pojedyncza: Dís), zbiorcze określenie różnych bogiń lub duchów kobiecych, związanych z losem, płodnością i opieką, często powiązanych z liniami przodków lub konkretnymi miejscami. Mogły to być norny (tkające los), walkirie (wybierające poległych) lub inne, bardziej lokalne duchy opiekuńcze. Choć nie były ściśle istotami „pozagrobowymi” w sensie zmarłych ludzi, dísir często miały wpływ na losy jednostek i społeczności, a ich przychylność zdobywano rytuałami, zwłaszcza podczas Dísablótu, jesiennej uczty ku ich czci. Wiara w aktywnych, wpływowych przodków i opiekuńcze duchy podkreślała nieustanny cykl życia i śmierci, w którym przeszłość pozostawała potężną siłą obecną w teraźniejszości, podkreślając wzajemne powiązanie pokoleń i trwały duchowy krajobraz.",
+      "keyTerms": [
+        "Przodkowie",
+        "Mieszkańcy kopców",
+        "Haugbúar",
+        "Dísir",
+        "Norny",
+        "Walkirie",
+        "Dísablót",
+        "Kult",
+        "Ród"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q8-1",
+          "type": "multipleChoice",
+          "question": "Jak nazywano zmarłych członków rodziny pochowanych w kopcach?",
+          "options": [
+            "Einherjarowie",
+            "Mieszkańcy kopców",
+            "Fylgjur",
+            "Draugr"
+          ],
+          "correctAnswer": "Mieszkańcy kopców",
+          "explanation": "Zmarli członkowie rodziny, szczególnie ci pochowani w kopcach grobowych, nazywani byli często „mieszkańcami kopców” (haugbúar)."
+        },
+        {
+          "id": "norse-q8-2",
+          "type": "trueFalse",
+          "question": "Przodkowie Norsów nie mieli żadnego wpływu na żywych.",
+          "correctAnswer": "false",
+          "explanation": "Wierzono, że przodkowie zachowują pewien wpływ na swych potomków, oferując ochronę, mądrość lub sprawiając kłopoty, gdy byli niezadowoleni."
+        },
+        {
+          "id": "norse-q8-3",
+          "type": "multipleChoice",
+          "question": "Kim były dísir?",
+          "options": [
+            "Złośliwymi olbrzymami",
+            "Strażniczkami Hel",
+            "Zbiorowymi bóstwami lub duchami kobiecymi związanymi z losem i opieką",
+            "Słynnymi wikińskimi wojownikami"
+          ],
+          "correctAnswer": "Zbiorowymi bóstwami lub duchami kobiecymi związanymi z losem i opieką",
+          "explanation": "Dísir (liczba pojedyncza: Dís) to zbiorcze określenie różnych bogiń lub duchów kobiecych, związanych z losem, płodnością i opieką, często powiązanych z liniami przodków lub konkretnymi miejscami."
+        },
+        {
+          "id": "norse-q8-4",
+          "type": "trueFalse",
+          "question": "Ofiary pozostawiano czasem przy kopcach grobowych, by utrzymać dobre relacje z przodkami.",
+          "correctAnswer": "true",
+          "explanation": "Ofiary z jedzenia, napojów i cennych przedmiotów pozostawiano czasem przy kopcach, aby utrzymać dobre relacje i zyskać ich przychylność, zwłaszcza przed ważnymi przedsięwzięciami."
+        },
+        {
+          "id": "norse-q8-5",
+          "type": "trueFalse",
+          "question": "Norny i walkirie uważano za rodzaje dísir.",
+          "correctAnswer": "true",
+          "explanation": "Mogły to być norny (tkające los), walkirie (wybierające poległych) lub inne, bardziej lokalne duchy opiekuńcze."
+        },
+        {
+          "id": "norse-q8-6",
+          "type": "multipleChoice",
+          "question": "Czym był Dísablót?",
+          "options": [
+            "Rodzajem kopca grobowego",
+            "Szykiem bojowym",
+            "Jesienną ucztą ku czci dísir",
+            "Metodą wróżenia"
+          ],
+          "correctAnswer": "Jesienną ucztą ku czci dísir",
+          "explanation": "Ich przychylność zdobywano rytuałami, zwłaszcza podczas Dísablótu, jesiennej uczty ku ich czci."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "norse-mastery",
+    "title": "Test mistrzowski: nordyckie życie pozagrobowe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "norse-mt-q1",
+        "type": "multipleChoice",
+        "question": "Która bogini rządziła połową poległych w bitwie?",
+        "options": [
+          "Hel",
+          "Rán",
+          "Freyja",
+          "Frigg"
+        ],
+        "correctAnswer": "Freyja",
+        "explanation": "Freyja przyjmowała połowę poległych w bitwie w Fólkvangr."
+      },
+      {
+        "id": "norse-mt-q2",
+        "type": "trueFalse",
+        "question": "Sposób śmierci był ważniejszy niż moralne postępowanie w określaniu czyjegoś życia pozagrobowego.",
+        "correctAnswer": "true",
+        "explanation": "Sposób śmierci decydował o miejscu przeznaczenia po śmierci w większym stopniu niż moralne postępowanie."
+      },
+      {
+        "id": "norse-mt-q3",
+        "type": "multipleChoice",
+        "question": "Jak nazywała się sala Hel?",
+        "options": [
+          "Walhalla",
+          "Fólkvangr",
+          "Éljúðnir",
+          "Gimlé"
+        ],
+        "correctAnswer": "Éljúðnir",
+        "explanation": "Jej sala Éljúðnir („Wilgotna od deszczu ze śniegiem”) leżała za mostem."
+      },
+      {
+        "id": "norse-mt-q4",
+        "type": "matching",
+        "question": "Dopasuj nordyckie miejsce w zaświatach do jego opisu:",
+        "pairs": [
+          {
+            "left": "Walhalla",
+            "right": "Sala wojowników poległych w bitwie"
+          },
+          {
+            "left": "Nastrond",
+            "right": "Brzeg Trupów dla krzywoprzysiężców"
+          },
+          {
+            "left": "Fólkvangr",
+            "right": "Sala Freyi dla szlachetnie poległych"
+          },
+          {
+            "left": "Gimlé",
+            "right": "Sala jaśniejsza niż słońce po Ragnaroku"
+          }
+        ],
+        "correctAnswer": [
+          "Walhalla",
+          "Sala wojowników poległych w bitwie",
+          "Nastrond",
+          "Brzeg Trupów dla krzywoprzysiężców",
+          "Fólkvangr",
+          "Sala Freyi dla szlachetnie poległych",
+          "Gimlé",
+          "Sala jaśniejsza niż słońce po Ragnaroku"
+        ],
+        "explanation": "To główne miejsca przeznaczenia po śmierci w mitologii nordyckiej."
+      },
+      {
+        "id": "norse-mt-q5",
+        "type": "multipleChoice",
+        "question": "Jakie stworzenie obgryzało ciała zhańbionych zmarłych?",
+        "options": [
+          "Fenrir",
+          "Jörmungandr",
+          "Níðhöggr",
+          "Sleipnir"
+        ],
+        "correctAnswer": "Níðhöggr",
+        "explanation": "Smok Níðhöggr obgryzał ciała zhańbionych zmarłych w Nastrond."
+      },
+      {
+        "id": "norse-mt-q6",
+        "type": "multipleChoice",
+        "question": "Którzy dwoje ludzkich ocalałych miało ponownie zaludnić świat po Ragnaroku?",
+        "options": [
+          "Ask i Embla",
+          "Baldr i Nanna",
+          "Líf i Lífþrasir",
+          "Odyn i Frigg"
+        ],
+        "correctAnswer": "Líf i Lífþrasir",
+        "explanation": "Dwoje ludzkich ocalałych, Líf i Lífþrasir, ukrytych w Yggdrasilu, miało ponownie zaludnić odrodzony świat."
+      },
+      {
+        "id": "norse-mt-q7",
+        "type": "trueFalse",
+        "question": "Według Norsów bycie zapomnianym po śmierci było pożądanym skutkiem.",
+        "correctAnswer": "false",
+        "explanation": "Dla Norsów bycie zapomnianym było głęboką tragedią, „drugą śmiercią”, znacznie gorszą niż sama fizyczna śmierć."
+      },
+      {
+        "id": "norse-mt-q8",
+        "type": "multipleChoice",
+        "question": "Który nordycki składnik duszy był opiekuńczym duchem, często przybierającym postać zwierzęcia?",
+        "options": [
+          "Hugr",
+          "Hamingja",
+          "Fylgja",
+          "Önd"
+        ],
+        "correctAnswer": "Fylgja",
+        "explanation": "Fylgja (towarzyszka, „podążająca”) była duchem opiekuńczym, często przybierającym postać zwierzęcia odpowiadającego charakterowi danej osoby."
+      },
+      {
+        "id": "norse-mt-q9",
+        "type": "multipleChoice",
+        "question": "Czym był Dísablót?",
+        "options": [
+          "Wielką bitwą Ragnaroka",
+          "Rodzajem pochówku w łodzi",
+          "Jesienną ucztą ku czci dísir",
+          "Magicznym zaklęciem wskrzeszenia"
+        ],
+        "correctAnswer": "Jesienną ucztą ku czci dísir",
+        "explanation": "Ich przychylność zdobywano rytuałami, zwłaszcza podczas Dísablótu, jesiennej uczty ku ich czci."
+      },
+      {
+        "id": "norse-mt-q10",
+        "type": "multipleChoice",
+        "question": "Jak nazywał się Wąż Świata, z którym Thor miał walczyć podczas Ragnaroka?",
+        "options": [
+          "Fenrir",
+          "Níðhöggr",
+          "Jörmungandr",
+          "Garmr"
+        ],
+        "correctAnswer": "Jörmungandr",
+        "explanation": "Thor miał zginąć, zabijając Węża Świata (Jörmungandra)."
+      }
+    ]
+  }
+}

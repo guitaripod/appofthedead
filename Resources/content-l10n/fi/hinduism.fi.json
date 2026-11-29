@@ -1,0 +1,745 @@
+{
+  "id": "hinduism",
+  "name": "Hinduismi",
+  "description": "Tutustu hinduismin ikuiseen paluuseen: Samsaran kiertoon, karman rooliin, matkaan eri maailmojen läpi ja Mokshan lopulliseen vapautumiseen.",
+  "icon": "om",
+  "color": "#FF9933",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "hinduism-intro",
+      "title": "Hinduismi: ikuinen paluu ja kosminen tanssi",
+      "order": 1,
+      "content": "Hindulainen kosmologia näkee olemassaolon äärettömänä, rajattomana tietoisuuden merenä (Brahman), josta yksilölliset sielut (Atman) nousevat tilapäisinä, erillisinä aaltoina ja jotka lopulta sulautuvat takaisin suureen mereen. Kuolema ei tässä yhteydessä ole tuhoutumista vaan perustavanlaatuinen siirtymä, fyysisen ruumiin riisuminen, jonka jälkeen sielu voi jatkaa matkaansa. Tämän matkan kulkua muovaavat monimutkaisesti kolme ratkaisevaa tekijää: lukemattomien aiempien elämien aikana kertynyt karma, tietoisuuden tila juuri kuoleman hetkellä ja jäljelle jääneiden perheenjäsenten suorittamien rituaalien teho. Muinainen teksti, Garuda Purana, joka on hindulaisen eskatologian perusteos, kuvaa elävästi kuoleman jälkeistä kolmentoista päivän siirtymäaikaa. Tänä kriittisenä aikana ruumiista irronnut sielu, jota usein kutsutaan 'pretaksi' eli haamuksi, rakentaa uuden hienojakoisen ruumiin (linga sharira) elävien sukulaisten antamista uhreista, kuten pindoista (riisipalloista) ja vedestä. Uhrien uskotaan ravitsevan lähtevää sielua ja helpottavan sen matkaa eteeristen maailmojen läpi, jolloin se voi siirtyä kohti uutta inkarnaatiota. Näiden kuoleman jälkeisten riittien laatu ja vilpittömyys katsotaan ratkaisevan tärkeiksi, jotta vainaja pääsee sujuvammin ja suotuisammin matkalleen. Tämä monimutkainen järjestelmä korostaa elävien ja kuolleiden syvää yhteyttä sekä sitä, miten teoilla ja aikomuksilla sekä elämässä että sen jälkeen on syvällinen vaikutus sielun jatkuvaan matkaan.",
+      "keyTerms": [
+        "Samsara",
+        "Karma",
+        "Moksha",
+        "Garuda Purana",
+        "Hienojakoinen ruumis",
+        "Atman",
+        "Brahman",
+        "Preta",
+        "Linga sharira",
+        "Pindat"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q1-1",
+          "type": "multipleChoice",
+          "question": "Mikä ensisijaisesti määrää sielun matkan kuoleman jälkeen hinduismissa?",
+          "options": [
+            "Pelkkä karma",
+            "Pelkät jäljelle jääneiden suorittamat rituaalit",
+            "Karma, tietoisuus kuoleman hetkellä ja jäljelle jääneiden suorittamat rituaalit",
+            "Elämän aikana kertynyt varallisuus"
+          ],
+          "correctAnswer": "Karma, tietoisuus kuoleman hetkellä ja jäljelle jääneiden suorittamat rituaalit",
+          "explanation": "Kuoleman jälkeen sielun matka riippuu useista tekijöistä: lukemattomien elämien aikana kertyneestä karmasta, tietoisuudesta kuoleman hetkellä ja jäljelle jääneiden suorittamista rituaaleista."
+        },
+        {
+          "id": "hinduism-q1-2",
+          "type": "trueFalse",
+          "question": "Hindulaisessa kosmologiassa yksilölliset sielut ovat pysyviä, muuttumattomia olentoja, jotka ovat erillään Brahmanista.",
+          "correctAnswer": "false",
+          "explanation": "Hindulainen kosmologia esittää yksilölliset sielut aaltoina, jotka nousevat hetkeksi ennen kuin sulautuvat takaisin kokonaisuuteen. Tämä osoittaa niiden ei-pysyvän ja Brahmanin kanssa yhteenkuuluvan luonteen."
+        },
+        {
+          "id": "hinduism-q1-3",
+          "type": "multipleChoice",
+          "question": "Mitä varten Garuda Puranan mukaan kuoleman jälkeinen kolmentoista päivän siirtymäaika on?",
+          "options": [
+            "Jotta sielu saavuttaa välittömästi Mokshan",
+            "Jotta sielu rakentaa uhreista hienojakoisen ruumiin",
+            "Jotta Yama tuomitsee sielun heti",
+            "Jotta sielu pääsee ikuiseen paratiisiin"
+          ],
+          "correctAnswer": "Jotta sielu rakentaa uhreista hienojakoisen ruumiin",
+          "explanation": "Garuda Purana kuvaa kolmentoista päivän siirtymäajan, jonka aikana sielu rakentaa sukulaisten uhreista hienojakoisen ruumiin, mikä helpottaa sen matkaa."
+        },
+        {
+          "id": "hinduism-q1-4",
+          "type": "trueFalse",
+          "question": "Kuolema nähdään hinduismissa sielun täydellisenä tuhoutumisena.",
+          "correctAnswer": "false",
+          "explanation": "Kuolema ei tässä yhteydessä ole tuhoutumista vaan perustavanlaatuinen siirtymä, fyysisen ruumiin riisuminen, joka antaa sielun jatkaa matkaansa."
+        },
+        {
+          "id": "hinduism-q1-5",
+          "type": "multipleChoice",
+          "question": "Mitä ovat 'pindat' hindulaisissa kuolemanrituaaleissa?",
+          "options": [
+            "Pyhiä mantroja",
+            "Vainajalle tarjottavia riisipalloja",
+            "Hautajaisrovioita",
+            "Pyhää vettä"
+          ],
+          "correctAnswer": "Vainajalle tarjottavia riisipalloja",
+          "explanation": "Tänä kriittisenä aikana ruumiista irronnut sielu, jota usein kutsutaan 'pretaksi' eli haamuksi, rakentaa uuden hienojakoisen ruumiin uhreista, kuten pindoista (riisipalloista) ja vedestä."
+        },
+        {
+          "id": "hinduism-q1-6",
+          "type": "trueFalse",
+          "question": "Sielua (Atman) pidetään tilapäisenä aaltona, joka nousee tietoisuuden merestä (Brahman).",
+          "correctAnswer": "true",
+          "explanation": "Hindulainen kosmologia näkee olemassaolon äärettömänä, rajattomana tietoisuuden merenä (Brahman), josta yksilölliset sielut (Atman) nousevat tilapäisinä, erillisinä aaltoina."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-yamas-court",
+      "title": "Yaman tuomioistuin ja dharman kosminen tarkastus",
+      "order": 2,
+      "content": "Yama, joka tunnetaan myös nimellä Vaivasvata ja joka on aurinkojumala Suryan poika, kantaa arvokasta ja pelottavaa tittelia: hän oli ensimmäinen kuolevainen, joka kulki tiensä tuonpuoleiseen. Tämä ainutlaatuinen matka antoi hänelle syvän tiedon kuolemasta ja jälleensyntymästä, minkä vuoksi hänestä tuli oikeutetusti vainajien hallitseva jumala. Kammiossaan Yamaloka-nimisessä vainajien asuinpaikassa Yamaa avustaa tarkka kirjanpitäjä Chitragupta. Chitraguptalla on valtava vastuu ylläpitää täydellisiä kosmisia kirjanpitoja, joita kutsutaan 'Akashan tallenteiksi' tai 'Chitraguptan pääkirjaksi'. Ne kirjaavat jokaisen olennon jokaisen teon, ajatuksen ja sanan (karman) koko sen olemassaolon ajalta. Kuoleman jälkeen sielu lähtee vaaralliselle matkalle Yamalokaan, jonka kuvaillaan olevan täynnä haasteita. Yksi tunnetuimmista esteistä on Vaitarani-joki, pelottava ja kauhistuttava virta, joka on täynnä verta, märkää ja likaa ja jossa vilisee saalistavia eläimiä. Hyveelliset sielut, joiden karmallinen kirjanpito on puhdas, kerrotaan ylittävän joen huomattavan helposti, usein jumalallisten oppaiden avustamina tai jopa muuttuen linnuiksi, jotka lentävät yli. Syntiset sen sijaan kamppailevat valtavasti, usein hukkuen tai joen asukkaiden kiduttamina. Heidän matkansa heijastaa suoraan kertyneitä väärintekoja. Kun sielu on Yaman tuomioistuimessa, sitä kohtaa puolueeton tuomio. Sen eteen asetetaan 'Totuuden peili' (Dharma-darshana), mystinen esine, joka heijastaa virheettömästi koko edellisen elämän: jokaisen ajatuksen, jokaisen salaisen halun ja jokaisen teon, ja riisuu kaiken itsepetoksen. Tämä kosminen tarkastus tehdään täydellisen oikeudenmukaisesti, ilman ennakkoluuloja tai tunteita. Kattavan ja muuttumattoman kirjauksen sekä peilin herättämän itsetuntemuksen perusteella sielun seuraava kohtalo sykleissä määräytyy tarkasti. Kohtalo voi vaihdella tilapäisestä oleskelusta Svargassa (taivaallisissa maailmoissa) tai Narakassa (helvetillisissä maailmoissa) aina välittömään jälleensyntymään uudeksi maalliseksi muodoksi. Kaikki tämä määräytyy hyvän ja pahan karmallisen tasapainon mukaan.",
+      "keyTerms": [
+        "Yama",
+        "Chitragupta",
+        "Yamaloka",
+        "Vaitarani-joki",
+        "Totuuden peili (Dharma-darshana)",
+        "Akashan tallenteet",
+        "Karma",
+        "Dharma"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q2-1",
+          "type": "multipleChoice",
+          "question": "Kuka on tarkka kirjanpitäjä, joka pitää täydellisiä kosmisia kirjanpitoja Yaman tuomioistuimessa?",
+          "options": [
+            "Yama itse",
+            "Chitragupta",
+            "Indra",
+            "Brahma"
+          ],
+          "correctAnswer": "Chitragupta",
+          "explanation": "Yama johtaa vainajia, ja hänen kirjanpitäjänsä Chitragupta ylläpitää täydellisiä kirjauksia kosmisessa pääkirjassa."
+        },
+        {
+          "id": "hinduism-q2-2",
+          "type": "trueFalse",
+          "question": "Vaitarani-joen voi ylittää helposti kaikki sielut menneistä teoista riippumatta.",
+          "correctAnswer": "false",
+          "explanation": "Hyveelliset sielut ylittävät Vaitarani-joen helposti, mutta syntiset kamppailevat veressä ja märässä, mikä kuvaa suoraa karmallista seurausta."
+        },
+        {
+          "id": "hinduism-q2-3",
+          "type": "multipleChoice",
+          "question": "Mihin 'Totuuden peiliä' (Dharma-darshana) käytetään Yaman tuomioistuimessa?",
+          "options": [
+            "Heijastamaan tulevia elämiä",
+            "Näyttämään sielulle sen menneen elämän, jokaisen ajatuksen ja salaisen halun",
+            "Myöntämään vainajalle toiveita",
+            "Päättämään, kenen on ansaittu ikuinen elämä"
+          ],
+          "correctAnswer": "Näyttämään sielulle sen menneen elämän, jokaisen ajatuksen ja salaisen halun",
+          "explanation": "Yaman tuomioistuimessa sielu näkee koko elämänsä totuuden peilissä, jossa paljastuvat jokainen ajatus ja salainen halu."
+        },
+        {
+          "id": "hinduism-q2-4",
+          "type": "trueFalse",
+          "question": "Yama oli ensimmäinen kuolevainen, joka kulki tiensä tuonpuoleiseen.",
+          "correctAnswer": "true",
+          "explanation": "Yama, joka tunnetaan myös nimellä Vaivasvata ja joka on aurinkojumala Suryan poika, kantaa titteliä ensimmäisenä kuolevaisena, joka kulki tiensä tuonpuoleiseen."
+        },
+        {
+          "id": "hinduism-q2-5",
+          "type": "multipleChoice",
+          "question": "Mitä hyveellisille sieluille tapahtuu, kun ne ylittävät Vaitarani-joen?",
+          "options": [
+            "Ne kamppailevat valtavasti",
+            "Ne hukkuvat jokeen",
+            "Ne ylittävät joen helposti, usein avustettuina tai muuttuen linnuiksi",
+            "Niiden on odotettava tuomiota"
+          ],
+          "correctAnswer": "Ne ylittävät joen helposti, usein avustettuina tai muuttuen linnuiksi",
+          "explanation": "Hyveelliset sielut, joiden karmallinen kirjanpito on puhdas, ylittävät joen huomattavan helposti, usein jumalallisten oppaiden avustamina tai muuttuen linnuiksi, jotka lentävät yli."
+        },
+        {
+          "id": "hinduism-q2-6",
+          "type": "trueFalse",
+          "question": "Chitraguptan kirjauksia voidaan muuttaa tai muokata jälkikäteen.",
+          "correctAnswer": "false",
+          "explanation": "Kattavan ja muuttumattoman kirjauksen sekä peilin herättämän itsetuntemuksen perusteella sielun seuraava kohtalo Samsarassa määräytyy tarkasti."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-svarga-naraka",
+      "title": "Svarga ja Naraka: karmallisen vastavuoroisuuden väliaikaiset maailmat",
+      "order": 3,
+      "content": "Hinduismissa Svarga (taivaalliset maailmat) ja Naraka (helvetilliset maailmat) eivät ole ikuisia määränpäitä vaan väliaikaisia asuinpaikkoja, jotka muistuttavat kosmisia odotushuoneita tai puhdistautumiskeskuksia. Niissä sielut kokevat hyvän tai pahan karmansa suhteelliset seuraukset. Svarga käsittää useita paratiisin tasoja, joista jokainen tarjoaa yhä hienostuneempia ja korkeampia kokemuksia, jotka vastaavat kertynyttä hengellistä ansiota. Tunnetuin on Indran taivas (Indraloka tai Svargaloka), rajattoman aistillisen nautinnon, jumalallisen musiikin, taivaallisten nymfien (apsarasten) ja runsaiden ilojen maailma. Sen kokevat ne, jotka ovat tehneet hyviä tekoja, antaneet almuja ja noudattaneet dharmaa. Korkeammat maailmat, kuten Mahar-loka, Jana-loka, Tapo-loka ja lopulta Brahmaloka (Herra Brahman asuinsija), tarjoavat yhä hienovaraisempia ja älyllisempiä nautintoja. Ne huipentuvat mahdollisuuteen asua Luojan läheisyydessä, kokien valtavaa rauhaa ja tietoa. Hindulaisen eskatologian ratkaiseva piirre on kuitenkin se, että nämäkin siunatut tilat ovat ohimeneviä. Sielut viipyvät Svargassa vain niin kauan, kunnes niiden kertynyt myönteinen ansio (punya) on täysin käytetty loppuun. Kun karmallinen tasapaino kääntyy, ne laskeutuvat alas, usein syntyäkseen uudelleen Maahan tai jopa alempiin maailmoihin, mikä heijastaa olemassaolon syklistä luonnetta. Naraka puolestaan käsittää kaksikymmentäkahdeksan erillistä helvettiä, joista jokainen on huolellisesti räätälöity tiettyihin synteihin. Näin varmistetaan täsmällinen ja oikeudenmukainen seuraus eri rikkomuksille. Esimerkiksi Kumbhipaka on pelätty helvetti niille, jotka ovat tehneet äärimmäistä julmuutta, kuten polttaneet eläimiä elävältä, ja jossa sielut itse keitetään öljyssä. Muita Narakoja ovat Raurava valehtelijoille, Maharaurava itsekkäille ihmisille, Tamisra niille, jotka ovat varastaneet toisten omaisuutta, ja Andhatamisra petollisille ihmisille. Nämä helvetit eivät ole abrahamilaisessa mielessä ikuisen kadotuksen paikkoja vaan korjaavia laitoksia, joissa sielut kärsivät kovia kärsimyksiä puhdistaakseen itsensä kielteisistä karmallisista veloista. Kunkin Narakan kesto ja kärsimyksen voimakkuus ovat suoraan verrannollisia tehtyjen väärintekojen vakavuuteen. Kun kielteinen karma (papa) on sovitettu, sielu vapautetaan Narakasta ja syntyy yleensä uudelleen maalliseen olemassaoloon, usein vähemmän onnekkaisiin olosuhteisiin, jatkaakseen karmallista matkaansa. Sekä Svarga että Naraka toimivat voimakkaina pidäkkeinä vääränlaista käytöstä vastaan ja kannustimina hyveelliseen elämään, ja ne korostavat karman väistämätöntä lakia.",
+      "keyTerms": [
+        "Svarga",
+        "Naraka",
+        "Indran taivas (Indraloka)",
+        "Brahmaloka",
+        "Kumbhipaka",
+        "Väliaikaiset helvetit",
+        "Karmallinen velka",
+        "Punya",
+        "Papa",
+        "Apsarat",
+        "Mahar-loka",
+        "Jana-loka",
+        "Tapo-loka",
+        "Raurava",
+        "Maharaurava",
+        "Tamisra",
+        "Andhatamisra"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q3-1",
+          "type": "multipleChoice",
+          "question": "Ovatko Svargan paratiisit hinduismissa ikuisia määränpäitä?",
+          "options": [
+            "Kyllä, aina",
+            "Ei, ne päättyvät, kun kertynyt ansio loppuu",
+            "Vain kaikkein hyveellisimmille sieluille",
+            "Vain Brahmalokassa"
+          ],
+          "correctAnswer": "Ei, ne päättyvät, kun kertynyt ansio loppuu",
+          "explanation": "Jopa nämä siunatut tilat (Svarga) päättyvät, kun ansio loppuu, mikä korostaa niiden väliaikaista luonnetta."
+        },
+        {
+          "id": "hinduism-q3-2",
+          "type": "trueFalse",
+          "question": "Hindulaiset helvetit (Naraka) ovat ikuisia kadotuksen paikkoja, joissa sielut pysyvät ikuisesti.",
+          "correctAnswer": "false",
+          "explanation": "Narakat ovat väliaikaisia, ja ne kestävät vain, kunnes karmalliset velat on maksettu. Ne ovat puhdistautumiskeskuksia eivätkä ikuista kadotusta."
+        },
+        {
+          "id": "hinduism-q3-3",
+          "type": "multipleChoice",
+          "question": "Mistä tietystä synnistä Narakaa nimeltä Kumbhipaka pidetään varattuna?",
+          "options": [
+            "Valehtelemisesta",
+            "Varastamisesta",
+            "Eläinten polttamisesta elävältä",
+            "Itsekkyydestä"
+          ],
+          "correctAnswer": "Eläinten polttamisesta elävältä",
+          "explanation": "Naraka käsittää kaksikymmentäkahdeksan helvettiä, jotka on räätälöity tiettyihin synteihin, kuten Kumbhipaka niille, jotka ovat polttaneet eläimiä elävältä."
+        },
+        {
+          "id": "hinduism-q3-4",
+          "type": "multipleChoice",
+          "question": "Mitä sielulle tapahtuu, kun sen kielteinen karma on sovitettu Narakassa?",
+          "options": [
+            "Se saavuttaa välittömästi Mokshan",
+            "Se syntyy uudelleen maalliseen olemassaoloon",
+            "Se pysyy Narakassa ikuisesti",
+            "Siitä tulee jumala"
+          ],
+          "correctAnswer": "Se syntyy uudelleen maalliseen olemassaoloon",
+          "explanation": "Kun kielteinen karma (papa) on sovitettu, sielu vapautetaan Narakasta ja syntyy yleensä uudelleen maalliseen olemassaoloon."
+        },
+        {
+          "id": "hinduism-q3-5",
+          "type": "trueFalse",
+          "question": "Indran taivas (Indraloka) on Svargan korkein taso.",
+          "correctAnswer": "false",
+          "explanation": "Korkeammat maailmat, kuten Mahar-loka, Jana-loka, Tapo-loka ja lopulta Brahmaloka (Herra Brahman asuinsija), tarjoavat yhä hienovaraisempia ja älyllisempiä nautintoja."
+        },
+        {
+          "id": "hinduism-q3-6",
+          "type": "multipleChoice",
+          "question": "Kuinka monta erillistä helvettiä Narakassa kuvataan?",
+          "options": [
+            "Seitsemän",
+            "Neljätoista",
+            "Kaksikymmentäkahdeksan",
+            "Neljäkymmentäyhdeksän"
+          ],
+          "correctAnswer": "Kaksikymmentäkahdeksan",
+          "explanation": "Naraka käsittää kaksikymmentäkahdeksan erillistä helvettiä, joista jokainen on huolellisesti räätälöity tiettyihin synteihin."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-reincarnation",
+      "title": "Jälleensyntymä ja pretat: syntymän kehä ja nälkäiset haamut",
+      "order": 4,
+      "content": "Suurin osa hinduismin sieluista ei viivy pitkään välimaailmoissa vaan syntyy uudelleen lähes välittömästi. Tätä prosessia ohjaa karman voimakas vaikutus ja ratkaisevasti tietoisuuden tila juuri kuoleman hetkellä. Bhagavad Gitassa (luku 8, säe 6) todetaan, että jälleensyntymän ratkaisevin tekijä on se mielentila tai olemisen tila, joka muistetaan ruumiista lähtiessä: 'Minkä olemisen tilan ihminen muistaa lähtiessään ruumiistaan, sen tilan hän saavuttaa varmasti.' Tämä tarkoittaa, että syvään juurtuneet halut, kiintymykset ja vallitseva mielentila elämän lopussa muokkaavat suoraan seuraavan inkarnaation olosuhteita. Esimerkiksi jos kuoleva ihminen on uppoutunut ajatuksiin Jumalasta tai hengellisestä vapautumisesta, hän todennäköisesti saavuttaa jumalalliset maailmat tai hengellisesti suotuisamman syntymän. Päinvastoin vahvat maalliset kiintymykset, täyttymättömät halut tai kielteiset tunteet voivat johtaa uudelleensyntymiseen samankaltaisissa, usein haastavissa olosuhteissa. Jälleensyntymän kehä kattaa valtavan muotojen kirjon, jota kuvataan usein 8,4 miljoonana lajina (yoni), kivistä ja kasveista eläimiin, ihmisiin ja erilaisiin jumalallisiin olentoihin. Tässä valtavassa hierarkiassa ihmisenä syntyminen on katsottu poikkeuksellisen harvinaiseksi ja erittäin arvokkaaksi. Syy on se, että toisin kuin missään muussa muodossa, vain ihmisruumiilla on ainutlaatuinen kyky itsetuntemukseen, eettiseen erotteluun (viveka) sekä älyllisiin ja hengellisiin kykyihin, joita tarvitaan dharman (oikean elämän) ymmärtämiseen, hengellisten harjoitusten (sadhana) tekemiseen ja lopulta Mokshan (vapautumisen) saavuttamiseen. Ihmiselämän tuhlaamista puhtaasti materialistisiin tai alhaisiin pyrkimyksiin pidetään syvänä tragediana. Sielut voivat kohota jumalallisen aseman tasolle jatkuvan hyveen, epäitsekkäiden tekojen ja hengellisen omistautumisen kautta, tai ne voivat valitettavasti vajota alempiin olomuotoihin, kuten eläimiin tai jopa kasveihin, äärimmäisen tietämättömyyden (avidya), velttouden tai toistuvien adharman (vääryyden) tekojen vuoksi. Erityisen koskettava ja haastava jälleensyntymän tila on pretojen eli nälkäisten haamujen tila. Nämä olennot elävät hämärässä maailmassa, ja heitä vaivaa jatkuvasti tuskallinen nälkä ja jano. Heidät kuvataan usein groteskeina olentoina, joilla on neulanohuet kurkut, jotka estävät nielemisen, ja valtavat, pullistuneet vatsat, joita ei koskaan saa täyteen. Tämä symboloi heidän rajatonta haluaan ja loputonta turhautumistaan. Karmalliset syyt pretana syntymiseen johtuvat tyypillisesti äärimmäisestä ahneudesta, nuukuudesta ja kitsaudesta sekä siitä, että sukulaiset ovat laiminlyöneet asianmukaiset hautajaisriitit tai eivät ole tarjonneet vainajalle ravintoa. Heidän kärsimyksensä on kova muistutus liiallisen kiintymyksen ja itsekkyyden seurauksista. Pretojen kärsimystä voidaan kuitenkin joskus lievittää elävien suorittamilla erityisillä rituaaleilla, kuten tarjoamalla vettä, ruokaa tai tekemällä hyväntekeväisyyttä. Nämä teot voivat siirtää ansiota ja auttaa näitä ahdistuneita sieluja pääsemään kärsimyksistään.",
+      "keyTerms": [
+        "Jälleensyntymä",
+        "Bhagavad Gita",
+        "Ihmisen syntymä",
+        "Pretat",
+        "Karma",
+        "Moksha",
+        "Yoni",
+        "Viveka",
+        "Dharma",
+        "Adharma",
+        "Avidya",
+        "Sadhana",
+        "Hienojakoinen ruumis"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q4-1",
+          "type": "multipleChoice",
+          "question": "Mikä on Bhagavad Gitan mukaan ensisijainen tekijä, joka määrää kuolevan ihmisen jälleensyntymän?",
+          "options": [
+            "Hänen varallisuutensa",
+            "Hänen yhteiskunnallinen asemansa",
+            "Olemisen tila, jonka hän muistaa lähtiessään ruumiistaan",
+            "Hänen fyysinen voimansa"
+          ],
+          "correctAnswer": "Olemisen tila, jonka hän muistaa lähtiessään ruumiistaan",
+          "explanation": "Bhagavad Gita kuvaa, miten tietoisuus kuoleman hetkellä määrää jälleensyntymän: 'Minkä olemisen tilan ihminen muistaa lähtiessään ruumiistaan, sen tilan hän saavuttaa varmasti.'"
+        },
+        {
+          "id": "hinduism-q4-2",
+          "type": "trueFalse",
+          "question": "Ihmisen syntymää ei pidetä hinduismissa erityisen arvokkaana, koska vapautuminen on mahdollista missä muodossa tahansa.",
+          "correctAnswer": "false",
+          "explanation": "Ihmisen syntymä on arvokas, koska vain ihmismuodossa voi saavuttaa vapautumisen sen ainutlaatuisen kyvyn vuoksi ymmärtää henkisesti."
+        },
+        {
+          "id": "hinduism-q4-3",
+          "type": "multipleChoice",
+          "question": "Mikä on yleinen karmallinen syy sielun joutumiseen 'pretaksi' eli nälkäiseksi haamuksi?",
+          "options": [
+            "Äärimmäinen anteliaisuus ja epäitsekkyys",
+            "Äärimmäinen ahneus, nuukuus tai sukulaisten suorittamat väärät riitit",
+            "Hyvien tekojen ja omistautumisen tekeminen",
+            "Korkean hengellisen valaistumisen saavuttaminen"
+          ],
+          "correctAnswer": "Äärimmäinen ahneus, nuukuus tai sukulaisten suorittamat väärät riitit",
+          "explanation": "Pretat syntyvät äärimmäisestä ahneudesta, valheellisesta puheesta tai sukulaisten laiminlyönneistä suorittaa asianmukaiset riitit, mikä johtaa jatkuvaan nälkään ja janoon."
+        },
+        {
+          "id": "hinduism-q4-4",
+          "type": "trueFalse",
+          "question": "Pretojen kärsimys on ikuista, eikä sitä voi lievittää millään keinolla.",
+          "correctAnswer": "false",
+          "explanation": "Pretojen kärsimystä voidaan joskus lievittää elävien suorittamilla erityisillä rituaaleilla, kuten tarjoamalla vettä, ruokaa tai tekemällä hyväntekeväisyyttä."
+        },
+        {
+          "id": "hinduism-q4-5",
+          "type": "multipleChoice",
+          "question": "Kuinka monta lajia (yoni) sielut voivat mahdollisesti syntyä uudelleen?",
+          "options": [
+            "108 tuhatta",
+            "1,2 miljoonaa",
+            "8,4 miljoonaa",
+            "84 miljoonaa"
+          ],
+          "correctAnswer": "8,4 miljoonaa",
+          "explanation": "Jälleensyntymän kehä kattaa valtavan muotojen kirjon, jota kuvataan usein 8,4 miljoonana lajina (yoni)."
+        },
+        {
+          "id": "hinduism-q4-6",
+          "type": "trueFalse",
+          "question": "Vain ihmiset voivat saavuttaa hengellisen ymmärryksen ja vapautumisen (viveka).",
+          "correctAnswer": "true",
+          "explanation": "Vain ihmisruumiilla on ainutlaatuinen kyky itsetuntemukseen, eettiseen erotteluun (viveka) sekä älyllisiin ja hengellisiin kykyihin, joita tarvitaan dharman ymmärtämiseen."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-moksha",
+      "title": "Moksha: lopullinen vapautuminen ja tiet yhteyteen",
+      "order": 5,
+      "content": "Syntymän, kuoleman ja jälleensyntymän loputtomien kiertojen, Samsaran armottoman pyörän, tuolla puolen odottaa Moksha, hinduismin lopullinen vapautuminen. Moksha ei ole pelkkää kärsimyksen loppumista tai tilapäistä pakoa alempiin maailmoihin. Se on syvällinen ja täydellinen vapaus itse jälleensyntymän mekanismista, ja se merkitsee sielun pysyvää irtautumista aineellisesta maailmasta. Ytimessään Moksha tarkoittaa yksilöllisen sielun (Atmanin) täyttä oivallusta siitä todellisesta, ikuisesta luonteesta, joka on identtinen Brahmanin kanssa. Brahman on yleismaailmallinen tietoisuus tai perimmäinen todellisuus. Tämä oivallus ilmaistaan usein kauniisti vertauskuvien kautta: se ei ole yksittäisen tietoisuuspisaran tuhoutumista vaan sen laajenemista ja uudelleen löytämistä, että se oli aina olemukseltaan äärettömän 'meren' Brahman. Se on kaikkien harhojen (maya) hylkäämistä ja dualismien ylittämistä. Hinduismin eri hengelliset harjoitukset ja filosofiset koulukunnat tarjoavat erilaisia, toisiinsa kuitenkin liittyviä polkuja (joogoja), joiden kautta tämän korkeimman vapautumisen tilan voi saavuttaa. Neljä pääpolkua ovat: \n\n1.  **Jnana Yoga (tiedon tie):** Tämä polku korostaa älyllistä erottelukykyä ja pyhien tekstien (Vedat, Upanishadit) huolellista tutkimista, jotta hankitaan hengellistä viisautta (jnana) ja ymmärretään todellisuuden ei-kaksinainen luonne. Siihen kuuluvat syvä itsetarkastelu, meditaatio ja filosofinen pohdinta, joilla erotetaan ikuinen (Atman/Brahman) katoavaisesta (maya).\n2.  **Bhakti Yoga (omistautumisen tie):** Emotionaalisesti ja hartaudellisesti suuntautuneille Bhakti Yoga tarkoittaa voimakkaan rakkauden, antautumisen ja horjumattoman omistautumisen vaalimista henkilökohtaista jumaluutta (Ishta-Devataa) kohtaan missä tahansa sen muodossa (esim. Vishnu, Shiva, Devi). Epäitsekkään palvelun, laulamisen (kirtan), rukouksen ja rituaalien kautta palvoja pyrkii sulautumaan jumalaan puhtaasta rakkaudesta.\n3.  **Karma Yoga (toiminnan tie):** Tämä polku keskittyy oman velvollisuuden (dharman) ja toimien (karman) suorittamiseen maailmassa ilman kiintymystä niiden hedelmiin tai lopputuloksiin. Se opettaa epäitsekästä palvelua, omistautunutta ja taitavaa toimintaa sekä kaikkien tekojen uhraamista jumalalle. Näin ego puhdistuu ja karmallisen kertymän kehä katkeaa.\n4.  **Raja Yoga (meditaation kuninkaallinen tie):** Usein yhdistetään Patanjalin Joogasutroihin. Raja Yoga on järjestelmällinen tapa hallita mieltä ja aisteja Ashtanga Yogan (kahdeksan osaa) kautta. Siihen kuuluvat eettiset pidättyvyydet (yamat), noudattamiset (niyamat), asennot (asanat), hengityksen hallinta (pranayama), aistien vetäytyminen (pratyahara), keskittyminen (dharana), meditaatio (dhyana) ja lopulta uppoutuminen korkeampaan tietoisuuteen (samadhi). \n\nMokshan saavuttaneen sielun kerrotaan olevan ikuisessa autuudessa, tietoisuudessa ja totuudessa, mitä kuvataan usein termillä *sat-chit-ananda* (olemassaolo-tietoisuus-autuus). Tämä ehdoton tila on täynnä täydellistä rauhaa, vapautta kaikesta kärsimyksestä ja syvää yhteyden tunnetta Absoluuttiin. Se merkitsee Samsaran uuvuttavan matkan lopullista päättymistä ja paluuta sielun luontaiseen jumalalliseen olemukseen.",
+      "keyTerms": [
+        "Moksha",
+        "Brahman",
+        "Atman",
+        "Jnana Yoga",
+        "Bhakti Yoga",
+        "Karma Yoga",
+        "Raja Yoga",
+        "Sat-chit-ananda",
+        "Samsara",
+        "Maya",
+        "Vedat",
+        "Upanishadit",
+        "Ishta-Devata",
+        "Dharma",
+        "Patanjalin Joogasutrat",
+        "Ashtanga Yoga",
+        "Samadhi"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q5-1",
+          "type": "multipleChoice",
+          "question": "Mikä on Moksha hinduismissa?",
+          "options": [
+            "Ikuinen kärsimys",
+            "Vapautuminen jälleensyntymästä ja oivallus yhteydestä Brahmaniin",
+            "Tilapäinen paratiisi hyvistä teoista",
+            "Jälleensyntymä korkeampaan eläinmuotoon"
+          ],
+          "correctAnswer": "Vapautuminen jälleensyntymästä ja oivallus yhteydestä Brahmaniin",
+          "explanation": "Kaikkien kiertojen tuolla puolen odottaa Moksha, vapautuminen itsessään, jossa yksilöllinen sielu oivaltaa todellisen olemuksensa olevan identtinen Brahmanin kanssa."
+        },
+        {
+          "id": "hinduism-q5-2",
+          "type": "trueFalse",
+          "question": "Mokshaa pidetään yksilöllisen sielun tuhoutumisena.",
+          "correctAnswer": "false",
+          "explanation": "Moksha ei ole tuhoutumista vaan laajenemista: pisara huomaa, että se oli aina meri."
+        },
+        {
+          "id": "hinduism-q5-3",
+          "type": "multipleChoice",
+          "question": "Mikä seuraavista EI ole yksi Mokshan pääpoluista (joogoista)?",
+          "options": [
+            "Jnana Yoga (tiedon tie)",
+            "Bhakti Yoga (omistautumisen tie)",
+            "Loka Yoga (aineellisen kertymisen tie)",
+            "Karma Yoga (toiminnan tie)"
+          ],
+          "correctAnswer": "Loka Yoga (aineellisen kertymisen tie)",
+          "explanation": "Erilaiset polut johtavat Mokshaan: tieto (jnana), omistautuminen (bhakti), toiminta (karma) tai meditaatio (raja)."
+        },
+        {
+          "id": "hinduism-q5-4",
+          "type": "multipleChoice",
+          "question": "Mikä olemisen tila saavutetaan Mokshan myötä ja kuvataan termillä 'olemassaolo-tietoisuus-autuus'?",
+          "options": [
+            "Dukkha",
+            "Samsara",
+            "Sat-chit-ananda",
+            "Nirvana"
+          ],
+          "correctAnswer": "Sat-chit-ananda",
+          "explanation": "Kun tila on saavutettu, sielu pakenee jälleensyntymää ikuisesti ja elää sat-chit-anandassa eli olemisessa, tietoisuudessa ja autuudessa."
+        },
+        {
+          "id": "hinduism-q5-5",
+          "type": "trueFalse",
+          "question": "Karma Yoga tarkoittaa toimimista kiintyneenä niiden lopputuloksiin.",
+          "correctAnswer": "false",
+          "explanation": "Karma Yoga (toiminnan tie) keskittyy oman velvollisuuden (dharman) ja toimien suorittamiseen maailmassa ilman kiintymystä niiden hedelmiin tai lopputuloksiin."
+        },
+        {
+          "id": "hinduism-q5-6",
+          "type": "multipleChoice",
+          "question": "Mikä joogapolku korostaa älyllistä erottelukykyä ja pyhien tekstien tutkimista?",
+          "options": [
+            "Bhakti Yoga",
+            "Karma Yoga",
+            "Jnana Yoga",
+            "Raja Yoga"
+          ],
+          "correctAnswer": "Jnana Yoga",
+          "explanation": "Jnana Yoga (tiedon tie) korostaa älyllistä erottelukykyä ja pyhien tekstien (Vedat, Upanishadit) huolellista tutkimista viisauden hankkimiseksi."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-death-rituals",
+      "title": "Hindulaiset kuolemanrituaalit: sielun siirtymän ohjaaminen",
+      "order": 6,
+      "content": "Hindulaiset kuolemanrituaalit (antyesti) ovat monimutkaisia ja syvästi merkityksellisiä toimituksia, joiden tarkoituksena on auttaa lähtenyttä sielua siirtymään maallisesta todellisuudesta seuraavaan määränpäähänsä ja antaa lohtua ja päätösten tunnetta suruun vajonneelle perheelle. Nämä riitit juontavat juurensa muinaisista pyhistä teksteistä, kuten Vedoista ja Puraanoista, ja niissä on alueellisia vaihteluita eri puolilla Intiaa. Pääasiallinen rituaali on polttohautaus (agnisanskara), sillä tulta pidetään puhdistajana ja jumalien sanansaattajana. Ruumis asetetaan polttorovioon, yleensä lähelle jokea, ja vanhin poika sytyttää yleensä rovion. Polttohautauksen aikana tehdään uhreja, kuten ghee-voita (kirkastettua voita), santelipuuta ja muita aromaattisia aineita. Uskomuksen mukaan polttohautaus vapauttaa sielun sen fyysisistä siteistä, estää sitä viipymästä haamuna (pretana) ja helpottaa sen matkaa. Polttohautauksen jälkeen tuhkat kerätään ja usein upotetaan pyhiin jokiin, erityisesti Gangesiin. Sen uskotaan puhdistavan synnit ja takaavan suotuisan tuonpuoleisen. Tärkeä osa polttohautauksen jälkeisiä rituaaleja on Shraddha-toimitukset. Ne ovat riittejä, joita jäljelle jääneet perheenjäsenet, erityisesti miespuoliset jälkeläiset, suorittavat säännöllisesti (esim. kymmenentenä ja kolmantenatoista päivänä, kuukausittain ja vuosittain). Shraddhan aikana esi-isille (pitreille) tarjotaan pindoja, eli riisipalloja, joita on sekoitettu seesaminsiemeniin ja muihin aineksiin. Näiden uhrien uskotaan ravitsevan vainajan hienojakoista ruumista sen siirtyessä pretan tilan läpi, ja ne auttavat sitä saavuttamaan korkeamman, kehittyneemmän aseman esi-isänä Pitru-lokassa (esi-isien maailmassa) tai helpottavat sen jälleensyntymää. Riittien oikea suorittaminen katsotaan ratkaisevan tärkeäksi, sillä niiden puuttuminen tai väärin tekeminen voi johtaa siihen, että sielusta tulee levoton preta, joka ei pääse eteenpäin. Nämä rituaalit eivät ainoastaan täytä perheen velvollisuuksia vaan heijastavat myös hindulaista käsitystä kaiken elämän toisiinsa kietoutumisesta ja syyn ja seurauksen jatkuvasta kierrosta myös kuoleman jälkeen.",
+      "keyTerms": [
+        "Antyesti",
+        "Agnisanskara",
+        "Polttohautaus",
+        "Shraddha",
+        "Pindat",
+        "Pitrit",
+        "Pitru-loka",
+        "Preta",
+        "Ganges",
+        "Vedat",
+        "Puranat"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "hinduism-q6-1",
+          "type": "multipleChoice",
+          "question": "Mikä on pääasiallinen tapa hävittää ruumis hindulaisissa kuolemanrituaaleissa?",
+          "options": [
+            "Hautaus",
+            "Balsamointi",
+            "Polttohautaus",
+            "Muumioiminen"
+          ],
+          "correctAnswer": "Polttohautaus",
+          "explanation": "Pääasiallinen rituaali on polttohautaus (agnisanskara), sillä tulta pidetään puhdistajana ja jumalien sanansaattajana."
+        },
+        {
+          "id": "hinduism-q6-2",
+          "type": "trueFalse",
+          "question": "Hindulaiset kuolemanrituaalit ovat ainoastaan vainajan suremista, eivätkä ne vaikuta sielun matkaan.",
+          "correctAnswer": "false",
+          "explanation": "Hindulaiset kuolemanrituaalit (antyesti) ovat monimutkaisia ja syvästi merkityksellisiä toimituksia, joiden tarkoituksena on auttaa lähtenyttä sielua siirtymään seuraavaan määränpäähänsä."
+        },
+        {
+          "id": "hinduism-q6-3",
+          "type": "multipleChoice",
+          "question": "Mitä ovat Shraddha-toimituksissa tarjottavat 'pindat'?",
+          "options": [
+            "Eräänlainen kukka",
+            "Seesaminsiemeniin ja muihin aineksiin sekoitettuja riisipalloja",
+            "Eräänlaista pyhää musiikkia",
+            "Vainajan vaatteita"
+          ],
+          "correctAnswer": "Seesaminsiemeniin ja muihin aineksiin sekoitettuja riisipalloja",
+          "explanation": "Shraddhan aikana esi-isille (pitreille) tarjotaan pindoja, eli riisipalloja, joita on sekoitettu seesaminsiemeniin ja muihin aineksiin."
+        },
+        {
+          "id": "hinduism-q6-4",
+          "type": "trueFalse",
+          "question": "Polttohautauksen uskotaan estävän sielua viipymästä haamuna (pretana).",
+          "correctAnswer": "true",
+          "explanation": "Uskomuksen mukaan polttohautaus vapauttaa sielun sen fyysisistä siteistä, estää sitä viipymästä haamuna (pretana) ja helpottaa sen matkaa."
+        },
+        {
+          "id": "hinduism-q6-5",
+          "type": "multipleChoice",
+          "question": "Minne polttohautauksen tuhkat upotetaan tyypillisesti hindulaisen perinteen mukaan?",
+          "options": [
+            "Mereen",
+            "Pyhiin jokiin, erityisesti Gangesiin",
+            "Vuorijärviin",
+            "Ne säilytetään kotona"
+          ],
+          "correctAnswer": "Pyhiin jokiin, erityisesti Gangesiin",
+          "explanation": "Polttohautauksen jälkeen tuhkat kerätään ja usein upotetaan pyhiin jokiin, erityisesti Gangesiin, jonka uskotaan puhdistavan synnit ja takaavan suotuisan tuonpuoleisen."
+        },
+        {
+          "id": "hinduism-q6-6",
+          "type": "trueFalse",
+          "question": "Kuolemanrituaalien väärällä suorittamisella ei ole vaikutusta sielun matkaan.",
+          "correctAnswer": "false",
+          "explanation": "Riittien oikea suorittaminen katsotaan ratkaisevan tärkeäksi, sillä niiden puuttuminen tai väärin tekeminen voi johtaa siihen, että sielusta tulee levoton preta, joka ei pääse eteenpäin."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-ancestors-pitru-loka",
+      "title": "Esi-isät ja Pitru-loka: lähteneiden maailma",
+      "order": 7,
+      "content": "Hinduismissa suhde esi-isiin, joita kutsutaan pitreiksi, on erittäin kunnioitettu ja muodostaa olennaisen osan tuonpuoleisen kosmologiasta. Pitrit eivät ole pelkästään kuolleita sukulaisia vaan jumalallistettuja olentoja, jotka asuvat Pitru-lokassa, esi-isien maailmassa. Tämä maailma on erillinen Svargasta (taivaasta) ja Narakasta (helvetistä), ja se toimii välitilana sieluille, jotka ovat suorittaneet maallisen olemassaolonsa mutta eivät ole vielä saavuttaneet Mokshaa tai syntyneet välittömästi uudelleen. Sielut siirtyvät yleensä Pitru-lokaan Antyesti-hautajaisriittien ja ensimmäisten Shraddha-toimitusten onnistuneen suorittamisen jälkeen. Nämä riitit auttavat niitä ylittämään preta-tilan eli nälkäisen haamun tilan. Pitru-lokassa esi-isien uskotaan jatkavan olemassaoloaan, usein hienojakoisissa ruumiissa, nauttien maallisten hyvien tekojensa hedelmistä ja odottaen seuraavaa jälleensyntymäänsä. Heitä pidetään hyväntahtoisina olentoina, jotka voivat siunata elossa olevia jälkeläisiään. Päinvastoin esi-isien asianmukaisen kunnioittamisen ja Shraddha-riittien laiminlyönti voi aiheuttaa esi-isille hätää, mikä voi tuoda onnettomuuksia perheen elossa oleville jäsenille. Tarpanin (veden tarjoamisen seesaminsiemenien kanssa) ja erilaisten Shraddha-toimitusten suorittaminen tiettyinä aikoina, kuten Pitru Pakshan aikana, joka on kahden viikon jakso, joka on omistettu esi-isille, on ratkaisevan tärkeää. Näiden rituaalien uskotaan tarjoavan pitreille ravintoa, rauhaa ja henkistä kohoamista, mikä edistää heidän hyvinvointiaan Pitru-lokassa ja auttaa heitä etenemään kohti korkeampaa tilaa tai lopullista vapautumista. Tämä jatkuva vastavuoroinen suhde elävien ja kuolleiden välillä kertoo syvään juurtuneesta uskomuksesta sukujen jatkuvuuteen kuoleman jälkeen sekä menneiden sukupolvien jatkuvasta vaikutuksesta nykyhetkeen.",
+      "keyTerms": [
+        "Pitrit",
+        "Pitru-loka",
+        "Esi-isät",
+        "Shraddha",
+        "Antyesti",
+        "Preta",
+        "Tarpan",
+        "Pitru Paksha",
+        "Hienojakoinen ruumis"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "hinduism-q7-1",
+          "type": "multipleChoice",
+          "question": "Mitä 'pitrit' ovat hinduismissa?",
+          "options": [
+            "Demonisia olentoja",
+            "Jumalallistettuja esi-isiä, jotka asuvat esi-isten maailmassa",
+            "Vastasyntyneitä sieluja",
+            "Hindulaisia jumalia"
+          ],
+          "correctAnswer": "Jumalallistettuja esi-isiä, jotka asuvat esi-isten maailmassa",
+          "explanation": "Pitrit eivät ole pelkästään kuolleita sukulaisia vaan jumalallistettuja olentoja, jotka asuvat Pitru-lokassa, esi-isien maailmassa."
+        },
+        {
+          "id": "hinduism-q7-2",
+          "type": "trueFalse",
+          "question": "Pitru-loka on hinduismissa kaikkien sielujen lopullinen määränpää.",
+          "correctAnswer": "false",
+          "explanation": "Pitru-loka on välitila sieluille, jotka ovat suorittaneet maallisen olemassaolonsa mutta eivät ole vielä saavuttaneet Mokshaa tai syntyneet välittömästi uudelleen."
+        },
+        {
+          "id": "hinduism-q7-3",
+          "type": "multipleChoice",
+          "question": "Mikä on Shraddha-toimitusten merkitys esi-isille?",
+          "options": [
+            "Rangaista heitä menneistä synneistä",
+            "Tarjota ravintoa ja henkistä kohoamista, edistäen heidän etenemistään",
+            "Tuoda heidät takaisin eloon",
+            "Unohtaa heidät kokonaan"
+          ],
+          "correctAnswer": "Tarjota ravintoa ja henkistä kohoamista, edistäen heidän etenemistään",
+          "explanation": "Tarpanin (veden tarjoamisen seesaminsiemenien kanssa) ja Shraddha-toimitusten suorittaminen tiettyinä aikoina, kuten Pitru Pakshan aikana, on ratkaisevan tärkeää, sillä ne tarjoavat ravintoa, rauhaa ja henkistä kohoamista."
+        },
+        {
+          "id": "hinduism-q7-4",
+          "type": "trueFalse",
+          "question": "Esi-isten laiminlyönti voi aiheuttaa onnettomuuksia perheen elossa oleville jäsenille.",
+          "correctAnswer": "true",
+          "explanation": "Päinvastoin esi-isien asianmukaisen kunnioittamisen ja Shraddha-riittien laiminlyönti voi aiheuttaa esi-isille hätää, mikä voi tuoda onnettomuuksia perheen elossa oleville jäsenille."
+        },
+        {
+          "id": "hinduism-q7-5",
+          "type": "multipleChoice",
+          "question": "Mikä on 'Pitru Paksha' hindulaisessa perinteessä?",
+          "options": [
+            "Lasten juhla",
+            "Kahden viikon jakso, joka on omistettu esi-isille",
+            "Sadonkorjuujuhla",
+            "Uudenvuodenjuhla"
+          ],
+          "correctAnswer": "Kahden viikon jakso, joka on omistettu esi-isille",
+          "explanation": "Tarpanin ja erilaisten Shraddha-toimitusten suorittaminen tiettyinä aikoina, kuten Pitru Pakshan aikana, joka on kahden viikon jakso omistettu esi-isille, on ratkaisevan tärkeää."
+        },
+        {
+          "id": "hinduism-q7-6",
+          "type": "trueFalse",
+          "question": "Pitrien uskotaan saavuttaneen matkansa päätepisteen ja lopullisen vapautumisen.",
+          "correctAnswer": "false",
+          "explanation": "Tämä maailma on erillinen Svargasta ja Narakasta, ja se toimii välitilana sieluille, jotka eivät ole vielä saavuttaneet Mokshaa tai syntyneet välittömästi uudelleen."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "hinduism-mastery",
+    "title": "Hinduismin taitokoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "hinduism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Kuka johtaa vainajia yhdessä kirjanpitäjänsä Chitraguptan kanssa hinduismissa?",
+        "options": [
+          "Indra",
+          "Brahma",
+          "Yama",
+          "Vishnu"
+        ],
+        "correctAnswer": "Yama",
+        "explanation": "Yama, ensimmäinen kuolevainen, joka löysi tien tuonpuoleiseen, johtaa vainajia yhdessä kirjanpitäjänsä Chitraguptan kanssa."
+      },
+      {
+        "id": "hinduism-mt-q2",
+        "type": "trueFalse",
+        "question": "Hindulaiset helvetit (Naraka) ovat ikuisia ja loputtomia.",
+        "correctAnswer": "false",
+        "explanation": "Hindulaiset helvetit ovat väliaikaisia, ja ne kestävät vain, kunnes karmalliset velat on maksettu."
+      },
+      {
+        "id": "hinduism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Mikä on Bhagavad Gitan mukaan ensisijainen tekijä, joka määrää jälleensyntymän hinduismissa?",
+        "options": [
+          "Fyysinen kauneus",
+          "Yhteiskunnallinen asema",
+          "Tietoisuus kuoleman hetkellä",
+          "Kertyneen varallisuuden määrä"
+        ],
+        "correctAnswer": "Tietoisuus kuoleman hetkellä",
+        "explanation": "Bhagavad Gita kuvaa, miten tietoisuus kuoleman hetkellä määrää jälleensyntymän."
+      },
+      {
+        "id": "hinduism-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä hindulainen käsite sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Samsara",
+            "right": "Kuoleman ja jälleensyntymän kierto"
+          },
+          {
+            "left": "Moksha",
+            "right": "Vapautuminen jälleensyntymästä"
+          },
+          {
+            "left": "Svarga",
+            "right": "Väliaikainen paratiisi"
+          },
+          {
+            "left": "Naraka",
+            "right": "Väliaikaiset helvetit"
+          }
+        ],
+        "correctAnswer": [
+          "Samsara",
+          "Kuoleman ja jälleensyntymän kierto",
+          "Moksha",
+          "Vapautuminen jälleensyntymästä",
+          "Svarga",
+          "Väliaikainen paratiisi",
+          "Naraka",
+          "Väliaikaiset helvetit"
+        ],
+        "explanation": "Nämä ovat hindulaisen tuonpuoleisuususkomuksen keskeisiä käsitteitä."
+      },
+      {
+        "id": "hinduism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Mikä on Garuda Puranassa kuvatun kolmentoista päivän siirtymäajan tarkoitus?",
+        "options": [
+          "Jotta sielu saavuttaa välittömästi Mokshan",
+          "Jotta sielu rakentaa uhreista hienojakoisen ruumiin",
+          "Jotta Yama tuomitsee sielun heti",
+          "Jotta sielu pääsee ikuiseen paratiisiin"
+        ],
+        "correctAnswer": "Jotta sielu rakentaa uhreista hienojakoisen ruumiin",
+        "explanation": "Garuda Purana kuvaa kolmentoista päivän siirtymäajan, jonka aikana sielu rakentaa sukulaisten uhreista hienojakoisen ruumiin."
+      },
+      {
+        "id": "hinduism-mt-q6",
+        "type": "trueFalse",
+        "question": "Vaitarani-joki on helppo ylittää kaikille sieluille Yaman tuomioistuimessa.",
+        "correctAnswer": "false",
+        "explanation": "Sielut ylittävät Vaitarani-joen helposti, jos ne ovat hyveellisiä, mutta kamppailevat veressä ja märässä, jos ne ovat syntisiä."
+      },
+      {
+        "id": "hinduism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Mikä seuraavista EI ole yksi Mokshan pääpoluista (joogoista)?",
+        "options": [
+          "Jnana Yoga",
+          "Bhakti Yoga",
+          "Raja Yoga",
+          "Roga Yoga"
+        ],
+        "correctAnswer": "Roga Yoga",
+        "explanation": "Mokshan neljä pääpolkua ovat Jnana, Bhakti, Karma ja Raja Yoga."
+      },
+      {
+        "id": "hinduism-mt-q8",
+        "type": "multipleChoice",
+        "question": "Mikä olemisen tila kuvataan termillä 'olemassaolo-tietoisuus-autuus' Mokshan saavuttamisen jälkeen?",
+        "options": [
+          "Dukkha",
+          "Samsara",
+          "Sat-chit-ananda",
+          "Nirvana"
+        ],
+        "correctAnswer": "Sat-chit-ananda",
+        "explanation": "Mokshan saavuttanut sielu pakenee jälleensyntymää ikuisesti ja elää sat-chit-anandassa eli olemisessa, tietoisuudessa ja autuudessa."
+      },
+      {
+        "id": "hinduism-mt-q9",
+        "type": "trueFalse",
+        "question": "Pretojen (nälkäisten haamujen) kärsimystä ei voi lievittää millään elävien suorittamilla rituaaleilla.",
+        "correctAnswer": "false",
+        "explanation": "Pretojen kärsimystä voidaan joskus lievittää elävien suorittamilla erityisillä rituaaleilla, kuten tarjoamalla vettä, ruokaa tai tekemällä hyväntekeväisyyttä."
+      },
+      {
+        "id": "hinduism-mt-q10",
+        "type": "multipleChoice",
+        "question": "Mitä 'pindat' tarjotaan tyypillisesti Shraddha-toimitusten aikana?",
+        "options": [
+          "Kukkia",
+          "Riisipalloja",
+          "Suitsukepuikkoja",
+          "Kynttilöitä"
+        ],
+        "correctAnswer": "Riisipalloja",
+        "explanation": "Shraddhan aikana esi-isille (pitreille) tarjotaan pindoja, eli riisipalloja, joita on sekoitettu seesaminsiemeniin ja muihin aineksiin."
+      }
+    ]
+  }
+}

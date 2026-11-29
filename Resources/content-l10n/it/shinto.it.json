@@ -1,0 +1,451 @@
+{
+  "id": "shinto",
+  "name": "Shintoismo",
+  "description": "Esplora la concezione shintoista della morte come impurità e trasformazione, dal viaggio verso Yomi-no-kuni alla purificazione dello spirito in kami protettore e al legame costante con gli spiriti degli antenati.",
+  "icon": "torii_gate",
+  "color": "#8B0000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "shinto-intro",
+      "title": "Shintoismo: la trasformazione in kami e il kegare",
+      "order": 1,
+      "content": "Lo Shintoismo considera la morte la massima impurità («kegare») e, al tempo stesso, la riconosce come una trasformazione che fa del defunto un kami protettore. Questo paradosso definisce l'approccio giapponese alla mortalità. Alla morte, il «tamashii» (anima/spirito) si separa dal corpo e inizia la sua trasformazione in kami, un processo che richiede tempo e riti appropriati. Il concetto di «kegare» non si limita alla morte, ma comprende ogni forma di impurità o contaminazione, sia fisica sia spirituale. Queste impurità turbano l'armonia tra gli esseri umani e i kami, e devono essere purificate attraverso riti per ristabilire l'equilibrio e il benessere. È per questo che la morte, come fonte estrema di kegare, richiede riti specifici per gestirne l'influenza dirompente.",
+      "keyTerms": [
+        "Kami",
+        "Kegare (impurità)",
+        "Tamashii (anima/spirito)",
+        "Onryō",
+        "Yomi-no-kuni",
+        "Riti di purificazione"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q1-1",
+          "type": "multipleChoice",
+          "question": "Come considera la morte lo Shintoismo?",
+          "options": [
+            "Come un gioioso ricongiungimento",
+            "Come la massima impurità e una trasformazione",
+            "Come una punizione per i peccati",
+            "Come una fine completa dell'esistenza"
+          ],
+          "correctAnswer": "Come la massima impurità e una trasformazione",
+          "explanation": "Lo Shintoismo considera la morte la massima impurità («kegare») e, al tempo stesso, una trasformazione che fa del defunto un kami protettore."
+        },
+        {
+          "id": "shinto-q1-2",
+          "type": "trueFalse",
+          "question": "La trasformazione del tamashii in kami avviene istantaneamente alla morte.",
+          "correctAnswer": "false",
+          "explanation": "Al momento della morte, il tamashii si separa completamente, e inizia la sua trasformazione in kami, che però richiede tempo e riti appropriati."
+        },
+        {
+          "id": "shinto-q1-3",
+          "type": "multipleChoice",
+          "question": "Che cos'è il «kegare» nello Shintoismo?",
+          "options": [
+            "Una forma di benedizione",
+            "Un tipo di offerta",
+            "Impurità o contaminazione",
+            "Uno spirito divino"
+          ],
+          "correctAnswer": "Impurità o contaminazione",
+          "explanation": "Il concetto di «kegare» non si limita alla morte, ma comprende ogni forma di impurità o contaminazione, sia fisica sia spirituale."
+        },
+        {
+          "id": "shinto-q1-4",
+          "type": "trueFalse",
+          "question": "I riti di purificazione sono importanti nello Shintoismo per affrontare il kegare.",
+          "correctAnswer": "true",
+          "explanation": "Queste impurità turbano l'armonia tra gli esseri umani e i kami, e devono essere purificate attraverso riti per ristabilire l'equilibrio e il benessere."
+        },
+        {
+          "id": "shinto-q1-5",
+          "type": "multipleChoice",
+          "question": "Che cos'è il «tamashii» nello Shintoismo?",
+          "options": [
+            "Il corpo fisico",
+            "L'anima/lo spirito",
+            "Un tipo di rito",
+            "Un'entità malvagia"
+          ],
+          "correctAnswer": "L'anima/lo spirito",
+          "explanation": "Alla morte, il «tamashii» (anima/spirito) si separa dal corpo e inizia la sua trasformazione in kami."
+        },
+        {
+          "id": "shinto-q1-6",
+          "type": "trueFalse",
+          "question": "Nello Shintoismo, la morte è considerata una forma minore di kegare.",
+          "correctAnswer": "false",
+          "explanation": "È per questo che la morte, come fonte estrema di kegare, richiede riti specifici per gestirne l'influenza dirompente."
+        }
+      ]
+    },
+    {
+      "id": "shinto-souls-onryo",
+      "title": "Anime multiple e onryō: la gestione degli spiriti vendicativi",
+      "order": 2,
+      "content": "La credenza shintoista tradizionale ritiene che ogni individuo possegga più anime: l'«aramitama» (spirito rude) e il «nigimitama» (spirito mite). Senza riti appropriati, l'aramitama potrebbe diventare un «onryō» vendicativo, che tormenta i vivi e provoca calamità come disastri naturali, malattie o disordini sociali. Questo sottolinea l'importanza delle azioni umane nell'influenzare lo stato dello spirito defunto. Cerimonie appropriate, tra cui elaborati riti funebri, riti di purificazione e offerte continue agli altari degli antenati, sono cruciali per pacificare l'aramitama, permettendo al nigimitama di emergere come antenato protettore. La distinzione tra questi aspetti dell'anima evidenzia un rapporto dinamico tra i vivi e i morti, in cui il benessere della comunità dipende dal rispetto con cui vengono trattati gli spiriti degli antenati. Se si manifesta un onryō, i sacerdoti shintoisti possono celebrare specifici riti di esorcismo per placarlo o scacciarlo.",
+      "keyTerms": [
+        "Aramitama (spirito rude)",
+        "Nigimitama (spirito mite)",
+        "Onryō (spirito vendicativo)",
+        "Antenato protettore",
+        "Riti funebri",
+        "Altari degli antenati",
+        "Riti di esorcismo"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q2-1",
+          "type": "multipleChoice",
+          "question": "Quale spirito potrebbe diventare un «onryō» vendicativo senza riti appropriati?",
+          "options": [
+            "Nigimitama",
+            "Tamashii",
+            "Aramitama",
+            "Kami"
+          ],
+          "correctAnswer": "Aramitama",
+          "explanation": "Senza riti appropriati, l'aramitama potrebbe diventare un onryō vendicativo, che tormenta i vivi."
+        },
+        {
+          "id": "shinto-q2-2",
+          "type": "trueFalse",
+          "question": "Il nigimitama è lo spirito rude che deve essere placato.",
+          "correctAnswer": "false",
+          "explanation": "L'aramitama è lo spirito rude che, senza riti appropriati, potrebbe diventare un onryō vendicativo. Il nigimitama emerge come antenato protettore."
+        },
+        {
+          "id": "shinto-q2-3",
+          "type": "multipleChoice",
+          "question": "Quali sono le conseguenze di un onryō non placato?",
+          "options": [
+            "Porta fortuna",
+            "Provoca calamità e tormenta i vivi",
+            "Diventa uno spirito custode",
+            "Si reincarna subito"
+          ],
+          "correctAnswer": "Provoca calamità e tormenta i vivi",
+          "explanation": "Senza riti appropriati, l'aramitama potrebbe diventare un onryō vendicativo, che tormenta i vivi e provoca calamità come disastri naturali, malattie o disordini sociali."
+        },
+        {
+          "id": "shinto-q2-4",
+          "type": "trueFalse",
+          "question": "Lo Shintoismo sostiene che le azioni umane non hanno alcuna influenza sullo stato degli spiriti dei defunti.",
+          "correctAnswer": "false",
+          "explanation": "Questo sottolinea l'importanza delle azioni umane nell'influenzare lo stato dello spirito defunto."
+        },
+        {
+          "id": "shinto-q2-5",
+          "type": "multipleChoice",
+          "question": "Che cosa permette al nigimitama di emergere come antenato protettore?",
+          "options": [
+            "La decomposizione naturale nel tempo",
+            "La volontà dello spirito stesso",
+            "Cerimonie appropriate e offerte continue",
+            "Un decreto del governo"
+          ],
+          "correctAnswer": "Cerimonie appropriate e offerte continue",
+          "explanation": "Cerimonie appropriate, tra cui elaborati riti funebri, riti di purificazione e offerte continue agli altari degli antenati, sono cruciali per pacificare l'aramitama, permettendo al nigimitama di emergere come antenato protettore."
+        },
+        {
+          "id": "shinto-q2-6",
+          "type": "trueFalse",
+          "question": "Se si manifesta un onryō, non c'è nulla che si possa fare per affrontarlo.",
+          "correctAnswer": "false",
+          "explanation": "Se si manifesta un onryō, i sacerdoti shintoisti possono celebrare specifici riti di esorcismo per placarlo o scacciarlo."
+        }
+      ]
+    },
+    {
+      "id": "shinto-yomi-no-kuni",
+      "title": "Yomi-no-kuni: il regno ombroso dell'oltretomba",
+      "order": 3,
+      "content": "Alla morte, il defunto si avvia di norma verso lo «Yomi-no-kuni», un regno ombroso dell'oltretomba. Descritto nei miti giapponesi antichi come il Kojiki, lo Yomi è un luogo desolato, contaminato e in decomposizione, associato all'oscurità e all'impurità. Non è un luogo di punizione nel senso occidentale di tormento eterno, ma piuttosto un regno di contaminazione rituale da cui si dovrebbe tornare purificati. Ai vivi è sconsigliato addentrarsi nello Yomi a causa della sua natura contaminante, come mostra il mito del tentativo di Izanagi di recuperare Izanami dallo Yomi, che si concluse con la sua purificazione rituale al ritorno nel mondo dei vivi. Il viaggio verso lo Yomi e la permanenza in esso sono parte del processo attraverso cui il «tamashii» si libera gradualmente delle impurità terrene e si trasforma in uno spirito ancestrale purificato o in un kami, prendendo infine posto tra gli spiriti collettivi degli antenati.",
+      "keyTerms": [
+        "Yomi-no-kuni (oltretomba)",
+        "Kojiki (testo antico)",
+        "Desolato/contaminato",
+        "Contaminazione rituale",
+        "Izanagi",
+        "Izanami",
+        "Spirito ancestrale"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q3-1",
+          "type": "multipleChoice",
+          "question": "Dove si dirigono di norma i defunti secondo la credenza shintoista?",
+          "options": [
+            "Takamagahara",
+            "Tokoyo-no-kuni",
+            "Yomi-no-kuni",
+            "Ne-no-kuni"
+          ],
+          "correctAnswer": "Yomi-no-kuni",
+          "explanation": "I defunti si dirigono verso lo Yomi-no-kuni, il regno ombroso dell'oltretomba."
+        },
+        {
+          "id": "shinto-q3-2",
+          "type": "trueFalse",
+          "question": "Lo Yomi-no-kuni è descritto come un luogo di bellezza vitale e di gioia.",
+          "correctAnswer": "false",
+          "explanation": "Lo Yomi è un luogo desolato, contaminato e in decomposizione, associato all'oscurità e all'impurità."
+        },
+        {
+          "id": "shinto-q3-3",
+          "type": "multipleChoice",
+          "question": "Qual è la caratteristica principale dello Yomi-no-kuni per quanto riguarda l'effetto sugli spiriti?",
+          "options": [
+            "Offre una beatitudine eterna",
+            "Purifica subito gli spiriti",
+            "È un regno di contaminazione rituale",
+            "Offre la reincarnazione"
+          ],
+          "correctAnswer": "È un regno di contaminazione rituale",
+          "explanation": "Non è un luogo di punizione nel senso occidentale di tormento eterno, ma piuttosto un regno di contaminazione rituale da cui si dovrebbe tornare purificati."
+        },
+        {
+          "id": "shinto-q3-4",
+          "type": "trueFalse",
+          "question": "Il mito di Izanagi e Izanami illustra la natura positiva e accogliente dello Yomi-no-kuni.",
+          "correctAnswer": "false",
+          "explanation": "Ai vivi è sconsigliato addentrarsi nello Yomi a causa della sua natura contaminante, come mostra il mito del tentativo di Izanagi di recuperare Izanami, che si concluse con la sua purificazione rituale al ritorno nel mondo dei vivi."
+        },
+        {
+          "id": "shinto-q3-5",
+          "type": "multipleChoice",
+          "question": "In quale antico testo viene descritto lo Yomi-no-kuni?",
+          "options": [
+            "Il romanzo di Genji",
+            "Il Kojiki",
+            "Solo il Nihon Shoki",
+            "Il libro del tè"
+          ],
+          "correctAnswer": "Il Kojiki",
+          "explanation": "Descritto nei miti giapponesi antichi come il Kojiki, lo Yomi è un luogo desolato, contaminato e in decomposizione."
+        },
+        {
+          "id": "shinto-q3-6",
+          "type": "trueFalse",
+          "question": "Il viaggio verso lo Yomi fa parte della trasformazione dello spirito in kami.",
+          "correctAnswer": "true",
+          "explanation": "Il viaggio verso lo Yomi e la permanenza in esso sono parte del processo attraverso cui il «tamashii» si libera gradualmente delle impurità terrene e si trasforma in uno spirito ancestrale purificato o in un kami."
+        }
+      ]
+    },
+    {
+      "id": "shinto-ancestor-worship-obon",
+      "title": "Antenati come kami e la festa di Obon",
+      "order": 4,
+      "content": "Nello Shintoismo, gli spiriti ancestrali non sono semplicemente ricordati: vengono venerati attivamente e possono diventare «kami», spiriti divini che continuano a influenzare la vita dei discendenti. I santuari domestici («kamidana») sono al centro di questa pratica e fungono da punto di riferimento per le offerte e le preghiere quotidiane, rafforzando il legame continuo tra i vivi e i morti. La trasformazione di un defunto in un kami ancestrale onorato avviene in genere nell'arco di diverse generazioni, attraverso riti funebri costanti e venerazione, e segna la sua purificazione e la sua elevazione a uno stato sacro. Questo rapporto continuo fa sì che gli antenati offrano protezione, guida e benedizioni alle loro famiglie. La festa annuale di Obon (di solito in agosto) è un evento importante, in cui le famiglie giapponesi accolgono di nuovo a casa gli spiriti dei loro antenati. Si accendono lanterne per guidare gli spiriti, si preparano cibi speciali e le riunioni familiari rafforzano i legami della comunità. Questa festa mette in luce l'aspetto gioioso della venerazione degli antenati e la convinzione nella presenza duratura e nell'influenza benevola dei defunti.",
+      "keyTerms": [
+        "Kami ancestrale",
+        "Kamidana (santuari domestici)",
+        "Offerte/preghiere",
+        "Festa di Obon",
+        "Presenza duratura",
+        "Influenza benevola",
+        "Trasformazione in kami"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q4-1",
+          "type": "multipleChoice",
+          "question": "Che cosa sono i «kamidana» nello Shintoismo?",
+          "options": [
+            "Montagne sacre",
+            "Santuari domestici per gli spiriti degli antenati",
+            "Tipi di riti di purificazione",
+            "Spiriti vendicativi"
+          ],
+          "correctAnswer": "Santuari domestici per gli spiriti degli antenati",
+          "explanation": "I santuari domestici («kamidana») sono al centro di questa pratica e fungono da punto di riferimento per le offerte e le preghiere quotidiane."
+        },
+        {
+          "id": "shinto-q4-2",
+          "type": "trueFalse",
+          "question": "Gli spiriti ancestrali nello Shintoismo non hanno alcuna influenza sui vivi.",
+          "correctAnswer": "false",
+          "explanation": "Gli spiriti ancestrali vengono venerati attivamente e possono diventare kami, spiriti divini che continuano a influenzare la vita dei discendenti."
+        },
+        {
+          "id": "shinto-q4-3",
+          "type": "multipleChoice",
+          "question": "Qual è lo scopo principale della festa di Obon?",
+          "options": [
+            "Scacciare gli spiriti malvagi",
+            "Celebrare i nuovi raccolti",
+            "Accogliere a casa gli spiriti degli antenati",
+            "Celebrare i riti di esorcismo"
+          ],
+          "correctAnswer": "Accogliere a casa gli spiriti degli antenati",
+          "explanation": "La festa annuale di Obon è un evento importante, in cui le famiglie giapponesi accolgono di nuovo a casa gli spiriti dei loro antenati."
+        },
+        {
+          "id": "shinto-q4-4",
+          "type": "trueFalse",
+          "question": "La trasformazione in kami ancestrale avviene istantaneamente dopo la morte.",
+          "correctAnswer": "false",
+          "explanation": "La trasformazione di un defunto in un kami ancestrale onorato avviene in genere nell'arco di diverse generazioni, attraverso riti funebri costanti e venerazione."
+        },
+        {
+          "id": "shinto-q4-5",
+          "type": "multipleChoice",
+          "question": "Durante l'Obon, che cosa si usa per guidare gli spiriti?",
+          "options": [
+            "Campane e tamburi",
+            "Lanterne",
+            "Testi sacri",
+            "Petali di fiori"
+          ],
+          "correctAnswer": "Lanterne",
+          "explanation": "Si accendono lanterne per guidare gli spiriti, si preparano cibi speciali e le riunioni familiari rafforzano i legami della comunità."
+        },
+        {
+          "id": "shinto-q4-6",
+          "type": "trueFalse",
+          "question": "Gli antenati kami offrono protezione, guida e benedizioni alle loro famiglie viventi.",
+          "correctAnswer": "true",
+          "explanation": "Questo rapporto continuo fa sì che gli antenati offrano protezione, guida e benedizioni alle loro famiglie."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "shinto-mastery",
+    "title": "Test di padronanza sull'aldilà shintoista",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "shinto-mt-q1",
+        "type": "multipleChoice",
+        "question": "Qual è la massima impurità nello Shintoismo?",
+        "options": [
+          "Mentire",
+          "Rubare",
+          "La morte (kegare)",
+          "Mancare di rispetto agli anziani"
+        ],
+        "correctAnswer": "La morte (kegare)",
+        "explanation": "Lo Shintoismo considera la morte la massima impurità («kegare»)."
+      },
+      {
+        "id": "shinto-mt-q2",
+        "type": "trueFalse",
+        "question": "Il «nigimitama» è lo spirito rude che può diventare un «onryō».",
+        "correctAnswer": "false",
+        "explanation": "Senza riti appropriati, l'«aramitama» (spirito rude) potrebbe diventare un «onryō» vendicativo."
+      },
+      {
+        "id": "shinto-mt-q3",
+        "type": "multipleChoice",
+        "question": "Da che cosa è caratterizzato principalmente lo Yomi-no-kuni?",
+        "options": [
+          "Beatitudine eterna",
+          "Paesaggi vitali",
+          "Desolazione ombrosa e contaminata",
+          "Cicli di reincarnazione"
+        ],
+        "correctAnswer": "Desolazione ombrosa e contaminata",
+        "explanation": "Lo Yomi è un luogo desolato, contaminato e in decomposizione, associato all'oscurità e all'impurità."
+      },
+      {
+        "id": "shinto-mt-q4",
+        "type": "matching",
+        "question": "Abbina il concetto shintoista alla sua descrizione:",
+        "pairs": [
+          {
+            "left": "Tamashii",
+            "right": "Anima/spirito"
+          },
+          {
+            "left": "Onryō",
+            "right": "Spirito vendicativo"
+          },
+          {
+            "left": "Kamidana",
+            "right": "Santuari domestici"
+          },
+          {
+            "left": "Obon",
+            "right": "Festa per accogliere a casa gli antenati"
+          }
+        ],
+        "correctAnswer": [
+          "Tamashii",
+          "Anima/spirito",
+          "Onryō",
+          "Spirito vendicativo",
+          "Kamidana",
+          "Santuari domestici",
+          "Obon",
+          "Festa per accogliere a casa gli antenati"
+        ],
+        "explanation": "Sono termini chiave delle credenze e delle pratiche shintoiste."
+      },
+      {
+        "id": "shinto-mt-q5",
+        "type": "multipleChoice",
+        "question": "Che cosa accade allo spirito del defunto, nel corso di diverse generazioni di venerazione appropriata?",
+        "options": [
+          "Scompare del tutto",
+          "Diventa un kami ancestrale onorato",
+          "Diventa un onryō",
+          "Viene reincarnato"
+        ],
+        "correctAnswer": "Diventa un kami ancestrale onorato",
+        "explanation": "La trasformazione di un defunto in un kami ancestrale onorato avviene in genere nell'arco di diverse generazioni, attraverso riti funebri costanti e venerazione."
+      },
+      {
+        "id": "shinto-mt-q6",
+        "type": "trueFalse",
+        "question": "Lo Yomi-no-kuni è considerato un luogo di punizione eterna per i malvagi.",
+        "correctAnswer": "false",
+        "explanation": "Non è un luogo di punizione nel senso occidentale di tormento eterno, ma piuttosto un regno di contaminazione rituale da cui si dovrebbe tornare purificati."
+      },
+      {
+        "id": "shinto-mt-q7",
+        "type": "multipleChoice",
+        "question": "Qual è il ruolo principale dei kami ancestrali per i viventi?",
+        "options": [
+          "Causare sventura",
+          "Offrire protezione, guida e benedizioni",
+          "Esigere sacrifici",
+          "Restare distaccati dalle faccende terrene"
+        ],
+        "correctAnswer": "Offrire protezione, guida e benedizioni",
+        "explanation": "Questo rapporto continuo fa sì che gli antenati offrano protezione, guida e benedizioni alle loro famiglie viventi."
+      },
+      {
+        "id": "shinto-mt-q8",
+        "type": "matching",
+        "question": "Abbina l'aspetto dell'anima shintoista alla sua caratteristica:",
+        "pairs": [
+          {
+            "left": "Aramitama",
+            "right": "Spirito rude, potenzialmente vendicativo"
+          },
+          {
+            "left": "Nigimitama",
+            "right": "Spirito mite, antenato protettore"
+          }
+        ],
+        "correctAnswer": [
+          "Aramitama",
+          "Spirito rude, potenzialmente vendicativo",
+          "Nigimitama",
+          "Spirito mite, antenato protettore"
+        ],
+        "explanation": "Sono i due aspetti dell'anima nella credenza shintoista tradizionale."
+      }
+    ]
+  }
+}

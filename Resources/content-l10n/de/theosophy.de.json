@@ -1,0 +1,467 @@
+{
+  "id": "theosophy",
+  "name": "Theosophie",
+  "description": "Entdecke die theosophische Lehre vom Tod als Abstreifen der Bewusstseinshüllen, von der Reise der Seele durch die astralen und mentalen Ebenen und dem letzten Ziel der Befreiung von der Wiedergeburt.",
+  "icon": "seal_of_theosophy",
+  "color": "#800000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "theosophy-intro",
+      "title": "Theosophie: Die sieben Prinzipien und der Schleier des Todes",
+      "order": 1,
+      "content": "Die theosophische Lehre beschreibt den Tod nicht als Ende, sondern als systematischen Prozess, in dem die „Bewusstseinshüllen“ abgelegt werden, ähnlich wie man Kleidungsschichten ablegt. Dieses kunstvolle Verständnis beruht auf dem Gedanken, dass der Mensch aus sieben ineinander wirkenden „Prinzipien“ oder „Körpern“ besteht, von denen jeder einer anderen Daseinsebene entspricht. Mit dem physischen Tod hört der dichteste Körper, der „Sthula Sharira“ (physischer Körper), auf zu funktionieren. Innerhalb von Stunden oder Tagen folgt die Auflösung des „Linga Sharira“ (ätherischer Doppelgänger oder Lebenskörper), der als Bauplan und Energiequelle der physischen Gestalt dient. Während sich diese niederen Prinzipien auflösen, bezieht das bewusste Wesen, die eigentliche „Seele“, den „Kama Rupa“ (Astralkörper) auf der „Kama Loka“ (Astralebene). Hier erlebt der frisch Verstorbene Begierden und Gefühle, ohne die körperlichen Mittel zu ihrer Befriedigung zu haben. Das kann eine Zeit der Läuterung und Reinigung von irdischen Anhaftungen sein. Diese erste Phase des Jenseits ist entscheidend, um sich von niederen Leidenschaften zu lösen und die Seele auf den Weg zu höheren, verfeinerten Bewusstseinszuständen vorzubereiten. Dabei handelt es sich nicht um ein Gericht im herkömmlichen Sinn, sondern um eine natürliche Entfaltung, bei der sich die Seele zu der Ebene hingezogen fühlt, die ihrer geistigen Entwicklung entspricht. Das betont eine sehr persönliche, selbstbestimmte Entwicklung.",
+      "keyTerms": [
+        "Bewusstseinshüllen",
+        "Sthula Sharira",
+        "Linga Sharira (ätherischer Doppelgänger)",
+        "Kama Rupa (Astralkörper)",
+        "Kama Loka (Astralebene)",
+        "Sieben Prinzipien",
+        "Läuterung",
+        "Selbstbestimmte Entwicklung"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "theosophy-q1-1",
+          "type": "multipleChoice",
+          "question": "Wie wird der Tod in der Theosophie beschrieben?",
+          "options": [
+            "Als letztes Gericht",
+            "Als Abstreifen der Bewusstseinshüllen",
+            "Als Wiedergeburt in eine niedrigere Form",
+            "Als reine körperliche Verwandlung"
+          ],
+          "correctAnswer": "Als Abstreifen der Bewusstseinshüllen",
+          "explanation": "Die theosophische Lehre beschreibt den Tod als Prozess des Abstreifens der Bewusstseinshüllen, ähnlich wie man Kleidungsschichten ablegt."
+        },
+        {
+          "id": "theosophy-q1-2",
+          "type": "multipleChoice",
+          "question": "Aus wie vielen Prinzipien oder Körpern besteht der Mensch in der Theosophie?",
+          "options": [
+            "Drei",
+            "Fünf",
+            "Sieben",
+            "Neun"
+          ],
+          "correctAnswer": "Sieben",
+          "explanation": "Dieses Verständnis beruht auf dem Gedanken, dass der Mensch aus sieben ineinander wirkenden „Prinzipien“ oder „Körpern“ besteht."
+        },
+        {
+          "id": "theosophy-q1-3",
+          "type": "multipleChoice",
+          "question": "Welchen Körper bezieht die Seele auf der Astralebene?",
+          "options": [
+            "Den mentalen Körper",
+            "Den kausalen Körper",
+            "Den Astralkörper (Kama Rupa)",
+            "Den physischen Körper"
+          ],
+          "correctAnswer": "Den Astralkörper (Kama Rupa)",
+          "explanation": "Die Seele bezieht dann den Astralkörper (Kama Rupa) auf der Astralebene (Kama Loka)."
+        },
+        {
+          "id": "theosophy-q1-4",
+          "type": "trueFalse",
+          "question": "Der ätherische Doppelgänger löst sich unmittelbar mit dem physischen Tod auf.",
+          "correctAnswer": "false",
+          "explanation": "Zuerst stirbt der physische Körper, und der ätherische Doppelgänger folgt innerhalb von Stunden oder Tagen."
+        },
+        {
+          "id": "theosophy-q1-5",
+          "type": "trueFalse",
+          "question": "Die Erfahrung auf der Astralebene dient vor allem der körperlichen Befriedigung.",
+          "correctAnswer": "false",
+          "explanation": "Auf der Astralebene erlebt die Seele Begierden und Gefühle, ohne die körperlichen Mittel zu ihrer Befriedigung zu haben."
+        },
+        {
+          "id": "theosophy-q1-6",
+          "type": "trueFalse",
+          "question": "Der Prozess nach dem Tod in der Theosophie umfasst ein herkömmliches Gericht durch eine Gottheit.",
+          "correctAnswer": "false",
+          "explanation": "Es handelt sich nicht um ein Gericht im herkömmlichen Sinn, sondern um eine natürliche Entfaltung, bei der sich die Seele zu der Ebene hingezogen fühlt, die ihrer geistigen Entwicklung entspricht."
+        }
+      ]
+    },
+    {
+      "id": "theosophy-devachan-higher-planes",
+      "title": "Devachan: Die mentale Ebene und geistige Erfüllung",
+      "order": 2,
+      "content": "Nachdem sich die Seele auf der Kama Loka (Astralebene) von niederen Begierden und emotionalen Anhaftungen gereinigt hat, steigt sie zum „Devachan“ auf, einem Sanskritwort, das „Wohnstätte der Götter“ oder „helles Land“ bedeutet. Es entspricht der „manasischen“ (mentalen) Bewusstseinsebene. Devachan ist ein seliger, traumähnlicher Zustand geistiger und intellektueller Erfüllung, in dem die Seele alle ihre höchsten Sehnsüchte, edlen Gedanken und reinsten Zuneigungen aus dem irdischen Leben verwirklicht sieht. Es ist eine Zeit intensiven subjektiven Erlebens, in der die unerfüllten geistigen Sehnsüchte und intellektuellen Bestrebungen der vergangenen Inkarnation vollkommen verwirklicht werden. So könnte ein ringender Künstler die Vollendung seiner Meisterwerke erleben, oder ein Gelehrter könnte universelle Wahrheiten in ihrer ganzen Tiefe erfassen. Wie lange die Seele in Devachan verweilt, ist sehr unterschiedlich und hängt vom angesammelten geistigen Verdienst und der Intensität ihrer höheren Bestrebungen im Leben ab. In irdischer Zeit kann dieser Zustand Jahrhunderte, ja Jahrtausende dauern. Dieser Bereich erlaubt der Seele, das geistige Wesen ihrer vergangenen Erfahrungen zu verarbeiten und sich auf ihre nächste Inkarnation vorzubereiten. So bleibt sichergestellt, dass kein wirklich positiver Gedanke und keine gute Tat aus dem irdischen Leben unerfüllt oder unbelohnt bleibt. Jenseits von Devachan liegen noch höhere, verfeinerte Ebenen wie die „Buddhi“ (geistige Intuition) und die „Atma“ (göttlicher Geist) Ebene. Dort nähert sich die Seele ihrer wahren göttlichen Natur und der Einheit mit dem Universellen Geist. Das sind immer tiefere Stufen geistiger Entwicklung und Einheit.",
+      "keyTerms": [
+        "Devachan",
+        "Mentale Ebene (manasisch)",
+        "Geistige und intellektuelle Erfüllung",
+        "Subjektives Erleben",
+        "Dauer von Devachan",
+        "Buddhi-Ebene",
+        "Atma-Ebene",
+        "Geistige Entwicklung"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "theosophy-q2-1",
+          "type": "multipleChoice",
+          "question": "Wovon ist Devachan vor allem ein Bereich?",
+          "options": [
+            "Von körperlicher Folter",
+            "Von geistiger und intellektueller Erfüllung",
+            "Von Wiedergeburt",
+            "Von materiellem Überfluss"
+          ],
+          "correctAnswer": "Von geistiger und intellektueller Erfüllung",
+          "explanation": "Devachan ist ein seliger Zustand geistiger und intellektueller Erfüllung, in dem die Seele die Verwirklichung ihrer höchsten Sehnsüchte erlebt."
+        },
+        {
+          "id": "theosophy-q2-2",
+          "type": "multipleChoice",
+          "question": "Was bedeutet „Devachan“ im Sanskrit?",
+          "options": [
+            "Ort des Leidens",
+            "Wohnstätte der Götter",
+            "Ewiger Schlaf",
+            "Letztes Gericht"
+          ],
+          "correctAnswer": "Wohnstätte der Götter",
+          "explanation": "Devachan ist ein Sanskritwort, das „Wohnstätte der Götter“ oder „helles Land“ bedeutet."
+        },
+        {
+          "id": "theosophy-q2-3",
+          "type": "multipleChoice",
+          "question": "Was geschieht in Devachan mit unerfüllten geistigen Sehnsüchten aus dem irdischen Leben?",
+          "options": [
+            "Sie werden vergessen",
+            "Sie werden bestraft",
+            "Sie werden vollkommen verwirklicht",
+            "Sie führen sofort zur Wiedergeburt"
+          ],
+          "correctAnswer": "Sie werden vollkommen verwirklicht",
+          "explanation": "In Devachan werden die unerfüllten geistigen Sehnsüchte und intellektuellen Bestrebungen der vergangenen Inkarnation vollkommen verwirklicht."
+        },
+        {
+          "id": "theosophy-q2-4",
+          "type": "trueFalse",
+          "question": "Die Dauer des Aufenthalts einer Seele in Devachan ist für alle Seelen gleich festgelegt.",
+          "correctAnswer": "false",
+          "explanation": "Die Dauer des Aufenthalts in Devachan ist sehr unterschiedlich und hängt vom angesammelten geistigen Verdienst ab."
+        },
+        {
+          "id": "theosophy-q2-5",
+          "type": "trueFalse",
+          "question": "Devachan gilt in der Theosophie als die höchste mögliche Daseinsebene.",
+          "correctAnswer": "false",
+          "explanation": "Jenseits von Devachan liegen noch höhere, verfeinerte Ebenen wie die Buddhi- und die Atma-Ebene."
+        },
+        {
+          "id": "theosophy-q2-6",
+          "type": "trueFalse",
+          "question": "Der Aufenthalt einer Seele in Devachan kann in irdischer Zeit Jahrhunderte oder sogar Jahrtausende dauern.",
+          "correctAnswer": "true",
+          "explanation": "Der Aufenthalt in Devachan kann in irdischer Zeit Jahrhunderte, ja Jahrtausende dauern."
+        }
+      ]
+    },
+    {
+      "id": "theosophy-reincarnation-karma",
+      "title": "Wiedergeburt, Karma und der Sinn der Entwicklung",
+      "order": 3,
+      "content": "Wenn die selige Zeit in Devachan endet oder wenn die im vorherigen Leben angesammelte geistige Energie vollständig aufgenommen ist, beginnt die Seele ihren Abstieg zurück zur Wiedergeburt in einen neuen physischen Körper. Das ist ein zentraler Gedanke der theosophischen Lehre vom Jenseits: Wiedergeburt ist keine Strafe, sondern ein notwendiger Entwicklungsprozess. Jedes neue Leben bietet der Seele weitere Gelegenheiten, Erfahrungen zu sammeln, Lektionen zu lernen und höhere geistige Eigenschaften zu entwickeln, die in früheren Inkarnationen nicht voll ausgebildet werden konnten. Der gesamte Vorgang der Wiedergeburt wird vom universellen Gesetz des „Karma“ bestimmt. In der Theosophie ist es ein grundlegendes Gesetz von Ursache und Wirkung: Jeder Gedanke, jedes Wort und jede Tat, ob gut oder schlecht, ruft unweigerlich entsprechende Folgen hervor. Karma ist kein System göttlicher Vergeltung, sondern eine natürliche, unpersönliche Kraft, die für Gerechtigkeit sorgt und das Lernen und Wachsen der Seele über viele Leben hinweg fördert. Positives Karma schafft günstigere Bedingungen für den geistigen Fortschritt in künftigen Leben, während negatives Karma Herausforderungen und Lektionen mit sich bringt, die überwunden werden müssen. Das letzte Ziel dieses großen Kreislaufs aus Wiedergeburt und Entwicklung ist „Moksha“ oder „Befreiung“, das Entkommen aus dem „Rad der Wiedergeburt“. Diese Befreiung wird erreicht, wenn die Seele alle irdischen Lektionen vollständig gelernt, ihre geistige Natur vollendet und ihr individuelles Bewusstsein mit dem Universellen Bewusstsein verschmolzen hat, sodass sie keine weitere körperliche Verkörperung mehr braucht. Dieser Zustand ist keine Auslöschung der Individualität, sondern eine Ausweitung in universelles Gewahrsein, eine Rückkehr zur Quelle.",
+      "keyTerms": [
+        "Wiedergeburt (evolutionär)",
+        "Karma (Ursache und Wirkung)",
+        "Moksha (Befreiung)",
+        "Rad der Wiedergeburt",
+        "Universelles Bewusstsein",
+        "Lernen und Wachsen der Seele",
+        "Göttliche Vergeltung (nein)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "theosophy-q3-1",
+          "type": "multipleChoice",
+          "question": "Was gilt in der Theosophie vor allem als Wiedergeburt?",
+          "options": [
+            "Eine Form der Bestrafung",
+            "Ein notwendiger Entwicklungsprozess",
+            "Ein zufälliges Ereignis",
+            "Ein Fluch"
+          ],
+          "correctAnswer": "Ein notwendiger Entwicklungsprozess",
+          "explanation": "Wiedergeburt ist ein notwendiger Entwicklungsprozess und keine Strafe, denn sie bietet Gelegenheiten zu Lernen und Entwicklung."
+        },
+        {
+          "id": "theosophy-q3-2",
+          "type": "multipleChoice",
+          "question": "Was löst den Abstieg der Seele zurück zur Wiedergeburt aus?",
+          "options": [
+            "Ein göttlicher Befehl",
+            "Der Zufall",
+            "Wenn die angesammelte geistige Energie vollständig aufgenommen ist",
+            "Die Strafe für Sünden"
+          ],
+          "correctAnswer": "Wenn die angesammelte geistige Energie vollständig aufgenommen ist",
+          "explanation": "Nach der seligen Zeit in Devachan oder wenn die aus dem vorherigen Leben angesammelte geistige Energie vollständig aufgenommen ist, beginnt die Seele ihren Abstieg zur Wiedergeburt."
+        },
+        {
+          "id": "theosophy-q3-3",
+          "type": "multipleChoice",
+          "question": "Was ist das letzte Ziel des Kreislaufs der Wiedergeburt in der Theosophie?",
+          "options": [
+            "Die Anhäufung großen materiellen Reichtums",
+            "Das Erreichen der Moksha (Befreiung) von der Wiedergeburt",
+            "Ein geistiger Führer auf der Astralebene zu werden",
+            "In Devachan ewig umherzuwandern"
+          ],
+          "correctAnswer": "Das Erreichen der Moksha (Befreiung) von der Wiedergeburt",
+          "explanation": "Das letzte Ziel ist „Moksha“ oder „Befreiung“, das Entkommen aus dem „Rad der Wiedergeburt“, erreicht durch die Verschmelzung mit dem Universellen Bewusstsein."
+        },
+        {
+          "id": "theosophy-q3-4",
+          "type": "trueFalse",
+          "question": "Karma wird in der Theosophie als göttliche Vergeltung verstanden.",
+          "correctAnswer": "false",
+          "explanation": "Karma ist ein natürliches, unpersönliches Gesetz von Ursache und Wirkung und keine göttliche Vergeltung."
+        },
+        {
+          "id": "theosophy-q3-5",
+          "type": "trueFalse",
+          "question": "Die Befreiung von der Wiedergeburt führt zur Auslöschung des individuellen Bewusstseins.",
+          "correctAnswer": "false",
+          "explanation": "Dieser Zustand ist keine Auslöschung der Individualität, sondern eine Ausweitung in universelles Gewahrsein, eine Rückkehr zur Quelle."
+        },
+        {
+          "id": "theosophy-q3-6",
+          "type": "trueFalse",
+          "question": "Positives Karma schafft günstigere Bedingungen für den geistigen Fortschritt in künftigen Leben.",
+          "correctAnswer": "true",
+          "explanation": "Positives Karma schafft günstigere Bedingungen für den geistigen Fortschritt in künftigen Leben, während negatives Karma Herausforderungen und Lektionen mit sich bringt, die überwunden werden müssen."
+        }
+      ]
+    },
+    {
+      "id": "theosophy-after-liberation-adepts",
+      "title": "Jenseits der Befreiung: Adepten und Dienst an der Menschheit",
+      "order": 4,
+      "content": "Für die seltenen Menschen, die Befreiung (Moksha) erlangen und dem Rad der Wiedergeburt entkommen, endet ihre Reise nicht zwingend in einem starren Zustand seligen Versunkenseins. Viele hochentwickelte Seelen, die als „Adepten“ oder „Mahatmas“ (große Seelen) bekannt sind, entscheiden sich, mit der Menschheit verbunden zu bleiben. Von höheren Ebenen aus wirken sie daran mit, die geistige Entwicklung der weniger Fortgeschrittenen zu leiten und zu fördern. Diese Adepten werden oft als die „älteren Brüder“ der Menschheit beschrieben. Sie bilden eine „Große Weiße Bruderschaft“, ein symbolischer Begriff für ihre geistige Reinheit und ihr universelles Mitgefühl, das über Rassen- und Geschlechtsunterschiede hinausgeht. Sie wachen über den geistigen Fortschritt der Welt. Sie greifen nicht direkt in den freien Willen des Menschen ein, sondern inspirieren, erleuchten und geben über verschiedene Kanäle feinfühlige Anleitung. Sie wirken etwa durch geistige Bewegungen, durch einzelne Menschen und durch die Weitergabe von Wissen an ihre auserwählten Schüler. Ihr vorrangiges Ziel ist es, die gemeinsame geistige Entwicklung der Menschheit zu beschleunigen und dem Einzelnen zu helfen, die eigene Befreiung zu erreichen. Das unterstreicht den selbstlosen Aspekt geistiger Vollendung in der Theosophie: Hochentwickelte Seelen streben nicht nur nach ihrem eigenen endgültigen Frieden, sondern widmen sich dem Wohl aller fühlenden Wesen. Darin zeigt sich ein tiefer Altruismus im Kern des höheren geistigen Lebens. Wahre Erleuchtung bringt eine noch größere Fähigkeit und Bereitschaft zum universellen Dienst mit sich.",
+      "keyTerms": [
+        "Moksha (Befreiung)",
+        "Adepten (Mahatmas)",
+        "Große Weiße Bruderschaft",
+        "Geistige Entwicklung (kollektiv)",
+        "Dienst an der Menschheit",
+        "Altruismus",
+        "Höhere Daseinsebenen",
+        "Feinfühlige Anleitung"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "theosophy-q4-1",
+          "type": "multipleChoice",
+          "question": "Was entscheiden sich viele befreite Seelen (Adepten) zu tun?",
+          "options": [
+            "In einen starren Zustand des Versunkenseins einzutreten",
+            "Sofort in neue physische Körper wiedergeboren zu werden",
+            "Mit der Menschheit verbunden zu bleiben und ihre geistige Entwicklung zu leiten",
+            "Alle früheren Erfahrungen zu vergessen"
+          ],
+          "correctAnswer": "Mit der Menschheit verbunden zu bleiben und ihre geistige Entwicklung zu leiten",
+          "explanation": "Viele Adepten entscheiden sich, mit der Menschheit verbunden zu bleiben und von höheren Ebenen aus ihre geistige Entwicklung zu leiten."
+        },
+        {
+          "id": "theosophy-q4-2",
+          "type": "multipleChoice",
+          "question": "Wie nennt man die befreiten Seelen, die die Menschheit leiten?",
+          "options": [
+            "Verlorene Seelen",
+            "Wanderer",
+            "Adepten oder Mahatmas",
+            "Gefallene Engel"
+          ],
+          "correctAnswer": "Adepten oder Mahatmas",
+          "explanation": "Viele hochentwickelte Seelen, die als „Adepten“ oder „Mahatmas“ (große Seelen) bekannt sind, bleiben mit der Menschheit verbunden."
+        },
+        {
+          "id": "theosophy-q4-3",
+          "type": "multipleChoice",
+          "question": "Was ist das vorrangige Ziel der „Großen Weißen Bruderschaft“?",
+          "options": [
+            "Die physische Welt zu beherrschen",
+            "Die gemeinsame geistige Entwicklung der Menschheit zu beschleunigen",
+            "Böse Seelen zu bestrafen",
+            "Materiellen Reichtum anzuhäufen"
+          ],
+          "correctAnswer": "Die gemeinsame geistige Entwicklung der Menschheit zu beschleunigen",
+          "explanation": "Ihr vorrangiges Ziel ist es, die gemeinsame geistige Entwicklung der Menschheit zu beschleunigen und dem Einzelnen zu helfen, die eigene Befreiung zu erreichen."
+        },
+        {
+          "id": "theosophy-q4-4",
+          "type": "trueFalse",
+          "question": "Adepten greifen direkt in den freien Willen des Menschen ein.",
+          "correctAnswer": "false",
+          "explanation": "Sie greifen nicht direkt in den freien Willen des Menschen ein, sondern inspirieren und geben feinfühlige Anleitung."
+        },
+        {
+          "id": "theosophy-q4-5",
+          "type": "trueFalse",
+          "question": "Wahre Erleuchtung führt in der Theosophie zum Wunsch nach Abgeschiedenheit von der Menschheit.",
+          "correctAnswer": "false",
+          "explanation": "Darin zeigt sich ein tiefer Altruismus im Kern des höheren geistigen Lebens: Wahre Erleuchtung bringt eine noch größere Fähigkeit und Bereitschaft zum universellen Dienst mit sich."
+        },
+        {
+          "id": "theosophy-q4-6",
+          "type": "trueFalse",
+          "question": "Der Name „Große Weiße Bruderschaft“ bezieht sich auf Rassen- oder Geschlechtsunterschiede.",
+          "correctAnswer": "false",
+          "explanation": "Die „Große Weiße Bruderschaft“ ist ein symbolischer Begriff für ihre geistige Reinheit und ihr universelles Mitgefühl, das über Rassen- und Geschlechtsunterschiede hinausgeht."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "theosophy-mastery",
+    "title": "Theosophie-Test zur Meisterschaft",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "theosophy-mt-q1",
+        "type": "multipleChoice",
+        "question": "In welcher Reihenfolge lösen sich die Körper beim theosophischen Tod auf?",
+        "options": [
+          "Ätherischer Doppelgänger, dann physischer Körper",
+          "Physischer Körper, dann ätherischer Doppelgänger",
+          "Astralkörper, dann physischer Körper",
+          "Mentaler Körper, dann ätherischer Doppelgänger"
+        ],
+        "correctAnswer": "Physischer Körper, dann ätherischer Doppelgänger",
+        "explanation": "Zuerst stirbt der physische Körper, und der ätherische Doppelgänger folgt innerhalb von Stunden oder Tagen."
+      },
+      {
+        "id": "theosophy-mt-q2",
+        "type": "trueFalse",
+        "question": "Die „Kama Loka“ (Astralebene) ist ein Bereich unmittelbarer geistiger Erleuchtung.",
+        "correctAnswer": "false",
+        "explanation": "Auf der Kama Loka (Astralebene) erlebt die Seele Begierden und Gefühle, ohne die körperlichen Mittel zur Befriedigung zu haben. Das kann eine Zeit der Läuterung und Reinigung von irdischen Anhaftungen sein."
+      },
+      {
+        "id": "theosophy-mt-q3",
+        "type": "multipleChoice",
+        "question": "Was ist „Devachan“ in der Theosophie?",
+        "options": [
+          "Ein Ort körperlichen Leidens",
+          "Ein Bereich geistiger und intellektueller Erfüllung",
+          "Die Ebene der Wiedergeburt",
+          "Die unterste astrale Unterebene"
+        ],
+        "correctAnswer": "Ein Bereich geistiger und intellektueller Erfüllung",
+        "explanation": "Devachan ist ein seliger, traumähnlicher Zustand geistiger und intellektueller Erfüllung, in dem die Seele die Verwirklichung ihrer höchsten Sehnsüchte erlebt."
+      },
+      {
+        "id": "theosophy-mt-q4",
+        "type": "matching",
+        "question": "Ordne jedem theosophischen Begriff seine Beschreibung zu:",
+        "pairs": [
+          {
+            "left": "Kama Rupa",
+            "right": "Astralkörper"
+          },
+          {
+            "left": "Kama Loka",
+            "right": "Astralebene"
+          },
+          {
+            "left": "Devachan",
+            "right": "Mentale Ebene/Bereich geistiger Erfüllung"
+          },
+          {
+            "left": "Moksha",
+            "right": "Befreiung von der Wiedergeburt"
+          }
+        ],
+        "correctAnswer": [
+          "Kama Rupa",
+          "Astralkörper",
+          "Kama Loka",
+          "Astralebene",
+          "Devachan",
+          "Mentale Ebene/Bereich geistiger Erfüllung",
+          "Moksha",
+          "Befreiung von der Wiedergeburt"
+        ],
+        "explanation": "Dies sind zentrale Elemente der theosophischen Lehre vom Jenseits."
+      },
+      {
+        "id": "theosophy-mt-q5",
+        "type": "multipleChoice",
+        "question": "Wie wird Karma in der Theosophie verstanden?",
+        "options": [
+          "Als göttliche Strafe für Sünden",
+          "Als zufällige Kraft im Universum",
+          "Als unpersönliches Gesetz von Ursache und Wirkung",
+          "Als festes Schicksal, das bei der Geburt bestimmt wird"
+        ],
+        "correctAnswer": "Als unpersönliches Gesetz von Ursache und Wirkung",
+        "explanation": "Karma ist ein grundlegendes Gesetz von Ursache und Wirkung, nach dem jeder Gedanke, jedes Wort und jede Tat unweigerlich entsprechende Folgen hervorruft."
+      },
+      {
+        "id": "theosophy-mt-q6",
+        "type": "trueFalse",
+        "question": "Wiedergeburt ist in der Theosophie allein eine Strafe für frühere Verfehlungen.",
+        "correctAnswer": "false",
+        "explanation": "Wiedergeburt ist keine Strafe, sondern ein notwendiger Entwicklungsprozess. Jedes neue Leben bietet der Seele weitere Gelegenheiten, Erfahrungen zu sammeln, Lektionen zu lernen und höhere geistige Eigenschaften zu entwickeln."
+      },
+      {
+        "id": "theosophy-mt-q7",
+        "type": "multipleChoice",
+        "question": "Wie nennt man hochentwickelte Seelen, die nach der Befreiung mit der Menschheit verbunden bleiben?",
+        "options": [
+          "Spektren",
+          "Geister",
+          "Adepten oder Mahatmas",
+          "Astrale Projektionen"
+        ],
+        "correctAnswer": "Adepten oder Mahatmas",
+        "explanation": "Viele hochentwickelte Seelen, die als „Adepten“ oder „Mahatmas“ (große Seelen) bekannt sind, bleiben mit der Menschheit verbunden."
+      },
+      {
+        "id": "theosophy-mt-q8",
+        "type": "matching",
+        "question": "Ordne jedem theosophischen Körper bzw. jeder Ebene das passende Prinzip zu:",
+        "pairs": [
+          {
+            "left": "Sthula Sharira",
+            "right": "Physischer Körper"
+          },
+          {
+            "left": "Linga Sharira",
+            "right": "Ätherischer Doppelgänger"
+          },
+          {
+            "left": "Kama Rupa",
+            "right": "Astralkörper"
+          },
+          {
+            "left": "Manasische Ebene",
+            "right": "Mentale Ebene (Devachan)"
+          }
+        ],
+        "correctAnswer": [
+          "Sthula Sharira",
+          "Physischer Körper",
+          "Linga Sharira",
+          "Ätherischer Doppelgänger",
+          "Kama Rupa",
+          "Astralkörper",
+          "Manasische Ebene",
+          "Mentale Ebene (Devachan)"
+        ],
+        "explanation": "Dies sind die theosophischen „Prinzipien“ oder „Körper“ und die ihnen entsprechenden Daseinsebenen."
+      }
+    ]
+  }
+}

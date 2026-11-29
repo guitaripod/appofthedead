@@ -1,0 +1,102 @@
+[
+  {
+    "id": "scholar_of_sheol",
+    "name": "Uczony Szeolu",
+    "description": "Ukończ ścieżkę judaizmu.",
+    "icon": "flag.fill",
+    "criteria": {
+      "type": "completePath",
+      "value": "judaism"
+    }
+  },
+  {
+    "id": "eternal_student",
+    "name": "Wieczny student",
+    "description": "Ukończ 3 ścieżki systemów wierzeń.",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeMultiplePaths",
+      "value": 3
+    }
+  },
+  {
+    "id": "perfect_understanding",
+    "name": "Doskonałe zrozumienie",
+    "description": "Zdobądź 100% w dowolnym teście mistrzowskim.",
+    "icon": "medal.fill",
+    "criteria": {
+      "type": "perfectMasteryTest",
+      "value": 1
+    }
+  },
+  {
+    "id": "wisdom_seeker",
+    "name": "Poszukiwacz mądrości",
+    "description": "Zdobądź łącznie 1000 XP.",
+    "icon": "star.fill",
+    "criteria": {
+      "type": "totalXP",
+      "value": 1000
+    }
+  },
+  {
+    "id": "cosmic_explorer",
+    "name": "Kosmiczny odkrywca",
+    "description": "Ukończ 5 ścieżek systemów wierzeń.",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeMultiplePaths",
+      "value": 5
+    }
+  },
+  {
+    "id": "afterlife_master",
+    "name": "Mistrz życia pozagrobowego",
+    "description": "Ukończ wszystkie ścieżki systemów wierzeń.",
+    "icon": "crown.fill",
+    "criteria": {
+      "type": "completeAllPaths",
+      "value": true
+    }
+  },
+  {
+    "id": "quiz_whiz",
+    "name": "Quizowy geniusz",
+    "description": "Odpowiedz poprawnie na 50 pytań.",
+    "icon": "checkmark.circle.fill",
+    "criteria": {
+      "type": "correctQuestions",
+      "value": 50
+    }
+  },
+  {
+    "id": "first_step",
+    "name": "Pierwszy krok",
+    "description": "Ukończ swoją pierwszą lekcję.",
+    "icon": "book.fill",
+    "criteria": {
+      "type": "completeLesson",
+      "value": 1
+    }
+  },
+  {
+    "id": "enlightened_one",
+    "name": "Oświecony",
+    "description": "Zdobądź łącznie 500 XP.",
+    "icon": "star.fill",
+    "criteria": {
+      "type": "totalXP",
+      "value": 500
+    }
+  },
+  {
+    "id": "journey_through_duat",
+    "name": "Podróż przez Duat",
+    "description": "Ukończ ścieżkę egipskiego życia pozagrobowego.",
+    "icon": "flag.fill",
+    "criteria": {
+      "type": "completePath",
+      "value": "egyptian-afterlife"
+    }
+  }
+]

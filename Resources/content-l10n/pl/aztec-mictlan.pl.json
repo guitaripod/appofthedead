@@ -1,0 +1,523 @@
+{
+  "id": "aztec-mictlan",
+  "name": "Mictlan Azteków",
+  "description": "Poznaj azteckie rozumienie śmierci jako konieczności kosmicznej, w której los zależy od sposobu umierania: prowadzi on do rajów wojowników, do Tlalocan albo do czteroletniej wędrówki do Mictlan.",
+  "icon": "skull",
+  "color": "#800020",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "aztec-intro",
+      "title": "Mictlan Azteków: Kraina bez ciała",
+      "order": 1,
+      "content": "Aztekowie postrzegali śmierć nie jako sąd moralny, lecz jako konieczność kosmiczną, integralną część cyklicznej natury wszechświata, w którym następują po sobie tworzenie i niszczenie. Dla nich śmierć nie była końcem, lecz przemianą, koniecznym etapem w nieustannym przepływie istnienia. Takie spojrzenie oznaczało, że postępki człowieka w życiu, choć ważne dla harmonii społecznej, nie determinowały bezpośrednio jego losu po śmierci. Co istotne, to, jak ktoś umarł, a nie to, jak żył, decydowało o miejscu przeznaczenia w zaświatach. Ten szczególny nacisk na okoliczności śmierci podkreśla azteckie przekonanie o predestynacji dotyczącej życia pozagrobowego. Wojownicy, którzy polegli w bitwie, na polu walki lub na kamieniu ofiarnym, otrzymywali najbardziej prestiżowy los pośmiertny. Trafiali do wschodniego pałacu słońca, zwanego Tonatiuhichan, i towarzyszyli tarczy słonecznej od świtu do południa, uczestnicząc w chwalebnej, nieustannej walce u boku boga słońca. Po czterech latach wierzono, że ci szlachetni wojownicy przemieniają się w kolibry, motyle lub inne cenne ptaki, dzięki czemu mogli odwiedzać ziemię i pić nektar z kwiatów. Kobiety, które zmarły podczas porodu, czczone jako dzielne i odważne jak wojownicy ze względu na walkę o życie i śmierć, stawały się boskimi Cihuateteo, 'Boskimi Kobietami'. Wierzono, że towarzyszą słońcu od zenitu w południe aż do zachodu na zachodzie. Ich natura była jednak dwojaka: choć potężne, łączono je także z rozdrożami nocą, a czasem w określone dni powracały na ziemię jako znaki, często złowieszcze, sprowadzając nieszczęście lub chorobę, zwłaszcza na dzieci. Ta dwoistość odzwierciedla azteckie rozumienie sił kosmicznych, w których nawet święte istoty mogły posiadać zarówno życzliwe, jak i niebezpieczne oblicze.",
+      "keyTerms": [
+        "Mictlan",
+        "Cihuateteo",
+        "Tlalocan",
+        "Mictlantecuhtli",
+        "Konieczność kosmiczna",
+        "Tonatiuhichan",
+        "Dwoistość"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q1-1",
+          "type": "multipleChoice",
+          "question": "Co przede wszystkim decydowało o miejscu Azteka w zaświatach?",
+          "options": [
+            "Jego bogactwo",
+            "Jak żył",
+            "Jak umarł",
+            "Jego status społeczny"
+          ],
+          "correctAnswer": "Jak umarł",
+          "explanation": "To, jak umarłeś, a nie jak żyłeś, decydowało o miejscu przeznaczenia w zaświatach."
+        },
+        {
+          "id": "aztec-q1-2",
+          "type": "trueFalse",
+          "question": "Aztekowie wierzyli, że kobiety, które zmarły podczas porodu, stawały się życzliwymi duchami, które zawsze przynosiły szczęście.",
+          "correctAnswer": "false",
+          "explanation": "Kobiety, które zmarły podczas porodu, stawały się boskimi Cihuateteo, które czasem powracały na ziemię jako znaki (także złowieszcze)."
+        },
+        {
+          "id": "aztec-q1-3",
+          "type": "multipleChoice",
+          "question": "Co działo się z wojownikami, którzy polegli w bitwie, po czterech latach w Tonatiuhichan?",
+          "options": [
+            "Odradzali się jako ludzie",
+            "Rozpływali się w Mictlan",
+            "Przemieniali się w kolibry lub motyle",
+            "Stawali się gwiazdami"
+          ],
+          "correctAnswer": "Przemieniali się w kolibry lub motyle",
+          "explanation": "Po czterech latach wierzono, że ci szlachetni wojownicy przemieniają się w kolibry, motyle lub inne cenne ptaki."
+        },
+        {
+          "id": "aztec-q1-4",
+          "type": "trueFalse",
+          "question": "Aztekowie postrzegali śmierć jako sąd moralny za czyny popełnione w życiu.",
+          "correctAnswer": "false",
+          "explanation": "Aztekowie postrzegali śmierć nie jako sąd moralny, lecz jako konieczność kosmiczną, integralną część cyklicznej natury wszechświata."
+        },
+        {
+          "id": "aztec-q1-5",
+          "type": "multipleChoice",
+          "question": "Od którego momentu do którego wojownicy towarzyszyli słońcu?",
+          "options": [
+            "Od zachodu do wschodu",
+            "Od świtu do południa",
+            "Od południa do zachodu",
+            "Przez cały dzień"
+          ],
+          "correctAnswer": "Od świtu do południa",
+          "explanation": "Trafiali do wschodniego pałacu słońca, zwanego Tonatiuhichan, i towarzyszyli tarczy słonecznej od świtu do południa."
+        },
+        {
+          "id": "aztec-q1-6",
+          "type": "trueFalse",
+          "question": "Cihuateteo zawsze były życzliwymi duchami.",
+          "correctAnswer": "false",
+          "explanation": "Choć potężne, łączono je także z rozdrożami nocą, a czasem w określone dni powracały na ziemię jako znaki, często złowieszcze."
+        }
+      ]
+    },
+    {
+      "id": "aztec-tlalocan",
+      "title": "Tlalocan: Górski raj",
+      "order": 2,
+      "content": "Dla tych, których życie było ściśle związane z wodą, lub których śmierć została bezpośrednio spowodowana przez wodę, czekało inne, równie pożądane życie pozagrobowe: Tlalocan. Tę tętniącą życiem i bujną krainę rajską rządził Tlaloc, azteckie bóstwo deszczu, błyskawic i płodności ziemi. Osoby zabrane przez Tlaloca, czy to przez utonięcie, uderzenie piorunem, ulegnięcie chorobom związanym z wodą, takim jak puchlina wodna, trąd czy dna moczanowa, albo nawet zmarłe na choroby skóry lub po spożyciu spleśniałego jedzenia, otrzymywały wstęp do jego obfitej krainy. Tlalocan wyobrażano sobie jako królestwo wiecznej wiosny, ostro kontrastujące z często surowymi warunkami klimatu wysokogórskiego państwa Azteków. Było to miejsce nieskończonego dostatku, gdzie kwiaty kwitły bez przerwy, a niezliczone motyle przelatywały przez zielone krajobrazy. Kukurydza, podstawa życia Azteków, rosła wysoka i obfita bez potrzeby sadzenia i uprawy, co symbolizowało najwyższą płodność i łatwość. Wszelkie rodzaje pożywienia pojawiały się samoistnie, zapewniając życie wolne od niedostatku i głodu. W przeciwieństwie do trudnej wędrówki do Mictlan, Tlalocan oferował natychmiastową i radosną egzystencję, stan nieustannej satysfakcji i zmysłowej rozkoszy dla tych, którzy mieli szczęście zostać wybrani przez Tlaloca. Bujność i łatwość Tlalocan podkreślają azteckie szacunek dla wody jako siły dającej życie oraz szczególny status przyznawany tym, których śmierć była z nią nierozerwalnie związana. Był to raj odzwierciedlający wyidealizowaną płodność rolniczą, która podtrzymywała ich cywilizację.",
+      "keyTerms": [
+        "Tlaloc",
+        "Tlalocan",
+        "Wieczna wiosna",
+        "Śmierci od wody",
+        "Płodność",
+        "Obfitość"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q2-1",
+          "type": "multipleChoice",
+          "question": "Kto trafiał do Tlalocan?",
+          "options": [
+            "Wojownicy, którzy zginęli w bitwie",
+            "Kobiety, które zmarły podczas porodu",
+            "Ci, którzy zmarli z przyczyn związanych z wodą",
+            "Każdy, kto prowadził cnotliwe życie"
+          ],
+          "correctAnswer": "Ci, którzy zmarli z przyczyn związanych z wodą",
+          "explanation": "Zabrani przez Tlaloca, przez utonięcie, uderzenie piorunem lub choroby związane z wodą, trafiali do jego górskiego raju Tlalocan."
+        },
+        {
+          "id": "aztec-q2-2",
+          "type": "trueFalse",
+          "question": "Tlalocan była surową i jałową krainą.",
+          "correctAnswer": "false",
+          "explanation": "Była tam wieczna wiosna, nieskończona liczba kwiatów i motyli, kukurydza rosła wysoka bez sadzenia, a wszelkie pożywienie pojawiało się samoistnie."
+        },
+        {
+          "id": "aztec-q2-3",
+          "type": "multipleChoice",
+          "question": "Które bóstwo rządziło Tlalocan?",
+          "options": [
+            "Huitzilopochtli",
+            "Quetzalcoatl",
+            "Tlaloc",
+            "Mictlantecuhtli"
+          ],
+          "correctAnswer": "Tlaloc",
+          "explanation": "Tę tętniącą życiem i bujną krainę rajską rządził Tlaloc, bóstwo deszczu, błyskawic i płodności ziemi."
+        },
+        {
+          "id": "aztec-q2-4",
+          "type": "trueFalse",
+          "question": "Dostęp do Tlalocan wymagał długiej i trudnej wędrówki.",
+          "correctAnswer": "false",
+          "explanation": "W przeciwieństwie do trudnej wędrówki do Mictlan, Tlalocan oferował natychmiastową i radosną egzystencję."
+        },
+        {
+          "id": "aztec-q2-5",
+          "type": "multipleChoice",
+          "question": "Który z tych sposobów prowadził do zabrania przez Tlaloca?",
+          "options": [
+            "Śmierć w bitwie",
+            "Uderzenie piorunem",
+            "Starość",
+            "Poród"
+          ],
+          "correctAnswer": "Uderzenie piorunem",
+          "explanation": "Osoby zabrane przez Tlaloca, przez utonięcie, uderzenie piorunem lub ulegnięcie chorobom związanym z wodą, trafiały do jego raju."
+        },
+        {
+          "id": "aztec-q2-6",
+          "type": "trueFalse",
+          "question": "W Tlalocan kukurydza rosła wysoko bez potrzeby sadzenia i uprawy.",
+          "correctAnswer": "true",
+          "explanation": "Kukurydza, podstawa życia Azteków, rosła wysoka i obfita bez potrzeby sadzenia i uprawy, symbolizując najwyższą płodność."
+        }
+      ]
+    },
+    {
+      "id": "aztec-mictlan-journey-1",
+      "title": "Wędrówka do Mictlan: Pierwsze poziomy",
+      "order": 3,
+      "content": "Dla zdecydowanej większości Azteków, którzy zmarli z powszechnych przyczyn, takich jak choroba, starość czy śmierć nieofiarna, ostatecznym celem był Mictlan, 'Miejsce bez ciała'. Ten świat podziemny nie był miejscem kary za grzechy, lecz neutralną krainą, koniecznym miejscem ostatniego spoczynku. Wędrówka do Mictlan była trudna i długa, trwała cztery lata, a zmarła dusza musiała przejść dziewięć niebezpiecznych poziomów prób i wyzwań. Władcami Mictlan byli potężni bogowie Mictlantecuhtli, Pan Mictlan, przedstawiany z twarzą czaszki lub z odsłoniętą wątrobą, oraz jego małżonka Mictlancihuatl, Pani Mictlan. Ich obecność podkreślała surowy, szkieletowy charakter tej krainy. Pierwszym poziomem tej onieśmielającej wędrówki był Itzcuintlan, co znaczy 'Miejsce psów'. Tu dusze docierały do szerokiej i wzburzonej rzeki Chicunauhco. Aby przepłynąć tę potężną przeszkodę, niezbędna była pomoc określonego towarzysza: rudego lub żółtego psa. Psy te, często chowane wraz ze zmarłym, by służyły mu jako przewodnicy w życiu pozagrobowym, miały według wierzeń widzieć niewidzialną rzekę i przenosić duszę na swoim grzbiecie. Bez takiego towarzysza przeprawa była niemożliwa, a dusza pozostawała uwięziona na brzegu. Drugi poziom przedstawiał zupełnie inny rodzaj niebezpieczeństwa: Tepeme Monamictlan, 'Gdzie góry się zderzają'. W tym przerażającym krajobrazie dusze musiały idealnie wyczuć moment przejścia między dwiema ogromnymi górami, które nieustannie się zderzały, grożąc zmiażdżeniem wszystkiego, co znalazło się między nimi. Ten poziom symbolizował miażdżące siły ziemi oraz potrzebę precyzji i szybkiego myślenia nawet w zaświatach. Każdy poziom Mictlan został zaprojektowany tak, by odzierać duszę z resztek ziemskiego istnienia, przygotowując ją do ostatecznego rozpadu.",
+      "keyTerms": [
+        "Mictlan",
+        "Mictlantecuhtli",
+        "Mictlancihuatl",
+        "Itzcuintlan",
+        "Chicunauhco",
+        "Tepeme Monamictlan",
+        "Dziewięć poziomów",
+        "Śmierci zwykłe"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q3-1",
+          "type": "multipleChoice",
+          "question": "Jak długa była wędrówka do Mictlan?",
+          "options": [
+            "Rok",
+            "Dwa lata",
+            "Cztery lata",
+            "Dziesięć lat"
+          ],
+          "correctAnswer": "Cztery lata",
+          "explanation": "Wędrówka trwała cztery lata i prowadziła przez dziewięć poziomów prób."
+        },
+        {
+          "id": "aztec-q3-2",
+          "type": "trueFalse",
+          "question": "Mictlan był miejscem kary za przewinienia moralne.",
+          "correctAnswer": "false",
+          "explanation": "To nie była kara, lecz po prostu miejsce przeznaczenia dla zwykłej śmierci."
+        },
+        {
+          "id": "aztec-q3-3",
+          "type": "multipleChoice",
+          "question": "Jak nazywała się szeroka rzeka, którą dusze musiały przekroczyć w Itzcuintlan?",
+          "options": [
+            "Xibalba",
+            "Acheront",
+            "Chicunauhco",
+            "Styks"
+          ],
+          "correctAnswer": "Chicunauhco",
+          "explanation": "Pierwszym poziomem był Itzcuintlan ('Miejsce psów'), gdzie dusza docierała do szerokiej rzeki Chicunauhco."
+        },
+        {
+          "id": "aztec-q3-4",
+          "type": "trueFalse",
+          "question": "Rude lub żółte psy były jedynymi zwierzętami, które mogły pomóc duszom przepłynąć rzekę.",
+          "correctAnswer": "true",
+          "explanation": "Aby przekroczyć tę potężną przeszkodę, niezbędna była pomoc określonego towarzysza: rudego lub żółtego psa."
+        },
+        {
+          "id": "aztec-q3-5",
+          "type": "multipleChoice",
+          "question": "Co działo się w Tepeme Monamictlan?",
+          "options": [
+            "Dusze były sądzone przez Mictlantecuhtli",
+            "Dusze musiały przejść między zderzającymi się górami",
+            "Dusze znajdowały wieczny spoczynek",
+            "Dusze przemieniano w zwierzęta"
+          ],
+          "correctAnswer": "Dusze musiały przejść między zderzającymi się górami",
+          "explanation": "W tym przerażającym krajobrazie dusze musiały idealnie wyczuć moment przejścia między dwiema ogromnymi górami, które nieustannie się zderzały."
+        },
+        {
+          "id": "aztec-q3-6",
+          "type": "trueFalse",
+          "question": "Każdy poziom Mictlan został zaprojektowany tak, by odzierać duszę z resztek ziemskiego istnienia.",
+          "correctAnswer": "true",
+          "explanation": "Każdy poziom Mictlan został zaprojektowany tak, by odzierać duszę z resztek ziemskiego istnienia, przygotowując ją do ostatecznego rozpadu."
+        }
+      ]
+    },
+    {
+      "id": "aztec-mictlan-journey-2",
+      "title": "Wędrówka do Mictlan: Środkowe poziomy",
+      "order": 4,
+      "content": "Gdy dusze kontynuowały swoją trudną drogę przez środkowe poziomy Mictlan, próby stawały się coraz bardziej abstrakcyjne i wymagające, zaprojektowane tak, by usunąć pozostałe ziemskie przywiązania. Trzecim poziomem był Iztepeme, znany jako 'Góra obsydianowych noży'. Tu ścieżka nie była jedynie trudna do przebycia, lecz wyłożona niewidzialnymi ostrzami z obsydianu, które nieustannie kaleczyły i ćwiartowały duchowe ciało przechodzących dusz. Ta próba symbolizowała oderwanie fizycznej postaci oraz ból związany z jej utratą. Potem dusze wchodziły do Cehueloyan, 'Gdzie wiatr tnie jak ostrze'. Ten mroźny i pusty region charakteryzował się przeszywająco zimnymi wiatrami, często opisywanymi jako niosące ostre jak brzytwa odłamki obsydianu, które bezlitośnie raniły i dręczyły dusze, nieznajdujące żadnego schronienia ani ochrony. Poziom ten symbolizował nieustanną i raniącą naturę podziemnego świata, w którym nawet samo powietrze było wrogie. Piątym poziomem był Pancuetlacayan, 'Gdzie ktoś leci jak strzała'. Przedstawiano go jako rozległą, pustynną krainę, w której dusze traciły kontrolę nad swoimi ruchami. Stawały się całkowicie unoszone przez wiatr, bezradnie miotane przez niewidzialne siły, nie mogąc wyznaczać własnego kierunku. Ten etap oznaczał całkowitą utratę indywidualnej sprawczości i poddanie się przytłaczającej mocy Mictlan. Wreszcie dusze stawały wobec Teocoylqualoa, 'Gdzie bestie pożerają serca'. W tym przerażającym etapie po krainie krążyły jaguary i inne potworne, mroczne stworzenia, próbując pożreć duchowe serce, 'teyolię', uważaną w wierzeniach Azteków za siedzibę emocji, świadomości i indywidualnej istoty. Ta próba była bezpośrednim atakiem na samo jądro tożsamości duszy, symbolizując ostateczne zrzucenie indywidualności przed ostatecznym rozpadem. Każdy z tych środkowych poziomów stopniowo rozbierał duszę, przygotowując ją na ostateczny los w Chicunamictlan.",
+      "keyTerms": [
+        "Iztepeme",
+        "Cehueloyan",
+        "Pancuetlacayan",
+        "Teocoylqualoa",
+        "Teyolia",
+        "Obsydianowe ostrza",
+        "Utrata sprawczości"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q4-1",
+          "type": "multipleChoice",
+          "question": "Co spotykało dusze w Iztepeme?",
+          "options": [
+            "Znajdowały wieczny spoczynek",
+            "Były kaleczone przez niewidzialne obsydianowe ostrza",
+            "Przemieniano je w zwierzęta",
+            "Otrzymywały życzenia"
+          ],
+          "correctAnswer": "Były kaleczone przez niewidzialne obsydianowe ostrza",
+          "explanation": "Iztepeme ('Góra obsydianowych noży'): ścieżka wyłożona niewidzialnymi ostrzami z obsydianu, które przy każdym kroku kaleczyły duchowe ciało."
+        },
+        {
+          "id": "aztec-q4-2",
+          "type": "trueFalse",
+          "question": "W Teocoylqualoa dusze znajdowały bezpieczne schronienie przed wszystkimi stworzeniami.",
+          "correctAnswer": "false",
+          "explanation": "W Teocoylqualoa ('Gdzie bestie pożerają serca') jaguary i potworne stworzenia próbowały pożreć duchowe serce."
+        },
+        {
+          "id": "aztec-q4-3",
+          "type": "multipleChoice",
+          "question": "Co charakteryzowało Cehueloyan?",
+          "options": [
+            "Ciepłe źródła i ogrody",
+            "Mroźne wiatry z odłamkami obsydianu",
+            "Gęste lasy",
+            "Ciche, spokojne równiny"
+          ],
+          "correctAnswer": "Mroźne wiatry z odłamkami obsydianu",
+          "explanation": "Następnie była Cehueloyan ('Gdzie wiatr tnie jak ostrze'), z mroźnymi wiatrami niosącymi odłamki obsydianu, raniące dusze, które nie mogły znaleźć schronienia."
+        },
+        {
+          "id": "aztec-q4-4",
+          "type": "trueFalse",
+          "question": "W Pancuetlacayan dusze zachowywały pełną kontrolę nad swoimi ruchami.",
+          "correctAnswer": "false",
+          "explanation": "Przedstawiano ją jako rozległą, pustynną krainę, w której dusze traciły kontrolę nad swoimi ruchami."
+        },
+        {
+          "id": "aztec-q4-5",
+          "type": "multipleChoice",
+          "question": "Co jaguary próbowały pożreć w Teocoylqualoa?",
+          "options": [
+            "Wspomnienia duszy",
+            "Ciało fizyczne",
+            "Duchowe serce (teyolię)",
+            "Imię duszy"
+          ],
+          "correctAnswer": "Duchowe serce (teyolię)",
+          "explanation": "Jaguary i inne potworne, mroczne stworzenia krążyły, próbując pożreć duchowe serce, 'teyolię'."
+        },
+        {
+          "id": "aztec-q4-6",
+          "type": "trueFalse",
+          "question": "Środkowe poziomy Mictlan oznaczały stopniowy zanik indywidualnej sprawczości.",
+          "correctAnswer": "true",
+          "explanation": "Ten etap oznaczał całkowitą utratę indywidualnej sprawczości i poddanie się przytłaczającej mocy Mictlan."
+        }
+      ]
+    },
+    {
+      "id": "aztec-mictlan-final",
+      "title": "Wędrówka do Mictlan: Ostatnie poziomy i rozpad",
+      "order": 5,
+      "content": "Przedostatnie etapy czteroletniej wędrówki przez Mictlan doprowadzały dusze do ich ostatecznego przeznaczenia. Szóstym poziomem był Teocuitlauia, miejsce skrajnego zimna i ciemności, gdzie dusze napotykały 'Czarną lagunę' albo 'Jezioro zgniłych wód', rozległy, mroczny zbiornik wody. Siódmym poziomem był Itzmiquitlatoac, gdzie mroczne, szkieletowe postacie ścigały dusze, stale próbując je uwięzić, co symbolizowało ostatnie pozostałości ziemskiego strachu i przywiązania. Ósmym etapem był Apanohuaia, 'Gdzie przekracza się wodę'. Była to szeroka i zdradliwa rzeka, nie tylko rozległa, ale też pełna jaszczurek i potwornych stworzeń, które dodatkowo utrudniały przejście duszy. Mimo trwających prób dziewiątym i ostatnim miejscem przed ostatecznym przeznaczeniem był Xochitonal, co znaczy 'Kwiaty są czyimś losem'. Paradoksalnie, po przejściu ogromnego cierpienia i odzierania, miejsce to uważano za krótki, spokojny odpoczynek, poziom ozdobiony kwiatami, dający chwilę spoczynku i piękna. Ta tymczasowa ulga przed końcem stanowiła ostateczne oczyszczenie, chwilę spokoju przed ostatecznym rozpadem. Wreszcie, po czterech latach nieustannej wędrówki i oczyszczenia, dusze docierały do Chicunamictlan, 'Dziewiątego miejsca Bez ciała'. Było to najgłębsze i najciemniejsze królestwo podziemi, sama sala tronowa Mictlantecuhtli i Mictlancihuatl. Po przybyciu zmęczone dusze składały ofiary, które zostały pochowane razem z nimi podczas ziemskich pogrzebów: zwoje papieru, jadeitowe koraliki, kadzidło copal, a nawet jedzenie, jako ostatni hołd dla Panów Śmierci. Dzięki tym ofiarom Mictlantecuhtli, Pan Śmierci, udzielał im ostatecznego spoczynku. Spoczynek ten nie był jednak wiecznym rajem ani krainą indywidualnego szczęścia. Oznaczał całkowity rozpad: dusza stawała się jednością z głęboką ciemnością Mictlan, łącząc się z samą istotą świata podziemnego. Stan ten nie niósł ani cierpienia, ani radości, był po prostu końcem, ustaniem indywidualnej świadomości i istnienia. Dla Azteków nie był to tragiczny koniec, lecz naturalna i pełna przemiana, ostateczny powrót do pierwotnej substancji kosmicznej. Stanowił ostateczne dopełnienie cyklu życia i śmierci, istotny element wielkiego planu wszechświata.",
+      "keyTerms": [
+        "Teocuitlauia",
+        "Itzmiquitlatoac",
+        "Apanohuaia",
+        "Xochitonal",
+        "Chicunamictlan",
+        "Mictlantecuhtli",
+        "Rozpad",
+        "Dopełnienie",
+        "Ofiary"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q5-1",
+          "type": "multipleChoice",
+          "question": "Jaki był ostatni etap wędrówki do Mictlan?",
+          "options": [
+            "Rzeka ognia",
+            "Chicunamictlan, tron Mictlantecuhtli",
+            "Raj światła",
+            "Reinkarnacja"
+          ],
+          "correctAnswer": "Chicunamictlan, tron Mictlantecuhtli",
+          "explanation": "Dotarłszy do tronu Mictlantecuhtli, dusze składały ofiary pochowane z nimi... i otrzymywały ostateczny spoczynek."
+        },
+        {
+          "id": "aztec-q5-2",
+          "type": "trueFalse",
+          "question": "Ostateczny spoczynek w Mictlan był stanem wiecznego cierpienia.",
+          "correctAnswer": "false",
+          "explanation": "Spoczynek ten oznaczał rozpad, stopienie się z ciemnością, bez cierpienia i radości, po prostu koniec."
+        },
+        {
+          "id": "aztec-q5-3",
+          "type": "multipleChoice",
+          "question": "Jaki był spokojny poziom tuż przed ostatecznym zejściem?",
+          "options": [
+            "Itzcuintlan",
+            "Cehueloyan",
+            "Xochitonal",
+            "Apanohuaia"
+          ],
+          "correctAnswer": "Xochitonal",
+          "explanation": "Paradoksalnie kolejnym poziomem był Xochitonal ('Kwiaty są czyimś losem'), spokojny poziom kwiatów i odpoczynku przed ostatecznym zejściem."
+        },
+        {
+          "id": "aztec-q5-4",
+          "type": "trueFalse",
+          "question": "Po dotarciu do Chicunamictlan dusze składały ofiary Mictlantecuhtli.",
+          "correctAnswer": "true",
+          "explanation": "Po przybyciu zmęczone dusze składały ofiary, które zostały pochowane razem z nimi podczas ziemskich pogrzebów."
+        },
+        {
+          "id": "aztec-q5-5",
+          "type": "multipleChoice",
+          "question": "Co oznaczał 'ostateczny spoczynek' w Mictlan?",
+          "options": [
+            "Wieczny raj",
+            "Reinkarnację",
+            "Całkowity rozpad i stopienie się z ciemnością",
+            "Stanie się bogiem"
+          ],
+          "correctAnswer": "Całkowity rozpad i stopienie się z ciemnością",
+          "explanation": "Spoczynek ten nie był jednak wiecznym rajem ani krainą indywidualnego szczęścia. Oznaczał całkowity rozpad."
+        },
+        {
+          "id": "aztec-q5-6",
+          "type": "trueFalse",
+          "question": "Aztekowie postrzegali rozpad w Mictlan jako tragiczny koniec.",
+          "correctAnswer": "false",
+          "explanation": "Dla Azteków nie był to tragiczny koniec, lecz naturalna i pełna przemiana."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "aztec-mastery",
+    "title": "Test mistrzowski: Mictlan Azteków",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "aztec-mt-q1",
+        "type": "multipleChoice",
+        "question": "Co, według azteckich wierzeń, determinowało miejsce pośmiertne człowieka?",
+        "options": [
+          "Postępowanie moralne w życiu",
+          "Okoliczności śmierci",
+          "Pochodzenie rodowe",
+          "Ofiary składane bogom"
+        ],
+        "correctAnswer": "Okoliczności śmierci",
+        "explanation": "To, jak umarłeś, a nie jak żyłeś, decydowało o miejscu przeznaczenia w zaświatach."
+      },
+      {
+        "id": "aztec-mt-q2",
+        "type": "trueFalse",
+        "question": "Tlalocan była krainą wiecznego zimna i ciemności.",
+        "correctAnswer": "false",
+        "explanation": "Tlalocan była górskim rajem wiecznej wiosny."
+      },
+      {
+        "id": "aztec-mt-q3",
+        "type": "multipleChoice",
+        "question": "Po co chowano rudego lub żółtego psa razem ze zmarłym na drogę do Mictlan?",
+        "options": [
+          "Jako ofiarę dla Mictlantecuhtli",
+          "Dla towarzystwa",
+          "Aby pomóc duszy przepłynąć Chicunauhco",
+          "Aby odstraszać złe duchy"
+        ],
+        "correctAnswer": "Aby pomóc duszy przepłynąć Chicunauhco",
+        "explanation": "Tylko z pomocą rudego lub żółtego psa... dusze mogły przepłynąć rzekę."
+      },
+      {
+        "id": "aztec-mt-q4",
+        "type": "matching",
+        "question": "Dopasuj azteckie pojęcie pośmiertne do jego opisu:",
+        "pairs": [
+          {
+            "left": "Cihuateteo",
+            "right": "Kobiety, które zmarły podczas porodu"
+          },
+          {
+            "left": "Tlalocan",
+            "right": "Raj dla śmierci związanych z wodą"
+          },
+          {
+            "left": "Itzcuintlan",
+            "right": "Pierwszy poziom Mictlan, z psami"
+          },
+          {
+            "left": "Chicunamictlan",
+            "right": "Dziewiąty i ostatni poziom Mictlan"
+          }
+        ],
+        "correctAnswer": [
+          "Cihuateteo",
+          "Kobiety, które zmarły podczas porodu",
+          "Tlalocan",
+          "Raj dla śmierci związanych z wodą",
+          "Itzcuintlan",
+          "Pierwszy poziom Mictlan, z psami",
+          "Chicunamictlan",
+          "Dziewiąty i ostatni poziom Mictlan"
+        ],
+        "explanation": "To kluczowe elementy azteckich wierzeń o życiu pozagrobowym."
+      },
+      {
+        "id": "aztec-mt-q5",
+        "type": "multipleChoice",
+        "question": "Na którym poziomie Mictlan dusze były kaleczone przez niewidzialne obsydianowe ostrza?",
+        "options": [
+          "Tepeme Monamictlan",
+          "Iztepeme",
+          "Pancuetlacayan",
+          "Xochitonal"
+        ],
+        "correctAnswer": "Iztepeme",
+        "explanation": "Trzecim poziomem był Iztepeme, znany jako 'Góra obsydianowych noży'. Ścieżka była wyłożona niewidzialnymi ostrzami z obsydianu, które nieustannie kaleczyły duchowe ciało przechodzących dusz."
+      },
+      {
+        "id": "aztec-mt-q6",
+        "type": "trueFalse",
+        "question": "Aztekowie postrzegali śmierć przede wszystkim jako sąd moralny za sposób życia.",
+        "correctAnswer": "false",
+        "explanation": "Aztekowie postrzegali śmierć nie jako sąd moralny, lecz jako konieczność kosmiczną."
+      },
+      {
+        "id": "aztec-mt-q7",
+        "type": "multipleChoice",
+        "question": "Jaki był ostateczny los dusz, które dotarły do Chicunamictlan?",
+        "options": [
+          "Reinkarnacja w nowe życie",
+          "Wieczna błogość w niebiańskim raju",
+          "Rozpad i stopienie się z ciemnością",
+          "Służba jako pomocnicy boga słońca"
+        ],
+        "correctAnswer": "Rozpad i stopienie się z ciemnością",
+        "explanation": "Spoczynek ten oznaczał całkowity rozpad: dusza stawała się jednością z głęboką ciemnością Mictlan."
+      },
+      {
+        "id": "aztec-mt-q8",
+        "type": "multipleChoice",
+        "question": "Która z tych przyczyn śmierci NIE prowadziła do Tlalocan?",
+        "options": [
+          "Utonięcie",
+          "Uderzenie piorunem",
+          "Starość",
+          "Choroby związane z wodą"
+        ],
+        "correctAnswer": "Starość",
+        "explanation": "Zabrani przez Tlaloca, przez utonięcie, uderzenie piorunem lub choroby związane z wodą..."
+      }
+    ]
+  }
+}

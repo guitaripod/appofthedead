@@ -1,0 +1,645 @@
+{
+  "id": "buddhism",
+  "name": "Buddhisme",
+  "description": "Avdekk mekanismene bak lidelse og befrielse i buddhismen, med fokus på samsara-syklusen, oppløsningen av elementene, de seks rikene, bardoen og det endelige målet nirvana.",
+  "icon": "dharma_wheel",
+  "color": "#FF8C00",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "buddhism-intro",
+      "title": "Buddhisme: lidelsens arkitektur og elementenes oppløsning",
+      "order": 1,
+      "content": "Buddhismen skiller seg fra mange andre åndelige tradisjoner ved at den ikke sentrerer læren sin om en kosmisk skaper eller en enkelt endelig dom, men om de intrikate mekanismene bak lidelse (dukkha) og veien til befrielse (nirvana). I dette rammeverket er døden ikke en endelig slutt, men bare et nytt, dypt overgangsøyeblikk i den begynnelsesløse vandringen gjennom samsara, tilværelsens uopphørlige syklus av eksistens, gjenfødelse og ny død. Syklusen drives av begjær, avsky og uvitenhet, og binder skapninger til ulike tilværelsesriker. Buddha beskrev dødsøyeblikket med bemerkelsesverdig klinisk presisjon, og skildret en gradvis oppløsning av elementene som utgjør et levende vesen. Først oppløses «jord»-elementet (fasthet og kroppslige funksjoner) i «vann» (flytende stoff og fuktighet), noe som gir følelsen av å synke eller bli knust. Deretter oppløses «vann»-elementet i «ild» (varme og stoffskifte), noe som fører til tap av kroppsvarme og en manglende evne til å kjenne tørst eller sult. Så oppløses «ild»-elementet i «luft» (bevegelse og pust), og pusten stanser, og man opplever sterke vinder eller indre uro. Etter dette oppløses «luft»-elementet i «bevissthet» (sanseoppfatning), og både ytre og indre sanseinntrykk blekner. Til slutt oppløses selve «bevisstheten» i «rom», og kulminerer i et dypt og gjennomtrengende lysende skjær. Hvert stadium medfører bestemte indre og ytre syn og opplevelser, og gir en siste mulighet til innsikt og befrielse for dem som er forberedt gjennom meditasjon og forståelse. Denne nøyaktige oppdelingen av døende-prosessen understreker at alle sammensatte fenomener er forgjengelige, og at tilværelsen i samsara er kontinuerlig og drevet av karma.",
+      "keyTerms": [
+        "Samsara",
+        "Nirvana",
+        "Oppløsning av elementene",
+        "Dukkha",
+        "Forgjengelighet",
+        "Karma"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q1-1",
+          "type": "multipleChoice",
+          "question": "Hva markerer døden først og fremst i buddhismen?",
+          "options": [
+            "Slutten på eksistensen",
+            "Begynnelsen på evig salighet",
+            "Et nytt overgangsøyeblikk i samsara",
+            "En direkte vei til nirvana"
+          ],
+          "correctAnswer": "Et nytt overgangsøyeblikk i samsara",
+          "explanation": "Døden markerer bare et nytt overgangsøyeblikk i den begynnelsesløse vandringen gjennom samsara."
+        },
+        {
+          "id": "buddhism-q1-2",
+          "type": "trueFalse",
+          "question": "Buddha beskrev ikke dødsøyeblikket i detalj.",
+          "correctAnswer": "false",
+          "explanation": "Buddha beskrev dødsøyeblikket med klinisk presisjon og skildret oppløsningen av elementene."
+        },
+        {
+          "id": "buddhism-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvilket element oppløses først i døende-prosessen ifølge buddhistisk lære?",
+          "options": [
+            "Vann",
+            "Ild",
+            "Jord",
+            "Luft"
+          ],
+          "correctAnswer": "Jord",
+          "explanation": "«Jord»-elementet (fasthet og kroppslige funksjoner) oppløses først i «vann»."
+        },
+        {
+          "id": "buddhism-q1-4",
+          "type": "trueFalse",
+          "question": "Samsara viser til tilværelsens uopphørlige syklus av eksistens, gjenfødelse og ny død.",
+          "correctAnswer": "true",
+          "explanation": "Syklusen drives av begjær, avsky og uvitenhet, og binder skapninger til ulike tilværelsesriker."
+        },
+        {
+          "id": "buddhism-q1-5",
+          "type": "multipleChoice",
+          "question": "Hva driver samsara-syklusen ifølge buddhismen?",
+          "options": [
+            "Guddommelig vilje",
+            "Tilfeldighet",
+            "Begjær, avsky og uvitenhet",
+            "Naturlov alene"
+          ],
+          "correctAnswer": "Begjær, avsky og uvitenhet",
+          "explanation": "Syklusen drives av begjær, avsky og uvitenhet, og binder skapninger til ulike tilværelsesriker."
+        },
+        {
+          "id": "buddhism-q1-6",
+          "type": "trueFalse",
+          "question": "Bevisstheten oppløses i rom som det siste stadiet i døende-prosessen.",
+          "correctAnswer": "true",
+          "explanation": "Til slutt oppløses selve «bevisstheten» i «rom», og kulminerer i et dypt og gjennomtrengende lysende skjær."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-god-asura",
+      "title": "Gudeverdenene og asura-riket: nytelse, konflikt og forgjengelighet",
+      "order": 2,
+      "content": "De seks tilværelsesrikene (eller gjenfødelsesrikene), som omfatter alle mulighetene innenfor samsara, er ikke bare bokstavelige bestemmelsessteder, men henger også tett sammen med bevissthetstilstander og karmiske spor. Gudeverdenene (deva-loka) skinner av ubegripelig nytelse og grenseløs komfort. Her lever vesener kalt devaer i utrolig lang tid, noen i millioner av år, i subtile legemer av ren lys, og alle begjær synes å bli oppfylt uten anstrengelse. De har enorm makt og bor i prektige himmelske palasser, der de opplever en stadig glede og sanselige fryd. Denne komforten utgjør likevel en alvorlig åndelig hindring: Åndelig fremgang, som å praktisere dharma eller dyrke visdom, er svært vanskelig, om ikke umulig, i en tilstand uten lidelse og hastverk. Devaene, oppslukt av sine gleder, glemmer ofte at deres eksistens er forgjengelig. Når den enorme opphopningen av positiv karma til slutt er brukt opp, opplever de et ødeleggende «fall» og innser at deres salige tilværelse er i ferd med å ta slutt. Dette fører ofte til stor sorg og senere gjenfødelse i lavere riker, på grunn av deres klamring og tilknytning. Asura-riket er befolket av asuraer, mektige halvguder med nær-guddommelig styrke og lang levetid, som ofte bor i prektige byer. Likevel er de stadig fortært av enorm misunnelse, sjalusi og stolthet. Riket preges av konstant strid og evig krig mot devaene, som de misunner. Til tross for sin makt sløser asuraene bort sin enorme energi i uopphørlig konflikt og misnøye, og finner aldri ekte fred eller tilfredshet. Gjenfødelse i asura-riket er vanligvis en følge av tidligere handlinger drevet av sterk konkurranselyst, misunnelse, arroganse og et ønske om å dominere andre. Både gude- og asura-riket er til tross for sin tilsynelatende prakt eller makt til syvende og sist forgjengelige bestemmelsessteder innenfor samsara, og gir ingen varig befrielse fra lidelse.",
+      "keyTerms": [
+        "De seks riker",
+        "Gudeverdener (deva-loka)",
+        "Devaer",
+        "Asuraer",
+        "Karmisk utmattelse",
+        "Forgjengelighet",
+        "Misunnelse",
+        "Stolthet"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvorfor er åndelig fremgang vanskelig i gudeverdenene?",
+          "options": [
+            "For mye lidelse",
+            "For mye komfort",
+            "Mangel på begjær",
+            "Mangel på kunnskap"
+          ],
+          "correctAnswer": "For mye komfort",
+          "explanation": "Åndelig fremgang er umulig midt i slik komfort i gudeverdenene."
+        },
+        {
+          "id": "buddhism-q2-2",
+          "type": "trueFalse",
+          "question": "Asuraer er kjent for sin fredelige og samarbeidsvillige natur.",
+          "correctAnswer": "false",
+          "explanation": "Asuraene brenner av misunnelse og fører evig krig mot gudene."
+        },
+        {
+          "id": "buddhism-q2-3",
+          "type": "multipleChoice",
+          "question": "Hva skjer med devaene når deres positive karma er brukt opp?",
+          "options": [
+            "De oppnår nirvana",
+            "De blir asuraer",
+            "De opplever et ødeleggende fall og gjenfødelse i lavere riker",
+            "De blir evig i gudeverdenene"
+          ],
+          "correctAnswer": "De opplever et ødeleggende fall og gjenfødelse i lavere riker",
+          "explanation": "Når den enorme opphopningen av positiv karma til slutt er brukt opp, opplever de et ødeleggende «fall», som ofte fører til stor sorg og senere gjenfødelse i lavere riker på grunn av deres klamring og tilknytning."
+        },
+        {
+          "id": "buddhism-q2-4",
+          "type": "trueFalse",
+          "question": "Devaer kan leve i millioner av år i himmelske palasser.",
+          "correctAnswer": "true",
+          "explanation": "Her lever vesener kalt devaer i utrolig lang tid, noen i millioner av år, i subtile legemer av ren lys."
+        },
+        {
+          "id": "buddhism-q2-5",
+          "type": "multipleChoice",
+          "question": "Hva kjennetegner særlig asura-riket?",
+          "options": [
+            "Fullkommen fred og tilfredshet",
+            "Konstant strid og evig krig",
+            "Dyp meditasjon og visdom",
+            "Ekstrem fattigdom og sult"
+          ],
+          "correctAnswer": "Konstant strid og evig krig",
+          "explanation": "Riket preges av konstant strid og evig krig mot devaene, som de misunner."
+        },
+        {
+          "id": "buddhism-q2-6",
+          "type": "trueFalse",
+          "question": "Både gude- og asura-riket gir varig befrielse fra lidelse.",
+          "correctAnswer": "false",
+          "explanation": "Både gude- og asura-riket er til tross for sin tilsynelatende prakt eller makt til syvende og sist forgjengelige bestemmelsessteder innenfor samsara, og gir ingen varig befrielse fra lidelse."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-human-animal",
+      "title": "Menneske- og dyreriket: mulighet og hindring",
+      "order": 3,
+      "content": "Menneskeriket (manusya-loka) regnes som enestående dyrebart og best egnet for åndelig utvikling innenfor samsara-syklusen. Det er det eneste riket der opplysning (bodhi) og til slutt nirvana virkelig kan oppnås. Dette skyldes at den menneskelige tilværelsen tilbyr en skjør og avgjørende balanse mellom lidelse og lykke. I motsetning til ytterpunktene i gudeverdenene (der komforten gjør åndelig søken unødvendig) eller de lavere rikene (der lidelsen er for overveldende til konsentrert praksis), gir det menneskelige vilkåret akkurat nok lidelse til å motivere søken etter befrielse, og nok frihet og intelligens til å forfølge den. Derfor sammenlignes en «dyrebar menneskefødsel» ofte med en sjelden juvel, en flyktig mulighet som ikke må kastes bort. Det er den ideelle grunnen for å forstå de fire edle sannheter og praktisere den åttedelte veien. Gjenfødelse i menneskeriket er et resultat av en balanse mellom gode og onde karmiske handlinger, kombinert med ønsker om et fremtidig menneskeliv. Dyreriket (tiryak-yoni) kjennetegnes av et bevissthetsliv som i overveldende grad er formørket av uvitenhet, instinkt og en gjennomgripende manglende evne til å forstå eller praktisere dharma. Dyr lider enormt av rovdyr, utnyttelse fra mennesker og konstant frykt. Deres tilværelse styres i stor grad av grunnleggende drifter som sult, overlevelse og formering, og etterlater liten kapasitet til åndelig kontemplasjon eller etisk skjelnen. Tibetanske buddhistiske tekster gir detaljerte beskrivelser av bestemte karmiske årsaker som kan føre til gjenfødelse i dyreriket. For eksempel sies alvorlig seksuell utukt, særlig hor eller utnyttelse, å føre til gjenfødelse som ormer, insekter eller fugler. Å stjele fra andre kan føre til gjenfødelse som et husdyr som kontinuerlig utnyttes til arbeid eller konsum. Å drepe kan føre til gjenfødelse som et byttedyr som stadig jages. Disse beskrivelsene understreker det direkte, årsaksbaserte forholdet mellom handlinger (karma) og påfølgende tilstander av eksistens, og understreker hvor viktig etisk atferd er i menneskeriket for å unngå slike ulykkelige gjenfødelser.",
+      "keyTerms": [
+        "Menneskeriket",
+        "Opplysning (bodhi)",
+        "Dyrebar menneskefødsel",
+        "Dyreriket",
+        "Dharma",
+        "De fire edle sannheter",
+        "Den åttedelte veien",
+        "Karmiske årsaker"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvilket rike regnes som optimalt for åndelig utvikling og opplysning i buddhismen?",
+          "options": [
+            "Guderiket",
+            "Dyreriket",
+            "Menneskeriket",
+            "Helvetesriket"
+          ],
+          "correctAnswer": "Menneskeriket",
+          "explanation": "Menneskeriket balanserer lidelse og lykke optimalt for åndelig utvikling, noe som gjør opplysning mulig der."
+        },
+        {
+          "id": "buddhism-q3-2",
+          "type": "trueFalse",
+          "question": "Dyr i dyreriket er i stand til å forstå dharma.",
+          "correctAnswer": "false",
+          "explanation": "Dyr har et bevissthetsliv formørket av uvitenhet og en manglende evne til å forstå dharma."
+        },
+        {
+          "id": "buddhism-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvorfor regnes menneskefødsel som «dyrebar» i buddhismen?",
+          "options": [
+            "Mennesker har den lengste levetiden",
+            "Mennesker er de mektigste vesenene",
+            "Den gir den ideelle balansen for åndelig befrielse",
+            "Mennesker opplever ingen lidelse"
+          ],
+          "correctAnswer": "Den gir den ideelle balansen for åndelig befrielse",
+          "explanation": "Den menneskelige tilværelsen tilbyr en skjør og avgjørende balanse mellom lidelse og lykke, og er det eneste riket der opplysning er mulig."
+        },
+        {
+          "id": "buddhism-q3-4",
+          "type": "trueFalse",
+          "question": "En «dyrebar menneskefødsel» er vanlig og lett å oppnå.",
+          "correctAnswer": "false",
+          "explanation": "En «dyrebar menneskefødsel» sammenlignes ofte med en sjelden juvel, en flyktig mulighet som ikke må kastes bort."
+        },
+        {
+          "id": "buddhism-q3-5",
+          "type": "multipleChoice",
+          "question": "Hva kan ifølge tibetanske tekster føre til gjenfødelse som husdyr?",
+          "options": [
+            "Meditasjonspraksis",
+            "Å stjele fra andre",
+            "Veldedige gjerninger",
+            "Å søke visdom"
+          ],
+          "correctAnswer": "Å stjele fra andre",
+          "explanation": "Å stjele fra andre kan føre til gjenfødelse som et husdyr som kontinuerlig utnyttes til arbeid eller konsum."
+        },
+        {
+          "id": "buddhism-q3-6",
+          "type": "trueFalse",
+          "question": "Dyreriket kjennetegnes av et bevissthetsliv som i hovedsak styres av instinkt og grunnleggende drifter.",
+          "correctAnswer": "true",
+          "explanation": "Deres tilværelse styres i stor grad av grunnleggende drifter som sult, overlevelse og formering, og etterlater liten kapasitet til åndelig kontemplasjon eller etisk skjelnen."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-hungry-ghosts",
+      "title": "Den sultne spøkelsesverdenen: evig begjær og mangel",
+      "order": 4,
+      "content": "Den sultne spøkelsesverdenen (preta-loka) er en særlig sårbar og smertefull tilstand innenfor samsara, preget av umettelig begjær og en evig mangel. Sultne spøkelser (pretaer) holder til i et halvmørkt rike som ofte sies å overlappe med vår menneskelige verden, og de er usynlige, men alltid til stede. De mest markante fysiske kjennetegnene er nål-tynne halser, ofte så smale som et nåløye, og fjellstore buker som stadig er oppsvulmet og tomme. Denne fysiske deformiteten symboliserer perfekt deres indre tilstand: en uslukkelig sult og tørst som aldri kan stilles, uansett hvor mye de inntar. De kan finne mat eller vann, men det forvandles ofte til ild, puss eller andre frastøtende stoffer når det når munnen, eller det bare går rett gjennom deres lille hals uten å gi næring. Lidelsen til pretaene er intens: De plages av en stadig nagende sult, ekstrem tørst, utmattelse av evig leting etter næring, og dyp frustrasjon og fortvilelse. De kan også lide under harde værforhold og ekstreme temperaturer. Gjenfødelse i den sultne spøkelsesverdenen skyldes først og fremst handlinger som har sin rot i ekstrem grådighet, gjerrighet, nærighet og hamstring i tidligere liv. De som klamret seg hardnakket til sine eiendeler, nektet å dele med andre eller utnyttet andre for materiell vinning, havner ofte i dette riket og opplever nettopp den mangelen de selv påførte andre eller fryktet. For eksempel er det å nekte å gi almisse, hamstre ressurser eller manipulere andre for egen vinning karmiske årsaker som fører til denne pinefulle tilstanden. Dette riket er en tydelig illustrasjon på det buddhistiske prinsippet om at ufordelaktige sinnstilstander og handlinger direkte viser seg som tilsvarende lidelse i fremtidige tilværelser.",
+      "keyTerms": [
+        "Sultne spøkelser (pretaer)",
+        "Preta-loka",
+        "Umettelig begjær",
+        "Evig mangel",
+        "Grådighet",
+        "Gjerrighet",
+        "Hamstring",
+        "Karmisk årsak"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q4-1",
+          "type": "multipleChoice",
+          "question": "Hva er et sentralt kjennetegn ved et sultent spøkelse?",
+          "options": [
+            "Fullkommen visdom",
+            "Evig glede",
+            "Nål-tynne halser og fjellstore buker",
+            "Ekstraordinær styrke"
+          ],
+          "correctAnswer": "Nål-tynne halser og fjellstore buker",
+          "explanation": "Sultne spøkelser beskrives med nål-tynne halser og fjellstore buker, og er evig utsultet."
+        },
+        {
+          "id": "buddhism-q4-2",
+          "type": "multipleChoice",
+          "question": "Hva er den viktigste karmiske årsaken til gjenfødelse i den sultne spøkelsesverdenen?",
+          "options": [
+            "Ekstrem raushet",
+            "Ekstrem grådighet og gjerrighet",
+            "Å gjøre gode gjerninger",
+            "Å søke opplysning"
+          ],
+          "correctAnswer": "Ekstrem grådighet og gjerrighet",
+          "explanation": "Gjenfødelse i den sultne spøkelsesverdenen skyldes først og fremst handlinger med rot i ekstrem grådighet, gjerrighet, nærighet og hamstring i tidligere liv."
+        },
+        {
+          "id": "buddhism-q4-3",
+          "type": "trueFalse",
+          "question": "Sultne spøkelser kan lett finne tilfredsstillelse for sin sult og tørst.",
+          "correctAnswer": "false",
+          "explanation": "De kan finne mat eller vann, men det forvandles ofte til ild, puss eller andre frastøtende stoffer når det når munnen, eller det går rett gjennom den lille halsen uten å gi næring."
+        },
+        {
+          "id": "buddhism-q4-4",
+          "type": "trueFalse",
+          "question": "Den sultne spøkelsesverdenen eksisterer helt adskilt fra den menneskelige verden.",
+          "correctAnswer": "false",
+          "explanation": "Sultne spøkelser (pretaer) holder til i et halvmørkt rike som ofte sies å overlappe med vår menneskelige verden, usynlige, men alltid til stede."
+        },
+        {
+          "id": "buddhism-q4-5",
+          "type": "multipleChoice",
+          "question": "Hva kan mat forvandles til når den når et sultent spøkelses munn?",
+          "options": [
+            "Gull og juveler",
+            "Søt nektar",
+            "Ild, puss eller frastøtende stoffer",
+            "Rent vann"
+          ],
+          "correctAnswer": "Ild, puss eller frastøtende stoffer",
+          "explanation": "Maten forvandles ofte til ild, puss eller andre frastøtende stoffer når den når munnen."
+        },
+        {
+          "id": "buddhism-q4-6",
+          "type": "trueFalse",
+          "question": "Å nekte å gi almisse i et tidligere liv kan føre til gjenfødelse som sultent spøkelse.",
+          "correctAnswer": "true",
+          "explanation": "Å nekte å gi almisse, hamstre ressurser eller manipulere andre for egen vinning er karmiske årsaker som fører til denne pinefulle tilstanden."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-hell",
+      "title": "Helvetesrikene: intens lidelse og karmisk renselse",
+      "order": 5,
+      "content": "Helvetesrikene (naraka-loka) utgjør de laveste og mest pinefulle tilstandene innenfor samsara, preget av intens og langvarig lidelse. Dette er ikke steder for evig fordømmelse i abrahamittisk forstand, men tilstander der vesener opplever full modning av svært negativ karma inntil den karmiske gjelden er oppbrukt. Selv om varigheten kan være eoner, er den til syvende og sist begrenset. Buddhistisk kosmologi beskriver i detalj ulike typer helveter, hovedsakelig delt inn i åtte varme helveter og åtte kalde helveter, samt en rekke mindre helveter. De åtte varme helvetene påfører lidelse gjennom ekstrem varme og ild: 1. **Sanjiva (Gjenopplivingshelvetet):** Vesener blir stadig drept og gjenopplivet for å oppleve torturen på nytt. 2. **Kala Sutra (Den svarte trådens helvete):** Kroppene merkes med svarte linjer og sages opp langs dem. 3. **Sanghata (Knusehelvetet):** Vesener knuses mellom fjell eller jernpresser. 4. **Raurava (Skrikehelvetet):** Innbyggerne gir fra seg pinefulle skrik. 5. **Maha Raurava (Det store skrikehelvetet):** Enda mer intense skrik og lidelse. 6. **Tapana (Opphetingshelvetet):** Vesener spiddes på glødende jernstaker. 7. **Pratapana (Det intenst opphetende helvetet):** Enda hetere spiddning. 8. **Avici (Det uavbrutte helvetet):** Det verste av de varme helvetene, der lidelsen er konstant og uavbrutt i utrolig lang tid. De åtte kalde helvetene påfører lidelse gjennom ekstrem kulde: 1. **Arbuda (Blemmehelvetet):** Kroppen dekkes av blemmer. 2. **Nirarbuda (Det sprekkende blemmehelvetet):** Blemmene sprekker opp. 3. **Atata (Skjelvehelvetet):** Konstant skjelving med lyder. 4. **Hahava (Klagehelvetet):** Lidende gir fra seg sørgmodige rop. 5. **Huhuva (Stønnehelvetet):** Stønning på grunn av ekstrem kulde. 6. **Utpala (Det blå lotushelvetet):** Kroppen blir blå og sprekker som en blå lotus. 7. **Padma (Lotushelvetet):** Kroppen blir rød og sprekker opp som en rød lotus. 8. **Maha Padma (Det store lotushelvetet):** Kroppen sprekker i utallige biter som en stor lotus. Disse helvetene er direkte resultatet av handlinger drevet av intens hat, sinne, grusomhet og vold. For eksempel kan mord, alvorlig fysisk skade eller langvarig ondsinnet hensikt føre til gjenfødelse i disse fryktinngytende rikene. Til tross for sin skremmende natur er formålet med helvetene renselse gjennom lidelse, slik at de karmiske sporene kan arbeides ut, og til slutt føre til gjenfødelse i høyere riker når den negative karmaen er brukt opp.",
+      "keyTerms": [
+        "Helvetesrikene (naraka-loka)",
+        "Varme helveter",
+        "Kalde helveter",
+        "Sanjiva-helvetet",
+        "Avici-helvetet",
+        "Karmisk gjeld",
+        "Begrenset lidelse",
+        "Hat",
+        "Grusomhet"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvilket av følgende er IKKE et av de åtte varme helvetene?",
+          "options": [
+            "Sanjiva",
+            "Avici",
+            "Kala Sutra",
+            "Arbuda"
+          ],
+          "correctAnswer": "Arbuda",
+          "explanation": "Arbuda er et av de åtte kalde helvetene, ikke de varme."
+        },
+        {
+          "id": "buddhism-q5-2",
+          "type": "trueFalse",
+          "question": "Buddhistiske helveter regnes som evig fordømmelse.",
+          "correctAnswer": "false",
+          "explanation": "I motsetning til evig fordømmelse varer disse tilstandene nøyaktig så lenge karmaen tilsier. Det kan være eoner, men det er likevel en begrenset tid."
+        },
+        {
+          "id": "buddhism-q5-3",
+          "type": "multipleChoice",
+          "question": "Hva er den viktigste karmiske årsaken til gjenfødelse i helvetesrikene?",
+          "options": [
+            "Ekstrem raushet",
+            "Intenst hat, sinne og grusomhet",
+            "Å søke opplysning",
+            "Intellektuell stolthet"
+          ],
+          "correctAnswer": "Intenst hat, sinne og grusomhet",
+          "explanation": "Disse helvetene er direkte resultatet av handlinger drevet av intenst hat, sinne, grusomhet og vold."
+        },
+        {
+          "id": "buddhism-q5-4",
+          "type": "multipleChoice",
+          "question": "I hvilket varmt helvete blir vesener stadig drept og gjenopplivet for å oppleve torturen på nytt?",
+          "options": [
+            "Avici",
+            "Sanghata",
+            "Sanjiva",
+            "Tapana"
+          ],
+          "correctAnswer": "Sanjiva",
+          "explanation": "Sanjiva (Gjenopplivingshelvetet) er stedet der vesener stadig drepes og gjenopplives for å oppleve torturen på nytt."
+        },
+        {
+          "id": "buddhism-q5-5",
+          "type": "trueFalse",
+          "question": "Avici-helvetet er kjent for periodiske pauser fra lidelsen.",
+          "correctAnswer": "false",
+          "explanation": "Avici (Det uavbrutte helvetet): Det verste av de varme helvetene, der lidelsen er konstant og uavbrutt i utrolig lang tid."
+        },
+        {
+          "id": "buddhism-q5-6",
+          "type": "multipleChoice",
+          "question": "I hvilket kalde helvete blir kroppen blå og sprekker som en blå lotus?",
+          "options": [
+            "Arbuda",
+            "Atata",
+            "Utpala",
+            "Padma"
+          ],
+          "correctAnswer": "Utpala",
+          "explanation": "Utpala (Det blå lotushelvetet): Kroppen blir blå og sprekker som en blå lotus."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-bardo-nirvana",
+      "title": "Bardoen og nirvana: overgang, befrielse og det ubetingede",
+      "order": 6,
+      "content": "I den tibetanske buddhistiske tradisjonen er bardoen, mellomtilstanden etter døden, en avgjørende og dyp periode som varer inntil førtini dager, og som gir store muligheter for befrielse eller avgjør neste gjenfødelse. Den deles i hovedsak i tre faser: 1. **Chikhai-bardoen (Bardoen i dødsøyeblikket):** I det nøyaktige øyeblikket døden inntreffer, viser bevissthetens aller subtileste nivå seg som «virkelighetens klare lys», den grunnleggende rene bevisstheten. For en høyt utviklet utøver fører det å gjenkjenne dette klare lyset til øyeblikkelig befrielse inn i nirvana. 2. **Chonyid-bardoen (Bardoen for dharmata/å oppleve virkeligheten):** Etter det klare lyset går bevisstheten inn i en levende, ofte overveldende fase der den møter lysende visjoner og lyder, inkludert både fredfulle og vredfulle guddommer. Disse guddommene er ikke ytre vesener, men dynamiske, energiske projeksjoner av ens eget sinn, som oppstår fra tidligere karmiske spor. Å gjenkjenne dem som nettopp dette, og ikke som ytre trusler eller frelsere, er nøkkelen til befrielse. Manglende gjenkjennelse fører til frykt og forvirring. 3. **Sidpa-bardoen (Bardoen for å bli til/gjenfødelse):** Hvis befrielse ikke oppnås i de foregående stadiene, går bevisstheten inn i denne siste bardo-fasen, drevet av «karmiske vinder». Her opplever man sterke trang og visjoner knyttet til fremtidige gjenfødelser, og får ofte glimt av mulige foreldre eller nye omgivelser. Sinnet, som er svært formbart, kan fortsatt påvirke hvor det havner. Det endelige målet med bardo-lærdommene er å lede bevisstheten gjennom disse stadiene, dempe frykt og forvirring og maksimere sjansen for en gunstig gjenfødelse eller, ideelt sett, full befrielse. Utenfor alle samsara-riker, utenfor eksistens og ikke-eksistens, finnes nirvana. Dette endelige målet i buddhismen er ikke et sted, et himmelrike eller en tilstand av vesen i konvensjonell forstand. Det er det fullstendige opphøret av lidelse (dukkha), begjær og gjenfødelsens syklus. Buddha nektet berømt å svare på om opplyste vesener eksisterer etter døden, og sammenlignet det med en «slukket flamme», som bare går ut, umålbar og utenfor konvensjonell beskrivelse. Enkelte buddhistiske skoler beskriver nirvana som et dypt opphør, «utblåsningen» av ilden av grådighet, hat og uvitenhet. Andre legger vekt på at den er en ubetinget, usammensatt tilstand av ytterste salighet, ro og frihet, som overskrider alle mentale konstruksjoner og dualiteter. Alle er likevel enige om at nirvana representerer det fullstendige og irreversible slutten på den tunge syklusen av gjenfødelse og lidelse, den ytterste friheten fra samsara.",
+      "keyTerms": [
+        "Bardo",
+        "Chikhai-bardoen",
+        "Chonyid-bardoen",
+        "Sidpa-bardoen",
+        "Virkelighetens klare lys",
+        "Fredfulle og vredfulle guddommer",
+        "Karmiske vinder",
+        "Nirvana",
+        "Opphør av lidelse",
+        "Ubetinget salighet",
+        "Samsara"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q6-1",
+          "type": "multipleChoice",
+          "question": "Hvor lenge kan bardo-tilstanden vare?",
+          "options": [
+            "Syv dager",
+            "Tjueen dager",
+            "Førtini dager",
+            "I all evighet"
+          ],
+          "correctAnswer": "Førtini dager",
+          "explanation": "Bardoen (i tibetansk tradisjon) er mellomtilstanden etter døden, og varer inntil førtini dager."
+        },
+        {
+          "id": "buddhism-q6-2",
+          "type": "trueFalse",
+          "question": "Nirvana regnes som et bokstavelig tilværelsesrike, likt et paradis.",
+          "correctAnswer": "false",
+          "explanation": "Nirvana overskrider alle riker. Det er verken eksistens eller ikke-eksistens, og ligger utenfor alle kategorier."
+        },
+        {
+          "id": "buddhism-q6-3",
+          "type": "multipleChoice",
+          "question": "Hva er «virkelighetens klare lys» i bardoen?",
+          "options": [
+            "Et hallusinasjon",
+            "En mulighet til øyeblikkelig befrielse",
+            "Et syn av helvete",
+            "Et tegn på gjenfødelse"
+          ],
+          "correctAnswer": "En mulighet til øyeblikkelig befrielse",
+          "explanation": "Dødsøyeblikket bringer virkelighetens klare lys, en mulighet til øyeblikkelig befrielse dersom det gjenkjennes."
+        },
+        {
+          "id": "buddhism-q6-4",
+          "type": "multipleChoice",
+          "question": "Hvilken bardo-fase innebærer møte med fredfulle og vredfulle guddommer?",
+          "options": [
+            "Chikhai-bardoen",
+            "Chonyid-bardoen",
+            "Sidpa-bardoen",
+            "Nirvana-bardoen"
+          ],
+          "correctAnswer": "Chonyid-bardoen",
+          "explanation": "I Chonyid-bardoen møter bevisstheten lysende visjoner og lyder, inkludert både fredfulle og vredfulle guddommer."
+        },
+        {
+          "id": "buddhism-q6-5",
+          "type": "trueFalse",
+          "question": "De fredfulle og vredfulle guddommene i bardoen er ytre vesener som er sendt for å dømme sjelen.",
+          "correctAnswer": "false",
+          "explanation": "Disse guddommene er ikke ytre vesener, men dynamiske, energiske projeksjoner av ens eget sinn, som oppstår fra tidligere karmiske spor."
+        },
+        {
+          "id": "buddhism-q6-6",
+          "type": "multipleChoice",
+          "question": "Hva driver bevisstheten i Sidpa-bardoen?",
+          "options": [
+            "Guddommelig veiledning",
+            "Karmiske vinder",
+            "Tilfeldighet",
+            "Ytre guddommer"
+          ],
+          "correctAnswer": "Karmiske vinder",
+          "explanation": "Hvis befrielse ikke oppnås i de foregående stadiene, går bevisstheten inn i denne siste bardo-fasen, drevet av «karmiske vinder»."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "buddhism-mastery",
+    "title": "Buddhisme: mestringsprøve",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "buddhism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvilket av rikene regnes som optimalt for åndelig utvikling i buddhismen?",
+        "options": [
+          "Guderiket",
+          "Dyreriket",
+          "Menneskeriket",
+          "Den sultne spøkelsesverdenen"
+        ],
+        "correctAnswer": "Menneskeriket",
+        "explanation": "Menneskeriket balanserer lidelse og lykke optimalt for åndelig utvikling."
+      },
+      {
+        "id": "buddhism-mt-q2",
+        "type": "trueFalse",
+        "question": "Buddhistiske helvetesriker er evige.",
+        "correctAnswer": "false",
+        "explanation": "Buddhistiske helvetesriker varer nøyaktig så lenge karmaen tilsier. Det kan være eoner, men det er likevel en begrenset tid."
+      },
+      {
+        "id": "buddhism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hva er «bardoen» i tibetansk buddhisme?",
+        "options": [
+          "En tilstand av evig salighet",
+          "Gjenfødelsens syklus",
+          "En mellomtilstand etter døden",
+          "En type meditasjon"
+        ],
+        "correctAnswer": "En mellomtilstand etter døden",
+        "explanation": "Bardoen er mellomtilstanden etter døden, som varer inntil førtini dager."
+      },
+      {
+        "id": "buddhism-mt-q4",
+        "type": "matching",
+        "question": "Koble det buddhistiske begrepet med beskrivelsen:",
+        "pairs": [
+          {
+            "left": "Samsara",
+            "right": "Syklusen av død og gjenfødelse"
+          },
+          {
+            "left": "Nirvana",
+            "right": "Overskridelse av alle riker, slutt på gjenfødelse"
+          },
+          {
+            "left": "Devaer",
+            "right": "Vesener i gudeverdenene"
+          },
+          {
+            "left": "Pretaer",
+            "right": "Sultne spøkelser"
+          }
+        ],
+        "correctAnswer": [
+          "Samsara",
+          "Syklusen av død og gjenfødelse",
+          "Nirvana",
+          "Overskridelse av alle riker, slutt på gjenfødelse",
+          "Devaer",
+          "Vesener i gudeverdenene",
+          "Pretaer",
+          "Sultne spøkelser"
+        ],
+        "explanation": "Dette er sentrale begreper i buddhistisk lære om etterlivet."
+      },
+      {
+        "id": "buddhism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvilket element oppløses først i døende-prosessen ifølge buddhistisk lære?",
+        "options": [
+          "Vann",
+          "Ild",
+          "Jord",
+          "Luft"
+        ],
+        "correctAnswer": "Jord",
+        "explanation": "«Jord»-elementet (fasthet og kroppslige funksjoner) oppløses først i «vann»."
+      },
+      {
+        "id": "buddhism-mt-q6",
+        "type": "multipleChoice",
+        "question": "Hva skjer med devaene når deres positive karma er brukt opp?",
+        "options": [
+          "De oppnår nirvana",
+          "De blir asuraer",
+          "De opplever et ødeleggende fall og gjenfødelse i lavere riker",
+          "De blir evig i gudeverdenene"
+        ],
+        "correctAnswer": "De opplever et ødeleggende fall og gjenfødelse i lavere riker",
+        "explanation": "Når den enorme opphopningen av positiv karma er brukt opp, opplever devaene et ødeleggende «fall», som ofte fører til stor sorg og senere gjenfødelse i lavere riker på grunn av deres klamring og tilknytning."
+      },
+      {
+        "id": "buddhism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hva er den viktigste karmiske årsaken til gjenfødelse i den sultne spøkelsesverdenen?",
+        "options": [
+          "Ekstrem raushet",
+          "Ekstrem grådighet og gjerrighet",
+          "Å gjøre gode gjerninger",
+          "Å søke opplysning"
+        ],
+        "correctAnswer": "Ekstrem grådighet og gjerrighet",
+        "explanation": "Gjenfødelse i den sultne spøkelsesverdenen skyldes først og fremst handlinger med rot i ekstrem grådighet, gjerrighet, nærighet og hamstring i tidligere liv."
+      },
+      {
+        "id": "buddhism-mt-q8",
+        "type": "multipleChoice",
+        "question": "Hvilket varmt helvete kjennetegnes av at vesener stadig drepes og gjenopplives for å bli torturert?",
+        "options": [
+          "Avici",
+          "Sanghata",
+          "Sanjiva",
+          "Tapana"
+        ],
+        "correctAnswer": "Sanjiva",
+        "explanation": "Sanjiva (Gjenopplivingshelvetet) er stedet der vesener stadig drepes og gjenopplives for å oppleve torturen på nytt."
+      },
+      {
+        "id": "buddhism-mt-q9",
+        "type": "multipleChoice",
+        "question": "Hvilken bardo-fase innebærer møte med fredfulle og vredfulle guddommer?",
+        "options": [
+          "Chikhai-bardoen",
+          "Chonyid-bardoen",
+          "Sidpa-bardoen",
+          "Nirvana-bardoen"
+        ],
+        "correctAnswer": "Chonyid-bardoen",
+        "explanation": "I Chonyid-bardoen møter bevisstheten lysende visjoner og lyder, inkludert både fredfulle og vredfulle guddommer."
+      },
+      {
+        "id": "buddhism-mt-q10",
+        "type": "trueFalse",
+        "question": "Menneskeriket regnes som uegnet for åndelig utvikling på grunn av for mye lidelse.",
+        "correctAnswer": "false",
+        "explanation": "Menneskeriket balanserer lidelse og lykke unikt, og er optimalt egnet for åndelig utvikling og opplysning."
+      }
+    ]
+  }
+}

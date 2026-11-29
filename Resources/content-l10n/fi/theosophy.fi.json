@@ -1,0 +1,467 @@
+{
+  "id": "theosophy",
+  "name": "Teosofia",
+  "description": "Tutustu teosofisiin opetuksiin kuolemasta tietoisuuden välineiden riisumisena, sielun matkasta astraali- ja mentaalitasojen läpi sekä päämäärästä, vapautumisesta jälleensyntymästä.",
+  "icon": "seal_of_theosophy",
+  "color": "#800000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "theosophy-intro",
+      "title": "Teosofia: seitsemän periaatetta ja kuoleman verho",
+      "order": 1,
+      "content": "Teosofinen opetus ei kuvaa kuolemaa päätepisteenä vaan järjestelmällisenä prosessina, jossa riisutaan pois ’tietoisuuden välineitä’, samalla tavalla kuin vaatekerroksia poistetaan. Tämä monitahoinen käsitys perustuu ajatukseen, että ihmisen muodostavat seitsemän toisiinsa lomittuvaa ’periaatetta’ tai ’ruumista’, joista kukin vastaa eri olemisen tasoa. Fyysisen kuoleman hetkellä tiheimmän ruumiin, ’sthula shariran’ (fyysisen ruumiin), toiminta lakkaa. Sitä seuraa tunneista tai päivistä muutamaan päivään kestävä ’linga shariran’ (eteerisen kaksoisolennon eli elinvoimaruumiin) hajoaminen. Se toimii fyysisen muodon piirustuksena ja elinvoiman antajana. Kun nämä alemmat periaatteet hajoavat, tietoinen olento eli varsinainen ’sielu’ alkaa asua ’kama rupassa’ (astraaliruumiissa) ’kama lokassa’ (astraalitasolla). Siellä äskettäin kuollut kokee haluja ja tunteita ilman fyysisiä keinoja niiden tyydyttämiseen. Tämä voi olla maallisiin kiintymyksiin liittyvän puhdistumisen ja puhdistautumisen aikaa. Tämä kuoleman jälkeisen elämän alkuvaihe on ratkaisevan tärkeä, jotta sielu irtautuu alemmista intohimoista ja valmistautuu matkaan kohti korkeampia ja hienostuneempia tietoisuuden tiloja. Prosessi ei ole tuomio tavanomaisessa mielessä vaan luonnollinen kehittyminen, jossa sielu hakeutuu sen henkisen kehityksen mukaiselle tasolle. Se korostaa hyvin yksilöllistä ja itseohjautuvaa kehitystä.",
+      "keyTerms": [
+        "Tietoisuuden välineet",
+        "Sthula sharira",
+        "Linga sharira (eteerinen kaksoisolento)",
+        "Kama rupa (astraaliruumis)",
+        "Kama loka (astraalitaso)",
+        "Seitsemän periaatetta",
+        "Puhdistuminen",
+        "Itseohjautuva kehitys"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "theosophy-q1-1",
+          "type": "multipleChoice",
+          "question": "Miten kuolema kuvataan teosofiassa?",
+          "options": [
+            "Viimeisenä tuomiona",
+            "Tietoisuuden välineiden riisumisena",
+            "Jälleensyntymisenä alempaan muotoon",
+            "Pelkästään fyysisenä muutoksena"
+          ],
+          "correctAnswer": "Tietoisuuden välineiden riisumisena",
+          "explanation": "Teosofinen opetus kuvaa kuoleman prosessina, jossa tietoisuuden välineitä riisutaan pois, aivan kuin vaatekerroksia."
+        },
+        {
+          "id": "theosophy-q1-2",
+          "type": "multipleChoice",
+          "question": "Kuinka monesta periaatteesta tai ruumiista ihminen teosofian mukaan koostuu?",
+          "options": [
+            "Kolmesta",
+            "Viidestä",
+            "Seitsemästä",
+            "Yhdeksästä"
+          ],
+          "correctAnswer": "Seitsemästä",
+          "explanation": "Käsitys perustuu ajatukseen seitsemästä toisiinsa lomittuvasta periaatteesta tai ruumiista, jotka muodostavat ihmisen."
+        },
+        {
+          "id": "theosophy-q1-3",
+          "type": "multipleChoice",
+          "question": "Minkä ruumiin sielu asuttaa astraalitasolla?",
+          "options": [
+            "Mentaaliruumiin",
+            "Kausaaliruumiin",
+            "Astraaliruumiin (kama rupan)",
+            "Fyysisen ruumiin"
+          ],
+          "correctAnswer": "Astraaliruumiin (kama rupan)",
+          "explanation": "Sielu alkaa asua astraaliruumiissa (kama rupa) astraalitasolla (kama loka)."
+        },
+        {
+          "id": "theosophy-q1-4",
+          "type": "trueFalse",
+          "question": "Eteerinen kaksoisolento haihtuu välittömästi fyysisen kuoleman jälkeen.",
+          "correctAnswer": "false",
+          "explanation": "Fyysinen ruumis kuolee ensin, ja eteerinen kaksoisolento hajoaa sen jälkeen tunneissa tai päivissä."
+        },
+        {
+          "id": "theosophy-q1-5",
+          "type": "trueFalse",
+          "question": "Astraalitason kokemus on pääasiassa fyysistä mielihyvää varten.",
+          "correctAnswer": "false",
+          "explanation": "Astraalitasolla sielu kokee haluja ja tunteita ilman fyysisiä keinoja niiden tyydyttämiseen."
+        },
+        {
+          "id": "theosophy-q1-6",
+          "type": "trueFalse",
+          "question": "Teosofian mukainen kuoleman jälkeinen prosessi sisältää jumalan tavanomaisen tuomion.",
+          "correctAnswer": "false",
+          "explanation": "Prosessi ei ole tuomio tavanomaisessa mielessä vaan luonnollinen kehittyminen, jossa sielu hakeutuu sen henkisen kehityksen mukaiselle tasolle."
+        }
+      ]
+    },
+    {
+      "id": "theosophy-devachan-higher-planes",
+      "title": "Devachan: mentaalitaso ja henkinen tyydytys",
+      "order": 2,
+      "content": "Kun sielu on puhdistanut itsensä alemmista haluista ja tunnekiintymyksistä kama lokassa (astraalitasolla), se nousee ’devachaniin’. Tämä sanskritinkielinen termi tarkoittaa ’jumalten asuinsijaa’ tai ’kirkasta maata’. Se vastaa ’manasista’ (mentaalista) tietoisuuden tasoa. Devachan on autuas, unenomainen älyllisen ja henkisen tyydytyksen tila, jossa sielu kokee kaikkien korkeimpien pyrkimystensä, jalojen ajatustensa ja puhtaimpien kiintymystensä täyttymyksen maallisesta elämästä. Se on intensiivisen subjektiivisen kokemuksen aikaa, jossa menneen inkarnaation täyttymättömät henkiset kaipuut ja älylliset pyrkimykset toteutuvat täydellisesti. Esimerkiksi kamppaileva taiteilija saattaa saada valmiiksi mestariteoksensa tai tutkija syventyä täysin yleismaailmallisiin totuuksiin. Sielun oleskelun kesto Devachanissa vaihtelee suuresti sen kertyneen henkisen ansion ja elämän aikaisten korkeampien pyrkimysten voimakkuuden mukaan. Maan ajassa mitattuna se voi kestää vuosisatoja, jopa vuosituhansia. Tämä todellisuus antaa sielun sulattaa menneiden kokemustensa henkisen olemuksen ja valmistautua seuraavaan inkarnaatioon, ja se varmistaa, ettei maallisen elämän todella myönteinen ajatus tai teko jää toteutumatta tai palkitsematta. Devachanin tuolla puolen on vielä korkeampia ja hienostuneempia tasoja, kuten ’buddhi’ (henkinen intuitio) ja ’atma’ (jumalallinen henki) -tasot. Niillä sielu lähestyy todellista jumalallista luontoaan ja yhteyttään yleismaailmalliseen henkeen, ja ne edustavat yhä syvempiä henkisen kehityksen ja yhteyden vaiheita.",
+      "keyTerms": [
+        "Devachan",
+        "Mentaalitaso (manasinen)",
+        "Älyllinen ja henkinen tyydytys",
+        "Subjektiivinen kokemus",
+        "Devachanin kesto",
+        "Buddhi-taso",
+        "Atma-taso",
+        "Henkinen kehitys"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "theosophy-q2-1",
+          "type": "multipleChoice",
+          "question": "Minkä tyyppinen tila Devachan ensisijaisesti on?",
+          "options": [
+            "Fyysistä kidutusta",
+            "Älyllistä ja henkistä tyydytystä",
+            "Jälleensyntymää",
+            "Aineellista runsautta"
+          ],
+          "correctAnswer": "Älyllistä ja henkistä tyydytystä",
+          "explanation": "Devachan on autuas älyllisen ja henkisen tyydytyksen tila, jossa sielu kokee korkeimpien pyrkimystensä täyttymyksen."
+        },
+        {
+          "id": "theosophy-q2-2",
+          "type": "multipleChoice",
+          "question": "Mitä ’Devachan’ tarkoittaa sanskritiksi?",
+          "options": [
+            "Kärsimyksen paikka",
+            "Jumalten asuinsija",
+            "Ikuinen uni",
+            "Viimeinen tuomio"
+          ],
+          "correctAnswer": "Jumalten asuinsija",
+          "explanation": "Devachan on sanskritinkielinen termi, joka tarkoittaa ’jumalten asuinsijaa’ tai ’kirkasta maata’."
+        },
+        {
+          "id": "theosophy-q2-3",
+          "type": "multipleChoice",
+          "question": "Mitä Devachanissa tapahtuu maallisen elämän täyttymättömille henkisille kaipuille?",
+          "options": [
+            "Ne unohtuvat",
+            "Niistä rangaistaan",
+            "Ne toteutuvat täydellisesti",
+            "Ne johtavat välittömään jälleensyntymään"
+          ],
+          "correctAnswer": "Ne toteutuvat täydellisesti",
+          "explanation": "Devachanissa menneen inkarnaation täyttymättömät henkiset kaipuut ja älylliset pyrkimykset toteutuvat täydellisesti."
+        },
+        {
+          "id": "theosophy-q2-4",
+          "type": "trueFalse",
+          "question": "Sielun oleskelun kesto Devachanissa on kiinteä kaikille sieluille.",
+          "correctAnswer": "false",
+          "explanation": "Sielun oleskelun kesto Devachanissa vaihtelee suuresti kertyneen henkisen ansion mukaan."
+        },
+        {
+          "id": "theosophy-q2-5",
+          "type": "trueFalse",
+          "question": "Devachania pidetään teosofiassa korkeimpana mahdollisena olemisen tasona.",
+          "correctAnswer": "false",
+          "explanation": "Devachanin tuolla puolen on vielä korkeampia ja hienostuneempia tasoja, kuten buddhi- ja atma-tasot."
+        },
+        {
+          "id": "theosophy-q2-6",
+          "type": "trueFalse",
+          "question": "Sielun oleskelu Devachanissa voi kestää maan ajassa vuosisatoja tai jopa vuosituhansia.",
+          "correctAnswer": "true",
+          "explanation": "Maan ajassa mitattuna oleskelu Devachanissa voi kestää vuosisatoja, jopa vuosituhansia."
+        }
+      ]
+    },
+    {
+      "id": "theosophy-reincarnation-karma",
+      "title": "Jälleensyntymä, karma ja kehityksen tarkoitus",
+      "order": 3,
+      "content": "Kun sielun autuas jakso Devachanissa päättyy tai kun sen edellisen elämän kertynyt henkinen energia on täysin sulautunut, se alkaa laskeutua takaisin kohti uutta syntymää uuteen fyysiseen ruumiiseen. Tämä on teosofisen kuoleman jälkeisen opetuksen keskeinen piirre: jälleensyntymä ei ole rangaistus vaan välttämätön kehitysprosessi. Jokainen uusi elämä tarjoaa sielulle lisää mahdollisuuksia kokemuksen hankkimiseen, oppien oppimiseen ja korkeampien henkisten ominaisuuksien kehittämiseen, joita ei ole voitu täysin vaalia aiemmissa inkarnaatioissa. Koko syntymisen prosessia ohjaa yleismaailmallinen ’karman’ laki. Teosofiassa karma ymmärretään perustavanlaatuisena syy- ja seurauslakina, jossa jokainen ajatus, sana ja teko, olipa se hyvä tai paha, aiheuttaa väistämättä vastaavia seurauksia. Karma ei ole jumalallisen kostamisen järjestelmä vaan luonnollinen, persoonaton voima, joka varmistaa oikeudenmukaisuuden ja edistää sielun oppimista ja kasvua useiden elämien ajan. Myönteinen karma johtaa suotuisampiin edellytyksiin henkiselle edistymiselle tulevissa elämissä, kun taas kielteinen karma tuo mukanaan haasteita ja oppitunteja, jotka on voitettava. Tämän suuren jälleensyntymän ja kehityksen kierron päämäärä on ’moksha’ eli ’vapautuminen’, pako ’jälleensyntymän kehältä’. Vapautuminen saavutetaan, kun sielu on oppinut täysin kaikki maalliset oppinsa, täydellistänyt henkisen luontonsa ja sulauttanut yksilöllisen tietoisuutensa yleismaailmalliseen tietoisuuteen. Näin se ylittää tarpeen jatkuvalle fyysiselle ruumiillistumiselle. Tämä tila ei ole yksilöllisyyden tuhoutumista vaan laajentumista yleismaailmalliseen tietoisuuteen, paluuta lähteeseen.",
+      "keyTerms": [
+        "Jälleensyntymä (kehityksellinen)",
+        "Karma (syy ja seuraus)",
+        "Moksha (vapautuminen)",
+        "Jälleensyntymän kehä",
+        "Yleismaailmallinen tietoisuus",
+        "Sielun oppiminen ja kasvu",
+        "Jumalallinen kosto (ei)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "theosophy-q3-1",
+          "type": "multipleChoice",
+          "question": "Mitä jälleensyntymä on ensisijaisesti teosofiassa?",
+          "options": [
+            "Rangaistuksen muoto",
+            "Välttämätön kehitysprosessi",
+            "Satunnainen tapahtuma",
+            "Kirous"
+          ],
+          "correctAnswer": "Välttämätön kehitysprosessi",
+          "explanation": "Jälleensyntymä on välttämätön kehitysprosessi eikä rangaistus, ja se tarjoaa mahdollisuuksia oppimiseen ja kehittymiseen."
+        },
+        {
+          "id": "theosophy-q3-2",
+          "type": "multipleChoice",
+          "question": "Mikä käynnistää sielun laskeutumisen takaisin kohti jälleensyntymää?",
+          "options": [
+            "Jumalallinen käsky",
+            "Sattuma",
+            "Kun kertynyt henkinen energia on täysin sulautunut",
+            "Synnistä annettu rangaistus"
+          ],
+          "correctAnswer": "Kun kertynyt henkinen energia on täysin sulautunut",
+          "explanation": "Kun Devachanin autuas jakso päättyy tai kertynyt henkinen energia on sulautunut, sielu alkaa laskeutua kohti uutta syntymää."
+        },
+        {
+          "id": "theosophy-q3-3",
+          "type": "multipleChoice",
+          "question": "Mikä on jälleensyntymän kierron päämäärä teosofiassa?",
+          "options": [
+            "Kerätä valtavat aineelliset rikkaudet",
+            "Saavuttaa moksha eli vapautuminen jälleensyntymästä",
+            "Tulla henkiseksi oppaaksi astraalitasolla",
+            "Vaeltaa ikuisesti Devachanissa"
+          ],
+          "correctAnswer": "Saavuttaa moksha eli vapautuminen jälleensyntymästä",
+          "explanation": "Päämäärä on moksha eli vapautuminen, pako jälleensyntymän kehältä, joka saavutetaan sulautumalla yleismaailmalliseen tietoisuuteen."
+        },
+        {
+          "id": "theosophy-q3-4",
+          "type": "trueFalse",
+          "question": "Teosofiassa karma ymmärretään jumalallisena kostona.",
+          "correctAnswer": "false",
+          "explanation": "Karma on luonnollinen, persoonaton syy- ja seurauslaki eikä jumalallisen kostamisen järjestelmä."
+        },
+        {
+          "id": "theosophy-q3-5",
+          "type": "trueFalse",
+          "question": "Vapautuminen jälleensyntymästä johtaa yksilöllisen tietoisuuden tuhoutumiseen.",
+          "correctAnswer": "false",
+          "explanation": "Tila ei ole yksilöllisyyden tuhoutumista vaan laajentumista yleismaailmalliseen tietoisuuteen, paluuta lähteeseen."
+        },
+        {
+          "id": "theosophy-q3-6",
+          "type": "trueFalse",
+          "question": "Myönteinen karma johtaa suotuisampiin edellytyksiin henkiselle edistymiselle tulevissa elämissä.",
+          "correctAnswer": "true",
+          "explanation": "Myönteinen karma johtaa suotuisampiin edellytyksiin henkiselle edistymiselle tulevissa elämissä, kun taas kielteinen karma tuo haasteita, jotka on voitettava."
+        }
+      ]
+    },
+    {
+      "id": "theosophy-after-liberation-adepts",
+      "title": "Vapautumisen jälkeen: adeptit ja palvelu ihmiskunnalle",
+      "order": 4,
+      "content": "Harvoille yksilöille, jotka saavuttavat vapautumisen (moksha) ja pääsevät pois jälleensyntymän kehältä, heidän matkansa ei välttämättä pääty staattiseen autuaaseen uppoutumisen tilaan. Monet korkealle kehittyneet sielut, joita kutsutaan ’adepteiksi’ tai ’mahatmoiksi’ (suuriksi sieluiksi), valitsevat pysyä yhteydessä ihmiskuntaan ja toimia korkeammilta tasoilta vähemmän kehittyneiden henkisen kehityksen ohjaajina ja avustajina. Näitä adepteja kuvataan usein ihmiskunnan ’vanhemmiksi veljiksi’, jotka muodostavat ’suuren valkoisen veljeskunnan’. Tämä on symbolinen termi heidän henkiselle puhtaudelleen ja yleismaailmalliselle myötätunnolle, joka ylittää rodulliset ja sukupuolelliset erot. Veljeskunta valvoo maailman henkistä edistymistä. Se ei puutu suoraan ihmisen vapaaseen tahtoon vaan inspiroi, valaisee ja antaa hienovaraista ohjausta eri kanavien kautta, muun muassa innoittamalla henkisiä liikkeitä ja yksilöitä sekä välittämällä tietoa valituille oppilailleen. Heidän ensisijainen tarkoituksensa on nopeuttaa ihmiskunnan yhteistä henkistä kehitystä ja auttaa yksilöitä saavuttamaan oma vapautumisensa. Tämä käsite korostaa teosofian henkisen saavutuksen epäitsekästä puolta. Edistyneet sielut eivät pyri pelkästään omaan lopulliseen rauhaansa vaan omistautuvat kaikkien tuntevien olentojen hyvinvoinnille. Tämä kertoo edistyneen henkisen elämän ytimessä olevasta syvästä epäitsekkyydestä ja siitä, että todellinen valaistuminen tuo mukanaan entistä suuremman kyvyn ja halun palvella yleismaailmallisesti.",
+      "keyTerms": [
+        "Moksha (vapautuminen)",
+        "Adeptit (mahatmat)",
+        "Suuri valkoinen veljeskunta",
+        "Henkinen kehitys (yhteinen)",
+        "Palvelu ihmiskunnalle",
+        "Epäitsekkyys",
+        "Korkeammat olemisen tasot",
+        "Hienovarainen ohjaus"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "theosophy-q4-1",
+          "type": "multipleChoice",
+          "question": "Mitä monet vapautuneet sielut (adeptit) valitsevat tehdä?",
+          "options": [
+            "Siirtyä staattiseen uppoutumisen tilaan",
+            "Syntyä heti uudelleen fyysisiin ruumiisiin",
+            "Pysyä yhteydessä ihmiskuntaan ja ohjata sen henkistä kehitystä",
+            "Unohtaa kaikki menneet kokemukset"
+          ],
+          "correctAnswer": "Pysyä yhteydessä ihmiskuntaan ja ohjata sen henkistä kehitystä",
+          "explanation": "Monet adeptit valitsevat pysyä yhteydessä ihmiskuntaan ja toimia korkeammilta tasoilta sen henkisen kehityksen ohjaajina."
+        },
+        {
+          "id": "theosophy-q4-2",
+          "type": "multipleChoice",
+          "question": "Mikä termi kuvaa vapautuneita sieluja, jotka ohjaavat ihmiskuntaa?",
+          "options": [
+            "Eksyneet sielut",
+            "Vaeltajat",
+            "Adeptit tai mahatmat",
+            "Langenneet enkelit"
+          ],
+          "correctAnswer": "Adeptit tai mahatmat",
+          "explanation": "Monet korkealle kehittyneet sielut, joita kutsutaan adepteiksi tai mahatmoiksi (suuriksi sieluiksi), valitsevat pysyä yhteydessä ihmiskuntaan."
+        },
+        {
+          "id": "theosophy-q4-3",
+          "type": "multipleChoice",
+          "question": "Mikä on suuren valkoisen veljeskunnan ensisijainen tarkoitus?",
+          "options": [
+            "Hallita fyysistä maailmaa",
+            "Nopeuttaa ihmiskunnan yhteistä henkistä kehitystä",
+            "Rangaista jumalattomia sieluja",
+            "Kerätä aineellista omaisuutta"
+          ],
+          "correctAnswer": "Nopeuttaa ihmiskunnan yhteistä henkistä kehitystä",
+          "explanation": "Heidän ensisijainen tarkoituksensa on nopeuttaa ihmiskunnan yhteistä henkistä kehitystä ja auttaa yksilöitä saavuttamaan oma vapautumisensa."
+        },
+        {
+          "id": "theosophy-q4-4",
+          "type": "trueFalse",
+          "question": "Adeptit puuttuvat suoraan ihmisen vapaaseen tahtoon.",
+          "correctAnswer": "false",
+          "explanation": "He eivät puutu suoraan ihmisen vapaaseen tahtoon vaan inspiroivat ja antavat hienovaraista ohjausta."
+        },
+        {
+          "id": "theosophy-q4-5",
+          "type": "trueFalse",
+          "question": "Todellinen valaistuminen teosofiassa johtaa haluun eristäytyä ihmiskunnasta.",
+          "correctAnswer": "false",
+          "explanation": "Tämä kertoo edistyneen henkisen elämän ytimessä olevasta syvästä epäitsekkyydestä, ja todellinen valaistuminen tuo mukanaan entistä suuremman kyvyn ja halun yleismaailmalliseen palveluun."
+        },
+        {
+          "id": "theosophy-q4-6",
+          "type": "trueFalse",
+          "question": "Suuren valkoisen veljeskunnan nimi viittaa rodullisiin tai sukupuolellisiin eroihin.",
+          "correctAnswer": "false",
+          "explanation": "Suuri valkoinen veljeskunta on symbolinen termi heidän henkiselle puhtaudelleen ja yleismaailmalliselle myötätunnolle, joka ylittää rodulliset ja sukupuolelliset erot."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "theosophy-mastery",
+    "title": "Teosofian mestaruuskoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "theosophy-mt-q1",
+        "type": "multipleChoice",
+        "question": "Missä järjestyksessä ruumis hajoaa teosofisessa kuolemassa?",
+        "options": [
+          "Eteerinen kaksoisolento, sitten fyysinen ruumis",
+          "Fyysinen ruumis, sitten eteerinen kaksoisolento",
+          "Astraaliruumis, sitten fyysinen ruumis",
+          "Mentaaliruumis, sitten eteerinen kaksoisolento"
+        ],
+        "correctAnswer": "Fyysinen ruumis, sitten eteerinen kaksoisolento",
+        "explanation": "Fyysinen ruumis kuolee ensin, ja eteerinen kaksoisolento hajoaa sen jälkeen tunneissa tai päivissä."
+      },
+      {
+        "id": "theosophy-mt-q2",
+        "type": "trueFalse",
+        "question": "Kama loka (astraalitaso) on välitöntä henkistä valaistumista tarjoava todellisuus.",
+        "correctAnswer": "false",
+        "explanation": "Kama lokassa sielu kokee haluja ja tunteita ilman fyysisiä keinoja niiden tyydyttämiseen, mikä voi olla maallisten kiintymysten puhdistumisen aikaa."
+      },
+      {
+        "id": "theosophy-mt-q3",
+        "type": "multipleChoice",
+        "question": "Mikä on Devachan teosofiassa?",
+        "options": [
+          "Fyysisen kärsimyksen paikka",
+          "Älyllisen ja henkisen tyydytyksen todellisuus",
+          "Jälleensyntymän taso",
+          "Alin astraalialataso"
+        ],
+        "correctAnswer": "Älyllisen ja henkisen tyydytyksen todellisuus",
+        "explanation": "Devachan on autuas, unenomainen älyllisen ja henkisen tyydytyksen tila, jossa sielu kokee korkeimpien pyrkimystensä täyttymyksen."
+      },
+      {
+        "id": "theosophy-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä teosofinen käsite sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Kama rupa",
+            "right": "Astraaliruumis"
+          },
+          {
+            "left": "Kama loka",
+            "right": "Astraalitaso"
+          },
+          {
+            "left": "Devachan",
+            "right": "Mentaalitaso ja henkisen tyydytyksen todellisuus"
+          },
+          {
+            "left": "Moksha",
+            "right": "Vapautuminen jälleensyntymästä"
+          }
+        ],
+        "correctAnswer": [
+          "Kama rupa",
+          "Astraaliruumis",
+          "Kama loka",
+          "Astraalitaso",
+          "Devachan",
+          "Mentaalitaso ja henkisen tyydytyksen todellisuus",
+          "Moksha",
+          "Vapautuminen jälleensyntymästä"
+        ],
+        "explanation": "Nämä ovat teosofisen kuoleman jälkeisen opin keskeisiä käsitteitä."
+      },
+      {
+        "id": "theosophy-mt-q5",
+        "type": "multipleChoice",
+        "question": "Miten karma ymmärretään teosofiassa?",
+        "options": [
+          "Jumalallisena rangaistuksena synneistä",
+          "Satunnaisena voimana maailmankaikkeudessa",
+          "Persoonattomana syy- ja seurauslakina",
+          "Syntymässä määräytyneenä kiinteänä kohtalona"
+        ],
+        "correctAnswer": "Persoonattomana syy- ja seurauslakina",
+        "explanation": "Karma ymmärretään perustavanlaatuisena syy- ja seurauslakina, jossa jokainen ajatus, sana ja teko aiheuttaa vastaavia seurauksia."
+      },
+      {
+        "id": "theosophy-mt-q6",
+        "type": "trueFalse",
+        "question": "Jälleensyntymä teosofiassa on pelkästään rangaistus menneistä synneistä.",
+        "correctAnswer": "false",
+        "explanation": "Jälleensyntymä ei ole rangaistus vaan välttämätön kehitysprosessi, joka tarjoaa mahdollisuuksia oppia kokemuksista ja kehittää korkeampia henkisiä ominaisuuksia."
+      },
+      {
+        "id": "theosophy-mt-q7",
+        "type": "multipleChoice",
+        "question": "Mikä termi kuvaa korkealle kehittyneitä sieluja, jotka vapautumisen jälkeen pysyvät yhteydessä ihmiskuntaan?",
+        "options": [
+          "Haamut",
+          "Kummitukset",
+          "Adeptit tai mahatmat",
+          "Astraaliprojektiot"
+        ],
+        "correctAnswer": "Adeptit tai mahatmat",
+        "explanation": "Monet korkealle kehittyneet sielut, joita kutsutaan adepteiksi tai mahatmoiksi (suuriksi sieluiksi), valitsevat pysyä yhteydessä ihmiskuntaan."
+      },
+      {
+        "id": "theosophy-mt-q8",
+        "type": "matching",
+        "question": "Yhdistä teosofinen ruumis tai taso sen vastaavaan periaatteeseen:",
+        "pairs": [
+          {
+            "left": "Sthula sharira",
+            "right": "Fyysinen ruumis"
+          },
+          {
+            "left": "Linga sharira",
+            "right": "Eteerinen kaksoisolento"
+          },
+          {
+            "left": "Kama rupa",
+            "right": "Astraaliruumis"
+          },
+          {
+            "left": "Manasinen taso",
+            "right": "Mentaalitaso (Devachan)"
+          }
+        ],
+        "correctAnswer": [
+          "Sthula sharira",
+          "Fyysinen ruumis",
+          "Linga sharira",
+          "Eteerinen kaksoisolento",
+          "Kama rupa",
+          "Astraaliruumis",
+          "Manasinen taso",
+          "Mentaalitaso (Devachan)"
+        ],
+        "explanation": "Nämä ovat teosofiset ’periaatteet’ tai ’ruumiit’ ja niitä vastaavat olemisen tasot."
+      }
+    ]
+  }
+}

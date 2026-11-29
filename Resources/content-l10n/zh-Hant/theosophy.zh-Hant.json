@@ -1,0 +1,467 @@
+{
+  "id": "theosophy",
+  "name": "神智學",
+  "description": "探索神智學對死亡的詮釋：死亡是意識載體的逐層脫落，靈魂穿越星光界與心智界的旅程，以及擺脫轉世輪迴的最終解脫。",
+  "icon": "seal_of_theosophy",
+  "color": "#800000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "theosophy-intro",
+      "title": "神智學：七重原理與死亡的面紗",
+      "order": 1,
+      "content": "神智學的教義不把死亡視為終點，而是一個有系統的過程，是逐一脫去「意識載體」的歷程，有如脫去層層衣物。這套精微的理解建立在人由七種相互貫通的「原理」或「身體」構成的概念之上，每一種都對應不同的存在層面。肉身死亡時，最為緻密的身體「粗身」（Sthula Sharira，即肉體）停止運作。數小時或數日之內，接著會是「氣身」（Linga Sharira，即乙太雙身或生命體）的消散。氣身是肉體的藍圖，也是賦予肉體活力的根源。隨著這些較低的原理逐漸瓦解，有意識的主體，也就是真正的「靈魂」，便開始棲居於「欲身」（Kama Rupa，即星光體）之中，身處「欲界」（Kama Loka，即星光界）。在此，新近逝去者會經歷欲望與情緒，卻已失去獲得滿足的肉體手段。這段時期可能是淨化塵世執著的階段。來世的這個初始階段，對於斷除低層的情欲、讓靈魂預備前往更高、更精煉的意識境界，至關重要。這個過程並非傳統意義上的審判，而是一種自然的展開：靈魂會趨向與其靈性發展相應的層面，強調高度個人化、自我導向的進化。",
+      "keyTerms": [
+        "意識載體",
+        "粗身（Sthula Sharira）",
+        "氣身（Linga Sharira，乙太雙身）",
+        "欲身（Kama Rupa，星光體）",
+        "欲界（Kama Loka，星光界）",
+        "七重原理",
+        "淨化",
+        "自我導向的進化"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "theosophy-q1-1",
+          "type": "multipleChoice",
+          "question": "神智學如何描述死亡？",
+          "options": [
+            "最終的審判",
+            "脫去意識載體",
+            "轉生為較低的形體",
+            "僅是肉體的轉變"
+          ],
+          "correctAnswer": "脫去意識載體",
+          "explanation": "神智學的教義把死亡描述為逐一脫去意識載體的過程，有如脫去層層衣物。"
+        },
+        {
+          "id": "theosophy-q1-2",
+          "type": "multipleChoice",
+          "question": "神智學認為，人是由多少個原理或身體構成的？",
+          "options": [
+            "三個",
+            "五個",
+            "七個",
+            "九個"
+          ],
+          "correctAnswer": "七個",
+          "explanation": "這套理解建立在人由七種相互貫通的「原理」或「身體」構成的概念之上。"
+        },
+        {
+          "id": "theosophy-q1-3",
+          "type": "multipleChoice",
+          "question": "靈魂在星光界中棲居於哪一種身體？",
+          "options": [
+            "心智體",
+            "因果體",
+            "欲身（星光體）",
+            "肉體"
+          ],
+          "correctAnswer": "欲身（星光體）",
+          "explanation": "靈魂隨後開始棲居於星光層面（欲界）中的欲身（Kama Rupa，星光體）。"
+        },
+        {
+          "id": "theosophy-q1-4",
+          "type": "trueFalse",
+          "question": "乙太雙身在肉身死亡時會立即消散。",
+          "correctAnswer": "false",
+          "explanation": "肉體先死亡，乙太雙身則在數小時或數日之內才隨之消散。"
+        },
+        {
+          "id": "theosophy-q1-5",
+          "type": "trueFalse",
+          "question": "星光界的經驗主要是為了肉體的享樂。",
+          "correctAnswer": "false",
+          "explanation": "在星光界，靈魂經歷欲望與情緒，卻已失去獲得滿足的肉體手段。"
+        },
+        {
+          "id": "theosophy-q1-6",
+          "type": "trueFalse",
+          "question": "神智學中的來世過程涉及神明依傳統方式進行的審判。",
+          "correctAnswer": "false",
+          "explanation": "這個過程並非傳統意義上的審判，而是一種自然的展開，靈魂會趨向與其靈性發展相應的層面。"
+        }
+      ]
+    },
+    {
+      "id": "theosophy-devachan-higher-planes",
+      "title": "天界（Devachan）：心智界與靈性的滿足",
+      "order": 2,
+      "content": "靈魂在欲界（星光界）中淨化了低層的欲望與情感執著之後，便會上升至「天界」（Devachan）。這是梵文詞，意為「諸神的居所」或「光明之地」。它對應意識的「心智」（Manasic）層面。天界是一種充滿智識與靈性滿足的喜樂境界，宛如夢境。靈魂在此體驗其塵世生命中所有最崇高的志向、高尚的思想與最純淨的情感的實現。這是一段強烈的主觀體驗時期，前世未竟的靈性渴望與智識追求，都會得到完滿的實現。例如，一位潦倒的藝術家可能會完成他的傑作，一位學者則可能徹底領悟深奧的宇宙真理。靈魂停留在天界的時間差異極大，取決於其累積的靈性功德，以及生前高層志向的強烈程度。以人間的時間計算，這段時間可長達數世紀，甚至數千年。這個境界讓靈魂消化前世經驗的靈性精華，並為下一世的轉生做好準備，確保塵世生命中真正正面的思想或行動，都不會未獲實現或得到回報。在天界之外，還有更為高遠、更為精微的層面，例如「菩提」（Buddhi，靈性直覺）層面與「阿特瑪」（Atma，神聖之靈）層面。靈魂在這些層面中逐漸接近其真正的神聖本質，並與宇宙之靈合而為一。這代表著愈加深遠的靈性進化與合一。",
+      "keyTerms": [
+        "天界（Devachan）",
+        "心智層面（Manasic）",
+        "智識與靈性的滿足",
+        "主觀體驗",
+        "天界的時長",
+        "菩提層面（Buddhi）",
+        "阿特瑪層面（Atma）",
+        "靈性進化"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "theosophy-q2-1",
+          "type": "multipleChoice",
+          "question": "「天界」主要是怎樣的境界？",
+          "options": [
+            "肉體的折磨",
+            "智識與靈性的滿足",
+            "轉世輪迴",
+            "物質的富足"
+          ],
+          "correctAnswer": "智識與靈性的滿足",
+          "explanation": "天界是一種喜樂的境界，靈魂在此體驗其最崇高志向的實現，充滿智識與靈性的滿足。"
+        },
+        {
+          "id": "theosophy-q2-2",
+          "type": "multipleChoice",
+          "question": "「Devachan」一詞在梵文中是什麼意思？",
+          "options": [
+            "受苦之地",
+            "諸神的居所",
+            "永恆的沉睡",
+            "最終的審判"
+          ],
+          "correctAnswer": "諸神的居所",
+          "explanation": "Devachan 是梵文詞，意為「諸神的居所」或「光明之地」。"
+        },
+        {
+          "id": "theosophy-q2-3",
+          "type": "multipleChoice",
+          "question": "在天界中，前世未竟的靈性渴望會如何？",
+          "options": [
+            "被遺忘",
+            "受到懲罰",
+            "得到完滿的實現",
+            "立即導致轉生"
+          ],
+          "correctAnswer": "得到完滿的實現",
+          "explanation": "在天界中，前世未竟的靈性渴望與智識追求都會得到完滿的實現。"
+        },
+        {
+          "id": "theosophy-q2-4",
+          "type": "trueFalse",
+          "question": "所有靈魂停留天界的時間都是固定的。",
+          "correctAnswer": "false",
+          "explanation": "靈魂停留天界的時間差異極大，取決於其累積的靈性功德。"
+        },
+        {
+          "id": "theosophy-q2-5",
+          "type": "trueFalse",
+          "question": "在神智學中，天界被視為最高的存在層面。",
+          "correctAnswer": "false",
+          "explanation": "在天界之外，還有更為高遠、更為精微的菩提層面與阿特瑪層面。"
+        },
+        {
+          "id": "theosophy-q2-6",
+          "type": "trueFalse",
+          "question": "靈魂停留天界的時間，以人間的時間計算，可長達數世紀甚至數千年。",
+          "correctAnswer": "true",
+          "explanation": "以人間的時間計算，靈魂停留天界的時間可長達數世紀，甚至數千年。"
+        }
+      ]
+    },
+    {
+      "id": "theosophy-reincarnation-karma",
+      "title": "轉世、業力與進化的目的",
+      "order": 3,
+      "content": "靈魂在天界的喜樂時期結束之後，或是前世累積的靈性能量全數消化之後，便開始下降，朝著投入新肉體的轉生前進。這是神智學來世教義的關鍵所在：轉世並非懲罰，而是必要的進化過程。每一世新的生命，都為靈魂提供更多獲取經驗、學習課題的機會，並培養前世無法充分培育的更高靈性品質。整個轉生過程受宇宙的「業力」法則支配。在神智學中，業力被理解為因果的根本法則，每一個念頭、言語與行為，無論善惡，都必然帶來相應的回應。業力並非神聖的報應制度，而是一種自然、無私的力量，它確保公正，並促進靈魂跨越多世的學習與成長。正面的業力會為未來的靈性進步帶來更有利的條件，負面的業力則帶來必須克服的挑戰與課題。轉世與進化這個宏大循環的終極目標，是「解脫」（Moksha），也就是脫離「輪迴之輪」。當靈魂已完全學會塵世的所有課題、圓滿其靈性本質，並將個人意識與宇宙意識融合，從而超越進一步投入肉身的需要時，解脫便告實現。這種境界並非消滅個體性，而是擴展為宇宙的覺知，是回歸本源。",
+      "keyTerms": [
+        "轉世（進化性的）",
+        "業力（因果）",
+        "解脫（Moksha）",
+        "輪迴之輪",
+        "宇宙意識",
+        "靈魂的學習與成長",
+        "神聖報應（非）"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "theosophy-q3-1",
+          "type": "multipleChoice",
+          "question": "神智學如何看待轉世？",
+          "options": [
+            "一種懲罰",
+            "必要的進化過程",
+            "隨機發生的事",
+            "一種詛咒"
+          ],
+          "correctAnswer": "必要的進化過程",
+          "explanation": "轉世是必要的進化過程，而非懲罰，為學習與發展提供機會。"
+        },
+        {
+          "id": "theosophy-q3-2",
+          "type": "multipleChoice",
+          "question": "是什麼促使靈魂開始下降，朝向轉生？",
+          "options": [
+            "神明的命令",
+            "隨機的機運",
+            "累積的靈性能量完全被消化時",
+            "為罪行所受的懲罰"
+          ],
+          "correctAnswer": "累積的靈性能量完全被消化時",
+          "explanation": "在天界的喜樂時期結束後，或前世累積的靈性能量完全被消化後，靈魂便開始下降，朝向轉生。"
+        },
+        {
+          "id": "theosophy-q3-3",
+          "type": "multipleChoice",
+          "question": "神智學中轉世循環的終極目標是什麼？",
+          "options": [
+            "累積大量的物質財富",
+            "達成脫離轉世的解脫（Moksha）",
+            "成為星光界的靈性導師",
+            "永遠徘徊於天界"
+          ],
+          "correctAnswer": "達成脫離轉世的解脫（Moksha）",
+          "explanation": "終極目標是「解脫」（Moksha），即脫離「輪迴之輪」，透過與宇宙意識融合而達成。"
+        },
+        {
+          "id": "theosophy-q3-4",
+          "type": "trueFalse",
+          "question": "神智學將業力理解為神聖的報應。",
+          "correctAnswer": "false",
+          "explanation": "業力是一種自然、無私的因果法則，而非神聖的報應。"
+        },
+        {
+          "id": "theosophy-q3-5",
+          "type": "trueFalse",
+          "question": "解脫轉世的結果是個體意識被消滅。",
+          "correctAnswer": "false",
+          "explanation": "這種境界並非消滅個體性，而是擴展為宇宙的覺知，是回歸本源。"
+        },
+        {
+          "id": "theosophy-q3-6",
+          "type": "trueFalse",
+          "question": "正面的業力會為未來的生命帶來更有利的靈性進步條件。",
+          "correctAnswer": "true",
+          "explanation": "正面的業力會為未來的靈性進步帶來更有利的條件，負面的業力則帶來必須克服的挑戰與課題。"
+        }
+      ]
+    },
+    {
+      "id": "theosophy-after-liberation-adepts",
+      "title": "超越解脫：大師與服務人類",
+      "order": 4,
+      "content": "對於那些少數達成解脫（Moksha）、脫離輪迴之輪的人而言，其旅程未必終結於靜止的喜樂冥想。許多高度進化的靈魂，被稱為「大師」（Adepts）或「瑪哈特瑪」（Mahatmas，即偉大的靈魂），選擇與人類保持聯繫，從更高的層面工作，引導並協助靈性較低者的進化。這些大師常被描述為人類的「長兄」，組成「偉大白色兄弟會」（這是象徵性的詞彙，指他們靈性的純淨與普世的慈悲，超越種族與性別的界限），負責監督世界的靈性進展。他們不直接干預人類的自由意志，而是透過各種管道啟發、開悟，並提供微妙的引導，包括激勵靈性運動、感召個人，以及透過其所選定的門徒傳播知識。他們的主要目的，是加速人類整體的靈性進化，並幫助個人達成自身的解脫。這個概念強調神智學中靈性成就的無私面向：進化的靈魂不只追求自身的終極安寧，而是奉獻自己，致力於一切有情眾生的福祉。這也彰顯了高深靈性生活核心的深厚利他精神，說明真正的開悟會帶來更大的普世服務能力與意願。",
+      "keyTerms": [
+        "解脫（Moksha）",
+        "大師（Adepts）與瑪哈特瑪（Mahatmas）",
+        "偉大白色兄弟會",
+        "靈性進化（整體性的）",
+        "服務人類",
+        "利他精神",
+        "更高的存在層面",
+        "微妙的引導"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "theosophy-q4-1",
+          "type": "multipleChoice",
+          "question": "許多已解脫的靈魂（大師）選擇做什麼？",
+          "options": [
+            "進入靜止的冥想狀態",
+            "立即投入新的肉身轉生",
+            "與人類保持聯繫，引導其靈性進化",
+            "忘記所有過往的經驗"
+          ],
+          "correctAnswer": "與人類保持聯繫，引導其靈性進化",
+          "explanation": "許多大師選擇與人類保持聯繫，從更高的層面工作，引導人類的靈性進化。"
+        },
+        {
+          "id": "theosophy-q4-2",
+          "type": "multipleChoice",
+          "question": "哪一個詞語描述引導人類的已解脫靈魂？",
+          "options": [
+            "迷失的靈魂",
+            "流浪者",
+            "大師（Adepts）或瑪哈特瑪（Mahatmas）",
+            "墮落的天使"
+          ],
+          "correctAnswer": "大師（Adepts）或瑪哈特瑪（Mahatmas）",
+          "explanation": "許多高度進化的靈魂，被稱為「大師」（Adepts）或「瑪哈特瑪」（Mahatmas，即偉大的靈魂），選擇與人類保持聯繫。"
+        },
+        {
+          "id": "theosophy-q4-3",
+          "type": "multipleChoice",
+          "question": "「偉大白色兄弟會」的主要目的是什麼？",
+          "options": [
+            "統治物質世界",
+            "加速人類整體的靈性進化",
+            "懲罰邪惡的靈魂",
+            "聚斂物質財富"
+          ],
+          "correctAnswer": "加速人類整體的靈性進化",
+          "explanation": "他們的主要目的，是加速人類整體的靈性進化，並幫助個人達成自身的解脫。"
+        },
+        {
+          "id": "theosophy-q4-4",
+          "type": "trueFalse",
+          "question": "大師會直接干預人類的自由意志。",
+          "correctAnswer": "false",
+          "explanation": "他們不直接干預人類的自由意志，而是啟發並提供微妙的引導。"
+        },
+        {
+          "id": "theosophy-q4-5",
+          "type": "trueFalse",
+          "question": "在神智學中，真正的開悟會使人渴望與人類隔絕。",
+          "correctAnswer": "false",
+          "explanation": "這彰顯了高深靈性生活核心的利他精神，真正的開悟帶來更大的普世服務能力與意願。"
+        },
+        {
+          "id": "theosophy-q4-6",
+          "type": "trueFalse",
+          "question": "「偉大白色兄弟會」的名稱指的是種族或性別的區別。",
+          "correctAnswer": "false",
+          "explanation": "「偉大白色兄弟會」是象徵性的詞彙，指他們靈性的純淨與普世的慈悲，超越種族與性別的界限。"
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "theosophy-mastery",
+    "title": "神智學精通測驗",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "theosophy-mt-q1",
+        "type": "multipleChoice",
+        "question": "神智學的死亡過程中，身體逐一瓦解的順序是什麼？",
+        "options": [
+          "乙太雙身，然後是肉體",
+          "肉體，然後是乙太雙身",
+          "星光體，然後是肉體",
+          "心智體，然後是乙太雙身"
+        ],
+        "correctAnswer": "肉體，然後是乙太雙身",
+        "explanation": "肉體先死亡，乙太雙身則在數小時或數日之內隨之消散。"
+      },
+      {
+        "id": "theosophy-mt-q2",
+        "type": "trueFalse",
+        "question": "「欲界」（星光界）是立即獲得靈性開悟的境界。",
+        "correctAnswer": "false",
+        "explanation": "在欲界（星光界），靈魂經歷欲望與情緒，卻已失去獲得滿足的肉體手段，這可能是淨化塵世執著的階段。"
+      },
+      {
+        "id": "theosophy-mt-q3",
+        "type": "multipleChoice",
+        "question": "神智學中的「天界」（Devachan）是什麼？",
+        "options": [
+          "肉體受苦之地",
+          "智識與靈性滿足的境界",
+          "轉世的層面",
+          "最低的星光亞層"
+        ],
+        "correctAnswer": "智識與靈性滿足的境界",
+        "explanation": "天界是一種喜樂、宛如夢境的智識與靈性滿足境界，靈魂在此體驗其最崇高志向的實現。"
+      },
+      {
+        "id": "theosophy-mt-q4",
+        "type": "matching",
+        "question": "請將神智學概念與其描述配對：",
+        "pairs": [
+          {
+            "left": "欲身",
+            "right": "星光體"
+          },
+          {
+            "left": "欲界",
+            "right": "星光界"
+          },
+          {
+            "left": "天界",
+            "right": "心智層面／靈性滿足的境界"
+          },
+          {
+            "left": "解脫",
+            "right": "脫離轉世"
+          }
+        ],
+        "correctAnswer": [
+          "欲身",
+          "星光體",
+          "欲界",
+          "星光界",
+          "天界",
+          "心智層面／靈性滿足的境界",
+          "解脫",
+          "脫離轉世"
+        ],
+        "explanation": "這些都是神智學來世教義中的關鍵概念。"
+      },
+      {
+        "id": "theosophy-mt-q5",
+        "type": "multipleChoice",
+        "question": "神智學如何理解業力？",
+        "options": [
+          "作為對罪行的神聖懲罰",
+          "作為宇宙中隨機的力量",
+          "作為因果的無私法則",
+          "作為出生時已注定的命運"
+        ],
+        "correctAnswer": "作為因果的無私法則",
+        "explanation": "業力被理解為因果的根本法則，每一個念頭、言語與行為，無論善惡，都必然帶來相應的回應。"
+      },
+      {
+        "id": "theosophy-mt-q6",
+        "type": "trueFalse",
+        "question": "在神智學中，轉世僅僅是對過往罪行的懲罰。",
+        "correctAnswer": "false",
+        "explanation": "轉世並非懲罰，而是必要的進化過程。每一世新的生命，都為靈魂提供獲取經驗、學習課題，並培養更高靈性品質的機會。"
+      },
+      {
+        "id": "theosophy-mt-q7",
+        "type": "multipleChoice",
+        "question": "解脫後選擇繼續與人類保持聯繫的高度進化靈魂，稱為什麼？",
+        "options": [
+          "幽靈",
+          "鬼魂",
+          "大師（Adepts）或瑪哈特瑪（Mahatmas）",
+          "星光投影"
+        ],
+        "correctAnswer": "大師（Adepts）或瑪哈特瑪（Mahatmas）",
+        "explanation": "許多高度進化的靈魂，被稱為「大師」（Adepts）或「瑪哈特瑪」（Mahatmas，即偉大的靈魂），選擇與人類保持聯繫。"
+      },
+      {
+        "id": "theosophy-mt-q8",
+        "type": "matching",
+        "question": "請將神智學的身體或層面與其對應的原理配對：",
+        "pairs": [
+          {
+            "left": "粗身（Sthula Sharira）",
+            "right": "肉體"
+          },
+          {
+            "left": "氣身（Linga Sharira）",
+            "right": "乙太雙身"
+          },
+          {
+            "left": "欲身（Kama Rupa）",
+            "right": "星光體"
+          },
+          {
+            "left": "心智層面（Manasic）",
+            "right": "心智層面（天界）"
+          }
+        ],
+        "correctAnswer": [
+          "粗身（Sthula Sharira）",
+          "肉體",
+          "氣身（Linga Sharira）",
+          "乙太雙身",
+          "欲身（Kama Rupa）",
+          "星光體",
+          "心智層面（Manasic）",
+          "心智層面（天界）"
+        ],
+        "explanation": "這些是神智學中的「原理」或「身體」，以及它們對應的存在層面。"
+      }
+    ]
+  }
+}

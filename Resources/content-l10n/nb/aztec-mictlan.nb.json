@@ -1,0 +1,523 @@
+{
+  "id": "aztec-mictlan",
+  "name": "Aztekisk Mictlan",
+  "description": "Utforsk det aztekiske synet på døden som en kosmisk nødvendighet, der skjebnen avgjøres av hvordan man døde. Det fører til krigerparadiset, Tlalocan eller den fireårige reisen til Mictlan.",
+  "icon": "skull",
+  "color": "#800020",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "aztec-intro",
+      "title": "Aztekisk Mictlan: Det kjøttløse landet",
+      "order": 1,
+      "content": "Aztekerne så ikke på døden som en moralsk dom, men som en kosmisk nødvendighet, en integrert del av universets sykliske natur der skapelse og ødeleggelse veksler. For dem var døden ikke en slutt, men en forvandling, et nødvendig steg i den kontinuerlige strømmen av tilværelse. Det innebar at menneskers handlinger i livet, selv om de var viktige for samfunnets harmoni, ikke direkte bestemte skjebnen etter døden. Avgjørende var hvordan man døde, ikke hvordan man levde. Denne særegne vektleggingen av dødens omstendigheter viser aztekernes tro på forutbestemmelse når det gjelder hva som skjer etter døden. Krigere som falt i kamp, enten på slagmarken eller på offersteinen, fikk det mest prestisjefylte hinsidige livet. De ble med i solens østlige palass, kalt Tonatiuhichan, og fulgte solskiven fra daggry til middag i en strålende, evig kamp ved solguden side. Etter fire år ble de ærede krigerne ifølge troen forvandlet til kolibrier, sommerfugler eller andre kostbare fugler, og kunne besøke jorden og suge nektar fra blomstene. Kvinner som døde i barsel, ansett for å være like modige og sterke som krigerne på grunn av kampen mellom liv og død de sto i, ble guddommelige Cihuateteo, 'guddommelige kvinner'. De skulle eskortere solen fra zenit ved middag til nedgangen i vest. Deres natur var imidlertid todelt. De var mektige, men de ble også knyttet til veikryss om natten, og de kunne vende tilbake til jorden på bestemte dager som varsler, ofte ondsinnede, som brakte uflaks eller sykdom, særlig til barn. Denne dualiteten speiler aztekernes forståelse av kosmiske krefter, der selv hellige vesener kan ha både gode og farlige sider.",
+      "keyTerms": [
+        "Mictlan",
+        "Cihuateteo",
+        "Tlalocan",
+        "Mictlantecuhtli",
+        "Kosmisk nødvendighet",
+        "Tonatiuhichan",
+        "Dualitet"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q1-1",
+          "type": "multipleChoice",
+          "question": "Hva avgjorde hovedsakelig hvor en azteker havnet etter døden?",
+          "options": [
+            "Rikdommen sin",
+            "Hvordan vedkommende levde",
+            "Hvordan vedkommende døde",
+            "Den sosiale stillingen sin"
+          ],
+          "correctAnswer": "Hvordan vedkommende døde",
+          "explanation": "Hvordan man døde, ikke hvordan man levde, avgjorde hvor man havnet etter døden."
+        },
+        {
+          "id": "aztec-q1-2",
+          "type": "trueFalse",
+          "question": "Aztekerne mente at kvinner som døde i barsel ble velvillige ånder som alltid brakte lykke.",
+          "correctAnswer": "false",
+          "explanation": "Kvinner som døde i barsel ble guddommelige Cihuateteo, som til tider vendte tilbake til jorden som varsler, og disse kunne være negative."
+        },
+        {
+          "id": "aztec-q1-3",
+          "type": "multipleChoice",
+          "question": "Hva skjedde med krigere som falt i kamp, etter fire år i Tonatiuhichan?",
+          "options": [
+            "De ble født på nytt som mennesker",
+            "De løste seg opp i Mictlan",
+            "De ble forvandlet til kolibrier eller sommerfugler",
+            "De ble til stjerner"
+          ],
+          "correctAnswer": "De ble forvandlet til kolibrier eller sommerfugler",
+          "explanation": "Etter fire år ble de ærede krigerne ifølge troen forvandlet til kolibrier, sommerfugler eller andre kostbare fugler."
+        },
+        {
+          "id": "aztec-q1-4",
+          "type": "trueFalse",
+          "question": "Aztekerne så på døden som en moralsk dom over livet som var levd.",
+          "correctAnswer": "false",
+          "explanation": "Aztekerne så ikke på døden som en moralsk dom, men som en kosmisk nødvendighet, en integrert del av universets syklus."
+        },
+        {
+          "id": "aztec-q1-5",
+          "type": "multipleChoice",
+          "question": "Når fulgte krigerne solen?",
+          "options": [
+            "Fra solnedgang til soloppgang",
+            "Fra daggry til middag",
+            "Fra middag til solnedgang",
+            "Hele dagen"
+          ],
+          "correctAnswer": "Fra daggry til middag",
+          "explanation": "De ble med i solens østlige palass, Tonatiuhichan, og fulgte solskiven fra daggry til middag."
+        },
+        {
+          "id": "aztec-q1-6",
+          "type": "trueFalse",
+          "question": "Cihuateteo var alltid velvillige ånder.",
+          "correctAnswer": "false",
+          "explanation": "Selv om de var mektige, ble de også knyttet til veikryss om natten og vendte til tider tilbake til jorden på bestemte dager som varsler, ofte ondsinnede."
+        }
+      ]
+    },
+    {
+      "id": "aztec-tlalocan",
+      "title": "Tlalocan: Fjellparadiset",
+      "order": 2,
+      "content": "For dem som hadde et nært forhold til vann, eller hvis død var direkte forårsaket av det, ventet et annet og like ettertraktet hinsidig liv: Tlalocan. Dette livlige og frodige paradiset ble styrt av Tlaloc, aztekernes gud for regn, lyn og jordisk fruktbarhet. Personer som ble tatt av Tlaloc, enten ved drukning, ved å bli truffet av lyn, ved å dø av vannrelaterte sykdommer som vattsott, spedalskhet eller gikt, eller til og med ved å dø av hudsykdommer eller etter å ha spist mugne matvarer, fikk adgang til hans rike. Tlalocan ble forestilt seg som et rike med evig vår, en skarp kontrast til det ofte harde klimaet på høylandet. Det var et sted med uendelig overflod, der vakre blomster blomstret hele året og utallige sommerfugler fløy over grønne landskap. Mais, grunnlaget for aztekisk liv, vokste høyt og rikelig uten at det måtte sås eller dyrkes, og det symboliserte fullkommen fruktbarhet og letthet. Alle slags matvarer dukket opp av seg selv, slik at det aldri var mangel på mat. I motsetning til den strabasiøse reisen til Mictlan ga Tlalocan en umiddelbar og glad tilværelse, en tilstand av evig tilfredshet og sanselig glede for dem som var så heldige å bli valgt av Tlaloc. Tlalocans frodighet og letthet understreker aztekernes ærefrykt for vann som en livgivende kraft, og den særlige stillingen de som døde i nær tilknytning til vann fikk. Det var et paradis som speilet den idealiserte landbruksfruktbarheten som holdt deres sivilisasjon i live.",
+      "keyTerms": [
+        "Tlaloc",
+        "Tlalocan",
+        "Evig vår",
+        "Vanndødsfall",
+        "Fruktbarhet",
+        "Overflod"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvem kom inn i Tlalocan?",
+          "options": [
+            "Krigere som døde i kamp",
+            "Kvinner som døde i barsel",
+            "De som døde av vannrelaterte årsaker",
+            "Alle som levde et dydig liv"
+          ],
+          "correctAnswer": "De som døde av vannrelaterte årsaker",
+          "explanation": "De som ble tatt av Tlaloc, ved drukning, lyn eller vannrelaterte sykdommer, kom inn i fjellparadiset Tlalocan."
+        },
+        {
+          "id": "aztec-q2-2",
+          "type": "trueFalse",
+          "question": "Tlalocan var et hardt og karrig land.",
+          "correctAnswer": "false",
+          "explanation": "Her ga evig vår uendelig med blomster og sommerfugler. Mais vokste høyt uten såing, og alle slags matvarer dukket opp av seg selv."
+        },
+        {
+          "id": "aztec-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvilken gud styrte Tlalocan?",
+          "options": [
+            "Huitzilopochtli",
+            "Quetzalcoatl",
+            "Tlaloc",
+            "Mictlantecuhtli"
+          ],
+          "correctAnswer": "Tlaloc",
+          "explanation": "Dette livlige og frodige paradiset ble styrt av Tlaloc, aztekernes gud for regn, lyn og jordisk fruktbarhet."
+        },
+        {
+          "id": "aztec-q2-4",
+          "type": "trueFalse",
+          "question": "Å komme inn i Tlalocan krevde en lang og vanskelig reise.",
+          "correctAnswer": "false",
+          "explanation": "I motsetning til den strabasiøse reisen til Mictlan ga Tlalocan en umiddelbar og glad tilværelse."
+        },
+        {
+          "id": "aztec-q2-5",
+          "type": "multipleChoice",
+          "question": "Hvilken av disse var en måte å bli tatt av Tlaloc på?",
+          "options": [
+            "Å dø i kamp",
+            "Å bli truffet av lyn",
+            "Alderdom",
+            "Barsel"
+          ],
+          "correctAnswer": "Å bli truffet av lyn",
+          "explanation": "Personer som ble tatt av Tlaloc, ved drukning, ved å bli truffet av lyn eller vannrelaterte sykdommer."
+        },
+        {
+          "id": "aztec-q2-6",
+          "type": "trueFalse",
+          "question": "I Tlalocan vokste mais høyt uten at det måtte sås eller dyrkes.",
+          "correctAnswer": "true",
+          "explanation": "Mais, grunnlaget for aztekisk liv, vokste høyt og rikelig uten at det måtte sås eller dyrkes, og det symboliserte fullkommen fruktbarhet."
+        }
+      ]
+    },
+    {
+      "id": "aztec-mictlan-journey-1",
+      "title": "Reisen til Mictlan: De første nivåene",
+      "order": 3,
+      "content": "For de aller fleste aztekere som døde av vanlige årsaker, som sykdom, alderdom eller døden utenfor offerritualene, var det endelige målet Mictlan, 'de kjøttløses sted'. Denne underverdenen var ikke et straffested for synder, men et nøytralt rike, en nødvendig siste hvilested. Reisen til Mictlan var strabasiøs og lang. Den varte i fire år, og den døde sjelen måtte gjennom ni farefulle nivåer med prøvelser og utfordringer. Herskerne over Mictlan var de skremmende gudene Mictlantecuhtli, Mictlans herre, avbildet med et hodeskalleansikt eller med leveren fram, og hans gemal Mictlancihuatl, Mictlans frue. Deres nærvær understreket den stramme, skjelettaktige naturen i dette riket. Det første nivået på den skremmende reisen var Itzcuintlan, som betyr 'hundenes sted'. Her kom sjelene til den brede og urolige elven Chicunauhco. For å komme over denne mektige hindringen var hjelp fra en bestemt følgesvenn avgjørende: en rød eller gul hund. Disse hundene, som ofte ble gravlagt sammen med den døde for å være veiledere i hinsidighetens liv, ble antatt å kunne se den usynlige elven og bære sjelen over på ryggen. Uten en slik følgesvenn var overgangen umulig, og sjelen ble stående fast. Det andre nivået bød på en helt annen type fare: Tepeme Monamictlan, 'der fjellene støter sammen'. I dette skremmende landskapet måtte sjelene tidsbestemme passasjen sin nøyaktig mellom to enorme fjell som stadig kolliderte og truet med å knuse alt som ble fanget mellom dem. Dette nivået representerte jordens knusende krefter og behovet for presisjon og rask tenkning, selv i hinsidigheten. Hvert nivå i Mictlan var laget for å fjerne restene av den jordiske tilværelsen og gjøre sjelen klar for sin endelige oppløsning.",
+      "keyTerms": [
+        "Mictlan",
+        "Mictlantecuhtli",
+        "Mictlancihuatl",
+        "Itzcuintlan",
+        "Chicunauhco",
+        "Tepeme Monamictlan",
+        "Ni nivåer",
+        "Vanlige dødsfall"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvor lang tid tok reisen til Mictlan?",
+          "options": [
+            "Ett år",
+            "To år",
+            "Fire år",
+            "Ti år"
+          ],
+          "correctAnswer": "Fire år",
+          "explanation": "Reisen tok fire år gjennom ni nivåer med prøvelser."
+        },
+        {
+          "id": "aztec-q3-2",
+          "type": "trueFalse",
+          "question": "Mictlan var et straffested for moralske feil.",
+          "correctAnswer": "false",
+          "explanation": "Dette var ikke straff, men rett og slett bestemmelsesstedet for vanlige dødsfall."
+        },
+        {
+          "id": "aztec-q3-3",
+          "type": "multipleChoice",
+          "question": "Hva het den brede elven sjelene måtte krysse i Itzcuintlan?",
+          "options": [
+            "Xibalba",
+            "Acheron",
+            "Chicunauhco",
+            "Styx"
+          ],
+          "correctAnswer": "Chicunauhco",
+          "explanation": "Det første nivået var Itzcuintlan ('hundenes sted'), der sjelen kom til den brede elven Chicunauhco."
+        },
+        {
+          "id": "aztec-q3-4",
+          "type": "trueFalse",
+          "question": "Røde eller gule hunder var de eneste dyrene som kunne hjelpe sjelene over elven.",
+          "correctAnswer": "true",
+          "explanation": "For å komme over denne mektige hindringen var hjelp fra en bestemt følgesvenn avgjørende: en rød eller gul hund."
+        },
+        {
+          "id": "aztec-q3-5",
+          "type": "multipleChoice",
+          "question": "Hva skjedde ved Tepeme Monamictlan?",
+          "options": [
+            "Sjelene ble dømt av Mictlantecuhtli",
+            "Sjelene måtte passere mellom fjell som kolliderte",
+            "Sjelene fant evig hvile",
+            "Sjelene ble forvandlet til dyr"
+          ],
+          "correctAnswer": "Sjelene måtte passere mellom fjell som kolliderte",
+          "explanation": "I dette skremmende landskapet måtte sjelene tidsbestemme passasjen sin nøyaktig mellom to enorme fjell som stadig kolliderte."
+        },
+        {
+          "id": "aztec-q3-6",
+          "type": "trueFalse",
+          "question": "Hvert nivå i Mictlan var laget for å fjerne restene av den jordiske tilværelsen.",
+          "correctAnswer": "true",
+          "explanation": "Hvert nivå i Mictlan var laget for å fjerne restene av den jordiske tilværelsen og gjøre sjelen klar for sin endelige oppløsning."
+        }
+      ]
+    },
+    {
+      "id": "aztec-mictlan-journey-2",
+      "title": "Reisen til Mictlan: De midtre nivåene",
+      "order": 4,
+      "content": "Mens sjelene fortsatte den strabasiøse ferden gjennom de midtre nivåene i Mictlan, ble prøvelsene stadig mer abstrakte og krevende, og de var laget for å fjerne ethvert gjenværende jordisk bånd. Det tredje nivået var Iztepeme, kjent som 'Obsidiankniv-fjellet'. Her var stien ikke bare vanskelig å ferdes, men den var kantet av usynlige obsidianblad som stadig skar opp og flådde den åndelige kroppen til sjelene som passerte. Denne prøvelsen representerte at det fysiske legemet ble revet bort, og smerten knyttet til tapet av det. Deretter kom sjelene inn i Cehueloyan, 'der vinden skjærer som knivblad'. Denne iskalde og øde regionen var preget av bitende kalde vinder, som ofte ble beskrevet som bærere av skarpe obsidianflis, og som uten nåde flådde og plaget sjeler som ikke fant noe ly eller vern. Dette nivået symboliserte underverdenens ubarmhjertige og skjærende natur, der selv luften var fiendtlig. Det femte nivået var Pancuetlacayan, 'der man flyr som en pil'. Det ble framstilt som en vid og øde ørken, der sjelene mistet all kontroll over bevegelsene sine. De ble helt vinddrevne, kastet hit og dit av usynlige krefter, og de kunne ikke styre sin egen kurs. Dette stadiet representerte det fullstendige tapet av individuell handlefrihet og overgivelsen til Mictlans overveldende makt. Til slutt møtte sjelene Teocoylqualoa, 'der udyr sluker hjerter'. På dette skremmende stadiet vandret jaguarer og andre monstrøse, skyggeaktige skapninger omkring og forsøkte å sluke det åndelige hjertet, 'teyolia', som i aztekisk tro var sete for følelser, bevissthet og individuelt vesen. Denne prøvelsen var et direkte angrep på kjernen av sjelens identitet og symboliserte den endelige avskrellingen av individualiteten før den endelige oppløsningen. Hvert av de midtre nivåene brøt sjelen gradvis ned og forberedte den på sin endelige skjebne i Chicunamictlan.",
+      "keyTerms": [
+        "Iztepeme",
+        "Cehueloyan",
+        "Pancuetlacayan",
+        "Teocoylqualoa",
+        "Teyolia",
+        "Obsidianblad",
+        "Tap av handlefrihet"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q4-1",
+          "type": "multipleChoice",
+          "question": "Hva skjedde med sjelene i Iztepeme?",
+          "options": [
+            "De fant evig hvile",
+            "De ble skåret opp av usynlige obsidianblad",
+            "De ble forvandlet til dyr",
+            "De fikk ønsker oppfylt"
+          ],
+          "correctAnswer": "De ble skåret opp av usynlige obsidianblad",
+          "explanation": "Iztepeme ('Obsidiankniv-fjellet'): en sti kantet av usynlige obsidianblad som skar opp den åndelige kroppen med hvert skritt."
+        },
+        {
+          "id": "aztec-q4-2",
+          "type": "trueFalse",
+          "question": "I Teocoylqualoa fant sjelene trygt ly mot alle skapninger.",
+          "correctAnswer": "false",
+          "explanation": "I Teocoylqualoa ('der udyr sluker hjerter') forsøkte jaguarer og monstrøse skapninger å sluke det åndelige hjertet."
+        },
+        {
+          "id": "aztec-q4-3",
+          "type": "multipleChoice",
+          "question": "Hva kjennetegnet Cehueloyan?",
+          "options": [
+            "Varme kilder og hager",
+            "Iskalde vinder med obsidianflis",
+            "Tette skoger",
+            "Stille, fredelige sletter"
+          ],
+          "correctAnswer": "Iskalde vinder med obsidianflis",
+          "explanation": "Deretter kom Cehueloyan ('der vinden skjærer som knivblad'), med iskalde vinder som bar obsidianflis og flådde sjeler som ikke fant ly."
+        },
+        {
+          "id": "aztec-q4-4",
+          "type": "trueFalse",
+          "question": "I Pancuetlacayan hadde sjelene full kontroll over bevegelsene sine.",
+          "correctAnswer": "false",
+          "explanation": "Det ble framstilt som en vid og øde ørken, der sjelene mistet all kontroll over bevegelsene sine."
+        },
+        {
+          "id": "aztec-q4-5",
+          "type": "multipleChoice",
+          "question": "Hva forsøkte jaguarene å sluke i Teocoylqualoa?",
+          "options": [
+            "Sjelens minner",
+            "Den fysiske kroppen",
+            "Det åndelige hjertet (teyolia)",
+            "Sjelens navn"
+          ],
+          "correctAnswer": "Det åndelige hjertet (teyolia)",
+          "explanation": "Jaguarer og andre monstrøse, skyggeaktige skapninger vandret omkring og forsøkte å sluke det åndelige hjertet, 'teyolia'."
+        },
+        {
+          "id": "aztec-q4-6",
+          "type": "trueFalse",
+          "question": "De midtre nivåene i Mictlan representerte et økende tap av individuell handlefrihet.",
+          "correctAnswer": "true",
+          "explanation": "Dette stadiet representerte det fullstendige tapet av individuell handlefrihet og overgivelsen til Mictlans overveldende makt."
+        }
+      ]
+    },
+    {
+      "id": "aztec-mictlan-final",
+      "title": "Reisen til Mictlan: De siste nivåene og oppløsningen",
+      "order": 5,
+      "content": "De nest siste stadiene av den fireårige reisen gjennom Mictlan førte sjelene fram til deres endelige bestemmelse. Det sjette nivået var Teocuitlauia, et sted med ekstrem kulde og mørke, der sjelene møtte 'den svarte lagunen' eller 'innsjøen med råtnende vann', en stor, mørk vannmasse. Det sjuende nivået var Itzmiquitlatoac, der skyggeaktige, skjelettlignende figurer forfulgte sjelene og stadig forsøkte å fange dem. Dette representerte de siste restene av jordisk frykt og tilknytning. Det åttende stadiet var Apanohuaia, 'der man krysser vann'. Det var en bred og farefull elv, som ikke bare var vidstrakt, men også full av øgler og monstrøse skapninger som gjorde sjelens passasje enda vanskeligere. Til tross for de vedvarende prøvelsene var det niende og siste stedet før den endelige bestemmelsen Xochitonal, som betyr 'å ha blomster er ens skjebne'. Paradoksalt nok ble dette, etter å ha utholdt store lidelser og gjennomgått avskrellingen, framstilt som en kort og fredfull pause, et nivå prydet med blomster som ga et øyeblikk av hvile og skjønnhet. Denne midlertidige lettelsen før slutten fungerte som en siste renselse, et øyeblikk av ro før den endelige oppløsningen. Etter fire års ustanselig reise og renselse nådde sjelene endelig Chicunamictlan, 'det niende stedet for de kjøttløse'. Dette var den innerste og mørkeste delen av underverdenen, selve tronsalen til Mictlantecuhtli og Mictlancihuatl. Ved ankomsten framla de utmattede sjelene tilbudene som var gravlagt sammen med dem under begravelsen på jorden, bunter av papir, jadeperler, copalrøkelse eller til og med mat, som en siste hyllest til dødens herskere. Med disse tilbudene ga Mictlantecuhtli, dødens herre, dem endelig hvile. Denne hvilen var imidlertid ikke et evig paradis eller et rike med individuell salighet. Den betydde i stedet fullstendig oppløsning, at sjelen ble ett med Mictlans dype mørke og smeltet sammen med underverdenens vesen. Tilstanden var verken preget av lidelse eller glede, bare en avslutning, et opphør av individuell bevissthet og eksistens. For aztekerne ble dette ikke sett på som en tragisk slutt, men som en naturlig og fullstendig forvandling, en endelig tilbakevending til den opprinnelige kosmiske substansen. Det var den ytterste fullendelsen av livets og dødens syklus, og en vesentlig del av universets store plan.",
+      "keyTerms": [
+        "Teocuitlauia",
+        "Itzmiquitlatoac",
+        "Apanohuaia",
+        "Xochitonal",
+        "Chicunamictlan",
+        "Mictlantecuhtli",
+        "Oppløsning",
+        "Fullendelse",
+        "Tilbud"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "aztec-q5-1",
+          "type": "multipleChoice",
+          "question": "Hva var det siste stadiet på reisen til Mictlan?",
+          "options": [
+            "En elv av ild",
+            "Chicunamictlan, Mictlantecuhtlis tronsal",
+            "Et lysparadis",
+            "Reinkarnasjon"
+          ],
+          "correctAnswer": "Chicunamictlan, Mictlantecuhtlis tronsal",
+          "explanation": "Da sjelene endelig nådde Mictlantecuhtlis tronsal, framla de tilbudene som var gravlagt med dem ... og fikk endelig hvile."
+        },
+        {
+          "id": "aztec-q5-2",
+          "type": "trueFalse",
+          "question": "Den endelige hvilen i Mictlan var en tilstand av evig lidelse.",
+          "correctAnswer": "false",
+          "explanation": "Hvilen betydde oppløsning: å bli ett med mørket, verken lidelse eller glede, bare et opphør."
+        },
+        {
+          "id": "aztec-q5-3",
+          "type": "multipleChoice",
+          "question": "Hva var det lille fredelige nivået før den siste nedstigningen?",
+          "options": [
+            "Itzcuintlan",
+            "Cehueloyan",
+            "Xochitonal",
+            "Apanohuaia"
+          ],
+          "correctAnswer": "Xochitonal",
+          "explanation": "Paradoksalt nok var neste nivå Xochitonal ('å ha blomster er ens skjebne'), et fredelig nivå med blomster og hvile før den siste nedstigningen."
+        },
+        {
+          "id": "aztec-q5-4",
+          "type": "trueFalse",
+          "question": "Sjelene framla tilbud til Mictlantecuhtli da de nådde Chicunamictlan.",
+          "correctAnswer": "true",
+          "explanation": "Ved ankomsten framla de utmattede sjelene tilbudene som var gravlagt med dem under begravelsen på jorden."
+        },
+        {
+          "id": "aztec-q5-5",
+          "type": "multipleChoice",
+          "question": "Hva betydde 'endelig hvile' i Mictlan?",
+          "options": [
+            "Et evig paradis",
+            "Reinkarnasjon",
+            "Fullstendig oppløsning og å smelte sammen med mørket",
+            "Å bli en gud"
+          ],
+          "correctAnswer": "Fullstendig oppløsning og å smelte sammen med mørket",
+          "explanation": "Denne hvilen var verken et evig paradis eller et rike med individuell salighet. Den betydde fullstendig oppløsning."
+        },
+        {
+          "id": "aztec-q5-6",
+          "type": "trueFalse",
+          "question": "Aztekerne så på oppløsningen i Mictlan som en tragisk slutt.",
+          "correctAnswer": "false",
+          "explanation": "For aztekerne ble dette ikke sett på som en tragisk slutt, men som en naturlig og fullstendig forvandling."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "aztec-mastery",
+    "title": "Aztekisk Mictlan: Mestringsprøve",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "aztec-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hva avgjorde hvor en azteker havnet etter døden?",
+        "options": [
+          "Moralsk oppførsel i livet",
+          "Omstendighetene rundt døden",
+          "Slektslinje",
+          "Ofringer til gudene"
+        ],
+        "correctAnswer": "Omstendighetene rundt døden",
+        "explanation": "Hvordan man døde, ikke hvordan man levde, avgjorde hvor man havnet etter døden."
+      },
+      {
+        "id": "aztec-mt-q2",
+        "type": "trueFalse",
+        "question": "Tlalocan var et rike med evig kulde og mørke.",
+        "correctAnswer": "false",
+        "explanation": "Tlalocan var et fjellparadis med evig vår."
+      },
+      {
+        "id": "aztec-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hva var hensikten med å gravlegge en rød eller gul hund sammen med den døde på reisen til Mictlan?",
+        "options": [
+          "Som offer til Mictlantecuhtli",
+          "For å gi selskap",
+          "For å hjelpe sjelen over Chicunauhco",
+          "For å holde onde ånder borte"
+        ],
+        "correctAnswer": "For å hjelpe sjelen over Chicunauhco",
+        "explanation": "Bare med hjelp av en rød eller gul hund ... kunne de komme over."
+      },
+      {
+        "id": "aztec-mt-q4",
+        "type": "matching",
+        "question": "Par det aztekiske hinsidige begrepet med beskrivelsen:",
+        "pairs": [
+          {
+            "left": "Cihuateteo",
+            "right": "Kvinner som døde i barsel"
+          },
+          {
+            "left": "Tlalocan",
+            "right": "Paradis for vannrelaterte dødsfall"
+          },
+          {
+            "left": "Itzcuintlan",
+            "right": "Første nivå i Mictlan, med hunder"
+          },
+          {
+            "left": "Chicunamictlan",
+            "right": "Niende og siste nivå i Mictlan"
+          }
+        ],
+        "correctAnswer": [
+          "Cihuateteo",
+          "Kvinner som døde i barsel",
+          "Tlalocan",
+          "Paradis for vannrelaterte dødsfall",
+          "Itzcuintlan",
+          "Første nivå i Mictlan, med hunder",
+          "Chicunamictlan",
+          "Niende og siste nivå i Mictlan"
+        ],
+        "explanation": "Dette er sentrale elementer i den aztekiske troen på hinsidigheten."
+      },
+      {
+        "id": "aztec-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvilket nivå i Mictlan innebar at sjelene ble skåret opp av usynlige obsidianblad?",
+        "options": [
+          "Tepeme Monamictlan",
+          "Iztepeme",
+          "Pancuetlacayan",
+          "Xochitonal"
+        ],
+        "correctAnswer": "Iztepeme",
+        "explanation": "Det tredje nivået var Iztepeme, kjent som 'Obsidiankniv-fjellet'. Her var stien kantet av usynlige obsidianblad som stadig skar opp og flådde den åndelige kroppen til sjelene som passerte."
+      },
+      {
+        "id": "aztec-mt-q6",
+        "type": "trueFalse",
+        "question": "Aztekerne så på døden primært som en moralsk dom over hvordan man levde.",
+        "correctAnswer": "false",
+        "explanation": "Aztekerne så ikke på døden som en moralsk dom, men som en kosmisk nødvendighet."
+      },
+      {
+        "id": "aztec-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hva var den endelige skjebnen for sjelene som nådde Chicunamictlan?",
+        "options": [
+          "Reinkarnasjon i et nytt liv",
+          "Evig salighet i et himmelsk paradis",
+          "Oppløsning og å bli ett med mørket",
+          "Å tjene som følgesvenner for solguden"
+        ],
+        "correctAnswer": "Oppløsning og å bli ett med mørket",
+        "explanation": "Hvilen betydde fullstendig oppløsning, at sjelen ble ett med Mictlans dype mørke og smeltet sammen med underverdenens vesen."
+      },
+      {
+        "id": "aztec-mt-q8",
+        "type": "multipleChoice",
+        "question": "Hvilken av disse var IKKE en dødsårsak som førte til Tlalocan?",
+        "options": [
+          "Drukning",
+          "Å bli truffet av lyn",
+          "Alderdom",
+          "Vannrelaterte sykdommer"
+        ],
+        "correctAnswer": "Alderdom",
+        "explanation": "De som ble tatt av Tlaloc, ved drukning, lyn eller vannrelaterte sykdommer ..."
+      }
+    ]
+  }
+}

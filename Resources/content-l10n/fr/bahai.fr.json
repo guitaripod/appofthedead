@@ -1,0 +1,544 @@
+{
+  "id": "bahai",
+  "name": "Baháʼí",
+  "description": "Découvrez la conception de la mort dans la foi baháʼíe, comme une naissance vers une existence plus grande, une progression infinie à travers les mondes spirituels, et le paradis et l'enfer compris comme des états de proximité ou d'éloignement de Dieu.",
+  "icon": "nine_pointed_star",
+  "color": "#FFC0CB",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "bahai-intro",
+      "title": "Baháʼí : la mort, messagère de joie et naissance spirituelle",
+      "order": 1,
+      "content": "La foi baháʼíe propose une conception singulière et profonde de la mort, qu'elle ne voit pas comme une fin, mais comme une naissance vers une existence plus grande et éternelle. La vie terrestre est comparée à un utérus, période nécessaire de préparation et de développement de l'âme avant son passage vers le monde suivant. Tout comme le fœtus développe dans l'utérus les organes et les capacités indispensables à sa vie dans le monde physique, l'âme humaine, dans cette existence terrestre, est destinée à cultiver et à affiner des qualités spirituelles. Ces vertus, telles que l'amour, la justice, la compassion, l'honnêteté, la véracité, la fiabilité et le détachement des choses matérielles, ne sont pas de simples règles éthiques : elles sont considérées comme des « outils » spirituels essentiels, des capacités indispensables. Elles constituent la véritable « richesse » de l'âme et influencent directement sa capacité à s'épanouir et à progresser dans les royaumes purement spirituels après la mort. La mort est perçue comme une libération de l'âme hors des limites et des contraintes du corps physique, un passage du monde de la forme au monde de l'esprit. Bahá’u’lláh, le Prophète-Fondateur de la foi baháʼíe, a exprimé cette perspective avec éloquence en déclarant : « J'ai fait de la mort un messager de joie pour toi. Pourquoi t'affliges-tu ? » Cela signifie que le deuil naturel pour les défunts est reconnu, mais qu'il doit être tempéré par la compréhension de leur libération spirituelle et du commencement d'un voyage magnifique et infini. Dès la conception, l'âme est créée et entreprend son voyage ; elle utilise la vie terrestre pour cultiver et affiner ces attributs spirituels, qui sont cruciaux pour son avancement et son épanouissement dans le royaume suivant, purement spirituel. Le corps physique n'est que l'instrument par lequel l'âme s'exprime en ce monde, et sa cessation permet à l'âme de poursuivre son voyage sans entraves.",
+      "keyTerms": [
+        "Naissance spirituelle",
+        "Analogie de l'utérus",
+        "Qualités spirituelles",
+        "Libération de l'âme",
+        "Bahá’u’lláh",
+        "Messagère de joie",
+        "Outils spirituels"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q1-1",
+          "type": "multipleChoice",
+          "question": "Comment la foi baháʼíe considère-t-elle principalement la mort ?",
+          "options": [
+            "Comme une fin de l'existence",
+            "Comme une punition pour les péchés",
+            "Comme une naissance vers une existence plus grande",
+            "Comme un sommeil profond"
+          ],
+          "correctAnswer": "Comme une naissance vers une existence plus grande",
+          "explanation": "La foi baháʼíe voit la mort comme une naissance vers une existence plus grande et éternelle, une libération de l'âme hors des limites du corps physique."
+        },
+        {
+          "id": "bahai-q1-2",
+          "type": "trueFalse",
+          "question": "Dans la foi baháʼíe, la vie terrestre est considérée comme une période de punition.",
+          "correctAnswer": "false",
+          "explanation": "La vie terrestre est comparée à un utérus, période nécessaire de préparation et de développement de l'âme avant son passage vers le monde suivant."
+        },
+        {
+          "id": "bahai-q1-3",
+          "type": "multipleChoice",
+          "question": "Qu'est-ce qui est considéré comme la « véritable richesse » de l'âme pour son voyage dans le monde suivant ?",
+          "options": [
+            "Les biens matériels",
+            "Les qualités spirituelles cultivées dans cette vie",
+            "La beauté physique",
+            "Le statut social"
+          ],
+          "correctAnswer": "Les qualités spirituelles cultivées dans cette vie",
+          "explanation": "Des qualités spirituelles comme l'amour, la justice, la compassion, l'honnêteté et la véracité sont considérées comme des « outils » spirituels essentiels, qui constituent la véritable « richesse » de l'âme."
+        },
+        {
+          "id": "bahai-q1-4",
+          "type": "trueFalse",
+          "question": "Bahá’u’lláh a décrit la mort comme une « messagère de joie » dans les écrits baháʼís.",
+          "correctAnswer": "true",
+          "explanation": "Bahá’u’lláh, le Prophète-Fondateur de la foi baháʼíe, a déclaré : « J'ai fait de la mort un messager de joie pour toi. Pourquoi t'affliges-tu ? »"
+        },
+        {
+          "id": "bahai-q1-5",
+          "type": "multipleChoice",
+          "question": "Selon la foi baháʼíe, à quel moment l'âme entreprend-elle son voyage ?",
+          "options": [
+            "À la naissance",
+            "Au moment de la conception",
+            "À l'âge de la maturité spirituelle (15 ans)",
+            "Lorsqu'on proclame sa foi"
+          ],
+          "correctAnswer": "Au moment de la conception",
+          "explanation": "Dès la conception, l'âme est créée et entreprend son voyage, en utilisant la vie terrestre pour cultiver et affiner ses attributs spirituels."
+        },
+        {
+          "id": "bahai-q1-6",
+          "type": "trueFalse",
+          "question": "Dans les enseignements baháʼís, le corps physique est considéré comme plus important que l'âme.",
+          "correctAnswer": "false",
+          "explanation": "Le corps physique n'est que l'instrument par lequel l'âme s'exprime en ce monde, et sa cessation permet à l'âme de poursuivre son voyage sans entraves."
+        }
+      ]
+    },
+    {
+      "id": "bahai-spiritual-worlds",
+      "title": "Les mondes spirituels : progrès infini et mystères dévoilés",
+      "order": 2,
+      "content": "Les enseignements baháʼís décrivent l'au-delà comme une progression infinie à travers différents mondes spirituels, plutôt que comme une destination unique et figée. Ce voyage est celui d'une croissance continue et d'une proximité toujours plus grande avec Dieu. Il n'existe aucune limite ultime à l'avancement de l'âme ; celle-ci continue de déployer ses capacités spirituelles latentes et d'approfondir sa compréhension des mystères divins pendant toute l'éternité. Après la mort, l'âme se défait des limites du temps et de l'espace, qui sont propres au monde matériel. Elle entre dans un royaume où la compréhension ne dépend plus de la perception sensorielle, mais de l'intuition et de l'illumination spirituelles. Les mondes spirituels ne sont pas des lieux physiques au sens où nous l'entendons dans l'univers matériel ; ce sont plutôt des royaumes de conscience, de connaissance et d'attributs divins. La condition de l'âme dans le monde suivant est déterminée par le développement spirituel qu'elle a atteint pendant sa vie terrestre. Plus les vertus cultivées sont nombreuses et plus l'on a vécu près de la volonté de Dieu, plus grandes sont les capacités de progrès et de joie dans les royaumes spirituels. À l'inverse, une âme qui n'a pas développé ces capacités spirituelles sur terre ne pourra pleinement apprécier ni participer aux réalités spirituelles du monde suivant, et connaîtra un état de privation par rapport à son potentiel. Si le voyage est infini, chaque âme progresse à son propre rythme et selon sa propre préparation spirituelle. Les écrits baháʼís insistent sur le fait que les mondes spirituels dépassent la compréhension humaine dans leur état actuel, mais qu'ils sont des royaumes d'une beauté, d'une lumière et d'une joie inimaginables pour les âmes préparées à y entrer. Ce sont des royaumes d'esprit pur, où l'âme trouve une liberté véritable et des possibilités illimitées de connaissance et de communion spirituelle.",
+      "keyTerms": [
+        "Progression infinie",
+        "Mondes spirituels",
+        "Proximité de Dieu",
+        "Capacités spirituelles latentes",
+        "Défaire les limites du temps et de l'espace",
+        "Royaumes de conscience",
+        "Attributs divins"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q2-1",
+          "type": "multipleChoice",
+          "question": "Quelle est la nature du voyage de l'âme dans l'au-delà selon les enseignements baháʼís ?",
+          "options": [
+            "Une destination figée",
+            "Une progression infinie à travers les mondes spirituels",
+            "Un retour au néant",
+            "Une réincarnation dans un autre corps physique"
+          ],
+          "correctAnswer": "Une progression infinie à travers les mondes spirituels",
+          "explanation": "Les enseignements baháʼís décrivent l'au-delà comme une progression infinie à travers différents mondes spirituels, sans aucune limite ultime à l'avancement de l'âme."
+        },
+        {
+          "id": "bahai-q2-2",
+          "type": "trueFalse",
+          "question": "Les mondes spirituels sont des lieux physiques qu'on peut situer dans l'espace.",
+          "correctAnswer": "false",
+          "explanation": "Les mondes spirituels ne sont pas des lieux physiques, mais des royaumes de conscience, de connaissance et d'attributs divins, où la compréhension repose sur l'intuition spirituelle."
+        },
+        {
+          "id": "bahai-q2-3",
+          "type": "multipleChoice",
+          "question": "Qu'est-ce qui détermine la condition de l'âme dans le monde suivant ?",
+          "options": [
+            "La richesse accumulée sur terre",
+            "La beauté physique",
+            "Le développement spirituel atteint pendant la vie terrestre",
+            "Le statut social"
+          ],
+          "correctAnswer": "Le développement spirituel atteint pendant la vie terrestre",
+          "explanation": "La condition de l'âme dans le monde suivant est déterminée par le développement spirituel qu'elle a atteint pendant sa vie terrestre."
+        },
+        {
+          "id": "bahai-q2-4",
+          "type": "trueFalse",
+          "question": "Dans la foi baháʼíe, l'avancement de l'âme dans l'au-delà connaît une limite ultime.",
+          "correctAnswer": "false",
+          "explanation": "Il n'existe aucune limite ultime à l'avancement de l'âme ; elle continue de déployer ses capacités spirituelles latentes et d'approfondir sa compréhension des mystères divins pendant toute l'éternité."
+        },
+        {
+          "id": "bahai-q2-5",
+          "type": "multipleChoice",
+          "question": "Après la mort, quelle est la relation de l'âme avec le temps et l'espace ?",
+          "options": [
+            "Elle se fige dans le temps",
+            "Elle se défait des limites du temps et de l'espace",
+            "Elle vit le temps plus lentement",
+            "Elle remonte le temps"
+          ],
+          "correctAnswer": "Elle se défait des limites du temps et de l'espace",
+          "explanation": "Après la mort, l'âme se défait des limites du temps et de l'espace, qui sont propres au monde matériel."
+        },
+        {
+          "id": "bahai-q2-6",
+          "type": "trueFalse",
+          "question": "Toutes les âmes progressent au même rythme dans les mondes spirituels.",
+          "correctAnswer": "false",
+          "explanation": "Si le voyage est infini, chaque âme progresse à son propre rythme et selon sa propre préparation spirituelle."
+        }
+      ]
+    },
+    {
+      "id": "bahai-heaven-hell",
+      "title": "Paradis et enfer : des états de proximité ou d'éloignement de Dieu",
+      "order": 3,
+      "content": "Dans la foi baháʼíe, le paradis et l'enfer ne sont pas compris comme des lieux physiques réels de récompense ou de châtiment, mais comme des conditions spirituelles ou des états de l'être, qui représentent le lien de l'âme avec Dieu. **Le paradis** est un état de proximité avec Dieu, caractérisé par la joie, la compréhension spirituelle, l'illumination et l'épanouissement. Cet état est vécu par les âmes qui ont cultivé des vertus divines pendant leur vie terrestre, en s'efforçant de vivre selon la volonté de Dieu et en manifestant Ses attributs. Les « récompenses » du paradis sont donc spirituelles : une conscience toujours plus profonde de l'amour, de la beauté et de la sagesse de Dieu, et le déploiement continu des perfections inhérentes à l'âme. C'est un état de contentement et de progrès spirituels, où l'âme se réjouit de sa proximité avec son Créateur. À l'inverse, **l'enfer (Jahannam)** est un état d'éloignement spirituel de Dieu, caractérisé par la privation spirituelle, la tristesse, l'ignorance et la distance vis-à-vis des attributs divins. Cet état est vécu par les âmes qui, pendant leur vie terrestre, ont négligé de développer des qualités spirituelles, se consacrant aux plaisirs matériels et aux désirs égocentriques, et se détournant ainsi de Dieu. Le « châtiment » de l'enfer n'est pas un tourment extérieur infligé par un Dieu en colère, mais la souffrance inhérente à un état non développé de l'âme et à son incapacité à percevoir et à participer aux réalités spirituelles qui constituent le vrai bonheur. C'est un état de regret pour les occasions perdues, la conséquence naturelle des carences spirituelles. Le paradis et l'enfer sont donc tous deux des états intérieurs qui prennent naissance dans ce monde et se manifestent plus pleinement dans le suivant. Le but de la vie baháʼíe est de se rapprocher progressivement de Dieu par la prière, la méditation, le service de l'humanité et l'observance des lois spirituelles, entrant ainsi dans un état de « paradis » tout en demeurant sur terre, et poursuivant ce progrès à l'infini dans les mondes spirituels.",
+      "keyTerms": [
+        "Paradis",
+        "Enfer (Jahannam)",
+        "États de l'être",
+        "Proximité de Dieu",
+        "Éloignement de Dieu",
+        "Privation spirituelle",
+        "Vertus divines",
+        "Contentement spirituel"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q3-1",
+          "type": "multipleChoice",
+          "question": "Comment le paradis et l'enfer sont-ils compris dans la foi baháʼíe ?",
+          "options": [
+            "Comme des lieux physiques réels de récompense ou de châtiment",
+            "Comme des états de rêve",
+            "Comme des conditions spirituelles ou des états de l'être par rapport à Dieu",
+            "Comme des illusions passagères"
+          ],
+          "correctAnswer": "Comme des conditions spirituelles ou des états de l'être par rapport à Dieu",
+          "explanation": "Le paradis et l'enfer sont compris comme des conditions spirituelles ou des états de l'être, qui représentent le lien de l'âme avec Dieu, et non des lieux physiques."
+        },
+        {
+          "id": "bahai-q3-2",
+          "type": "trueFalse",
+          "question": "Dans la croyance baháʼíe, le « châtiment » de l'enfer consiste principalement en un tourment extérieur infligé par Dieu.",
+          "correctAnswer": "false",
+          "explanation": "Le « châtiment » de l'enfer n'est pas un tourment extérieur infligé par un Dieu en colère, mais la souffrance inhérente à un état non développé de l'âme et à son incapacité à percevoir les réalités spirituelles."
+        },
+        {
+          "id": "bahai-q3-3",
+          "type": "multipleChoice",
+          "question": "Qu'est-ce qui définit le « paradis » dans la croyance baháʼíe ?",
+          "options": [
+            "Se trouver dans un lieu physique magnifique",
+            "Un état de repos complet et d'inactivité",
+            "Un état de proximité avec Dieu, caractérisé par la joie et la compréhension spirituelle",
+            "L'accumulation de richesses matérielles"
+          ],
+          "correctAnswer": "Un état de proximité avec Dieu, caractérisé par la joie et la compréhension spirituelle",
+          "explanation": "Le paradis est un état de proximité avec Dieu, caractérisé par la joie, la compréhension spirituelle, l'illumination et l'épanouissement."
+        },
+        {
+          "id": "bahai-q3-4",
+          "type": "trueFalse",
+          "question": "Le paradis et l'enfer sont tous deux des états intérieurs qui prennent naissance dans ce monde.",
+          "correctAnswer": "true",
+          "explanation": "Le paradis et l'enfer sont tous deux des états intérieurs qui prennent naissance dans ce monde et se manifestent plus pleinement dans le suivant."
+        },
+        {
+          "id": "bahai-q3-5",
+          "type": "multipleChoice",
+          "question": "Qu'est-ce qui caractérise l'état de l'enfer (Jahannam) dans les enseignements baháʼís ?",
+          "options": [
+            "Un supplice physique et le feu",
+            "L'anéantissement complet de l'âme",
+            "L'éloignement spirituel de Dieu et l'incapacité à percevoir les réalités spirituelles",
+            "Un sommeil éternel"
+          ],
+          "correctAnswer": "L'éloignement spirituel de Dieu et l'incapacité à percevoir les réalités spirituelles",
+          "explanation": "L'enfer est un état d'éloignement spirituel de Dieu, caractérisé par la privation spirituelle et l'incapacité de l'âme à percevoir et à participer aux réalités spirituelles qui constituent le vrai bonheur."
+        },
+        {
+          "id": "bahai-q3-6",
+          "type": "trueFalse",
+          "question": "Les « récompenses » du paradis dans la croyance baháʼíe sont principalement des plaisirs matériels.",
+          "correctAnswer": "false",
+          "explanation": "Les récompenses du paradis sont spirituelles : une conscience toujours plus profonde de l'amour, de la beauté et de la sagesse de Dieu, et le déploiement continu des perfections inhérentes à l'âme."
+        }
+      ]
+    },
+    {
+      "id": "bahai-prayers-deeds",
+      "title": "Le rôle des prières et des actes en faveur des défunts",
+      "order": 4,
+      "content": "Dans la foi baháʼíe, si la condition de l'âme dans l'au-delà est principalement déterminée par son développement spirituel durant la vie terrestre, les vivants ne sont pas dépourvus de moyens pour aider les défunts. Les enseignements baháʼís insistent sur l'importance profonde des **prières offertes par les vivants pour les défunts**. On croit que ces prières aident grandement l'âme du défunt à progresser dans les mondes spirituels. Elles ne visent pas à modifier le décret de Dieu ni à arracher une âme à un état « infernal », mais plutôt à servir de catalyseur, en apportant une énergie et une lumière spirituelles qui permettent à l'âme de poursuivre son ascension avec davantage de facilité et de joie. Ces prières sont une expression d'amour, de souvenir et de lien spirituel continu. Bahá’u’lláh et ʼAbdu’l-Bahá, figures centrales de la foi, ont révélé des prières spécifiques pour les morts, en soulignant leur puissance et leur efficacité. Par ailleurs, les vertus et les bonnes actions cultivées pendant la vie terrestre sont considérées comme des « outils » spirituels ou des capacités que l'âme emporte avec elle dans le monde suivant. Il ne s'agit pas de simples règles éthiques, mais d'attributs spirituels intrinsèques (comme l'amour, la sagesse, la compassion, la justice, la sincérité) qui sont cruciaux pour l'avancement de l'âme et son épanouissement dans le royaume purement spirituel. Ils permettent à l'âme de comprendre les réalités spirituelles, d'éprouver une joie profonde et de se rapprocher toujours davantage de Dieu. À l'inverse, les carences spirituelles ou les traits négatifs non corrigés pendant la vie terrestre peuvent faire obstacle et rendre le voyage de l'âme plus difficile, jusqu'à ce que ces carences soient surmontées par la grâce divine et par ses propres efforts. Ainsi, l'accent mis par la foi baháʼíe sur une conduite juste, un service désintéressé et une croissance spirituelle continue durant cette vie est directement lié à la capacité de l'âme à évoluer et à s'épanouir dans les mondes spirituels après la mort, les prières aimantes des vivants apportant un soutien supplémentaire.",
+      "keyTerms": [
+        "Prières pour les défunts",
+        "Progression spirituelle",
+        "Bahá’u’lláh",
+        "ʼAbdu’l-Bahá",
+        "Outils spirituels",
+        "Grâce divine",
+        "Service désintéressé",
+        "Croissance spirituelle"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q4-1",
+          "type": "multipleChoice",
+          "question": "Quelle est l'importance des prières offertes par les vivants pour les défunts dans la foi baháʼíe ?",
+          "options": [
+            "Elles peuvent modifier le décret de Dieu pour l'âme",
+            "On croit qu'elles aident grandement la progression spirituelle de l'âme",
+            "Elles sont purement symboliques et sans effet réel",
+            "Elles déterminent la destination finale de l'âme"
+          ],
+          "correctAnswer": "On croit qu'elles aident grandement la progression spirituelle de l'âme",
+          "explanation": "Les prières offertes par les vivants sont censées aider grandement la progression de l'âme du défunt dans les mondes spirituels, en apportant énergie et lumière spirituelles."
+        },
+        {
+          "id": "bahai-q4-2",
+          "type": "trueFalse",
+          "question": "Les carences spirituelles de la vie terrestre n'ont aucune incidence sur le voyage de l'âme dans l'au-delà.",
+          "correctAnswer": "false",
+          "explanation": "Les carences spirituelles ou les traits négatifs non corrigés peuvent faire obstacle et rendre le voyage de l'âme plus difficile, jusqu'à ce qu'ils soient surmontés."
+        },
+        {
+          "id": "bahai-q4-3",
+          "type": "multipleChoice",
+          "question": "Que sont les bonnes actions et les vertus cultivées dans cette vie pour l'âme dans le monde suivant ?",
+          "options": [
+            "Des distractions passagères",
+            "Des biens matériels",
+            "Des « outils » spirituels ou des capacités favorisant l'avancement",
+            "Des aides à la mémoire"
+          ],
+          "correctAnswer": "Des « outils » spirituels ou des capacités favorisant l'avancement",
+          "explanation": "Les vertus et les bonnes actions cultivées pendant la vie terrestre sont considérées comme des « outils » spirituels ou des capacités que l'âme emporte avec elle dans le monde suivant, essentiels à son avancement."
+        },
+        {
+          "id": "bahai-q4-4",
+          "type": "trueFalse",
+          "question": "Les prières pour les défunts sont censées modifier le décret de Dieu ou arracher une âme à l'enfer.",
+          "correctAnswer": "false",
+          "explanation": "Les prières ne visent pas à modifier le décret de Dieu ni à arracher une âme à un état « infernal », mais à servir de catalyseur, en apportant une énergie et une lumière spirituelles qui permettent à l'âme de poursuivre son ascension."
+        },
+        {
+          "id": "bahai-q4-5",
+          "type": "multipleChoice",
+          "question": "Quels attributs spirituels sont mentionnés comme essentiels à l'avancement de l'âme dans l'au-delà ?",
+          "options": [
+            "La force physique et la beauté",
+            "L'amour, la sagesse, la compassion, la justice et la sincérité",
+            "La richesse et les relations sociales",
+            "La seule connaissance intellectuelle"
+          ],
+          "correctAnswer": "L'amour, la sagesse, la compassion, la justice et la sincérité",
+          "explanation": "Ces attributs spirituels intrinsèques permettent à l'âme de comprendre les réalités spirituelles, d'éprouver une joie profonde et de se rapprocher toujours davantage de Dieu."
+        },
+        {
+          "id": "bahai-q4-6",
+          "type": "trueFalse",
+          "question": "Bahá’u’lláh et ʼAbdu’l-Bahá ont révélé des prières spécifiques pour les morts.",
+          "correctAnswer": "true",
+          "explanation": "Bahá’u’lláh et ʼAbdu’l-Bahá, figures centrales de la foi, ont révélé des prières spécifiques pour les morts, en soulignant leur puissance et leur efficacité."
+        }
+      ]
+    },
+    {
+      "id": "bahai-interconnectedness",
+      "title": "L'interdépendance des mondes et les Manifestations de Dieu",
+      "order": 5,
+      "content": "La foi baháʼíe met l'accent sur une profonde interdépendance entre tous les mondes : le monde matériel, le monde humain et le monde spirituel. Ce ne sont pas des royaumes séparés et isolés, mais des dimensions différentes d'une même réalité unifiée, toutes émanant d'une Source divine unique. Les mondes spirituels, où l'âme progresse après la mort, sont intimement liés à notre existence terrestre. Ce lien est principalement entretenu par la révélation continue de la Volonté et des Attributs de Dieu par Ses Messagers choisis, appelés les **Manifestations de Dieu**. Des figures comme Bahá’u’lláh, le Báb, Jésus-Christ, Moïse, Mahomet, Zoroastre, Bouddha, Krishna et d'autres sont considérées comme des miroirs parfaits, reflétant la lumière de Dieu dans le monde humain. Leurs enseignements et leurs exemples fournissent les lois spirituelles, les principes et la guidance nécessaires pour que les âmes développent les vertus qui assurent leur progrès, dans cette vie comme dans la suivante. Les Manifestations de Dieu servent de pont entre les royaumes humain et divin, permettant à l'humanité de comprendre le dessein de Dieu et de cultiver les capacités spirituelles indispensables à l'avancement dans l'au-delà. Leur influence ne se limite pas au plan physique : leur réalité spirituelle transcende la mort et continue de guider et d'inspirer les âmes dans les mondes spirituels. Grâce à leurs enseignements, les âmes de l'au-delà acquièrent une compréhension plus profonde des mystères qu'elles rencontrent et sont habilitées à poursuivre leur voyage de rapprochement de Dieu. Ainsi, le fondement spirituel posé dans ce monde par l'adhésion aux enseignements des Manifestations de Dieu influence directement la capacité de joie et de compréhension de l'âme dans les mondes spirituels. La vision baháʼíe de l'au-delà est donc celle d'une interaction dynamique et continue au sein d'un cosmos spirituel vaste et interdépendant, éternellement guidé et soutenu par l'amour et la sagesse infinis de Dieu, révélés par Ses éducateurs divins.",
+      "keyTerms": [
+        "Interdépendance des mondes",
+        "Manifestations de Dieu",
+        "Source divine",
+        "Bahá’u’lláh",
+        "Lois spirituelles",
+        "Capacités spirituelles",
+        "Éducateurs divins",
+        "Réalité unifiée"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q5-1",
+          "type": "multipleChoice",
+          "question": "Qui sont les « Manifestations de Dieu » dans la foi baháʼíe ?",
+          "options": [
+            "Bahá’u’lláh seul",
+            "Des êtres humains ordinaires dotés d'intuitions spirituelles",
+            "Des Messagers divins qui reflètent parfaitement la lumière de Dieu et guident l'humanité",
+            "Des anges qui assistent les âmes après la mort"
+          ],
+          "correctAnswer": "Des Messagers divins qui reflètent parfaitement la lumière de Dieu et guident l'humanité",
+          "explanation": "Les Manifestations de Dieu sont des Messagers divins qui reflètent parfaitement la lumière de Dieu et guident l'humanité, comme Bahá’u’lláh, le Báb, Jésus-Christ, Moïse et d'autres."
+        },
+        {
+          "id": "bahai-q5-2",
+          "type": "trueFalse",
+          "question": "Les mondes spirituels sont totalement séparés et isolés du monde matériel.",
+          "correctAnswer": "false",
+          "explanation": "La foi baháʼíe affirme une profonde interdépendance entre tous les mondes, matériel, humain et spirituel, qui sont des dimensions différentes d'une même réalité unifiée."
+        },
+        {
+          "id": "bahai-q5-3",
+          "type": "multipleChoice",
+          "question": "Quel est le rôle principal des Manifestations de Dieu par rapport à l'au-delà ?",
+          "options": [
+            "Juger les âmes après la mort",
+            "Fournir des lois spirituelles et une guidance pour que les âmes progressent dans cette vie comme dans la suivante",
+            "Transporter physiquement les âmes au paradis",
+            "Créer de nouveaux mondes spirituels"
+          ],
+          "correctAnswer": "Fournir des lois spirituelles et une guidance pour que les âmes progressent dans cette vie comme dans la suivante",
+          "explanation": "Leurs enseignements et leurs exemples fournissent les lois spirituelles, les principes et la guidance nécessaires pour que les âmes développent les vertus qui assurent leur progrès, dans cette vie comme dans la suivante."
+        },
+        {
+          "id": "bahai-q5-4",
+          "type": "trueFalse",
+          "question": "L'influence des Manifestations de Dieu se limite au plan physique et prend fin avec leur mort.",
+          "correctAnswer": "false",
+          "explanation": "Leur influence ne se limite pas au plan physique ; leur réalité spirituelle transcende la mort et continue de guider et d'inspirer les âmes dans les mondes spirituels."
+        },
+        {
+          "id": "bahai-q5-5",
+          "type": "multipleChoice",
+          "question": "Quelles figures religieuses sont citées comme exemples de Manifestations de Dieu ?",
+          "options": [
+            "Bahá’u’lláh et le Báb uniquement",
+            "Des saints et des mystiques de diverses traditions",
+            "Bahá’u’lláh, le Báb, Jésus, Moïse, Mahomet, Zoroastre, Bouddha et Krishna",
+            "Des réformateurs politiques et sociaux"
+          ],
+          "correctAnswer": "Bahá’u’lláh, le Báb, Jésus, Moïse, Mahomet, Zoroastre, Bouddha et Krishna",
+          "explanation": "Des figures comme Bahá’u’lláh, le Báb, Jésus-Christ, Moïse, Mahomet, Zoroastre, Bouddha, Krishna et d'autres sont considérées comme des miroirs parfaits, reflétant la lumière de Dieu dans le monde humain."
+        },
+        {
+          "id": "bahai-q5-6",
+          "type": "trueFalse",
+          "question": "La vision baháʼíe de l'au-delà implique une existence spirituelle statique et immuable.",
+          "correctAnswer": "false",
+          "explanation": "La vision baháʼíe de l'au-delà est celle d'une interaction dynamique et continue au sein d'un cosmos spirituel interdépendant, éternellement guidé et soutenu par l'amour et la sagesse infinis de Dieu."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "bahai-mastery",
+    "title": "Test de maîtrise de la foi baháʼíe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "bahai-mt-q1",
+        "type": "multipleChoice",
+        "question": "Comment la foi baháʼíe considère-t-elle principalement la mort ?",
+        "options": [
+          "Comme une fin de l'existence",
+          "Comme une punition pour les péchés",
+          "Comme une naissance vers une existence plus grande",
+          "Comme un sommeil profond"
+        ],
+        "correctAnswer": "Comme une naissance vers une existence plus grande",
+        "explanation": "La foi baháʼíe voit la mort comme une naissance vers une existence plus grande et éternelle, une libération de l'âme hors des limites du corps physique."
+      },
+      {
+        "id": "bahai-mt-q2",
+        "type": "trueFalse",
+        "question": "La vie terrestre est considérée comme une période de punition dans la foi baháʼíe.",
+        "correctAnswer": "false",
+        "explanation": "La vie terrestre est comparée à un utérus, période nécessaire de préparation et de développement de l'âme avant son passage vers le monde suivant."
+      },
+      {
+        "id": "bahai-mt-q3",
+        "type": "multipleChoice",
+        "question": "Quelle est la nature du voyage de l'âme dans l'au-delà selon les enseignements baháʼís ?",
+        "options": [
+          "Une destination figée",
+          "Une progression infinie à travers les mondes spirituels",
+          "Un retour au néant",
+          "Une réincarnation dans un autre corps physique"
+        ],
+        "correctAnswer": "Une progression infinie à travers les mondes spirituels",
+        "explanation": "Les enseignements baháʼís décrivent l'au-delà comme une progression infinie à travers différents mondes spirituels, sans aucune limite ultime à l'avancement de l'âme."
+      },
+      {
+        "id": "bahai-mt-q4",
+        "type": "matching",
+        "question": "Associez le concept baháʼí à sa description :",
+        "pairs": [
+          {
+            "left": "Paradis",
+            "right": "État de proximité avec Dieu"
+          },
+          {
+            "left": "Enfer",
+            "right": "État d'éloignement de Dieu"
+          },
+          {
+            "left": "Qualités spirituelles",
+            "right": "Outils pour progresser dans le monde suivant"
+          },
+          {
+            "left": "Manifestations de Dieu",
+            "right": "Messagers divins qui reflètent la lumière de Dieu"
+          }
+        ],
+        "correctAnswer": [
+          "Paradis",
+          "État de proximité avec Dieu",
+          "Enfer",
+          "État d'éloignement de Dieu",
+          "Qualités spirituelles",
+          "Outils pour progresser dans le monde suivant",
+          "Manifestations de Dieu",
+          "Messagers divins qui reflètent la lumière de Dieu"
+        ],
+        "explanation": "Ce sont des concepts fondamentaux des croyances baháʼíes sur l'au-delà."
+      },
+      {
+        "id": "bahai-mt-q5",
+        "type": "multipleChoice",
+        "question": "Comment le paradis et l'enfer sont-ils compris dans la foi baháʼíe ?",
+        "options": [
+          "Comme des lieux physiques réels de récompense ou de châtiment",
+          "Comme des états de rêve",
+          "Comme des conditions spirituelles ou des états de l'être par rapport à Dieu",
+          "Comme des illusions passagères"
+        ],
+        "correctAnswer": "Comme des conditions spirituelles ou des états de l'être par rapport à Dieu",
+        "explanation": "Le paradis et l'enfer sont compris comme des conditions spirituelles ou des états de l'être, qui représentent le lien de l'âme avec Dieu, et non des lieux physiques."
+      },
+      {
+        "id": "bahai-mt-q6",
+        "type": "trueFalse",
+        "question": "Le « châtiment » de l'enfer dans la croyance baháʼíe consiste principalement en un tourment extérieur infligé par Dieu.",
+        "correctAnswer": "false",
+        "explanation": "Le « châtiment » de l'enfer n'est pas un tourment extérieur infligé par un Dieu en colère, mais la souffrance inhérente à un état non développé de l'âme et à son incapacité à percevoir les réalités spirituelles."
+      },
+      {
+        "id": "bahai-mt-q7",
+        "type": "multipleChoice",
+        "question": "Quelle est l'importance des prières offertes par les vivants pour les défunts dans la foi baháʼíe ?",
+        "options": [
+          "Elles peuvent modifier le décret de Dieu pour l'âme",
+          "On croit qu'elles aident grandement la progression spirituelle de l'âme",
+          "Elles sont purement symboliques et sans effet réel",
+          "Elles déterminent la destination finale de l'âme"
+        ],
+        "correctAnswer": "On croit qu'elles aident grandement la progression spirituelle de l'âme",
+        "explanation": "On croit que les prières offertes par les vivants aident grandement la progression de l'âme du défunt dans les mondes spirituels, en apportant énergie et lumière spirituelles."
+      },
+      {
+        "id": "bahai-mt-q8",
+        "type": "multipleChoice",
+        "question": "Qui sont les « Manifestations de Dieu » dans la foi baháʼíe ?",
+        "options": [
+          "Bahá’u’lláh seul",
+          "Des êtres humains ordinaires dotés d'intuitions spirituelles",
+          "Des Messagers divins qui reflètent parfaitement la lumière de Dieu et guident l'humanité",
+          "Des anges qui assistent les âmes après la mort"
+        ],
+        "correctAnswer": "Des Messagers divins qui reflètent parfaitement la lumière de Dieu et guident l'humanité",
+        "explanation": "Les Manifestations de Dieu sont des Messagers divins qui reflètent parfaitement la lumière de Dieu et guident l'humanité, comme Bahá’u’lláh, le Báb, Jésus-Christ, Moïse et d'autres."
+      },
+      {
+        "id": "bahai-mt-q9",
+        "type": "trueFalse",
+        "question": "Les mondes spirituels sont totalement séparés et isolés du monde matériel.",
+        "correctAnswer": "false",
+        "explanation": "La foi baháʼíe affirme une profonde interdépendance entre tous les mondes, matériel, humain et spirituel, qui sont des dimensions différentes d'une même réalité unifiée."
+      },
+      {
+        "id": "bahai-mt-q10",
+        "type": "multipleChoice",
+        "question": "Quel est le rôle principal des Manifestations de Dieu par rapport à l'au-delà ?",
+        "options": [
+          "Juger les âmes après la mort",
+          "Fournir des lois spirituelles et une guidance pour que les âmes progressent dans cette vie comme dans la suivante",
+          "Transporter physiquement les âmes au paradis",
+          "Créer de nouveaux mondes spirituels"
+        ],
+        "correctAnswer": "Fournir des lois spirituelles et une guidance pour que les âmes progressent dans cette vie comme dans la suivante",
+        "explanation": "Leurs enseignements et leurs exemples fournissent les lois spirituelles, les principes et la guidance nécessaires pour que les âmes développent les vertus qui assurent leur progrès, dans cette vie comme dans la suivante."
+      }
+    ]
+  }
+}

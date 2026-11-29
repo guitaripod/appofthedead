@@ -1,0 +1,797 @@
+{
+  "id": "norse",
+  "name": "Norræna",
+  "description": "Ferðastu um norrænt líf eftir dauðann, þar sem dauði í bardaga leiðir til eilífrar veislu í Valhöll, en flestar sálir halda til Heljar í þokuþrungnu ríki sínu og bíða allar umbreytingar Ragnaraka.",
+  "icon": "mjolnir",
+  "color": "#4B0082",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "norse-intro",
+      "title": "Norræna: Líf eftir dauðann hjá stríðsmönnum",
+      "order": 1,
+      "content": "Norræn goðafræði lítur á dauðann ekki sem endalok heldur sem umskipti til ríkja sem endurspegla hvernig maður dó. Hvernig dauðanum bar að höndum réð meiru um það hvert sálin fór en siðferðileg breytni. Stríðsmenn sem féllu með dýrðarhætti í bardaga voru valdir af valkyrjum Óðins til Valhallar, en þeir sem drukknuðu tilheyrðu Rán, og flestir aðrir héldu til ríkis Heljar. Þessi heimsmynd lagði áherslu á að hugrakkur dauðdagi færði mestu umbunina og mótaði óttalausa afstöðu víkingamenningar til hernaðar og landkönnunar. Þetta sjónarhorn þýddi að aðstæður dauðans skiptu öllu máli og höfðu áhrif ekki aðeins á hinn endanlega hvílustað heldur einnig á hlutverk hins látna í hinni kosmísku atburðarás sem leiddi til Ragnaraka og gekk lengra en þau. Norræna heimsmyndin fléttaði dauðann djúpt inn í vefnað lífsins og leit á hann sem framhald tilverunnar, þótt í annarri mynd væri, oft með nýjum skyldum eða tækifærum. Hugmyndin um „heiður í dauðanum“ var miðlæg. Hún upphóf þá sem féllu hreystilega í bardaga eða mættu endalokum sínum með hugrekki, og tryggði að minning þeirra lifði í sögum og kvæðum, eins konar ódauðleiki í sjálfu sér.",
+      "keyTerms": [
+        "Valhöll",
+        "Valkyrjur",
+        "Hel",
+        "Rán",
+        "Óðinn",
+        "Ragnarök",
+        "Heiður í dauðanum"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvað réð því hvert sála fór eftir dauðann í norrænni trú?",
+          "options": [
+            "Siðferðileg breytni í lífinu",
+            "Hvernig dauðanum bar að höndum",
+            "Auður og staða",
+            "Trúrækni"
+          ],
+          "correctAnswer": "Hvernig dauðanum bar að höndum",
+          "explanation": "Hvernig dauðanum bar að höndum réð meiru um það hvert sálin fór en siðferðileg breytni."
+        },
+        {
+          "id": "norse-q1-2",
+          "type": "trueFalse",
+          "question": "Allir norrænir stríðsmenn fóru sjálfkrafa til Valhallar eftir dauðann.",
+          "correctAnswer": "false",
+          "explanation": "Aðeins stríðsmenn sem féllu með dýrðarhætti í bardaga voru valdir af valkyrjum til Valhallar."
+        },
+        {
+          "id": "norse-q1-3",
+          "type": "multipleChoice",
+          "question": "Hver valdi stríðsmennina til Valhallar?",
+          "options": [
+            "Óðinn sjálfur",
+            "Nornirnar",
+            "Valkyrjur",
+            "Þór"
+          ],
+          "correctAnswer": "Valkyrjur",
+          "explanation": "Stríðsmenn sem féllu með dýrðarhætti í bardaga voru valdir af valkyrjum Óðins."
+        },
+        {
+          "id": "norse-q1-4",
+          "type": "multipleChoice",
+          "question": "Hvaða hugtak var miðlægt í norrænni heimsmynd um dauðann?",
+          "options": [
+            "Refsing fyrir syndir",
+            "Eilíf friður og hvíld",
+            "Heiður í dauðanum og áframhald tilverunnar",
+            "Endurholdgun í mannsmynd"
+          ],
+          "correctAnswer": "Heiður í dauðanum og áframhald tilverunnar",
+          "explanation": "Norræna heimsmyndin fléttaði dauðann djúpt inn í vefnað lífsins og leit á hann sem framhald tilverunnar, þótt í annarri mynd væri. Hugmyndin um „heiður í dauðanum“ var miðlæg."
+        },
+        {
+          "id": "norse-q1-5",
+          "type": "trueFalse",
+          "question": "Í norrænni trú var dauðinn talinn algjör endir án nokkurs framhalds.",
+          "correctAnswer": "false",
+          "explanation": "Norræn goðafræði lítur á dauðann ekki sem endalok heldur sem umskipti til ríkja sem endurspegla hvernig maður dó."
+        },
+        {
+          "id": "norse-q1-6",
+          "type": "trueFalse",
+          "question": "Norrænir menn trúðu því að þeir sem drukknuðu féllu í hlut Rán.",
+          "correctAnswer": "true",
+          "explanation": "Þeir sem drukknuðu tilheyrðu Rán, en flestir aðrir héldu til ríkis Heljar."
+        }
+      ]
+    },
+    {
+      "id": "norse-valhalla",
+      "title": "Valhöll: Salur hinna föllnu",
+      "order": 2,
+      "content": "Valhöll, „salur hinna föllnu“, var paradís stríðsmannsins í Ásgarði, heimkynnum ása. Byggingarlist hennar endurspeglaði hernaðarhlutverk hennar: sperrurnar voru gerðar úr spjótsköftum, þakið var þétt þakið glitrandi skjöldum og langbekkirnir inni voru þaktir brynjum, tilbúnum til notkunar fyrir stríðsmennina. Hér lifðu einherjar, hetjulegu hinir dánu, dýrðlegu lífi. Dagarnir fóru í stöðugan, æsandi bardaga þar sem þeir börðust grimmilega til dauða í stórum gervibardögum. Undravert var að við rökkrið grjótgræddust öll sár og hinir föllnu risu upp aftur, tilbúnir til að taka þátt í næturveislunum. Þeir drukku endalausan straum af kraftmiklu miði sem rann stöðugt úr spenum dularfullu geitarinnar Heiðrúnar, sem át lauf af Yggdrasilli, heimstrénu. Fæða þeirra kom einnig frá sífellt endurnýjuðu kjöti göltsins Sæhrímnis, sem guðdómlegi kokkurinn Andhrímnir eldaði daglega í katlinum Eldhrímni. Þessi eilífa hringrás bardaga, dauða og veisluhalda var ekki hreint skemmtanahald heldur mikilvæg þjálfun. Hún undirbjó þá markvisst fyrir hinn óumflýjanlega og endanlega bardaga Ragnaraka, þegar þeir myndu ganga út um fimm hundruð og fjörutíu hurðir Valhallar og berjast við hlið Óðins og hinna goðanna gegn öflum óreiðunnar. Óðinn, alföðurinn, réð ríkjum í salnum með pompi, miðlaði djúpri visku sinni og tók á móti mikilvægum upplýsingum frá hröfnunum sínum tveimur, Huginn (Hugsun) og Muninn (Minni), sem flugu um heimana níu á hverjum degi. Nærvera hrafnanna undirstrikaði stöðugt eftirlit Óðins og strategískan undirbúning hans fyrir endalok heimsins. Valhöll var því ekki staður friðsællar hvíldar heldur lífleg, hávær og tilgangsrík ævi eftir dauðann, sem fól í sér æðstu hugsjónir norrænnar stríðsmenningar.",
+      "keyTerms": [
+        "Einherjar",
+        "Heiðrún",
+        "Sæhrímnir",
+        "Ragnarök",
+        "Huginn og Muninn",
+        "Ásgarður",
+        "Yggdrasill",
+        "Andhrímnir",
+        "Eldhrímnir",
+        "Óðinn"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q2-1",
+          "type": "multipleChoice",
+          "question": "Hver var dagleg rútína stríðsmannanna í Valhöll?",
+          "options": [
+            "Eilíf hvíld og friður",
+            "Bardagar á daginn, veisluhöld á nóttunni",
+            "Stöðug bæn til Óðins",
+            "Smíði varnarvirkja"
+          ],
+          "correctAnswer": "Bardagar á daginn, veisluhöld á nóttunni",
+          "explanation": "Einherjar eyddu dögunum í bardaga til dauða, en risu upp við rökkrið til að taka þátt í næturveislunum."
+        },
+        {
+          "id": "norse-q2-2",
+          "type": "trueFalse",
+          "question": "Gölturinn Sæhrímnir var étinn til þrautar á hverju kvöldi.",
+          "correctAnswer": "false",
+          "explanation": "Þeir átu kjöt af göltinum Sæhrímni, sem endurnýjaðist á hverjum degi."
+        },
+        {
+          "id": "norse-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvers vegna æfðu stríðsmenn sig endalaust í Valhöll?",
+          "options": [
+            "Til skemmtunar",
+            "Til að heilla Óðin",
+            "Til að undirbúa Ragnarök",
+            "Til að fá betra miði"
+          ],
+          "correctAnswer": "Til að undirbúa Ragnarök",
+          "explanation": "Þessi eilífa hringrás undirbjó þá fyrir Ragnarök, þegar þeir myndu berjast við hlið goðanna í lokaorustunni."
+        },
+        {
+          "id": "norse-q2-4",
+          "type": "multipleChoice",
+          "question": "Hvaðan rann miðið í Valhöll endalaust?",
+          "options": [
+            "Úr töfrabrunni",
+            "Úr geitinni Heiðrúnu",
+            "Úr katlinum Eldhrímni",
+            "Úr ánni Gjöll"
+          ],
+          "correctAnswer": "Úr geitinni Heiðrúnu",
+          "explanation": "Þeir drukku miði sem rann endalaust úr geitinni Heiðrúnu."
+        },
+        {
+          "id": "norse-q2-5",
+          "type": "trueFalse",
+          "question": "Valhöll var staðsett í Miðgarði, heimi mannanna.",
+          "correctAnswer": "false",
+          "explanation": "Valhöll var paradís stríðsmannsins í Ásgarði, heimkynnum ása."
+        },
+        {
+          "id": "norse-q2-6",
+          "type": "trueFalse",
+          "question": "Einherjar risu upp aftur á hverju kvöldi eftir að hafa fallið í bardaga um daginn.",
+          "correctAnswer": "true",
+          "explanation": "Við rökkrið grjótgréru öll sár og hinir föllnu risu upp aftur, tilbúnir til að taka þátt í næturveislunum."
+        }
+      ]
+    },
+    {
+      "id": "norse-hel-realm",
+      "title": "Ríki Heljar: Hlutskipti hins almenna",
+      "order": 3,
+      "content": "Fyrir langflesta hina norrænu dauðu, þá sem féllu ekki með dýrðarhætti í bardaga eða drukknuðu, lá leiðin til Heljar, ríkisins sem er kennt við gyðjuna Hel. Þetta skuggalega ríki var hvorki staður pyntinga fyrir hina illu né paradís fyrir hina góðu, heldur kaldur og dimmur tilvist fyrir venjulegar sálir. Gyðjan Hel, dóttir Loka og jötunkonunnar Angrboðu, ríkti í þessu ríki með óbilgjörnu taki. Hún var sýnd með ógnvekjandi tvíeðli: önnur hlið andlitsins var fögur og lifandi, hin rotin og líkfölb, sem táknaði yfirráð hennar yfir bæði lífi og dauða. Salur hennar, Éljúðnir („Rakur af slyddu“), lá djúpt inni í ríkinu, handan hins ógurlega brúar Gjallarbrúar, sem spannaði ána Gjöll. Þessi brú var frægt að vera gætt af meyjunni Móðguð, sem hleypti aðeins hinum dánu yfir og krafðist skýrrar frásagnar af ferðalagi þeirra. Hin erfiða ganga til ríkis Heljar tók venjulega níu daga og lá norður og niður á við um kalda, þokufulla dali. Fyrir flesta bauð Hel upp á rólegt líf eftir dauðann og gat sameinast látnum ættingjum í stórum, köldum sölum sínum, en ákveðnir brotlegir menn máttu þola verri örlög innan ríkisins. Morðingjar, eiðrofar og þeir sem frömdu sérstaklega hrottaleg glæpi dvöldu í Niflheli, eða öllu heldur í Náströndum („Líkaströnd“). Þetta var illilegur salur sem veggirnir voru gerðir úr ofnum snákum sem drupu eitri. Þar nagaði drekinn Níðhöggur í sífellu leifar hinna vanvirtu dauðu og eyddi líkama þeirra stöðugt. Ríki Heljar undirstrikaði þá norrænu trú að jafnvel í dauðanum væru mismunandi stig tilverunnar, þar sem sumir örlagaþræðir væru dapurlegri en aðrir, þótt engir væru eilífar refsingar í anda abrahamískra trúarbragða.",
+      "keyTerms": [
+        "Hel",
+        "Éljúðnir",
+        "Gjallarbrú",
+        "Móðguð",
+        "Nástrendur",
+        "Níðhöggur",
+        "Dóttir Loka",
+        "Niflhel",
+        "Áin Gjöll"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvernig var gyðjan Hel lýst líkamlega?",
+          "options": [
+            "Alveg beinagrind",
+            "Fögur og geislandi",
+            "Hálflifandi, hálflík",
+            "Sem risavaxinn höggormur"
+          ],
+          "correctAnswer": "Hálflifandi, hálflík",
+          "explanation": "Gyðjan Hel réð þessu ríki með líkama sem var hálflifandi og hálflík."
+        },
+        {
+          "id": "norse-q3-2",
+          "type": "trueFalse",
+          "question": "Ríki Heljar var fyrst og fremst staður pyntinga og refsingar.",
+          "correctAnswer": "false",
+          "explanation": "Hel var ríki hvorki refsingar né launa, heldur skuggalegrar tilveru."
+        },
+        {
+          "id": "norse-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvar dvöldu morðingjar og eiðrofar í ríki Heljar?",
+          "options": [
+            "Éljúðnir",
+            "Valhöll",
+            "Nástrendur",
+            "Gjallarbrú"
+          ],
+          "correctAnswer": "Nástrendur",
+          "explanation": "Morðingjar og eiðrofar dvöldu í Náströndum („Líkaströnd“)."
+        },
+        {
+          "id": "norse-q3-4",
+          "type": "multipleChoice",
+          "question": "Hver gætti brúarinnar að ríki Heljar?",
+          "options": [
+            "Fenrir",
+            "Jörmungandur",
+            "Móðguð",
+            "Sleipnir"
+          ],
+          "correctAnswer": "Móðguð",
+          "explanation": "Salur hennar Éljúðnir lá handan brúarinnar Gjallarbrúar, sem meyjan Móðguð gætti."
+        },
+        {
+          "id": "norse-q3-5",
+          "type": "trueFalse",
+          "question": "Ferðin til ríkis Heljar tók venjulega níu daga.",
+          "correctAnswer": "true",
+          "explanation": "Hin erfiða ganga til ríkis Heljar tók venjulega níu daga og lá norður og niður á við um kalda, þokufulla dali."
+        },
+        {
+          "id": "norse-q3-6",
+          "type": "trueFalse",
+          "question": "Hel var systir miðgarðsormsins Jörmungands.",
+          "correctAnswer": "true",
+          "explanation": "Gyðjan Hel var dóttir Loka og jötunkonunnar Angrboðu, og var því systir miðgarðsormsins og úlfsins Fenris."
+        }
+      ]
+    },
+    {
+      "id": "norse-other-deaths",
+      "title": "Aðrir eftirlífsstaðir og guðlegar örlagaleiðir",
+      "order": 4,
+      "content": "Auk Valhallar og Heljar þekkti norræn kosmólógía fleiri sérhæfða eftirlífsstaði, og hver þeirra réðst af tilteknum aðstæðum dauðans eða lífsins. Þeir sem létust í hafi eða öðrum sjómannsóförum voru ekki ætlaðir til Heljar, heldur féllu þeir í hlut hafgyðjunnar tignarlegu, Rán. Hún ríkti ásamt níu dætrum sínum yfir neti þöktum sal undir sjávarmáli, þar sem drukknuðu sálirnar bjuggu, stundum sýndar njóta friðsællar tilveru í vatninu innan ríkis hennar. Sérstakur og mikilvægur áfangastaður var Fólkvangur, sem merkir „Vígvöllur hersins“ eða „Vígvöllur fólksins“, undir stjórn gyðjunnar Freyju. Þessi kyrrláti og fagri salur, sem kallaður var Sessrúmnir („Sætisrúm“), var þar sem Freyja tók á móti helmingi þeirra sem féllu í bardaga og deildi þessum heiðruðu stríðsmönnum með Óðni. Fólkvangur var oft talinn mýkri en jafnframt jafn heiðvirður valkostur við Valhöll, sem undirstrikaði hlutverk Freyju sem gyðju ástar, stríðs og frjósemi og veitti aðra tegund dýrðar eftir dauðann. Annað mikilvægt hugtak var Gimlé, geislandi salur sem nefndur er í nokkrum eddukvæðum. Hann var lýstur sem „fegurri en sólin“ og „skínandi“ og var spáð að hann yrði athvarf réttlátra og góðra manna sem myndu lifa af Ragnarök. Hann táknaði nýjan, hreinsaðan heim eftir eyðingu og endurfæðingu alheimsins, og bauð upp á eilífan frið og sælu, laus við hringrás átaka. Dauði hins elskaða goðs Baldurs sýndi líka aðra hlið norræns lífs eftir dauðann: jafnvel goð gátu dáið og dvalið í ríki Heljar. Ferð Baldurs til undirheimanna og misheppnaðar tilraunir goðanna til að sækja hann undirstrikuðu óbilgjarnt eðli yfirráða Heljar. Hins vegar var því heitið að hann myndi snúa aftur úr Helju eftir endurfæðingu heimsins eftir Ragnarök, og það táknaði von og endurnýjun. Þessir fjölbreyttu áfangastaðir endurspegluðu flókinn og margslunginn skilning norrænna manna á því að dauðinn, líkt og lífið, bæri í sér marga möguleika og þjónaði ólíkum kosmískum tilgangi.",
+      "keyTerms": [
+        "Rán",
+        "Fólkvangur",
+        "Freyja",
+        "Gimlé",
+        "Baldur",
+        "Sessrúmnir",
+        "Drukknanir",
+        "Þeir sem lifa af Ragnarök"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvert fóru þeir sem drukknuðu eftir dauðann?",
+          "options": [
+            "Valhöll",
+            "Hel",
+            "Undirsjávarsali Rán",
+            "Fólkvangur"
+          ],
+          "correctAnswer": "Undirsjávarsali Rán",
+          "explanation": "Þeir sem drukknuðu féllu í hlut hafgyðjunnar Rán og bjuggu í sölum hennar undir sjávarmáli."
+        },
+        {
+          "id": "norse-q4-2",
+          "type": "trueFalse",
+          "question": "Freyja tók á móti hluta þeirra sem féllu í bardaga í sal sínum.",
+          "correctAnswer": "true",
+          "explanation": "Konur sem dóu með dýrðarhætti gátu gengið til liðs við Freyju í Fólkvangi, þar sem hún tók á móti helmingi þeirra sem féllu í bardaga."
+        },
+        {
+          "id": "norse-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvernig var Gimlé lýst?",
+          "options": [
+            "Dimmt fangelsi",
+            "Salur fegurri en sólin",
+            "Undirsjávarhöll",
+            "Vígvöllur"
+          ],
+          "correctAnswer": "Salur fegurri en sólin",
+          "explanation": "Gimlé, salur fegurri en sólin, þar sem réttlátir menn myndu búa eftir Ragnarök."
+        },
+        {
+          "id": "norse-q4-4",
+          "type": "multipleChoice",
+          "question": "Hvað hét salur Freyju í Fólkvangi?",
+          "options": [
+            "Éljúðnir",
+            "Sessrúmnir",
+            "Valaskjálf",
+            "Bilskírnir"
+          ],
+          "correctAnswer": "Sessrúmnir",
+          "explanation": "Þessi kyrrláti og fagri salur, sem kallaður var Sessrúmnir („Sætisrúm“), var þar sem Freyja tók á móti helmingi þeirra sem féllu í bardaga."
+        },
+        {
+          "id": "norse-q4-5",
+          "type": "trueFalse",
+          "question": "Dauði Baldurs sannaði að jafnvel goð gátu dvalið í ríki Heljar.",
+          "correctAnswer": "true",
+          "explanation": "Dauði hins elskaða goðs Baldurs sýndi líka aðra hlið norræns lífs eftir dauðann: jafnvel goð gátu dáið og dvalið í ríki Heljar."
+        },
+        {
+          "id": "norse-q4-6",
+          "type": "trueFalse",
+          "question": "Gimlé eyðilagðist í Ragnarök og var aldrei endurreistur.",
+          "correctAnswer": "false",
+          "explanation": "Gimlé var spáð sem athvarf réttlátra og góðra manna sem myndu lifa af Ragnarök, og táknar nýjan, hreinsaðan heim eftir eyðingu."
+        }
+      ]
+    },
+    {
+      "id": "norse-funeral-rites",
+      "title": "Útfararsiðir og grafargjafir: Undirbúningur ferðarinnar",
+      "order": 5,
+      "content": "Norrænir útfararsiðir voru djúpt tengdir trúnni á líf eftir dauðann og voru mikilvægir helgisiðir sem tryggðu að hinn látni kæmist örugglega yfir og fengi heiðurssess í þeim heimum sem tóku við. Þessar umfangsmiklu athafnir endurspegluðu hagnýtan undirbúning fyrir ferðina framundan. Skipsgrafir, áberandi og táknrænn víkingasiður, hvort sem um var að ræða raunveruleg skip sem voru brennd eða stórar steinskipamyndanir sem afmörkuðu gröf, táknuðu hættuför til heima eftir dauðann og veittu hinum látna, bókstaflega eða myndrænt, farartæki. Hinir dánu voru vandlega búnir fjölbreyttum grafargjöfum sem miðuðust við stöðu þeirra í lífinu og þarfir þeirra í framhaldslífinu. Stríðsmenn gátu verið grafnir með vopnum sínum (sverðum, spjótum, skjöldum), brynjum og jafnvel hestum sínum, handverksmenn með verkfærum sínum og þeir auðugu með skartgripum, heimilismunum og verðmætum eigum. Þessi siður sýndi trúna á að þessir munir myndu nýtast eða vera nauðsynlegir í næsta lífi. Því miður voru í sumum grafreitum hátt settra manna þrælar fórnaðir og grafnir með húsbændum sínum, til að halda áfram þrældómi sínum í dauðanum, sem undirstrikaði þá félagslegu lagskiptingu sem náði lengra en lífið sjálft. Val á milli bálfarar og jarðsetningar hafði einnig mikla merkingu. Það var talið að brenna líkamann losaði sálina hraðar, og reykurinn bar hana upp til himins eða til ákveðinna guðlegra heima. Jarðsetning hins vegar hélt sterkari tengslum við jörðina og forfeðurna og tryggði að hinn látni héldist tengdur ætt sinni og heimalandi. Matur, drykkur og annar nesti í gröfum undirstrikaði enn frekar hagnýtt og samfellt eðli ferðarinnar í framhaldslífinu. Eftir útförina voru háir rúnasteinar reistir sem varanlegir minnisvarðar, til að tryggja að nafn hins látna og verk lifðu meðal hinna lifandi. Fyrir norræna menn var það talið mikill harmleikur að vera gleymdur, eins konar „annar dauði“ sem var verri en líkamlegi dauðinn sjálfur, því að það þýddi algjöra afmáningu úr sameiginlegri minningu og þar með úr mikilvægum þætti eilífrar tilveru. Þessir siðir voru ekki aðeins sorgarathafnir heldur virk viðleitni til að tryggja og heiðra stöðu hins látna í hinni áframhaldandi kosmísku frásögn.",
+      "keyTerms": [
+        "Skipsgrafir",
+        "Grafargjafir",
+        "Þrælar",
+        "Rúnasteinar",
+        "Annar dauði",
+        "Bálför",
+        "Jarðsetning",
+        "Forfeður",
+        "Minnisvarðar"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvað táknuðu skipsgrafir?",
+          "options": [
+            "Auð og stöðu eingöngu",
+            "Ferðina til heima eftir dauðann",
+            "Ótta við hafið",
+            "Refsingu fyrir glæpi"
+          ],
+          "correctAnswer": "Ferðina til heima eftir dauðann",
+          "explanation": "Skipsgrafir táknuðu ferðina til heima eftir dauðann."
+        },
+        {
+          "id": "norse-q5-2",
+          "type": "trueFalse",
+          "question": "Allir norrænir hinir dánu voru brenndir samkvæmt trú þeirra.",
+          "correctAnswer": "false",
+          "explanation": "Bruni losaði sálina hratt, en jarðsetning hélt tengslunum við jörðina og forfeðurna."
+        },
+        {
+          "id": "norse-q5-3",
+          "type": "multipleChoice",
+          "question": "Hvað var talið „annar dauði“ í norrænni menningu?",
+          "options": [
+            "Að deyja í bardaga",
+            "Að vera brenndur",
+            "Að vera gleymdur",
+            "Að drukkna í hafi"
+          ],
+          "correctAnswer": "Að vera gleymdur",
+          "explanation": "Það var talið annar dauði, verri en hinn fyrri, að vera gleymdur."
+        },
+        {
+          "id": "norse-q5-4",
+          "type": "multipleChoice",
+          "question": "Hver var tilgangurinn með því að jarða þræla með húsbændum sínum?",
+          "options": [
+            "Að refsa þeim",
+            "Að veita félagsskap",
+            "Að þjóna húsbændum sínum í dauðanum",
+            "Sem merki um auð"
+          ],
+          "correctAnswer": "Að þjóna húsbændum sínum í dauðanum",
+          "explanation": "Þrælar gátu verið fórnaðir til að þjóna húsbændum sínum í dauðanum."
+        },
+        {
+          "id": "norse-q5-5",
+          "type": "trueFalse",
+          "question": "Rúnasteinar þjónuðu sem varanlegir minnisvarðar til að koma í veg fyrir „annan dauða“ þess að vera gleymdur.",
+          "correctAnswer": "true",
+          "explanation": "Eftir útförina voru háir rúnasteinar reistir sem varanlegir minnisvarðar, til að tryggja að nafn hins látna og verk lifðu meðal hinna lifandi."
+        },
+        {
+          "id": "norse-q5-6",
+          "type": "trueFalse",
+          "question": "Norrænir útfararsiðir snerust eingöngu um sorg og höfðu enga hagnýta þýðingu.",
+          "correctAnswer": "false",
+          "explanation": "Þessir siðir voru ekki aðeins sorgarathafnir heldur virk viðleitni til að tryggja og heiðra stöðu hins látna í hinni áframhaldandi kosmísku frásögn."
+        }
+      ]
+    },
+    {
+      "id": "norse-ragnarok-renewal",
+      "title": "Ragnarök og hringrás endurnýjunarinnar",
+      "order": 6,
+      "content": "Ragnarök, oft þýtt sem „Rökkur goðanna“, var ekki einungis heimsendir heldur hamfarir sem leiddu til djúprar kosmískrar umbreytingar og endurnýjunar. Í þessari spáðu lokaorustu myndu einherjar, heiðruðu stríðsmenn Valhallar, ganga út um fimm hundruð og fjörutíu hurðir hennar og berjast við hlið ása gegn ofurefli óreiðunnar: risunum, ófreskjunum og her Heljar. Jafnvel þótt þeir vissu um fyrirfram ákveðin örlög sín myndu þeir berjast hreystilega og holdgerva þannig æðstu hugsjón norrænnar trúar, hugrekkið frammi fyrir örlögunum. Ýmsar táknmyndir voru dæmdar til að falla: risavaxni úlfurinn Fenrir myndi losna og gleypa Óðin, alföðurinn, í heilu lagi. Þór, þrumuguðinn, myndi drepa hinn ógurlega miðgarðsorm en falla fyrir eitri hans eftir að hafa stigið níu skref. Varðguðinn Heimdallur og Loki, glettni guðinn, myndu eyða hvor öðrum í gagnkvæmum bardaga og báðir fara til grunna. Hinn sjálfur vefnaður alheimsins myndi rifna í sundur; eldur frá risanum Surti myndi eyða heimstrénu Yggdrasli, sem varpaði heimunum í loga og síðan í hafið. En úr þessari gereyðingu myndi nýr heimur rísa. Jörðin myndi koma upp úr frumhafinu á ný, græn og hrein, sem tákn um nýtt upphaf. Ný kynslóð goða, þar á meðal Baldur, hinn elskaði guð ljóssins og hreinleikans, myndi snúa aftur úr Helju ásamt fáeinum eftirlifandi ásum. Tveir eftirlifandi menn, Líf og Lífþrasir, sem höfðu leitað skjóls í Yggdrasli, myndu endurbyggja mannkynið í hinum endurnýjaða heimi. Þessi hringrásarsýn undirstrikaði grundvallarhugmynd norrænnar trúar: að dauðinn, jafnvel á kosmískum mælikvarða, væri ekki algjör endir heldur nauðsynlegur undanfari endurfæðingar og gullaldar. Alheimurinn, líkt og lífið, átti að þola hringrás eyðingar og sköpunar, þar sem lærdómur fortíðarinnar myndi upplýsa hreinni framtíð.",
+      "keyTerms": [
+        "Ragnarök",
+        "Fenrir",
+        "Miðgarðsormurinn",
+        "Yggdrasill",
+        "Endurkoma Baldurs",
+        "Endurnýjun",
+        "Líf og Lífþrasir",
+        "Surtur",
+        "Jörmungandur",
+        "Heimdallur",
+        "Loki"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q6-1",
+          "type": "multipleChoice",
+          "question": "Hvað myndu einherjar gera í Ragnarök?",
+          "options": [
+            "Fela sig í Valhöll",
+            "Berjast við hlið goðanna",
+            "Svíkja goðin",
+            "Flýja til Miðgarðs"
+          ],
+          "correctAnswer": "Berjast við hlið goðanna",
+          "explanation": "Einherjar myndu ganga frá Valhöll til að berjast við hlið goðanna gegn risum og ófreskjum."
+        },
+        {
+          "id": "norse-q6-2",
+          "type": "trueFalse",
+          "question": "Ragnarök táknaði varanleg endalok alls.",
+          "correctAnswer": "false",
+          "explanation": "Eftir eyðinguna kom endurnýjun: jörðin myndi rísa úr hafinu á ný."
+        },
+        {
+          "id": "norse-q6-3",
+          "type": "multipleChoice",
+          "question": "Hvaða goð myndi snúa aftur úr Helju eftir Ragnarök?",
+          "options": [
+            "Óðinn",
+            "Þór",
+            "Loki",
+            "Baldur"
+          ],
+          "correctAnswer": "Baldur",
+          "explanation": "Baldur myndi snúa aftur úr Helju eftir Ragnarök."
+        },
+        {
+          "id": "norse-q6-4",
+          "type": "multipleChoice",
+          "question": "Hver myndi gleypa Óðin í Ragnarök?",
+          "options": [
+            "Jörmungandur",
+            "Fenrir",
+            "Surtur",
+            "Loki"
+          ],
+          "correctAnswer": "Fenrir",
+          "explanation": "Úlfurinn Fenrir myndi gleypa Óðin."
+        },
+        {
+          "id": "norse-q6-5",
+          "type": "trueFalse",
+          "question": "Þór myndi lifa af viðureign sína við miðgarðsorminn Jörmungand.",
+          "correctAnswer": "false",
+          "explanation": "Þór, þrumuguðinn, myndi drepa hinn ógurlega miðgarðsorm en falla fyrir eitri hans eftir að hafa stigið níu skref."
+        },
+        {
+          "id": "norse-q6-6",
+          "type": "trueFalse",
+          "question": "Tveir mannlegir eftirlifendur myndu leita skjóls í Yggdrasli í Ragnarök.",
+          "correctAnswer": "true",
+          "explanation": "Tveir mannlegir eftirlifendur, Líf og Lífþrasir, sem höfðu leitað skjóls í Yggdrasli, myndu endurbyggja mannkynið í hinum endurnýjaða heimi."
+        }
+      ]
+    },
+    {
+      "id": "norse-soul-concepts",
+      "title": "Norræn hugtök um sálina",
+      "order": 7,
+      "content": "Ólíkt sumum öðrum goðafræðum með skýrt aðgreindum sálarþáttum, eins og egypsku Ka og Ba, lýsti norræn trú mannlegu eðli oftar í fljótandi og samtengdum hugtökum, þótt ákveðnir þættir væru alltaf til staðar. **Hugr** (hugsun, hugur) var mikilvægur andlegur þáttur, náskyldur vitund, skynsemi og minni manns. Talið var að hann gæti ferðast sjálfstætt í draumum eða trans, eða jafnvel eftir dauðann. **Fylgja** („fylgdarvera“) var verndarandi, oft í líki dýrs sem samsvaraði persónueinkennum einstaklingsins, eða í líki kvenkyns veru. Hún var nátengd gæfu manns og örlögum og var stundum talin birtingarmynd sálarinnar. **Hamingja** (gæfa, heppni) var einnig talin órjúfanlegur hluti veru manns, persónuleg gæfuhjúpur sem gat gengið í erfðir innan fjölskyldna. **Líkami** var líkamlega ílátið, nauðsynlegt í lífinu en að lokum forgengilegt. Hugtakið **Önd** (andardráttur, andi) táknaði lífskraftinn sem guðirnir gáfu og hélt líkamanum gangandi. Auk þess var **minni** manns afar mikilvægt; að vera minnst var að halda áfram að vera til á þýðingarmikinn hátt, og það tengdist mikilvægi sagna og rúnasteina. Þessi samofnu hugtök lýsa heildrænum skilningi á einstaklingnum þar sem andlegir og líkamlegir þættir voru djúpt tengdir örlögum, ætt og varanlegu valdi orðsporsins. Heilleiki þessara þátta stuðlaði að lífsþrótti manns í lífinu og möguleikum hans á áframhaldandi tilvist í framhaldslífinu, hvort sem það var í sölum goðanna, í Helju eða í gegnum varanlega frægð sína.",
+      "keyTerms": [
+        "Hugr",
+        "Fylgja",
+        "Hamingja",
+        "Líkami",
+        "Önd",
+        "Minni",
+        "Sálarþættir",
+        "Gæfa",
+        "Minni"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q7-1",
+          "type": "multipleChoice",
+          "question": "Hvaða norrænt sálarhugtak var tengt vitund og skynsemi manns?",
+          "options": [
+            "Fylgja",
+            "Hamingja",
+            "Hugr",
+            "Önd"
+          ],
+          "correctAnswer": "Hugr",
+          "explanation": "Hugr (hugsun, hugur) var mikilvægur andlegur þáttur, náskyldur vitund, skynsemi og minni manns."
+        },
+        {
+          "id": "norse-q7-2",
+          "type": "trueFalse",
+          "question": "Fylgja var fyrst og fremst líkamlegur þáttur manns.",
+          "correctAnswer": "false",
+          "explanation": "Fylgja var verndarandi, oft í líki dýrs eða kvenkyns veru, og var nátengd gæfu og örlögum."
+        },
+        {
+          "id": "norse-q7-3",
+          "type": "multipleChoice",
+          "question": "Hvað táknaði hugtakið „minni“?",
+          "options": [
+            "Líkamlegan styrk",
+            "Tilfinningalegan seiglu",
+            "Minni og mikilvægi þess að vera minnst",
+            "Töfrahæfileika"
+          ],
+          "correctAnswer": "Minni og mikilvægi þess að vera minnst",
+          "explanation": "Minni manns var afar mikilvægt; að vera minnst var að halda áfram að vera til á þýðingarmikinn hátt."
+        },
+        {
+          "id": "norse-q7-4",
+          "type": "trueFalse",
+          "question": "Hamingja (gæfa) manns gat gengið í erfðir innan fjölskyldna.",
+          "correctAnswer": "true",
+          "explanation": "Hamingja (gæfa, heppni) var einnig talin órjúfanlegur hluti veru manns, persónuleg gæfuhjúpur sem gat gengið í erfðir innan fjölskyldna."
+        },
+        {
+          "id": "norse-q7-5",
+          "type": "trueFalse",
+          "question": "Norræn sálarhugmynd var einföld og óskipt, án aðgreindra þátta.",
+          "correctAnswer": "false",
+          "explanation": "Norræn trú lýsti mannlegu eðli í fljótandi og samtengdum hugtökum með mörgum þáttum eins og Hugr, Fylgju, Hamingju og fleirum."
+        },
+        {
+          "id": "norse-q7-6",
+          "type": "multipleChoice",
+          "question": "Hvað táknaði Önd í norrænum sálarhugtökum?",
+          "options": [
+            "Persónuleg örlög",
+            "Verndandi dýrsanda",
+            "Andardrátt og lífskraft",
+            "Forfeðraminni"
+          ],
+          "correctAnswer": "Andardrátt og lífskraft",
+          "explanation": "Hugtakið Önd (andardráttur, andi) táknaði lífskraftinn sem guðirnir gáfu og hélt líkamanum gangandi."
+        }
+      ]
+    },
+    {
+      "id": "norse-ancestor-worship",
+      "title": "Forfeður, haugbúar og dísir",
+      "order": 8,
+      "content": "Heiður til forfeðra gegndi lykilhlutverki í norrænni trú og afmáði mörkin milli lifenda og dauðra. Látnir ættingjar, einkum þeir sem voru grafnir í haugum, voru oft nefndir „haugbúar“. Forfeðurnir voru ekki algjörlega horfnir úr heimi lifenda; talið var að þeir héldu einhverju valdi yfir afkomendum sínum, veittu vernd, visku eða gætu jafnvel valdið vandræðum ef þeim mislíkaði. Matur, drykkur og verðmætir munir voru stundum skildir eftir við hauga til að viðhalda góðum samskiptum og afla hylli þeirra, einkum áður en mikilvæg verkefni hófust. Forfeðurnir voru taldir hluti af stærri fjölskyldu og samfélagi, og nærvera þeirra styrkti ættina og hefðirnar. Auk einstakra forfeðra þekktu norrænir menn líka dísir (eintala: dís), sameiginlegt heiti yfir ýmsar kvenguðir eða anda sem tengdust örlögum, frjósemi og vernd og voru oft bundnir ættum eða tilteknum stöðum. Þar mátti nefna nornirnar (sem spunnu örlögin), valkyrjur (sem völdu hina föllnu) eða aðra staðbundnari verndaranda. Þótt dísirnar væru ekki beinlínis „eftirlífsverur“ í þeim skilningi að vera látnar mannverur, réðu þær oft örlögum einstaklinga og samfélaga, og leitað var hylli þeirra með helgisiðum, einkum við dísablótið, haustveislu tileinkaðri þeim. Þessi trú á virka og áhrifamikla forfeður og verndaranda undirstrikaði samfellda hringrás lífs og dauða, þar sem fortíðin var áfram öflugt afl í nútímanum og lagði áherslu á samofna ætt kynslóðanna og lifandi andlegt landslag.",
+      "keyTerms": [
+        "Forfeður",
+        "Haugbúar",
+        "Haugbúar",
+        "Dísir",
+        "Nornir",
+        "Valkyrjur",
+        "Dísablót",
+        "Heiður",
+        "Ætt"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q8-1",
+          "type": "multipleChoice",
+          "question": "Hvað voru látnir ættingjar, grafnir í haugum, oft kallaðir?",
+          "options": [
+            "Einherjar",
+            "Haugbúar",
+            "Fylgjur",
+            "Draugar"
+          ],
+          "correctAnswer": "Haugbúar",
+          "explanation": "Látnir ættingjar, einkum þeir sem voru grafnir í haugum, voru oft nefndir „haugbúar“."
+        },
+        {
+          "id": "norse-q8-2",
+          "type": "trueFalse",
+          "question": "Norrænir forfeður höfðu engin áhrif á hina lifandi.",
+          "correctAnswer": "false",
+          "explanation": "Talið var að forfeðurnir héldu einhverju valdi yfir afkomendum sínum, veittu vernd, visku eða gætu valdið vandræðum ef þeim mislíkaði."
+        },
+        {
+          "id": "norse-q8-3",
+          "type": "multipleChoice",
+          "question": "Hvað voru dísir?",
+          "options": [
+            "Illgjarnir risar",
+            "Verðir Heljar",
+            "Sameiginlegar kvenguðir eða andar tengdir örlögum og vernd",
+            "Frægir víkingastríðsmenn"
+          ],
+          "correctAnswer": "Sameiginlegar kvenguðir eða andar tengdir örlögum og vernd",
+          "explanation": "Dísir (eintala: dís) er sameiginlegt heiti yfir ýmsar kvenguðir eða anda sem tengdust örlögum, frjósemi og vernd, oft bundnir ættum eða tilteknum stöðum."
+        },
+        {
+          "id": "norse-q8-4",
+          "type": "trueFalse",
+          "question": "Stundum voru skildar eftir gjafir við haugana til að viðhalda góðum samskiptum við forfeðurna.",
+          "correctAnswer": "true",
+          "explanation": "Matur, drykkur og verðmætir munir voru stundum skildir eftir við hauga til að viðhalda góðum samskiptum og afla hylli þeirra, einkum áður en mikilvæg verkefni hófust."
+        },
+        {
+          "id": "norse-q8-5",
+          "type": "trueFalse",
+          "question": "Nornirnar og valkyrjurnar voru taldar tegund af dísum.",
+          "correctAnswer": "true",
+          "explanation": "Þar mátti nefna nornirnar (sem spunnu örlögin), valkyrjur (sem völdu hina föllnu) eða aðra staðbundnari verndaranda."
+        },
+        {
+          "id": "norse-q8-6",
+          "type": "multipleChoice",
+          "question": "Hvað var dísablótið?",
+          "options": [
+            "Ein tegund haugs",
+            "Bardagafylking",
+            "Haustveisla tileinkuð dísunum",
+            "Aðferð við spádóm"
+          ],
+          "correctAnswer": "Haustveisla tileinkuð dísunum",
+          "explanation": "Leitað var hylli þeirra með helgisiðum, einkum við dísablótið, haustveislu tileinkaðri þeim."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "norse-mastery",
+    "title": "Norrænt próf um líf eftir dauðann",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "norse-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvaða gyðja réð yfir helmingi hinna föllnu í bardaga?",
+        "options": [
+          "Hel",
+          "Rán",
+          "Freyja",
+          "Frigg"
+        ],
+        "correctAnswer": "Freyja",
+        "explanation": "Freyja tók á móti helmingi hinna föllnu í bardaga í Fólkvangi."
+      },
+      {
+        "id": "norse-mt-q2",
+        "type": "trueFalse",
+        "question": "Dauðdagi manns skipti meira máli en siðferðileg breytni við að ákvarða líf eftir dauðann.",
+        "correctAnswer": "true",
+        "explanation": "Hvernig dauðanum bar að höndum réð meiru um það hvert sálin fór en siðferðileg breytni."
+      },
+      {
+        "id": "norse-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hvað hét salur Heljar?",
+        "options": [
+          "Valhöll",
+          "Fólkvangur",
+          "Éljúðnir",
+          "Gimlé"
+        ],
+        "correctAnswer": "Éljúðnir",
+        "explanation": "Salur hennar Éljúðnir („Rakur af slyddu“) lá handan brúarinnar."
+      },
+      {
+        "id": "norse-mt-q4",
+        "type": "matching",
+        "question": "Paraðu saman norrænan eftirlífsstað og lýsingu hans:",
+        "pairs": [
+          {
+            "left": "Valhöll",
+            "right": "Salur stríðsmanna sem féllu í bardaga"
+          },
+          {
+            "left": "Nástrendur",
+            "right": "Líkaströnd fyrir eiðrofa"
+          },
+          {
+            "left": "Fólkvangur",
+            "right": "Salur Freyju fyrir hina göfugu dauðu"
+          },
+          {
+            "left": "Gimlé",
+            "right": "Salur fegurri en sólin eftir Ragnarök"
+          }
+        ],
+        "correctAnswer": [
+          "Valhöll",
+          "Salur stríðsmanna sem féllu í bardaga",
+          "Nástrendur",
+          "Líkaströnd fyrir eiðrofa",
+          "Fólkvangur",
+          "Salur Freyju fyrir hina göfugu dauðu",
+          "Gimlé",
+          "Salur fegurri en sólin eftir Ragnarök"
+        ],
+        "explanation": "Þetta eru helstu eftirlífsstaðir norrænnar goðafræði."
+      },
+      {
+        "id": "norse-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvaða skepna nagaði leifar hinna vanvirtu dauðu?",
+        "options": [
+          "Fenrir",
+          "Jörmungandur",
+          "Níðhöggur",
+          "Sleipnir"
+        ],
+        "correctAnswer": "Níðhöggur",
+        "explanation": "Drekinn Níðhöggur nagaði leifar hinna vanvirtu dauðu í Náströndum."
+      },
+      {
+        "id": "norse-mt-q6",
+        "type": "multipleChoice",
+        "question": "Hvaða tveir mannlegu eftirlifendur myndu endurbyggja mannkynið eftir Ragnarök?",
+        "options": [
+          "Askur og Embla",
+          "Baldur og Nanna",
+          "Líf og Lífþrasir",
+          "Óðinn og Frigg"
+        ],
+        "correctAnswer": "Líf og Lífþrasir",
+        "explanation": "Tveir mannlegir eftirlifendur, Líf og Lífþrasir, sem höfðu leitað skjóls í Yggdrasli, myndu endurbyggja mannkynið í hinum endurnýjaða heimi."
+      },
+      {
+        "id": "norse-mt-q7",
+        "type": "trueFalse",
+        "question": "Norræn trú taldi að það væri æskilegt að vera gleymdur eftir dauðann.",
+        "correctAnswer": "false",
+        "explanation": "Fyrir norræna menn var það talið mikill harmleikur að vera gleymdur, eins konar „annar dauði“ sem var verri en líkamlegi dauðinn sjálfur."
+      },
+      {
+        "id": "norse-mt-q8",
+        "type": "multipleChoice",
+        "question": "Hvaða norrænn sálarþáttur var verndandi andi, oft í líki dýrs?",
+        "options": [
+          "Hugr",
+          "Hamingja",
+          "Fylgja",
+          "Önd"
+        ],
+        "correctAnswer": "Fylgja",
+        "explanation": "Fylgja („fylgdarvera“) var verndarandi, oft í líki dýrs sem samsvaraði persónueinkennum einstaklingsins."
+      },
+      {
+        "id": "norse-mt-q9",
+        "type": "multipleChoice",
+        "question": "Hvað var dísablótið?",
+        "options": [
+          "Stór orusta í Ragnarök",
+          "Ein tegund skipsgrafar",
+          "Haustveisla tileinkuð dísunum",
+          "Töfraþula til upprisu"
+        ],
+        "correctAnswer": "Haustveisla tileinkuð dísunum",
+        "explanation": "Leitað var hylli þeirra með helgisiðum, einkum við dísablótið, haustveislu tileinkaðri þeim."
+      },
+      {
+        "id": "norse-mt-q10",
+        "type": "multipleChoice",
+        "question": "Hvað hét miðgarðsormurinn sem Þór myndi berjast við í Ragnarök?",
+        "options": [
+          "Fenrir",
+          "Níðhöggur",
+          "Jörmungandur",
+          "Garmur"
+        ],
+        "correctAnswer": "Jörmungandur",
+        "explanation": "Þór myndi falla eftir að hafa drepið miðgarðsorminn (Jörmungand)."
+      }
+    ]
+  }
+}

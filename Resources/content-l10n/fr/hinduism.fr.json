@@ -1,0 +1,745 @@
+{
+  "id": "hinduism",
+  "name": "Hindouisme",
+  "description": "Explorez le retour éternel dans l'hindouisme : le cycle du Samsara, le rôle du Karma, le parcours à travers les différents mondes et la libération ultime du Moksha.",
+  "icon": "om",
+  "color": "#FF9933",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "hinduism-intro",
+      "title": "Hindouisme : le retour éternel et la danse cosmique",
+      "order": 1,
+      "content": "La cosmologie hindoue conçoit l'existence comme un océan infini et sans bornes de conscience (Brahman), dont les âmes individuelles (Atman) émergent sous la forme de vagues temporaires et distinctes, appelées à se fondre de nouveau dans l'immensité de cet océan. Dans ce cadre, la mort n'est pas une anéantissement mais une transition fondamentale, un dépouillement du corps physique qui permet à l'âme de poursuivre son voyage. La trajectoire de ce voyage est façonnée par un triple déterminant : le karma accumulé au cours d'innombrables vies passées, l'état de conscience au moment précis de la mort et l'efficacité des différents rituels accomplis par les membres de la famille restés en vie. Le Garuda Purana, texte ancien et écriture fondatrice de l'eschatologie hindoue, décrit en détail une période de transition de treize jours qui suit la mort. Pendant ce temps critique, l'âme désincarnée, souvent désignée sous le nom de « preta » ou fantôme, façonne un nouveau corps subtil (linga sharira) à partir des offrandes, comme les pindas (boulettes de riz) et l'eau, apportées par ses proches. On croit que ces offrandes nourrissent l'âme qui s'en va et facilitent son parcours à travers les mondes éthérés, en lui permettant de se diriger vers une nouvelle incarnation. La qualité et la sincérité de ces rites funéraires sont considérées comme essentielles pour assurer un passage plus doux et plus favorable au défunt. Ce système complexe souligne l'étroite interdépendance entre les vivants et les morts, ainsi que l'impact profond des actes et des intentions, dans la vie comme après elle, sur le voyage continu de l'âme.",
+      "keyTerms": [
+        "Samsara",
+        "Karma",
+        "Moksha",
+        "Garuda Purana",
+        "Corps subtil",
+        "Atman",
+        "Brahman",
+        "Preta",
+        "Linga Sharira",
+        "Pindas"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q1-1",
+          "type": "multipleChoice",
+          "question": "Qu'est-ce qui détermine principalement le parcours de l'âme après la mort dans l'hindouisme ?",
+          "options": [
+            "Seulement le karma",
+            "Seulement les rituels accomplis par les survivants",
+            "Le karma, la conscience au moment de la mort et les rituels accomplis par les survivants",
+            "La richesse accumulée au cours de la vie"
+          ],
+          "correctAnswer": "Le karma, la conscience au moment de la mort et les rituels accomplis par les survivants",
+          "explanation": "À la mort, le parcours de l'âme dépend de plusieurs facteurs : le karma accumulé au fil des vies, la conscience au moment de la mort et les rituels accomplis par les survivants."
+        },
+        {
+          "id": "hinduism-q1-2",
+          "type": "trueFalse",
+          "question": "Dans la cosmologie hindoue, les âmes individuelles sont des entités permanentes et immuables, séparées du Brahman.",
+          "correctAnswer": "false",
+          "explanation": "La cosmologie hindoue présente les âmes individuelles comme des vagues qui surgissent temporairement avant de se fondre de nouveau dans le tout, ce qui traduit leur nature non permanente et leur lien intime avec le Brahman."
+        },
+        {
+          "id": "hinduism-q1-3",
+          "type": "multipleChoice",
+          "question": "Selon le Garuda Purana, quel est le but de la période de transition de treize jours qui suit la mort ?",
+          "options": [
+            "Permettre à l'âme d'atteindre instantanément le Moksha",
+            "Permettre à l'âme de se façonner un corps subtil à partir des offrandes",
+            "Permettre à l'âme d'être jugée immédiatement par Yama",
+            "Permettre à l'âme d'entrer dans un paradis éternel"
+          ],
+          "correctAnswer": "Permettre à l'âme de se façonner un corps subtil à partir des offrandes",
+          "explanation": "Le Garuda Purana décrit une transition de treize jours pendant laquelle l'âme se façonne un corps subtil à partir des offrandes des proches, ce qui facilite son parcours."
+        },
+        {
+          "id": "hinduism-q1-4",
+          "type": "trueFalse",
+          "question": "Dans l'hindouisme, la mort est considérée comme l'anéantissement complet de l'âme.",
+          "correctAnswer": "false",
+          "explanation": "Dans ce cadre, la mort n'est pas un anéantissement mais une transition fondamentale, un dépouillement du corps physique qui permet à l'âme de poursuivre son voyage."
+        },
+        {
+          "id": "hinduism-q1-5",
+          "type": "multipleChoice",
+          "question": "Que sont les « pindas » dans les rites funéraires hindous ?",
+          "options": [
+            "Des mantras sacrés",
+            "Des boulettes de riz offertes au défunt",
+            "Des bûchers funéraires",
+            "De l'eau bénite"
+          ],
+          "correctAnswer": "Des boulettes de riz offertes au défunt",
+          "explanation": "Pendant cette période critique, l'âme désincarnée, souvent appelée « preta » ou fantôme, façonne un nouveau corps subtil (linga sharira) à partir des offrandes, comme les pindas (boulettes de riz) et l'eau."
+        },
+        {
+          "id": "hinduism-q1-6",
+          "type": "trueFalse",
+          "question": "L'âme (Atman) est considérée comme une vague temporaire qui émerge de l'océan de conscience (Brahman).",
+          "correctAnswer": "true",
+          "explanation": "La cosmologie hindoue conçoit l'existence comme un océan infini et sans bornes de conscience (Brahman), dont les âmes individuelles (Atman) émergent sous la forme de vagues temporaires et distinctes."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-yamas-court",
+      "title": "La cour de Yama et l'audit cosmique du Dharma",
+      "order": 2,
+      "content": "Yama, vénéré sous le nom de Vaivasvata, fils de Surya (le dieu du Soleil), porte le titre distingué et redoutable de premier mortel à avoir parcouru le chemin vers l'au-delà. Ce voyage unique lui a donné une connaissance profonde de la mort et de la renaissance, ce qui fait de lui la divinité légitime qui préside les défunts. Dans sa cour austère, à Yamaloka, la demeure des morts, Yama est assisté de son minutieux comptable, Chitragupta. Chitragupta a pour lourde tâche de tenir des registres cosmiques parfaits, appelés « Archives akashiques » ou « Registre de Chitragupta », où sont consignés chaque acte, chaque pensée et chaque parole (karma) de tout être doué de sensibilité, tout au long de son existence. À la mort, l'âme entreprend un voyage périlleux vers Yamaloka, souvent décrit comme semé d'épreuves. L'un des obstacles les plus emblématiques est la rivière Vaitarani, un cours d'eau effroyable et terrifiant, charriant du sang, du pus et des immondices, et grouillant de créatures prédatrices. Les âmes vertueuses, dont le registre karmique est vierge, traversent cette rivière avec une grande facilité, souvent guidées par des messagers divins ou même transformées en oiseaux qui survolent les eaux. En revanche, les âmes pécheresses peinent énormément, se noient souvent ou sont tourmentées par les habitants du fleuve, leur parcours reflétant directement leurs fautes accumulées. Une fois à la cour de Yama, l'âme est soumise à un jugement impartial. Elle est alors placée devant le « Miroir de la vérité » (Dharma-darshana), un artefact mystique qui reflète fidèlement l'intégralité de la vie passée de l'âme, révélant chaque pensée, chaque désir secret et chaque acte, et dissipant toute illusion sur soi-même. Cet audit cosmique est mené avec une équité absolue, sans préjugé ni émotion. C'est sur la base de ce bilan complet et irrévocable, ainsi que de la prise de conscience provoquée par le miroir, que la destination ultérieure de l'âme, au sein de la trame complexe du Samsara, est déterminée avec précision. Cette destination peut aller d'un séjour temporaire dans le Svarga (les mondes célestes) ou le Naraka (les mondes infernaux) à une renaissance immédiate sous une nouvelle forme terrestre, selon l'équilibre exact entre mérite et démérite karmiques.",
+      "keyTerms": [
+        "Yama",
+        "Chitragupta",
+        "Yamaloka",
+        "Rivière Vaitarani",
+        "Miroir de la vérité (Dharma-darshana)",
+        "Archives akashiques",
+        "Karma",
+        "Dharma"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q2-1",
+          "type": "multipleChoice",
+          "question": "Qui est le minutieux comptable qui tient les registres cosmiques parfaits à la cour de Yama ?",
+          "options": [
+            "Yama lui-même",
+            "Chitragupta",
+            "Indra",
+            "Brahma"
+          ],
+          "correctAnswer": "Chitragupta",
+          "explanation": "Yama préside les défunts avec son comptable Chitragupta, qui tient des registres parfaits dans le registre cosmique."
+        },
+        {
+          "id": "hinduism-q2-2",
+          "type": "trueFalse",
+          "question": "La rivière Vaitarani est facile à traverser pour toutes les âmes, quelles que soient leurs actions passées.",
+          "correctAnswer": "false",
+          "explanation": "Les âmes traversent la rivière Vaitarani avec facilité si elles sont vertueuses, mais peinent dans le sang et le pus si elles sont pécheresses, ce qui illustre la conséquence karmique directe de leurs actes."
+        },
+        {
+          "id": "hinduism-q2-3",
+          "type": "multipleChoice",
+          "question": "À quoi sert le « Miroir de la vérité » (Dharma-darshana) à la cour de Yama ?",
+          "options": [
+            "À refléter les vies futures",
+            "À montrer à l'âme sa vie passée, chaque pensée et chaque désir secret",
+            "À exaucer les vœux du défunt",
+            "À déterminer qui est digne de la vie éternelle"
+          ],
+          "correctAnswer": "À montrer à l'âme sa vie passée, chaque pensée et chaque désir secret",
+          "explanation": "À la cour de Yama, l'âme voit toute sa vie dans le miroir de la vérité, où chaque pensée et chaque désir secret est révélé."
+        },
+        {
+          "id": "hinduism-q2-4",
+          "type": "trueFalse",
+          "question": "Yama a été le premier mortel à parcourir le chemin vers l'au-delà.",
+          "correctAnswer": "true",
+          "explanation": "Yama, vénéré sous le nom de Vaivasvata, fils de Surya (le dieu du Soleil), porte le titre distingué et redoutable de premier mortel à avoir parcouru le chemin vers l'au-delà."
+        },
+        {
+          "id": "hinduism-q2-5",
+          "type": "multipleChoice",
+          "question": "Que se passe-t-il pour les âmes vertueuses lorsqu'elles traversent la rivière Vaitarani ?",
+          "options": [
+            "Elles peinent énormément",
+            "Elles se noient dans la rivière",
+            "Elles la traversent avec facilité, parfois aidées ou transformées en oiseaux",
+            "Elles doivent attendre le jugement"
+          ],
+          "correctAnswer": "Elles la traversent avec facilité, parfois aidées ou transformées en oiseaux",
+          "explanation": "Les âmes vertueuses, dont le registre karmique est vierge, traversent cette rivière avec une grande facilité, souvent guidées par des messagers divins ou même transformées en oiseaux qui survolent les eaux."
+        },
+        {
+          "id": "hinduism-q2-6",
+          "type": "trueFalse",
+          "question": "Les registres de Chitragupta peuvent être modifiés ou altérés une fois inscrits.",
+          "correctAnswer": "false",
+          "explanation": "C'est sur la base de ce bilan complet et irrévocable, ainsi que de la prise de conscience provoquée par le miroir, que la destination ultérieure de l'âme, au sein de la trame complexe du Samsara, est déterminée."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-svarga-naraka",
+      "title": "Svarga et Naraka : des mondes temporaires de réciprocité karmique",
+      "order": 3,
+      "content": "Dans l'hindouisme, le Svarga (les mondes célestes) et le Naraka (les mondes infernaux) ne sont pas des destinations éternelles, mais des demeures temporaires, à la manière de salles d'attente cosmiques ou de centres de purification, où les âmes éprouvent les conséquences proportionnelles de leur karma bon ou mauvais. Le Svarga comprend plusieurs niveaux de paradis, chacun offrant des expériences de plus en plus raffinées et sublimes, à la mesure du mérite spirituel accumulé. Le plus connu est le Paradis d'Indra (Indraloka ou Svargaloka), un monde de plaisirs sensuels sans limites, de musique divine, de nymphes célestes (Apsaras) et de délices abondantes, réservé à ceux qui ont accompli de bonnes actions, pratiqué la charité et suivi le dharma. Les mondes supérieurs, comme Mahar-loka, Jana-loka, Tapo-loka et enfin Brahmaloka (la demeure du seigneur Brahma), offrent des plaisirs de plus en plus subtils et intellectuels, culminant dans la possibilité de demeurer auprès du Créateur, dans une paix et une connaissance immenses. Toutefois, un aspect essentiel de l'eschatologie hindoue est que même ces états bienheureux sont éphémères. Les âmes ne restent dans le Svarga que jusqu'à épuisement complet de leur mérite positif (punya). Lorsque l'équilibre karmique bascule, elles redescendent, souvent pour renaître sur Terre, voire dans des mondes inférieurs, reflétant la nature cyclique de l'existence. À l'inverse, le Naraka comprend vingt-huit enfers distincts, chacun conçu avec précision pour des péchés particuliers, garantissant une conséquence exacte et juste pour chaque faute. Par exemple, le Kumbhipaka est un enfer redouté, réservé à ceux qui ont commis des actes d'extrême cruauté, comme faire cuire des animaux vivants : les âmes elles-mêmes y sont bouillies dans l'huile. Parmi les autres Naraka, on trouve le Raurava pour les menteurs, le Maharaurava pour les égoïstes, le Tamisra pour ceux qui ont dérobé les richesses d'autrui, et l'Andhatamisra pour les personnes trompeuses. Ces enfers ne sont pas des lieux de damnation éternelle au sens abrahamique, mais plutôt des établissements correctionnels où les âmes subissent une souffrance intense afin de se purifier de leurs dettes karmiques négatives. La durée et l'intensité de la souffrance dans chaque Naraka sont directement proportionnelles à la gravité des fautes commises. Une fois le karma négatif (papa) expié, l'âme est libérée du Naraka et renaît généralement dans une nouvelle existence terrestre, souvent dans des circonstances moins favorables, pour poursuivre son parcours karmique. Le Svarga comme le Naraka servent à la fois de puissants moyens de dissuasion contre la conduite injuste et d'encouragements à une vie vertueuse, en rappelant l'inexorable loi du karma.",
+      "keyTerms": [
+        "Svarga",
+        "Naraka",
+        "Paradis d'Indra (Indraloka)",
+        "Brahmaloka",
+        "Kumbhipaka",
+        "Enfers temporaires",
+        "Dette karmique",
+        "Punya",
+        "Papa",
+        "Apsaras",
+        "Mahar-loka",
+        "Jana-loka",
+        "Tapo-loka",
+        "Raurava",
+        "Maharaurava",
+        "Tamisra",
+        "Andhatamisra"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q3-1",
+          "type": "multipleChoice",
+          "question": "Les paradis du Svarga sont-ils des destinations éternelles dans l'hindouisme ?",
+          "options": [
+            "Oui, toujours",
+            "Non, ils prennent fin lorsque le mérite accumulé s'épuise",
+            "Seulement pour les âmes les plus vertueuses",
+            "Seulement dans le Brahmaloka"
+          ],
+          "correctAnswer": "Non, ils prennent fin lorsque le mérite accumulé s'épuise",
+          "explanation": "Même ces états bienheureux (Svarga) prennent fin lorsque le mérite s'épuise, ce qui souligne leur nature temporaire."
+        },
+        {
+          "id": "hinduism-q3-2",
+          "type": "trueFalse",
+          "question": "Les enfers hindous (Naraka) sont des lieux de damnation éternelle où les âmes demeurent pour toujours.",
+          "correctAnswer": "false",
+          "explanation": "Les Naraka sont temporaires : ils ne durent que jusqu'à ce que les dettes karmiques soient acquittées, et servent de centres de purification plutôt que de lieux de damnation éternelle."
+        },
+        {
+          "id": "hinduism-q3-3",
+          "type": "multipleChoice",
+          "question": "Pour quel péché précis le Naraka appelé Kumbhipaka est-il réservé ?",
+          "options": [
+            "Le mensonge",
+            "Le vol",
+            "Faire cuire des animaux vivants",
+            "L'égoïsme"
+          ],
+          "correctAnswer": "Faire cuire des animaux vivants",
+          "explanation": "Le Naraka comprend vingt-huit enfers, chacun adapté à des péchés particuliers, comme le Kumbhipaka pour ceux qui ont fait cuire des animaux vivants."
+        },
+        {
+          "id": "hinduism-q3-4",
+          "type": "multipleChoice",
+          "question": "Que devient une âme une fois son karma négatif expié dans le Naraka ?",
+          "options": [
+            "Elle atteint immédiatement le Moksha",
+            "Elle renaît dans une nouvelle existence terrestre",
+            "Elle reste éternellement dans le Naraka",
+            "Elle devient une divinité"
+          ],
+          "correctAnswer": "Elle renaît dans une nouvelle existence terrestre",
+          "explanation": "Une fois le karma négatif (papa) expié, l'âme est libérée du Naraka et renaît généralement dans une nouvelle existence terrestre."
+        },
+        {
+          "id": "hinduism-q3-5",
+          "type": "trueFalse",
+          "question": "Le Paradis d'Indra (Indraloka) est le monde le plus élevé du Svarga.",
+          "correctAnswer": "false",
+          "explanation": "Les mondes supérieurs, comme Mahar-loka, Jana-loka, Tapo-loka et enfin Brahmaloka (la demeure du seigneur Brahma), offrent des plaisirs de plus en plus subtils et intellectuels."
+        },
+        {
+          "id": "hinduism-q3-6",
+          "type": "multipleChoice",
+          "question": "Combien d'enfers distincts sont décrits dans le Naraka ?",
+          "options": [
+            "Sept",
+            "Quatorze",
+            "Vingt-huit",
+            "Quarante-neuf"
+          ],
+          "correctAnswer": "Vingt-huit",
+          "explanation": "Le Naraka comprend vingt-huit enfers distincts, chacun adapté avec précision à des péchés particuliers."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-reincarnation",
+      "title": "Réincarnation et pretas : la roue de la naissance et les fantômes affamés",
+      "order": 4,
+      "content": "La grande majorité des âmes, dans l'hindouisme, ne s'attardent guère dans les mondes intermédiaires : elles se réincarnent presque aussitôt, selon un processus gouverné par l'influence profonde du karma et, surtout, par l'état de conscience au moment même de la mort. Comme l'énonce la Bhagavad Gita (chapitre 8, verset 6), le facteur déterminant de la prochaine naissance est l'état d'être ou la pensée dominante dont on se souvient au moment de quitter le corps : « Quel que soit l'état d'être dont on se souvient en quittant son corps, c'est cet état qu'on atteindra sans faillir. » Cela signifie que les désirs profondément ancrés, les attachements et la disposition mentale dominante à la fin de la vie façonnent directement les conditions de la prochaine incarnation. Par exemple, si l'esprit d'un mourant est absorbé dans la pensée de Dieu ou de la libération spirituelle, il est probable qu'il atteigne des mondes divins ou une naissance plus propice à la vie spirituelle. À l'inverse, de fortes attaches terrestres, des désirs non assouvis ou des émotions négatives peuvent conduire à une renaissance dans des circonstances semblables, souvent difficiles. Le cycle des renaissances englobe une diversité stupéfiante de formes, souvent évaluée à 8,4 millions d'espèces (yoni), allant des objets inanimés et des plantes aux animaux, aux humains et aux différents êtres divins. Au sein de cette immense hiérarchie, la naissance humaine est considérée comme exceptionnellement rare et précieuse. En effet, contrairement à toute autre forme, seul le corps humain possède la capacité unique de conscience de soi, de discernement éthique (viveka), ainsi que les facultés intellectuelles et spirituelles nécessaires pour comprendre le dharma (la conduite juste), pratiquer la voie spirituelle (sadhana) et atteindre finalement le Moksha (la libération). Gâcher une naissance humaine dans des poursuites purement matérialistes ou basses est perçu comme une tragédie profonde. Les âmes peuvent s'élever au rang divin par une vertu soutenue, des actions désintéressées et une dévotion spirituelle, ou au contraire retomber dans des incarnations inférieures, comme celles d'animaux, voire de plantes, en raison d'une ignorance extrême (avidya), d'une léthargie ou d'actes répétés d'adharma (l'injustice). Un état de renaissance particulièrement poignant et douloureux est celui des pretas, ou fantômes affamés. Ces êtres habitent un royaume crépusculaire, tourmentés sans relâche par une faim et une soif atroces. On les décrit souvent sous des formes physiques grotesques : une gorge fine comme une aiguille, qui empêche d'avaler, et un ventre énorme et distendu qui ne se remplit jamais, symbolisant leurs désirs insatiables et leur frustration sans fin. Les causes karmiques d'une renaissance en preta résident généralement dans une avidité extrême, la radinerie, l'avarice et la négligence des rites funéraires appropriés ou des offrandes de nourriture au défunt. Leur souffrance rappelle durement les conséquences d'un attachement excessif et de l'égoïsme. Toutefois, la souffrance des pretas peut parfois être allégée par des rituels précis accomplis par les vivants, comme l'offrande d'eau, de nourriture ou des actes de charité, qui peuvent transférer du mérite et aider ces âmes tourmentées à trouver la délivrance.",
+      "keyTerms": [
+        "Réincarnation",
+        "Bhagavad Gita",
+        "Naissance humaine",
+        "Pretas",
+        "Karma",
+        "Moksha",
+        "Yoni",
+        "Viveka",
+        "Dharma",
+        "Adharma",
+        "Avidya",
+        "Sadhana",
+        "Corps subtil"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q4-1",
+          "type": "multipleChoice",
+          "question": "Selon la Bhagavad Gita, quel est le facteur principal qui détermine la renaissance d'un mourant ?",
+          "options": [
+            "Sa richesse",
+            "Son statut social",
+            "L'état d'être dont il se souvient en quittant son corps",
+            "Sa force physique"
+          ],
+          "correctAnswer": "L'état d'être dont il se souvient en quittant son corps",
+          "explanation": "La Bhagavad Gita décrit comment la conscience au moment de la mort détermine la renaissance : « Quel que soit l'état d'être dont on se souvient en quittant son corps, c'est cet état qu'on atteindra sans faillir. »"
+        },
+        {
+          "id": "hinduism-q4-2",
+          "type": "trueFalse",
+          "question": "La naissance humaine n'est pas considérée comme particulièrement précieuse dans l'hindouisme, car la libération est possible sous toute forme.",
+          "correctAnswer": "false",
+          "explanation": "La naissance humaine est précieuse : seule sous forme humaine on peut atteindre la libération, en raison de sa capacité unique à la compréhension spirituelle."
+        },
+        {
+          "id": "hinduism-q4-3",
+          "type": "multipleChoice",
+          "question": "Quelle est une cause karmique courante qui fait d'une âme un « preta » ou fantôme affamé ?",
+          "options": [
+            "Une générosité et un désintéressement extrêmes",
+            "Une avidité extrême, la radinerie ou des rites mal accomplis par les proches",
+            "Accomplir de bonnes actions et pratiquer la dévotion",
+            "Atteindre un haut niveau d'illumination spirituelle"
+          ],
+          "correctAnswer": "Une avidité extrême, la radinerie ou des rites mal accomplis par les proches",
+          "explanation": "Les pretas résultent d'une avidité extrême, de paroles mensongères ou de l'omission des rites appropriés par les proches, ce qui conduit à une faim et une soif perpétuelles."
+        },
+        {
+          "id": "hinduism-q4-4",
+          "type": "trueFalse",
+          "question": "La souffrance des pretas est éternelle et ne peut être allégée par aucun moyen.",
+          "correctAnswer": "false",
+          "explanation": "La souffrance des pretas peut parfois être allégée par des rituels précis accomplis par les vivants, comme l'offrande d'eau, de nourriture ou des actes de charité."
+        },
+        {
+          "id": "hinduism-q4-5",
+          "type": "multipleChoice",
+          "question": "Dans combien d'espèces (yoni) les âmes peuvent-elles potentiellement se réincarner ?",
+          "options": [
+            "108 000",
+            "1,2 million",
+            "8,4 millions",
+            "84 millions"
+          ],
+          "correctAnswer": "8,4 millions",
+          "explanation": "Le cycle des renaissances englobe une diversité stupéfiante de formes, souvent évaluée à 8,4 millions d'espèces (yoni)."
+        },
+        {
+          "id": "hinduism-q4-6",
+          "type": "trueFalse",
+          "question": "Seuls les humains peuvent atteindre la compréhension spirituelle et la libération (viveka).",
+          "correctAnswer": "true",
+          "explanation": "Seul le corps humain possède la capacité unique de conscience de soi, de discernement éthique (viveka) et les facultés intellectuelles et spirituelles nécessaires pour comprendre le dharma."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-moksha",
+      "title": "Moksha : la libération ultime et les voies vers l'unité",
+      "order": 5,
+      "content": "Au-delà des cycles incessants de naissance, de mort et de renaissance, la roue implacable du Samsara, se trouve le Moksha, la libération ultime dans l'hindouisme. Le Moksha n'est pas simplement la cessation de la souffrance ou une échappatoire temporaire aux mondes inférieurs : c'est une liberté profonde et absolue vis-à-vis du mécanisme même de la réincarnation, qui signifie la délivrance permanente de l'âme hors du monde matériel. Au cœur du Moksha se trouve la pleine réalisation, par l'âme individuelle (l'Atman), de sa véritable nature éternelle, identique au Brahman, la conscience universelle ou la réalité ultime. Cette réalisation est souvent exprimée à travers de belles métaphores : il ne s'agit pas de l'anéantissement de la « goutte » de conscience individuelle, mais de son expansion et de la découverte qu'elle était, en substance, depuis toujours l'océan infini du Brahman. C'est l'abandon de toutes les illusions (maya) et le dépassement des dualités. Diverses disciplines spirituelles et écoles philosophiques de l'hindouisme proposent des voies (yogas) distinctes mais interconnectées pour atteindre cet état suprême de libération. Les quatre voies principales sont : \n\n1.  **Jnana Yoga (la voie de la connaissance) :** Cette voie met l'accent sur le discernement intellectuel et l'étude rigoureuse des textes sacrés (Védas, Upanishads) afin d'acquérir la sagesse spirituelle (jnana) et de réaliser la nature non duelle de la réalité. Elle implique l'introspection profonde, la méditation et l'enquête philosophique pour distinguer l'éternel (Atman/Brahman) de l'éphémère (maya).\n2.  **Bhakti Yoga (la voie de la dévotion) :** Pour ceux qui sont portés vers l'expression émotionnelle et dévotionnelle, le Bhakti Yoga consiste à cultiver un amour intense, l'abandon et une dévotion inébranlable envers une divinité personnelle (Ishta-Devata), sous quelque forme que ce soit (par exemple Vishnu, Shiva ou Devi). Par le service désintéressé, le chant (kirtan), la prière et les rites, le dévot cherche à se fondre dans le divin par pur amour.\n3.  **Karma Yoga (la voie de l'action) :** Cette voie se concentre sur l'accomplissement de ses devoirs (dharma) et de ses actes (karma) dans le monde, sans attachement aux fruits ou aux résultats. Elle enseigne le service désintéressé, l'action menée avec dévouement et habileté, et l'offrande de tous les actes au divin comme un sacrifice, ce qui purifie l'ego et brise le cycle de l'accumulation karmique.\n4.  **Raja Yoga (la voie royale de la méditation) :** Souvent associé aux Yoga-sūtra de Patañjali, le Raja Yoga est une approche méthodique pour maîtriser l'esprit et les sens grâce à l'Ashtanga Yoga (les huit membres), qui comprend les restrictions éthiques (yamas), les observances (niyamas), les postures (asanas), la maîtrise du souffle (pranayama), le retrait des sens (pratyahara), la concentration (dharana), la méditation (dhyana) et, enfin, l'absorption dans une conscience supérieure (samadhi). \n\nUne fois le Moksha atteint, l'âme est dite exister dans un état de félicité, de conscience et de vérité éternelles, souvent décrit comme *sat-chit-ananda* (existence, conscience, béatitude). Cet état inconditionné se caractérise par une paix parfaite, une libération de toute souffrance et un profond sentiment d'unité avec l'Absolu. Il marque la fin définitive du parcours épuisant à travers le Samsara et le retour à la nature divine intrinsèque de l'âme.",
+      "keyTerms": [
+        "Moksha",
+        "Brahman",
+        "Atman",
+        "Jnana Yoga",
+        "Bhakti Yoga",
+        "Karma Yoga",
+        "Raja Yoga",
+        "Sat-chit-ananda",
+        "Samsara",
+        "Maya",
+        "Védas",
+        "Upanishads",
+        "Ishta-Devata",
+        "Dharma",
+        "Yoga-sūtra de Patañjali",
+        "Ashtanga Yoga",
+        "Samadhi"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q5-1",
+          "type": "multipleChoice",
+          "question": "Qu'est-ce que le Moksha dans l'hindouisme ?",
+          "options": [
+            "Une souffrance éternelle",
+            "La libération de la renaissance et la réalisation de l'unité avec le Brahman",
+            "Un paradis temporaire pour les bonnes actions",
+            "Une réincarnation dans une forme animale supérieure"
+          ],
+          "correctAnswer": "La libération de la renaissance et la réalisation de l'unité avec le Brahman",
+          "explanation": "Au-delà de tous les cycles attend le Moksha, la libération elle-même, où l'âme individuelle réalise sa véritable nature, identique au Brahman."
+        },
+        {
+          "id": "hinduism-q5-2",
+          "type": "trueFalse",
+          "question": "Le Moksha est considéré comme l'anéantissement de l'âme individuelle.",
+          "correctAnswer": "false",
+          "explanation": "Le Moksha n'est pas un anéantissement mais une expansion : la goutte qui découvre qu'elle a toujours été l'océan."
+        },
+        {
+          "id": "hinduism-q5-3",
+          "type": "multipleChoice",
+          "question": "Laquelle de ces voies (yogas) principales ne mène pas au Moksha ?",
+          "options": [
+            "Jnana Yoga (voie de la connaissance)",
+            "Bhakti Yoga (voie de la dévotion)",
+            "Loka Yoga (voie de l'accumulation matérielle)",
+            "Karma Yoga (voie de l'action)"
+          ],
+          "correctAnswer": "Loka Yoga (voie de l'accumulation matérielle)",
+          "explanation": "Plusieurs voies mènent au Moksha : la connaissance (jnana), la dévotion (bhakti), l'action (karma) ou la méditation (raja)."
+        },
+        {
+          "id": "hinduism-q5-4",
+          "type": "multipleChoice",
+          "question": "Quel état d'être est atteint avec le Moksha, décrit comme « existence, conscience, béatitude » ?",
+          "options": [
+            "Dukkha",
+            "Samsara",
+            "Sat-chit-ananda",
+            "Nirvana"
+          ],
+          "correctAnswer": "Sat-chit-ananda",
+          "explanation": "Une fois atteint, le Moksha libère l'âme de la renaissance pour toujours, qui demeure dans le sat-chit-ananda, c'est-à-dire l'être, la conscience et la béatitude."
+        },
+        {
+          "id": "hinduism-q5-5",
+          "type": "trueFalse",
+          "question": "Le Karma Yoga consiste à accomplir des actes en étant attaché à leurs résultats.",
+          "correctAnswer": "false",
+          "explanation": "Karma Yoga (la voie de l'action) : cette voie se concentre sur l'accomplissement de ses devoirs (dharma) et de ses actes (karma) dans le monde, sans attachement aux fruits ou aux résultats."
+        },
+        {
+          "id": "hinduism-q5-6",
+          "type": "multipleChoice",
+          "question": "Quelle voie du yoga met l'accent sur le discernement intellectuel et l'étude des textes sacrés ?",
+          "options": [
+            "Bhakti Yoga",
+            "Karma Yoga",
+            "Jnana Yoga",
+            "Raja Yoga"
+          ],
+          "correctAnswer": "Jnana Yoga",
+          "explanation": "Jnana Yoga (la voie de la connaissance) : cette voie met l'accent sur le discernement intellectuel et l'étude rigoureuse des textes sacrés (Védas, Upanishads) pour acquérir la sagesse spirituelle."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-death-rituals",
+      "title": "Les rites funéraires hindous : guider la transition de l'âme",
+      "order": 6,
+      "content": "Les rites funéraires hindous (Antyesti) sont des cérémonies élaborées et profondément significatives, conçues pour aider l'âme du défunt dans sa transition du monde terrestre vers sa prochaine destination, et pour apporter réconfort et apaisement à la famille endeuillée. Ces rites s'enracinent dans des écritures anciennes comme les Védas et les Purana, avec des variations régionales à travers l'Inde. Le rite principal est la crémation (agnisanskara), car le feu est considéré comme un purificateur et un messager des dieux. Le corps est placé sur un bûcher, généralement près d'un fleuve, et c'est habituellement le fils aîné qui allume le bûcher. Des offrandes telles que le ghee (beurre clarifié), le bois de santal et d'autres substances aromatiques sont déposées pendant la crémation. On croit que la crémation libère l'âme de ses liens physiques, l'empêche de s'attarder sous la forme d'un fantôme (preta) et facilite son voyage. Après la crémation, les cendres sont recueillies et souvent immergées dans des fleuves sacrés, notamment le Gange, que l'on croit capable de purifier des péchés et d'assurer une vie future favorable. Un aspect essentiel des rites qui suivent la crémation est l'accomplissement des cérémonies de Shraddha. Ce sont des rites accomplis à intervalles réguliers (par exemple le dixième et le treizième jour, puis chaque mois et chaque année) par les membres de la famille survivants, en particulier les descendants masculins. Pendant le Shraddha, des pindas (boulettes de riz mêlées de graines de sésame et d'autres ingrédients) sont offertes aux ancêtres (pitrs). On croit que ces offrandes nourrissent le corps subtil du défunt pendant sa transition à travers l'état de preta, et l'aident à atteindre un état plus élevé et plus accompli, en tant qu'ancêtre dans le Pitru Loka (le monde des ancêtres), ou à faciliter sa renaissance. L'accomplissement correct de ces rites est jugé essentiel : leur absence ou leur mauvaise exécution peut transformer l'âme en un preta agité, incapable d'avancer. Ces rites remplissent non seulement des devoirs familiaux, mais reflètent aussi la conception hindoue de l'interdépendance de toute vie et du cycle continu de cause et d'effet, y compris après la mort.",
+      "keyTerms": [
+        "Antyesti",
+        "Agnisanskara",
+        "Crémation",
+        "Shraddha",
+        "Pindas",
+        "Pitrs",
+        "Pitru Loka",
+        "Preta",
+        "Gange",
+        "Védas",
+        "Purana"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "hinduism-q6-1",
+          "type": "multipleChoice",
+          "question": "Quelle est la méthode principale de disposition du corps dans les rites funéraires hindous ?",
+          "options": [
+            "L'inhumation",
+            "L'embaumement",
+            "La crémation",
+            "La momification"
+          ],
+          "correctAnswer": "La crémation",
+          "explanation": "Le rite principal est la crémation (agnisanskara), car le feu est considéré comme un purificateur et un messager des dieux."
+        },
+        {
+          "id": "hinduism-q6-2",
+          "type": "trueFalse",
+          "question": "Les rites funéraires hindous servent uniquement à pleurer le défunt et n'ont aucune incidence sur le parcours de l'âme.",
+          "correctAnswer": "false",
+          "explanation": "Les rites funéraires hindous (Antyesti) sont des cérémonies élaborées et profondément significatives, conçues pour aider l'âme du défunt dans sa transition vers sa prochaine destination."
+        },
+        {
+          "id": "hinduism-q6-3",
+          "type": "multipleChoice",
+          "question": "Que sont les « pindas » offertes lors des cérémonies de Shraddha ?",
+          "options": [
+            "Un type de fleur",
+            "Des boulettes de riz mêlées de graines de sésame et d'autres ingrédients",
+            "Une forme de musique sacrée",
+            "Des vêtements pour le défunt"
+          ],
+          "correctAnswer": "Des boulettes de riz mêlées de graines de sésame et d'autres ingrédients",
+          "explanation": "Pendant le Shraddha, des pindas (boulettes de riz mêlées de graines de sésame et d'autres ingrédients) sont offertes aux ancêtres (pitrs)."
+        },
+        {
+          "id": "hinduism-q6-4",
+          "type": "trueFalse",
+          "question": "On croit que la crémation empêche l'âme de s'attarder sous la forme d'un fantôme (preta).",
+          "correctAnswer": "true",
+          "explanation": "On croit que la crémation libère l'âme de ses liens physiques, l'empêche de s'attarder sous la forme d'un fantôme (preta) et facilite son voyage."
+        },
+        {
+          "id": "hinduism-q6-5",
+          "type": "multipleChoice",
+          "question": "Où les cendres de la crémation sont-elles généralement immergées selon la tradition hindoue ?",
+          "options": [
+            "Dans l'océan",
+            "Dans des fleuves sacrés, surtout le Gange",
+            "Dans des lacs de montagne",
+            "On les garde à la maison"
+          ],
+          "correctAnswer": "Dans des fleuves sacrés, surtout le Gange",
+          "explanation": "Après la crémation, les cendres sont recueillies et souvent immergées dans des fleuves sacrés, notamment le Gange, que l'on croit capable de purifier des péchés et d'assurer une vie future favorable."
+        },
+        {
+          "id": "hinduism-q6-6",
+          "type": "trueFalse",
+          "question": "Une mauvaise exécution des rites funéraires n'a aucun effet sur le parcours de l'âme.",
+          "correctAnswer": "false",
+          "explanation": "L'accomplissement correct de ces rites est jugé essentiel : leur absence ou leur mauvaise exécution peut transformer l'âme en un preta agité, incapable d'avancer."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-ancestors-pitru-loka",
+      "title": "Les ancêtres et le Pitru Loka : le monde des défunts",
+      "order": 7,
+      "content": "Dans l'hindouisme, la relation avec les ancêtres, appelés Pitrs, est hautement vénérée et fait partie intégrante de la cosmologie de l'au-delà. Les Pitrs ne sont pas de simples proches décédés : ce sont des êtres déifiés qui résident dans le Pitru Loka, le monde ancestral. Ce monde se distingue du Svarga (le paradis) et du Naraka (l'enfer) et sert de demeure intermédiaire aux âmes qui ont achevé leur existence terrestre sans avoir encore atteint le Moksha ni connu une renaissance immédiate. Les âmes entrent généralement dans le Pitru Loka après l'accomplissement réussi des Antyesti (rites funéraires) et des premières cérémonies de Shraddha, qui les aident à dépasser l'état de preta (fantôme affamé). Dans le Pitru Loka, on croit que les ancêtres poursuivent leur existence, souvent dans des corps subtils, jouissant des fruits de leurs bonnes actions terrestres et attendant leur prochaine renaissance. Ils sont considérés comme des entités bienveillantes, capables d'accorder leurs bénédictions à leurs descendants vivants. À l'inverse, négliger la vénération appropriée et l'accomplissement des rites de Shraddha peut causer la détresse des ancêtres, ce qui peut entraîner des malheurs pour les membres vivants de la famille. L'accomplissement du Tarpan (offrande d'eau mêlée de graines de sésame) et de diverses cérémonies de Shraddha à des moments précis (par exemple pendant le Pitru Paksha, une quinzaine consacrée aux ancêtres) est crucial. On croit que ces rites apportent nourriture, paix et élévation spirituelle aux Pitrs, favorisant leur bien-être continu dans le Pitru Loka et les aidant à progresser vers un état supérieur ou à atteindre, à terme, la libération. Cette relation de réciprocité continue entre les vivants et les morts traduit la conviction profonde d'une continuité familiale au-delà de la mort physique et l'influence permanente des générations passées sur le présent.",
+      "keyTerms": [
+        "Pitrs",
+        "Pitru Loka",
+        "Ancêtres",
+        "Shraddha",
+        "Antyesti",
+        "Preta",
+        "Tarpan",
+        "Pitru Paksha",
+        "Corps subtil"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "hinduism-q7-1",
+          "type": "multipleChoice",
+          "question": "Que sont les « Pitrs » dans l'hindouisme ?",
+          "options": [
+            "Des entités démoniaques",
+            "Des ancêtres déifiés résidant dans un monde ancestral",
+            "Des âmes nouveau-nées",
+            "Des divinités hindoues"
+          ],
+          "correctAnswer": "Des ancêtres déifiés résidant dans un monde ancestral",
+          "explanation": "Les Pitrs ne sont pas de simples proches décédés : ce sont des êtres déifiés qui résident dans le Pitru Loka, le monde ancestral."
+        },
+        {
+          "id": "hinduism-q7-2",
+          "type": "trueFalse",
+          "question": "Le Pitru Loka est considéré comme la destination finale de toutes les âmes dans l'hindouisme.",
+          "correctAnswer": "false",
+          "explanation": "Le Pitru Loka est une demeure intermédiaire pour les âmes qui ont achevé leur existence terrestre mais n'ont pas encore atteint le Moksha ni connu une renaissance immédiate."
+        },
+        {
+          "id": "hinduism-q7-3",
+          "type": "multipleChoice",
+          "question": "Quel est le sens de l'accomplissement des cérémonies de Shraddha pour les ancêtres ?",
+          "options": [
+            "Les punir pour leurs péchés passés",
+            "Leur apporter nourriture et élévation spirituelle, pour favoriser leur progression",
+            "Les ramener à la vie",
+            "Les oublier complètement"
+          ],
+          "correctAnswer": "Leur apporter nourriture et élévation spirituelle, pour favoriser leur progression",
+          "explanation": "L'accomplissement du Tarpan (offrande d'eau mêlée de graines de sésame) et de diverses cérémonies de Shraddha à des moments précis (par exemple pendant le Pitru Paksha, une quinzaine consacrée aux ancêtres) est crucial. On croit que ces rites apportent nourriture, paix et élévation spirituelle aux Pitrs, favorisant leur progression vers un état supérieur ou la libération."
+        },
+        {
+          "id": "hinduism-q7-4",
+          "type": "trueFalse",
+          "question": "Négliger les ancêtres peut entraîner des malheurs pour les membres vivants de la famille.",
+          "correctAnswer": "true",
+          "explanation": "À l'inverse, négliger la vénération appropriée et l'accomplissement des rites de Shraddha peut causer la détresse des ancêtres, ce qui peut entraîner des malheurs pour les membres vivants de la famille."
+        },
+        {
+          "id": "hinduism-q7-5",
+          "type": "multipleChoice",
+          "question": "Qu'est-ce que le « Pitru Paksha » dans la tradition hindoue ?",
+          "options": [
+            "Une fête pour les enfants",
+            "Une quinzaine consacrée aux ancêtres",
+            "Une célébration des moissons",
+            "Une fête du nouvel an"
+          ],
+          "correctAnswer": "Une quinzaine consacrée aux ancêtres",
+          "explanation": "L'accomplissement du Tarpan (offrande d'eau mêlée de graines de sésame) et de diverses cérémonies de Shraddha à des moments précis (par exemple pendant le Pitru Paksha, une quinzaine consacrée aux ancêtres) est crucial."
+        },
+        {
+          "id": "hinduism-q7-6",
+          "type": "trueFalse",
+          "question": "On croit que les Pitrs ont achevé leur parcours et atteint la libération définitive.",
+          "correctAnswer": "false",
+          "explanation": "Ce monde se distingue du Svarga (le paradis) et du Naraka (l'enfer) et sert de demeure intermédiaire aux âmes qui n'ont pas encore atteint le Moksha ni connu une renaissance immédiate."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "hinduism-mastery",
+    "title": "Test de maîtrise de l'hindouisme",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "hinduism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Qui préside les défunts avec son comptable Chitragupta dans l'hindouisme ?",
+        "options": [
+          "Indra",
+          "Brahma",
+          "Yama",
+          "Vishnu"
+        ],
+        "correctAnswer": "Yama",
+        "explanation": "Yama, le premier mortel à avoir découvert le chemin vers l'au-delà, préside les défunts avec son comptable Chitragupta."
+      },
+      {
+        "id": "hinduism-mt-q2",
+        "type": "trueFalse",
+        "question": "Les enfers hindous (Naraka) sont éternels et sans fin.",
+        "correctAnswer": "false",
+        "explanation": "Les enfers hindous sont temporaires : ils ne durent que jusqu'à ce que les dettes karmiques soient acquittées."
+      },
+      {
+        "id": "hinduism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Selon la Bhagavad Gita, quel est le facteur principal qui détermine la renaissance dans l'hindouisme ?",
+        "options": [
+          "La beauté physique",
+          "Le statut social",
+          "La conscience au moment de la mort",
+          "La quantité de richesses accumulées"
+        ],
+        "correctAnswer": "La conscience au moment de la mort",
+        "explanation": "La Bhagavad Gita décrit comment la conscience au moment de la mort détermine la renaissance."
+      },
+      {
+        "id": "hinduism-mt-q4",
+        "type": "matching",
+        "question": "Associez le concept hindou à sa description :",
+        "pairs": [
+          {
+            "left": "Samsara",
+            "right": "Cycle de la mort et de la renaissance"
+          },
+          {
+            "left": "Moksha",
+            "right": "Libération de la renaissance"
+          },
+          {
+            "left": "Svarga",
+            "right": "Paradis temporaire"
+          },
+          {
+            "left": "Naraka",
+            "right": "Enfers temporaires"
+          }
+        ],
+        "correctAnswer": [
+          "Samsara",
+          "Cycle de la mort et de la renaissance",
+          "Moksha",
+          "Libération de la renaissance",
+          "Svarga",
+          "Paradis temporaire",
+          "Naraka",
+          "Enfers temporaires"
+        ],
+        "explanation": "Ce sont des concepts centraux des croyances hindoues sur l'au-delà."
+      },
+      {
+        "id": "hinduism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Quel est le but de la période de transition de treize jours décrite dans le Garuda Purana ?",
+        "options": [
+          "Permettre à l'âme d'atteindre instantanément le Moksha",
+          "Permettre à l'âme de se façonner un corps subtil à partir des offrandes",
+          "Permettre à l'âme d'être jugée immédiatement par Yama",
+          "Permettre à l'âme d'entrer dans un paradis éternel"
+        ],
+        "correctAnswer": "Permettre à l'âme de se façonner un corps subtil à partir des offrandes",
+        "explanation": "Le Garuda Purana décrit une transition de treize jours pendant laquelle l'âme se façonne un corps subtil à partir des offrandes des proches."
+      },
+      {
+        "id": "hinduism-mt-q6",
+        "type": "trueFalse",
+        "question": "La rivière Vaitarani est facile à traverser pour toutes les âmes de la cour de Yama.",
+        "correctAnswer": "false",
+        "explanation": "Les âmes traversent la rivière Vaitarani avec facilité si elles sont vertueuses, mais peinent dans le sang et le pus si elles sont pécheresses."
+      },
+      {
+        "id": "hinduism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Laquelle de ces voies (yogas) principales ne mène pas au Moksha ?",
+        "options": [
+          "Jnana Yoga",
+          "Bhakti Yoga",
+          "Raja Yoga",
+          "Roga Yoga"
+        ],
+        "correctAnswer": "Roga Yoga",
+        "explanation": "Les quatre voies principales vers le Moksha sont le Jnana, le Bhakti, le Karma et le Raja Yoga."
+      },
+      {
+        "id": "hinduism-mt-q8",
+        "type": "multipleChoice",
+        "question": "Quel état d'être est décrit comme « existence, conscience, béatitude » une fois le Moksha atteint ?",
+        "options": [
+          "Dukkha",
+          "Samsara",
+          "Sat-chit-ananda",
+          "Nirvana"
+        ],
+        "correctAnswer": "Sat-chit-ananda",
+        "explanation": "Une fois le Moksha atteint, l'âme échappe à la renaissance pour toujours et demeure dans le sat-chit-ananda, c'est-à-dire l'être, la conscience et la béatitude."
+      },
+      {
+        "id": "hinduism-mt-q9",
+        "type": "trueFalse",
+        "question": "La souffrance des pretas (fantômes affamés) ne peut être allégée par aucun rituel accompli par les vivants.",
+        "correctAnswer": "false",
+        "explanation": "La souffrance des pretas peut parfois être allégée par des rituels précis accomplis par les vivants, comme l'offrande d'eau, de nourriture ou des actes de charité."
+      },
+      {
+        "id": "hinduism-mt-q10",
+        "type": "multipleChoice",
+        "question": "Que sont les « pindas » généralement offertes lors des cérémonies de Shraddha ?",
+        "options": [
+          "Des fleurs",
+          "Des boulettes de riz",
+          "Des bâtonnets d'encens",
+          "Des bougies"
+        ],
+        "correctAnswer": "Des boulettes de riz",
+        "explanation": "Pendant le Shraddha, des pindas (boulettes de riz mêlées de graines de sésame et d'autres ingrédients) sont offertes aux ancêtres (pitrs)."
+      }
+    ]
+  }
+}

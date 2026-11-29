@@ -1,0 +1,730 @@
+{
+  "id": "greek-underworld",
+  "name": "Grekiska underjorden",
+  "description": "Ge dig ut på resan genom den skuggiga grekiska underjorden, som styrs av Hades. Du korsar Styx, möter Kerberos och upptäcker rikena från Asfodeloset till Elysion och Tartaros.",
+  "icon": "owl",
+  "color": "#6A0DAD",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "greek-intro",
+      "title": "Grekiska underjorden: Den oundvikliga färden till Hades rike",
+      "order": 1,
+      "content": "Den grekiska mytologin framställde livet efter döden inte som en plats för dom i den abrahamitiska meningen, utan som ett skuggigt och oundvikligt rike dit alla själar, oavsett sina jordiska gärningar, kom som bleka, overkliga skuggor av sina forna jag. Övergången från liv till död inleddes av Thanatos, dödens personifikation, ofta avbildad som en mild, vingad yngling och bror till Hypnos (sömnen). Hans uppgift var att skära av ”silversnöret” som band själen till den fysiska kroppen, en fridfull handling för de flesta. För krigare som mötte ett våldsamt slut på slagfältet väntade dock en brutalare eskort: Keres. Dessa fruktade, mörka andar, avbildade med blodiga klor och vingar, njöt av det våldsamma dödet och slukade girigt de dödandes blod, och de släpade med våld ner sina själar till Hades rike. När själen väl skilts från kroppen ledsagades den, eller ”psyken”, av Hermes Psykopompos, ”själaledaren”. Hermes, som gudarnas budbärare, steg ner till den dödliga världen för att leda den avlidne genom de slingrande stigarna och dolda ingångarna fram till stranden av floden Styx, som utgjorde den ogenomträngliga gränsen mellan de levandes värld och de dödas vidsträckta och dystra rike. Denna inledande fas av resan visade att döden är en allmängiltig sanning. Ingen dödlig, varken hjälte eller vanlig människa, var undantagen från att träda in i Hades domäner.",
+      "keyTerms": [
+        "Hades",
+        "Thanatos",
+        "Keres",
+        "Hermes Psykopompos",
+        "Floden Styx",
+        "Psyke",
+        "Silversnöret",
+        "Hypnos"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q1-1",
+          "type": "multipleChoice",
+          "question": "Vad var Thanatos uppgift?",
+          "options": [
+            "Att leda själar",
+            "Att skära av själens silversnöre",
+            "Att plåga de döda",
+            "Att vakta Hades portar"
+          ],
+          "correctAnswer": "Att skära av själens silversnöre",
+          "explanation": "Döden inleddes av Thanatos, sömnens milde bror, som skar av själens silversnöre."
+        },
+        {
+          "id": "greek-q1-2",
+          "type": "trueFalse",
+          "question": "Det grekiska livet efter döden var ett livfullt och färgstarkt rike.",
+          "correctAnswer": "false",
+          "explanation": "Den grekiska mytologin målade livet efter döden i gråskalor, ett skuggigt rike där hjältar och feghjärtade blev bleka skuggor av sina forna jag."
+        },
+        {
+          "id": "greek-q1-3",
+          "type": "multipleChoice",
+          "question": "Vem ansvarade för att leda de döda till floden Styx?",
+          "options": [
+            "Thanatos",
+            "Charon",
+            "Hermes Psykopompos",
+            "Kerberos"
+          ],
+          "correctAnswer": "Hermes Psykopompos",
+          "explanation": "Hermes Psykopompos ledde sedan de döda till stranden av floden Styx, gränsen mellan de levandes och de dödas världar."
+        },
+        {
+          "id": "greek-q1-4",
+          "type": "trueFalse",
+          "question": "Keres var milda andar som ledde alla själar till Hades.",
+          "correctAnswer": "false",
+          "explanation": "För krigare kunde ett våldsamt dödsfall locka till sig Keres, mörka andar som slukade blod och släpade själar till Hades."
+        },
+        {
+          "id": "greek-q1-5",
+          "type": "multipleChoice",
+          "question": "Vad var det grekiska ordet för själen?",
+          "options": [
+            "Eidolon",
+            "Psyke",
+            "Pneuma",
+            "Soma"
+          ],
+          "correctAnswer": "Psyke",
+          "explanation": "När själen väl skilts från kroppen, den så kallade ”psyken”, ledsagades den sedan av Hermes Psykopompos."
+        },
+        {
+          "id": "greek-q1-6",
+          "type": "trueFalse",
+          "question": "Thanatos och Hypnos var bröder i grekisk mytologi.",
+          "correctAnswer": "true",
+          "explanation": "Thanatos, dödens personifikation, ofta avbildad som en mild, vingad yngling, var bror till Hypnos (sömnen)."
+        }
+      ]
+    },
+    {
+      "id": "greek-rivers-charon",
+      "title": "Underjordens floder och Charons avgift",
+      "order": 2,
+      "content": "Underjordens komplexa geografi definierades noggrant av fem mytiska floder, som var och en hade egna egenskaper och betydelser. Den mest kända var floden Styx, vars namn betyder ”hat”, en mörk och virvlande ström som utgjorde underjordens främsta gräns. Floden var så helig och oantastlig att även de olympiska gudarna svor sina mest oupplösliga eder vid dess vatten, med allvarliga följder för den som vågade bryta ett sådant löfte. På andra sidan Styx, eller i vissa berättelser på dess biflod Acheron (”Elände-floden”), låg Charons område. Charon, den dystre och urgamle färjkarlen, var den ensamme som förde själarna över. Med sitt långa, ovårdade skägg och sin trasiga mantel var han den enda navigatören av själarna. Hans tjänst kom dock med ett strikt pris: en ”obol”, ett enda mynt, som placerades antingen på den dödes ögon eller i munnen under begravningsriterna. Denna begravningssed var avgörande, eftersom de olyckliga själar som kom till flodstranden utan den nödvändiga betalningen dömdes att vandra längs dess ödsliga stränder i hundra år, ständigt längtande efter övergång, ett verkligt plågsamt öde. Andra betydelsefulla floder var Lethe, ”Glömskans flod”, vars vatten, om man drack det, oåterkalleligt utplånade alla minnen av det jordiska livet och erbjöd en melankolisk frid åt vissa skuggor. Phlegethon, ”Eldens flod”, glödde av smältande lågor och flöt direkt ner i Tartaros djupaste avgrund och fungerade som en brinnande gräns. Slutligen sades Kokytos, ”Klagans flod”, bildas av de oupphörliga tårarna och jämmerropen från de fördömda och sorgsna själar som dömts till dess stränder, vilket ytterligare förstärkte underjordens genomträngande dysterhet.",
+      "keyTerms": [
+        "Styx",
+        "Acheron",
+        "Lethe",
+        "Phlegethon",
+        "Kokytos",
+        "Charon",
+        "Obol",
+        "Ed",
+        "Begravningssed"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q2-1",
+          "type": "multipleChoice",
+          "question": "Vad var syftet med floden Lethe?",
+          "options": [
+            "Att bränna själar",
+            "Att utplåna jordiska minnen",
+            "Att föra själar över",
+            "Att erbjuda läkande vatten"
+          ],
+          "correctAnswer": "Att utplåna jordiska minnen",
+          "explanation": "Lethe är Glömskans flod, som utplånar jordiska minnen."
+        },
+        {
+          "id": "greek-q2-2",
+          "type": "trueFalse",
+          "question": "Charon accepterade alla former av betalning för övergången.",
+          "correctAnswer": "false",
+          "explanation": "Charon krävde sin obol, ett mynt för övergången."
+        },
+        {
+          "id": "greek-q2-3",
+          "type": "multipleChoice",
+          "question": "Vilken flod användes av gudarna för att avlägga oupplösliga eder?",
+          "options": [
+            "Acheron",
+            "Lethe",
+            "Phlegethon",
+            "Styx"
+          ],
+          "correctAnswer": "Styx",
+          "explanation": "Styx (hat), vid vilken gudarna svor oupplösliga eder."
+        },
+        {
+          "id": "greek-q2-4",
+          "type": "trueFalse",
+          "question": "Själar utan obol fick efter en kort väntan ändå passage.",
+          "correctAnswer": "false",
+          "explanation": "De som saknade betalning vandrade längs stränderna i hundra år, och det är därför grekerna lade mynt på sina döda ögon eller i deras munnar."
+        },
+        {
+          "id": "greek-q2-5",
+          "type": "multipleChoice",
+          "question": "Vilken flod kallades ”Eldens flod”?",
+          "options": [
+            "Styx",
+            "Kokytos",
+            "Phlegethon",
+            "Lethe"
+          ],
+          "correctAnswer": "Phlegethon",
+          "explanation": "Phlegethon, ”Eldens flod”, glödde av smältande lågor och flöt direkt ner i Tartaros djupaste avgrund."
+        },
+        {
+          "id": "greek-q2-6",
+          "type": "trueFalse",
+          "question": "Floden Kokytos bildades av de fördömdas tårar.",
+          "correctAnswer": "true",
+          "explanation": "Slutligen sades Kokytos, ”Klagans flod”, bildas av de oupphörliga tårarna och jämmerropen från de fördömda och sorgsna själarna som dömts till dess stränder."
+        }
+      ]
+    },
+    {
+      "id": "greek-cerberus",
+      "title": "Kerberos: Gränsernas obevekliga väktare",
+      "order": 3,
+      "content": "Bortom floderna och färjkarlens avgift, precis vid tröskeln till själva underjorden, stod den fruktade väktaren: Kerberos. Denna monstruösa tre-huvudade hund, avkomma till de skräckinjagande jättarna Typhon och Echidna (som också födde den lernaiska hydran och Chimaira), var Hades trogna och skrämmande vakthund. Kerberos främsta uppgift var inte att förhindra att nya själar kom in, eftersom döden var en oundviklig resa för alla dödliga. I stället bestod hans väldiga uppgift i att se till att ingen själ, när den väl släppts in, någonsin flydde tillbaka till de levandes land. Och omvänt skulle han hindra alla levande dödliga från att tränga in i de dödas heliga område utan tillstånd. Hans tre huvuden var inte bara en fruktansvärd yttre syn, utan vart och ett hade en särskild förmåga som gjorde att han samtidigt kunde se det förflutna, nuet och framtiden. Denna allseende vaksamhet gjorde bedrägeri fullständigt omöjligt, eftersom inget knep eller ingen förklädnad kunde undgå hans blick. Få vågade ens närma sig hans lya, och ett ännu mindre antal levande hjältar lyckades någonsin komma förbi honom. Legendariska gestalter som Orfeus, vars förtrollande musik kunde lugna även de mest vilda djur, lyckades förtrolla Kerberos till en tillfällig sömn. Herakles, i sitt tolfte och sista arbete, mötte hunden direkt och tämjde honom med ren råstyrka och drog honom en kort stund upp till ytvärlden som bevis på sin hjältedåd. Dessa sällsynta fall underströk bara Kerberos överväldigande makt och hans orubbliga trohet mot sitt vaktuppdrag, och de befäste hans rykte som det ultimata hindret för varje försök att återvända ur dödens grepp.",
+      "keyTerms": [
+        "Kerberos",
+        "Tre-huvudad hund",
+        "Orfeus",
+        "Herakles",
+        "Typhon",
+        "Echidna",
+        "Väktare",
+        "Förhindrad flykt"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q3-1",
+          "type": "multipleChoice",
+          "question": "Vad var Kerberos främsta uppgift?",
+          "options": [
+            "Att leda själar till Hades",
+            "Att hindra själar från att fly underjorden",
+            "Att döma de döda",
+            "Att föra själar över floden"
+          ],
+          "correctAnswer": "Att hindra själar från att fly underjorden",
+          "explanation": "Kerberos, den tre-huvudade hunden, vaktade portarna, inte för att hålla själar ute utan för att förhindra att de flydde."
+        },
+        {
+          "id": "greek-q3-2",
+          "type": "trueFalse",
+          "question": "Kerberos lurades lätt av dödliga.",
+          "correctAnswer": "false",
+          "explanation": "Varje huvud såg det förflutna, nuet och framtiden, vilket gjorde bedrägeri omöjligt för Kerberos."
+        },
+        {
+          "id": "greek-q3-3",
+          "type": "multipleChoice",
+          "question": "Vilka var Kerberos föräldrar?",
+          "options": [
+            "Hades och Persefone",
+            "Zeus och Hera",
+            "Typhon och Echidna",
+            "Kronos och Rhea"
+          ],
+          "correctAnswer": "Typhon och Echidna",
+          "explanation": "Denna monstruösa tre-huvudade hund var avkomma till de skräckinjagande jättarna Typhon och Echidna."
+        },
+        {
+          "id": "greek-q3-4",
+          "type": "trueFalse",
+          "question": "Kerberos huvuduppgift var att hindra nya själar från att komma in i underjorden.",
+          "correctAnswer": "false",
+          "explanation": "Kerberos främsta uppgift var inte att förhindra att nya själar kom in. I stället bestod hans väldiga uppgift i att se till att ingen själ, när den väl släppts in, någonsin flydde."
+        },
+        {
+          "id": "greek-q3-5",
+          "type": "multipleChoice",
+          "question": "Hur övermannade Herakles Kerberos i sitt tolfte arbete?",
+          "options": [
+            "Med förtrollande musik",
+            "Med en magisk dryck",
+            "Med ren råstyrka",
+            "Med smarta förklädnader"
+          ],
+          "correctAnswer": "Med ren råstyrka",
+          "explanation": "Herakles, i sitt tolfte och sista arbete, mötte hunden direkt och tämjde honom med ren råstyrka."
+        },
+        {
+          "id": "greek-q3-6",
+          "type": "trueFalse",
+          "question": "Kerberos tre huvuden kunde se det förflutna, nuet och framtiden samtidigt.",
+          "correctAnswer": "true",
+          "explanation": "Hans tre huvuden var inte bara en fruktansvärd yttre syn, utan vart och ett hade en särskild förmåga som gjorde att han samtidigt kunde se det förflutna, nuet och framtiden."
+        }
+      ]
+    },
+    {
+      "id": "greek-erebus-asphodel",
+      "title": "Erebos och de gråa Asfodelosfälten",
+      "order": 4,
+      "content": "Efter att ha passerat Kerberos trädde själarna in i det vidsträckta området Erebos, som ofta betraktas som underjordens yttre förgård eller vestibul. Denna dunkla, skuggiga region var där de nyligen avlidna väntade på dom från de tre underjordiska domarna: Minos, Rhadamantys och Aiakos, söner till Zeus, som prövade deras jordiska liv. Utöver domen fungerade Erebos också som en sorgsen bostad för vissa kategorier av själar som mött för tidiga eller orättvisa slut, och de dröjde för evigt i ett dystert halvmörker. Här fanns spädbarn som rycktes bort innan deras tid, självmördare som trotsigt avslutat sina egna liv och de som orättvist avrättats, vars öden avbröts tragiskt. Det dominerande landskapet för majoriteten av själarna var de vidsträckta Asfodelosfälten, en ofattbart stor och kännetecknad slätt täckt av spöklika, bleka asfodeloser. Här vandrade vanliga själar, varken särskilt dygdiga eller ondskefulla, planlöst omkring. De fanns till som svaga, slappa ekon av sina forna jag, utan starka känslor eller tydlig personlighet, dömda till en evighet av grå enformighet. Deras tillvaro var ett ständigt tillstånd av glömska och tyst förtvivlan, en skarp kontrast till det livfulla liv de en gång levt. Den berömde hjälten Odysseus mötte dessa ynkliga skuggor under sin resa till underjorden i Homeros Odyssén. För att kunna tala med dem och få höra profetior var han tvungen att utföra ett rituellt offer, så att skuggorna fick dricka det offrade blodet. Detta gjorde att deras minnen tillfälligt återvände och att de kunde tala med en skymt av sina forna jag, vilket tydligt visar den djupa förlusten av identitet och livskraft i detta rike.",
+      "keyTerms": [
+        "Erebos",
+        "Asfodelosfälten",
+        "Odysseus",
+        "Skuggor",
+        "Minos",
+        "Rhadamantys",
+        "Aiakos",
+        "Dom",
+        "För tidig död",
+        "Enformighet"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q4-1",
+          "type": "multipleChoice",
+          "question": "Vilka dröjde kvar i Erebos?",
+          "options": [
+            "Endast hjältar",
+            "Endast de onda",
+            "De som dog för tidigt",
+            "Gudarna"
+          ],
+          "correctAnswer": "De som dog för tidigt",
+          "explanation": "Här dröjde de som dog för tidigt: spädbarn, självmördare och de som orättvist avrättats."
+        },
+        {
+          "id": "greek-q4-2",
+          "type": "trueFalse",
+          "question": "Asfodelosfälten var ett livfullt paradis.",
+          "correctAnswer": "false",
+          "explanation": "Själarna där var svaga ekon som levde ut en evighet i grå enformighet."
+        },
+        {
+          "id": "greek-q4-3",
+          "type": "multipleChoice",
+          "question": "Vad behövde skuggorna på Asfodelosfälten dricka för att minnas livets upplevelser?",
+          "options": [
+            "Vatten från floden Lethe",
+            "Gudarnas nektar",
+            "Offrat blod",
+            "Vin"
+          ],
+          "correctAnswer": "Offrat blod",
+          "explanation": "När Odysseus besökte dem drack skuggorna desperat offrat blod för att tillfälligt minnas livets upplevelser."
+        },
+        {
+          "id": "greek-q4-4",
+          "type": "trueFalse",
+          "question": "Erebos betraktades som den slutliga destinationen för alla själar.",
+          "correctAnswer": "false",
+          "explanation": "Erebos var den förgård där själarna väntade på dom."
+        },
+        {
+          "id": "greek-q4-5",
+          "type": "multipleChoice",
+          "question": "Vilka var de tre underjordiska domarna över de döda?",
+          "options": [
+            "Zeus, Poseidon och Hades",
+            "Minos, Rhadamantys och Aiakos",
+            "Thanatos, Hypnos och Morfeus",
+            "Klotho, Lachesis och Atropos"
+          ],
+          "correctAnswer": "Minos, Rhadamantys och Aiakos",
+          "explanation": "Denna dunkla, skuggiga region var där de nyligen avlidna väntade på dom från de tre underjordiska domarna: Minos, Rhadamantys och Aiakos, söner till Zeus."
+        },
+        {
+          "id": "greek-q4-6",
+          "type": "trueFalse",
+          "question": "Skuggorna på Asfodelosfälten behöll sina fulla personligheter och känslor.",
+          "correctAnswer": "false",
+          "explanation": "De fanns till som svaga, slappa ekon av sina forna jag, utan starka känslor eller tydlig personlighet, dömda till en evighet av grå enformighet."
+        }
+      ]
+    },
+    {
+      "id": "greek-elysium-tartarus",
+      "title": "Elysion och Tartaros: Belöningens och straffets riken",
+      "order": 5,
+      "content": "Medan Asfodelosfälten var hem för den överväldigande majoriteten av själarna, rymde den grekiska underjorden också riken med tydlig belöning och straff. Elysion, även känt som Elysiska fälten, var ett salighetsfyllt paradis förbehållet hjältar, de särskilt dygdiga och dem som gynnats av gudarna. Det var ett rike med evig vår, badat i mjukt ljus, där avlidna själar njöt av oändliga glädjeämnen: festande, musicerande, idrottstävlingar och vila i frid. Vissa myter placerade Elysion vid jordens västra kant, ett avlägset paradis berört av solnedgången, medan andra lade det djupt inne i själva underjorden, som en lysande kontrast till det omgivande mörkret. För de verkligt välsignade och tre gånger födda väntade ett ännu ärofyllt öde: de Saliga öarna. Dessa var idylliska öar, långt från dödligt lidande, där de utvalda själarna styrde sitt eget fullkomliga paradis och levde i en tillvaro av enastående ro och glädje. I skarp motsats till Elysion låg Tartaros, den djupaste och mörkaste avgrunden i underjorden, som sträckte sig längre ner i jorden än Hades själv. Denna klyfta fungerade som ett fruktansvärt fängelse, främst för de besegrade titanerna, de urgamla gudar som stridit mot olympierna, och för de mest avskyvärda och ogudaktiga dödliga själarna. Straffen i Tartaros var eviga och skräddarsydda för de begångna brotten, vilket speglade en djup kosmisk ironi. Bland de ökända invånarna fanns Tantalos, som för evigt plågades av ostillbar hunger och törst, med mat och vatten ständigt precis utom räckhåll. Sisyfos dömdes till den sisyfiska uppgiften att för evigt rulla en enorm sten uppför en backe, bara för att se den rulla tillbaka ner precis när den närmade sig toppen. Ixion, som vågade begära Hera, var bunden vid ett evigt snurrande, eldigt hjul och brann och roterade för alltid. Dessa ikoniska plågor tjänade som skarpa varningar mot övermod och ogudaktighet och illustrerade de stränga och eviga följderna av att trotsa den gudomliga ordningen.",
+      "keyTerms": [
+        "Elysion",
+        "De Saliga öarna",
+        "Tartaros",
+        "Tantalos",
+        "Sisyfos",
+        "Ixion",
+        "Dygdiga",
+        "Titanerna",
+        "Kosmisk ironi",
+        "Eviga straff"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q5-1",
+          "type": "multipleChoice",
+          "question": "Vem välkomnades i Elysion?",
+          "options": [
+            "Endast de onda",
+            "Vanliga själar",
+            "Hjältar och de dygdiga",
+            "Titaner"
+          ],
+          "correctAnswer": "Hjältar och de dygdiga",
+          "explanation": "Elysion (eller de Elysiska fälten) välkomnade hjältar och de dygdiga."
+        },
+        {
+          "id": "greek-q5-2",
+          "type": "trueFalse",
+          "question": "Tartaros var en plats för tillfällig rening.",
+          "correctAnswer": "false",
+          "explanation": "Tartaros var ett fängelse för titanerna och de ogudaktigaste själarna, med eviga plågor."
+        },
+        {
+          "id": "greek-q5-3",
+          "type": "multipleChoice",
+          "question": "Vilken gestalt dömdes till att för evigt rulla en sten uppför en backe i Tartaros?",
+          "options": [
+            "Tantalos",
+            "Ixion",
+            "Sisyfos",
+            "Orfeus"
+          ],
+          "correctAnswer": "Sisyfos",
+          "explanation": "Sisyfos dömdes till att för evigt rulla sin sten."
+        },
+        {
+          "id": "greek-q5-4",
+          "type": "multipleChoice",
+          "question": "Hur var Elysions karaktäristiska miljö?",
+          "options": [
+            "Eldig och öde",
+            "Evig mörker och tystnad",
+            "Evig vår med lekar och musik",
+            "En labyrint av oändliga korridorer"
+          ],
+          "correctAnswer": "Evig vår med lekar och musik",
+          "explanation": "Elysion (eller de Elysiska fälten) välkomnade hjältar och de dygdiga, en plats med evig vår, lekar, festande och musik."
+        },
+        {
+          "id": "greek-q5-5",
+          "type": "trueFalse",
+          "question": "De Saliga öarna var en mindre belöning än Elysion.",
+          "correctAnswer": "false",
+          "explanation": "De verkligt välsignade kunde nå de Saliga öarna och styra sina egna paradisöar."
+        },
+        {
+          "id": "greek-q5-6",
+          "type": "trueFalse",
+          "question": "Tantalos straff innebar evig hunger och törst, med mat och vatten precis utom räckhåll.",
+          "correctAnswer": "true",
+          "explanation": "Bland de ökända invånarna fanns Tantalos, som för evigt plågades av ostillbar hunger och törst, med mat och vatten ständigt precis utom räckhåll."
+        }
+      ]
+    },
+    {
+      "id": "greek-hades-persephone",
+      "title": "Hades och Persefone: Underjordens härskare",
+      "order": 6,
+      "content": "Den grekiska underjorden stod fast under Hades herravälde, de dödas dystra och obevekliga kung, och under hans gåtfulla drottning Persefone. Hades, en av de tre stora olympiska bröderna (tillsammans med Zeus och Poseidon), fick det korta strået när världsalltet delades och fick det osynliga riket som sitt område. Han var en sträng och oböjlig gud som sällan lämnade sitt mörka rike och han var mer upptagen av att upprätthålla ordningen bland de döda än av att blanda sig i de levandes värld. Hans namn blev snart synonymt med hans rike. Persefone, Demeters strålande dotter (skördens gudinna), bortfördes av Hades och blev så småningom hans drottning. Hennes årliga återkomst till ytvärlden för att återförenas med sin mor symboliserade årstidernas kretslopp och jordbrukets förnyelse. Som drottning hade Persefone betydande makt i underjorden. Dödliga åkallade henne ofta tillsammans med Hades, och hon hade makt över skuggorna, och ibland beviljade hon till och med önskemål om att de döda skulle få återvända, som i myten om Orfeus. Deras förhållande, som fötts i ett bortförande, utvecklades så småningom till ett mäktigt partnerskap som styrde de dödas vidsträckta och komplexa andliga landskap. Deras styre säkerställde att dödens oföränderliga lagar upprätthölls, ett begrepp som var centralt i den grekiska kosmologin.",
+      "keyTerms": [
+        "Hades",
+        "Persefone",
+        "De dödas kung",
+        "Underjordens drottning",
+        "Demeter",
+        "Bortförande",
+        "Världsalltets delning",
+        "Dödens oföränderlighet"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q6-1",
+          "type": "multipleChoice",
+          "question": "Vem var de dödas kung i grekisk mytologi?",
+          "options": [
+            "Zeus",
+            "Poseidon",
+            "Hades",
+            "Thanatos"
+          ],
+          "correctAnswer": "Hades",
+          "explanation": "Den grekiska underjorden stod fast under Hades herravälde, de dödas dystra och obevekliga kung."
+        },
+        {
+          "id": "greek-q6-2",
+          "type": "trueFalse",
+          "question": "Persefone hade ingen auktoritet i underjorden.",
+          "correctAnswer": "false",
+          "explanation": "Som drottning hade Persefone betydande makt i underjorden. Dödliga åkallade henne ofta tillsammans med Hades och hon hade makt över skuggorna, och ibland beviljade hon önskemål om att de döda skulle få återvända."
+        },
+        {
+          "id": "greek-q6-3",
+          "type": "multipleChoice",
+          "question": "Vad symboliserade Persefones årliga återkomst till ytvärlden?",
+          "options": [
+            "Vinterns ankomst",
+            "Allt livs slut",
+            "Årstidernas kretslopp och jordbrukets förnyelse",
+            "Gudarnas triumf över titanerna"
+          ],
+          "correctAnswer": "Årstidernas kretslopp och jordbrukets förnyelse",
+          "explanation": "Hennes årliga återkomst till ytvärlden för att återförenas med sin mor symboliserade årstidernas kretslopp och jordbrukets förnyelse."
+        },
+        {
+          "id": "greek-q6-4",
+          "type": "trueFalse",
+          "question": "Hades lämnade ofta underjorden för att blanda sig i de levandes liv.",
+          "correctAnswer": "false",
+          "explanation": "Han var en sträng gud som sällan lämnade sitt mörka rike och var mer upptagen av att upprätthålla ordningen bland de döda än av att blanda sig i de levandes värld."
+        },
+        {
+          "id": "greek-q6-5",
+          "type": "multipleChoice",
+          "question": "Vilka var Hades bröder vid delningen av världsalltet?",
+          "options": [
+            "Apollon och Artemis",
+            "Zeus och Poseidon",
+            "Ares och Hefaistos",
+            "Hermes och Dionysos"
+          ],
+          "correctAnswer": "Zeus och Poseidon",
+          "explanation": "Hades, en av de tre stora olympiska bröderna (tillsammans med Zeus och Poseidon), fick det korta strået vid delningen av världsalltet."
+        },
+        {
+          "id": "greek-q6-6",
+          "type": "trueFalse",
+          "question": "Persefone var dotter till Demeter, skördens gudinna.",
+          "correctAnswer": "true",
+          "explanation": "Persefone, Demeters strålande dotter (skördens gudinna), bortfördes av Hades och blev så småningom hans drottning."
+        }
+      ]
+    },
+    {
+      "id": "greek-return",
+      "title": "Dödliga återvändare: Att trotsa dödens lagar (en kort stund)",
+      "order": 7,
+      "content": "Trots underjordens fruktade väktare och oföränderliga lagar är den grekiska mytologin rik på berättelser om djärva dödliga som, mot alla odds, lyckades stiga ner i de dödas rike och, märkligt nog, till och med återvända. Dessa färder var dock fyllda av fara och slutade ofta i bittersöt framgång eller tragiskt misslyckande, och de tjänade som kraftfulla varningsexempel om dödens område oantastlighet. En av de mest rörande berättelserna är den om Orfeus, den legendariske musikern. Förkrossad av sin älskade hustru Eurydikes död efter ett ormbett begav sig Orfeus modigt ner i underjorden. Hans lyra, spelad med oöverträffad skicklighet och sorg, förtrollade till och med Hades och Persefones obevekliga hjärtan. Rörda av hans musik gick de med på att släppa Eurydike under ett strängt villkor: när Orfeus steg upp ur underjorden fick han inte se sig om mot sin hustru förrän de båda nått ljuset i övervärlden. I ett ögonblick av plågsam tvekan och rädsla, precis när han nått tröskeln till de levandes värld, vände sig Orfeus om, och Eurydike rycktes omedelbart bort och var dömd att för evigt stanna bland skuggorna. Detta tragiska utfall visade tydligt att dödens lagar, när de väl åkallats, inte kunde ogjorda eller behandlas lättvindigt utan allvarliga följder. En annan hjälte som kort trotsade döden var Herakles, som i sitt tolfte arbete fick i uppdrag att föra Kerberos till ytvärlden. Han lyckades genom ren styrka och gudomlig nåd, men återlämnade snabbt odjuret. Dessa berättelser, som visar hjältarnas extraordinära förmågor, förstärkte i slutändan den grekiska synen på dödens slutgiltighet och visade att även gudomlig inblandning ofta kom med ett högt pris eller strikta villkor.",
+      "keyTerms": [
+        "Orfeus",
+        "Eurydike",
+        "Hades",
+        "Persefone",
+        "Underjordens lagar",
+        "Herakles",
+        "Varningsexempel",
+        "Dödens slutgiltighet"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q7-1",
+          "type": "multipleChoice",
+          "question": "Vilket villkor gällde för Eurydikes frigivning från underjorden?",
+          "options": [
+            "Orfeus fick aldrig tala igen",
+            "Orfeus fick inte se sig om under uppstigningen",
+            "Orfeus måste offra en gud",
+            "Orfeus måste besegra Hades i strid"
+          ],
+          "correctAnswer": "Orfeus fick inte se sig om under uppstigningen",
+          "explanation": "De gick med på att släppa henne under ett enda villkor: han fick inte se sig om under uppstigningen."
+        },
+        {
+          "id": "greek-q7-2",
+          "type": "trueFalse",
+          "question": "Orfeus lyckades föra tillbaka Eurydike från underjorden.",
+          "correctAnswer": "false",
+          "explanation": "Hans tvekan vid tröskeln dömde hans brud att för evigt stanna bland skuggorna."
+        },
+        {
+          "id": "greek-q7-3",
+          "type": "multipleChoice",
+          "question": "Vilken hjälte fick i uppdrag att föra Kerberos till ytvärlden?",
+          "options": [
+            "Odysseus",
+            "Perseus",
+            "Herakles",
+            "Jason"
+          ],
+          "correctAnswer": "Herakles",
+          "explanation": "En annan hjälte som kort trotsade döden var Herakles, som i sitt tolfte arbete fick i uppdrag att föra Kerberos till ytvärlden."
+        },
+        {
+          "id": "greek-q7-4",
+          "type": "trueFalse",
+          "question": "Berättelserna om dödliga som återvände från underjorden visar att dödens lagar lätt kunde kringgås.",
+          "correctAnswer": "false",
+          "explanation": "Dessa färder var fyllda av fara och slutade ofta i bittersöt framgång eller tragiskt misslyckande, och de tjänade som varningsexempel om dödens område oantastlighet."
+        },
+        {
+          "id": "greek-q7-5",
+          "type": "multipleChoice",
+          "question": "Vad förtrollade Hades och Persefone så att de släppte Eurydike?",
+          "options": [
+            "Orfeus fysiska styrka",
+            "Ett gudomligt befallningsbud från Zeus",
+            "Orfeus musik och sorg",
+            "En magisk dryck"
+          ],
+          "correctAnswer": "Orfeus musik och sorg",
+          "explanation": "Hans lyra, spelad med oöverträffad skicklighet och sorg, förtrollade till och med Hades och Persefones obevekliga hjärtan."
+        },
+        {
+          "id": "greek-q7-6",
+          "type": "trueFalse",
+          "question": "Herakles behöll Kerberos i ytvärlden efter att ha fångat honom.",
+          "correctAnswer": "false",
+          "explanation": "Han lyckades genom ren styrka och gudomlig nåd, men återlämnade snabbt odjuret."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "greek-mastery",
+    "title": "Prov i grekiska underjorden",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "greek-mt-q1",
+        "type": "multipleChoice",
+        "question": "Vilken flod i den grekiska underjorden förknippades med glömska?",
+        "options": [
+          "Styx",
+          "Acheron",
+          "Lethe",
+          "Phlegethon"
+        ],
+        "correctAnswer": "Lethe",
+        "explanation": "Lethe är Glömskans flod, som utplånar jordiska minnen."
+      },
+      {
+        "id": "greek-mt-q2",
+        "type": "trueFalse",
+        "question": "Kerberos vaktade underjordens portar för att hindra själar från att komma in.",
+        "correctAnswer": "false",
+        "explanation": "Kerberos vaktade portarna, inte för att hålla själar ute utan för att förhindra att de flydde."
+      },
+      {
+        "id": "greek-mt-q3",
+        "type": "multipleChoice",
+        "question": "Var vandrade vanliga själar i en evig enformighet?",
+        "options": [
+          "Elysion",
+          "Tartaros",
+          "Asfodelosfälten",
+          "De Saliga öarna"
+        ],
+        "correctAnswer": "Asfodelosfälten",
+        "explanation": "Asfodelosfälten sträckte sig i det oändliga, och där vandrade vanliga själar."
+      },
+      {
+        "id": "greek-mt-q4",
+        "type": "matching",
+        "question": "Para ihop den grekiska underjordens gestalt eller plats med dess beskrivning:",
+        "pairs": [
+          {
+            "left": "Charon",
+            "right": "De dödas färjkarl"
+          },
+          {
+            "left": "Elysion",
+            "right": "Paradis för hjältar och de dygdiga"
+          },
+          {
+            "left": "Tartaros",
+            "right": "Fängelse för titanerna och de ogudaktigaste själarna"
+          },
+          {
+            "left": "Thanatos",
+            "right": "Dödens gud, bror till sömnen"
+          }
+        ],
+        "correctAnswer": [
+          "Charon",
+          "De dödas färjkarl",
+          "Elysion",
+          "Paradis för hjältar och de dygdiga",
+          "Tartaros",
+          "Fängelse för titanerna och de ogudaktigaste själarna",
+          "Thanatos",
+          "Dödens gud, bror till sömnen"
+        ],
+        "explanation": "Dessa är centrala gestalter och platser i den grekiska underjorden."
+      },
+      {
+        "id": "greek-mt-q5",
+        "type": "multipleChoice",
+        "question": "Vilka var Keres?",
+        "options": [
+          "Milda sömnandar",
+          "Mörka andar som slukade blod och släpade själar till Hades",
+          "Gudarnas gudomliga budbärare",
+          "Väktare av floden Styx"
+        ],
+        "correctAnswer": "Mörka andar som slukade blod och släpade själar till Hades",
+        "explanation": "För krigare kunde ett våldsamt dödsfall locka till sig Keres, mörka andar som slukade blod och släpade själar till Hades."
+      },
+      {
+        "id": "greek-mt-q6",
+        "type": "trueFalse",
+        "question": "Alla själar i det grekiska livet efter döden behöll sina fulla minnen och personligheter.",
+        "correctAnswer": "false",
+        "explanation": "Den grekiska mytologin framställde livet efter döden som ett skuggigt rike där alla själar, både hjältar och vanliga människor, blev bleka skuggor av sina forna jag."
+      },
+      {
+        "id": "greek-mt-q7",
+        "type": "multipleChoice",
+        "question": "Vad krävdes för Charons färjetjänst?",
+        "options": [
+          "En ädelsten",
+          "Ett offer",
+          "En obol",
+          "En hårlock"
+        ],
+        "correctAnswer": "En obol",
+        "explanation": "Charon, den dystre färjkarlen, krävde en obol, ett mynt för övergången."
+      },
+      {
+        "id": "greek-mt-q8",
+        "type": "matching",
+        "question": "Para ihop underjordens flod med dess kännetecken:",
+        "pairs": [
+          {
+            "left": "Acheron",
+            "right": "Elände"
+          },
+          {
+            "left": "Phlegethon",
+            "right": "Eld"
+          },
+          {
+            "left": "Kokytos",
+            "right": "Klagan"
+          },
+          {
+            "left": "Styx",
+            "right": "Hat; vid vilken gudarna svor eder"
+          }
+        ],
+        "correctAnswer": [
+          "Acheron",
+          "Elände",
+          "Phlegethon",
+          "Eld",
+          "Kokytos",
+          "Klagan",
+          "Styx",
+          "Hat; vid vilken gudarna svor eder"
+        ],
+        "explanation": "Dessa är de fem floderna i underjorden och deras betydelser."
+      },
+      {
+        "id": "greek-mt-q9",
+        "type": "multipleChoice",
+        "question": "Vem var underjordens drottning, bortförd av Hades?",
+        "options": [
+          "Hera",
+          "Demeter",
+          "Persefone",
+          "Afrodite"
+        ],
+        "correctAnswer": "Persefone",
+        "explanation": "Persefone, Demeters strålande dotter (skördens gudinna), bortfördes av Hades och blev så småningom hans drottning."
+      },
+      {
+        "id": "greek-mt-q10",
+        "type": "trueFalse",
+        "question": "Orfeus lyckades permanent föra tillbaka Eurydike från underjorden.",
+        "correctAnswer": "false",
+        "explanation": "Hans tvekan vid tröskeln dömde hans brud att för evigt stanna bland skuggorna."
+      }
+    ]
+  }
+}

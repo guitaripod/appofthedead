@@ -1,0 +1,715 @@
+{
+  "id": "zoroastrianism",
+  "name": "Zaratusztrianizm",
+  "description": "Poznaj głęboką zaratusztriańską eschatologię: drogę duszy po śmierci, sąd kosmiczny na Moście Czinwat, czasowy charakter piekła oraz ostateczne zbawienie wszystkich i odnowę świata, zwaną frasziokereti.",
+  "icon": "faravahar",
+  "color": "#FF4500",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "zoroastrianism-soul-nature",
+      "title": "Natura duszy: urwan i frawaszi",
+      "order": 1,
+      "content": "W myśli zaratusztriańskiej istota ludzka jest bytem złożonym, a ciało fizyczne (tan) jest tymczasowym naczyniem dla kilku duchowych komponentów. Najważniejszym z nich jest „urwan”, czyli dusza. To urwan jest siedzibą świadomości, wolnej woli i odpowiedzialności moralnej; to ona stoi przed sądem po śmierci. Każdemu urwanowi towarzyszy „frawaszi”, odwieczny boski duch opiekuńczy lub wyższe ja. Frawaszi pełni rolę duchowego przewodnika i opiekuna przez całe życie. Gdy urwan zstępuje w świat materialny, by walczyć ze złem, frawaszi pozostaje w sferze duchowej jako doskonały wzór. Na końcu życia sprawiedliwy urwan łączy się ponownie ze swoim frawaszi, osiągając stan pełni i doskonałości.",
+      "keyTerms": [
+        "Urwan (dusza)",
+        "Frawaszi (duch opiekuńczy)",
+        "Tan (ciało)",
+        "Wolna wola",
+        "Duchowy przewodnik"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q1-1",
+          "type": "multipleChoice",
+          "question": "Czym jest „urwan” w zaratusztrianizmie?",
+          "options": [
+            "Ciałem fizycznym",
+            "Duchem opiekuńczym",
+            "Duszą odpowiedzialną za wybory moralne",
+            "Niebiańskim sędzią"
+          ],
+          "correctAnswer": "Duszą odpowiedzialną za wybory moralne",
+          "explanation": "Urwan jest duszą, która posiada świadomość i wolną wolę i podlega sądowi po śmierci."
+        },
+        {
+          "id": "zoroastrianism-q1-2",
+          "type": "trueFalse",
+          "question": "Frawaszi jest częścią duszy, którą zło może zepsuć.",
+          "correctAnswer": "false",
+          "explanation": "Frawaszi jest odwiecznym, doskonałym duchem opiekuńczym, który pozostaje w sferze duchowej i działa jako opiekun, nie schodząc do walki ze złem."
+        },
+        {
+          "id": "zoroastrianism-q1-3",
+          "type": "multipleChoice",
+          "question": "Jaka jest rola frawaszi?",
+          "options": [
+            "Sądzenie duszy po śmierci",
+            "Walka ze złem w świecie materialnym",
+            "Bycie duchowym przewodnikiem i opiekunem",
+            "Karanie złoczyńców"
+          ],
+          "correctAnswer": "Bycie duchowym przewodnikiem i opiekunem",
+          "explanation": "Frawaszi pełni rolę duchowego przewodnika i opiekuna przez całe życie, pozostając w sferze duchowej jako doskonały wzór."
+        },
+        {
+          "id": "zoroastrianism-q1-4",
+          "type": "trueFalse",
+          "question": "Ciało ludzkie (tan) uważane jest w wierzeniach zaratusztriańskich za wieczne.",
+          "correctAnswer": "false",
+          "explanation": "Ciało fizyczne (tan) jest tymczasowym naczyniem dla duchowych komponentów."
+        },
+        {
+          "id": "zoroastrianism-q1-5",
+          "type": "multipleChoice",
+          "question": "Co dzieje się z urwanem sprawiedliwego na końcu życia?",
+          "options": [
+            "Przestaje istnieć",
+            "Łączy się ponownie ze swoim frawaszi",
+            "Staje się demonem",
+            "Natychmiast się reinkarnuje"
+          ],
+          "correctAnswer": "Łączy się ponownie ze swoim frawaszi",
+          "explanation": "Na końcu życia sprawiedliwy urwan łączy się ponownie ze swoim frawaszi, osiągając stan pełni i doskonałości."
+        },
+        {
+          "id": "zoroastrianism-q1-6",
+          "type": "trueFalse",
+          "question": "Wolna wola jest istotnym elementem natury urwana.",
+          "correctAnswer": "true",
+          "explanation": "Urwan jest siedzibą świadomości, wolnej woli i odpowiedzialności moralnej."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-three-day-vigil",
+      "title": "Trzydniowe czuwanie i obrzędy",
+      "order": 2,
+      "content": "Zaratusztrianizm przedstawia śmierć jako decydującą bitwę w kosmicznej wojnie między Światłem a Ciemnością. Przez trzy dni po śmierci urwan pozostaje przywiązany do ziemi, blisko ciała. W tym czasie dusza rozważa swoje minione życie. Mówi się, że dusza sprawiedliwego siedzi u wezgłowia ciała, radośnie intonując święte Gathy i doświadczając przedsmaku raju, pocieszana przez anioły. Natomiast dusza złoczyńcy kuli się u stóp ciała, zawodząc lamenty z Jasny, dręczona wizjami swych złych uczynków i nadchodzącej kary, nękana przez demony. W tym okresie odprawia się obrzędy pogrzebowe, w tym kluczową ceremonię „sagdid”, podczas której przed zwłoki sprowadza się psa. Uważa się, że spojrzenie psa odpędza „druj nasu”, demona zwłok, i łagodzi demoniczne skażenie. Ten rytuał podkreśla wagę czystości i ochrony dla odchodzącej duszy.",
+      "keyTerms": [
+        "Urwan",
+        "Gathy",
+        "Jasna",
+        "Sagdid",
+        "Druj nasu",
+        "Czystość"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q2-1",
+          "type": "multipleChoice",
+          "question": "Jaki jest cel ceremonii „sagdid”?",
+          "options": [
+            "Prowadzenie duszy do nieba",
+            "Ważenie uczynków duszy",
+            "Odpędzenie demonicznego wpływu spojrzeniem psa",
+            "Opłakiwanie zmarłego przez trzy dni"
+          ],
+          "correctAnswer": "Odpędzenie demonicznego wpływu spojrzeniem psa",
+          "explanation": "W ceremonii „sagdid” przed zwłoki sprowadza się psa, ponieważ uważa się, że jego spojrzenie odpędza demona zwłok, druj nasu."
+        },
+        {
+          "id": "zoroastrianism-q2-2",
+          "type": "trueFalse",
+          "question": "Przez trzy dni po śmierci zarówno dusza sprawiedliwego, jak i złoczyńcy doświadcza spokoju i ukojenia.",
+          "correctAnswer": "false",
+          "explanation": "Dusza sprawiedliwego doświadcza przedsmaku raju, a dusza złoczyńcy jest dręczona wizjami nadchodzącej kary."
+        },
+        {
+          "id": "zoroastrianism-q2-3",
+          "type": "multipleChoice",
+          "question": "Jak długo dusza pozostaje przywiązana do ziemi po śmierci?",
+          "options": [
+            "Jeden dzień",
+            "Trzy dni",
+            "Siedem dni",
+            "Czterdzieści dni"
+          ],
+          "correctAnswer": "Trzy dni",
+          "explanation": "Przez trzy dni po śmierci urwan pozostaje przywiązany do ziemi, blisko ciała."
+        },
+        {
+          "id": "zoroastrianism-q2-4",
+          "type": "trueFalse",
+          "question": "Dusza sprawiedliwego podczas trzydniowego czuwania siedzi u stóp ciała.",
+          "correctAnswer": "false",
+          "explanation": "Dusza sprawiedliwego siedzi u wezgłowia ciała, a dusza złoczyńcy kuli się u stóp."
+        },
+        {
+          "id": "zoroastrianism-q2-5",
+          "type": "multipleChoice",
+          "question": "Czym jest „druj nasu”?",
+          "options": [
+            "Świętą modlitwą",
+            "Demonem zwłok",
+            "Rodzajem ofiary",
+            "Mostem do nieba"
+          ],
+          "correctAnswer": "Demonem zwłok",
+          "explanation": "Druj nasu to demon zwłok, który wprowadza skażenie i musi zostać odpędzony w drodze rytuałów."
+        },
+        {
+          "id": "zoroastrianism-q2-6",
+          "type": "trueFalse",
+          "question": "Śmierć w zaratusztrianizmie postrzegana jest jako decydująca bitwa między Światłem a Ciemnością.",
+          "correctAnswer": "true",
+          "explanation": "Zaratusztrianizm przedstawia śmierć jako decydującą bitwę w kosmicznej wojnie między Światłem a Ciemnością."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-chinvat-bridge",
+      "title": "Most Czinwat i dziewica Daena",
+      "order": 3,
+      "content": "Na świcie czwartego dnia czuwanie duszy dobiega końca i dusza udaje się do Mostu Czinwat, czyli „Mostu Rozdzielającego”, który rozpościera się nad przepaścią między światem materialnym a sferami duchowymi („Ahu” i „Manahja”). Most ten jest decydującą próbą; zmienia się zależnie od „aszy” (prawości) duszy. Dla sprawiedliwych poszerza się w szeroką, łatwą ścieżkę. Dla złoczyńców zwęża się do ostrza brzytwy, uniemożliwiając przejście i sprawiając, że dusza spada w przepaść piekła. Tutaj dusza spotyka „Daenę”, uosobienie jej sumienia i sumy jej czynów. Dla duszy sprawiedliwego Daena ukazuje się jako piękna, pachnąca dziewica w wieku piętnastu lat, która oznajmia: „Jestem twoimi własnymi dobrymi myślami, dobrymi słowami i dobrymi czynami”. Dla duszy złoczyńcy przybiera postać potwornej, cuchnącej wiedźmy, ucieleśniającej wszystkie jej grzechy i prowadzącej ją ku zgubie.",
+      "keyTerms": [
+        "Most Czinwat",
+        "Most Rozdzielający",
+        "Daena",
+        "Asza",
+        "Sumienie uosobione"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q3-1",
+          "type": "multipleChoice",
+          "question": "Co dzieje się z Mostem Czinwat w przypadku duszy złoczyńcy?",
+          "options": [
+            "Staje się ścieżką z kwiatów.",
+            "Całkowicie znika.",
+            "Zwęża się do ostrza brzytwy.",
+            "Strzeże go smok."
+          ],
+          "correctAnswer": "Zwęża się do ostrza brzytwy.",
+          "explanation": "Dla złoczyńców Most Czinwat zwęża się do ostrza brzytwy, przez co dusza spada w przepaść."
+        },
+        {
+          "id": "zoroastrianism-q3-2",
+          "type": "trueFalse",
+          "question": "Daena jest niezależnym aniołem, który osądza duszę na podstawie świętego tekstu.",
+          "correctAnswer": "false",
+          "explanation": "Daena jest uosobieniem własnego sumienia duszy i sumy jej czynów, a nie zewnętrzną istotą."
+        },
+        {
+          "id": "zoroastrianism-q3-3",
+          "type": "multipleChoice",
+          "question": "Kiedy rozpoczyna się droga duszy do Mostu Czinwat?",
+          "options": [
+            "Zaraz po śmierci",
+            "Po jednym dniu",
+            "Na świcie czwartego dnia",
+            "Po czterdziestu dniach"
+          ],
+          "correctAnswer": "Na świcie czwartego dnia",
+          "explanation": "Na świcie czwartego dnia czuwanie duszy dobiega końca i dusza udaje się do Mostu Czinwat."
+        },
+        {
+          "id": "zoroastrianism-q3-4",
+          "type": "trueFalse",
+          "question": "Most Czinwat zawsze ma tę samą szerokość, niezależnie od prawości duszy.",
+          "correctAnswer": "false",
+          "explanation": "Most zmienia się zależnie od aszy (prawości) duszy: poszerza się dla sprawiedliwych, a zwęża dla złoczyńców."
+        },
+        {
+          "id": "zoroastrianism-q3-5",
+          "type": "multipleChoice",
+          "question": "Jak Daena ukazuje się duszy sprawiedliwego?",
+          "options": [
+            "Jako wojownik o srogim obliczu",
+            "Jako piękna, pachnąca dziewica w wieku piętnastu lat",
+            "Jako mądry starzec",
+            "Jako niebiański sędzia"
+          ],
+          "correctAnswer": "Jako piękna, pachnąca dziewica w wieku piętnastu lat",
+          "explanation": "Dla duszy sprawiedliwego Daena ukazuje się jako piękna, pachnąca dziewica w wieku piętnastu lat."
+        },
+        {
+          "id": "zoroastrianism-q3-6",
+          "type": "trueFalse",
+          "question": "Most Czinwat nazywany jest również „Mostem Rozdzielającym”.",
+          "correctAnswer": "true",
+          "explanation": "Most Czinwat, „Most Rozdzielający”, rozpościera się nad przepaścią między światem materialnym a duchowym."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-judges-destinations",
+      "title": "Boski trybunał i wagi sprawiedliwości",
+      "order": 4,
+      "content": "Nad sądem na Moście Czinwat przewodniczy boski trybunał, złożony z trzech wielkich istot duchowych, czyli jazatów. Pierwszym jest Mitra, pan przymierzy, prawdy i umów, który czuwa nad przebiegiem postępowania. Drugim jest Sraosza, jazata posłuszeństwa, dyscypliny i opiekun duszy, który prowadzi godnych przez most. Trzecim jest Raszunu, uosobienie boskiej sprawiedliwości. Raszunu trzyma złote wagi sądu i waży uczynki duszy. Każda myśl, słowo i czyn z życia zostaje położony na wagach; dobre uczynki są lekkie i pachnące, a złe – ciężkie i cuchnące. Na podstawie tego ważenia określa się przeznaczenie duszy. Są trzy główne możliwości: Dom Pieśni (raj), Dom Kłamstwa (piekło) lub Miejsce Zmieszanych.",
+      "keyTerms": [
+        "Mitra",
+        "Sraosza",
+        "Raszunu",
+        "Kosmiczne wagi",
+        "Jazaty"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q4-1",
+          "type": "multipleChoice",
+          "question": "Który jazata waży uczynki duszy na złotych wagach?",
+          "options": [
+            "Mitra",
+            "Sraosza",
+            "Daena",
+            "Raszunu"
+          ],
+          "correctAnswer": "Raszunu",
+          "explanation": "Raszunu jest jazatą sprawiedliwości, który waży uczynki duszy na swoich kosmicznych wagach."
+        },
+        {
+          "id": "zoroastrianism-q4-2",
+          "type": "trueFalse",
+          "question": "Rolą Sraoszy jest przede wszystkim oskarżanie duszy za nieposłuszeństwo.",
+          "correctAnswer": "false",
+          "explanation": "Sraosza jest jazatą posłuszeństwa i opiekunem, który prowadzi godną duszę przez Most Czinwat."
+        },
+        {
+          "id": "zoroastrianism-q4-3",
+          "type": "multipleChoice",
+          "question": "Jaka jest rola Mitry w boskim trybunale?",
+          "options": [
+            "Ważenie uczynków duszy",
+            "Prowadzenie dusz przez most",
+            "Czuwanie nad przebiegiem postępowania jako pan przymierzy i prawdy",
+            "Karanie złoczyńców"
+          ],
+          "correctAnswer": "Czuwanie nad przebiegiem postępowania jako pan przymierzy i prawdy",
+          "explanation": "Mitra, pan przymierzy, prawdy i umów, czuwa nad przebiegiem postępowania."
+        },
+        {
+          "id": "zoroastrianism-q4-4",
+          "type": "trueFalse",
+          "question": "Na wagach Raszunu dobre uczynki są ciężkie i cuchnące.",
+          "correctAnswer": "false",
+          "explanation": "Dobre uczynki są lekkie i pachnące, a złe – ciężkie i cuchnące."
+        },
+        {
+          "id": "zoroastrianism-q4-5",
+          "type": "multipleChoice",
+          "question": "Ile jest głównych możliwych przeznaczeń ustalanych przez boski trybunał?",
+          "options": [
+            "Dwa",
+            "Trzy",
+            "Cztery",
+            "Siedem"
+          ],
+          "correctAnswer": "Trzy",
+          "explanation": "Są trzy główne możliwości: Dom Pieśni (raj), Dom Kłamstwa (piekło) lub Miejsce Zmieszanych."
+        },
+        {
+          "id": "zoroastrianism-q4-6",
+          "type": "trueFalse",
+          "question": "Boski trybunał składa się z trzech jazatów.",
+          "correctAnswer": "true",
+          "explanation": "Trybunał składa się z trzech wielkich istot duchowych: Mitry, Sraoszy i Raszunu."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-heaven-hell",
+      "title": "Niebiosa i piekła: stopniowana rzeczywistość",
+      "order": 5,
+      "content": "Zaratusztriańskie życie pozagrobowe obejmuje stopniowany system niebios i piekieł, odpowiadający charakterowi czynów człowieka. Raj, zwany „Garo Demana” lub Domem Pieśni, ma kilka wznoszących się poziomów. Pierwsze trzy nazwano od podstawowego wyznania wiary: „Humata” (niebo Dobrych Myśli), „Hukhta” (niebo Dobrych Słów) i „Hwarszta” (niebo Dobrych Czynów). Najwyższą sferą jest „Anagra Raocha”, Kraina Niekończącego się Światła, w której najprawiedliwsze dusze doświadczają bezpośredniej obecności Ahura Mazdy. Z kolei „Druj-o Demana”, Dom Kłamstwa (piekło), ma poziomy zstępujące, odpowiadające tym kategoriom: sferę Złych Myśli, sferę Złych Słów i sferę Złych Czynów. Kary nie są przypadkowe, lecz bezpośrednio odnoszą się do grzechów popełnionych na ziemi: okrutny doświadcza okrucieństwa, kłamca jest dręczony oszustwem. Co kluczowe, to piekło jest miejscem czasowego oczyszczenia, a nie wiecznego potępienia.",
+      "keyTerms": [
+        "Garo Demana (Dom Pieśni)",
+        "Druj-o Demana (Dom Kłamstwa)",
+        "Humata, Hukhta, Hwarszta",
+        "Anagra Raocha (Niekończące się Światło)",
+        "Czasowe oczyszczenie"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q5-1",
+          "type": "multipleChoice",
+          "question": "Jak nazywa się najwyższe niebo, w którym dusze doświadczają bezpośredniej obecności Ahura Mazdy?",
+          "options": [
+            "Hukhta",
+            "Humata",
+            "Garo Demana",
+            "Anagra Raocha"
+          ],
+          "correctAnswer": "Anagra Raocha",
+          "explanation": "Kraina Niekończącego się Światła, „Anagra Raocha”, to najwyższe niebo, w którym dusze przebywają w obecności Ahura Mazdy. Garo Demana to ogólna nazwa raju."
+        },
+        {
+          "id": "zoroastrianism-q5-2",
+          "type": "trueFalse",
+          "question": "Kary w zaratusztriańskim Domu Kłamstwa są wieczne.",
+          "correctAnswer": "false",
+          "explanation": "Piekło zaratusztriańskie jest stanem czasowym, służącym oczyszczeniu złoczyńców, a nie miejscem wiecznego potępienia."
+        },
+        {
+          "id": "zoroastrianism-q5-3",
+          "type": "multipleChoice",
+          "question": "Od czego pochodzą nazwy pierwszych trzech poziomów raju?",
+          "options": [
+            "Od trzech sędziów",
+            "Od żywiołów przyrody",
+            "Od Dobrych Myśli, Dobrych Słów i Dobrych Czynów",
+            "Od imion dawnych proroków"
+          ],
+          "correctAnswer": "Od Dobrych Myśli, Dobrych Słów i Dobrych Czynów",
+          "explanation": "Pierwsze trzy nazwano od podstawowego wyznania wiary: Humata, Hukhta i Hwarszta."
+        },
+        {
+          "id": "zoroastrianism-q5-4",
+          "type": "trueFalse",
+          "question": "Kary w piekle są przypadkowe i nie mają związku z grzechami popełnionymi na ziemi.",
+          "correctAnswer": "false",
+          "explanation": "Kary nie są przypadkowe, lecz bezpośrednio odnoszą się do grzechów popełnionych na ziemi: okrutny doświadcza okrucieństwa, kłamca jest dręczony oszustwem."
+        },
+        {
+          "id": "zoroastrianism-q5-5",
+          "type": "multipleChoice",
+          "question": "Czym jest „Garo Demana”?",
+          "options": [
+            "Najniższym poziomem piekła",
+            "Ogólną nazwą raju, Domu Pieśni",
+            "Mostem sądu",
+            "Konkretną modlitwą"
+          ],
+          "correctAnswer": "Ogólną nazwą raju, Domu Pieśni",
+          "explanation": "Raj, zwany „Garo Demana” lub Domem Pieśni, ma kilka wznoszących się poziomów."
+        },
+        {
+          "id": "zoroastrianism-q5-6",
+          "type": "trueFalse",
+          "question": "Piekło w zaratusztrianizmie pełni rolę miejsca oczyszczenia.",
+          "correctAnswer": "true",
+          "explanation": "To piekło jest miejscem czasowego oczyszczenia, a nie wiecznego potępienia."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-misvan-universal-salvation",
+      "title": "Misvan Gatu i obietnica powszechnego zbawienia",
+      "order": 6,
+      "content": "„Misvan Gatu”, „Miejsce Zmieszanych”, to szczególne przeznaczenie dla nielicznych dusz, których dobre i złe czyny są idealnie zrównoważone na wagach Raszunu. Jest to neutralna, szara kraina cieni, pozbawiona zarówno radości, jak i smutku. Dusze w Misvan Gatu trwają w stanie duchowego zastoju, czekając na ostateczną odnowę świata. Istnienie tej krainy, wraz z czasowym charakterem piekła, wskazuje na podstawową zasadę zaratusztriańskiej eschatologii: powszechne zbawienie. Żadna dusza nie jest utracona na zawsze. Ostatecznym celem stworzenia Ahura Mazdy jest całkowite wyeliminowanie zła i odkupienie każdej pojedynczej duszy. Ten okres rozdzielenia i oczyszczenia jest jedynie koniecznym etapem przed ustanowieniem ostatecznego, doskonałego stanu istnienia dla wszystkich.",
+      "keyTerms": [
+        "Misvan Gatu",
+        "Miejsce Zmieszanych",
+        "Powszechne zbawienie",
+        "Duchowy zastój",
+        "Odkupienie"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q6-1",
+          "type": "multipleChoice",
+          "question": "Kto trafia do Misvan Gatu?",
+          "options": [
+            "Najbardziej sprawiedliwe dusze",
+            "Najbardziej nikczemne dusze",
+            "Dusze, których dobre i złe czyny są idealnie zrównoważone",
+            "Osoby niezaratusztriańskie"
+          ],
+          "correctAnswer": "Dusze, których dobre i złe czyny są idealnie zrównoważone",
+          "explanation": "Misvan Gatu to „Miejsce Zmieszanych” dla dusz, których czyny równoważą się idealnie na wagach sprawiedliwości."
+        },
+        {
+          "id": "zoroastrianism-q6-2",
+          "type": "trueFalse",
+          "question": "Powszechne zbawienie oznacza, że niektóre dusze zostaną unicestwione pod koniec czasów.",
+          "correctAnswer": "false",
+          "explanation": "Powszechne zbawienie w zaratusztrianizmie obiecuje, że wszystkie dusze zostaną ostatecznie odkupione i oczyszczone, a żadna nie zostanie unicestwiona ani potępiona na wieki."
+        },
+        {
+          "id": "zoroastrianism-q6-3",
+          "type": "multipleChoice",
+          "question": "Jaki jest charakter istnienia w Misvan Gatu?",
+          "options": [
+            "Ogromna radość i przyjemność",
+            "Straszliwe cierpienie i ból",
+            "Neutralna, szara kraina pozbawiona radości i smutku",
+            "Ciągły sąd i próby"
+          ],
+          "correctAnswer": "Neutralna, szara kraina pozbawiona radości i smutku",
+          "explanation": "Jest to neutralna, szara kraina cieni, pozbawiona zarówno radości, jak i smutku."
+        },
+        {
+          "id": "zoroastrianism-q6-4",
+          "type": "trueFalse",
+          "question": "Dusze w Misvan Gatu czekają na ostateczną odnowę świata.",
+          "correctAnswer": "true",
+          "explanation": "Dusze w Misvan Gatu trwają w stanie duchowego zastoju, czekając na ostateczną odnowę świata."
+        },
+        {
+          "id": "zoroastrianism-q6-5",
+          "type": "multipleChoice",
+          "question": "Jaki jest ostateczny cel stworzenia Ahura Mazdy?",
+          "options": [
+            "Wieczne karanie złoczyńców",
+            "Trwałe rozdzielenie dobra i zła",
+            "Całkowite wyeliminowanie zła i odkupienie każdej duszy",
+            "Utrzymanie równowagi między dobrem a złem"
+          ],
+          "correctAnswer": "Całkowite wyeliminowanie zła i odkupienie każdej duszy",
+          "explanation": "Ostatecznym celem stworzenia Ahura Mazdy jest całkowite wyeliminowanie zła i odkupienie każdej pojedynczej duszy."
+        },
+        {
+          "id": "zoroastrianism-q6-6",
+          "type": "trueFalse",
+          "question": "Okres rozdzielenia i oczyszczenia jest w zaratusztrianizmie trwały.",
+          "correctAnswer": "false",
+          "explanation": "Ten okres rozdzielenia i oczyszczenia jest jedynie koniecznym etapem przed ustanowieniem ostatecznego, doskonałego stanu istnienia dla wszystkich."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-frashokereti",
+      "title": "Frasziokereti: ostateczna odnowa",
+      "order": 7,
+      "content": "Zaratusztrianizm kulminuje w wielkim wydarzeniu kosmicznym zwanym „Frasziokereti”, ostateczną odnową lub „uczynieniem wspaniałym” wszechświata. Pod koniec obecnej epoki historycznej narodzi się ostateczny zbawca, „Saoszjant”, z dziewicy, z nasienia proroka Zaratusztry. Saoszjant zapoczątkuje „Ristakhiz”, zmartwychwstanie umarłych. Wszyscy zmarli ze wszystkich epok powstaną z ziemi, a rodziny zostaną połączone. Po zmartwychwstaniu nadejdzie Wielka Próba. Kometa lub meteoryt uderzy w ziemię, a wszystkie jej góry i metale stopią się w ogromną, oczyszczającą rzekę rozgrzanego metalu. Przez nią muszą przejść wszystkie dusze – żywe i wskrzeszone. Dla sprawiedliwych będzie to przyjemna kąpiel w ciepłym mleku. Dla złoczyńców będzie to bolesne, lecz ostateczne oczyszczenie, wypalające pozostały grzech i skazę. Ta próba oczyszcza cały świat i każdą duszę w nim.",
+      "keyTerms": [
+        "Frasziokereti",
+        "Saoszjant",
+        "Ristakhiz (zmartwychwstanie)",
+        "Wielka Próba",
+        "Rozgrzany metal",
+        "Powszechne oczyszczenie"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q7-1",
+          "type": "multipleChoice",
+          "question": "Czym jest „Frasziokereti”?",
+          "options": [
+            "Ostateczną bitwą bogów z demonami",
+            "Nazwą zaratusztriańskiego piekła",
+            "Ostateczną odnową i uczynieniem wspaniałym świata",
+            "Księgą proroctw"
+          ],
+          "correctAnswer": "Ostateczną odnową i uczynieniem wspaniałym świata",
+          "explanation": "„Frasziokereti” to termin oznaczający ostateczną odnowę wszechświata w eschatologii zaratusztriańskiej."
+        },
+        {
+          "id": "zoroastrianism-q7-2",
+          "type": "trueFalse",
+          "question": "W Wielkiej Próbie rzeka rozgrzanego metalu niszczy złoczyńców na zawsze.",
+          "correctAnswer": "false",
+          "explanation": "Rzeka rozgrzanego metalu jest ostatnim, intensywnym oczyszczeniem złoczyńców, a nie ich zniszczeniem. Sprawiedliwym przypomina ciepłe mleko."
+        },
+        {
+          "id": "zoroastrianism-q7-3",
+          "type": "multipleChoice",
+          "question": "Kim jest Saoszjant?",
+          "options": [
+            "Obecnym arcykapłanem",
+            "Ostatecznym zbawcą, narodzonym z dziewicy",
+            "Władcą piekła",
+            "Złym demonem"
+          ],
+          "correctAnswer": "Ostatecznym zbawcą, narodzonym z dziewicy",
+          "explanation": "Ostateczny zbawca, „Saoszjant”, narodzi się z dziewicy, z nasienia proroka Zaratusztry."
+        },
+        {
+          "id": "zoroastrianism-q7-4",
+          "type": "trueFalse",
+          "question": "Ristakhiz oznacza zniszczenie świata.",
+          "correctAnswer": "false",
+          "explanation": "Saoszjant zapoczątkuje Ristakhiz, czyli zmartwychwstanie umarłych."
+        },
+        {
+          "id": "zoroastrianism-q7-5",
+          "type": "multipleChoice",
+          "question": "Jak rzeka rozgrzanego metalu będzie odczuwana przez sprawiedliwych?",
+          "options": [
+            "Jak palący ogień",
+            "Jak zimny lód",
+            "Jak przyjemna kąpiel w ciepłym mleku",
+            "Nie będą musieli przez nią przechodzić"
+          ],
+          "correctAnswer": "Jak przyjemna kąpiel w ciepłym mleku",
+          "explanation": "Dla sprawiedliwych będzie to przyjemna kąpiel w ciepłym mleku."
+        },
+        {
+          "id": "zoroastrianism-q7-6",
+          "type": "trueFalse",
+          "question": "Wszyscy zmarli ze wszystkich epok powstaną podczas Ristakhiz.",
+          "correctAnswer": "true",
+          "explanation": "Wszyscy zmarli ze wszystkich epok powstaną z ziemi, a rodziny zostaną połączone."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-perfected-world",
+      "title": "Świat doskonały i ostateczne zwycięstwo",
+      "order": 8,
+      "content": "Po tym, jak Wielka Próba rozgrzanego metalu oczyści każdą duszę i samą tkankę świata, nadchodzi ostateczne zwycięstwo. Saoszjant, jako wysłannik Ahura Mazdy, złoży ostateczną ofiarę, która uczyni wszystkie dusze nieśmiertelnymi. Angra Mainju, zasada Zła, wraz z całymi swymi demonicznymi siłami zostanie albo całkowicie zniszczona, albo na zawsze pozbawiona mocy i wygnana ze stworzenia. Oczyszczona ziemia zostanie odnowiona i uczyniona idealnie płaską i gładką, doskonałym materialnym domem dla udoskonalonej ludzkości. Wszystkie dusze, teraz oczyszczone i połączone ze swymi frawaszi, będą żyć w stanie wiecznej błogości, młodości i radości w fizycznej obecności Ahura Mazdy. W tym odnowionym świecie nie będzie już bólu, cierpienia, głodu, pragnienia ani śmierci. Ludzkość będzie mówić jednym językiem i żyć jak jedna rodzina w stanie trwałego światła i dobra, realizując pierwotny, doskonały plan stworzenia.",
+      "keyTerms": [
+        "Ahura Mazda",
+        "Angra Mainju",
+        "Nieśmiertelność",
+        "Odnowiona ziemia",
+        "Wieczna błogość"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q8-1",
+          "type": "multipleChoice",
+          "question": "Co dzieje się z Angrą Mainju (Złem) pod koniec czasów?",
+          "options": [
+            "Zostaje mu przebaczone i dołącza do Ahura Mazdy",
+            "Zostaje wiecznym władcą piekła",
+            "Zostaje całkowicie zniszczony lub na zawsze pozbawiony mocy",
+            "Ucieka, by stworzyć nowy, zły świat"
+          ],
+          "correctAnswer": "Zostaje całkowicie zniszczony lub na zawsze pozbawiony mocy",
+          "explanation": "W ostatecznym zwycięstwie Angra Mainju i siły zła zostają całkowicie i trwale pokonane oraz usunięte ze stworzenia."
+        },
+        {
+          "id": "zoroastrianism-q8-2",
+          "type": "trueFalse",
+          "question": "W świecie doskonałym dusze istnieją wyłącznie jako byty duchowe, bez ciał.",
+          "correctAnswer": "false",
+          "explanation": "Ostateczny stan obejmuje wskrzeszenie ciała i odnowienie fizycznej ziemi; ludzkość będzie żyć jako udoskonaleni ludzie w udoskonalonym świecie materialnym."
+        },
+        {
+          "id": "zoroastrianism-q8-3",
+          "type": "multipleChoice",
+          "question": "Co w ostatnich dniach czyni wszystkie dusze nieśmiertelnymi?",
+          "options": [
+            "Rzeka rozgrzanego metalu",
+            "Ostateczna ofiara złożona przez Saoszjanta",
+            "Bezpośrednia interwencja Ahura Mazdy",
+            "Naturalna ewolucja"
+          ],
+          "correctAnswer": "Ostateczna ofiara złożona przez Saoszjanta",
+          "explanation": "Saoszjant, jako wysłannik Ahura Mazdy, złoży ostateczną ofiarę, która uczyni wszystkie dusze nieśmiertelnymi."
+        },
+        {
+          "id": "zoroastrianism-q8-4",
+          "type": "trueFalse",
+          "question": "Odnowiona ziemia zachowa swoje góry i doliny.",
+          "correctAnswer": "false",
+          "explanation": "Oczyszczona ziemia zostanie odnowiona i uczyniona idealnie płaską i gładką."
+        },
+        {
+          "id": "zoroastrianism-q8-5",
+          "type": "multipleChoice",
+          "question": "W świecie doskonałym ludzkość:",
+          "options": [
+            "Będzie podzielona przez różne języki",
+            "Będzie żyć w oddzielnych królestwach",
+            "Będzie mówić jednym językiem i żyć jak jedna rodzina",
+            "Powróci do prymitywnych warunków"
+          ],
+          "correctAnswer": "Będzie mówić jednym językiem i żyć jak jedna rodzina",
+          "explanation": "Ludzkość będzie mówić jednym językiem i żyć jak jedna rodzina w stanie trwałego światła i dobra."
+        },
+        {
+          "id": "zoroastrianism-q8-6",
+          "type": "trueFalse",
+          "question": "Śmierć będzie istnieć w odnowionym świecie po Frasziokereti.",
+          "correctAnswer": "false",
+          "explanation": "W tym odnowionym świecie nie będzie już bólu, cierpienia, głodu, pragnienia ani śmierci."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "zoroastrianism-mastery",
+    "title": "Test mistrzowski z zaratusztrianizmu",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "zoroastrianism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Jaka jest nazwa zaratusztriańskiego pojęcia ostatecznej odnowy świata?",
+        "options": [
+          "Ristakhiz",
+          "Frasziokereti",
+          "Garo Demana",
+          "Sagdid"
+        ],
+        "correctAnswer": "Frasziokereti",
+        "explanation": "Frasziokereti to „uczynienie wspaniałym” wszechświata, kulminacja historii kosmicznej w zaratusztrianizmie."
+      },
+      {
+        "id": "zoroastrianism-mt-q2",
+        "type": "trueFalse",
+        "question": "W zaratusztrianizmie na Moście Czinwat ukazuje się duszy jej sumienie, Daena.",
+        "correctAnswer": "true",
+        "explanation": "Daena, uosobione sumienie duszy, ukazuje się jako piękna dziewica lub odrażająca wiedźma, zależnie od czynów życia."
+      },
+      {
+        "id": "zoroastrianism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Odwieczny boski duch opiekuńczy, który towarzyszy każdej duszy, nazywa się:",
+        "options": [
+          "Urwan",
+          "Saoszjant",
+          "Asza",
+          "Frawaszi"
+        ],
+        "correctAnswer": "Frawaszi",
+        "explanation": "Frawaszi to doskonały duch opiekuńczy, który działa jako przewodnik i opiekun urwana (duszy)."
+      },
+      {
+        "id": "zoroastrianism-mt-q4",
+        "type": "matching",
+        "question": "Dopasuj pojęcie zaratusztriańskie do jego opisu:",
+        "pairs": [
+          {
+            "left": "Most Czinwat",
+            "right": "Most rozdzielający, na którym rozpoczyna się sąd."
+          },
+          {
+            "left": "Raszunu",
+            "right": "Jazata sprawiedliwości, który waży czyny."
+          },
+          {
+            "left": "Saoszjant",
+            "right": "Ostateczny zbawca, który wskrzesza umarłych."
+          },
+          {
+            "left": "Misvan Gatu",
+            "right": "„Miejsce Zmieszanych” dla dusz zrównoważonych."
+          }
+        ],
+        "correctAnswer": [
+          "Most Czinwat",
+          "Most rozdzielający, na którym rozpoczyna się sąd.",
+          "Raszunu",
+          "Jazata sprawiedliwości, który waży czyny.",
+          "Saoszjant",
+          "Ostateczny zbawca, który wskrzesza umarłych.",
+          "Misvan Gatu",
+          "„Miejsce Zmieszanych” dla dusz zrównoważonych."
+        ],
+        "explanation": "To centralne pojęcia zaratusztriańskiej eschatologii."
+      },
+      {
+        "id": "zoroastrianism-mt-q5",
+        "type": "trueFalse",
+        "question": "Zaratusztriańskie piekło, Druj-o Demana, jest miejscem wiecznego potępienia dla złoczyńców.",
+        "correctAnswer": "false",
+        "explanation": "Dom Kłamstwa jest miejscem czasowego oczyszczenia, ponieważ zaratusztrianizm obiecuje powszechne zbawienie wszystkich dusz."
+      },
+      {
+        "id": "zoroastrianism-mt-q6",
+        "type": "multipleChoice",
+        "question": "Trzy niebiosa prowadzące do obecności Ahura Mazdy nazwano od jakiej zasady?",
+        "options": [
+          "Od świętych żywiołów: ognia, wody i ziemi",
+          "Od trzech sędziów: Mitry, Sraoszy i Raszunu",
+          "Od wyznania wiary: Dobrych Myśli, Dobrych Słów i Dobrych Czynów",
+          "Od pór roku: wiosny, lata i jesieni"
+        ],
+        "correctAnswer": "Od wyznania wiary: Dobrych Myśli, Dobrych Słów i Dobrych Czynów",
+        "explanation": "Pierwsze trzy poziomy raju to Humata (Dobre Myśli), Hukhta (Dobre Słowa) i Hwarszta (Dobre Czyny)."
+      }
+    ]
+  }
+}

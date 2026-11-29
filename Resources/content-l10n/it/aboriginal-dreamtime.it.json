@@ -1,0 +1,1194 @@
+{
+  "id": "aboriginal-dreamtime",
+  "name": "Tempo del Sogno aborigeno australiano",
+  "description": "Esplora la concezione aborigena australiana della morte come ritorno al Dreaming, il regno senza tempo in cui gli spiriti individuali si fondono con gli esseri ancestrali e con la terra stessa, sottolineando l'importanza dei riti appropriati.",
+  "icon": "boomerang",
+  "color": "#800000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "aboriginal-intro",
+      "title": "Tempo del Sogno aborigeno: il ritorno al Dreaming",
+      "order": 1,
+      "content": "I popoli aborigeni australiani intendono la morte come un ritorno al Dreaming, il regno senza tempo da cui origina e in cui permane ogni esistenza. Il Dreaming non è un evento passato, ma un «adesso» eterno. Gli antenati della creazione vi continuano a camminare, e i loro viaggi formano e sostengono il paesaggio. Quando gli individui muoiono, i loro spiriti ritornano a questo tempo eterno del racconto, fondendosi con gli esseri ancestrali e con la terra stessa.",
+      "keyTerms": [
+        "Dreaming",
+        "Adesso eterno",
+        "Antenati della creazione",
+        "Mokoi",
+        "Jarnpa"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q1-1",
+          "type": "multipleChoice",
+          "question": "Che cos'è il «Dreaming» nella credenza aborigena australiana?",
+          "options": [
+            "Un paradiso futuro",
+            "Un periodo storico passato",
+            "Un regno senza tempo da cui origina e in cui permane ogni esistenza",
+            "Una forma di punizione dopo la morte"
+          ],
+          "correctAnswer": "Un regno senza tempo da cui origina e in cui permane ogni esistenza",
+          "explanation": "I popoli aborigeni australiani intendono la morte come un ritorno al Dreaming, il regno senza tempo da cui origina e in cui permane ogni esistenza."
+        },
+        {
+          "id": "aboriginal-q1-2",
+          "type": "trueFalse",
+          "question": "Il Dreaming è considerato un evento storico conclusosi molto tempo fa.",
+          "correctAnswer": "false",
+          "explanation": "Il Dreaming non è passato, presente o futuro, ma un «adesso» eterno."
+        },
+        {
+          "id": "aboriginal-q1-3",
+          "type": "multipleChoice",
+          "question": "Che rapporto hanno gli antenati della creazione con il paesaggio fisico?",
+          "options": [
+            "Lo hanno distrutto durante la creazione",
+            "I loro viaggi lo hanno formato e continuano a sostenerlo",
+            "Non hanno alcun legame con la realtà fisica",
+            "Sono esistiti solo prima della formazione della terra"
+          ],
+          "correctAnswer": "I loro viaggi lo hanno formato e continuano a sostenerlo",
+          "explanation": "Gli antenati della creazione continuano a camminare nel Dreaming, e i loro viaggi formano e sostengono il paesaggio."
+        },
+        {
+          "id": "aboriginal-q1-4",
+          "type": "trueFalse",
+          "question": "Nella credenza aborigena, la morte è una fine piuttosto che una trasformazione.",
+          "correctAnswer": "false",
+          "explanation": "Quando gli individui muoiono, i loro spiriti ritornano a questo tempo eterno del racconto, fondendosi con gli esseri ancestrali e con la terra."
+        },
+        {
+          "id": "aboriginal-q1-5",
+          "type": "multipleChoice",
+          "question": "Che cosa accade agli spiriti individuali quando si muore?",
+          "options": [
+            "Cessano di esistere",
+            "Si fondono con gli esseri ancestrali e con la terra",
+            "Diventano stelle nel cielo",
+            "Vengono giudicati e mandati in paradiso o all'inferno"
+          ],
+          "correctAnswer": "Si fondono con gli esseri ancestrali e con la terra",
+          "explanation": "Quando gli individui muoiono, i loro spiriti ritornano a questo tempo eterno del racconto, fondendosi con gli esseri ancestrali e con la terra stessa."
+        },
+        {
+          "id": "aboriginal-q1-6",
+          "type": "trueFalse",
+          "question": "Il Dreaming esiste contemporaneamente come passato, presente e futuro, in un «adesso» eterno.",
+          "correctAnswer": "true",
+          "explanation": "Il Dreaming non è un evento passato, ma un «adesso» eterno."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-ceremonies-ghosts",
+      "title": "Cerimonie e spiriti",
+      "order": 2,
+      "content": "I riti appropriati sono essenziali per garantire agli spiriti un passaggio sicuro verso il Dreaming. Senza di essi, gli spiriti potrebbero diventare «mokoi» o «jarnpa», fantasmi pericolosi capaci di portare malattie e sventura ai vivi. I riti funebri variano in modo sostanziale tra i centinaia di gruppi aborigeni, ma includono comunemente le cerimonie del fumo per guidare gli spiriti, tabù di evitamento riguardo ai nomi e ai beni del defunto, e infine le risoluzioni che permettono ai morti di integrarsi pienamente nel Dreaming.",
+      "keyTerms": [
+        "Mokoi",
+        "Jarnpa",
+        "Cerimonie del fumo",
+        "Tabù di evitamento",
+        "Riti funebri"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q2-1",
+          "type": "multipleChoice",
+          "question": "In che cosa potrebbero trasformarsi gli spiriti senza riti appropriati?",
+          "options": [
+            "Antenati della creazione",
+            "Kami protettivi",
+            "Mokoi o jarnpa (fantasmi pericolosi)",
+            "Stelle"
+          ],
+          "correctAnswer": "Mokoi o jarnpa (fantasmi pericolosi)",
+          "explanation": "Senza di essi, gli spiriti diventano mokoi o jarnpa, fantasmi pericolosi che portano malattie e sventura."
+        },
+        {
+          "id": "aboriginal-q2-2",
+          "type": "trueFalse",
+          "question": "I riti funebri sono identici in tutti i gruppi aborigeni australiani.",
+          "correctAnswer": "false",
+          "explanation": "I riti funebri variano tra centinaia di gruppi, pur condividendo alcuni elementi comuni."
+        },
+        {
+          "id": "aboriginal-q2-3",
+          "type": "matching",
+          "question": "Abbina la pratica cerimoniale alla sua funzione:",
+          "pairs": [
+            {
+              "left": "Cerimonie del fumo",
+              "right": "Guidare gli spiriti in sicurezza"
+            },
+            {
+              "left": "Tabù di evitamento",
+              "right": "Rispetto per il defunto"
+            },
+            {
+              "left": "Riti di risoluzione",
+              "right": "Consentire la piena integrazione nel Dreaming"
+            }
+          ],
+          "correctAnswer": [
+            "Cerimonie del fumo",
+            "Guidare gli spiriti in sicurezza",
+            "Tabù di evitamento",
+            "Rispetto per il defunto",
+            "Riti di risoluzione",
+            "Consentire la piena integrazione nel Dreaming"
+          ],
+          "explanation": "Questi elementi cerimoniali lavorano insieme per assicurare un passaggio spirituale appropriato."
+        },
+        {
+          "id": "aboriginal-q2-4",
+          "type": "trueFalse",
+          "question": "I «mokoi» e i «jarnpa» sono spiriti benevoli che proteggono i vivi.",
+          "correctAnswer": "false",
+          "explanation": "Senza riti appropriati, gli spiriti potrebbero diventare «mokoi» o «jarnpa», fantasmi pericolosi capaci di portare malattie e sventura ai vivi."
+        },
+        {
+          "id": "aboriginal-q2-5",
+          "type": "multipleChoice",
+          "question": "Qual è lo scopo dei tabù di evitamento nei riti funebri?",
+          "options": [
+            "Dimenticare rapidamente il defunto",
+            "Mostrare rispetto per il defunto",
+            "Impedire ad altri di morire",
+            "Risparmiare denaro sulle cerimonie"
+          ],
+          "correctAnswer": "Mostrare rispetto per il defunto",
+          "explanation": "I tabù di evitamento riguardo ai nomi e ai beni mostrano rispetto per il defunto."
+        },
+        {
+          "id": "aboriginal-q2-6",
+          "type": "trueFalse",
+          "question": "I riti di risoluzione permettono ai morti di integrarsi pienamente nel Dreaming.",
+          "correctAnswer": "true",
+          "explanation": "Infine, le risoluzioni permettono ai morti di integrarsi pienamente nel Dreaming."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-integration",
+      "title": "Integrazione nella terra e negli antenati",
+      "order": 3,
+      "content": "Una volta integrati del tutto, alcuni spiriti entrano in specifici elementi del paesaggio, come rocce, alberi o pozze d'acqua, diventando «siti di incremento» in cui la loro essenza rafforza la specie totemica. Altri spiriti si uniscono agli esseri ancestrali nei loro viaggi eterni, e la loro identità individuale si fonde in poteri archetipici più grandi. Questo legame profondo dimostra che la morte non è una fine, ma una trasformazione, in cui l'individuo diventa parte del tessuto più ampio e senza tempo del Dreaming e della terra stessa.",
+      "keyTerms": [
+        "Siti di incremento",
+        "Specie totemica",
+        "Poteri archetipici",
+        "Trasformazione"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q3-1",
+          "type": "multipleChoice",
+          "question": "Che cosa sono i «siti di incremento»?",
+          "options": [
+            "Luoghi in cui gli spiriti vengono puniti",
+            "Luoghi in cui l'essenza degli spiriti rafforza la specie totemica",
+            "Luoghi di sosta temporanea per gli spiriti",
+            "Aree in cui i riti sono proibiti"
+          ],
+          "correctAnswer": "Luoghi in cui l'essenza degli spiriti rafforza la specie totemica",
+          "explanation": "Alcuni spiriti entrano in specifici elementi del paesaggio (rocce, alberi, pozze d'acqua), diventando siti di incremento in cui la loro essenza rafforza la specie totemica."
+        },
+        {
+          "id": "aboriginal-q3-2",
+          "type": "trueFalse",
+          "question": "L'identità individuale viene sempre mantenuta separata dagli esseri ancestrali nel Dreaming.",
+          "correctAnswer": "false",
+          "explanation": "Altri spiriti si uniscono agli esseri ancestrali nei loro viaggi eterni, e la loro identità individuale si fonde in poteri archetipici più grandi."
+        },
+        {
+          "id": "aboriginal-q3-3",
+          "type": "multipleChoice",
+          "question": "In che modo gli spiriti che entrano negli elementi del paesaggio contribuiscono al mondo naturale?",
+          "options": [
+            "Distruggono il paesaggio",
+            "Non hanno alcun effetto sulla natura",
+            "La loro essenza rafforza la specie totemica",
+            "Impediscono ad altri di visitare il luogo"
+          ],
+          "correctAnswer": "La loro essenza rafforza la specie totemica",
+          "explanation": "Alcuni spiriti entrano in specifici elementi del paesaggio (rocce, alberi, pozze d'acqua), diventando siti di incremento in cui la loro essenza rafforza la specie totemica."
+        },
+        {
+          "id": "aboriginal-q3-4",
+          "type": "trueFalse",
+          "question": "Nella cosmologia aborigena, la morte è vista come una fine.",
+          "correctAnswer": "false",
+          "explanation": "Questo legame profondo dimostra che la morte non è una fine, ma una trasformazione, in cui l'individuo diventa parte del tessuto senza tempo del Dreaming e della terra."
+        },
+        {
+          "id": "aboriginal-q3-5",
+          "type": "multipleChoice",
+          "question": "Che cosa accade quando gli spiriti si uniscono agli esseri ancestrali?",
+          "options": [
+            "Conservano per intero la propria identità individuale",
+            "Vengono puniti per i peccati terreni",
+            "La loro identità si fonde in poteri archetipici più grandi",
+            "Tornano subito umani"
+          ],
+          "correctAnswer": "La loro identità si fonde in poteri archetipici più grandi",
+          "explanation": "Altri spiriti si uniscono agli esseri ancestrali nei loro viaggi eterni, e la loro identità individuale si fonde in poteri archetipici più grandi."
+        },
+        {
+          "id": "aboriginal-q3-6",
+          "type": "trueFalse",
+          "question": "I siti di incremento sono luoghi in cui gli spiriti rafforzano la specie totemica.",
+          "correctAnswer": "true",
+          "explanation": "Alcuni spiriti entrano in specifici elementi del paesaggio, diventando siti di incremento in cui la loro essenza rafforza la specie totemica."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-regional-variations",
+      "title": "Variazioni regionali nelle credenze sull'aldilà",
+      "order": 4,
+      "content": "Pur essendo il Dreaming un concetto unificante, le credenze specifiche sull'aldilà variano in modo marcato tra le oltre 250 comunità linguistiche del continente. In Arnhem Land, il popolo Yolngu crede che gli spiriti viaggino verso l'isola dei morti, Burralku, a bordo di una canoa trainata da spiriti della stella del mattino. I popoli del Deserto Centrale parlano spesso di spiriti che ritornano a specifiche pozze d'acqua o formazioni rocciose. I gruppi costieri possono immaginare gli spiriti in viaggio oltre il mare, verso terre lontane. Queste variazioni riflettono legami profondi con i paesaggi locali e dimostrano come la geografia plasmi la comprensione spirituale. Nonostante le differenze, tutti condividono la convinzione fondamentale che la morte riporti lo spirito alla dimensione sacra dell'esistenza.",
+      "keyTerms": [
+        "Burralku",
+        "Spiriti della stella del mattino",
+        "Diversità regionale",
+        "Geografia sacra",
+        "Viaggi degli spiriti"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q4-1",
+          "type": "multipleChoice",
+          "question": "Che cos'è il Burralku nella credenza yolngu?",
+          "options": [
+            "Un tipo di cerimonia funebre",
+            "L'isola dei morti",
+            "Un fantasma pericoloso",
+            "Un antenato della creazione"
+          ],
+          "correctAnswer": "L'isola dei morti",
+          "explanation": "Il popolo Yolngu crede che gli spiriti viaggino verso il Burralku, l'isola dei morti, a bordo di una canoa trainata da spiriti della stella del mattino."
+        },
+        {
+          "id": "aboriginal-q4-2",
+          "type": "trueFalse",
+          "question": "Tutti i gruppi aborigeni condividono credenze identiche su dove vanno gli spiriti dopo la morte.",
+          "correctAnswer": "false",
+          "explanation": "Le credenze specifiche sull'aldilà variano in modo marcato tra le oltre 250 comunità linguistiche, pur condividendo la fede nel ritorno alla dimensione sacra."
+        },
+        {
+          "id": "aboriginal-q4-3",
+          "type": "multipleChoice",
+          "question": "In che modo la geografia influenza le credenze aborigene sull'aldilà?",
+          "options": [
+            "Non ha alcuna influenza sulle credenze spirituali",
+            "Paesaggi diversi plasmano comprensioni spirituali diverse",
+            "Solo i popoli del deserto hanno credenze sull'aldilà",
+            "La geografia determina chi può celebrare i riti"
+          ],
+          "correctAnswer": "Paesaggi diversi plasmano comprensioni spirituali diverse",
+          "explanation": "Le variazioni regionali riflettono legami profondi con i paesaggi locali e dimostrano come la geografia plasmi la comprensione spirituale."
+        },
+        {
+          "id": "aboriginal-q4-4",
+          "type": "trueFalse",
+          "question": "Nella credenza yolngu, gli spiriti della stella del mattino trainano la canoa verso il Burralku.",
+          "correctAnswer": "true",
+          "explanation": "Il popolo Yolngu crede che gli spiriti viaggino verso il Burralku, l'isola dei morti, a bordo di una canoa trainata da spiriti della stella del mattino."
+        },
+        {
+          "id": "aboriginal-q4-5",
+          "type": "multipleChoice",
+          "question": "Dove credono spesso di far ritorno gli spiriti i popoli del Deserto Centrale?",
+          "options": [
+            "Nell'oceano",
+            "Sulle cime delle montagne",
+            "In specifiche pozze d'acqua o formazioni rocciose",
+            "In grotte sotterranee"
+          ],
+          "correctAnswer": "In specifiche pozze d'acqua o formazioni rocciose",
+          "explanation": "I popoli del Deserto Centrale parlano spesso di spiriti che ritornano a specifiche pozze d'acqua o formazioni rocciose."
+        },
+        {
+          "id": "aboriginal-q4-6",
+          "type": "trueFalse",
+          "question": "Nonostante le differenze regionali, tutti i gruppi aborigeni condividono la fede nel ritorno alla dimensione sacra.",
+          "correctAnswer": "true",
+          "explanation": "Nonostante le differenze, tutti condividono la convinzione fondamentale che la morte riporti lo spirito alla dimensione sacra dell'esistenza."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-ancestral-kinship",
+      "title": "Antenati, parentela e relazioni che continuano",
+      "order": 5,
+      "content": "Nella concezione aborigena, la morte non recide i legami di parentela. I defunti restano membri attivi della famiglia e del clan, e richiedono un riconoscimento e un rispetto costanti. I parenti in vita mantengono le relazioni attraverso i sogni, le cerimonie e il riconoscimento della presenza degli antenati nella terra. Gli antenati comunicano attraverso segni naturali, come comportamenti insoliti degli animali, schemi meteorologici o sogni, guidando e talvolta mettendo in guardia i discendenti. Il concetto di «sorry business» comprende non soltanto i riti funebri, ma anche la responsabilità continua di onorare i legami con gli antenati. I sistemi di parentela determinano obblighi rituali specifici, e i parenti materni e paterni hanno spesso ruoli cerimoniali distinti. Questo rapporto continuo sottolinea che la morte trasforma i legami sociali senza spezzarli.",
+      "keyTerms": [
+        "Sorry business",
+        "Obblighi di parentela",
+        "Comunicazione con gli antenati",
+        "Visite in sogno",
+        "Responsabilità rituali"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q5-1",
+          "type": "multipleChoice",
+          "question": "Che cos'è il «sorry business» nella cultura aborigena?",
+          "options": [
+            "Una cerimonia di scuse formali",
+            "Affari legati al dolore",
+            "I riti funebri e gli obblighi continui di onorare gli antenati",
+            "Un tipo di meditazione"
+          ],
+          "correctAnswer": "I riti funebri e gli obblighi continui di onorare gli antenati",
+          "explanation": "Il «sorry business» comprende non soltanto i riti funebri, ma anche la responsabilità continua di onorare i legami con gli antenati."
+        },
+        {
+          "id": "aboriginal-q5-2",
+          "type": "trueFalse",
+          "question": "Gli antenati possono comunicare con i parenti in vita attraverso segni naturali e sogni.",
+          "correctAnswer": "true",
+          "explanation": "Gli antenati comunicano attraverso segni naturali (comportamenti insoliti degli animali, schemi meteorologici) o sogni, guidando e talvolta mettendo in guardia i discendenti."
+        },
+        {
+          "id": "aboriginal-q5-3",
+          "type": "matching",
+          "question": "Abbina il concetto al suo significato:",
+          "pairs": [
+            {
+              "left": "Obblighi di parentela",
+              "right": "Determinano le responsabilità rituali"
+            },
+            {
+              "left": "Visite in sogno",
+              "right": "Metodo di comunicazione con gli antenati"
+            },
+            {
+              "left": "Segni naturali",
+              "right": "Messaggi dal meteo e dagli animali"
+            },
+            {
+              "left": "Sorry business",
+              "right": "Onore continuo degli antenati"
+            }
+          ],
+          "correctAnswer": [
+            "Obblighi di parentela",
+            "Determinano le responsabilità rituali",
+            "Visite in sogno",
+            "Metodo di comunicazione con gli antenati",
+            "Segni naturali",
+            "Messaggi dal meteo e dagli animali",
+            "Sorry business",
+            "Onore continuo degli antenati"
+          ],
+          "explanation": "Questi elementi formano la fitta rete di relazioni che continuano tra i vivi e i morti."
+        },
+        {
+          "id": "aboriginal-q5-4",
+          "type": "trueFalse",
+          "question": "La morte recide tutti i legami di parentela nella concezione aborigena.",
+          "correctAnswer": "false",
+          "explanation": "La morte non recide i legami di parentela nella concezione aborigena. I defunti restano membri attivi della famiglia e del clan."
+        },
+        {
+          "id": "aboriginal-q5-5",
+          "type": "multipleChoice",
+          "question": "In che modo i parenti in vita mantengono il rapporto con i defunti?",
+          "options": [
+            "Dimenticandoli completamente",
+            "Attraverso i sogni, le cerimonie e il riconoscimento della presenza ancestrale",
+            "Solo attraverso documenti scritti",
+            "Evitando ogni menzione di loro"
+          ],
+          "correctAnswer": "Attraverso i sogni, le cerimonie e il riconoscimento della presenza ancestrale",
+          "explanation": "I parenti in vita mantengono le relazioni attraverso i sogni, le cerimonie e il riconoscimento della presenza degli antenati nella terra."
+        },
+        {
+          "id": "aboriginal-q5-6",
+          "type": "trueFalse",
+          "question": "I sistemi di parentela determinano obblighi rituali specifici per i parenti materni e paterni.",
+          "correctAnswer": "true",
+          "explanation": "I sistemi di parentela determinano obblighi rituali specifici, e i parenti materni e paterni hanno spesso ruoli cerimoniali distinti."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-sacred-sites",
+      "title": "Siti sacri e il Paese degli spiriti",
+      "order": 6,
+      "content": "I siti sacri fungono da portali tra il mondo fisico e il Dreaming, luoghi in cui il confine tra la vita e la morte diventa permeabile. Questi luoghi, spesso caratterizzati da formazioni geologiche impressionanti, segnano il punto in cui gli antenati della creazione sono emersi, hanno compiuto atti significativi o sono penetrati nella terra. Uluru, per esempio, custodisce numerosi siti legati alle attività ancestrali e ai passaggi spirituali. Molti siti sacri sono «siti del concepimento», dove gli spiriti attendono di nascere, mentre altri sono destinazioni per i neo-defunti. L'accesso a questi luoghi è rigorosamente regolato dalla legge tradizionale, e alcuni siti sono interdetti a determinati generi o a persone non iniziate. Si ritiene che la distruzione o la profanazione dei siti sacri turbi sia gli spiriti degli antenati sia l'ordine cosmico stesso. Comprendere e proteggere questi siti è essenziale per mantenere la salute spirituale della terra e del popolo.",
+      "keyTerms": [
+        "Siti sacri",
+        "Siti del concepimento",
+        "Paese degli spiriti",
+        "Legge tradizionale",
+        "Ordine cosmico"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q6-1",
+          "type": "multipleChoice",
+          "question": "Quale ruolo svolgono i siti sacri nella spiritualità aborigena?",
+          "options": [
+            "Sono attrazioni turistiche",
+            "Sono portali tra il mondo fisico e il Dreaming",
+            "Sono luoghi da evitare a ogni costo",
+            "Sono invenzioni cerimoniali moderne"
+          ],
+          "correctAnswer": "Sono portali tra il mondo fisico e il Dreaming",
+          "explanation": "I siti sacri fungono da portali tra il mondo fisico e il Dreaming, dove il confine tra vita e morte diventa permeabile."
+        },
+        {
+          "id": "aboriginal-q6-2",
+          "type": "trueFalse",
+          "question": "Chiunque può accedere liberamente a tutti i siti sacri aborigeni.",
+          "correctAnswer": "false",
+          "explanation": "L'accesso a questi luoghi è rigorosamente regolato dalla legge tradizionale, e alcuni siti sono interdetti a determinati generi o a persone non iniziate."
+        },
+        {
+          "id": "aboriginal-q6-3",
+          "type": "multipleChoice",
+          "question": "Che cosa sono i «siti del concepimento»?",
+          "options": [
+            "Strutture mediche moderne",
+            "Luoghi in cui nascono le idee",
+            "Luoghi in cui gli spiriti attendono di nascere",
+            "Siti per pianificare le cerimonie"
+          ],
+          "correctAnswer": "Luoghi in cui gli spiriti attendono di nascere",
+          "explanation": "Molti siti sacri sono «siti del concepimento», dove gli spiriti attendono di nascere."
+        },
+        {
+          "id": "aboriginal-q6-4",
+          "type": "trueFalse",
+          "question": "Distruggere i siti sacri turba, secondo la credenza, l'ordine cosmico.",
+          "correctAnswer": "true",
+          "explanation": "La distruzione o la profanazione dei siti sacri turba sia gli spiriti degli antenati sia l'ordine cosmico stesso."
+        },
+        {
+          "id": "aboriginal-q6-5",
+          "type": "multipleChoice",
+          "question": "Quali elementi geologici spesso fungono da siti sacri?",
+          "options": [
+            "Solo le strutture costruite dall'uomo",
+            "I parcheggi",
+            "Formazioni geologiche impressionanti",
+            "Edifici moderni"
+          ],
+          "correctAnswer": "Formazioni geologiche impressionanti",
+          "explanation": "Questi luoghi, spesso caratterizzati da formazioni geologiche impressionanti, segnano dove gli antenati della creazione sono emersi o sono penetrati nella terra."
+        },
+        {
+          "id": "aboriginal-q6-6",
+          "type": "trueFalse",
+          "question": "Comprendere e proteggere i siti sacri è essenziale per la salute spirituale della terra e del popolo.",
+          "correctAnswer": "true",
+          "explanation": "Comprendere e proteggere questi siti è essenziale per mantenere la salute spirituale della terra e del popolo."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-time-eternity",
+      "title": "Tempo, eternità e natura dell'esistenza",
+      "order": 7,
+      "content": "I concetti aborigeni del tempo differiscono in modo sostanziale dalla concezione lineare occidentale. Il Dreaming esiste come un presente eterno in cui passato, presente e futuro convergono. La morte non è il passaggio da un tempo a un altro, ma un mutamento della consapevolezza dimensionale. Gli eventi della creazione non sono storici, bensì accadono in eterno: gli antenati creano il mondo e vi dimorano nello stesso momento. Questa concezione ciclica del tempo implica che gli individui siano sempre esistiti nel Dreaming e vi esisteranno sempre. La vita rappresenta un breve affiorare nella forma fisica, prima del ritorno alla dimensione eterna. Alcuni gruppi descrivono anime multiple o aspetti spirituali, con parti diverse che hanno destinazioni diverse dopo la morte. Questa complessa filosofia temporale mette in discussione le nozioni occidentali di mortalità e suggerisce che la morte sia semplicemente un cambiamento nel modo dell'esistenza eterna.",
+      "keyTerms": [
+        "Presente eterno",
+        "Tempo ciclico",
+        "Consapevolezza dimensionale",
+        "Anime multiple",
+        "Esistenza eterna"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q7-1",
+          "type": "multipleChoice",
+          "question": "In che cosa la concezione aborigena del tempo differisce dal tempo lineare occidentale?",
+          "options": [
+            "Scorre all'indietro anziché in avanti",
+            "Passato, presente e futuro convergono in un presente eterno",
+            "Il tempo scorre più velocemente nel Dreaming",
+            "Non esiste alcun concetto di tempo"
+          ],
+          "correctAnswer": "Passato, presente e futuro convergono in un presente eterno",
+          "explanation": "Il Dreaming esiste come un presente eterno in cui passato, presente e futuro convergono."
+        },
+        {
+          "id": "aboriginal-q7-2",
+          "type": "trueFalse",
+          "question": "Nella credenza aborigena, gli eventi della creazione sono fatti storici avvenuti una sola volta nel passato.",
+          "correctAnswer": "false",
+          "explanation": "Gli eventi della creazione non sono storici, bensì accadono in eterno: gli antenati creano il mondo e vi dimorano nello stesso momento."
+        },
+        {
+          "id": "aboriginal-q7-3",
+          "type": "multipleChoice",
+          "question": "Che cosa rappresenta la morte in questa cornice temporale?",
+          "options": [
+            "La fine dell'esistenza",
+            "Un passaggio verso il futuro",
+            "Un mutamento della consapevolezza dimensionale",
+            "Una punizione per le colpe"
+          ],
+          "correctAnswer": "Un mutamento della consapevolezza dimensionale",
+          "explanation": "La morte non è il passaggio da un tempo a un altro, ma un mutamento della consapevolezza dimensionale."
+        },
+        {
+          "id": "aboriginal-q7-4",
+          "type": "trueFalse",
+          "question": "Alcuni gruppi aborigeni credono in anime multiple con destinazioni diverse dopo la morte.",
+          "correctAnswer": "true",
+          "explanation": "Alcuni gruppi descrivono anime multiple o aspetti spirituali, con parti diverse che hanno destinazioni diverse dopo la morte."
+        },
+        {
+          "id": "aboriginal-q7-5",
+          "type": "multipleChoice",
+          "question": "Che cosa significa la concezione ciclica del tempo per l'esistenza individuale?",
+          "options": [
+            "Gli individui esistono una sola volta",
+            "Gli individui sono sempre esistiti e esisteranno sempre nel Dreaming",
+            "Per gli spiriti il tempo scorre all'indietro",
+            "L'esistenza si limita alla vita terrena"
+          ],
+          "correctAnswer": "Gli individui sono sempre esistiti e esisteranno sempre nel Dreaming",
+          "explanation": "Questa concezione ciclica del tempo implica che gli individui siano sempre esistiti nel Dreaming e vi esisteranno sempre."
+        },
+        {
+          "id": "aboriginal-q7-6",
+          "type": "trueFalse",
+          "question": "Nella credenza aborigena, la vita è uno stato permanente mentre la morte è temporanea.",
+          "correctAnswer": "false",
+          "explanation": "La vita rappresenta un breve affiorare nella forma fisica, prima del ritorno alla dimensione eterna."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-death-rituals",
+      "title": "Riti funebri nei diversi gruppi",
+      "order": 8,
+      "content": "I riti funebri variano enormemente in tutta l'Australia aborigena, riflettendo la diversità culturale e l'adattamento all'ambiente. I Tiwi delle isole Bathurst e Melville celebrano elaborate cerimonie Pukumani, con pali intagliati e mesi di obblighi rituali. Alcuni gruppi del Deserto Centrale praticano la sepoltura secondaria, in cui le ossa vengono recuperate dopo la decomposizione e ricevono un rito finale. I popoli delle coste settentrionali possono usare piattaforme funerarie, lasciando che gli elementi puliscano le ossa prima della sepoltura definitiva. Le pratiche di lutto includono il taglio dei capelli, la copertura del corpo con argilla o cenere e ferite autoinflitte per manifestare il dolore. La durata del lutto varia da alcune settimane ad anni, e le vedove a volte osservano tabù sul parlare. Molti gruppi distruggono o redistribuiscono i beni del defunto, rinominano i luoghi a lui associati ed evitano di pronunciarne il nome. Queste pratiche diverse servono tutte a separare adeguatamente i vivi dai morti, mantenendo al tempo stesso appropriati legami spirituali.",
+      "keyTerms": [
+        "Cerimonie Pukumani",
+        "Sepoltura secondaria",
+        "Piattaforme funerarie",
+        "Pratiche di lutto",
+        "Tabù sul parlare"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q8-1",
+          "type": "multipleChoice",
+          "question": "Che cosa sono le cerimonie Pukumani?",
+          "options": [
+            "Preghiere quotidiane",
+            "Celebrazioni del raccolto",
+            "Elaborati riti funebri del popolo Tiwi",
+            "Cerimonie di passaggio all'età adulta"
+          ],
+          "correctAnswer": "Elaborati riti funebri del popolo Tiwi",
+          "explanation": "I Tiwi delle isole Bathurst e Melville celebrano elaborate cerimonie Pukumani, con pali intagliati e mesi di obblighi rituali."
+        },
+        {
+          "id": "aboriginal-q8-2",
+          "type": "trueFalse",
+          "question": "Tutti i gruppi aborigeni praticano riti funebri identici.",
+          "correctAnswer": "false",
+          "explanation": "I riti funebri variano enormemente in tutta l'Australia aborigena, riflettendo la diversità culturale e l'adattamento all'ambiente."
+        },
+        {
+          "id": "aboriginal-q8-3",
+          "type": "matching",
+          "question": "Abbina la pratica rituale alla sua descrizione:",
+          "pairs": [
+            {
+              "left": "Sepoltura secondaria",
+              "right": "Ossa recuperate dopo la decomposizione"
+            },
+            {
+              "left": "Piattaforme funerarie",
+              "right": "Gli elementi puliscono le ossa prima della sepoltura"
+            },
+            {
+              "left": "Copertura di argilla",
+              "right": "Pratica di lutto che mostra il dolore"
+            },
+            {
+              "left": "Tabù sul parlare",
+              "right": "Le vedove evitano certe parole"
+            }
+          ],
+          "correctAnswer": [
+            "Sepoltura secondaria",
+            "Ossa recuperate dopo la decomposizione",
+            "Piattaforme funerarie",
+            "Gli elementi puliscono le ossa prima della sepoltura",
+            "Copertura di argilla",
+            "Pratica di lutto che mostra il dolore",
+            "Tabù sul parlare",
+            "Le vedove evitano certe parole"
+          ],
+          "explanation": "Queste pratiche diverse servono tutte a separare adeguatamente i vivi dai morti."
+        },
+        {
+          "id": "aboriginal-q8-4",
+          "type": "trueFalse",
+          "question": "I periodi di lutto sono standardizzati in tutti i gruppi aborigeni.",
+          "correctAnswer": "false",
+          "explanation": "La durata del lutto varia da alcune settimane ad anni, e le vedove a volte osservano tabù sul parlare."
+        },
+        {
+          "id": "aboriginal-q8-5",
+          "type": "multipleChoice",
+          "question": "Che cosa accade spesso ai beni del defunto?",
+          "options": [
+            "Vengono conservati per sempre",
+            "Vengono venduti a scopo di lucro",
+            "Vengono distrutti o redistribuiti",
+            "Vengono sepolti con il corpo"
+          ],
+          "correctAnswer": "Vengono distrutti o redistribuiti",
+          "explanation": "Molti gruppi distruggono o redistribuiscono i beni del defunto, rinominano i luoghi a lui associati ed evitano di pronunciarne il nome."
+        },
+        {
+          "id": "aboriginal-q8-6",
+          "type": "trueFalse",
+          "question": "I riti funebri servono a separare i vivi dai morti mantenendo i legami spirituali.",
+          "correctAnswer": "true",
+          "explanation": "Queste pratiche diverse servono tutte a separare adeguatamente i vivi dai morti, mantenendo appropriati legami spirituali."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-land-spirit-identity",
+      "title": "Il triangolo sacro: terra, spirito e identità",
+      "order": 9,
+      "content": "La spiritualità aborigena lega in modo inscindibile terra, spirito e identità personale. Ogni persona è connessa a uno specifico «country» attraverso il sogno del concepimento, cioè il luogo in cui il suo spirito è entrato nel grembo della madre. Ciò crea un legame indissolubile tra l'individuo, gli spiriti ancestrali e particolari paesaggi. L'espressione «il country ti possiede» indica come la terra plasmi l'identità, anziché gli esseri umani che possiedono un territorio. La morte riporta gli spiriti al loro country, completando il cerchio dell'esistenza. Lo sradicamento dalle terre tradizionali provoca una profonda crisi spirituale, perché separa le persone dai loro antenati e dalla loro stessa essenza spirituale. I movimenti moderni per i diritti sulla terra non sono quindi soltanto politici, ma profondamente spirituali, e cercano di preservare questi legami essenziali. La salute della terra, della comunità e dello spirito è intesa come un unico sistema integrato, in cui il danno a un elemento colpisce tutti gli altri.",
+      "keyTerms": [
+        "Sogno del concepimento",
+        "Country",
+        "Crisi spirituale",
+        "Diritti sulla terra",
+        "Sistema integrato"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q9-1",
+          "type": "multipleChoice",
+          "question": "Che cos'è il «sogno del concepimento»?",
+          "options": [
+            "Il progetto di avere figli",
+            "Il luogo in cui uno spirito è entrato nel grembo della madre",
+            "I sogni durante la gravidanza",
+            "Un termine della medicina moderna"
+          ],
+          "correctAnswer": "Il luogo in cui uno spirito è entrato nel grembo della madre",
+          "explanation": "Ogni persona è connessa a uno specifico «country» attraverso il sogno del concepimento, cioè il luogo in cui il suo spirito è entrato nel grembo della madre."
+        },
+        {
+          "id": "aboriginal-q9-2",
+          "type": "trueFalse",
+          "question": "L'espressione «il country ti possiede» significa che gli esseri umani possiedono e controllano il territorio.",
+          "correctAnswer": "false",
+          "explanation": "L'espressione «il country ti possiede» indica come la terra plasmi l'identità, anziché gli esseri umani che possiedono un territorio."
+        },
+        {
+          "id": "aboriginal-q9-3",
+          "type": "multipleChoice",
+          "question": "Perché lo sradicamento dalle terre tradizionali provoca una crisi spirituale?",
+          "options": [
+            "Per la perdita di risorse economiche",
+            "Per la difficoltà di imparare nuove lingue",
+            "Perché separa dagli antenati e dalla propria essenza spirituale",
+            "Per i cambiamenti del clima"
+          ],
+          "correctAnswer": "Perché separa dagli antenati e dalla propria essenza spirituale",
+          "explanation": "Lo sradicamento dalle terre tradizionali provoca una profonda crisi spirituale, perché separa le persone dai loro antenati e dalla loro stessa essenza spirituale."
+        },
+        {
+          "id": "aboriginal-q9-4",
+          "type": "trueFalse",
+          "question": "Terra, comunità e spirito sono considerati sistemi separati e indipendenti.",
+          "correctAnswer": "false",
+          "explanation": "La salute della terra, della comunità e dello spirito è intesa come un unico sistema integrato, in cui il danno a un elemento colpisce tutti gli altri."
+        },
+        {
+          "id": "aboriginal-q9-5",
+          "type": "multipleChoice",
+          "question": "Perché i movimenti moderni per i diritti sulla terra sono considerati spirituali?",
+          "options": [
+            "Riguardano soltanto la proprietà",
+            "Cercano di preservare essenziali legami spirituali",
+            "Non hanno alcuna dimensione spirituale",
+            "Si concentrano solo sui vantaggi economici"
+          ],
+          "correctAnswer": "Cercano di preservare essenziali legami spirituali",
+          "explanation": "I movimenti moderni per i diritti sulla terra non sono quindi soltanto politici, ma profondamente spirituali, e cercano di preservare questi legami essenziali."
+        },
+        {
+          "id": "aboriginal-q9-6",
+          "type": "trueFalse",
+          "question": "La morte riporta gli spiriti al loro country, completando il cerchio dell'esistenza.",
+          "correctAnswer": "true",
+          "explanation": "La morte riporta gli spiriti al loro country, completando il cerchio dell'esistenza."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-taboos-restrictions",
+      "title": "Tabù della morte e restrizioni spirituali",
+      "order": 10,
+      "content": "Nelle culture aborigene vige un complesso sistema di tabù legati alla morte, che serve a proteggere sia i vivi sia i morti dal danno spirituale. I tabù sui nomi vietano di pronunciare il nome del defunto, a volte per anni o in modo permanente, rendendo necessari giri di parole o il cambiamento del nome per i viventi che lo condividono. I tabù sulle immagini proibiscono di guardare fotografie o registrazioni dei morti, e da qui deriva il noto avviso «questo programma contiene immagini di persone defunte». I tabù sui luoghi possono rendere alcune località temporaneamente o permanentemente inaccessibili. I tabù di genere limitano uomini e donne da alcuni aspetti dei riti funebri o dalla conoscenza della morte. Queste restrizioni non sono arbitrarie, ma sono intese come essenziali per prevenire la contaminazione spirituale o per non irritare lo spirito del defunto. Infrangere i tabù può causare malattie, sventura o attacchi spirituali. Le comunità aborigene moderne cercano di mantenere queste tutele tradizionali vivendo in un mondo che le mette continuamente alla prova attraverso i media e la tecnologia.",
+      "keyTerms": [
+        "Tabù sui nomi",
+        "Tabù sulle immagini",
+        "Tabù sui luoghi",
+        "Restrizioni di genere",
+        "Contaminazione spirituale"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q10-1",
+          "type": "multipleChoice",
+          "question": "Perché in molte culture aborigene si evita di pronunciare il nome dei defunti?",
+          "options": [
+            "Per dimenticarli in fretta",
+            "I tabù sui nomi proteggono dal danno spirituale",
+            "I nomi sono considerati proprietà privata",
+            "Per confondere gli spiriti maligni"
+          ],
+          "correctAnswer": "I tabù sui nomi proteggono dal danno spirituale",
+          "explanation": "I tabù sui nomi vietano di pronunciare il nome del defunto per proteggere sia i vivi sia i morti dal danno spirituale."
+        },
+        {
+          "id": "aboriginal-q10-2",
+          "type": "trueFalse",
+          "question": "I tabù sulle immagini riguardano solo i disegni a mano, non le fotografie o i video.",
+          "correctAnswer": "false",
+          "explanation": "I tabù sulle immagini proibiscono di guardare fotografie o registrazioni dei morti, e da qui derivano gli avvisi sulle persone defunte nei media."
+        },
+        {
+          "id": "aboriginal-q10-3",
+          "type": "multipleChoice",
+          "question": "Che cosa può accadere se si infrangono i tabù della morte?",
+          "options": [
+            "Nulla di significativo",
+            "Un'azione legale",
+            "Malattie, sventura o attacchi spirituali",
+            "Un perdono automatico"
+          ],
+          "correctAnswer": "Malattie, sventura o attacchi spirituali",
+          "explanation": "Infrangere i tabù può causare malattie, sventura o attacchi spirituali."
+        },
+        {
+          "id": "aboriginal-q10-4",
+          "type": "matching",
+          "question": "Abbina il tipo di tabù alla sua restrizione:",
+          "pairs": [
+            {
+              "left": "Tabù sui nomi",
+              "right": "Non si può pronunciare il nome del defunto"
+            },
+            {
+              "left": "Tabù sulle immagini",
+              "right": "Non si possono vedere foto dei morti"
+            },
+            {
+              "left": "Tabù sui luoghi",
+              "right": "Alcune località sono inaccessibili"
+            },
+            {
+              "left": "Tabù di genere",
+              "right": "Partecipazione limitata ai riti funebri"
+            }
+          ],
+          "correctAnswer": [
+            "Tabù sui nomi",
+            "Non si può pronunciare il nome del defunto",
+            "Tabù sulle immagini",
+            "Non si possono vedere foto dei morti",
+            "Tabù sui luoghi",
+            "Alcune località sono inaccessibili",
+            "Tabù di genere",
+            "Partecipazione limitata ai riti funebri"
+          ],
+          "explanation": "Questi sistemi di tabù proteggono sia i vivi sia i morti dal danno spirituale."
+        },
+        {
+          "id": "aboriginal-q10-5",
+          "type": "trueFalse",
+          "question": "I tabù sui nomi possono richiedere ai viventi di cambiare nome se condividono quello del defunto.",
+          "correctAnswer": "true",
+          "explanation": "I tabù sui nomi vietano di pronunciare il nome del defunto, a volte per anni o in modo permanente, rendendo necessari giri di parole o il cambiamento del nome per i viventi che lo condividono."
+        },
+        {
+          "id": "aboriginal-q10-6",
+          "type": "multipleChoice",
+          "question": "Come gestiscono i tabù tradizionali le comunità aborigene moderne?",
+          "options": [
+            "Abbandonano ogni restrizione tradizionale",
+            "Ignorano la tecnologia moderna",
+            "Cercano di mantenere le tutele vivendo nel mondo moderno",
+            "Li fanno rispettare per via legale"
+          ],
+          "correctAnswer": "Cercano di mantenere le tutele vivendo nel mondo moderno",
+          "explanation": "Le comunità aborigene moderne cercano di mantenere queste tutele tradizionali vivendo in un mondo che le mette continuamente alla prova attraverso i media e la tecnologia."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-elders-knowledge",
+      "title": "Anziani, custodi del sapere e saggezza sacra",
+      "order": 11,
+      "content": "Gli Anziani hanno un ruolo cruciale come ponti tra il mondo fisico e quello spirituale, e possiedono la conoscenza della morte, delle cerimonie e della comunicazione con gli antenati, che garantisce la continuità culturale. Non tutte le persone anziane diventano Anziani: questo status richiede una profonda conoscenza culturale, un'autorità spirituale e il riconoscimento della comunità. Gli Anziani interpretano i segni degli antenati defunti, guidano i riti funebri e decidono quando termina il periodo di lutto. Custodiscono il «sapere interiore» sui misteri della morte, che viene rivelato gradualmente attraverso le tappe dell'iniziazione. Alcuni Anziani si specializzano come «persone intelligenti» o guaritori tradizionali, capaci di comunicare direttamente con gli spiriti e di muoversi tra i mondi. La perdita di un Anziano è particolarmente devastante, perché rappresenta non solo un dolore personale, ma anche la possibile perdita di un sapere sacro insostituibile. Tra le sfide moderne vi è la necessità di assicurare la trasmissione del sapere, mentre i sistemi tradizionali di iniziazione subiscono interruzioni. I giovani cercano sempre più spesso la guida degli Anziani per comprendere la morte e mantenere i legami spirituali nei contesti contemporanei.",
+      "keyTerms": [
+        "Anziani",
+        "Sapere interiore",
+        "Persone intelligenti",
+        "Trasmissione del sapere",
+        "Autorità spirituale"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q11-1",
+          "type": "multipleChoice",
+          "question": "Che cosa distingue un Anziano da una semplice persona anziana?",
+          "options": [
+            "La sola età determina lo status di Anziano",
+            "Una nomina governativa",
+            "Una profonda conoscenza culturale e un'autorità spirituale",
+            "La ricchezza e la proprietà"
+          ],
+          "correctAnswer": "Una profonda conoscenza culturale e un'autorità spirituale",
+          "explanation": "Non tutte le persone anziane diventano Anziani: questo status richiede una profonda conoscenza culturale, un'autorità spirituale e il riconoscimento della comunità."
+        },
+        {
+          "id": "aboriginal-q11-2",
+          "type": "trueFalse",
+          "question": "Tutto il sapere sacro sulla morte viene condiviso liberamente con ogni membro della comunità.",
+          "correctAnswer": "false",
+          "explanation": "Gli Anziani custodiscono il «sapere interiore» sui misteri della morte, che viene rivelato gradualmente attraverso le tappe dell'iniziazione."
+        },
+        {
+          "id": "aboriginal-q11-3",
+          "type": "multipleChoice",
+          "question": "Chi sono le «persone intelligenti» nella cultura aborigena?",
+          "options": [
+            "Laureati universitari",
+            "Artigiani esperti",
+            "Guaritori tradizionali che comunicano con gli spiriti",
+            "Leader politici"
+          ],
+          "correctAnswer": "Guaritori tradizionali che comunicano con gli spiriti",
+          "explanation": "Alcuni Anziani si specializzano come «persone intelligenti» o guaritori tradizionali, capaci di comunicare direttamente con gli spiriti e di muoversi tra i mondi."
+        },
+        {
+          "id": "aboriginal-q11-4",
+          "type": "trueFalse",
+          "question": "La perdita di un Anziano riguarda solo la sua famiglia più stretta.",
+          "correctAnswer": "false",
+          "explanation": "La perdita di un Anziano è particolarmente devastante, perché rappresenta anche la possibile perdita di un sapere sacro insostituibile."
+        },
+        {
+          "id": "aboriginal-q11-5",
+          "type": "multipleChoice",
+          "question": "Quale sfida moderna riguarda la trasmissione del sapere degli Anziani?",
+          "options": [
+            "Troppi Anziani",
+            "Documentazione eccessiva",
+            "I sistemi tradizionali di iniziazione subiscono interruzioni",
+            "Mancanza di interesse da parte degli Anziani"
+          ],
+          "correctAnswer": "I sistemi tradizionali di iniziazione subiscono interruzioni",
+          "explanation": "Tra le sfide moderne vi è la necessità di assicurare la trasmissione del sapere, mentre i sistemi tradizionali di iniziazione subiscono interruzioni."
+        },
+        {
+          "id": "aboriginal-q11-6",
+          "type": "trueFalse",
+          "question": "I giovani cercano sempre più spesso la guida degli Anziani per comprendere la morte.",
+          "correctAnswer": "true",
+          "explanation": "I giovani cercano sempre più spesso la guida degli Anziani per comprendere la morte e mantenere i legami spirituali nei contesti contemporanei."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-contemporary-challenges",
+      "title": "Sfide contemporanee e adattamenti",
+      "order": 12,
+      "content": "Le comunità aborigene moderne affrontano sfide uniche nel mantenere le pratiche tradizionali legate alla morte, mentre si muovono nella società australiana contemporanea. Gli aborigeni che vivono in città possono avere difficoltà a riportare i parenti defunti nel loro country per una sepoltura appropriata, e ricorrono quindi ad adattamenti creativi, come portare ai funerali urbani la terra della propria terra d'origine. L'era digitale pone dilemmi con i profili sui social media dei defunti e con la commemorazione online, che entrano in conflitto con i tabù sulle immagini. Alcune comunità sviluppano protocolli per il «sorry business digitale», cioè per la gestione della presenza online dopo la morte. Il cambiamento climatico minaccia i siti sacri e sconvolge i cicli cerimoniali stagionali. I sistemi giuridici entrano spesso in conflitto con le pratiche tradizionali riguardo ai luoghi e ai tempi della sepoltura. Nonostante le difficoltà, si distinguono resilienza e capacità di innovazione straordinarie. Le comunità fondono elementi tradizionali e moderni, usando la tecnologia per mantenere i legami a grandi distanze, pur preservando gli elementi spirituali essenziali. I giovani aborigeni riscoprono sempre più spesso il sapere tradizionale sulla morte, considerandolo cruciale per l'identità culturale e il benessere spirituale.",
+      "keyTerms": [
+        "Adattamenti urbani",
+        "Sorry business digitale",
+        "Impatti del cambiamento climatico",
+        "Conflitti giuridici",
+        "Resilienza culturale"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q12-1",
+          "type": "multipleChoice",
+          "question": "In che modo gli aborigeni urbani adattano le pratiche di sepoltura?",
+          "options": [
+            "Abbandonano del tutto le pratiche tradizionali",
+            "Portano la terra della terra d'origine ai funerali urbani",
+            "Usano soltanto metodi occidentali moderni",
+            "Evitano del tutto i funerali"
+          ],
+          "correctAnswer": "Portano la terra della terra d'origine ai funerali urbani",
+          "explanation": "Gli aborigeni urbani possono avere difficoltà a riportare il defunto nel suo country, e ricorrono ad adattamenti come portare ai funerali urbani la terra della propria terra d'origine."
+        },
+        {
+          "id": "aboriginal-q12-2",
+          "type": "trueFalse",
+          "question": "I social media e la commemorazione digitale non creano alcun conflitto con le pratiche funebri tradizionali.",
+          "correctAnswer": "false",
+          "explanation": "L'era digitale pone dilemmi: i profili sui social media e la commemorazione online entrano in conflitto con i tabù sulle immagini."
+        },
+        {
+          "id": "aboriginal-q12-3",
+          "type": "multipleChoice",
+          "question": "Che cos'è il «sorry business digitale»?",
+          "options": [
+            "Acquisti online di forniture funebri",
+            "Un videogioco sulla morte",
+            "La gestione della presenza online dopo la morte",
+            "Pagamenti digitali per le cerimonie"
+          ],
+          "correctAnswer": "La gestione della presenza online dopo la morte",
+          "explanation": "Alcune comunità sviluppano protocolli per il «sorry business digitale», cioè per la gestione della presenza online dopo la morte."
+        },
+        {
+          "id": "aboriginal-q12-4",
+          "type": "matching",
+          "question": "Abbina le sfide contemporanee al loro impatto:",
+          "pairs": [
+            {
+              "left": "Cambiamento climatico",
+              "right": "Minaccia i siti sacri"
+            },
+            {
+              "left": "Sistemi giuridici",
+              "right": "Conflitto con le pratiche di sepoltura"
+            },
+            {
+              "left": "Social media",
+              "right": "Sfida i tabù sulle immagini"
+            },
+            {
+              "left": "Vita urbana",
+              "right": "Distanza dal country"
+            }
+          ],
+          "correctAnswer": [
+            "Cambiamento climatico",
+            "Minaccia i siti sacri",
+            "Sistemi giuridici",
+            "Conflitto con le pratiche di sepoltura",
+            "Social media",
+            "Sfida i tabù sulle immagini",
+            "Vita urbana",
+            "Distanza dal country"
+          ],
+          "explanation": "La vita moderna presenta molteplici sfide che richiedono adattamenti creativi."
+        },
+        {
+          "id": "aboriginal-q12-5",
+          "type": "trueFalse",
+          "question": "I giovani aborigeni mostrano un interesse crescente per il sapere tradizionale sulla morte.",
+          "correctAnswer": "true",
+          "explanation": "I giovani aborigeni riscoprono sempre più spesso il sapere tradizionale sulla morte, considerandolo cruciale per l'identità culturale e il benessere spirituale."
+        },
+        {
+          "id": "aboriginal-q12-6",
+          "type": "multipleChoice",
+          "question": "In che modo le comunità fondono gli approcci tradizionali e moderni alla morte?",
+          "options": [
+            "Rifiutando completamente l'uno o l'altro",
+            "Usando la tecnologia per mantenere i legami preservando gli elementi spirituali",
+            "Tenendoli del tutto separati",
+            "Ignorando le sfide contemporanee"
+          ],
+          "correctAnswer": "Usando la tecnologia per mantenere i legami preservando gli elementi spirituali",
+          "explanation": "Le comunità fondono elementi tradizionali e moderni, usando la tecnologia per mantenere i legami a grandi distanze, pur preservando gli elementi spirituali essenziali."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "aboriginal-mastery",
+    "title": "Test di padronanza del Tempo del Sogno aborigeno australiano",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "aboriginal-mt-q1",
+        "type": "multipleChoice",
+        "question": "A che cosa viene spesso paragonato il «Dreaming»?",
+        "options": [
+          "A un periodo storico",
+          "A un'utopia futura",
+          "A un «adesso» eterno",
+          "A una sequenza mitica di sogni"
+        ],
+        "correctAnswer": "A un «adesso» eterno",
+        "explanation": "Il Dreaming non è passato, presente o futuro, ma un «adesso» eterno."
+      },
+      {
+        "id": "aboriginal-mt-q2",
+        "type": "trueFalse",
+        "question": "I riti appropriati sono irrilevanti per il passaggio sicuro di uno spirito verso il Dreaming.",
+        "correctAnswer": "false",
+        "explanation": "I riti appropriati assicurano un passaggio sicuro. Senza di essi, gli spiriti diventano mokoi o jarnpa, fantasmi pericolosi."
+      },
+      {
+        "id": "aboriginal-mt-q3",
+        "type": "multipleChoice",
+        "question": "Che cosa accade agli spiriti di chi muore secondo la credenza aborigena?",
+        "options": [
+          "Si reincarnano in esseri umani",
+          "Vengono giudicati per le loro azioni",
+          "Ritornano al Dreaming e si fondono con gli esseri ancestrali e la terra",
+          "Vengono annientati"
+        ],
+        "correctAnswer": "Ritornano al Dreaming e si fondono con gli esseri ancestrali e la terra",
+        "explanation": "Quando gli individui muoiono, i loro spiriti ritornano a questo tempo eterno del racconto, fondendosi con gli esseri ancestrali e con la terra stessa."
+      },
+      {
+        "id": "aboriginal-mt-q4",
+        "type": "matching",
+        "question": "Abbina il concetto aborigeno alla sua descrizione:",
+        "pairs": [
+          {
+            "left": "Dreaming",
+            "right": "Regno senza tempo dell'esistenza"
+          },
+          {
+            "left": "Mokoi/Jarnpa",
+            "right": "Fantasmi pericolosi"
+          },
+          {
+            "left": "Siti di incremento",
+            "right": "Elementi del paesaggio in cui gli spiriti rafforzano la specie totemica"
+          },
+          {
+            "left": "Cerimonie del fumo",
+            "right": "Riti per guidare gli spiriti"
+          }
+        ],
+        "correctAnswer": [
+          "Dreaming",
+          "Regno senza tempo dell'esistenza",
+          "Mokoi/Jarnpa",
+          "Fantasmi pericolosi",
+          "Siti di incremento",
+          "Elementi del paesaggio in cui gli spiriti rafforzano la specie totemica",
+          "Cerimonie del fumo",
+          "Riti per guidare gli spiriti"
+        ],
+        "explanation": "Sono elementi chiave delle credenze aborigene australiane."
+      },
+      {
+        "id": "aboriginal-mt-q5",
+        "type": "multipleChoice",
+        "question": "Come vedono i popoli aborigeni il rapporto tra terra e identità?",
+        "options": [
+          "La terra è semplicemente una proprietà da possedere",
+          "Il country ti possiede: la terra plasma l'identità",
+          "Non esiste alcun legame tra terra e spirito",
+          "Solo alcune tribù sono legate alla terra"
+        ],
+        "correctAnswer": "Il country ti possiede: la terra plasma l'identità",
+        "explanation": "L'espressione «il country ti possiede» indica come la terra plasmi l'identità, anziché gli esseri umani che possiedono un territorio."
+      },
+      {
+        "id": "aboriginal-mt-q6",
+        "type": "trueFalse",
+        "question": "I tabù della morte, come evitare i nomi e le immagini dei defunti, sono usanze sociali arbitrarie prive di significato spirituale.",
+        "correctAnswer": "false",
+        "explanation": "Queste restrizioni sono intese come essenziali per prevenire la contaminazione spirituale o per non irritare lo spirito del defunto."
+      },
+      {
+        "id": "aboriginal-mt-q7",
+        "type": "multipleChoice",
+        "question": "Che ruolo hanno gli Anziani nelle questioni legate alla morte?",
+        "options": [
+          "Nessun ruolo particolare oltre l'età",
+          "Solo la pianificazione amministrativa dei funerali",
+          "Ponte tra il mondo fisico e quello spirituale, custode del sapere sacro",
+          "Responsabilità esclusivamente finanziarie"
+        ],
+        "correctAnswer": "Ponte tra il mondo fisico e quello spirituale, custode del sapere sacro",
+        "explanation": "Gli Anziani hanno un ruolo cruciale come ponti tra il mondo fisico e quello spirituale, e possiedono la conoscenza della morte, delle cerimonie e della comunicazione con gli antenati."
+      },
+      {
+        "id": "aboriginal-mt-q8",
+        "type": "matching",
+        "question": "Abbina le variazioni regionali alle rispettive credenze:",
+        "pairs": [
+          {
+            "left": "Popolo yolngu",
+            "right": "Gli spiriti raggiungono l'isola di Burralku"
+          },
+          {
+            "left": "Popoli del Deserto Centrale",
+            "right": "Gli spiriti ritornano alle pozze d'acqua"
+          },
+          {
+            "left": "Gruppi costieri",
+            "right": "Gli spiriti viaggiano oltre il mare"
+          },
+          {
+            "left": "Tutti i gruppi",
+            "right": "Ritorno alla dimensione sacra"
+          }
+        ],
+        "correctAnswer": [
+          "Popolo yolngu",
+          "Gli spiriti raggiungono l'isola di Burralku",
+          "Popoli del Deserto Centrale",
+          "Gli spiriti ritornano alle pozze d'acqua",
+          "Gruppi costieri",
+          "Gli spiriti viaggiano oltre il mare",
+          "Tutti i gruppi",
+          "Ritorno alla dimensione sacra"
+        ],
+        "explanation": "Pur variando le credenze specifiche per regione, tutti condividono la convinzione fondamentale del ritorno alla dimensione sacra."
+      },
+      {
+        "id": "aboriginal-mt-q9",
+        "type": "trueFalse",
+        "question": "Le comunità aborigene contemporanee abbandonano completamente le pratiche funebri tradizionali negli ambienti urbani.",
+        "correctAnswer": "false",
+        "explanation": "Le comunità fondono elementi tradizionali e moderni, e si distinguono per resilienza e capacità di innovazione."
+      },
+      {
+        "id": "aboriginal-mt-q10",
+        "type": "multipleChoice",
+        "question": "Che cos'è il «sogno del concepimento»?",
+        "options": [
+          "I sogni durante la gravidanza",
+          "Il progetto di avere figli",
+          "Il luogo in cui lo spirito è entrato nel grembo della madre",
+          "Un trattamento moderno per la fertilità"
+        ],
+        "correctAnswer": "Il luogo in cui lo spirito è entrato nel grembo della madre",
+        "explanation": "Ogni persona è connessa a uno specifico «country» attraverso il sogno del concepimento, cioè il luogo in cui il suo spirito è entrato nel grembo della madre."
+      }
+    ]
+  }
+}

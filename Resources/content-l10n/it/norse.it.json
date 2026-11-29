@@ -1,0 +1,797 @@
+{
+  "id": "norse",
+  "name": "Norreno",
+  "description": "Intraprendi un viaggio nell'aldilà norreno, dove la morte in battaglia conduce al banchetto eterno del Valhalla, mentre la maggior parte delle anime attraversa il regno nebbioso di Hel, tutte in attesa della trasformazione finale del Ragnarök.",
+  "icon": "mjolnir",
+  "color": "#4B0082",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "norse-intro",
+      "title": "Norreno: l'aldilà del guerriero",
+      "order": 1,
+      "content": "La mitologia norrena presenta la morte non come una fine, ma come un passaggio verso regni che riflettono il modo in cui si è morti. Il modo della morte determinava la destinazione ultraterrena di una persona più della condotta morale. I guerrieri caduti con gloria in battaglia venivano scelti dalle Valchirie di Odino per il Valhalla, quelli annegati appartenevano a Rán, e la maggior parte degli altri raggiungeva il dominio di Hel. Questa cosmologia sottolineava che una morte valorosa portava le ricompense più grandi, plasmando l'approccio impavido della cultura vichinga alla guerra e all'esplorazione. In questa prospettiva, le circostanze della morte erano fondamentali, perché influenzavano non solo il luogo di riposo finale, ma anche il ruolo che la persona continuava a svolgere nel dramma cosmico che portava al Ragnarök e oltre. La visione del mondo norrena integrava la morte in profondità nel tessuto della vita, vedendola come una continuazione dell'esistenza, sebbene in una forma diversa, spesso con nuovi doveri o nuove opportunità. Al centro c'era il concetto di «onore nella morte», che esaltava coloro che cadevano valorosamente in combattimento o affrontavano la fine con coraggio, assicurando che la loro memoria vivesse nelle saghe e nei canti, una forma di immortalità in sé.",
+      "keyTerms": [
+        "Valhalla",
+        "Valchirie",
+        "Hel",
+        "Rán",
+        "Odino",
+        "Ragnarök",
+        "Onore nella morte"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q1-1",
+          "type": "multipleChoice",
+          "question": "Che cosa determinava la destinazione ultraterrena nella credenza norrena?",
+          "options": [
+            "La condotta morale in vita",
+            "Il modo della morte",
+            "Ricchezza e rango",
+            "La devozione religiosa"
+          ],
+          "correctAnswer": "Il modo della morte",
+          "explanation": "Il modo della morte determinava la destinazione ultraterrena più della condotta morale."
+        },
+        {
+          "id": "norse-q1-2",
+          "type": "trueFalse",
+          "question": "Tutti i guerrieri norreni andavano automaticamente nel Valhalla dopo la morte.",
+          "correctAnswer": "false",
+          "explanation": "Solo i guerrieri caduti con gloria in battaglia venivano scelti dalle Valchirie per il Valhalla."
+        },
+        {
+          "id": "norse-q1-3",
+          "type": "multipleChoice",
+          "question": "Chi sceglieva i guerrieri per il Valhalla?",
+          "options": [
+            "Lo stesso Odino",
+            "Le Norne",
+            "Le Valchirie",
+            "Thor"
+          ],
+          "correctAnswer": "Le Valchirie",
+          "explanation": "I guerrieri caduti con gloria in battaglia venivano scelti dalle Valchirie di Odino."
+        },
+        {
+          "id": "norse-q1-4",
+          "type": "multipleChoice",
+          "question": "Quale concetto era centrale nella visione norrena della morte?",
+          "options": [
+            "La punizione per i peccati",
+            "La pace e il riposo eterni",
+            "L'onore nella morte e la continuazione dell'esistenza",
+            "La reincarnazione in forma umana"
+          ],
+          "correctAnswer": "L'onore nella morte e la continuazione dell'esistenza",
+          "explanation": "La visione del mondo norrena integrava la morte in profondità nel tessuto della vita, vedendola come una continuazione dell'esistenza, sebbene in una forma diversa, spesso con nuovi doveri o opportunità. Al centro c'era il concetto di «onore nella morte»."
+        },
+        {
+          "id": "norse-q1-5",
+          "type": "trueFalse",
+          "question": "Nella credenza norrena, la morte era considerata una fine completa senza alcuna continuazione.",
+          "correctAnswer": "false",
+          "explanation": "La mitologia norrena presenta la morte non come una fine, ma come un passaggio verso regni che riflettono il modo in cui si è morti."
+        },
+        {
+          "id": "norse-q1-6",
+          "type": "trueFalse",
+          "question": "I norreni credevano che chi moriva annegato fosse reclamato dalla dea Rán.",
+          "correctAnswer": "true",
+          "explanation": "Chi annegava apparteneva a Rán, mentre la maggior parte degli altri raggiungeva il dominio di Hel."
+        }
+      ]
+    },
+    {
+      "id": "norse-valhalla",
+      "title": "Valhalla: la sala dei caduti",
+      "order": 2,
+      "content": "Il Valhalla, la «sala dei caduti», sorgeva ad Asgard, il regno degli dèi Asi, come paradiso del guerriero. La sua architettura magnifica rifletteva lo scopo guerriero: le travi erano fatte di aste di lance, il tetto era intrecciato con scudi luccicanti, e le ampie panche all'interno erano disseminate di cotte di maglia, pronte all'uso dei guerrieri. Qui, gli einherjar (i morti eroici) conducevano un'esistenza gloriosa. Le loro giornate erano trascorse in un combattimento incessante ed entusiasmante, a lottare ferocemente fino alla morte in grandi battaglie simulate. Miracolosamente, al crepuscolo, tutte le ferite guarivano e i caduti risorgevano, pronti a unirsi ai banchetti notturni. Bevevano fiumi infiniti di idromele forte, che scorreva senza sosta dalle mammelle della capra mistica Heiðrún, che si nutriva delle foglie del frassino del mondo, Yggdrasil. Il loro sostentamento veniva anche dalla carne del cinghiale Sæhrímnir, che si rigenerava in continuazione ed era cucinata ogni giorno dal cuoco divino Andhrímnir nel calderone Eldhrímnir. Questo ciclo eterno di combattimento, morte e banchetto non era un semplice svago, ma un vero addestramento, che li preparava meticolosamente alla battaglia inevitabile e definitiva del Ragnarök, quando avrebbero marciato dalle 540 porte del Valhalla per combattere al fianco di Odino e degli altri dèi contro le forze del caos. Odino, il Padre di tutti, presiedeva con solennità la sala, condividendo la sua profonda saggezza e ricevendo informazioni vitali dai suoi due corvi, Huginn (Pensiero) e Muninn (Memoria), che ogni giorno volavano attraverso i nove mondi. La presenza di questi corvi sottolineava la costante sorveglianza di Odino e i suoi preparativi strategici per la fine dei tempi. Il Valhalla non era quindi un luogo di riposo pacifico, ma un aldilà vivace, chiassoso e pieno di scopo, che incarnava gli ideali più alti della cultura guerriera norrena.",
+      "keyTerms": [
+        "Einherjar",
+        "Heiðrún",
+        "Sæhrímnir",
+        "Ragnarök",
+        "Huginn e Muninn",
+        "Asgard",
+        "Yggdrasil",
+        "Andhrímnir",
+        "Eldhrímnir",
+        "Odino"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q2-1",
+          "type": "multipleChoice",
+          "question": "Qual era la routine quotidiana dei guerrieri nel Valhalla?",
+          "options": [
+            "Riposo e pace eterni",
+            "Combattere di giorno, banchettare di notte",
+            "Preghiera costante a Odino",
+            "Costruire fortificazioni"
+          ],
+          "correctAnswer": "Combattere di giorno, banchettare di notte",
+          "explanation": "Gli einherjar trascorrevano le giornate a combattere fino alla morte, per poi risorgere al crepuscolo per i banchetti notturni."
+        },
+        {
+          "id": "norse-q2-2",
+          "type": "trueFalse",
+          "question": "Il cinghiale Sæhrímnir veniva consumato in modo permanente ogni notte.",
+          "correctAnswer": "false",
+          "explanation": "Mangiavano la carne del cinghiale Sæhrímnir, che si rigenerava ogni giorno."
+        },
+        {
+          "id": "norse-q2-3",
+          "type": "multipleChoice",
+          "question": "Perché i guerrieri si addestravano senza sosta nel Valhalla?",
+          "options": [
+            "Per divertimento",
+            "Per impressionare Odino",
+            "Per prepararsi al Ragnarök",
+            "Per ottenere idromele migliore"
+          ],
+          "correctAnswer": "Per prepararsi al Ragnarök",
+          "explanation": "Questo ciclo eterno li preparava al Ragnarök, quando avrebbero combattuto al fianco degli dèi nella battaglia finale."
+        },
+        {
+          "id": "norse-q2-4",
+          "type": "multipleChoice",
+          "question": "Da dove scorreva senza fine l'idromele del Valhalla?",
+          "options": [
+            "Da un pozzo magico",
+            "Dalla capra Heiðrún",
+            "Dal calderone Eldhrímnir",
+            "Dal fiume Gjöll"
+          ],
+          "correctAnswer": "Dalla capra Heiðrún",
+          "explanation": "Bevevano idromele che scorreva senza fine dalla capra Heiðrún."
+        },
+        {
+          "id": "norse-q2-5",
+          "type": "trueFalse",
+          "question": "Il Valhalla si trovava in Midgard, il regno degli uomini.",
+          "correctAnswer": "false",
+          "explanation": "Il Valhalla sorgeva ad Asgard, il regno degli dèi Asi, come paradiso del guerriero."
+        },
+        {
+          "id": "norse-q2-6",
+          "type": "trueFalse",
+          "question": "Gli einherjar risorgevano ogni sera dopo essere morti in battaglia durante il giorno.",
+          "correctAnswer": "true",
+          "explanation": "Al crepuscolo, tutte le ferite guarivano e i caduti risorgevano, pronti a unirsi ai banchetti notturni."
+        }
+      ]
+    },
+    {
+      "id": "norse-hel-realm",
+      "title": "Il dominio di Hel: il destino comune",
+      "order": 3,
+      "content": "Per la stragrande maggioranza dei morti norreni, quelli che non erano morti con gloria in battaglia o annegati, il cammino conduceva a Hel, il regno che prende il nome dalla dea Hel che lo governava. Questo dominio ombroso non era un luogo di tormento per i malvagi né un paradiso per i virtuosi, ma un'esistenza fredda e buia per le anime comuni. La dea Hel, figlia di Loki e della gigantessa Angrboða, governava questo dominio con una presa inflessibile. Era raffigurata con una dualità inquietante: un lato del volto era bello e vivo, l'altro in decomposizione e simile a un cadavere, a simboleggiare il suo dominio sia sulla vita sia sulla morte. La sua sala, Éljúðnir («Umida di nevischio»), si trovava in profondità nel suo regno, oltre il formidabile ponte Gjallarbrú, che attraversava il fiume Gjöll. Questo ponte era sorvegliato dalla fanciulla Móðguðr, che lasciava passare solo i morti e chiedeva un resoconto chiaro del loro viaggio. Il cammino faticoso verso il regno di Hel durava in genere nove giorni, e conduceva le anime verso nord e verso il basso, attraverso valli cupe e nebbiose. Mentre per la maggior parte Hel offriva un aldilà tranquillo, che permetteva di ricongiungersi con i parenti defunti nelle sue vaste e fredde sale, alcuni trasgressori affrontavano un destino più duro all'interno del suo dominio. Gli assassini, gli spergiuri e coloro che avevano commesso crimini particolarmente orrendi dimoravano a Niflhel, o più precisamente a Nastrond («Spiaggia dei cadaveri»). Era una sala lugubre le cui pareti erano fatte di serpenti intrecciati, che gocciolavano veleno. Qui il drago Níðhöggr rosicchiava i cadaveri dei morti disonorati, consumandone i resti senza sosta. Il regno di Hel sottolineava la convinzione norrena che anche nella morte esistessero diversi gradi di esistenza, con alcuni destini più tetri di altri, sebbene nessuno fosse una punizione eterna nel senso abramitico.",
+      "keyTerms": [
+        "Hel",
+        "Éljúðnir",
+        "Gjallarbrú",
+        "Móðguðr",
+        "Nastrond",
+        "Níðhöggr",
+        "Figlia di Loki",
+        "Niflhel",
+        "Fiume Gjöll"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q3-1",
+          "type": "multipleChoice",
+          "question": "Come era descritta fisicamente la dea Hel?",
+          "options": [
+            "Del tutto scheletrica",
+            "Bella e radiosa",
+            "Metà viva, metà cadavere",
+            "Come un serpente gigante"
+          ],
+          "correctAnswer": "Metà viva, metà cadavere",
+          "explanation": "La dea Hel governava questo dominio con un corpo metà vivo e metà cadavere."
+        },
+        {
+          "id": "norse-q3-2",
+          "type": "trueFalse",
+          "question": "Il regno di Hel era principalmente un luogo di tormento e punizione.",
+          "correctAnswer": "false",
+          "explanation": "Hel era un regno né di punizione né di ricompensa, ma di esistenza ombrosa."
+        },
+        {
+          "id": "norse-q3-3",
+          "type": "multipleChoice",
+          "question": "Dove dimoravano gli assassini e gli spergiuri nel regno di Hel?",
+          "options": [
+            "Éljúðnir",
+            "Valhalla",
+            "Nastrond",
+            "Gjallarbrú"
+          ],
+          "correctAnswer": "Nastrond",
+          "explanation": "Gli assassini e gli spergiuri dimoravano a Nastrond («Spiaggia dei cadaveri»)."
+        },
+        {
+          "id": "norse-q3-4",
+          "type": "multipleChoice",
+          "question": "Chi sorvegliava il ponte per il regno di Hel?",
+          "options": [
+            "Fenrir",
+            "Jörmungandr",
+            "Móðguðr",
+            "Sleipnir"
+          ],
+          "correctAnswer": "Móðguðr",
+          "explanation": "La sua sala Éljúðnir si trovava oltre il ponte Gjallarbrú, sorvegliato dalla fanciulla Móðguðr."
+        },
+        {
+          "id": "norse-q3-5",
+          "type": "trueFalse",
+          "question": "Il viaggio verso il regno di Hel durava in genere nove giorni.",
+          "correctAnswer": "true",
+          "explanation": "Il cammino faticoso verso il regno di Hel durava in genere nove giorni, conducendo le anime verso nord e verso il basso, attraverso valli cupe e nebbiose."
+        },
+        {
+          "id": "norse-q3-6",
+          "type": "trueFalse",
+          "question": "Hel era la sorella del Serpente del Mondo Jörmungandr.",
+          "correctAnswer": "true",
+          "explanation": "La dea Hel era figlia di Loki e della gigantessa Angrboða, e quindi sorella del Serpente del Mondo e del lupo Fenrir."
+        }
+      ]
+    },
+    {
+      "id": "norse-other-deaths",
+      "title": "Aldilà alternativi e destini divini",
+      "order": 4,
+      "content": "Oltre al Valhalla e a Hel, la cosmologia norrena riconosceva più destinazioni ultraterrene specializzate, ciascuna determinata dalle circostanze della morte o della vita. Chi trovava la fine annegando o in qualsiasi altra disgrazia legata al mare non era destinato a Hel, ma veniva reclamato dalla temibile dea del mare Rán. Insieme alle sue nove figlie, governava una sala coperta di reti sotto le onde, dove risiedevano le anime annegate, talvolta raffigurate mentre godevano di un'esistenza acquatica serena nel suo regno. Una destinazione unica e importante era Fólkvangr, che significa «Campo della schiera» o «Campo del popolo», presieduto dalla dea Freyja. Questa sala serena e bella, chiamata Sessrúmnir («Sala dei seggi»), era il luogo in cui Freyja accoglieva metà dei caduti in battaglia, condividendo questi guerrieri onorati con Odino. Fólkvangr era spesso vista come un'alternativa più dolce, ma altrettanto onorevole, al Valhalla, che sottolineava il ruolo di Freyja come divinità dell'amore, della guerra e della fertilità, e offriva un diverso tipo di gloria postuma. Un altro concetto importante era Gimlé, una sala radiosa citata in alcuni carmi eddici. Descritta come «più bella del sole» e «splendente», Gimlé era profetizzata come dimora dei giusti e delle persone buone che sarebbero sopravvissute al Ragnarök. Rappresentava un mondo nuovo e purificato, dopo la distruzione e la rinascita del cosmo, offrendo un futuro di pace e beatitudine eterne, libero dai cicli di conflitto. Anche la morte del caro dio Baldr illuminava un'altra sfaccettatura dell'aldilà norreno: perfino gli dèi potevano morire e dimorare nel regno di Hel. Il viaggio di Baldr nel mondo sotterraneo e i fallimenti degli dèi nel tentativo di riportarlo indietro sottolineavano la natura inflessibile del dominio di Hel. Tuttavia, le profezie promettevano il suo ritorno dal regno di Hel dopo la rinascita del mondo seguente al Ragnarök, simbolo di speranza e rinnovamento. Queste destinazioni diverse riflettevano la comprensione norrena intricata e sfumata secondo cui la morte, come la vita, conteneva molte possibilità e serviva a scopi cosmici diversi.",
+      "keyTerms": [
+        "Rán",
+        "Fólkvangr",
+        "Freyja",
+        "Gimlé",
+        "Baldr",
+        "Sessrúmnir",
+        "Morti per annegamento",
+        "Superstiti del Ragnarök"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q4-1",
+          "type": "multipleChoice",
+          "question": "Dove andavano i morti per annegamento dopo la morte?",
+          "options": [
+            "Valhalla",
+            "Hel",
+            "Le sale sottomarine di Rán",
+            "Fólkvangr"
+          ],
+          "correctAnswer": "Le sale sottomarine di Rán",
+          "explanation": "Chi annegava era reclamato dalla dea del mare Rán, che vive nelle sue sale sotto le onde."
+        },
+        {
+          "id": "norse-q4-2",
+          "type": "trueFalse",
+          "question": "Freyja accoglieva nella sua sala alcuni dei caduti in battaglia.",
+          "correctAnswer": "true",
+          "explanation": "Le donne morte nobilmente potevano unirsi a Freyja in Fólkvangr, dove lei accoglieva metà dei caduti in battaglia."
+        },
+        {
+          "id": "norse-q4-3",
+          "type": "multipleChoice",
+          "question": "Come era descritta Gimlé?",
+          "options": [
+            "Una prigione buia",
+            "Una sala più bella del sole",
+            "Un palazzo sottomarino",
+            "Un campo di battaglia"
+          ],
+          "correctAnswer": "Una sala più bella del sole",
+          "explanation": "Gimlé, una sala più bella del sole, dove avrebbero vissuto i giusti dopo il Ragnarök."
+        },
+        {
+          "id": "norse-q4-4",
+          "type": "multipleChoice",
+          "question": "Come si chiamava la sala di Freyja a Fólkvangr?",
+          "options": [
+            "Éljúðnir",
+            "Sessrúmnir",
+            "Valaskjálf",
+            "Bilskirnir"
+          ],
+          "correctAnswer": "Sessrúmnir",
+          "explanation": "Questa sala serena e bella, chiamata Sessrúmnir («Sala dei seggi»), era il luogo in cui Freyja accoglieva metà dei caduti in battaglia."
+        },
+        {
+          "id": "norse-q4-5",
+          "type": "trueFalse",
+          "question": "La morte del dio Baldr dimostrò che anche gli dèi potevano dimorare nel regno di Hel.",
+          "correctAnswer": "true",
+          "explanation": "La morte del caro dio Baldr illuminava un'altra sfaccettatura dell'aldilà norreno: perfino gli dèi potevano morire e dimorare nel regno di Hel."
+        },
+        {
+          "id": "norse-q4-6",
+          "type": "trueFalse",
+          "question": "Gimlé fu distrutta durante il Ragnarök e non fu mai ricostruita.",
+          "correctAnswer": "false",
+          "explanation": "Gimlé era profetizzata come dimora dei giusti che sarebbero sopravvissuti al Ragnarök, un mondo nuovo e purificato dopo la distruzione."
+        }
+      ]
+    },
+    {
+      "id": "norse-funeral-rites",
+      "title": "Riti funebri e corredi funerari: prepararsi al viaggio",
+      "order": 5,
+      "content": "Le pratiche funebri norrene erano strettamente intrecciate con le credenze sull'aldilà, e servivano come riti cruciali per garantire il passaggio riuscito del defunto e il suo status onorato nei regni oltre la vita. Queste cerimonie elaborate riflettevano una preparazione pratica al viaggio che attendeva. Le sepolture in nave, una pratica vichinga prominente e iconica, che comprendevano sia vere imbarcazioni date alle fiamme sia grandi cerchi di pietra che delineavano una tomba, simboleggiavano il viaggio pericoloso verso i regni ultraterreni, offrendo al defunto un veicolo metaforico (e talvolta letterale). I morti venivano accuratamente equipaggiati con una varietà di corredi funerari, scelti in base al loro rango terreno e alle esigenze previste nell'aldilà. I guerrieri venivano sepolti con le armi (spade, lance, scudi), l'armatura e persino i cavalli; gli artigiani con i loro attrezzi; e i ricchi con gioielli elaborati, oggetti domestici e beni preziosi. Questa pratica mostrava la convinzione che quegli oggetti sarebbero stati utili o necessari nella vita successiva. Tragicamente, in alcune sepolture di alto rango, gli schiavi (thralls) potevano essere sacrificati e sepolti con i loro padroni, nell'intento di proseguire la servitù anche nella morte, a conferma della stratificazione sociale che si estendeva oltre la vita. Anche la scelta tra cremazione (combustione) e inumazione (sepoltura) aveva un significato profondo. Si riteneva che bruciare il corpo liberasse l'anima più rapidamente, con il fumo che la portava verso l'alto, verso i cieli o specifici regni divini. Al contrario, la sepoltura manteneva un legame più forte con la terra e con gli antenati, assicurando che il defunto restasse legato al suo lignaggio e alla sua patria. Il cibo, le bevande e le altre provviste deposte nelle tombe sottolineavano ulteriormente la natura pratica e continua del viaggio nell'aldilà. Dopo il funerale, l'erezione di alte pietre runiche serviva da memoriale duraturo, perché il nome e le imprese del defunto vivessero tra i vivi. Per i norreni, essere dimenticati era considerato una tragedia profonda, una «seconda morte» ben peggiore della morte fisica, perché significava una cancellazione completa dalla memoria collettiva e, quindi, da un aspetto vitale dell'esistenza eterna. Queste pratiche non erano soltanto atti di lutto, ma sforzi attivi per assicurare e onorare il posto del defunto nel racconto cosmico in corso.",
+      "keyTerms": [
+        "Sepolture in nave",
+        "Corredi funerari",
+        "Schiavi",
+        "Pietre runiche",
+        "Seconda morte",
+        "Cremazione",
+        "Inumazione",
+        "Antenati",
+        "Memoriali"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q5-1",
+          "type": "multipleChoice",
+          "question": "Che cosa simboleggiavano le sepolture in nave?",
+          "options": [
+            "Solo ricchezza e rango",
+            "Il viaggio verso i regni ultraterreni",
+            "La paura del mare",
+            "La punizione per i delitti"
+          ],
+          "correctAnswer": "Il viaggio verso i regni ultraterreni",
+          "explanation": "Le sepolture in nave simboleggiavano il viaggio verso i regni ultraterreni."
+        },
+        {
+          "id": "norse-q5-2",
+          "type": "trueFalse",
+          "question": "Secondo le loro credenze, tutti i morti norreni venivano cremati.",
+          "correctAnswer": "false",
+          "explanation": "Bruciare liberava l'anima rapidamente, mentre la sepoltura manteneva i legami con la terra e con gli antenati."
+        },
+        {
+          "id": "norse-q5-3",
+          "type": "multipleChoice",
+          "question": "Che cosa era considerato una «seconda morte» nella cultura norrena?",
+          "options": [
+            "Morire in battaglia",
+            "Essere cremati",
+            "Essere dimenticati",
+            "Annegare in mare"
+          ],
+          "correctAnswer": "Essere dimenticati",
+          "explanation": "Essere dimenticati era considerato una seconda morte, ancora peggiore."
+        },
+        {
+          "id": "norse-q5-4",
+          "type": "multipleChoice",
+          "question": "Qual era lo scopo di seppellire gli schiavi insieme ai loro padroni?",
+          "options": [
+            "Per punirli",
+            "Per fare loro compagnia",
+            "Per servire i padroni nella morte",
+            "Come segno di ricchezza"
+          ],
+          "correctAnswer": "Per servire i padroni nella morte",
+          "explanation": "Gli schiavi potevano essere sacrificati per servire i padroni nella morte."
+        },
+        {
+          "id": "norse-q5-5",
+          "type": "trueFalse",
+          "question": "Le pietre runiche servivano come memoriali duraturi per evitare la «seconda morte» dell'oblio.",
+          "correctAnswer": "true",
+          "explanation": "Dopo il funerale, l'erezione di alte pietre runiche serviva da memoriale duraturo, perché il nome e le imprese del defunto vivessero tra i vivi."
+        },
+        {
+          "id": "norse-q5-6",
+          "type": "trueFalse",
+          "question": "I riti funebri norreni si concentravano solo sul lutto e non avevano alcuno scopo pratico.",
+          "correctAnswer": "false",
+          "explanation": "Queste pratiche non erano soltanto atti di lutto, ma sforzi attivi per assicurare e onorare il posto del defunto nel racconto cosmico in corso."
+        }
+      ]
+    },
+    {
+      "id": "norse-ragnarok-renewal",
+      "title": "Ragnarök e il ciclo del rinnovamento",
+      "order": 6,
+      "content": "Il Ragnarök, spesso tradotto come il «Crepuscolo degli dèi», non era semplicemente una fine apocalittica, ma un evento catastrofico che conduceva a una trasformazione cosmica profonda e a un rinnovamento. In questa battaglia finale profetizzata, gli einherjar, i guerrieri onorati del Valhalla, sarebbero usciti dalle sue 540 porte per combattere al fianco degli dèi Asi contro le temibili forze del caos: i giganti, le bestie mostruose e le legioni di Hel. Pur conoscendo il destino già segnato, avrebbero combattuto valorosamente, incarnando l'ideale norreno supremo del coraggio di fronte al fato. Alcune figure iconiche erano destinate a cadere: il colossale lupo Fenrir si sarebbe liberato e avrebbe divorato Odino, il Padre di tutti. Thor, il dio del tuono, avrebbe ucciso il mostruoso Serpente del Mondo (Jörmungandr), ma avrebbe ceduto al suo veleno, dopo aver fatto nove passi prima di cadere. Heimdall, il dio vedetta, e Loki, il dio burlone, si sarebbero affrontati in un combattimento reciprocamente distruttivo, morendo entrambi. Il tessuto stesso del cosmo sarebbe stato lacerato: il fuoco del gigante Surtr avrebbe consumato il frassino del mondo Yggdrasil, gettando i mondi nelle fiamme e poi nel mare. Eppure, da questa distruzione totale sarebbe emerso un mondo nuovo. La terra sarebbe risorta dalle acque primordiali, verde e incontaminata, segnalando un inizio nuovo. Una nuova generazione di dèi, tra cui Baldr, il caro dio della luce e della purezza, sarebbe tornata dal regno di Hel, insieme a pochi Asi sopravvissuti. Due superstiti umani, Líf e Lífþrasir, rimasti al riparo dentro Yggdrasil, avrebbero ripopolato il mondo rinnovato. Questa visione ciclica sottolineava una convinzione fondamentale dei norreni: che la morte, perfino su scala cosmica, non fosse una fine assoluta, ma un preludio necessario alla rinascita e a un'età dell'oro di rinnovamento. L'universo, come la vita, era destinato a subire un ciclo di distruzione e creazione, in cui le lezioni del passato avrebbero guidato un futuro più puro.",
+      "keyTerms": [
+        "Ragnarök",
+        "Fenrir",
+        "Serpente del Mondo",
+        "Yggdrasil",
+        "Ritorno di Baldr",
+        "Rinnovamento",
+        "Líf e Lífþrasir",
+        "Surtr",
+        "Jörmungandr",
+        "Heimdall",
+        "Loki"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q6-1",
+          "type": "multipleChoice",
+          "question": "Che cosa avrebbero fatto gli einherjar durante il Ragnarök?",
+          "options": [
+            "Nascondersi nel Valhalla",
+            "Combattere al fianco degli dèi",
+            "Tradire gli dèi",
+            "Fuggire verso Midgard"
+          ],
+          "correctAnswer": "Combattere al fianco degli dèi",
+          "explanation": "Gli einherjar sarebbero usciti dal Valhalla per combattere al fianco degli dèi contro giganti e mostri."
+        },
+        {
+          "id": "norse-q6-2",
+          "type": "trueFalse",
+          "question": "Il Ragnarök rappresentava la fine definitiva di ogni cosa.",
+          "correctAnswer": "false",
+          "explanation": "Dopo la distruzione veniva il rinnovamento: la terra sarebbe risorta dal mare."
+        },
+        {
+          "id": "norse-q6-3",
+          "type": "multipleChoice",
+          "question": "Quale dio sarebbe tornato dal regno di Hel dopo il Ragnarök?",
+          "options": [
+            "Odino",
+            "Thor",
+            "Loki",
+            "Baldr"
+          ],
+          "correctAnswer": "Baldr",
+          "explanation": "Baldr sarebbe tornato dal regno di Hel dopo il Ragnarök."
+        },
+        {
+          "id": "norse-q6-4",
+          "type": "multipleChoice",
+          "question": "Chi avrebbe divorato Odino durante il Ragnarök?",
+          "options": [
+            "Jörmungandr",
+            "Fenrir",
+            "Surtr",
+            "Loki"
+          ],
+          "correctAnswer": "Fenrir",
+          "explanation": "Il lupo Fenrir avrebbe divorato Odino."
+        },
+        {
+          "id": "norse-q6-5",
+          "type": "trueFalse",
+          "question": "Thor sarebbe sopravvissuto alla battaglia con il Serpente del Mondo Jörmungandr.",
+          "correctAnswer": "false",
+          "explanation": "Thor, il dio del tuono, avrebbe ucciso il Serpente del Mondo, ma avrebbe ceduto al suo veleno dopo aver fatto nove passi prima di cadere."
+        },
+        {
+          "id": "norse-q6-6",
+          "type": "trueFalse",
+          "question": "Due superstiti umani sarebbero stati riparati dentro Yggdrasil durante il Ragnarök.",
+          "correctAnswer": "true",
+          "explanation": "Due superstiti umani, Líf e Lífþrasir, rimasti al riparo dentro Yggdrasil, avrebbero ripopolato il mondo rinnovato."
+        }
+      ]
+    },
+    {
+      "id": "norse-soul-concepts",
+      "title": "I concetti norreni dell'anima",
+      "order": 7,
+      "content": "A differenza di altre mitologie con componenti distinte dell'anima, come il Ka e il Ba egizi, la credenza norrena descriveva spesso l'essenza umana in termini più fluidi e interconnessi, anche se alcuni elementi erano costantemente presenti. L'**Hugr** (pensiero, mente) era una componente spirituale vitale, strettamente legata alla coscienza, all'intelletto e alla memoria di una persona. Si credeva che potesse viaggiare autonomamente durante i sogni o gli stati di trance, o persino dopo la morte. Il **Fylgja** (accompagnatore, «seguace») era uno spirito protettivo, spesso apparso come un animale corrispondente al carattere dell'individuo, oppure come una figura femminile. Era strettamente legato alla fortuna e al destino di una persona, e talvolta era visto come una manifestazione della sua anima. La **Hamingja** (fortuna, buona sorte) di una persona era anch'essa considerata parte integrante del suo essere, un'aura personale di buona fortuna che poteva essere trasmessa di generazione in generazione all'interno delle famiglie. Il **Líkami** (corpo) era il veicolo fisico, essenziale in vita ma alla fine deperibile. Il concetto di **Önd** (respiro, spirito) rappresentava la forza vitale data dagli dèi, che sosteneva il corpo. Inoltre, il **Minni** (memoria) di una persona era cruciale: essere ricordati significava continuare a esistere in modo significativo, un legame con l'importanza delle saghe e delle pietre runiche. Questi concetti intrecciati mettono in luce una comprensione olistica dell'individuo, in cui gli aspetti spirituali e quelli fisici erano profondamente collegati al destino, al lignaggio e al potere duraturo della reputazione. L'integrità di questi elementi contribuiva alla vitalità della persona in vita e alla sua possibilità di un'esistenza prolungata nell'aldilà, sia tra le sale degli dèi, sia in Hel, sia attraverso la sua fama duratura.",
+      "keyTerms": [
+        "Hugr",
+        "Fylgja",
+        "Hamingja",
+        "Líkami",
+        "Önd",
+        "Minni",
+        "Componenti dell'anima",
+        "Fortuna",
+        "Memoria"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q7-1",
+          "type": "multipleChoice",
+          "question": "Quale concetto norreno dell'anima era legato alla coscienza e all'intelletto di una persona?",
+          "options": [
+            "Fylgja",
+            "Hamingja",
+            "Hugr",
+            "Önd"
+          ],
+          "correctAnswer": "Hugr",
+          "explanation": "L'Hugr (pensiero, mente) era una componente spirituale vitale, strettamente legata alla coscienza, all'intelletto e alla memoria di una persona."
+        },
+        {
+          "id": "norse-q7-2",
+          "type": "trueFalse",
+          "question": "Il Fylgja era principalmente un aspetto fisico della persona.",
+          "correctAnswer": "false",
+          "explanation": "Il Fylgja era uno spirito protettivo, spesso apparso come animale o figura femminile, strettamente legato alla fortuna e al destino."
+        },
+        {
+          "id": "norse-q7-3",
+          "type": "multipleChoice",
+          "question": "Che cosa rappresentava il concetto di «Minni»?",
+          "options": [
+            "La forza fisica",
+            "La resilienza emotiva",
+            "La memoria e l'importanza di essere ricordati",
+            "Le capacità magiche"
+          ],
+          "correctAnswer": "La memoria e l'importanza di essere ricordati",
+          "explanation": "Il Minni (memoria) di una persona era cruciale: essere ricordati significava continuare a esistere in modo significativo."
+        },
+        {
+          "id": "norse-q7-4",
+          "type": "trueFalse",
+          "question": "La Hamingja (fortuna) di una persona poteva essere trasmessa di generazione in generazione nelle famiglie.",
+          "correctAnswer": "true",
+          "explanation": "La Hamingja (fortuna, buona sorte) di una persona era considerata parte integrante del suo essere, un'aura personale di buona fortuna che poteva essere trasmessa di generazione in generazione."
+        },
+        {
+          "id": "norse-q7-5",
+          "type": "trueFalse",
+          "question": "Il concetto norreno dell'anima era semplice e unitario, senza componenti distinte.",
+          "correctAnswer": "false",
+          "explanation": "La credenza norrena descriveva l'essenza umana in termini fluidi e interconnessi, con più elementi come Hugr, Fylgja, Hamingja e altri."
+        },
+        {
+          "id": "norse-q7-6",
+          "type": "multipleChoice",
+          "question": "Che cosa rappresentava l'Önd nei concetti norreni dell'anima?",
+          "options": [
+            "Il destino personale",
+            "Uno spirito animale protettivo",
+            "Il respiro e la forza vitale",
+            "La memoria degli antenati"
+          ],
+          "correctAnswer": "Il respiro e la forza vitale",
+          "explanation": "Il concetto di Önd (respiro, spirito) rappresentava la forza vitale data dagli dèi, che sosteneva il corpo."
+        }
+      ]
+    },
+    {
+      "id": "norse-ancestor-worship",
+      "title": "Antenati, abitanti dei tumuli e le Dísir",
+      "order": 8,
+      "content": "La venerazione degli antenati svolgeva un ruolo cruciale nella credenza norrena, sfumando i confini tra i vivi e i morti. I familiari defunti, in particolare quelli sepolti nei tumuli, erano spesso chiamati «abitanti dei tumuli» (haugbúar). Questi antenati non erano del tutto separati dal mondo dei vivi: si credeva che conservassero una certa influenza sui loro discendenti, offrendo protezione, saggezza o persino causando guai se scontenti. Sui tumuli venivano talvolta lasciate offerte di cibo, bevande e oggetti di valore per mantenere buoni rapporti e ottenerne il favore, specialmente prima di imprese importanti. Gli antenati erano considerati parte della famiglia e della comunità più ampia, e la loro presenza rafforzava il lignaggio e la tradizione. Oltre ai singoli antenati, i norreni riconoscevano anche le Dísir (singolare: Dís), un termine collettivo per diverse divinità o spiriti femminili associati al destino, alla fertilità e alla protezione, spesso legati alle linee degli antenati o a luoghi specifici. Tra di esse potevano esserci le Norne (che tessevano il destino), le Valchirie (che sceglievano i caduti) o altri spiriti protettivi più localizzati. Pur non essendo esseri «ultraterreni» in senso stretto, nel senso di uomini defunti, le Dísir spesso esercitavano il loro potere sui destini delle persone e delle comunità, e il loro favore veniva cercato attraverso riti, specialmente durante il Dísablót, un banchetto autunnale a loro dedicato. Questa convinzione in antenati attivi e influenti e in spiriti protettivi sottolineava il ciclo continuo di vita e morte, in cui il passato restava una forza potente nel presente, rafforzando l'interconnessione delle generazioni e il paesaggio spirituale duraturo.",
+      "keyTerms": [
+        "Antenati",
+        "Abitanti dei tumuli",
+        "Haugbúar",
+        "Dísir",
+        "Norne",
+        "Valchirie",
+        "Dísablót",
+        "Venerazione",
+        "Lignaggio"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q8-1",
+          "type": "multipleChoice",
+          "question": "Come venivano spesso chiamati i familiari defunti sepolti nei tumuli?",
+          "options": [
+            "Einherjar",
+            "Abitanti dei tumuli",
+            "Fylgjur",
+            "Draugr"
+          ],
+          "correctAnswer": "Abitanti dei tumuli",
+          "explanation": "I familiari defunti, in particolare quelli sepolti nei tumuli, erano spesso chiamati «abitanti dei tumuli» (haugbúar)."
+        },
+        {
+          "id": "norse-q8-2",
+          "type": "trueFalse",
+          "question": "Gli antenati norreni non avevano alcuna influenza sui vivi.",
+          "correctAnswer": "false",
+          "explanation": "Si credeva che questi antenati conservassero una certa influenza sui discendenti, offrendo protezione, saggezza o persino causando guai se scontenti."
+        },
+        {
+          "id": "norse-q8-3",
+          "type": "multipleChoice",
+          "question": "Chi erano le Dísir?",
+          "options": [
+            "Giganti malvagi",
+            "Guardiani di Hel",
+            "Divinità o spiriti femminili collettivi legati al destino e alla protezione",
+            "Famosi guerrieri vichinghi"
+          ],
+          "correctAnswer": "Divinità o spiriti femminili collettivi legati al destino e alla protezione",
+          "explanation": "Le Dísir (singolare: Dís) erano un termine collettivo per diverse divinità o spiriti femminili associati al destino, alla fertilità e alla protezione, spesso legati alle linee degli antenati o a luoghi specifici."
+        },
+        {
+          "id": "norse-q8-4",
+          "type": "trueFalse",
+          "question": "Sui tumuli venivano talvolta lasciate offerte per mantenere buoni rapporti con gli antenati.",
+          "correctAnswer": "true",
+          "explanation": "Sui tumuli venivano talvolta lasciate offerte di cibo, bevande e oggetti di valore per mantenere buoni rapporti e ottenerne il favore, specialmente prima di imprese importanti."
+        },
+        {
+          "id": "norse-q8-5",
+          "type": "trueFalse",
+          "question": "Le Norne e le Valchirie erano considerate un tipo di Dísir.",
+          "correctAnswer": "true",
+          "explanation": "Tra di esse potevano esserci le Norne (che tessevano il destino), le Valchirie (che sceglievano i caduti) o altri spiriti protettivi più localizzati."
+        },
+        {
+          "id": "norse-q8-6",
+          "type": "multipleChoice",
+          "question": "Che cos'era il Dísablót?",
+          "options": [
+            "Un tipo di tumulo funerario",
+            "Una formazione di battaglia",
+            "Un banchetto autunnale dedicato alle Dísir",
+            "Un metodo di divinazione"
+          ],
+          "correctAnswer": "Un banchetto autunnale dedicato alle Dísir",
+          "explanation": "Il loro favore veniva cercato attraverso riti, specialmente durante il Dísablót, un banchetto autunnale a loro dedicato."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "norse-mastery",
+    "title": "Test di padronanza sull'aldilà norreno",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "norse-mt-q1",
+        "type": "multipleChoice",
+        "question": "Quale dea governava su metà dei caduti in battaglia?",
+        "options": [
+          "Hel",
+          "Rán",
+          "Freyja",
+          "Frigg"
+        ],
+        "correctAnswer": "Freyja",
+        "explanation": "Freyja accoglieva metà dei caduti in battaglia a Fólkvangr."
+      },
+      {
+        "id": "norse-mt-q2",
+        "type": "trueFalse",
+        "question": "Il modo della morte era più importante della condotta morale nel determinare l'aldilà di una persona.",
+        "correctAnswer": "true",
+        "explanation": "Il modo della morte determinava la destinazione ultraterrena più della condotta morale."
+      },
+      {
+        "id": "norse-mt-q3",
+        "type": "multipleChoice",
+        "question": "Come si chiamava la sala di Hel?",
+        "options": [
+          "Valhalla",
+          "Fólkvangr",
+          "Éljúðnir",
+          "Gimlé"
+        ],
+        "correctAnswer": "Éljúðnir",
+        "explanation": "La sua sala Éljúðnir («Umida di nevischio») si trovava oltre il ponte."
+      },
+      {
+        "id": "norse-mt-q4",
+        "type": "matching",
+        "question": "Abbina la destinazione norrena dell'aldilà alla sua descrizione:",
+        "pairs": [
+          {
+            "left": "Valhalla",
+            "right": "Sala dei guerrieri caduti in battaglia"
+          },
+          {
+            "left": "Nastrond",
+            "right": "Spiaggia dei cadaveri per gli spergiuri"
+          },
+          {
+            "left": "Fólkvangr",
+            "right": "Sala di Freyja per i morti nobili"
+          },
+          {
+            "left": "Gimlé",
+            "right": "Sala più bella del sole dopo il Ragnarök"
+          }
+        ],
+        "correctAnswer": [
+          "Valhalla",
+          "Sala dei guerrieri caduti in battaglia",
+          "Nastrond",
+          "Spiaggia dei cadaveri per gli spergiuri",
+          "Fólkvangr",
+          "Sala di Freyja per i morti nobili",
+          "Gimlé",
+          "Sala più bella del sole dopo il Ragnarök"
+        ],
+        "explanation": "Queste sono le principali destinazioni ultraterrene della mitologia norrena."
+      },
+      {
+        "id": "norse-mt-q5",
+        "type": "multipleChoice",
+        "question": "Quale creatura rosicchiava i morti disonorati?",
+        "options": [
+          "Fenrir",
+          "Jörmungandr",
+          "Níðhöggr",
+          "Sleipnir"
+        ],
+        "correctAnswer": "Níðhöggr",
+        "explanation": "Il drago Níðhöggr rosicchiava i morti disonorati a Nastrond."
+      },
+      {
+        "id": "norse-mt-q6",
+        "type": "multipleChoice",
+        "question": "Quali due superstiti umani avrebbero ripopolato il mondo rinnovato dopo il Ragnarök?",
+        "options": [
+          "Ask ed Embla",
+          "Baldr e Nanna",
+          "Líf e Lífþrasir",
+          "Odino e Frigg"
+        ],
+        "correctAnswer": "Líf e Lífþrasir",
+        "explanation": "Due superstiti umani, Líf e Lífþrasir, rimasti al riparo dentro Yggdrasil, avrebbero ripopolato il mondo rinnovato."
+      },
+      {
+        "id": "norse-mt-q7",
+        "type": "trueFalse",
+        "question": "I norreni consideravano l'oblio dopo la morte un esito desiderabile.",
+        "correctAnswer": "false",
+        "explanation": "Per i norreni, essere dimenticati era considerato una tragedia profonda, una «seconda morte» ben peggiore della morte fisica."
+      },
+      {
+        "id": "norse-mt-q8",
+        "type": "multipleChoice",
+        "question": "Quale componente dell'anima norrena era uno spirito protettivo, spesso apparso come animale?",
+        "options": [
+          "Hugr",
+          "Hamingja",
+          "Fylgja",
+          "Önd"
+        ],
+        "correctAnswer": "Fylgja",
+        "explanation": "Il Fylgja (accompagnatore, «seguace») era uno spirito protettivo, spesso apparso come animale corrispondente al carattere dell'individuo."
+      },
+      {
+        "id": "norse-mt-q9",
+        "type": "multipleChoice",
+        "question": "Che cos'era il Dísablót?",
+        "options": [
+          "Una grande battaglia del Ragnarök",
+          "Un tipo di sepoltura in nave",
+          "Un banchetto autunnale dedicato alle Dísir",
+          "Un incantesimo magico per la resurrezione"
+        ],
+        "correctAnswer": "Un banchetto autunnale dedicato alle Dísir",
+        "explanation": "Il loro favore veniva cercato attraverso riti, specialmente durante il Dísablót, un banchetto autunnale a loro dedicato."
+      },
+      {
+        "id": "norse-mt-q10",
+        "type": "multipleChoice",
+        "question": "Come si chiamava il Serpente del Mondo che Thor avrebbe combattuto durante il Ragnarök?",
+        "options": [
+          "Fenrir",
+          "Níðhöggr",
+          "Jörmungandr",
+          "Garmr"
+        ],
+        "correctAnswer": "Jörmungandr",
+        "explanation": "Thor sarebbe morto dopo aver ucciso il Serpente del Mondo (Jörmungandr)."
+      }
+    ]
+  }
+}

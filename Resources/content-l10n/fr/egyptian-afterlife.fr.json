@@ -1,0 +1,446 @@
+{
+  "id": "egyptian-afterlife",
+  "name": "Au-delà égyptien",
+  "description": "Plongez dans l'élaboration de la technologie spirituelle de l'Égypte ancienne pour l'au-delà, du périlleux voyage à travers le Douat jusqu'à la salle des Deux Vérités et, au terme du parcours, le Champ des Roseaux.",
+  "icon": "ankh",
+  "color": "#C19A6B",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "egyptian-intro",
+      "title": "L'Égypte ancienne : le voyage à travers le Douat",
+      "order": 1,
+      "content": "L'Égypte ancienne était renommée pour son attention minutieuse à la mort et à l'au-delà, et elle a élaboré pendant plus de trois mille ans une technologie spirituelle complexe. Cette « technologie spirituelle » englobait tout, de la construction des tombes et des rituels de momification aux textes et aux formules élaborés pour guider le défunt à travers le périlleux chemin menant à la vie éternelle. Pour les anciens Égyptiens, la mort n'était pas une fin, mais un passage transformateur, une phase cruciale dans un cycle d'existence continu qui reflétait le trajet quotidien du soleil. La mort ouvrait un périlleux voyage à travers le Douat, le royaume caché sous la terre où la barque solaire de Rê naviguait chaque nuit, combattant les forces du chaos pour renaître à chaque aube. Le défunt, muni de connaissances essentielles et de formules tirées du Livre des morts (appelé à l'origine « Livre de la sortie au jour »), traversait douze heures de ténèbres correspondant aux heures de la nuit. Chaque heure présentait des défis singuliers, des gardiens monstrueux et des rencontres divines, ce qui souligne le caractère hautement ritualisé et préparé de l'au-delà égyptien.",
+      "keyTerms": [
+        "Douat",
+        "Livre des morts",
+        "Momification",
+        "Barque solaire de Rê",
+        "Vie éternelle",
+        "Livre de la sortie au jour",
+        "Chaos (Isefet)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q1-1",
+          "type": "multipleChoice",
+          "question": "Quel était le but de la « technologie spirituelle » de l'Égypte ancienne ?",
+          "options": [
+            "Construire les pyramides plus vite",
+            "Guider le défunt vers la vie éternelle",
+            "Prédire l'avenir",
+            "Communiquer avec les animaux vivants"
+          ],
+          "correctAnswer": "Guider le défunt vers la vie éternelle",
+          "explanation": "Cette « technologie spirituelle » englobait tout, de la construction des tombes et des rituels de momification aux textes et aux formules destinés à guider le défunt à travers le périlleux chemin menant à la vie éternelle."
+        },
+        {
+          "id": "egyptian-q1-2",
+          "type": "trueFalse",
+          "question": "Dans l'Égypte ancienne, la mort était considérée comme la fin définitive de l'existence.",
+          "correctAnswer": "false",
+          "explanation": "Pour les anciens Égyptiens, la mort n'était pas une fin, mais un passage transformateur, une phase cruciale dans un cycle d'existence continu."
+        },
+        {
+          "id": "egyptian-q1-3",
+          "type": "multipleChoice",
+          "question": "Quel était le nom original du « Livre des morts » ?",
+          "options": [
+            "Livre de la vie éternelle",
+            "Livre de la sortie au jour",
+            "Livre du monde souterrain",
+            "Livre d'Osiris"
+          ],
+          "correctAnswer": "Livre de la sortie au jour",
+          "explanation": "Le Livre des morts était à l'origine connu sous le nom de « Livre de la sortie au jour »."
+        },
+        {
+          "id": "egyptian-q1-4",
+          "type": "trueFalse",
+          "question": "Le voyage à travers le Douat était considéré comme facile et sans épreuves.",
+          "correctAnswer": "false",
+          "explanation": "La mort ouvrait un périlleux voyage à travers le Douat… Chaque heure présentait des défis singuliers, des gardiens monstrueux et des rencontres divines."
+        },
+        {
+          "id": "egyptian-q1-5",
+          "type": "multipleChoice",
+          "question": "Combien d'heures de ténèbres le défunt traversait-il dans le Douat ?",
+          "options": [
+            "Six heures",
+            "Huit heures",
+            "Douze heures",
+            "Vingt-quatre heures"
+          ],
+          "correctAnswer": "Douze heures",
+          "explanation": "Le défunt traversait douze heures de ténèbres correspondant aux heures de la nuit."
+        },
+        {
+          "id": "egyptian-q1-6",
+          "type": "trueFalse",
+          "question": "Le trajet quotidien du soleil se reflétait dans la conception égyptienne de la mort et de la renaissance.",
+          "correctAnswer": "true",
+          "explanation": "La mort était une phase cruciale dans un cycle d'existence continu qui reflétait le trajet quotidien du soleil : la barque de Rê naviguait chaque nuit, combattant les forces du chaos pour renaître à chaque aube."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-souls",
+      "title": "Les composantes de l'âme : Ka, Ba et Akh",
+      "order": 2,
+      "content": "Les anciens Égyptiens croyaient que l'être humain était composé de plusieurs éléments spirituels, chacun jouant un rôle crucial dans la vie comme dans l'au-delà. Le « Ka » était la force vitale ou le double spirituel, né avec l'individu et qui continuait de résider dans la tombe après la mort, ayant besoin pour subsister d'offrandes (nourriture, boisson et encens) apportées par les vivants. Le « Ba » représentait la personnalité, l'individualité et la mobilité du défunt ; il était souvent représenté sous la forme d'un oiseau à tête humaine, capable de voyager entre le monde terrestre et le monde souterrain pour rendre visite aux vivants et veiller aux besoins du Ka. L'« Akh » était l'esprit transfiguré et glorifié qui accédait à la vie éternelle, en unissant le Ka et le Ba après avoir franchi avec succès le jugement de la salle des Deux Vérités et les périls du Douat. D'autres composantes moins connues existaient, comme l'« Ib » (le cœur, siège de la pensée et des émotions), le « Ren » (le nom véritable, indispensable à l'existence) et le « Shout » (l'ombre, un double spirituel). Tous ces éléments devaient être préservés et activés par des rituels pour que le défunt puisse atteindre un au-delà bienheureux. La momification était primordiale pour garantir au Ka un ancrage physique, au cas où il devrait revenir dans le corps.",
+      "keyTerms": [
+        "Ka (force vitale)",
+        "Ba (personnalité)",
+        "Akh (esprit glorifié)",
+        "Ib (cœur)",
+        "Ren (nom)",
+        "Shout (ombre)",
+        "Momification",
+        "Offrandes"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q2-1",
+          "type": "multipleChoice",
+          "question": "Quelle partie de l'âme représentait la force vitale et résidait dans la tombe ?",
+          "options": [
+            "Le Ba",
+            "L'Akh",
+            "L'ombre",
+            "Le Ka"
+          ],
+          "correctAnswer": "Le Ka",
+          "explanation": "Le Ka, qui représentait la force vitale ou le double spirituel, naissait avec l'individu et continuait de résider dans la tombe, ayant besoin d'offrandes pour subsister."
+        },
+        {
+          "id": "egyptian-q2-2",
+          "type": "trueFalse",
+          "question": "Le Ba était responsable de la conservation physique du corps.",
+          "correctAnswer": "false",
+          "explanation": "Le Ba représentait la personnalité, l'individualité et la mobilité du défunt ; il était souvent représenté sous la forme d'un oiseau à tête humaine, capable de voyager entre le monde terrestre et le monde souterrain."
+        },
+        {
+          "id": "egyptian-q2-3",
+          "type": "multipleChoice",
+          "question": "Que représentait l'« Akh » ?",
+          "options": [
+            "Le corps physique",
+            "Le cœur",
+            "L'esprit transfiguré et glorifié qui accédait à la vie éternelle",
+            "L'ombre"
+          ],
+          "correctAnswer": "L'esprit transfiguré et glorifié qui accédait à la vie éternelle",
+          "explanation": "L'« Akh » était l'esprit transfiguré et glorifié qui accédait à la vie éternelle, en unissant le Ka et le Ba après avoir franchi le jugement avec succès."
+        },
+        {
+          "id": "egyptian-q2-4",
+          "type": "trueFalse",
+          "question": "La momification était sans importance pour la survie du Ka.",
+          "correctAnswer": "false",
+          "explanation": "La momification était primordiale pour garantir au Ka un ancrage physique, au cas où il devrait revenir dans le corps."
+        },
+        {
+          "id": "egyptian-q2-5",
+          "type": "multipleChoice",
+          "question": "Comment le Ba était-il généralement représenté dans l'art égyptien ?",
+          "options": [
+            "Sous la forme d'un scarabée",
+            "Sous la forme d'un oiseau à tête humaine",
+            "Sous la forme d'un chacal",
+            "Sous la forme d'un ankh doré"
+          ],
+          "correctAnswer": "Sous la forme d'un oiseau à tête humaine",
+          "explanation": "Le « Ba » représentait la personnalité, l'individualité et la mobilité du défunt, et était souvent représenté sous la forme d'un oiseau à tête humaine."
+        },
+        {
+          "id": "egyptian-q2-6",
+          "type": "trueFalse",
+          "question": "L'Ib était le nom égyptien du cœur, considéré comme le siège de la pensée et des émotions.",
+          "correctAnswer": "true",
+          "explanation": "D'autres composantes moins connues existaient, comme l'« Ib » (le cœur, siège de la pensée et des émotions)."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-judgment",
+      "title": "La salle des Deux Vérités : la pesée du cœur",
+      "order": 3,
+      "content": "Le point culminant du voyage égyptien vers l'au-delà était la « salle des Deux Vérités », présidée par Osiris, seigneur du monde souterrain. C'est là que le défunt subissait la décisive cérémonie de la « pesée du cœur ». Le cœur du défunt (Ib), considéré comme le siège de l'intelligence, des émotions et de la conscience, était placé sur l'un des plateaux de la « balance de Maât » (déesse de la vérité, de la justice et de l'ordre cosmique). Sur l'autre plateau reposait la plume de vérité de Maât. Un résultat favorable signifiait que le cœur faisait équilibre à la plume, ce qui indiquait une vie conduite selon les principes de Maât : vérité, justice et ordre. Au cours de ce processus, le défunt récitait la « Confession négative » ou « Déclaration d'innocence », énumérant 42 fautes qu'il affirmait ne pas avoir commises, devant 42 juges divins. Si le cœur était alourdi par les méfaits, il était dévoré par le monstrueux « Ammit » (créature hybride, mêlant crocodile, lion et hippopotame), ce qui entraînait la « seconde mort », une effroyable anéantissement de l'âme qui empêchait d'accéder à la félicité éternelle. En revanche, une pesée réussie ouvrait au défunt le chemin vers le « Champ des Roseaux », le paradis égyptien. Thot, dieu de la sagesse et de l'écriture, consignait l'issue de ce jugement sacré.",
+      "keyTerms": [
+        "Salle des Deux Vérités",
+        "Osiris",
+        "Pesée du cœur",
+        "Maât (plume)",
+        "Confession négative",
+        "Ammit (la Dévoreuse)",
+        "Seconde mort (anéantissement)",
+        "Champ des Roseaux",
+        "Thot"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q3-1",
+          "type": "multipleChoice",
+          "question": "Qui présidait la salle des Deux Vérités ?",
+          "options": [
+            "Rê",
+            "Isis",
+            "Osiris",
+            "Horus"
+          ],
+          "correctAnswer": "Osiris",
+          "explanation": "La salle des Deux Vérités était présidée par Osiris, seigneur du monde souterrain."
+        },
+        {
+          "id": "egyptian-q3-2",
+          "type": "trueFalse",
+          "question": "Le cœur était pesé contre une statuette dorée d'Osiris.",
+          "correctAnswer": "false",
+          "explanation": "Le cœur du défunt était placé sur l'un des plateaux de la « balance de Maât » (déesse de la vérité, de la justice et de l'ordre cosmique). Sur l'autre plateau reposait la plume de vérité de Maât."
+        },
+        {
+          "id": "egyptian-q3-3",
+          "type": "multipleChoice",
+          "question": "Quelle créature dévorait le cœur en cas d'échec de la pesée ?",
+          "options": [
+            "Anubis",
+            "Le sphinx",
+            "Sobek",
+            "Ammit"
+          ],
+          "correctAnswer": "Ammit",
+          "explanation": "Si le cœur était alourdi par les méfaits, il était dévoré par le monstrueux « Ammit »."
+        },
+        {
+          "id": "egyptian-q3-4",
+          "type": "trueFalse",
+          "question": "La « Confession négative » consistait à avouer tous les péchés commis dans la vie.",
+          "correctAnswer": "false",
+          "explanation": "Le défunt récitait la « Confession négative » ou « Déclaration d'innocence », énumérant 42 fautes qu'il affirmait ne pas avoir commises, devant 42 juges divins."
+        },
+        {
+          "id": "egyptian-q3-5",
+          "type": "multipleChoice",
+          "question": "Quel dieu consignait l'issue de la pesée du cœur ?",
+          "options": [
+            "Anubis",
+            "Horus",
+            "Thot",
+            "Seth"
+          ],
+          "correctAnswer": "Thot",
+          "explanation": "Thot, dieu de la sagesse et de l'écriture, consignait l'issue de ce jugement sacré."
+        },
+        {
+          "id": "egyptian-q3-6",
+          "type": "trueFalse",
+          "question": "Une pesée réussie signifiait que le cœur était plus léger que la plume de Maât.",
+          "correctAnswer": "false",
+          "explanation": "Un résultat favorable signifiait que le cœur faisait équilibre à la plume, ce qui indiquait une vie conduite selon les principes de Maât : vérité, justice et ordre."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-paradise-special-fates",
+      "title": "Le Champ des Roseaux et les destins particuliers des pharaons",
+      "order": 4,
+      "content": "Une pesée du cœur réussie donnait accès au « Champ des Roseaux » (Aaru), le paradis égyptien. On le concevait comme une version idéalisée de la vie terrestre, une terre fertile et abondante où le défunt jouissait d'une paix éternelle, cultivait des récoltes généreuses et retrouvait ses proches. C'était un royaume exempt de privation, de maladie et de chagrin, reflet parfait de la vallée du Nil, où les justes pouvaient vivre éternellement en harmonie avec les dieux. Toutefois, les attentes envers l'au-delà étaient souvent différentes pour les pharaons et l'élite. Alors que les gens ordinaires aspiraient au Champ des Roseaux, les pharaons espéraient des destins plus grandioses : ils cherchaient souvent à rejoindre la barque solaire de Rê pour naviguer éternellement dans les cieux, participant au cycle quotidien du renouvellement cosmique. Certains pharaons aspiraient aussi à devenir des « Impérissables » (étoiles) dans le ciel du nord, pour durer à jamais. La notion d'« oushabtis » (figurines funéraires) était essentielle pour tous. Ces petites statues étaient animées par magie pour accomplir les travaux du défunt dans l'au-delà, lui assurant un repos éternel sans peine. Pour le commun des mortels, posséder des oushabtis signifiait s'épargner le travail manuel dans le Champ des Roseaux ; pour les pharaons, ils pouvaient accomplir des tâches au service des dieux ou aider au voyage cosmique de Rê.",
+      "keyTerms": [
+        "Champ des Roseaux (Aaru)",
+        "Vie terrestre idéalisée",
+        "Paix éternelle",
+        "Barque solaire de Rê",
+        "Impérissables (étoiles)",
+        "Oushabtis (figurines funéraires)",
+        "Au-delà du pharaon"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q4-1",
+          "type": "multipleChoice",
+          "question": "Comment le « Champ des Roseaux » était-il conçu ?",
+          "options": [
+            "Un désert aride",
+            "Un monde souterrain de feu",
+            "Une version idéalisée de la vie terrestre",
+            "Un royaume sombre et ténébreux"
+          ],
+          "correctAnswer": "Une version idéalisée de la vie terrestre",
+          "explanation": "Le Champ des Roseaux (Aaru) était conçu comme une version idéalisée de la vie terrestre, une terre fertile et abondante où le défunt jouissait d'une paix éternelle."
+        },
+        {
+          "id": "egyptian-q4-2",
+          "type": "trueFalse",
+          "question": "Les pharaons aspiraient généralement à la même vie future que les gens ordinaires, le Champ des Roseaux.",
+          "correctAnswer": "false",
+          "explanation": "Alors que les gens ordinaires aspiraient au Champ des Roseaux, les pharaons espéraient des destins plus grandioses, comme rejoindre la barque solaire de Rê ou devenir des « Impérissables » (étoiles)."
+        },
+        {
+          "id": "egyptian-q4-3",
+          "type": "multipleChoice",
+          "question": "À quoi servaient les « oushabtis » ?",
+          "options": [
+            "À garder les tombes",
+            "À subvenir aux besoins du Ka",
+            "À accomplir les travaux du défunt dans l'au-delà",
+            "À consigner la vie du défunt"
+          ],
+          "correctAnswer": "À accomplir les travaux du défunt dans l'au-delà",
+          "explanation": "Les oushabtis (figurines funéraires) étaient animés par magie pour accomplir les travaux du défunt dans l'au-delà, lui assurant un repos éternel sans peine."
+        },
+        {
+          "id": "egyptian-q4-4",
+          "type": "trueFalse",
+          "question": "Le Champ des Roseaux était un lieu de labeur et de souffrance.",
+          "correctAnswer": "false",
+          "explanation": "C'était un royaume exempt de privation, de maladie et de chagrin, reflet parfait de la vallée du Nil, où les justes pouvaient vivre éternellement en harmonie avec les dieux."
+        },
+        {
+          "id": "egyptian-q4-5",
+          "type": "multipleChoice",
+          "question": "Quelle transformation certains pharaons visaient-ils dans l'au-delà ?",
+          "options": [
+            "Devenir des crocodiles du Nil",
+            "Se transformer en « Impérissables » (étoiles)",
+            "Se fondre dans les sables du désert",
+            "Devenir des esprits terrestres"
+          ],
+          "correctAnswer": "Se transformer en « Impérissables » (étoiles)",
+          "explanation": "Certains pharaons aspiraient aussi à se transformer en « Impérissables » (étoiles) dans le ciel du nord, pour durer à jamais."
+        },
+        {
+          "id": "egyptian-q4-6",
+          "type": "trueFalse",
+          "question": "Le Champ des Roseaux était décrit comme un reflet parfait de la vallée du Nil.",
+          "correctAnswer": "true",
+          "explanation": "C'était un royaume exempt de privation, de maladie et de chagrin, reflet parfait de la vallée du Nil, où les justes pouvaient vivre éternellement en harmonie avec les dieux."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "egyptian-mastery",
+    "title": "Test de maîtrise de l'au-delà égyptien",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "egyptian-mt-q1",
+        "type": "multipleChoice",
+        "question": "Qu'était le « Douat » dans la croyance de l'Égypte ancienne ?",
+        "options": [
+          "La terre des vivants",
+          "Le royaume caché sous la terre",
+          "Le paradis céleste",
+          "Le lieu où se pratiquait la momification"
+        ],
+        "correctAnswer": "Le royaume caché sous la terre",
+        "explanation": "La mort ouvrait un périlleux voyage à travers le Douat, le royaume caché sous la terre."
+      },
+      {
+        "id": "egyptian-mt-q2",
+        "type": "trueFalse",
+        "question": "Le « Ba » était la force vitale qui demeurait dans la tombe.",
+        "correctAnswer": "false",
+        "explanation": "Le « Ka » était la force vitale ou le double spirituel, né avec l'individu et continuant de résider dans la tombe. Le « Ba » représentait la personnalité, l'individualité et la mobilité du défunt."
+      },
+      {
+        "id": "egyptian-mt-q3",
+        "type": "multipleChoice",
+        "question": "Qui présidait la cérémonie de la « pesée du cœur » ?",
+        "options": [
+          "Rê",
+          "Anubis",
+          "Isis",
+          "Osiris"
+        ],
+        "correctAnswer": "Osiris",
+        "explanation": "La salle des Deux Vérités était présidée par Osiris, seigneur du monde souterrain, où se déroulait la cérémonie de la « pesée du cœur »."
+      },
+      {
+        "id": "egyptian-mt-q4",
+        "type": "matching",
+        "question": "Associez la composante de l'âme égyptienne à sa description :",
+        "pairs": [
+          {
+            "left": "Ka",
+            "right": "Force vitale / double spirituel"
+          },
+          {
+            "left": "Ba",
+            "right": "Personnalité / mobilité"
+          },
+          {
+            "left": "Akh",
+            "right": "Esprit glorifié"
+          },
+          {
+            "left": "Ib",
+            "right": "Cœur, siège de la pensée et des émotions"
+          }
+        ],
+        "correctAnswer": [
+          "Ka",
+          "Force vitale / double spirituel",
+          "Ba",
+          "Personnalité / mobilité",
+          "Akh",
+          "Esprit glorifié",
+          "Ib",
+          "Cœur, siège de la pensée et des émotions"
+        ],
+        "explanation": "Ce sont les principaux éléments spirituels qui, selon la croyance de l'Égypte ancienne, constituaient l'être humain."
+      },
+      {
+        "id": "egyptian-mt-q5",
+        "type": "multipleChoice",
+        "question": "Que se passait-il si le cœur était plus lourd que la plume de Maât ?",
+        "options": [
+          "L'âme rejoignait immédiatement le Champ des Roseaux",
+          "Le cœur était dévoré par Ammit, entraînant la seconde mort",
+          "L'âme était réincarnée",
+          "L'âme rejoignait la barque solaire de Rê"
+        ],
+        "correctAnswer": "Le cœur était dévoré par Ammit, entraînant la seconde mort",
+        "explanation": "Si le cœur était alourdi par les méfaits, il était dévoré par le monstrueux « Ammit », entraînant la « seconde mort », une effroyable anéantissement de l'âme."
+      },
+      {
+        "id": "egyptian-mt-q6",
+        "type": "trueFalse",
+        "question": "Les pharaons étaient toujours destinés au Champ des Roseaux, comme les gens ordinaires.",
+        "correctAnswer": "false",
+        "explanation": "Les pharaons espéraient des destins plus grandioses : rejoindre la barque solaire de Rê ou se transformer en « Impérissables » (étoiles) dans le ciel du nord."
+      },
+      {
+        "id": "egyptian-mt-q7",
+        "type": "multipleChoice",
+        "question": "Quel était le nom original du « Livre des morts » ?",
+        "options": [
+          "Livre de la vie éternelle",
+          "Livre de la sortie au jour",
+          "Livre du monde souterrain",
+          "Livre d'Osiris"
+        ],
+        "correctAnswer": "Livre de la sortie au jour",
+        "explanation": "Le défunt, muni de connaissances essentielles et de formules tirées du Livre des morts (appelé à l'origine « Livre de la sortie au jour »), traversait douze heures de ténèbres."
+      },
+      {
+        "id": "egyptian-mt-q8",
+        "type": "multipleChoice",
+        "question": "Quelle partie de l'âme représentait la force vitale et résidait dans la tombe ?",
+        "options": [
+          "Le Ba",
+          "L'Akh",
+          "L'ombre",
+          "Le Ka"
+        ],
+        "correctAnswer": "Le Ka",
+        "explanation": "Le Ka, qui représentait la force vitale ou le double spirituel, naissait avec l'individu et continuait de résider dans la tombe, ayant besoin d'offrandes pour subsister."
+      }
+    ]
+  }
+}

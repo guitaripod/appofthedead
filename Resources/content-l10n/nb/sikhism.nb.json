@@ -1,0 +1,469 @@
+{
+  "id": "sikhism",
+  "name": "Sikhismen",
+  "description": "Utforsk sikhismens egen vei gjennom indisk kosmologi, med vekt på guddommelig nåde, nam simran, Dharam Raj og det endelige målet Sachkhand.",
+  "icon": "khanda",
+  "color": "#DDA0DD",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "sikhism-intro",
+      "title": "Sikhismen: Den suverene veien og sjelens reise",
+      "order": 1,
+      "content": "Sikhismen tilbyr en særegen og dyptgripende vei gjennom indisk kosmologi, og legger stor vekt på guddommelig nåde (Nadar) framfor en stiv, mekanisk anvendelse av karma. Selv om sikhisk filosofi anerkjenner tanken om reinkarnasjon, skiller den seg tydelig fra andre tradisjoner ved å framheve den unike muligheten menneskelivet gir. Sjelen antas å vandre gjennom 8,4 millioner livsformer (et symbolsk tall for skapelsens veldighet) før den oppnår menneskefødsel, som regnes som den eneste livsformen der 'nam simran' (å minnes Guds navn eller å meditere over de guddommelige egenskapene) er mulig. Denne praksisen står sentralt i det sikhiske åndelige livet, fordi den gjør det mulig for sjelen å bryte ut av gjenfødelsens syklus (Chaurasi Lakh Joon) og gå inn i forening med det guddommelige. Døden i seg selv regnes ikke som noe i og for seg godt eller ondt, og den er heller ikke grunn til overdreven sorg. Den forstås i stedet som 'hukam', guddommelig vilje, en naturlig og uunngåelig overgang som skaperen har fastsatt. Guru Nanak, grunnleggeren av sikhismen, formulerte dette perspektivet vakkert: 'Morgenens daggry er et varsel om solnedgang. Jorden er ikke ditt varige hjem.' Utsagnet fanger det forgjengelige ved den jordiske tilværelsen og retter fokus mot åndelig frigjøring. Menneskelivets formål er derfor å dyrke et dypt forhold til Gud gjennom nam simran og et rettskaffent liv, og å forberede sjelen på å vende tilbake til sin guddommelige kilde.",
+      "keyTerms": [
+        "Nam Simran",
+        "Hukam",
+        "Dharam Raj",
+        "Sachkhand",
+        "Guru Nanak",
+        "Guddommelig nåde (Nadar)",
+        "Chaurasi Lakh Joon",
+        "Frigjøring"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q1-1",
+          "type": "multipleChoice",
+          "question": "Hva er 'nam simran' i sikhismen?",
+          "options": [
+            "En type meditasjon",
+            "En form for straff",
+            "Å minnes Gud",
+            "Et ritualoffer"
+          ],
+          "correctAnswer": "Å minnes Gud",
+          "explanation": "Nam Simran er å minnes Gud, en sentral praksis i sikhismen."
+        },
+        {
+          "id": "sikhism-q1-2",
+          "type": "trueFalse",
+          "question": "Sikhismen legger vekt på mekanisk karma framfor guddommelig nåde.",
+          "correctAnswer": "false",
+          "explanation": "Sikhismen legger stor vekt på guddommelig nåde (Nadar) framfor mekanisk karma."
+        },
+        {
+          "id": "sikhism-q1-3",
+          "type": "multipleChoice",
+          "question": "Hva betegner 'hukam' i sikh-forståelsen av døden?",
+          "options": [
+            "En forbannelse",
+            "Guddommelig straff",
+            "Guddommelig vilje og naturlig overgang",
+            "En tilfeldig hendelse"
+          ],
+          "correctAnswer": "Guddommelig vilje og naturlig overgang",
+          "explanation": "Døden forstås som 'hukam', guddommelig vilje, en naturlig og uunngåelig overgang."
+        },
+        {
+          "id": "sikhism-q1-4",
+          "type": "trueFalse",
+          "question": "I sikhismen vandrer sjelen gjennom et uendelig antall livsformer før menneskefødselen.",
+          "correctAnswer": "false",
+          "explanation": "Sjelen antas å vandre gjennom 8,4 millioner livsformer (et symbolsk tall) før den oppnår menneskefødsel."
+        },
+        {
+          "id": "sikhism-q1-5",
+          "type": "multipleChoice",
+          "question": "Hva varsler morgenens daggry ifølge Guru Nanak?",
+          "options": [
+            "Evig liv",
+            "En solnedgang",
+            "Guddommelig dom",
+            "Umiddelbar frigjøring"
+          ],
+          "correctAnswer": "En solnedgang",
+          "explanation": "Guru Nanak, grunnleggeren av sikhismen, formulerte dette perspektivet vakkert: 'Morgenens daggry er et varsel om solnedgang. Jorden er ikke ditt varige hjem.'"
+        },
+        {
+          "id": "sikhism-q1-6",
+          "type": "trueFalse",
+          "question": "Menneskefødsel er den eneste livsformen som kan føre til åndelig frigjøring i sikhismen.",
+          "correctAnswer": "true",
+          "explanation": "Menneskefødsel regnes som den eneste livsformen som gjør 'nam simran' (å minnes Guds navn eller å meditere over de guddommelige egenskapene) mulig."
+        }
+      ]
+    },
+    {
+      "id": "sikhism-dharam-raj-seva",
+      "title": "Dharam Raj, dommen og Gurens nåde",
+      "order": 2,
+      "content": "Etter døden går sjelen inn i en overgangsfase der den møter Dharam Raj, ofte kalt 'rettferdighetens dommer', i Yamas domstol. Forestillingen er lånt fra hindu-buddhistisk kosmologi, men sikhismen tolker den på nytt i lys av guddommelig nåde. I motsetning til det strenge regnskapet over gode og onde gjerninger i andre tradisjoner, blir dommen for en 'Gurus sikh', altså en som har levd i tråd med gurenes lære og øvd nam simran og uselvisk tjeneste (Seva), grunnleggende forvandlet. Det antas at Guru Nanak selv, eller gurenes samlede nåde, går i forbønn for slike tilhengere. Denne forbønnen er ikke bare symbolsk. Den antas å ha en enorm åndelig vekt og å kunne veie opp for livstider med opphopet karma (karam khand). Troen understreker hvor avgjørende hengivenhet, rettskaffent liv og uselvisk tjeneste (Seva) er i sikh-teologien, og den vektlegger at oppriktig åndelig praksis og Guds nåde er kraftigere enn den mekaniske oppsamlingen av karmisk gjeld. 'Det sanne navnet' viser til Guds guddommelige vesen, slik det er åpenbart gjennom gurenes lære. Å meditere over det regnes som den høyeste åndelige praksisen, og den sikrer sjelens fredfulle overgang.",
+      "keyTerms": [
+        "Dharam Raj",
+        "Yamas domstol",
+        "Guru Nanaks forbønn",
+        "Guddommelig nåde",
+        "Det sanne navnet",
+        "Seva (uselvisk tjeneste)",
+        "Karam Khand (handlingens rike)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvem fører saken for Gurens sikher i Yamas domstol?",
+          "options": [
+            "Yama selv",
+            "Chitragupta",
+            "Guru Nanak",
+            "Enhver hellig person"
+          ],
+          "correctAnswer": "Guru Nanak",
+          "explanation": "De som har meditert over det sanne navnet, får Guru Nanak selv til å føre deres sak, og hans forbønn antas å veie opp for livstider med karma."
+        },
+        {
+          "id": "sikhism-q2-2",
+          "type": "trueFalse",
+          "question": "I sikhismen er uselvisk tjeneste (Seva) uten betydning for sjelens reise.",
+          "correctAnswer": "false",
+          "explanation": "Troen understreker hvor avgjørende hengivenhet, rettskaffent liv og uselvisk tjeneste (Seva) er i sikh-teologien."
+        },
+        {
+          "id": "sikhism-q2-3",
+          "type": "multipleChoice",
+          "question": "Hva representerer Dharam Raj i sikhismen?",
+          "options": [
+            "Guddommelig medfølelse",
+            "Guddommelig rettferdighet",
+            "Guddommelig vrede",
+            "Guddommelig skapelse"
+          ],
+          "correctAnswer": "Guddommelig rettferdighet",
+          "explanation": "Ved døden møter sjelen Dharam Raj (guddommelig rettferdighet) i Yamas domstol."
+        },
+        {
+          "id": "sikhism-q2-4",
+          "type": "trueFalse",
+          "question": "Begrepet karma er helt forkastet i sikhismen.",
+          "correctAnswer": "false",
+          "explanation": "Selv om sikhisk filosofi anerkjenner tanken om reinkarnasjon, skiller den seg tydelig fra andre tradisjoner ved å framheve den unike muligheten menneskelivet gir."
+        },
+        {
+          "id": "sikhism-q2-5",
+          "type": "multipleChoice",
+          "question": "Hva er kraftigere enn mekanisk oppsamling av karma i sikhismen?",
+          "options": [
+            "Rikdom og makt",
+            "Oppriktig åndelig praksis og Guds nåde",
+            "Sosial status",
+            "Fysisk styrke"
+          ],
+          "correctAnswer": "Oppriktig åndelig praksis og Guds nåde",
+          "explanation": "Troen understreker hvor avgjørende hengivenhet, rettskaffent liv og uselvisk tjeneste (Seva) er, og at oppriktig åndelig praksis og Guds nåde er kraftigere enn den mekaniske oppsamlingen av karmisk gjeld."
+        },
+        {
+          "id": "sikhism-q2-6",
+          "type": "trueFalse",
+          "question": "Det sanne navnet i sikhismen viser til et hemmelig ord som bare gurene kjenner.",
+          "correctAnswer": "false",
+          "explanation": "'Det sanne navnet' viser til Guds guddommelige vesen, slik det er åpenbart gjennom gurenes lære, og å meditere over det regnes som den høyeste åndelige praksisen."
+        }
+      ]
+    },
+    {
+      "id": "sikhism-sachkhand-realms",
+      "title": "Sachkhand og de åndelige rikene",
+      "order": 3,
+      "content": "De endelige åndelige målene i sikhismen har likhetstrekk med hindu-buddhistisk kosmologi, men de innfører viktige og tydelige teologiske forskjeller. Sachkhand, som ofte oversettes med 'sannhetens rike' eller 'Guds bolig', er det høyeste åndelige riket en sjel kan nå. Det erstatter begrepet moksha (oppslukning i det absolutte) som finnes i enkelte indiske tradisjoner. I stedet understrekes ikke oppløsning, men evig eksistens i Guds direkte, kjærlige nærvær, med bevart individuell identitet. Dette er en tilstand av dyp salighet, fullkommen forening og fullstendig harmoni med den guddommelige viljen. I sikhismen er veien mot Sachkhand gradvis og beskrives gjennom flere åndelige stadier eller 'Khands' (åndelige strebens riker) slik de framstilles i Japji Sahib, Guru Nanaks grunnleggende komposisjon. Disse er Dharam Khand (rettferdighetens rike), Gyan Khand (kunnskapens rike), Saram Khand (strebens eller anstrengelsens rike) og Karam Khand (nådens eller handlingens rike), og hvert av dem representerer økende grad av åndelig innsikt og forbindelse med det guddommelige. Videre tolkes de vanlige forestillingene om helvete og himmel som varige fysiske bestemmelser av pine eller salighet på nytt. I sikhismen regnes de som midlertidige tilstander av bevissthet eller væren, skapt av ens egne gjerninger (karma) og åndelige utvikling. Sjelen opplever 'helvete' som en tilstand av atskillelse fra Gud, lidelse som springer ut av ego og tilknytning, mens 'himmelen' er en tilstand av nærhet og glede som springer ut av den guddommelige forbindelsen. Disse tilstandene er ikke evige. De speiler sjelens nåværende åndelige modenhet og gir rom for fortsatt utvikling og renselse.",
+      "keyTerms": [
+        "Sachkhand",
+        "Moksha (sikh tolkning)",
+        "Evig eksistens i Guds nærvær",
+        "Individuell identitet",
+        "Midlertidig helvete/himmel (tilstander av væren)",
+        "Japji Sahib",
+        "Dharam Khand",
+        "Gyan Khand",
+        "Saram Khand",
+        "Karam Khand"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q3-1",
+          "type": "multipleChoice",
+          "question": "Hva representerer Sachkhand i sikhismen?",
+          "options": [
+            "Sjelens oppløsning",
+            "Evig eksistens i Guds nærvær med bevart identitet",
+            "Et midlertidig helvete til renselse",
+            "Et rike for reinkarnasjon"
+          ],
+          "correctAnswer": "Evig eksistens i Guds nærvær med bevart identitet",
+          "explanation": "Sachkhand (sannhetens rike) erstatter moksha. Det handler ikke om oppløsning, men om evig eksistens i Guds nærvær med bevart identitet."
+        },
+        {
+          "id": "sikhism-q3-2",
+          "type": "trueFalse",
+          "question": "I sikhismen er helvete en evig straff.",
+          "correctAnswer": "false",
+          "explanation": "Helvete og himmel er midlertidige tilstander, skapt av ens egne gjerninger og bevissthet."
+        },
+        {
+          "id": "sikhism-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvilken av disse er IKKE en Khand (åndelig rike/stadium) som nevnes i sikhismen?",
+          "options": [
+            "Dharam Khand",
+            "Karma Khand",
+            "Sukh Khand",
+            "Gyan Khand"
+          ],
+          "correctAnswer": "Sukh Khand",
+          "explanation": "Khandene omfatter Dharam Khand, Gyan Khand, Saram Khand og Karam Khand. Sukh Khand er ikke ett av dem."
+        },
+        {
+          "id": "sikhism-q3-4",
+          "type": "trueFalse",
+          "question": "Sjelen oppløser fullstendig sin individuelle identitet når den når Sachkhand.",
+          "correctAnswer": "false",
+          "explanation": "Sachkhand innebærer evig eksistens i Guds nærvær med bevart individuell identitet."
+        },
+        {
+          "id": "sikhism-q3-5",
+          "type": "multipleChoice",
+          "question": "I hvilken sikh-tekst beskrives de åndelige Khandene (rikene)?",
+          "options": [
+            "Bare Guru Granth Sahib",
+            "Japji Sahib",
+            "Dasam Granth",
+            "Rehat Maryada"
+          ],
+          "correctAnswer": "Japji Sahib",
+          "explanation": "I sikhismen er veien mot Sachkhand gradvis og beskrives gjennom flere 'Khands' (åndelige strebens riker) i Japji Sahib, Guru Nanaks grunnleggende komposisjon."
+        },
+        {
+          "id": "sikhism-q3-6",
+          "type": "trueFalse",
+          "question": "Sjelens opplevelse av 'helvete' i sikhismen er en tilstand av atskillelse fra Gud.",
+          "correctAnswer": "true",
+          "explanation": "Sjelen opplever 'helvete' som en tilstand av atskillelse fra Gud, med lidelse som springer ut av ego og tilknytning."
+        }
+      ]
+    },
+    {
+      "id": "sikhism-rituals-support",
+      "title": "Sikhiske dødsritualer og støtte fra fellesskapet",
+      "order": 4,
+      "content": "Sikhiske dødsritualer er dypt åndelige og er utformet for å legge til rette for sjelens fredfulle overgang, samtidig som de gir trøst og styrke til de etterlatte. Når en person nærmer seg døden, er det vanlig og trøstende at hun eller han tar en slurk 'amrit' (innviet vann) dersom personen er døpt sikh, eller at Gurbani (salmer fra Guru Granth Sahib, den hellige skriften) leses høyt i nærvær av den døende. Fokus i denne tiden, og etter døden, er ikke klagesang, jamring eller overdreven sorg, for slike uttrykk ses som tegn på tilknytning som hemmer sjelens reise. I stedet står 'kirtan' (andaktig sang av Gurbani) sentralt. Den hellige sangen feirer sjelens reise hjem til Waheguru (Gud) og gjør sorg til aksept og åndelig oppløftelse. Den avdøde kremeres vanligvis, som et symbol på at den fysiske kroppens elementer vender tilbake til sin opprinnelse. Praksisen bygger på troen om at kroppen bare er et midlertidig kar, og at tilbakeføringen av elementene lar den guddommelige gnisten, sjelen, fortsette reisen uhindret etter den guddommelige viljen. Asken spres vanligvis i en elv eller gravlegges, gjerne med en enkel seremoni. Sorgperioden kulminerer i 'Akhand Path', en uavbrutt, sammenhengende opplesning av hele Guru Granth Sahib, som vanligvis fullføres innen 48 timer. Opplesningen utføres av familiemedlemmer eller profesjonelle lesere og regnes som en kraftfull handling av hengivenhet. Den gir åndelig fortjeneste for den avdøde sjelen og trøst og åndelig styrke til de levende. I hele denne perioden spiller fellesskapet (Sangat) en viktig rolle og gir følelsesmessig og praktisk støtte, og det legemliggjør det sikhiske prinsippet om fellesskapets solidaritet.",
+      "keyTerms": [
+        "Amrit (innviet vann)",
+        "Kirtan (andaktig sang)",
+        "Kremasjon",
+        "Guddommelig gnist (sjel)",
+        "Gurbani",
+        "Waheguru",
+        "Akhand Path",
+        "Sangat (fellesskap)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q4-1",
+          "type": "multipleChoice",
+          "question": "Hva er 'amrit' i sikhiske dødsritualer?",
+          "options": [
+            "En type mat",
+            "En hellig sang",
+            "Innviet vann",
+            "Et begravelsesplagg"
+          ],
+          "correctAnswer": "Innviet vann",
+          "explanation": "Den døende tar en slurk 'amrit' (innviet vann) mens bønnene lyder."
+        },
+        {
+          "id": "sikhism-q4-2",
+          "type": "trueFalse",
+          "question": "Jamring er vanlig under sikhiske begravelser.",
+          "correctAnswer": "false",
+          "explanation": "Vanligvis ledsages døden ikke av jamring. I stedet feirer 'kirtan' (andaktig sang) sjelens reise hjem."
+        },
+        {
+          "id": "sikhism-q4-3",
+          "type": "multipleChoice",
+          "question": "Hva er hovedformålet med 'kirtan' under sikhiske dødsritualer?",
+          "options": [
+            "Å uttrykke sterk sorg",
+            "Å kalle tilbake sjelen",
+            "Å feire sjelens reise hjem og gi åndelig oppløftelse",
+            "Å imponere gjestene"
+          ],
+          "correctAnswer": "Å feire sjelens reise hjem og gi åndelig oppløftelse",
+          "explanation": "'Kirtan' (andaktig sang) feirer sjelens reise hjem til Waheguru (Gud) og gjør sorg til aksept og åndelig oppløftelse."
+        },
+        {
+          "id": "sikhism-q4-4",
+          "type": "trueFalse",
+          "question": "'Akhand Path' er en kort, time lang opplesning av Guru Granth Sahib.",
+          "correctAnswer": "false",
+          "explanation": "Sorgperioden kulminerer i 'Akhand Path', en uavbrutt opplesning av hele Guru Granth Sahib, som vanligvis fullføres innen 48 timer."
+        },
+        {
+          "id": "sikhism-q4-5",
+          "type": "multipleChoice",
+          "question": "Hvorfor kremeres kroppen i sikhisk tradisjon?",
+          "options": [
+            "For å straffe sjelen",
+            "For å hindre oppstandelse",
+            "For å symbolisere at de fysiske elementene vender tilbake og for å frigjøre sjelen",
+            "For å spare gravplass"
+          ],
+          "correctAnswer": "For å symbolisere at de fysiske elementene vender tilbake og for å frigjøre sjelen",
+          "explanation": "Praksisen bygger på troen om at kroppen bare er et midlertidig kar, og at tilbakeføringen av elementene lar den guddommelige gnisten, sjelen, fortsette reisen uhindret etter den guddommelige viljen."
+        },
+        {
+          "id": "sikhism-q4-6",
+          "type": "trueFalse",
+          "question": "Sangat (fellesskapet) spiller en viktig rolle i å støtte etterlatte i sikhismen.",
+          "correctAnswer": "true",
+          "explanation": "I hele denne perioden spiller fellesskapet (Sangat) en viktig rolle og gir følelsesmessig og praktisk støtte, i tråd med det sikhiske prinsippet om fellesskapets solidaritet."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "sikhism-mastery",
+    "title": "Sikhismens mestringsprøve",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "sikhism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hva er menneskefødselen i stand til ifølge sikhismen?",
+        "options": [
+          "Å oppnå moksha",
+          "Å utføre omfattende ritualer",
+          "Nam simran (å minnes Gud)",
+          "Å samle store rikdommer"
+        ],
+        "correctAnswer": "Nam simran (å minnes Gud)",
+        "explanation": "Sjelen vandrer gjennom 8,4 millioner livsformer før menneskefødselen, som er den eneste livsformen der 'nam simran' (å minnes Gud) er mulig."
+      },
+      {
+        "id": "sikhism-mt-q2",
+        "type": "trueFalse",
+        "question": "Sikhismen ser på døden som en ond hendelse.",
+        "correctAnswer": "false",
+        "explanation": "Døden forstås som guddommelig vilje ('hukam'), en naturlig overgang og ikke i seg selv god eller ond."
+      },
+      {
+        "id": "sikhism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hva representerer Sachkhand i sikhismen?",
+        "options": [
+          "Sjelens oppløsning",
+          "Evig eksistens i Guds nærvær med bevart identitet",
+          "Et midlertidig helvete til renselse",
+          "Et rike for reinkarnasjon"
+        ],
+        "correctAnswer": "Evig eksistens i Guds nærvær med bevart identitet",
+        "explanation": "Sachkhand (sannhetens rike) erstatter moksha. Det handler ikke om oppløsning, men om evig eksistens i Guds nærvær med bevart identitet."
+      },
+      {
+        "id": "sikhism-mt-q4",
+        "type": "matching",
+        "question": "Par det sikhiske begrepet med beskrivelsen:",
+        "pairs": [
+          {
+            "left": "Hukam",
+            "right": "Guddommelig vilje"
+          },
+          {
+            "left": "Dharam Raj",
+            "right": "Guddommelig rettferdighet"
+          },
+          {
+            "left": "Kirtan",
+            "right": "Andaktig sang"
+          },
+          {
+            "left": "Amrit",
+            "right": "Innviet vann"
+          }
+        ],
+        "correctAnswer": [
+          "Hukam",
+          "Guddommelig vilje",
+          "Dharam Raj",
+          "Guddommelig rettferdighet",
+          "Kirtan",
+          "Andaktig sang",
+          "Amrit",
+          "Innviet vann"
+        ],
+        "explanation": "Dette er sentrale begreper i sikhisk tro og praksis."
+      },
+      {
+        "id": "sikhism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hva er den viktigste virkningen av Guru Nanaks forbønn i Yamas domstol for en Gurus sikh?",
+        "options": [
+          "Den utsetter dommen i 100 år",
+          "Den sikrer umiddelbar reinkarnasjon",
+          "Den veier opp for livstider med opphopet karma",
+          "Den gir bare adgang til midlertidige himler"
+        ],
+        "correctAnswer": "Den veier opp for livstider med opphopet karma",
+        "explanation": "Forbønnen antas å veie opp for livstider med opphopet karma."
+      },
+      {
+        "id": "sikhism-mt-q6",
+        "type": "trueFalse",
+        "question": "Sikhismen ser på himmel og helvete som varige fysiske bestemmelser.",
+        "correctAnswer": "false",
+        "explanation": "Helvete og himmel regnes som midlertidige tilstander, skapt av ens egne gjerninger og bevissthet, og ikke som varige bestemmelser av pine eller salighet."
+      },
+      {
+        "id": "sikhism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hvilken åndelig praksis regnes som den høyeste for å bryte gjenfødelsens syklus i sikhismen?",
+        "options": [
+          "Å utføre omfattende ritualer",
+          "Pilegrimsreiser til hellige steder",
+          "Nam Simran (å minnes Guds navn)",
+          "Å samle materiell rikdom"
+        ],
+        "correctAnswer": "Nam Simran (å minnes Guds navn)",
+        "explanation": "Praksisen 'nam simran' står sentralt i det sikhiske åndelige livet, fordi den gjør det mulig for sjelen å bryte ut av gjenfødelsens syklus."
+      },
+      {
+        "id": "sikhism-mt-q8",
+        "type": "matching",
+        "question": "Par det sikhiske åndelige stadiet (Khand) med begrepet:",
+        "pairs": [
+          {
+            "left": "Dharam Khand",
+            "right": "Rettferdighetens rike"
+          },
+          {
+            "left": "Gyan Khand",
+            "right": "Kunnskapens rike"
+          },
+          {
+            "left": "Saram Khand",
+            "right": "Strebens eller anstrengelsens rike"
+          },
+          {
+            "left": "Karam Khand",
+            "right": "Nådens eller handlingens rike"
+          }
+        ],
+        "correctAnswer": [
+          "Dharam Khand",
+          "Rettferdighetens rike",
+          "Gyan Khand",
+          "Kunnskapens rike",
+          "Saram Khand",
+          "Strebens eller anstrengelsens rike",
+          "Karam Khand",
+          "Nådens eller handlingens rike"
+        ],
+        "explanation": "Dette er de åndelige stadiene, eller 'Khandene', som beskrives i Japji Sahib."
+      }
+    ]
+  }
+}

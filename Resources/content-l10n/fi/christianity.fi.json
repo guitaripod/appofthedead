@@ -1,0 +1,848 @@
+{
+  "id": "christianity",
+  "name": "Kristinusko",
+  "description": "Tutustu kristillisiin käsityksiin pelastuksesta ja kadotuksesta: katolisen opin taivaasta, kiirastulesta ja helvetistä protestanttisiin vaihteluihin ja itäisen ortodoksisen kirkon mystiikkaan.",
+  "icon": "cross",
+  "color": "#FFD700",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "christianity-intro",
+      "title": "Kristinusko: ikuisuuden kaksi tuomiota",
+      "order": 1,
+      "content": "Kristinusko laajensi dramaattisesti juutalaisia käsityksiä kuoleman jälkeisestä elämästä ja loi kattavan ja syvällisen kosmisen draaman, jolla on ikuisia seurauksia. Juuri kuoleman hetkellä sielu joutuu niin sanottuun yksityiseen tuomioon. Se on yksilöllinen arvio, jossa jokainen maallisen elämän aikana tehty teko, sana ja ajatus punnitaan Kristuksen edessä. Tämä välitön ja henkilökohtainen tuomio ratkaisee sielun alkuperäisen määränpään: taivaan, kiirastulen (katolisen perinteen mukaan) tai helvetin. Tämän välittömän tuomion lisäksi kristillinen teologia odottaa myös yleistä tuomiota eli viimeistä tuomiota, joka tapahtuu ajan lopussa Kristuksen toisen tulemisen ja kuolleiden ylösnousemuksen yhteydessä. Tämä yleinen tuomio paljastaa Jumalan oikeudenmukaisuuden ja armon koko laajuuden, vahvistaa yksityiset tuomiot ja saattaa luomakunnan lopulliseen kirkastumiseen ’uusissa taivaissa ja uudessa maassa’. Kun yksityinen tuomio koskee yksittäisiä sieluja, yleinen tuomio koskee ihmiskunnan yhteistä kohtaloa ja Jumalan suunnitelman lopullista voittoa.",
+      "keyTerms": [
+        "Yksityinen tuomio",
+        "Yleinen tuomio",
+        "Pelastus",
+        "Kadotus",
+        "Toinen tuleminen",
+        "Uudet taivaat ja uusi maa"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q1-1",
+          "type": "multipleChoice",
+          "question": "Mitä katolisen opin mukaan tapahtuu heti kuoleman jälkeen?",
+          "options": [
+            "Yleinen tuomio",
+            "Jälleensyntymä",
+            "Yksityinen tuomio",
+            "Olemassaolon lakkaaminen"
+          ],
+          "correctAnswer": "Yksityinen tuomio",
+          "explanation": "Katolisen opin mukaan sielu joutuu kuoleman hetkellä välittömään yksityiseen tuomioon."
+        },
+        {
+          "id": "christianity-q1-2",
+          "type": "multipleChoice",
+          "question": "Milloin yleisen tuomion odotetaan tapahtuvan?",
+          "options": [
+            "Heti kuoleman jälkeen",
+            "Hetkellä, jolloin ihminen tulee raskaaksi",
+            "Ajan lopussa Kristuksen toisen tulemisen yhteydessä",
+            "Vain tietyille yksilöille"
+          ],
+          "correctAnswer": "Ajan lopussa Kristuksen toisen tulemisen yhteydessä",
+          "explanation": "Yleinen tuomio tapahtuu ajan lopussa, ja se liittyy Kristuksen toiseen tulemiseen ja kuolleiden ylösnousemukseen."
+        },
+        {
+          "id": "christianity-q1-3",
+          "type": "multipleChoice",
+          "question": "Mitä yksityisessä tuomiossa arvioidaan?",
+          "options": [
+            "Vain suuret synnit",
+            "Vain ajatuksia, ei tekoja",
+            "Jokainen teko, sana ja ajatus maallisesta elämästä",
+            "Vain viimeiset hetket ennen kuolemaa"
+          ],
+          "correctAnswer": "Jokainen teko, sana ja ajatus maallisesta elämästä",
+          "explanation": "Yksityinen tuomio on yksilöllinen arvio, jossa jokainen maallisen elämän aikana tehty teko, sana ja ajatus punnitaan Kristuksen edessä."
+        },
+        {
+          "id": "christianity-q1-4",
+          "type": "trueFalse",
+          "question": "Kristinusko rajoittaa kuoleman jälkeisen elämän näkemyksensä vain juutalaisiin käsityksiin.",
+          "correctAnswer": "false",
+          "explanation": "Kristinusko laajensi juutalaisen näkemyksen laajaksi kosmiseksi draamaksi pelastuksesta ja kadotuksesta."
+        },
+        {
+          "id": "christianity-q1-5",
+          "type": "trueFalse",
+          "question": "Yleinen tuomio paljastaa Jumalan oikeudenmukaisuuden ja armon koko laajuuden.",
+          "correctAnswer": "true",
+          "explanation": "Yleinen tuomio paljastaa Jumalan oikeudenmukaisuuden ja armon koko laajuuden, vahvistaa yksityiset tuomiot ja saattaa luomakunnan täydelliseen kirkastumiseen."
+        },
+        {
+          "id": "christianity-q1-6",
+          "type": "trueFalse",
+          "question": "Yksityisellä ja yleisellä tuomiolla on sama tarkoitus.",
+          "correctAnswer": "false",
+          "explanation": "Yksityinen tuomio koskee yksittäisiä sieluja heti kuoleman jälkeen, kun taas yleinen tuomio koskee ihmiskunnan yhteistä kohtaloa ja Jumalan suunnitelman lopullista voittoa."
+        }
+      ]
+    },
+    {
+      "id": "christianity-catholic-heaven",
+      "title": "Katolisen opin mysteerit: taivas ja autuaaksi tekevä näky",
+      "order": 2,
+      "content": "Katolisessa opissa taivas ei ole pelkkä paikka vaan täydellisen yhteyden ja loppumattoman ilon tila Jumalan, Neitsyt Marian, enkelten ja kaikkien pyhien kanssa. Sen kuvataan avautuvan kirkkauden hierarkioina, joissa jokainen sielu kokee jumalallisen kykynsä ja ansioittensa mukaan. Tämän kokemuksen huipentuma on autuaaksi tekevä näky, joka on suora, välittämätön henkinen ja älyllinen kohtaaminen Jumalan olemuksen kanssa. Tämä näky on ihmisen olemassaolon lopullinen täyttymys, joka tyydyttää kaikki halut ja johtaa ikuiseen onnellisuuteen, jota kuolevainen mieli ei voi käsittää. Taivaan autuaat ovat yhteydessä Kristukseen, ja yleisessä ylösnousemuksessa heidän sielunsa yhdistyvät täydellistettyihin ja kirkastettuihin ylösnousseisiin ruumiisiin. Nämä ruumiit ovat kuolemattomia, kärsimyksettömiä ja yliluonnollisilla ominaisuuksilla varustettuja, ja ne mahdollistavat täydellisen ja sopusointuisen olemassaolon. Pyhien yhteys taivaassa synnyttää täydellisen hengellisen yhteenkuuluvuuden, jossa rakkautta, iloa ja ymmärrystä jaetaan kaikkien pelastettujen kesken ja jossa eletään jatkuvassa pyhän Kolminaisuuden palvonnassa.",
+      "keyTerms": [
+        "Taivas",
+        "Autuaaksi tekevä näky",
+        "Pyhien yhteys",
+        "Kirkastetut ruumiit",
+        "Ylösnousemus"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q2-1",
+          "type": "multipleChoice",
+          "question": "Mikä on katolisen taivaan lopullinen täyttymys?",
+          "options": [
+            "Aistilliset nautinnot",
+            "Suora yhteys Jumalaan",
+            "Jälleensyntymä",
+            "Ikuinen uni"
+          ],
+          "correctAnswer": "Suora yhteys Jumalaan",
+          "explanation": "Autuaaksi tekevä näky eli suora yhteys Jumalaan on katolisen taivaan lopullinen täyttymys."
+        },
+        {
+          "id": "christianity-q2-2",
+          "type": "multipleChoice",
+          "question": "Mikä seuraavista kuvaa katolisen taivaan ylösnousseita ruumiita?",
+          "options": [
+            "Kuolevaiset ja alttiina kärsimykselle",
+            "Haihtuvat ja näkymättömät",
+            "Täydellistetyt, kirkastetut ja kuolemattomat",
+            "Olemattomat, koska sielut pysyvät ruumiittomina"
+          ],
+          "correctAnswer": "Täydellistetyt, kirkastetut ja kuolemattomat",
+          "explanation": "Yleisessä ylösnousemuksessa sielut yhdistyvät täydellistettyihin ja kirkastettuihin ruumiisiin, jotka ovat kuolemattomia ja kärsimyksettömiä."
+        },
+        {
+          "id": "christianity-q2-3",
+          "type": "multipleChoice",
+          "question": "Millainen katolisen opin mukaan taivas on?",
+          "options": [
+            "Pelkkä fyysinen paikka",
+            "Väliaikainen lepopaikka",
+            "Täydellisen yhteyden tila Jumalan kanssa",
+            "Paikka, jossa koetukset jatkuvat"
+          ],
+          "correctAnswer": "Täydellisen yhteyden tila Jumalan kanssa",
+          "explanation": "Katolisen opin mukaan taivas ei ole pelkkä paikka vaan täydellisen yhteyden ja loppumattoman ilon tila Jumalan ja kaikkien pyhien kanssa."
+        },
+        {
+          "id": "christianity-q2-4",
+          "type": "trueFalse",
+          "question": "Katolisen opin mukaan taivaassa olevilla sieluilla on epätäydelliset fyysiset ruumiit.",
+          "correctAnswer": "false",
+          "explanation": "Autuailla on taivaassa ylösnousseet ruumiit, jotka ovat täydellistettyjä ja kirkastettuja."
+        },
+        {
+          "id": "christianity-q2-5",
+          "type": "trueFalse",
+          "question": "Taivaan pyhien yhteys merkitsee täydellistä hengellistä yhteenkuuluvuutta.",
+          "correctAnswer": "true",
+          "explanation": "Pyhien yhteys taivaassa synnyttää täydellisen hengellisen yhteenkuuluvuuden, jossa rakkautta, iloa ja ymmärrystä jaetaan kaikkien pelastettujen kesken."
+        },
+        {
+          "id": "christianity-q2-6",
+          "type": "trueFalse",
+          "question": "Jokainen sielu taivaassa kokee Jumalan kirkkauden täsmälleen samalla tavalla.",
+          "correctAnswer": "false",
+          "explanation": "Taivaan kuvataan avautuvan kirkkauden hierarkioina, joissa jokainen sielu kokee jumalallisen kykynsä ja ansioittensa mukaan."
+        }
+      ]
+    },
+    {
+      "id": "christianity-catholic-purgatory",
+      "title": "Katolisen opin mysteerit: kiirastuli ja jumalallisen rakkauden tuli",
+      "order": 3,
+      "content": "Kiirastuli on katolisen kirkon omaleimainen oppi. Sitä ei ymmärretä kolmanneksi määränpääksi vaan välitilaksi, jossa sielut puhdistuvat. Ne ovat taivaaseen tarkoitettuja sieluja, jotka tarvitsevat vielä puhdistusta lievistä synneistä tai ajallisesta rangaistuksesta, joka on seurausta katumattomista kuolemansynneistä. Se on aktiivisen kärsimyksen tila, mutta kärsimys syntyy rakkaudesta ja toivosta, ei epätoivosta. Kiirastulen ’tulta’ kuvataan usein vertauskuvallisesti jumalallisen rakkauden muokkaavana liekkinä. Se on hyvin tuskallinen, koska se paljastaa sielun epätäydellisyydet ja sen erillisyyden Jumalasta, mutta lopulta se parantaa ja puhdistaa. Kiirastulen sielut kaipaavat taivasta niin voimakkaasti, että tämä kaipuu puhdistaa niitä, ja ne kärsivät omien epätäydellisyyksiensä paljastumisesta. Erillisyys jumalallisesta läsnäolosta on sekä tuskaa että välttämätön askel autuuteen. Kiirastulioppi korostaa seurakunnan kolmea osaa: taistelevaa kirkkoa (maan päällä elävät), kärsivää kirkkoa (kiirastulessa) ja voittoisaa kirkkoa (taivaassa). Elävät uskovat voivat rukouksin, messuin, almuin ja aftoin auttaa kiirastulen sieluja ja nopeuttaa heidän matkaansa. Tämä hengellinen talous perustuu Kristuksen ja pyhien ylenmääräisiin ansioihin. Kiirastulen kesto määräytyy Jumalan armon ja oikeudenmukaisuuden mukaan sen perusteella, kuinka paljon ajallista rangaistusta synneistä on maksettava, ja se päättyy kaikkien sielujen kohdalla yleiseen tuomioon. Se todistaa Jumalan halusta täydelliseen pyhyyteen niissä, jotka astuvat hänen läsnäoloonsa.",
+      "keyTerms": [
+        "Kiirastuli",
+        "Jumalallinen rakkaus",
+        "Puhdistus",
+        "Taisteleva kirkko",
+        "Kärsivä kirkko",
+        "Aftat",
+        "Ajallinen rangaistus"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q3-1",
+          "type": "multipleChoice",
+          "question": "Millainen on kiirastulen ’tuli’?",
+          "options": [
+            "Fyysiset liekit",
+            "Kosmiset säteet",
+            "Jumalallisen rakkauden muokkaava liekki",
+            "Tulivuoren kuumuus"
+          ],
+          "correctAnswer": "Jumalallisen rakkauden muokkaava liekki",
+          "explanation": "Kiirastuli ei pala fyysisellä tulella vaan jumalallisen rakkauden muokkaavalla liekillä."
+        },
+        {
+          "id": "christianity-q3-2",
+          "type": "multipleChoice",
+          "question": "Miten maan päällä oleva taisteleva kirkko voi auttaa kiirastulen sieluja?",
+          "options": [
+            "Lähettämällä heille rahaa",
+            "Rukouksin, messuin ja aftoin",
+            "Pelastamalla heidät fyysisesti",
+            "Jättämällä heidät huomiotta"
+          ],
+          "correctAnswer": "Rukouksin, messuin ja aftoin",
+          "explanation": "Maan päällä oleva taisteleva kirkko nopeuttaa heidän matkaansa rukouksin, messuin ja aftoin."
+        },
+        {
+          "id": "christianity-q3-3",
+          "type": "multipleChoice",
+          "question": "Mikä määrää sielun oleskelun keston kiirastulessa?",
+          "options": [
+            "Sattuma",
+            "Sielun yhteiskunnallinen asema maan päällä",
+            "Jumalan armo ja oikeudenmukaisuus sen mukaan, kuinka paljon ajallista rangaistusta on maksettava",
+            "Kiinteä sata vuotta"
+          ],
+          "correctAnswer": "Jumalan armo ja oikeudenmukaisuus sen mukaan, kuinka paljon ajallista rangaistusta on maksettava",
+          "explanation": "Kiirastulen kesto määräytyy Jumalan armon ja oikeudenmukaisuuden mukaan sen perusteella, kuinka paljon ajallista rangaistusta synneistä on maksettava."
+        },
+        {
+          "id": "christianity-q3-4",
+          "type": "trueFalse",
+          "question": "Kiirastulen sielut kärsivät Jumalan vihasta.",
+          "correctAnswer": "false",
+          "explanation": "Kiirastulen sielut eivät kärsi Jumalan vihasta vaan omien epätäydellisyyksiensä paljastumisesta."
+        },
+        {
+          "id": "christianity-q3-5",
+          "type": "trueFalse",
+          "question": "Kiirastulia pidetään kolmantena ikuisena määränpäänä taivaan ja helvetin rinnalla.",
+          "correctAnswer": "false",
+          "explanation": "Kiirastulia ei ymmärretä kolmanneksi määränpääksi vaan välitilaksi, jossa taivaaseen tarkoitetut sielut puhdistuvat."
+        },
+        {
+          "id": "christianity-q3-6",
+          "type": "trueFalse",
+          "question": "Kiirastulen kärsimys syntyy rakkaudesta ja toivosta, ei epätoivosta.",
+          "correctAnswer": "true",
+          "explanation": "Se on aktiivisen kärsimyksen tila, mutta kärsimys syntyy rakkaudesta ja toivosta, ei epätoivosta."
+        }
+      ]
+    },
+    {
+      "id": "christianity-catholic-hell",
+      "title": "Katolisen opin mysteerit: helvetti ja ikuinen erillisyys",
+      "order": 4,
+      "content": "Helvetti on katolisessa teologiassa lopullinen itse valittu erillisyys Jumalan yhteydestä, vapaasti valittujen ja katuvaisuudetta jätettyjen kuolemansyntien ylin seuraus. Sitä kuvataan Jumalan täydellisenä poissaolona, hyvyyden, rakkauden ja onnellisuuden lähteen puuttumisena. Helvetin kärsimys on kaksijakoista: ’menetyksen tuska’ (poena damni) on ensisijainen tuska siitä, että on ikuisesti erotettu Jumalasta, ja ’aistimisen tuska’ (poena sensus) on positiivista piinaa, jota kuvataan usein tulena. Vaikka helvetin erityiset kuvat, kuten Dantelle kuuluisat yhdeksän piiriä, ovat suurelta osin vertauskuvallisia, sen ydin pysyy samana: ikuinen, peruuttamaton erillisyys kaiken hyvyyden lähteestä. Tämä erillisyys ei ole mielivaltaisen Jumalan asettama rangaistus vaan luodun olennon lopullisen hylkäämisen luonnollinen ja oikeudenmukainen seuraus, kun tämä hylkää Jumalan rakkauden ja armon. Kirkko opettaa, että helvetti on todellinen ja ikuinen: tila, jonka vapaasti valitsevat ne, jotka pysyvät kuolemansynnissä kuolemaansa asti. Helvetin olemassaolo korostaa ihmisen vapauden vakavuutta ja Jumalan pelastustarjouksen äärettömää arvoa. Teologiset keskustelut helvetin luonteesta jatkuvat, mutta ydinoppi vahvistaa sen todellisuuden ikuisena kärsimyksen tilana niille, jotka kuolevat katumattomina kuolemansynnissä. Se eroaa kiirastulen väliaikaisesta puhdistuksesta.",
+      "keyTerms": [
+        "Helvetti",
+        "Jumalan poissaolo",
+        "Menetyksen tuska",
+        "Aistimisen tuska",
+        "Ikuinen erillisyys",
+        "Kuolemansynti"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q4-1",
+          "type": "multipleChoice",
+          "question": "Mikä on helvetin ydin katolisessa teologiassa?",
+          "options": [
+            "Väliaikainen kärsimys",
+            "Jälleensyntymä",
+            "Jumalan täydellinen poissaolo",
+            "Paikka, jossa kohdataan uudelleen"
+          ],
+          "correctAnswer": "Jumalan täydellinen poissaolo",
+          "explanation": "Helvetti on Jumalan täydellinen poissaolo."
+        },
+        {
+          "id": "christianity-q4-2",
+          "type": "multipleChoice",
+          "question": "Mitkä ovat katolisen helvetin kaksi pääasiallista kärsimyksen lajia?",
+          "options": [
+            "Fyysinen ja tunteellinen",
+            "Mentaalinen ja hengellinen",
+            "Menetyksen tuska ja aistimisen tuska",
+            "Menneisyys ja tulevaisuus"
+          ],
+          "correctAnswer": "Menetyksen tuska ja aistimisen tuska",
+          "explanation": "Katoliset teologit kuvaavat kaksijakoista kärsimystä: menetyksen tuskaa (erillisyyttä Jumalasta) ja aistimisen tuskaa (positiivista piinaa)."
+        },
+        {
+          "id": "christianity-q4-3",
+          "type": "multipleChoice",
+          "question": "Katolisen teologian mukaan miten sielut päätyvät helvettiin?",
+          "options": [
+            "Jumalan mielivaltaisella päätöksellä",
+            "Huonon onnen kautta",
+            "Valitsemalla vapaasti katumattoman kuolemansynnin",
+            "Pienten virheiden takia"
+          ],
+          "correctAnswer": "Valitsemalla vapaasti katumattoman kuolemansynnin",
+          "explanation": "Helvetti on lopullinen itse valittu erillisyys Jumalan yhteydestä, vapaasti valittujen ja katuvaisuudetta jätettyjen kuolemansyntien seuraus."
+        },
+        {
+          "id": "christianity-q4-4",
+          "type": "trueFalse",
+          "question": "Katolisen opin mukaan helvetin kärsimys on aina peruutettavissa.",
+          "correctAnswer": "false",
+          "explanation": "Helvetin ydin pysyy samana: ikuinen, peruuttamaton erillisyys kaiken hyvyyden lähteestä."
+        },
+        {
+          "id": "christianity-q4-5",
+          "type": "trueFalse",
+          "question": "Kirkon opetuksen mukaan helvetti on pelkästään vertauskuva eikä todellinen.",
+          "correctAnswer": "false",
+          "explanation": "Kirkko opettaa, että helvetti on todellinen ja ikuinen: tila, jonka vapaasti valitsevat ne, jotka pysyvät kuolemansynnissä kuolemaansa asti."
+        },
+        {
+          "id": "christianity-q4-6",
+          "type": "trueFalse",
+          "question": "Helvetti on Jumalan asettama rangaistus eikä luonnollinen seuraus hänen hylkäämisestään.",
+          "correctAnswer": "false",
+          "explanation": "Tämä erillisyys ei ole mielivaltaisen Jumalan asettama rangaistus vaan luodun olennon lopullisen hylkäämisen luonnollinen ja oikeudenmukainen seuraus."
+        }
+      ]
+    },
+    {
+      "id": "christianity-protestant",
+      "title": "Protestanttiset vaihtelut kuoleman jälkeisestä elämästä",
+      "order": 5,
+      "content": "Protestanttiset perinteet eroavat merkittävästi katolisesta opista, ennen kaikkea siksi, että ne yleensä hylkäävät kiirastulen käsitteen. Tämä vahvistaa kuoleman hetkellä tehtävän valinnan taivaan ja helvetin välillä. Protestantismin sisällä on laaja kirjo näkemyksiä ennaltamääräyksestä ja pelastuksen luonteesta. Reformoitu teologia, erityisesti kalvinismi, korostaa oppeja kuten ’kaksinkertaista ennaltamääräystä’. Sen mukaan Jumala on ikuisesti valinnut osan ihmisistä pelastukseen (valitut) ja osan kadotukseen, usein jo ennen ajan alkua. Valinta perustuu yksin Jumalan suvereeniin tahtoon eikä ennakoituihin ansioihin. Tämä on ristiriidassa arminianismin kanssa, joka korostaa ihmisen vapaata tahtoa ja kykyä hyväksyä tai hylätä Jumalan armo. Sen mukaan pelastus riippuu henkilökohtaisesta uskosta ja valinnasta. Evankelikaalit korostavat yleensä henkilökohtaista päätöstä ottaa Kristus Herrakseen ja Vapahtajakseen. Tämä päätös ratkaisee iankaikkisen kohtalon, ja kuolema vie välittömästi iankaikkiseen kotiin. Joissakin protestanttisissa näkemyksissä, joita on vähemmän, esiintyy myös ’sielun unta’, jossa sielu on tajuton kuolemasta ylösnousemukseen, tai ’annihilasionismia’, jonka mukaan jumalattomat tuhoutuvat sen sijaan, että kärsisivät ikuisesti tietoisina. Näistä vaihteluista huolimatta yhteinen ajatus on, että kuolema on peruuttamaton muutos ja että iankaikkinen kohtalo sinetöityy sen mukaan, millainen suhde ihmisellä on Jumalaan maallisen elämän aikana. Välitilaa puhdistumista varten ei ole.",
+      "keyTerms": [
+        "Protestantismi",
+        "Kaksinkertainen ennaltamääräys",
+        "Henkilökohtainen pelastus",
+        "Sielun uni",
+        "Annihilasionismi",
+        "Kalvinismi",
+        "Arminianismi"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q5-1",
+          "type": "multipleChoice",
+          "question": "Mikä käsite puuttuu yleensä protestanttisista kuoleman jälkeisistä opeista verrattuna katoliseen oppiin?",
+          "options": [
+            "Taivas",
+            "Helvetti",
+            "Yksityinen tuomio",
+            "Kiirastuli"
+          ],
+          "correctAnswer": "Kiirastuli",
+          "explanation": "Protestanttiset perinteet hylkäsivät kiirastulen."
+        },
+        {
+          "id": "christianity-q5-2",
+          "type": "multipleChoice",
+          "question": "Mitä ’sielun uni’ tarkoittaa joissakin protestanttisissa näkemyksissä?",
+          "options": [
+            "Ikuinen tajuttomuus kuoleman jälkeen",
+            "Kaikkien sielujen väliaikainen lepotila",
+            "Sielun tajuttomuus ylösnousemukseen asti",
+            "Metafora hengellisestä välinpitämättömyydestä"
+          ],
+          "correctAnswer": "Sielun tajuttomuus ylösnousemukseen asti",
+          "explanation": "Joissakin protestanttisissa näkemyksissä sielu on tajuton kuolemasta ylösnousemukseen asti, ’sielun uni’."
+        },
+        {
+          "id": "christianity-q5-3",
+          "type": "multipleChoice",
+          "question": "Mitä arminianismi korostaa pelastuksen suhteen?",
+          "options": [
+            "Ennaltamääräystä ennen ajan alkua",
+            "Ihmisen vapaata tahtoa ja kykyä hyväksyä tai hylätä armo",
+            "Pelastusta pelkästään hyvien tekojen kautta",
+            "Kaikkien automaattista pelastusta"
+          ],
+          "correctAnswer": "Ihmisen vapaata tahtoa ja kykyä hyväksyä tai hylätä armo",
+          "explanation": "Arminianismi korostaa ihmisen vapaata tahtoa ja kykyä hyväksyä tai hylätä Jumalan armo, mikä tekee pelastuksesta riippuvaisen henkilökohtaisesta uskosta ja valinnasta."
+        },
+        {
+          "id": "christianity-q5-4",
+          "type": "trueFalse",
+          "question": "Reformoitu teologia korostaa yksilön valintaa kuoleman hetkellä iankaikkisen kohtalon suhteen.",
+          "correctAnswer": "false",
+          "explanation": "Reformoitu teologia puhuu kaksinkertaisesta ennaltamääräyksestä, eli sielut on merkitty kirkkauteen tai kadotukseen ennen ajan alkua."
+        },
+        {
+          "id": "christianity-q5-5",
+          "type": "trueFalse",
+          "question": "Evankelikaalit korostavat tyypillisesti henkilökohtaista päätöstä ottaa Kristus vastaan ratkaisevana iankaikkisen kohtalon kannalta.",
+          "correctAnswer": "true",
+          "explanation": "Evankelikaalit korostavat tyypillisesti henkilökohtaista päätöstä ottaa Kristus Herrakseen ja Vapahtajakseen ratkaisevana hetkenä iankaikkisen kohtalon kannalta."
+        },
+        {
+          "id": "christianity-q5-6",
+          "type": "trueFalse",
+          "question": "Kaikki protestanttiset kirkkokunnat uskovat jumalattomien ikuiseen tietoiseen kidutukseen.",
+          "correctAnswer": "false",
+          "explanation": "Jotkin protestanttiset näkemykset sisältävät ’annihilasionismin’, jonka mukaan jumalattomat tuhoutuvat sen sijaan, että kärsisivät ikuisesti tietoisina."
+        }
+      ]
+    },
+    {
+      "id": "christianity-orthodox",
+      "title": "Itäisen ortodoksisuuden mystiikka: teoosis ja tullitalot",
+      "order": 6,
+      "content": "Itäinen ortodoksinen kristinusko tarjoaa omanlaisensa näkökulman, joka keskittyy teoosiin eli ’jumalallistumiseen’. Tämä on prosessi, jossa ihminen Jumalan armon kanssa yhteistyössä osallistuu Hänen jumalallisiin energioihinsa säilyttäen oman persoonallisuutensa. Ihminen tulee yhä enemmän Jumalan kaltaiseksi, mutta ei koskaan sulaudu Hänen olemukseensa. Taivas ymmärretään siksi jatkuvasti kasvavana osallisuutena Jumalan luomattomista energioista eikä pelkkänä maantieteellisenä paikkana. Ortodoksisen eskatologian erikoinen ja usein väärinymmärretty piirre on ’tullitalojen’ eli ’ilmatullitalojen’ käsite. Kuoleman jälkeen sielun matkan Jumalan luo kerrotaan kulkevan erilaisten ilmatilojen läpi, joita hallitsevat demoniset henkiolennot. Nämä demonit syyttävät vastikään kuollutta sielua tietyistä synneistä ja toimivat ’tullivirkailijoina’ tai ’syyttäjinä’. Enkelit puolestaan ovat läsnä puolustamassa sielua ja esittämässä sen hyviä tekoja ja rukouksia. Tämä hengellinen koettelemus ratkaisee sielun suunnan välitilaan viimeiseen tuomioon asti. Se ei ole kiirastulen kaltainen puhdistuspaikka vaan hengellinen ahdinko, jossa sielun kiintymys syntiin paljastuu ja joutuu demonisten voimien kohtaamaksi. Enkelien esirukous ja elävien rukoukset ovat ratkaisevia turvallisen kulun kannalta. Tullitalojen lopputulos vaikuttaa sielun kokemukseen yleiseen tuomioon ja ruumiin ylösnousemukseen asti, jolloin lopullinen kohtalo paljastuu.",
+      "keyTerms": [
+        "Itäinen ortodoksisuus",
+        "Teoosis",
+        "Jumalallistuminen",
+        "Tullitalot",
+        "Ilmatullitalot",
+        "Jumalalliset energiat",
+        "Viimeinen tuomio"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q6-1",
+          "type": "multipleChoice",
+          "question": "Mitä teoosis tarkoittaa itäisessä ortodoksisessa kristinuskossa?",
+          "options": [
+            "Tuhoutumista",
+            "Jumalallistumista",
+            "Jälleensyntymää",
+            "Ikuista kärsimystä"
+          ],
+          "correctAnswer": "Jumalallistumista",
+          "explanation": "Ortodoksit näkevät teoosiin eli jumalallistumisen ihmiskunnan lopullisena kohtalona."
+        },
+        {
+          "id": "christianity-q6-2",
+          "type": "multipleChoice",
+          "question": "Mikä on ’tullitalojen’ pääasiallinen tehtävä itäisessä ortodoksisuudessa?",
+          "options": [
+            "Puhdistuspaikka kiirastulen tapaan",
+            "Hengellinen koettelemus, jossa demonit syyttävät sielua ja enkelit puolustavat sitä",
+            "Odotushuone ennen taivasta",
+            "Paikka, jossa sielut valitsevat seuraavan inkarnaationsa"
+          ],
+          "correctAnswer": "Hengellinen koettelemus, jossa demonit syyttävät sielua ja enkelit puolustavat sitä",
+          "explanation": "Tullitalot ovat hengellinen koettelemus, jossa demonit syyttävät vastikään kuollutta sielua tietyistä synneistä ja enkelit puolustavat sitä, ja tämä ratkaisee sielun suunnan viimeiseen tuomioon asti."
+        },
+        {
+          "id": "christianity-q6-3",
+          "type": "multipleChoice",
+          "question": "Mitä teoosiissa tapahtuu ihmisen suhteelle Jumalaan?",
+          "options": [
+            "Ihminen sulautuu täysin Jumalan olemukseen",
+            "Ihminen tuhoutuu",
+            "Ihminen osallistuu Jumalan jumalallisiin energioihin ja säilyttää oman persoonallisuutensa",
+            "Ihmisistä tulee erillisiä jumalia"
+          ],
+          "correctAnswer": "Ihminen osallistuu Jumalan jumalallisiin energioihin ja säilyttää oman persoonallisuutensa",
+          "explanation": "Jumalan armon kanssa yhteistyössä ihminen osallistuu Hänen jumalallisiin energioihinsa säilyttäen oman persoonallisuutensa, tulee yhä enemmän Jumalan kaltaiseksi, mutta ei koskaan sulaudu Hänen olemukseensa."
+        },
+        {
+          "id": "christianity-q6-4",
+          "type": "trueFalse",
+          "question": "Itäisessä ortodoksisuudessa enkelit syyttävät vastikään kuolleita ’tullitaloissa’.",
+          "correctAnswer": "false",
+          "explanation": "Tullitaloissa demonit syyttävät vastikään kuolleita tietyistä synneistä, ja enkelit puolustavat heitä."
+        },
+        {
+          "id": "christianity-q6-5",
+          "type": "trueFalse",
+          "question": "Tullitalot ratkaisevat sielun lopullisen ja pysyvän kohtalon.",
+          "correctAnswer": "false",
+          "explanation": "Tullitalojen lopputulos vaikuttaa sielun kokemukseen yleiseen tuomioon ja ruumiin ylösnousemukseen asti, jolloin lopullinen kohtalo paljastuu."
+        },
+        {
+          "id": "christianity-q6-6",
+          "type": "trueFalse",
+          "question": "Ortodoksinen taivas ymmärretään jatkuvasti kasvavana osallisuutena Jumalan luomattomista energioista.",
+          "correctAnswer": "true",
+          "explanation": "Taivas ymmärretään jatkuvasti kasvavana osallisuutena Jumalan luomattomista energioista eikä maantieteellisenä paikkana."
+        }
+      ]
+    },
+    {
+      "id": "christianity-resurrection-judgment",
+      "title": "Yleinen ylösnousemus ja viimeinen tuomio",
+      "order": 7,
+      "content": "Lähes kaikissa kristillisissä kirkkokunnissa on perususko kuolleiden yleiseen ylösnousemukseen, joka tapahtuu ajan lopussa ennen viimeistä eli yleistä tuomiota. Tämän opin mukaan Kristuksen toisen tulemisen yhteydessä kaikki koskaan eläneet ihmiset, sekä vanhurskaat että vääryydessä eläneet, herätetään kuolleista, ja heidän fyysiset ruumiinsa yhdistyvät sieluihinsa. Vanhurskaille nämä ylösnousseet ruumiit muuttuvat ja kirkastuvat, tulevat turmeltumattomiksi ja soveltuvat ikuiseen elämään uusissa taivaissa ja uudessa maassa. Vääryydessä eläneille heidän ylösnousseet ruumiinsa ovat myös ikuisia, mutta ne on tarkoitettu ikuiseen rangaistukseen. Ylösnousemuksen jälkeen toimitetaan viimeinen tuomio. Se on julkinen ja yleismaailmallinen tuomio, jossa jokaisen yksilön elämä, myös kaikki piilossa olevat ajatukset ja teot, paljastetaan avoimesti Jumalan ja koko ihmiskunnan edessä. Se vahvistaa yksityiset tuomiot, paljastaa Jumalan tapojen oikeudenmukaisuuden ja saattaa pelastushistorian päätökseen. Vanhurskaaksi tuomitut astuvat ikuiseen elämään Jumalan läsnäolossa, kun taas vääräksi tuomitut kohtaavat ikuisen tuomion. Tuomio johtaa ’uusien taivaiden ja uuden maan’ aikaan, uudistuneeseen luomakuntaan, jossa vanhurskaus asuu ja Jumalan läsnäolo on täysin ilmeinen Hänen kansassaan. Se on Jumalan lunastussuunnitelman huipentuma.",
+      "keyTerms": [
+        "Yleinen ylösnousemus",
+        "Viimeinen tuomio",
+        "Toinen tuleminen",
+        "Uudet taivaat ja uusi maa",
+        "Kirkastetut ruumiit",
+        "Turmeltumattomuus"
+      ],
+      "xpReward": 66,
+      "questions": [
+        {
+          "id": "christianity-q7-1",
+          "type": "multipleChoice",
+          "question": "Milloin yleisen ylösnousemuksen odotetaan tapahtuvan?",
+          "options": [
+            "Heti yksilön kuoleman jälkeen",
+            "Hetkellä, jolloin ihminen tulee raskaaksi",
+            "Ajan lopussa ennen viimeistä tuomiota",
+            "Ei koskaan, se on vertauskuvallinen käsite"
+          ],
+          "correctAnswer": "Ajan lopussa ennen viimeistä tuomiota",
+          "explanation": "Kuolleiden yleinen ylösnousemus tapahtuu ajan lopussa ennen viimeistä eli yleistä tuomiota."
+        },
+        {
+          "id": "christianity-q7-2",
+          "type": "multipleChoice",
+          "question": "Mikä on viimeisen tuomion tulos vanhurskaille?",
+          "options": [
+            "Ikuinen tuomio",
+            "Jälleensyntymä",
+            "Pääsy ikuiseen elämään Jumalan läsnäolossa",
+            "Tuhoutuminen"
+          ],
+          "correctAnswer": "Pääsy ikuiseen elämään Jumalan läsnäolossa",
+          "explanation": "Vanhurskaaksi tuomitut astuvat ikuiseen elämään Jumalan läsnäolossa, kun taas vääräksi tuomitut kohtaavat ikuisen tuomion."
+        },
+        {
+          "id": "christianity-q7-3",
+          "type": "multipleChoice",
+          "question": "Millainen viimeinen tuomio on luonteeltaan?",
+          "options": [
+            "Yksityinen arvio jokaisesta sielusta",
+            "Julkinen ja yleismaailmallinen tuomio, joka paljastaa kaikki piilossa olevat ajatukset ja teot",
+            "Tuomio vain uskottomille",
+            "Symbolinen menettely ilman todellisia seurauksia"
+          ],
+          "correctAnswer": "Julkinen ja yleismaailmallinen tuomio, joka paljastaa kaikki piilossa olevat ajatukset ja teot",
+          "explanation": "Se on julkinen ja yleismaailmallinen tuomio, jossa jokaisen yksilön elämä, myös kaikki piilossa olevat ajatukset ja teot, paljastetaan avoimesti Jumalan ja koko ihmiskunnan edessä."
+        },
+        {
+          "id": "christianity-q7-4",
+          "type": "trueFalse",
+          "question": "Vain vanhurskaat herätetään kuolleista fyysisine ruumiineen.",
+          "correctAnswer": "false",
+          "explanation": "Kaikki koskaan eläneet ihmiset, sekä vanhurskaat että vääryydessä eläneet, herätetään kuolleista ja heidän fyysiset ruumiinsa yhdistyvät sieluihinsa."
+        },
+        {
+          "id": "christianity-q7-5",
+          "type": "trueFalse",
+          "question": "Vanhurskaiden ylösnousseet ruumiit muuttuvat ja kirkastuvat.",
+          "correctAnswer": "true",
+          "explanation": "Vanhurskaille ylösnousseet ruumiit muuttuvat ja kirkastuvat, tulevat turmeltumattomiksi ja soveltuvat ikuiseen elämään uusissa taivaissa ja uudessa maassa."
+        },
+        {
+          "id": "christianity-q7-6",
+          "type": "trueFalse",
+          "question": "Viimeinen tuomio on tarkoitettu kumoamaan yksityiset tuomiot.",
+          "correctAnswer": "false",
+          "explanation": "Viimeinen tuomio vahvistaa yksityiset tuomiot, paljastaa Jumalan tapojen oikeudenmukaisuuden ja saattaa pelastushistorian päätökseen."
+        }
+      ]
+    },
+    {
+      "id": "christianity-heaven-hell-interpretations",
+      "title": "Taivaan ja helvetin erilaiset tulkinnat",
+      "order": 8,
+      "content": "Vaikka taivaan ja helvetin ydinkäsitteet ovat kristinuskossa yleismaailmallisia, niiden tulkinnat ja kuvastot vaihtelevat merkittävästi kirkkokuntien ja teologisten koulukuntien välillä. Taivasta kuvataan usein taivaallisena kaupunkina, palautettuna Eedenin puutarhana tai yksinkertaisesti Jumalan välittömänä läsnäolona. Jotkut korostavat yhteisöllisiä piirteitä, toiset taas yksilöllistä hengellistä täyttymystä. Taivaan ilot ymmärretään yleisesti ylittävän maalliset nautinnot, ja ne keskittyvät hengelliseen täydellisyyteen, palvontaan ja loppumattomaan yhteyteen. Helvetin osalta tulkinnat ulottuvat kirjaimellisesta tulisesta piinasta vertauskuvalliseen tilaan, jossa on täydellinen erillisyys Jumalasta. Annihilasionismi on vähemmistön näkemys, jonka mukaan jumalattomat tuhoutuvat täysin tuomion jälkeen sen sijaan, että kärsisivät ikuisesti tietoisina. Tämä on ristiriidassa perinteisen ikuisen tietoisen kidutuksen opin kanssa, joka vahvistaa jatkuvan kärsimyksen. Universalismi on myös vähemmistönäkemys, jonka mukaan kaikki lopulta pelastuvat, vaikka tähän liittyy usein kuoleman jälkeinen puhdistus tai korjaava aika. Nämä erilaiset tulkinnat heijastavat teologisia keskusteluja jumalallisesta oikeudenmukaisuudesta, ihmisen vapaudesta ja Jumalan rakkauden luonteesta. Opetusten perimmäinen tarkoitus on kuitenkin sama: korostaa maallisen elämän, moraalisten valintojen ja uskon merkitystä iankaikkisen kohtalon määrittäjinä ja kannustaa uskovia vanhurskaaseen elämään ja Jumalan armon vastaanottamiseen.",
+      "keyTerms": [
+        "Taivaan tulkinnat",
+        "Helvetin tulkinnat",
+        "Annihilasionismi",
+        "Universalismi",
+        "Ikuinen tietoinen kidutus",
+        "Teologiset keskustelut"
+      ],
+      "xpReward": 66,
+      "questions": [
+        {
+          "id": "christianity-q8-1",
+          "type": "multipleChoice",
+          "question": "Mikä helvetin tulkinta väittää, että jumalattomat tuhoutuvat täysin tuomion jälkeen?",
+          "options": [
+            "Ikuinen tietoinen kidutus",
+            "Universalismi",
+            "Annihilasionismi",
+            "Kiirastuli"
+          ],
+          "correctAnswer": "Annihilasionismi",
+          "explanation": "Annihilasionismi on vähemmistönäkemys, jonka mukaan jumalattomat tuhoutuvat täysin tuomion jälkeen sen sijaan, että kärsisivät ikuisesti tietoisina."
+        },
+        {
+          "id": "christianity-q8-2",
+          "type": "multipleChoice",
+          "question": "Mitä universalismi yleensä väittää pelastuksesta?",
+          "options": [
+            "Vain harvat pelastuvat",
+            "Kaikki lopulta pelastuvat",
+            "Pelastus riippuu pelkästään hyvistä teoista",
+            "Pelastus saavutetaan jälleensyntymän kautta"
+          ],
+          "correctAnswer": "Kaikki lopulta pelastuvat",
+          "explanation": "Universalismi on vähemmistönäkemys, jonka mukaan kaikki lopulta pelastuvat, vaikka tähän liittyy usein kuoleman jälkeinen puhdistus tai korjaava aika."
+        },
+        {
+          "id": "christianity-q8-3",
+          "type": "multipleChoice",
+          "question": "Miten taivasta kuvataan usein kristillisessä perinteessä?",
+          "options": [
+            "Pelkästään fyysisenä paikkana, jossa on kultaisia katuja",
+            "Useina muotoina, kuten taivaallisena kaupunkina, palautettuna Eedenina tai Jumalan välittömänä läsnäolona",
+            "Yksinomaan pilvinä ja harppuina",
+            "Maallisen elämän jatkeena"
+          ],
+          "correctAnswer": "Useina muotoina, kuten taivaallisena kaupunkina, palautettuna Eedenina tai Jumalan välittömänä läsnäolona",
+          "explanation": "Taivasta kuvataan usein taivaallisena kaupunkina, palautettuna Eedenin puutarhana tai yksinkertaisesti Jumalan välittömänä läsnäolona."
+        },
+        {
+          "id": "christianity-q8-4",
+          "type": "trueFalse",
+          "question": "Kaikki kristilliset kirkkokunnat ovat yhtä mieltä helvetin kirjaimellisesta tulisesta piinasta.",
+          "correctAnswer": "false",
+          "explanation": "Tulkinnat vaihtelevat kirjaimellisesta tulisesta piinasta vertauskuvalliseen tilaan, jossa on täydellinen erillisyys Jumalasta."
+        },
+        {
+          "id": "christianity-q8-5",
+          "type": "trueFalse",
+          "question": "Taivaan iloja ymmärretään pääasiassa fyysisiksi nautinnoiksi.",
+          "correctAnswer": "false",
+          "explanation": "Taivaan ilot ymmärretään yleisesti ylittävän maalliset nautinnot, ja ne keskittyvät hengelliseen täydellisyyteen, palvontaan ja loppumattomaan yhteyteen."
+        },
+        {
+          "id": "christianity-q8-6",
+          "type": "trueFalse",
+          "question": "Nämä erilaiset tulkinnat motivoivat silti uskovia vanhurskaaseen elämään.",
+          "correctAnswer": "true",
+          "explanation": "Opetusten perimmäinen tarkoitus on korostaa maallisen elämän, moraalisten valintojen ja uskon merkitystä iankaikkisen kohtalon määrittäjinä ja kannustaa uskovia vanhurskaaseen elämään."
+        }
+      ]
+    },
+    {
+      "id": "christianity-intercession-saints",
+      "title": "Esirukous, pyhäinjäännökset ja kuoleman jälkeinen elämä",
+      "order": 9,
+      "content": "Monissa kristillisissä perinteissä, erityisesti katolisuudessa ja itäisessä ortodoksisuudessa, esirukouksella on merkittävä asema kuoleman jälkeisessä elämässä. Uskotaan, että taivaan pyhimykset, jotka ovat täydellisessä yhteydessä Jumalaan, voivat rukoilla maan päällä olevien tai kiirastulessa olevien puolesta. Tähän liittyy usein pyhimysten kunnioittaminen ja pyhäinjäännösten käyttö. Pyhäinjäännökset, kuten pyhimysten ruumiinjäännökset tai henkilökohtaiset esineet, uskotaan säilyttävän hengellisen yhteyden pyhään ihmiseen, ja niiden uskotaan voivan olla Jumalan armon kanavia tai saada aikaan ihmeitä. Vaikka pyhimyksiin turvautuminen ja pyhäinjäännösten kunnioittaminen eivät ole suoraa tietä pelastukseen, niitä pidetään keinoina tulla lähemmäksi Jumalaa niiden kautta, jotka ovat jo saavuttaneet pyhyyden. Protestanttisissa perinteissä korostetaan suoraa rukousta Jumalalle Kristuksen kautta, eikä pyhimysten esirukousta (Kristuksen lisäksi) tai pyhäinjäännösten kunnioittamista yleensä harjoiteta. Tämä ero kertoo erilaisista käsityksistä ’pyhien yhteydestä’ ja jumalallisen armon toimintatavasta. Kaikissa kristillisissä perinteissä jaetaan kuitenkin yhteinen usko siihen, että kuolema ei katkaise uskovien rakkauden ja rukouksen siteitä, eivät elävien eivätkä kuolleiden kesken, vaikka esirukouksen käytännöt eroavatkin.",
+      "keyTerms": [
+        "Pyhimysten esirukous",
+        "Pyhäinjäännökset",
+        "Pyhimysten kunnioittaminen",
+        "Katolisuus",
+        "Itäinen ortodoksisuus",
+        "Protestantismi",
+        "Pyhien yhteys"
+      ],
+      "xpReward": 66,
+      "questions": [
+        {
+          "id": "christianity-q9-1",
+          "type": "multipleChoice",
+          "question": "Mitkä kristilliset perinteet harjoittavat tyypillisesti pyhimysten esirukousta ja pyhäinjäännösten kunnioittamista?",
+          "options": [
+            "Vain protestantismi",
+            "Vain evankelikaalisuus",
+            "Katolisuus ja itäinen ortodoksisuus",
+            "Kaikki kristilliset kirkkokunnat yhtä lailla"
+          ],
+          "correctAnswer": "Katolisuus ja itäinen ortodoksisuus",
+          "explanation": "Monissa kristillisissä perinteissä, erityisesti katolisuudessa ja itäisessä ortodoksisuudessa, esirukouksella on merkittävä asema, ja se liittyy usein pyhimysten kunnioittamiseen ja pyhäinjäännöksiin."
+        },
+        {
+          "id": "christianity-q9-2",
+          "type": "multipleChoice",
+          "question": "Mitä protestanttiset perinteet korostavat rukouksen suhteen?",
+          "options": [
+            "Rukousta pyhimysten kautta vain",
+            "Suoraa rukousta Jumalalle Kristuksen kautta",
+            "Pyhäinjäännösten kunnioittamista rukouksen välineenä",
+            "Rukous ei ole tarpeen kuoleman jälkeen"
+          ],
+          "correctAnswer": "Suoraa rukousta Jumalalle Kristuksen kautta",
+          "explanation": "Protestanttisissa perinteissä korostetaan suoraa rukousta Jumalalle Kristuksen kautta, eikä pyhimysten esirukousta (Kristuksen lisäksi) tai pyhäinjäännösten kunnioittamista yleensä harjoiteta."
+        },
+        {
+          "id": "christianity-q9-3",
+          "type": "multipleChoice",
+          "question": "Mitä pyhäinjäännökset uskotaan olevan katolisessa ja ortodoksisessa perinteessä?",
+          "options": [
+            "Taikaesineitä, jotka takaavat pelastuksen",
+            "Jumalan armon kanavia, jotka voivat saada aikaan ihmeitä",
+            "Puhtaasti symbolisia esineitä ilman hengellistä voimaa",
+            "Esineitä, jotka korvaavat uskon tarpeen"
+          ],
+          "correctAnswer": "Jumalan armon kanavia, jotka voivat saada aikaan ihmeitä",
+          "explanation": "Pyhäinjäännösten uskotaan säilyttävän hengellisen yhteyden pyhään ihmiseen, ja ne voivat olla Jumalan armon kanavia tai saada aikaan ihmeitä."
+        },
+        {
+          "id": "christianity-q9-4",
+          "type": "trueFalse",
+          "question": "Pyhäinjäännöksiä pidetään katolisessa opissa suorana tienä pelastukseen.",
+          "correctAnswer": "false",
+          "explanation": "Vaikka pyhimyksiin turvautuminen ja pyhäinjäännösten kunnioittaminen eivät ole suoraa tietä pelastukseen, niitä pidetään keinoina tulla lähemmäksi Jumalaa."
+        },
+        {
+          "id": "christianity-q9-5",
+          "type": "trueFalse",
+          "question": "Taivaan pyhimykset voivat rukoilla maan päällä olevien tai kiirastulessa olevien puolesta.",
+          "correctAnswer": "true",
+          "explanation": "Uskotaan, että taivaan pyhimykset, jotka ovat täydellisessä yhteydessä Jumalaan, voivat rukoilla maan päällä olevien tai kiirastulessa olevien puolesta."
+        },
+        {
+          "id": "christianity-q9-6",
+          "type": "trueFalse",
+          "question": "Kuolema katkaisee uskovien välisen rakkauden ja rukouksen siteet kaikissa kristillisissä perinteissä.",
+          "correctAnswer": "false",
+          "explanation": "Kaikissa kristillisissä perinteissä jaetaan yhteinen usko siihen, että kuolema ei katkaise uskovien rakkauden ja rukouksen siteitä, eivät elävien eivätkä kuolleiden kesken."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "christianity-mastery",
+    "title": "Kristinuskon mestaruuskoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "christianity-mt-q1",
+        "type": "multipleChoice",
+        "question": "Mikä kristillinen perinne korostaa teoosista ihmiskunnan lopullisena kohtalona?",
+        "options": [
+          "Katolisuus",
+          "Protestantismi",
+          "Itäinen ortodoksisuus",
+          "Evankelikaalisuus"
+        ],
+        "correctAnswer": "Itäinen ortodoksisuus",
+        "explanation": "Ortodoksit näkevät teoosiin eli jumalallistumisen ihmiskunnan lopullisena kohtalona."
+      },
+      {
+        "id": "christianity-mt-q2",
+        "type": "trueFalse",
+        "question": "Katolisen opin mukaan kiirastulen sielut kärsivät Jumalan vihasta.",
+        "correctAnswer": "false",
+        "explanation": "Sielut eivät kärsi Jumalan vihasta vaan omien epätäydellisyyksiensä paljastumisesta."
+      },
+      {
+        "id": "christianity-mt-q3",
+        "type": "multipleChoice",
+        "question": "Mitä on ’autuaaksi tekevä näky’ katolisessa opissa?",
+        "options": [
+          "Näky helvetistä",
+          "Suora yhteys Jumalaan",
+          "Näkeminen aiemmista elämistä",
+          "Unenomainen tila"
+        ],
+        "correctAnswer": "Suora yhteys Jumalaan",
+        "explanation": "Autuaaksi tekevä näky eli suora yhteys Jumalaan on ihmisen olemassaolon lopullinen täyttymys."
+      },
+      {
+        "id": "christianity-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä kristillinen käsite sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Yksityinen tuomio",
+            "right": "Välitön tuomio kuoleman jälkeen"
+          },
+          {
+            "left": "Kiirastuli",
+            "right": "Puhdistuminen jumalallisen rakkauden kautta"
+          },
+          {
+            "left": "Kaksinkertainen ennaltamääräys",
+            "right": "Sielut on merkitty kirkkauteen tai kadotukseen ennen aikaa"
+          },
+          {
+            "left": "Teoosis",
+            "right": "Jumalallistuminen, osallistuminen Jumalan jumalallisiin energioihin"
+          }
+        ],
+        "correctAnswer": [
+          "Yksityinen tuomio",
+          "Välitön tuomio kuoleman jälkeen",
+          "Kiirastuli",
+          "Puhdistuminen jumalallisen rakkauden kautta",
+          "Kaksinkertainen ennaltamääräys",
+          "Sielut on merkitty kirkkauteen tai kadotukseen ennen aikaa",
+          "Teoosis",
+          "Jumalallistuminen, osallistuminen Jumalan jumalallisiin energioihin"
+        ],
+        "explanation": "Nämä käsitteet valottavat kristillisten perinteiden erilaisia lähestymistapoja kuoleman jälkeiseen elämään."
+      },
+      {
+        "id": "christianity-mt-q5",
+        "type": "multipleChoice",
+        "question": "Mikä protestanttinen käsite kuvaa sielua, joka pysyy tajuttomana ylösnousemukseen asti?",
+        "options": [
+          "Annihilasionismi",
+          "Universalismi",
+          "Sielun uni",
+          "Ennaltamääräys"
+        ],
+        "correctAnswer": "Sielun uni",
+        "explanation": "Joissakin protestanttisissa näkemyksissä sielu on tajuton kuolemasta ylösnousemukseen asti, ’sielun unta’."
+      },
+      {
+        "id": "christianity-mt-q6",
+        "type": "trueFalse",
+        "question": "Yleinen tuomio on sielun yksityinen arvio heti kuoleman jälkeen.",
+        "correctAnswer": "false",
+        "explanation": "Yleinen tuomio on julkinen ja yleismaailmallinen tuomio, joka toimitetaan ajan lopussa."
+      },
+      {
+        "id": "christianity-mt-q7",
+        "type": "multipleChoice",
+        "question": "Mikä on ’tullitalojen’ tarkoitus itäisessä ortodoksisuudessa?",
+        "options": [
+          "Paikka ansioiden keräämiseen",
+          "Hengellinen koettelemus, jossa demonit syyttävät sielua",
+          "Väliaikainen paratiisi",
+          "Lava jälleensyntymälle"
+        ],
+        "correctAnswer": "Hengellinen koettelemus, jossa demonit syyttävät sielua",
+        "explanation": "Tullitalot ovat hengellinen koettelemus, jossa demonit syyttävät vastikään kuollutta sielua tietyistä synneistä ja enkelit puolustavat sitä, ja tämä ratkaisee sielun suunnan viimeiseen tuomioon asti."
+      },
+      {
+        "id": "christianity-mt-q8",
+        "type": "matching",
+        "question": "Yhdistä kristillinen kuoleman jälkeisen elämän käsite sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Menetyksen tuska",
+            "right": "Ikuinen erillisyys Jumalasta"
+          },
+          {
+            "left": "Uudet taivaat ja uusi maa",
+            "right": "Uudistunut luomakunta, jossa vanhurskaus asuu"
+          },
+          {
+            "left": "Pyhimysten esirukous",
+            "right": "Pyhimykset taivaassa rukoilevat elävien puolesta"
+          },
+          {
+            "left": "Annihilasionismi",
+            "right": "Jumalattomat tuhoutuvat täysin tuomion jälkeen"
+          }
+        ],
+        "correctAnswer": [
+          "Menetyksen tuska",
+          "Ikuinen erillisyys Jumalasta",
+          "Uudet taivaat ja uusi maa",
+          "Uudistunut luomakunta, jossa vanhurskaus asuu",
+          "Pyhimysten esirukous",
+          "Pyhimykset taivaassa rukoilevat elävien puolesta",
+          "Annihilasionismi",
+          "Jumalattomat tuhoutuvat täysin tuomion jälkeen"
+        ],
+        "explanation": "Nämä käsitteet valottavat kristillisen kuoleman jälkeisen opin eri puolia helvetin kärsimyksestä luomakunnan lopulliseen uudistumiseen ja hengellisiin käytäntöihin."
+      }
+    ]
+  }
+}

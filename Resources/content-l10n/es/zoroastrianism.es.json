@@ -1,0 +1,715 @@
+{
+  "id": "zoroastrianism",
+  "name": "Zoroastrismo",
+  "description": "Explora la profunda escatología zoroástrica: el viaje del alma tras la muerte, el juicio cósmico en el puente Chinvat, la naturaleza temporal del infierno y la salvación universal definitiva y la renovación del mundo conocida como Frashokereti.",
+  "icon": "faravahar",
+  "color": "#FF4500",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "zoroastrianism-soul-nature",
+      "title": "La naturaleza del alma: urvan y fravashi",
+      "order": 1,
+      "content": "En el pensamiento zoroástrico, el ser humano es una entidad compuesta, en la que el cuerpo físico (tan) es una vasija temporal de varios componentes espirituales. El más central de ellos es el « urvan », o alma. Es el urvan el asiento de la conciencia, del libre albedrío y de la responsabilidad moral; es la parte del individuo que se enfrenta al juicio tras la muerte. Cada urvan va acompañado de un « fravashi », un espíritu guardián divino preexistente, o yo superior. El fravashi actúa como guía espiritual y protector a lo largo de la vida. Mientras que el urvan desciende al mundo material para combatir el mal, el fravashi permanece en el reino espiritual como modelo perfecto. Al final de la vida, el urvan justo se reúne con su fravashi y alcanza un estado de plenitud y perfección.",
+      "keyTerms": [
+        "Urvan (alma)",
+        "Fravashi (espíritu guardián)",
+        "Tan (cuerpo)",
+        "Libre albedrío",
+        "Guía espiritual"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q1-1",
+          "type": "multipleChoice",
+          "question": "¿Qué es el « urvan » en el zoroastrismo?",
+          "options": [
+            "El cuerpo físico",
+            "El espíritu guardián",
+            "El alma, responsable de las decisiones morales",
+            "Un juez celestial"
+          ],
+          "correctAnswer": "El alma, responsable de las decisiones morales",
+          "explanation": "El « urvan » es el alma, que alberga la conciencia y el libre albedrío del individuo, y que está sujeta al juicio tras la muerte."
+        },
+        {
+          "id": "zoroastrianism-q1-2",
+          "type": "trueFalse",
+          "question": "El fravashi es una parte del alma que puede ser corrompida por el mal.",
+          "correctAnswer": "false",
+          "explanation": "El fravashi es un espíritu guardián perfecto y preexistente que permanece en el reino espiritual y actúa como protector, sin descender a combatir el mal directamente."
+        },
+        {
+          "id": "zoroastrianism-q1-3",
+          "type": "multipleChoice",
+          "question": "¿Cuál es la función del fravashi?",
+          "options": [
+            "Juzgar el alma tras la muerte",
+            "Combatir el mal en el mundo material",
+            "Actuar como guía espiritual y protector",
+            "Castigar a los malhechores"
+          ],
+          "correctAnswer": "Actuar como guía espiritual y protector",
+          "explanation": "El fravashi actúa como guía espiritual y protector a lo largo de la vida, y permanece en el reino espiritual como modelo perfecto."
+        },
+        {
+          "id": "zoroastrianism-q1-4",
+          "type": "trueFalse",
+          "question": "En la creencia zoroástrica, el cuerpo humano (tan) es eterno.",
+          "correctAnswer": "false",
+          "explanation": "El cuerpo físico (tan) es una vasija temporal para varios componentes espirituales."
+        },
+        {
+          "id": "zoroastrianism-q1-5",
+          "type": "multipleChoice",
+          "question": "Al final de la vida, ¿qué le ocurre al urvan justo?",
+          "options": [
+            "Deja de existir",
+            "Se reúne con su fravashi",
+            "Se convierte en demonio",
+            "Se reencarna de inmediato"
+          ],
+          "correctAnswer": "Se reúne con su fravashi",
+          "explanation": "Al final de la vida, el urvan justo se reúne con su fravashi y alcanza un estado de plenitud y perfección."
+        },
+        {
+          "id": "zoroastrianism-q1-6",
+          "type": "trueFalse",
+          "question": "El libre albedrío es un aspecto esencial de la naturaleza del urvan.",
+          "correctAnswer": "true",
+          "explanation": "El urvan es el asiento de la conciencia, del libre albedrío y de la responsabilidad moral."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-three-day-vigil",
+      "title": "La vigilia de tres días y los rituales",
+      "order": 2,
+      "content": "El zoroastrismo presenta la muerte como una batalla decisiva en la guerra cósmica entre la Luz y la Oscuridad. Durante tres días tras la muerte, el urvan (alma) permanece ligado a la tierra, cerca del cuerpo. Durante este tiempo, el alma contempla su vida pasada. Se dice que el alma justa se sienta a la cabecera del cuerpo, canta con alegría los sagrados Gathas y saborea un anticipo del paraíso, consolada por los ángeles. En cambio, el alma malvada se agazapa a los pies, lanza lamentos de los Yasna, atormentada por visiones de sus malas acciones y por el castigo que vendrá, acosada por demonios. Durante este periodo se realizan los ritos funerarios, entre ellos la crucial ceremonia « sagdid », en la que se acerca un perro al cadáver. Se cree que la mirada del perro ahuyenta al « Druj Nasu », el demonio del cadáver, y reduce la contaminación demoníaca. Este ritual subraya la importancia de la pureza y la protección del alma que parte.",
+      "keyTerms": [
+        "Urvan",
+        "Gathas",
+        "Yasna",
+        "Sagdid",
+        "Druj Nasu",
+        "Pureza"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q2-1",
+          "type": "multipleChoice",
+          "question": "¿Cuál es la finalidad de la ceremonia « sagdid »?",
+          "options": [
+            "Guiar el alma hacia el cielo",
+            "Pesar las acciones del alma",
+            "Que la mirada de un perro ahuyente la influencia demoníaca",
+            "Llorar al difunto durante tres días"
+          ],
+          "correctAnswer": "Que la mirada de un perro ahuyente la influencia demoníaca",
+          "explanation": "En la ceremonia « sagdid » se acerca un perro al cadáver, porque se cree que su mirada repele al demonio del cadáver, el Druj Nasu."
+        },
+        {
+          "id": "zoroastrianism-q2-2",
+          "type": "trueFalse",
+          "question": "Durante tres días tras la muerte, tanto las almas justas como las malvadas experimentan paz y tranquilidad.",
+          "correctAnswer": "false",
+          "explanation": "El alma justa saborea un anticipo del paraíso, mientras que el alma malvada es atormentada por visiones del castigo que le espera."
+        },
+        {
+          "id": "zoroastrianism-q2-3",
+          "type": "multipleChoice",
+          "question": "¿Cuánto tiempo permanece el alma ligada a la tierra tras la muerte?",
+          "options": [
+            "Un día",
+            "Tres días",
+            "Siete días",
+            "Cuarenta días"
+          ],
+          "correctAnswer": "Tres días",
+          "explanation": "Durante tres días tras la muerte, el urvan (alma) permanece ligado a la tierra, cerca del cuerpo."
+        },
+        {
+          "id": "zoroastrianism-q2-4",
+          "type": "trueFalse",
+          "question": "El alma justa se sienta a los pies del cuerpo durante la vigilia de tres días.",
+          "correctAnswer": "false",
+          "explanation": "Se dice que el alma justa se sienta a la cabecera del cuerpo, mientras que el alma malvada se agazapa a los pies."
+        },
+        {
+          "id": "zoroastrianism-q2-5",
+          "type": "multipleChoice",
+          "question": "¿Qué es el « Druj Nasu »?",
+          "options": [
+            "Una oración sagrada",
+            "El demonio del cadáver",
+            "Un tipo de ofrenda",
+            "El puente hacia el cielo"
+          ],
+          "correctAnswer": "El demonio del cadáver",
+          "explanation": "El Druj Nasu es el demonio del cadáver, que provoca contaminación y debe ser ahuyentado mediante rituales."
+        },
+        {
+          "id": "zoroastrianism-q2-6",
+          "type": "trueFalse",
+          "question": "En el zoroastrismo, la muerte se considera una batalla decisiva entre la Luz y la Oscuridad.",
+          "correctAnswer": "true",
+          "explanation": "El zoroastrismo presenta la muerte como una batalla decisiva en la guerra cósmica entre la Luz y la Oscuridad."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-chinvat-bridge",
+      "title": "El puente Chinvat y la doncella Daena",
+      "order": 3,
+      "content": "Al amanecer del cuarto día, la vigilia del alma termina y el alma emprende el camino hacia el puente Chinvat (el « puente separador »), que se extiende sobre el abismo entre el mundo material y los reinos espirituales (los « Ahu » y los « Manahya »). Este puente es una prueba decisiva: se transforma según el Asha (la rectitud) del alma. Para los justos, se ensancha hasta convertirse en un camino ancho y fácil. Para los malvados, se estrecha hasta convertirse en el filo de una navaja, lo que hace imposible el paso y provoca que el alma caiga al abismo del infierno. Allí, el alma se encuentra con « Daena », la personificación de su conciencia y la suma de sus actos. Para el alma justa, Daena aparece como una doncella hermosa y fragante de quince años, que declara: « Soy tus buenos pensamientos, tus buenas palabras y tus buenas acciones ». Para el alma malvada, se manifiesta como una vieja monstruosa y de olor nauseabundo, que encarna todos sus pecados y la conduce a su perdición.",
+      "keyTerms": [
+        "Puente Chinvat",
+        "Puente separador",
+        "Daena",
+        "Asha",
+        "Conciencia personificada"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q3-1",
+          "type": "multipleChoice",
+          "question": "¿Qué le ocurre al puente Chinvat para un alma malvada?",
+          "options": [
+            "Se convierte en un camino de flores.",
+            "Desaparece por completo.",
+            "Se estrecha hasta el filo de una navaja.",
+            "Lo custodia un dragón."
+          ],
+          "correctAnswer": "Se estrecha hasta el filo de una navaja.",
+          "explanation": "Para los malvados, el puente Chinvat se estrecha hasta el filo de una navaja, lo que hace que caigan al abismo."
+        },
+        {
+          "id": "zoroastrianism-q3-2",
+          "type": "trueFalse",
+          "question": "Daena es un ángel independiente que juzga al alma según un texto sagrado.",
+          "correctAnswer": "false",
+          "explanation": "Daena es la personificación de la propia conciencia del alma y de sus acciones acumuladas, no una entidad externa."
+        },
+        {
+          "id": "zoroastrianism-q3-3",
+          "type": "multipleChoice",
+          "question": "¿Cuándo comienza el viaje del alma hacia el puente Chinvat?",
+          "options": [
+            "Inmediatamente después de la muerte",
+            "Tras un día",
+            "Al amanecer del cuarto día",
+            "Tras cuarenta días"
+          ],
+          "correctAnswer": "Al amanecer del cuarto día",
+          "explanation": "Al amanecer del cuarto día, la vigilia del alma termina y se dirige al puente Chinvat."
+        },
+        {
+          "id": "zoroastrianism-q3-4",
+          "type": "trueFalse",
+          "question": "El puente Chinvat tiene siempre la misma anchura, independientemente de la rectitud del alma.",
+          "correctAnswer": "false",
+          "explanation": "El puente se transforma según el Asha (la rectitud) del alma: se ensancha para los justos y se estrecha para los malvados."
+        },
+        {
+          "id": "zoroastrianism-q3-5",
+          "type": "multipleChoice",
+          "question": "¿Cómo se presenta Daena ante un alma justa?",
+          "options": [
+            "Como una guerrera feroz",
+            "Como una doncella hermosa y fragante de quince años",
+            "Como una anciana sabia",
+            "Como un juez celestial"
+          ],
+          "correctAnswer": "Como una doncella hermosa y fragante de quince años",
+          "explanation": "Para el alma justa, Daena aparece como una doncella hermosa y fragante de quince años."
+        },
+        {
+          "id": "zoroastrianism-q3-6",
+          "type": "trueFalse",
+          "question": "El puente Chinvat también se conoce como el « puente separador ».",
+          "correctAnswer": "true",
+          "explanation": "El puente Chinvat, el « puente separador », se extiende sobre el abismo entre los reinos material y espiritual."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-judges-destinations",
+      "title": "El tribunal divino y la balanza de la justicia",
+      "order": 4,
+      "content": "Un tribunal divino preside el juicio en el puente Chinvat. Está formado por tres grandes seres espirituales, o Yazatas. El primero es Mitra, señor de los pactos, la verdad y los contratos, que supervisa el procedimiento. El segundo es Sraosha, el Yazata de la obediencia, la disciplina y el protector del alma, que guía al alma digna a través del puente. El tercero es Rashnu, la personificación de la justicia divina. Rashnu sostiene la balanza dorada del juicio y pesa las acciones del alma. Cada pensamiento, palabra y acción de la vida se coloca en la balanza: las buenas acciones son ligeras y fragantes, mientras que las malas son pesadas y malolientes. A partir de esta pesada se determina el destino del alma. Hay tres posibilidades principales: la Casa del Canto (el Paraíso), la Casa de la Mentira (el Infierno) o el Lugar de los Mezclados.",
+      "keyTerms": [
+        "Mitra",
+        "Sraosha",
+        "Rashnu",
+        "Balanza cósmica",
+        "Yazatas"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q4-1",
+          "type": "multipleChoice",
+          "question": "¿Qué Yazata es responsable de pesar las acciones del alma en una balanza dorada?",
+          "options": [
+            "Mitra",
+            "Sraosha",
+            "Daena",
+            "Rashnu"
+          ],
+          "correctAnswer": "Rashnu",
+          "explanation": "Rashnu es el Yazata de la justicia que pesa las acciones del alma en su balanza cósmica."
+        },
+        {
+          "id": "zoroastrianism-q4-2",
+          "type": "trueFalse",
+          "question": "El papel de Sraosha es principalmente acusar al alma de su desobediencia.",
+          "correctAnswer": "false",
+          "explanation": "Sraosha es el Yazata de la obediencia y actúa como protector, guiando al alma digna a través del puente Chinvat."
+        },
+        {
+          "id": "zoroastrianism-q4-3",
+          "type": "multipleChoice",
+          "question": "¿Cuál es el papel de Mitra en el tribunal divino?",
+          "options": [
+            "Pesar las acciones del alma",
+            "Guiar a las almas a través del puente",
+            "Supervisar el procedimiento como señor de los pactos y la verdad",
+            "Castigar a los malvados"
+          ],
+          "correctAnswer": "Supervisar el procedimiento como señor de los pactos y la verdad",
+          "explanation": "Mitra, señor de los pactos, la verdad y los contratos, supervisa el procedimiento."
+        },
+        {
+          "id": "zoroastrianism-q4-4",
+          "type": "trueFalse",
+          "question": "En la balanza de Rashnu, las buenas acciones se describen como pesadas y malolientes.",
+          "correctAnswer": "false",
+          "explanation": "Las buenas acciones son ligeras y fragantes, mientras que las malas son pesadas y malolientes."
+        },
+        {
+          "id": "zoroastrianism-q4-5",
+          "type": "multipleChoice",
+          "question": "¿Cuántos destinos principales determina el tribunal divino?",
+          "options": [
+            "Dos",
+            "Tres",
+            "Cuatro",
+            "Siete"
+          ],
+          "correctAnswer": "Tres",
+          "explanation": "Hay tres posibilidades principales: la Casa del Canto (el Paraíso), la Casa de la Mentira (el Infierno) o el Lugar de los Mezclados."
+        },
+        {
+          "id": "zoroastrianism-q4-6",
+          "type": "trueFalse",
+          "question": "El tribunal divino está formado por tres Yazatas.",
+          "correctAnswer": "true",
+          "explanation": "El tribunal está formado por tres grandes seres espirituales: Mitra, Sraosha y Rashnu."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-heaven-hell",
+      "title": "Los cielos y los infiernos: realidades graduadas",
+      "order": 5,
+      "content": "El más allá zoroástrico presenta un sistema graduado de cielos e infiernos, que corresponde a la naturaleza de las acciones de cada persona. El Paraíso, conocido como « Garo Demana » o Casa del Canto, tiene varios niveles ascendentes. Los tres primeros reciben el nombre del credo fundamental zoroástrico: « Humata » (el cielo de los Buenos Pensamientos), « Hukhta » (el cielo de las Buenas Palabras) y « Hvarshta » (el cielo de las Buenas Acciones). El reino más elevado es « Anagra Raocha », el Reino de la Luz Infinita, donde las almas más justas experimentan la presencia directa de Ahura Mazda. Por el contrario, « Druj-o Demana », la Casa de la Mentira (el Infierno), también tiene niveles descendentes que reflejan estas mismas categorías: un reino para los Malos Pensamientos, otro para las Malas Palabras y otro para las Malas Acciones. Los castigos no son arbitrarios, sino que se relacionan directamente con los pecados cometidos en la tierra: el cruel experimenta la crueldad, y el mentiroso es atormentado por el engaño. Y, de forma decisiva, este infierno es un lugar temporal de purificación, no una condenación eterna.",
+      "keyTerms": [
+        "Garo Demana (Casa del Canto)",
+        "Druj-o Demana (Casa de la Mentira)",
+        "Humata, Hukhta, Hvarshta",
+        "Anagra Raocha (Luz Infinita)",
+        "Purificación temporal"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q5-1",
+          "type": "multipleChoice",
+          "question": "¿Cómo se llama el nivel más alto del cielo, la presencia directa de Ahura Mazda?",
+          "options": [
+            "Hukhta",
+            "Humata",
+            "Garo Demana",
+            "Anagra Raocha"
+          ],
+          "correctAnswer": "Anagra Raocha",
+          "explanation": "El Reino de la Luz Infinita, « Anagra Raocha », es el cielo más alto, donde las almas habitan en presencia de Ahura Mazda. Garo Demana es el nombre general del Paraíso."
+        },
+        {
+          "id": "zoroastrianism-q5-2",
+          "type": "trueFalse",
+          "question": "Los castigos en la Casa de la Mentira zoroástrica son eternos.",
+          "correctAnswer": "false",
+          "explanation": "El infierno zoroástrico es un estado temporal de purificación para los malvados; no es un lugar de condenación eterna."
+        },
+        {
+          "id": "zoroastrianism-q5-3",
+          "type": "multipleChoice",
+          "question": "¿A qué reciben nombre los tres primeros niveles del paraíso?",
+          "options": [
+            "A los tres jueces",
+            "A los elementos de la naturaleza",
+            "A los Buenos Pensamientos, las Buenas Palabras y las Buenas Acciones",
+            "A los nombres de antiguos profetas"
+          ],
+          "correctAnswer": "A los Buenos Pensamientos, las Buenas Palabras y las Buenas Acciones",
+          "explanation": "Los tres primeros reciben el nombre del credo fundamental zoroástrico: Humata, Hukhta y Hvarshta."
+        },
+        {
+          "id": "zoroastrianism-q5-4",
+          "type": "trueFalse",
+          "question": "Los castigos en el infierno son arbitrarios y no guardan relación con los pecados terrenales.",
+          "correctAnswer": "false",
+          "explanation": "Los castigos no son arbitrarios, sino que se relacionan directamente con los pecados cometidos en la tierra: el cruel experimenta la crueldad, y el mentiroso es atormentado por el engaño."
+        },
+        {
+          "id": "zoroastrianism-q5-5",
+          "type": "multipleChoice",
+          "question": "¿Qué es « Garo Demana »?",
+          "options": [
+            "El nivel más bajo del infierno",
+            "El nombre general del Paraíso o Casa del Canto",
+            "El puente del juicio",
+            "Una oración concreta"
+          ],
+          "correctAnswer": "El nombre general del Paraíso o Casa del Canto",
+          "explanation": "El Paraíso, conocido como « Garo Demana » o Casa del Canto, tiene varios niveles ascendentes."
+        },
+        {
+          "id": "zoroastrianism-q5-6",
+          "type": "trueFalse",
+          "question": "En el zoroastrismo, el infierno sirve como lugar de purificación.",
+          "correctAnswer": "true",
+          "explanation": "De forma decisiva, este infierno es un lugar temporal de purificación, no una condenación eterna."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-misvan-universal-salvation",
+      "title": "Misvan Gatu y la promesa de la salvación universal",
+      "order": 6,
+      "content": "« Misvan Gatu », el « Lugar de los Mezclados », es el destino de aquellas almas excepcionales cuyas buenas y malas acciones se equilibran a la perfección en la balanza de Rashnu. Es un reino neutro y gris de sombras, privado tanto de gozo como de tristeza. Las almas en Misvan Gatu viven en un estado de estasis espiritual, a la espera de la renovación final del mundo. La existencia de este reino, junto con la naturaleza temporal del infierno, apunta a un principio central de la escatología zoroástrica: la salvación universal. Ningún alma se pierde para siempre. El objetivo último de la creación de Ahura Mazda es la erradicación completa del mal y la redención de cada alma. Este periodo de separación y purificación es solo una fase necesaria antes de que se establezca el estado de ser final y perfecto para todas las almas.",
+      "keyTerms": [
+        "Misvan Gatu",
+        "Lugar de los Mezclados",
+        "Salvación universal",
+        "Estasis espiritual",
+        "Redención"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q6-1",
+          "type": "multipleChoice",
+          "question": "¿Quién va a Misvan Gatu?",
+          "options": [
+            "Las almas más justas",
+            "Las almas más malvadas",
+            "Las almas cuyas buenas y malas acciones están perfectamente equilibradas",
+            "Los no zoroástricos"
+          ],
+          "correctAnswer": "Las almas cuyas buenas y malas acciones están perfectamente equilibradas",
+          "explanation": "Misvan Gatu es el « Lugar de los Mezclados » para las almas cuyas acciones se equilibran a la perfección en la balanza de la justicia."
+        },
+        {
+          "id": "zoroastrianism-q6-2",
+          "type": "trueFalse",
+          "question": "El concepto de salvación universal significa que algunas almas serán aniquiladas al final de los tiempos.",
+          "correctAnswer": "false",
+          "explanation": "La salvación universal en el zoroastrismo promete que todas las almas serán finalmente redimidas y purificadas, y ninguna será aniquilada ni condenada eternamente."
+        },
+        {
+          "id": "zoroastrianism-q6-3",
+          "type": "multipleChoice",
+          "question": "¿Cuál es la naturaleza de la existencia en Misvan Gatu?",
+          "options": [
+            "Un gozo y placer extremos",
+            "Un sufrimiento y dolor terribles",
+            "Un reino neutro y gris, privado de gozo y de tristeza",
+            "Juicio y pruebas constantes"
+          ],
+          "correctAnswer": "Un reino neutro y gris, privado de gozo y de tristeza",
+          "explanation": "Es un reino neutro y gris de sombras, privado tanto de gozo como de tristeza."
+        },
+        {
+          "id": "zoroastrianism-q6-4",
+          "type": "trueFalse",
+          "question": "Las almas en Misvan Gatu esperan la renovación final del mundo.",
+          "correctAnswer": "true",
+          "explanation": "Las almas en Misvan Gatu viven en un estado de estasis espiritual, a la espera de la renovación final del mundo."
+        },
+        {
+          "id": "zoroastrianism-q6-5",
+          "type": "multipleChoice",
+          "question": "¿Cuál es el objetivo último de la creación de Ahura Mazda?",
+          "options": [
+            "Castigar eternamente a los malvados",
+            "Separar para siempre el bien y el mal",
+            "La erradicación completa del mal y la redención de cada alma",
+            "Mantener el equilibrio entre el bien y el mal"
+          ],
+          "correctAnswer": "La erradicación completa del mal y la redención de cada alma",
+          "explanation": "El objetivo último de la creación de Ahura Mazda es la erradicación completa del mal y la redención de cada alma."
+        },
+        {
+          "id": "zoroastrianism-q6-6",
+          "type": "trueFalse",
+          "question": "El periodo de separación y purificación es permanente en el zoroastrismo.",
+          "correctAnswer": "false",
+          "explanation": "Este periodo de separación y purificación es solo una fase necesaria antes de que se establezca el estado de ser final y perfecto para todas las almas."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-frashokereti",
+      "title": "Frashokereti: la renovación final",
+      "order": 7,
+      "content": "El zoroastrismo culmina en un gran acontecimiento cósmico llamado « Frashokereti », la renovación final o « hacer maravilloso » del universo. Al final de la era histórica actual, nacerá una figura salvadora definitiva, el « Saoshyant », de una virgen, a partir de la semilla del profeta Zoroastro. El Saoshyant dará paso al « Ristakhiz », la resurrección de los muertos. Todos los muertos, de todas las épocas, se levantarán de la tierra, y las familias se reunirán. Tras la resurrección llega la Gran Prueba. Un cometa o un meteorito golpeará la tierra y hará que todas sus montañas y metales se fundan en un vasto río purificador de metal fundido. Cada alma, viva o resucitada, deberá atravesar este río. Para los justos, será como un baño agradable de leche tibia. Para los malvados, será una purificación angustiosa pero definitiva, que quemará todo el pecado y la mancha que les quede. Esta prueba limpia el mundo entero y a cada alma que habita en él.",
+      "keyTerms": [
+        "Frashokereti",
+        "Saoshyant",
+        "Ristakhiz (resurrección)",
+        "Gran Prueba",
+        "Metal fundido",
+        "Purificación universal"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q7-1",
+          "type": "multipleChoice",
+          "question": "¿Qué es « Frashokereti »?",
+          "options": [
+            "La batalla final entre dioses y demonios",
+            "El nombre del infierno zoroástrico",
+            "La renovación final y el hacer maravilloso del mundo",
+            "Un libro de profecías"
+          ],
+          "correctAnswer": "La renovación final y el hacer maravilloso del mundo",
+          "explanation": "« Frashokereti » es el término para la renovación final del universo en la escatología zoroástrica."
+        },
+        {
+          "id": "zoroastrianism-q7-2",
+          "type": "trueFalse",
+          "question": "En la Gran Prueba, el río de metal fundido destruye a los malvados para siempre.",
+          "correctAnswer": "false",
+          "explanation": "El río de metal fundido es una purificación final e intensa para los malvados, no su destrucción. Resulta como un baño de leche tibia para los justos."
+        },
+        {
+          "id": "zoroastrianism-q7-3",
+          "type": "multipleChoice",
+          "question": "¿Quién es el Saoshyant?",
+          "options": [
+            "El sumo sacerdote actual",
+            "La figura salvadora definitiva, nacida de una virgen",
+            "El señor del infierno",
+            "Un demonio malvado"
+          ],
+          "correctAnswer": "La figura salvadora definitiva, nacida de una virgen",
+          "explanation": "Una figura salvadora definitiva, el « Saoshyant », nacerá de una virgen, a partir de la semilla del profeta Zoroastro."
+        },
+        {
+          "id": "zoroastrianism-q7-4",
+          "type": "trueFalse",
+          "question": "El Ristakhiz se refiere a la destrucción del mundo.",
+          "correctAnswer": "false",
+          "explanation": "El Saoshyant dará paso al « Ristakhiz », la resurrección de los muertos."
+        },
+        {
+          "id": "zoroastrianism-q7-5",
+          "type": "multipleChoice",
+          "question": "¿Cómo sentirán el río de metal fundido los justos?",
+          "options": [
+            "Como un fuego abrasador",
+            "Como un hielo frío",
+            "Como un baño agradable de leche tibia",
+            "No tendrán que atravesarlo"
+          ],
+          "correctAnswer": "Como un baño agradable de leche tibia",
+          "explanation": "Para los justos, será como un baño agradable de leche tibia."
+        },
+        {
+          "id": "zoroastrianism-q7-6",
+          "type": "trueFalse",
+          "question": "Todos los muertos de todas las épocas se levantarán durante el Ristakhiz.",
+          "correctAnswer": "true",
+          "explanation": "Todos los muertos, de todas las épocas, se levantarán de la tierra, y las familias se reunirán."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-perfected-world",
+      "title": "El mundo perfeccionado y la victoria final",
+      "order": 8,
+      "content": "Tras la Gran Prueba del metal fundido, que ha purificado a cada alma y la propia trama del mundo, se alcanza la victoria final. El Saoshyant, como agente de Ahura Mazda, ofrecerá un sacrificio final que hará inmortales a todas las almas. Angra Mainyu, el principio del mal, y todas sus fuerzas demoníacas quedarán completamente destruidas o privadas de poder para siempre, desterradas de la creación. La tierra purificada será renovada y quedará perfectamente plana y lisa, un hogar material perfecto para la humanidad perfeccionada. Todas las almas, ya purificadas y reunidas con sus fravashis, vivirán en un estado de dicha eterna, juventud y gozo en la presencia física de Ahura Mazda. En este mundo renovado no habrá más dolor, sufrimiento, hambre, sed ni muerte. La humanidad hablará una sola lengua y vivirá como una única familia en un estado de luz y bondad perpetuas, cumpliendo el plan original y perfecto de la creación.",
+      "keyTerms": [
+        "Ahura Mazda",
+        "Angra Mainyu",
+        "Inmortalidad",
+        "Tierra renovada",
+        "Dicha eterna"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q8-1",
+          "type": "multipleChoice",
+          "question": "¿Qué le ocurre a Angra Mainyu (el Mal) al final de los tiempos?",
+          "options": [
+            "Es perdonado y se une a Ahura Mazda",
+            "Se convierte en el soberano eterno del infierno",
+            "Queda completamente destruido o privado de poder para siempre",
+            "Escapa para crear un mundo nuevo y malvado"
+          ],
+          "correctAnswer": "Queda completamente destruido o privado de poder para siempre",
+          "explanation": "En la victoria final, Angra Mainyu y las fuerzas del mal son derrotados por completo y de forma permanente, y apartados de la creación."
+        },
+        {
+          "id": "zoroastrianism-q8-2",
+          "type": "trueFalse",
+          "question": "En el mundo perfeccionado, las almas existen solo como seres espirituales, sin cuerpos.",
+          "correctAnswer": "false",
+          "explanation": "El estado final incluye la resurrección del cuerpo y la renovación de la tierra física; la humanidad vivirá como seres perfeccionados en un mundo material perfeccionado."
+        },
+        {
+          "id": "zoroastrianism-q8-3",
+          "type": "multipleChoice",
+          "question": "¿Qué hace inmortales a todas las almas en los días finales?",
+          "options": [
+            "El río de metal fundido",
+            "Un sacrificio final ofrecido por el Saoshyant",
+            "La intervención directa de Ahura Mazda",
+            "La evolución natural"
+          ],
+          "correctAnswer": "Un sacrificio final ofrecido por el Saoshyant",
+          "explanation": "El Saoshyant, como agente de Ahura Mazda, ofrecerá un sacrificio final que hará inmortales a todas las almas."
+        },
+        {
+          "id": "zoroastrianism-q8-4",
+          "type": "trueFalse",
+          "question": "La tierra renovada conservará sus montañas y valles.",
+          "correctAnswer": "false",
+          "explanation": "La tierra purificada será renovada y quedará perfectamente plana y lisa."
+        },
+        {
+          "id": "zoroastrianism-q8-5",
+          "type": "multipleChoice",
+          "question": "En el mundo perfeccionado, la humanidad:",
+          "options": [
+            "Estará dividida por distintas lenguas",
+            "Vivirá en reinos separados",
+            "Hablará una sola lengua y vivirá como una única familia",
+            "Volverá a condiciones primitivas"
+          ],
+          "correctAnswer": "Hablará una sola lengua y vivirá como una única familia",
+          "explanation": "La humanidad hablará una sola lengua y vivirá como una única familia en un estado de luz y bondad perpetuas."
+        },
+        {
+          "id": "zoroastrianism-q8-6",
+          "type": "trueFalse",
+          "question": "Después de Frashokereti, seguirá existiendo la muerte en el mundo renovado.",
+          "correctAnswer": "false",
+          "explanation": "En este mundo renovado no habrá más dolor, sufrimiento, hambre, sed ni muerte."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "zoroastrianism-mastery",
+    "title": "Prueba de dominio del Zoroastrismo",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "zoroastrianism-mt-q1",
+        "type": "multipleChoice",
+        "question": "¿Cómo se llama el concepto zoroástrico de la renovación final del mundo?",
+        "options": [
+          "Ristakhiz",
+          "Frashokereti",
+          "Garo Demana",
+          "Sagdid"
+        ],
+        "correctAnswer": "Frashokereti",
+        "explanation": "Frashokereti es el « hacer maravilloso » del universo, la culminación de la historia cósmica en el zoroastrismo."
+      },
+      {
+        "id": "zoroastrianism-mt-q2",
+        "type": "trueFalse",
+        "question": "En el zoroastrismo, la conciencia propia del alma, Daena, se le aparece en el puente Chinvat.",
+        "correctAnswer": "true",
+        "explanation": "Daena, la conciencia personificada del alma, aparece como una doncella hermosa o como una vieja horrenda según las acciones de su vida."
+      },
+      {
+        "id": "zoroastrianism-mt-q3",
+        "type": "multipleChoice",
+        "question": "El espíritu guardián divino preexistente que acompaña a cada alma se llama:",
+        "options": [
+          "Urvan",
+          "Saoshyant",
+          "Asha",
+          "Fravashi"
+        ],
+        "correctAnswer": "Fravashi",
+        "explanation": "El fravashi es el espíritu guardián perfecto que actúa como guía y protector del urvan (alma)."
+      },
+      {
+        "id": "zoroastrianism-mt-q4",
+        "type": "matching",
+        "question": "Relaciona cada concepto zoroástrico con su descripción:",
+        "pairs": [
+          {
+            "left": "Puente Chinvat",
+            "right": "El puente separador donde comienza el juicio."
+          },
+          {
+            "left": "Rashnu",
+            "right": "El Yazata de la justicia que pesa las acciones."
+          },
+          {
+            "left": "Saoshyant",
+            "right": "El salvador definitivo que resucita a los muertos."
+          },
+          {
+            "left": "Misvan Gatu",
+            "right": "El « Lugar de los Mezclados » para las almas equilibradas."
+          }
+        ],
+        "correctAnswer": [
+          "Puente Chinvat",
+          "El puente separador donde comienza el juicio.",
+          "Rashnu",
+          "El Yazata de la justicia que pesa las acciones.",
+          "Saoshyant",
+          "El salvador definitivo que resucita a los muertos.",
+          "Misvan Gatu",
+          "El « Lugar de los Mezclados » para las almas equilibradas."
+        ],
+        "explanation": "Estos son conceptos centrales de la escatología zoroástrica."
+      },
+      {
+        "id": "zoroastrianism-mt-q5",
+        "type": "trueFalse",
+        "question": "El infierno zoroástrico, Druj-o Demana, es un lugar de condenación eterna para los malvados.",
+        "correctAnswer": "false",
+        "explanation": "La Casa de la Mentira es un lugar temporal de purificación, ya que el zoroastrismo promete la salvación universal de todas las almas."
+      },
+      {
+        "id": "zoroastrianism-mt-q6",
+        "type": "multipleChoice",
+        "question": "Los tres cielos que conducen a la presencia de Ahura Mazda reciben su nombre de qué principio?",
+        "options": [
+          "Los elementos sagrados: Fuego, Agua y Tierra",
+          "Los tres jueces: Mitra, Sraosha y Rashnu",
+          "El credo: Buenos Pensamientos, Buenas Palabras y Buenas Acciones",
+          "Las estaciones: primavera, verano y otoño"
+        ],
+        "correctAnswer": "El credo: Buenos Pensamientos, Buenas Palabras y Buenas Acciones",
+        "explanation": "Los tres primeros niveles del Paraíso son Humata (Buenos Pensamientos), Hukhta (Buenas Palabras) y Hvarshta (Buenas Acciones)."
+      }
+    ]
+  }
+}

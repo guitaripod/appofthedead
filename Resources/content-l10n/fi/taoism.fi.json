@@ -1,0 +1,712 @@
+{
+  "id": "taoism",
+  "name": "Taoismi",
+  "description": "Tutustu taolaiseen näkemykseen kuolemasta luonnollisena muutoksena jin ja jangin ikuisessa tanssissa, useiden sielujen hajoamiseen sekä pyrkimykseen kuolemattomuuteen tai paluuseen Taoon.",
+  "icon": "yin_yang",
+  "color": "#000000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "taoism-intro",
+      "title": "Taoismi: paluu lähteelle ja sielujen hajoaminen",
+      "order": 1,
+      "content": "Taoismi pitää kuolemaa luonnollisena muutoksena jin ja jangin ikuisessa tanssissa. Se on hajoamisen ja uudelleen yhdistymisen prosessi eikä äkillinen loppu. Ihmisen ruumiin uskotaan koostuvan monimutkaisesta elinvoimien, erityisesti ”qi”, vuorovaikutuksesta, ja qi hajoaa kuoleman yhteydessä. Tarkemmin sanottuna ruumiin uskotaan sisältävän useita sieluja, jotka hajoavat eri tavoin. ”Hun”-sielut (kolme eetteristä, jangin puolta) liittyvät tietoisuuteen, älyyn ja persoonallisuuteen. Niiden uskotaan nousevan kuoleman jälkeen taivasta kohti ja jatkavan olemassaoloaan taivaallisissa todellisuuksissa. ”Po”-sielut (seitsemän ruumiillista, jinin puolta) sen sijaan ovat sidoksissa fyysiseen ruumiiseen ja sen aistimuksiin. Niiden sanotaan vajoavan maata kohti, elävöittävän ruumista ja muuttuvan mahdollisesti häiritseviksi, jos niitä ei käsitellä asianmukaisilla hautajaisriiteillä. Tämä sielujen hajoamisen monimutkainen käsitys on taolaisten hautajaiskäytäntöjen perusta. Niiden tarkoitus on varmistaa po-sielujen rauhallinen lepo, jotta ne eivät muutu levottomiksi hengiksi, ja samalla auttaa hun-sieluja nousemaan ja pääsemään sujuvasti määränpäänsä taivaallisiin asuinsijoihin. Jin ja jangin tasapaino on tärkeää jo kuolemassakin, sillä se ohjaa näiden sielunosien oikeaa hajoamista ja siirtymistä.",
+      "keyTerms": [
+        "Jin ja jang",
+        "Hun-sielut",
+        "Po-sielut",
+        "Qi",
+        "Tao",
+        "Sielujen hajoaminen",
+        "Hautajaisriitit"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q1-1",
+          "type": "multipleChoice",
+          "question": "Miten taolaisuus pääasiassa näkee kuoleman?",
+          "options": [
+            "Rangaistuksena",
+            "Olemassaolon loppuna",
+            "Luonnollisena muutoksena jin ja jangin sisällä",
+            "Moraalisena tuomiona"
+          ],
+          "correctAnswer": "Luonnollisena muutoksena jin ja jangin sisällä",
+          "explanation": "Taolaisuus pitää kuolemaa luonnollisena muutoksena jin ja jangin ikuisessa tanssissa."
+        },
+        {
+          "id": "taoism-q1-2",
+          "type": "trueFalse",
+          "question": "Hun-sielujen katsotaan olevan ruumiillisia osia, jotka vajoavat maata kohti kuoleman jälkeen.",
+          "correctAnswer": "false",
+          "explanation": "Hun-sielut (kolme eetteristä osaa) nousevat taivasta kohti, kun taas po-sielut (seitsemän ruumiillista osaa) vajoavat maata kohti."
+        },
+        {
+          "id": "taoism-q1-3",
+          "type": "multipleChoice",
+          "question": "Mikä on po-sielujen osalta laajojen hautajaisriittien tarkoitus?",
+          "options": [
+            "Lähettää ne korkeampaan taivaaseen",
+            "Varmistaa niiden rauhallinen lepo ja estää niitä muuttumasta häiritseviksi",
+            "Ajaa ne välittömästi jälleensyntymään",
+            "Antaa niiden sulautua hun-sieluihin"
+          ],
+          "correctAnswer": "Varmistaa niiden rauhallinen lepo ja estää niitä muuttumasta häiritseviksi",
+          "explanation": "Hautajaisriitit pyrkivät pitämään po-sielut rauhallisina ja auttamaan samalla hun-sielujen nousua."
+        },
+        {
+          "id": "taoism-q1-4",
+          "type": "trueFalse",
+          "question": "Taolaisen uskon mukaan ihmisellä on vain yksi sielu.",
+          "correctAnswer": "false",
+          "explanation": "Ruumiin uskotaan sisältävän useita sieluja, jotka hajoavat eri tavoin: hun-sieluja ja po-sieluja."
+        },
+        {
+          "id": "taoism-q1-5",
+          "type": "multipleChoice",
+          "question": "Kuinka monta hun-sielua ja po-sielua ihmisellä on?",
+          "options": [
+            "Yksi hun ja yksi po",
+            "Kolme hunia ja seitsemän poa",
+            "Seitsemän hunia ja kolme poa",
+            "Viisi kumpaakin"
+          ],
+          "correctAnswer": "Kolme hunia ja seitsemän poa",
+          "explanation": "Hun-sieluja on kolme eetterisessä, jangin puolella, ja po-sieluja seitsemän ruumiillisessa, jinin puolella."
+        },
+        {
+          "id": "taoism-q1-6",
+          "type": "trueFalse",
+          "question": "Hun-sielut liittyvät tietoisuuteen, älyyn ja persoonallisuuteen.",
+          "correctAnswer": "true",
+          "explanation": "Hun-sielut liittyvät tietoisuuteen, älyyn ja persoonallisuuteen, ja niiden uskotaan nousevan taivasta kohti kuoleman jälkeen."
+        }
+      ]
+    },
+    {
+      "id": "taoism-realms",
+      "title": "Taolainen tuonpuoleisen maantiede: taivaat, vankilat ja oikeus",
+      "order": 2,
+      "content": "Taolainen tuonpuoleisen maantiede on rikas ja monimutkainen, ja se sisältää lukuisia sielujen määränpäitä. Taivaalliset todellisuudet eli kolmekymmentäkuusi taivasta sijaitsevat maallisen tason yläpuolella. Kutakin tasoa hallitsevat erilaiset taivaalliset jumalat, kuten Jadekeisari ja Kolme puhdasta olentoa. Nämä taivaat eivät ole pelkästään fyysisiä paikkoja vaan korkeamman hengellisen olemassaolon tiloja. Sielut nousevat niihin hyveensä, kehittymisensä ja elämänsä aikana kertyneiden hengellisten ansioidensa mukaan. Korkeimmat taivaat ylittävät muodon ja ovat puhtaan qin (kosmisen energian) ja valon todellisuuksia, jotka ovat varattuja kaikkein täydellisimmille kuolemattomille ja valaistuneille olennoille. Nouseviin taivaisiin verrattuna maan alla sijaitsevat maanalaiset vankilat eli Dizang Wangin alamaailma, joita kuvataan yleensä kahdeksantoista tasona. Ne eivät vastaa länsimaista käsitystä ikuisesta kadotuksesta. Ne ovat puhdistumisen, moraalisen oikaisun ja tilapäisen rangaistuksen paikkoja sieluille, joita painaa kielteinen karma. Täällä sielut kokevat erilaisia koetuksia ja oppitunteja puhdistuakseen epäpuhtauksistaan ennen uudelleensyntymistä. Yama-kuningas, hahmo, jonka alkuperä on buddhalaisessa mytologiassa mutta joka on täysin integroitunut taolaiseen kosmologiaan, johtaa tuomiota näissä maanalaisissa vankiloissa ja valvoo ansioiden ja syntien tarkkaa kirjanpitoa. Sieluja tuomitaan niiden tekojen mukaan, ja niiden kokemukset näissä todellisuuksissa ovat suoraan verrannollisia karmaiseen velkaan. Näin varmistetaan kattava jumalallisen oikeudenmukaisuuden ja moraalisen tilityksen järjestelmä ennen seuraavaa jälleensyntymää.",
+      "keyTerms": [
+        "Taivaalliset todellisuudet",
+        "Kolmekymmentäkuusi taivasta",
+        "Maanalaiset vankilat",
+        "Yama-kuningas",
+        "Jadekeisari",
+        "Kolme puhdasta olentoa",
+        "Qi",
+        "Viljely",
+        "Puhdistuminen",
+        "Karmaiset velat"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q2-1",
+          "type": "multipleChoice",
+          "question": "Kuinka monta tasoa taivaallisilla taivailla on taolaisuudessa?",
+          "options": [
+            "Kaksitoista",
+            "Kahdeksantoista",
+            "Kolmekymmentäkuusi",
+            "Seitsemänkymmentäkaksi"
+          ],
+          "correctAnswer": "Kolmekymmentäkuusi",
+          "explanation": "Taivaalliset todellisuudet: kolmekymmentäkuusi taivasta sijaitsee maan yläpuolella."
+        },
+        {
+          "id": "taoism-q2-2",
+          "type": "trueFalse",
+          "question": "Taolaiset ”maanalaiset vankilat” ovat ikuisen kadotuksen paikkoja.",
+          "correctAnswer": "false",
+          "explanation": "Maan alla on kahdeksantoista tasoa (ei aivan helvettejä), joissa sielut puhdistuvat ennen jälleensyntymistä."
+        },
+        {
+          "id": "taoism-q2-3",
+          "type": "multipleChoice",
+          "question": "Kuka valvoo tuomiota taolaisissa maanalaisissa vankiloissa?",
+          "options": [
+            "Jadekeisari",
+            "Yama-kuningas",
+            "Kolme puhdasta olentoa",
+            "Penglai"
+          ],
+          "correctAnswer": "Yama-kuningas",
+          "explanation": "Yama-kuningas valvoo tuomiota näissä vankiloissa."
+        },
+        {
+          "id": "taoism-q2-4",
+          "type": "trueFalse",
+          "question": "Korkeimmat taivaalliset taivaat ovat fyysisiä paikkoja, joissa on kiinteitä rakennelmia.",
+          "correctAnswer": "false",
+          "explanation": "Korkeimmat taivaat ylittävät muodon ja ovat puhtaan qin (energian) todellisuuksia."
+        },
+        {
+          "id": "taoism-q2-5",
+          "type": "multipleChoice",
+          "question": "Kuinka monta tasoa maanalaisilla vankiloilla yleensä kuvataan taolaisuudessa olevan?",
+          "options": [
+            "Yhdeksän",
+            "Kaksitoista",
+            "Kahdeksantoista",
+            "Kolmekymmentäkuusi"
+          ],
+          "correctAnswer": "Kahdeksantoista",
+          "explanation": "Maan alla sijaitsevat maanalaiset vankilat, eli Dizang Wangin alamaailma, kuvataan yleensä kahdeksantoista tasona."
+        },
+        {
+          "id": "taoism-q2-6",
+          "type": "trueFalse",
+          "question": "Sielut nousevat korkeampiin taivaisiin pelkän varallisuutensa perusteella.",
+          "correctAnswer": "false",
+          "explanation": "Sielut nousevat hyveidensä, kehittymisensä ja hengellisten ansioidensa perusteella."
+        }
+      ]
+    },
+    {
+      "id": "taoism-immortal-realms",
+      "title": "Kuolemattomien todellisuudet, alkemia ja pitkäikäisyyden tavoittelu",
+      "order": 3,
+      "content": "Niille, jotka saavuttavat taolaisuudessa harvinaisen kuolemattomuuden tilan, tavanomaiset jälleensyntymän ja puhdistumisen kierteet jäävät taakse. Nämä saavutetut kuolemattomat (xian) eivät yksinkertaisesti kuole vaan muuttuvat, ja he asuvat tietyissä, usein myyttisissä paikoissa. Esimerkkejä ovat Penglai, legendaarinen kelluva saari itämerellä, Kunlun, länsimainen kosminen vuori, jossa asuu Lännen kuningatar, sekä piilotetut luolat ja paratiisit pyhillä vuorilla. Jotkut saavuttavat jopa korkeimman hengellisen transsendenssin ja sulautuvat takaisin Taoon. Kuolemattomuuden tavoittelu on taolaisen harjoituksen keskeinen teema, ja se toteutuu ensisijaisesti sisäisen alkemian (neidan) kautta. Se tarkoittaa ”kultaisen eliksiirin” (jindan) viljelemistä kehossa intensiivisen meditaation, hengitysharjoitusten (qigong) ja joskus seksuaalisten harjoitusten avulla. Tavoitteena on puhdistaa ja muuttaa elämän ydinvoima (jing), elinvoima (qi) ja henki (shen) hengelliseksi alkiöksi, mikä johtaa fyysiseen ja hengelliseen transsendenssiin. Historiallisesti ulkoinen alkemia (waidan) pyrki löytämään kirjaimellisen kuolemattomuuden juomia tai eliksiirejä, joissa käytettiin mineraaleja kuten elohopeaa ja sinopelia. Ironista kyllä, nämä vaaralliset seokset johtivat usein monien keisarien ja harjoittajien ennenaikaiseen kuolemaan elohopeamyrkytyksen vuoksi. Tämä osoittaa, kuinka vaarallista on ymmärtää hengelliset tavoitteet pelkästään fyysisinä. Ajan myötä painopiste siirtyi ulkoisesta sisäiseen alkemiaan, sillä todellinen kuolemattomuus tunnustettiin Taon kanssa sopusoinnussa olevaksi hengelliseksi tilaksi, joka ylittää kuolevaisen ruumiin rajat.",
+      "keyTerms": [
+        "Kuolemattomien todellisuudet",
+        "Penglai",
+        "Kunlun",
+        "Sisäinen alkemia",
+        "Kultainen eliksiiri",
+        "Ulkoinen alkemia",
+        "Xian",
+        "Qi",
+        "Jing",
+        "Shen"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q3-1",
+          "type": "multipleChoice",
+          "question": "Mitä ”sisäinen alkemia” on taolaisuudessa?",
+          "options": [
+            "Lyijyn muuttamista kullaksi",
+            "Kultaisen eliksiirin viljelemistä kehossa meditaation ja hengitysharjoitusten avulla",
+            "Kuolemattomuusjuomien keittämistä mineraaleista",
+            "Muinaisten tekstien tutkimista salaisuuksien löytämiseksi"
+          ],
+          "correctAnswer": "Kultaisen eliksiirin viljelemistä kehossa meditaation ja hengitysharjoitusten avulla",
+          "explanation": "Sisäinen alkemia viljelee kehon sisäistä kultaista eliksiiriä meditaation, hengitysharjoitusten ja joskus seksuaalisten harjoitusten avulla."
+        },
+        {
+          "id": "taoism-q3-2",
+          "type": "trueFalse",
+          "question": "Ulkoinen alkemia johti aina onnistuneeseen fyysiseen kuolemattomuuteen.",
+          "correctAnswer": "false",
+          "explanation": "Ulkoinen alkemia pyrki kirjaimelliseen kuolemattomuuden juomaan, ja ironisesti se tappoi monia keisareita elohopeamyrkytyksen vuoksi."
+        },
+        {
+          "id": "taoism-q3-3",
+          "type": "multipleChoice",
+          "question": "Mikä seuraavista on taolaisuuden legendaarinen kuolemattomien todellisuus?",
+          "options": [
+            "Mount Everest",
+            "Penglai",
+            "Hades",
+            "Atlantis"
+          ],
+          "correctAnswer": "Penglai",
+          "explanation": "Saavutetut kuolemattomat ylittävät tavanomaiset kuoleman jälkeiset kierteet ja asuvat tietyissä paikoissa, kuten Penglaissa, itämerellä kelluvassa saaressa."
+        },
+        {
+          "id": "taoism-q3-4",
+          "type": "multipleChoice",
+          "question": "Mikä on sisäisen alkemian ensisijainen tavoite taolaisuudessa?",
+          "options": [
+            "Varallisuuden kerääminen",
+            "Hengellinen transsendenssi ja sopusointu Taon kanssa",
+            "Elämän pidentäminen loputtomiin fyysisin keinoin",
+            "Sään hallitseminen"
+          ],
+          "correctAnswer": "Hengellinen transsendenssi ja sopusointu Taon kanssa",
+          "explanation": "Painopiste siirtyi ajan myötä ulkoisesta sisäiseen alkemiaan, koska todellisen kuolemattomuuden tunnustettiin olevan Taon kanssa sopusoinnussa oleva hengellinen tila."
+        },
+        {
+          "id": "taoism-q3-5",
+          "type": "trueFalse",
+          "question": "Xian ovat taolaisuudessa saavutettuja kuolemattomia.",
+          "correctAnswer": "true",
+          "explanation": "Nämä saavutetut kuolemattomat (xian) eivät yksinkertaisesti kuole vaan muuttuvat."
+        },
+        {
+          "id": "taoism-q3-6",
+          "type": "multipleChoice",
+          "question": "Mitkä ovat kolme sisäisessä alkemiassa muunnettavaa ydinvoimaa?",
+          "options": [
+            "Keho, mieli ja sielu",
+            "Jing (ydinvoima), qi (energia) ja shen (henki)",
+            "Maa, vesi ja tuli",
+            "Menneisyys, nykyisyys ja tulevaisuus"
+          ],
+          "correctAnswer": "Jing (ydinvoima), qi (energia) ja shen (henki)",
+          "explanation": "Tavoitteena on puhdistaa ja muuttaa elämän ydinvoima (jing), elinvoima (qi) ja henki (shen) hengelliseksi alkiöksi."
+        }
+      ]
+    },
+    {
+      "id": "taoism-return-to-tao",
+      "title": "Korkein ihanne: paluu Taoon ja vapautunut olemassaolo",
+      "order": 4,
+      "content": "Taolaisuuden korkein ihanne on paluu Taoon, ultimaattinen vapautuminen, joka ylittää henkilökohtaisen selviytymisen ja yksilöllisen kuolemattomuuden. Tämä syvällinen filosofinen käsite tarkoittaa, että yksilöllinen olemassaolo, sen ohikiitävine ilo ja suru, on aina ollut jollain tavalla harhaa, tilapäinen ilmentymä rajattoman ja ikuisen Taon sisällä. Kuten aalto, joka huomaa aina olleensa erottamaton osa valtamerta, valaistunut taolainen kohtaa kuoleman ei lopetuksena vaan tietoisena paluuna erottelemattomaan lähteeseen, josta hän ei koskaan todella erkaantunut. Tämä lopullinen tila merkitsee vapautumista yksilöllisen olemassaolon kierteestä, karman virrasta ja jälleensyntymän tarpeesta. Se on täydellinen sulautuminen maailmankaikkeuden yleiseen energian ja tietoisuuden virtaan ja yhtyminen todellisuuden perustavaan periaatteeseen. Tämä sulautuminen ei merkitse länsimaisessa mielessä identiteetin menettämistä, vaan tietoisuuden laajenemista kattamaan koko Tao. Se on lopullinen vapaus kärsimyksestä ja kiintymyksestä, täydellisen sopusoinnun ja yhteyden tila kosmoksen taustalla olevien kuvioiden kanssa, ja se on hengellisen viljelyn huipentuma.",
+      "keyTerms": [
+        "Paluu Taoon",
+        "Harhamainen olemassaolo",
+        "Yleinen virta",
+        "Vapautuminen",
+        "Kosminen Tao",
+        "Hengellinen viljely",
+        "Sulautuminen lähteeseen"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q4-1",
+          "type": "multipleChoice",
+          "question": "Mitä ”paluu Taoon” ensisijaisesti merkitsee?",
+          "options": [
+            "Henkilökohtaista selviytymistä kuoleman jälkeen",
+            "Jälleensyntymistä korkeampaan muotoon",
+            "Tunnustamista, että yksilöllinen olemassaolo oli aina harhaa, ja sulautumista lähteeseen",
+            "Tietyn taivaan saavuttamista"
+          ],
+          "correctAnswer": "Tunnustamista, että yksilöllinen olemassaolo oli aina harhaa, ja sulautumista lähteeseen",
+          "explanation": "Korkein ihanne on paluu Taoon, ei henkilökohtainen selviytyminen, vaan tunnustaminen siitä, että yksilöllinen olemassaolo oli aina harhaa."
+        },
+        {
+          "id": "taoism-q4-2",
+          "type": "trueFalse",
+          "question": "Taolaisuuden lopullinen tavoite on saavuttaa henkilökohtainen kuolemattomuus taivaallisessa todellisuudessa, erillään Taosta.",
+          "correctAnswer": "false",
+          "explanation": "Korkein ihanne on paluu Taoon, ei henkilökohtainen selviytyminen tai yksilöllinen kuolemattomuus."
+        },
+        {
+          "id": "taoism-q4-3",
+          "type": "multipleChoice",
+          "question": "Miten ”sulautuminen yleiseen virtaan” ymmärretään taolaisuudessa?",
+          "options": [
+            "Kaiken identiteetin menettämisenä",
+            "Tietoisuuden laajenemisena kattamaan koko Tao",
+            "Väliaikaisena tilana ennen jälleensyntymää",
+            "Uuden fyysisen ruumiin saamisena"
+          ],
+          "correctAnswer": "Tietoisuuden laajenemisena kattamaan koko Tao",
+          "explanation": "Tämä sulautuminen ei merkitse identiteetin menettämistä länsimaisessa mielessä, vaan tietoisuuden laajenemista kattamaan koko Tao."
+        },
+        {
+          "id": "taoism-q4-4",
+          "type": "trueFalse",
+          "question": "Paluu Taoon tarkoittaa tietoisuuden täydellistä tuhoutumista.",
+          "correctAnswer": "false",
+          "explanation": "Kyse on täydellisestä sulautumisesta maailmankaikkeuden energian ja tietoisuuden virtaan, jossa yhtyy kaiken todellisuuden perustavaan periaatteeseen."
+        },
+        {
+          "id": "taoism-q4-5",
+          "type": "multipleChoice",
+          "question": "Mitä aallon ja valtameren vertaus taolaisuudessa havainnollistaa?",
+          "options": [
+            "Hukkumisen vaaraa",
+            "Veden väliaikaista luonnetta",
+            "Yksilöllisen olemassaolon olevan tilapäisesti erillään ikuisesta Taosta",
+            "Veneiden tarvetta tuonpuoleisessa"
+          ],
+          "correctAnswer": "Yksilöllisen olemassaolon olevan tilapäisesti erillään ikuisesta Taosta",
+          "explanation": "Kuten aalto, joka huomaa aina olleensa erottamaton osa valtamerta, valaistunut taolainen kohtaa kuoleman tietoisena paluuna erottelemattomaan lähteeseen."
+        },
+        {
+          "id": "taoism-q4-6",
+          "type": "trueFalse",
+          "question": "Paluu Taoon merkitsee vapautumista yksilöllisen olemassaolon kierteestä.",
+          "correctAnswer": "true",
+          "explanation": "Tämä lopullinen tila merkitsee vapautumista yksilöllisen olemassaolon kierteestä, karman virrasta ja jälleensyntymän tarpeesta."
+        }
+      ]
+    },
+    {
+      "id": "taoism-ancestor-veneration",
+      "title": "Esi-isien kunnioitus ja kunnioittava kuuliaisuus tuonpuoleisessa",
+      "order": 5,
+      "content": "Esi-isien kunnioittaminen on taolaisen harjoituksen kulmakivi. Se on kiinteästi sidoksissa uskomuksiin tuonpuoleisesta ja sekä elävien että kuolleiden hyvinvointiin. Se on ilmaus kunnioittavasta kuuliaisuudesta (xiao), joka on kiinalaisessa kulttuurissa keskeinen hyve. Uskotaan, että vainajat esi-isät jatkavat olemassaoloaan hengellisessä todellisuudessa ja voivat vaikuttaa jälkeläistensä onneen. Asianmukaiset hautajaisriitit, säännölliset uhrilahjat ja kunnioittava muistaminen takaavat esi-isien mukavuuden ja hyvinvoinnin henkimaailmassa. Vastineeksi esi-isien uskotaan antavan elävälle suvulleen siunauksia, suojelusta ja vaurautta. Jos esi-isiä laiminlyödään tai heidän henkiään häiritään, esimerkiksi virheellisen hautauksen tai uhrilahjojen puutteen vuoksi, he voivat muuttua pahantahtoisiksi hengiksi ja tuoda suvulleen onnettomuutta. Tämä vastavuoroinen suhde korostaa jatkuvaa ja toisistaan riippuvaa yhteyttä elävien ja kuolleiden välillä. Tuonpuoleinen ei ole kaukainen ja irrallinen todellisuus vaan aktiivinen osa suvun ja kosmisen järjestyksen kokonaisuutta. Uhrilahjoihin kuuluu usein ruokaa, suitsukkeita, paperirahaa ja muita symbolisia esineitä, jotka poltetaan, jotta ne siirtyvät henkimaailmaan esi-isien käyttöön. Näin varmistetaan, että heidän tarpeensa täyttyvät nykyisessä olemassaolossaan.",
+      "keyTerms": [
+        "Esi-isien kunnioitus",
+        "Kunnioittava kuuliaisuus (xiao)",
+        "Uhrilahjat",
+        "Vastavuoroinen suhde",
+        "Pahantahtoiset henget",
+        "Henkimaailma",
+        "Hautajaisriitit"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q5-1",
+          "type": "multipleChoice",
+          "question": "Mitä kunnioittava kuuliaisuus (xiao) ilmenee taolaisissa tuonpuoleisen käytännöissä?",
+          "options": [
+            "Esi-isien jättämisessä huomiotta kuoleman jälkeen",
+            "Esi-isien kunnioittamisena ja asianmukaisina hautajaisriitteinä",
+            "Pelkkänä keskittymisenä henkilökohtaiseen kuolemattomuuteen",
+            "Vainajien henkien taisteluna"
+          ],
+          "correctAnswer": "Esi-isien kunnioittamisena ja asianmukaisina hautajaisriitteinä",
+          "explanation": "Esi-isien kunnioittaminen on taolaisen harjoituksen kulmakivi, ja se on ilmaus kunnioittavasta kuuliaisuudesta (xiao)."
+        },
+        {
+          "id": "taoism-q5-2",
+          "type": "trueFalse",
+          "question": "Taolaisen uskon mukaan laiminlyödyt esi-isät voivat tuoda jälkeläisilleen onnea.",
+          "correctAnswer": "false",
+          "explanation": "Jos esi-isiä laiminlyödään tai heidän henkiään häiritään, he voivat muuttua pahantahtoisiksi hengiksi ja tuoda suvulle onnettomuutta."
+        },
+        {
+          "id": "taoism-q5-3",
+          "type": "multipleChoice",
+          "question": "Minkälaisia uhrilahjoja esi-isille tavallisesti tehdään taolaisuudessa?",
+          "options": [
+            "Pelkästään kultaa ja jalokiviä",
+            "Ruokaa, suitsukkeita ja paperirahaa",
+            "Eläviä eläimiä",
+            "Harvinaisia kirjoja"
+          ],
+          "correctAnswer": "Ruokaa, suitsukkeita ja paperirahaa",
+          "explanation": "Uhrilahjoihin kuuluu usein ruokaa, suitsukkeita, paperirahaa ja muita symbolisia esineitä, jotka poltetaan niiden siirtämiseksi henkimaailmaan."
+        },
+        {
+          "id": "taoism-q5-4",
+          "type": "trueFalse",
+          "question": "Elävien ja kuolleiden välinen suhde on taolaisuudessa yksisuuntainen.",
+          "correctAnswer": "false",
+          "explanation": "Tämä vastavuoroinen suhde korostaa jatkuvaa ja toisistaan riippuvaa yhteyttä elävien ja kuolleiden välillä."
+        },
+        {
+          "id": "taoism-q5-5",
+          "type": "multipleChoice",
+          "question": "Mitä esi-isät antavat vastineeksi asianmukaisesta kunnioituksesta?",
+          "options": [
+            "Ei mitään, he ovat täysin irrallaan",
+            "Kirouksia ja onnettomuutta",
+            "Siunauksia, suojelua ja vaurautta",
+            "Välitöntä jälleensyntymää"
+          ],
+          "correctAnswer": "Siunauksia, suojelua ja vaurautta",
+          "explanation": "Vastineeksi esi-isien uskotaan antavan elävälle suvulleen siunauksia, suojelusta ja vaurautta."
+        },
+        {
+          "id": "taoism-q5-6",
+          "type": "trueFalse",
+          "question": "Paperiuhrit poltetaan, jotta ne siirtyvät henkimaailmaan.",
+          "correctAnswer": "true",
+          "explanation": "Uhrilahjat, joihin kuuluu paperirahaa ja muita symbolisia esineitä, poltetaan, jotta ne siirtyvät henkimaailmaan esi-isien käyttöön."
+        }
+      ]
+    },
+    {
+      "id": "taoism-reincarnation-karma",
+      "title": "Jälleensyntymä ja karman kierrot taolaisessa ajattelussa",
+      "order": 6,
+      "content": "Vaikka jälleensyntymä ja karmallinen kosto eivät ole yhtä keskeisiä kuin buddhalaisuudessa, ne esiintyvät eri taolaisissa koulukunnissa, erityisesti niissä, joihin buddhalainen ajattelu on vaikuttanut. Näissä perinteissä sielun matka kuoleman jälkeen ei aina kulje suoraan taivaisiin tai sulaudu Taoon. Monille se sisältää jälleensyntymän kierteen (samsaran). Elämän aikaisten tekojen, ajatusten ja tekemisten laatu eli karma määrää seuraavan inkarnaation luonteen. Myönteinen karma voi johtaa suotuisampaan olemassaoloon, esimerkiksi varakkaampaan perheeseen, hyvään terveyteen tai jopa taivaalliseen todellisuuteen. Kielteinen karma voi puolestaan johtaa vähemmän toivottaviin olosuhteisiin tai jopa maanalaiseen vankilaan puhdistumista varten ennen uutta elämää. Tätä kiertokulkua ei välttämättä pidetä rangaistusjärjestelmänä vaan yleisen jin ja jangin tasapainon luonnollisena seurauksena, jossa teot johtavat väistämättä reaktioihin. Monien taolaisten lopullinen tavoite on vapautua tästä kierteestä, joko saavuttamalla kuolemattomuus tai palaamalla Taoon. Suurimmalle osalle ihmiskuntaa karman syy- ja seuraussuhteen ymmärtäminen ja jälleensyntymän mahdollisuus toimivat kuitenkin moraalisena kehyksenä. Ne kannustavat hyveelliseen käytökseen ja ansioiden kerryttämiseen, jotta tulevaisuudesta tulisi suotuisampi ja henkinen kehitys etenisi asteittain.",
+      "keyTerms": [
+        "Jälleensyntymä",
+        "Karma",
+        "Samsara",
+        "Karmallinen kosto",
+        "Jälleensyntymän kierre",
+        "Maanalaiset vankilat",
+        "Vapautuminen",
+        "Hengellinen kehitys"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "taoism-q6-1",
+          "type": "multipleChoice",
+          "question": "Mikä määrää seuraavan inkarnaation luonteen taolaisissa näkemyksissä, jotka sisältävät karman?",
+          "options": [
+            "Sattuma",
+            "Elämän aikaisten tekojen, ajatusten ja tekemisten laatu",
+            "Pelkkä jumalallinen määräys",
+            "Edellisessä elämässä kertynyt varallisuus"
+          ],
+          "correctAnswer": "Elämän aikaisten tekojen, ajatusten ja tekemisten laatu",
+          "explanation": "Elämän aikaisten tekojen, ajatusten ja tekemisten laatu eli karma määrää seuraavan inkarnaation luonteen."
+        },
+        {
+          "id": "taoism-q6-2",
+          "type": "trueFalse",
+          "question": "Jälleensyntymä on keskeinen ja kaikissa taolaisissa koulukunnissa yleisesti hyväksytty oppi, samalla tavalla kuin buddhalaisuudessa.",
+          "correctAnswer": "false",
+          "explanation": "Vaikka jälleensyntymää ei korosteta yhtä paljon kuin buddhalaisuudessa, sitä esiintyy eri taolaisissa koulukunnissa, erityisesti buddhalaisen ajattelun vaikutuksesta."
+        },
+        {
+          "id": "taoism-q6-3",
+          "type": "multipleChoice",
+          "question": "Mikä on monien taolaisten lopullinen tavoite jälleensyntymän kierteen suhteen?",
+          "options": [
+            "Kokea loputtomia jälleensyntymiä",
+            "Saavuttaa korkein asema maanalaisissa vankiloissa",
+            "Vapautua kierteestä saavuttamalla kuolemattomuus tai palaamalla Taoon",
+            "Kerätä mahdollisimman paljon kielteistä karmaa"
+          ],
+          "correctAnswer": "Vapautua kierteestä saavuttamalla kuolemattomuus tai palaamalla Taoon",
+          "explanation": "Monien taolaisten lopullinen tavoite on vapautua kierteestä, joko saavuttamalla kuolemattomuus tai palaamalla Taoon."
+        },
+        {
+          "id": "taoism-q6-4",
+          "type": "trueFalse",
+          "question": "Kielteinen karma johtaa aina ikuiseen rangaistukseen.",
+          "correctAnswer": "false",
+          "explanation": "Kielteinen karma voi johtaa vähemmän toivottaviin olosuhteisiin tai maanalaiseen vankilaan puhdistumista varten ennen uutta elämää."
+        },
+        {
+          "id": "taoism-q6-5",
+          "type": "multipleChoice",
+          "question": "Miten karmajärjestelmä nähdään taolaisuudessa?",
+          "options": [
+            "Rangaistusjärjestelmänä, joka on suunniteltu kiduttamaan sieluja",
+            "Jin ja jangin yleisen tasapainon luonnollisena seurauksena",
+            "Täysin sattumanvaraisena ja epäoikeudenmukaisena",
+            "Pahojen demonien hallitsemana"
+          ],
+          "correctAnswer": "Jin ja jangin yleisen tasapainon luonnollisena seurauksena",
+          "explanation": "Tätä kiertokulkua ei välttämättä pidetä rangaistusjärjestelmänä vaan yleisen jin ja jangin tasapainon luonnollisena seurauksena."
+        },
+        {
+          "id": "taoism-q6-6",
+          "type": "trueFalse",
+          "question": "Karman ymmärtäminen toimii taolaisuudessa moraalisena kehyksenä.",
+          "correctAnswer": "true",
+          "explanation": "Karman syy- ja seuraussuhteen ymmärtäminen ja jälleensyntymän mahdollisuus toimivat moraalisena kehyksenä, joka kannustaa hyveelliseen käytökseen."
+        }
+      ]
+    },
+    {
+      "id": "taoism-funerary-practices",
+      "title": "Taolaiset hautajaisriitit ja siirtyminen tuonpuoleiseen",
+      "order": 7,
+      "content": "Taolaiset hautajaiskäytännöt ovat monimutkaisia ja hyvin rituaalinomaisia. Niiden tarkoitus on helpottaa vainajan sielun siirtymistä tuonpuoleiseen ja ylläpitää harmoniaa elävien ja kuolleiden välillä. Nämä riitit ovat ratkaisevan tärkeitä hun- ja po-sielujen hajoamisen hallinnassa. Hun-sieluille rituaalit pyrkivät auttamaan niiden nousua taivaallisiin todellisuuksiin. Niihin kuuluu usein rukouksia, loitsuja ja suitsukkeiden polttamista, jotta sielut ohjautuisivat ja puhdistuisivat jumalalliseen vastaanottoon. Po-sieluille, jotka pysyvät lähempänä maallista todellisuutta ja vainajan ruumista, rituaalit keskittyvät rauhoittamiseen. Tähän kuuluu asianmukainen hautaus tai polttohautaus, joskus erityisten taikakalujen tai loitsujen kanssa, jotta po-sielut eivät muuttuisi levottomiksi, kostonhimoisiksi haamuiksi (gui), jotka voisivat tuoda onnettomuutta elävien ylle. Manauksia tai erityisiä seremonioita voidaan järjestää, jos kuolemaa pidetään epäsuotuisana tai jos haamu aiheuttaa häiriötä. Lisäksi paperiuhreja, kuten paperirahaa, taloja, autoja ja palvelijoita, poltetaan hautajaisten aikana ja myöhemmin muistopäivinä. Uskotaan, että nämä uhrit siirtyvät vainajalle henkimaailmassa ja takaavat hänelle aineellisen mukavuuden ja aseman tuonpuoleisessa. Ne heijastavat maallisten tarpeiden jatkumista henkimaailmassa. Näiden käytäntöjen huolellinen noudattaminen korostaa taolaista uskoa todellisuuksien keskinäiseen yhteyteen ja kuolleiden jatkuvaan vaikutukseen elävien elämässä.",
+      "keyTerms": [
+        "Hautajaiskäytännöt",
+        "Hun-sielut",
+        "Po-sielut",
+        "Haamut (gui)",
+        "Paperiuhrit",
+        "Taivaalliset todellisuudet",
+        "Rauhoittaminen",
+        "Manaukset"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "taoism-q7-1",
+          "type": "multipleChoice",
+          "question": "Mikä on taolaisten hautajaisriittien ensisijainen tarkoitus hun-sieluille?",
+          "options": [
+            "Pitää ne sidottuna ruumiiseen",
+            "Auttaa niiden nousua taivaallisiin todellisuuksiin",
+            "Muuttaa ne haamuiksi",
+            "Ajaa ne välittömästi jälleensyntymään"
+          ],
+          "correctAnswer": "Auttaa niiden nousua taivaallisiin todellisuuksiin",
+          "explanation": "Hun-sieluille rituaalit pyrkivät auttamaan niiden nousua taivaallisiin todellisuuksiin."
+        },
+        {
+          "id": "taoism-q7-2",
+          "type": "trueFalse",
+          "question": "Taolaiset paperiuhrit ovat pelkästään symbolisia eikä niillä ole vaikutusta vainajaan tuonpuoleisessa.",
+          "correctAnswer": "false",
+          "explanation": "Uskotaan, että paperiuhrit siirtyvät vainajalle henkimaailmassa ja takaavat hänelle aineellisen mukavuuden ja aseman tuonpuoleisessa."
+        },
+        {
+          "id": "taoism-q7-3",
+          "type": "multipleChoice",
+          "question": "Mitä po-sielut voivat muuttua, jos niitä ei käsitellä asianmukaisesti kuoleman jälkeen?",
+          "options": [
+            "Taivaallisiksi kuolemattomiksi",
+            "Buddhoiksi",
+            "Levottomiksi, kostonhimoisiksi haamuiksi (gui)",
+            "Valaistuneiksi olennoiksi"
+          ],
+          "correctAnswer": "Levottomiksi, kostonhimoisiksi haamuiksi (gui)",
+          "explanation": "Po-sielujen rauhoittamisen tarkoitus on estää niitä muuttumasta levottomiksi, kostonhimoisiksi haamuiksi (gui), jotka voisivat tuoda elävien ylle onnettomuutta."
+        },
+        {
+          "id": "taoism-q7-4",
+          "type": "trueFalse",
+          "question": "Taolaiset hautajaiskäytännöt ovat yksinkertaisia ja minimalistisia.",
+          "correctAnswer": "false",
+          "explanation": "Taolaiset hautajaiskäytännöt ovat monimutkaisia ja hyvin rituaalinomaisia, ja niiden tarkoitus on helpottaa sielun siirtymistä tuonpuoleiseen."
+        },
+        {
+          "id": "taoism-q7-5",
+          "type": "multipleChoice",
+          "question": "Minkälaisia paperiuhreja voidaan polttaa taolaisissa hautajaisissa?",
+          "options": [
+            "Pelkkää paperirahaa",
+            "Uskonnollisia tekstejä ja kirjoituksia",
+            "Paperirahaa, taloja, autoja ja palvelijoita",
+            "Henkilökohtaisia kirjeitä vainajalle"
+          ],
+          "correctAnswer": "Paperirahaa, taloja, autoja ja palvelijoita",
+          "explanation": "Paperiuhreja, kuten paperirahaa, taloja, autoja ja palvelijoita, poltetaan hautajaisten aikana ja muistopäivinä."
+        },
+        {
+          "id": "taoism-q7-6",
+          "type": "trueFalse",
+          "question": "Manauksia voidaan toimittaa, jos kuolemaa pidetään epäsuotuisana.",
+          "correctAnswer": "true",
+          "explanation": "Manauksia tai erityisiä seremonioita voidaan järjestää, jos kuolemaa pidetään epäsuotuisana tai jos haamu aiheuttaa häiriötä."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "taoism-mastery",
+    "title": "Taoismin hallintakoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "taoism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Mikä sielun osa uskotaan vajoavan maata kohti kuoleman jälkeen taolaisuudessa?",
+        "options": [
+          "Hun-sielut",
+          "Qi",
+          "Po-sielut",
+          "Tao"
+        ],
+        "correctAnswer": "Po-sielut",
+        "explanation": "Po-sielut (seitsemän ruumiillista osaa) vajoavat maata kohti."
+      },
+      {
+        "id": "taoism-mt-q2",
+        "type": "trueFalse",
+        "question": "Taolaiset maanalaiset vankilat ovat ikuisen kadotuksen paikkoja.",
+        "correctAnswer": "false",
+        "explanation": "Maan alla on kahdeksantoista tasoa (ei aivan helvettejä), joissa sielut puhdistuvat ennen jälleensyntymää."
+      },
+      {
+        "id": "taoism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Mikä on saavutetun taolaisen korkein ihanne?",
+        "options": [
+          "Ulkoisen kuolemattomuuden saavuttaminen",
+          "Penglaissa asuminen",
+          "Paluu Taoon",
+          "Yama-kuninkaaksi tuleminen"
+        ],
+        "correctAnswer": "Paluu Taoon",
+        "explanation": "Korkein ihanne on paluu Taoon."
+      },
+      {
+        "id": "taoism-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä taolainen käsite sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Hun-sielut",
+            "right": "Eetteriset osat, jotka nousevat taivaaseen"
+          },
+          {
+            "left": "Po-sielut",
+            "right": "Ruumiilliset osat, jotka vajoavat maata kohti"
+          },
+          {
+            "left": "Penglai",
+            "right": "Kelluva kuolemattomien saari"
+          },
+          {
+            "left": "Sisäinen alkemia",
+            "right": "Kultaisen eliksiirin viljely kehon sisällä"
+          }
+        ],
+        "correctAnswer": [
+          "Hun-sielut",
+          "Eetteriset osat, jotka nousevat taivaaseen",
+          "Po-sielut",
+          "Ruumiilliset osat, jotka vajoavat maata kohti",
+          "Penglai",
+          "Kelluva kuolemattomien saari",
+          "Sisäinen alkemia",
+          "Kultaisen eliksiirin viljely kehon sisällä"
+        ],
+        "explanation": "Nämä ovat keskeisiä käsitteitä taolaisissa tuonpuoleisen uskomuksissa."
+      },
+      {
+        "id": "taoism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Kuka valvoo tuomiota taolaisissa maanalaisissa vankiloissa?",
+        "options": [
+          "Jadekeisari",
+          "Yama-kuningas",
+          "Kolme puhdasta olentoa",
+          "Penglain kuolemattomat"
+        ],
+        "correctAnswer": "Yama-kuningas",
+        "explanation": "Yama-kuningas valvoo tuomiota näissä vankiloissa."
+      },
+      {
+        "id": "taoism-mt-q6",
+        "type": "trueFalse",
+        "question": "Esi-isien kunnioittamisella taolaisuudessa ei uskota olevan vaikutusta jälkeläisten onneen.",
+        "correctAnswer": "false",
+        "explanation": "Jos esi-isiä laiminlyödään tai heidän henkiään häiritään, he voivat muuttua pahantahtoisiksi hengiksi ja tuoda suvulle onnettomuutta."
+      },
+      {
+        "id": "taoism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Mitä taolaisissa hautajaisissa poltettavat paperiuhrit edustavat?",
+        "options": [
+          "Pelkkiä symbolisia eleitä",
+          "Aineellisia esineitä, jotka siirtyvät vainajalle henkimaailmassa",
+          "Polttoainetta maanalaisille vankiloille",
+          "Ulkoisen alkemian muotoa"
+        ],
+        "correctAnswer": "Aineellisia esineitä, jotka siirtyvät vainajalle henkimaailmassa",
+        "explanation": "Paperiuhrien uskotaan siirtyvän vainajalle henkimaailmassa ja takaavan hänelle aineellisen mukavuuden ja aseman tuonpuoleisessa."
+      },
+      {
+        "id": "taoism-mt-q8",
+        "type": "matching",
+        "question": "Yhdistä taolainen tuonpuoleisen käsite sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Taivaalliset todellisuudet",
+            "right": "Kolmekymmentäkuusi taivasta maan yläpuolella"
+          },
+          {
+            "left": "Karmallinen kosto",
+            "right": "Teot, jotka määräävät seuraavan inkarnaation luonteen"
+          },
+          {
+            "left": "Gui",
+            "right": "Levottomat, kostonhimoiset haamut"
+          },
+          {
+            "left": "Neidan",
+            "right": "Sisäinen alkemia hengellisen transsendenssin saavuttamiseksi"
+          }
+        ],
+        "correctAnswer": [
+          "Taivaalliset todellisuudet",
+          "Kolmekymmentäkuusi taivasta maan yläpuolella",
+          "Karmallinen kosto",
+          "Teot, jotka määräävät seuraavan inkarnaation luonteen",
+          "Gui",
+          "Levottomat, kostonhimoiset haamut",
+          "Neidan",
+          "Sisäinen alkemia hengellisen transsendenssin saavuttamiseksi"
+        ],
+        "explanation": "Nämä käsitteet valottavat taolaisen tuonpuoleisuuden uskomusten ja käytäntöjen eri puolia."
+      }
+    ]
+  }
+}

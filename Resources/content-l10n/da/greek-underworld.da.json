@@ -1,0 +1,730 @@
+{
+  "id": "greek-underworld",
+  "name": "Den græske underverden",
+  "description": "Rejs gennem den skyggefulde græske underverden, der styres af Hades. Du krydser Styx, møder Kerberos og opdager rigerne fra Asfodeloverdrevet til Elysion og Tartaros.",
+  "icon": "owl",
+  "color": "#6A0DAD",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "greek-intro",
+      "title": "Den græske underverden: Den uundgåelige rejse til Hades' rige",
+      "order": 1,
+      "content": "Den græske mytologi skildrede ikke efterlivet som et dommens sted i den abrahamitiske forstand, men som et skyggefuldt og uundgåeligt rige, hvor alle sjæle, uanset deres jordiske gerninger, blev til bleg, usubstantiel skygge af deres tidligere jeg. Overgangen fra liv til død blev indledt af Thanatos, dødens personificering, som ofte blev afbildet som en mild, vinget yngling, og som var bror til Hypnos (søvnen). Hans opgave var at skære den „sølvsnor“ over, der bandt sjælen til det fysiske legeme, en fredfyldt handling for de fleste. Men for krigere, der mødte en voldsom ende på slagmarken, ventede en langt brutalere ledsager: Keres. Det var frygtindgydende, mørke ånder, afbildet med blodige kløer og vinger, som svælgede i voldsom død og grådigt drak de døendes blod, og som aggressivt slæbte deres sjæle til Hades' rige. Når sjælen var skilt fra legemet, blev den, eller „psyken“, derefter ledet af Hermes Psykopompos, „sjæleføreren“. Hermes, der virkede som gudernes budbringer, steg ned til de dødeliges verden for at lede de afdøde gennem de snoede stier og skjulte indgange, der førte til bredden af floden Styx, som dannede den uigennemtrængelige grænse mellem de levendes verden og de dødes vidtstrakte, dystre rige. Denne første fase af rejsen understregede dødens universelle natur: Ingen dødelig, hverken helt eller almindeligt menneske, var undtaget fra at træde ind i Hades' rige.",
+      "keyTerms": [
+        "Hades",
+        "Thanatos",
+        "Keres",
+        "Hermes Psykopompos",
+        "Floden Styx",
+        "Psyke",
+        "Sølvsnor",
+        "Hypnos"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvad var Thanatos' rolle?",
+          "options": [
+            "At lede sjælene",
+            "At skære sjælens sølvsnor over",
+            "At pine de døde",
+            "At vogte portene til Hades"
+          ],
+          "correctAnswer": "At skære sjælens sølvsnor over",
+          "explanation": "Døden begyndte med Thanatos, Søvnens milde bror, som skar sjælens sølvsnor over."
+        },
+        {
+          "id": "greek-q1-2",
+          "type": "trueFalse",
+          "question": "Det græske efterliv var et livligt og farverigt rige.",
+          "correctAnswer": "false",
+          "explanation": "Den græske mytologi malede efterlivet i gråtoner, et skyggefuldt rige, hvor helte og kujoner ens blev til bleg skygge af deres tidligere jeg."
+        },
+        {
+          "id": "greek-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvem havde ansvaret for at lede de døde til floden Styx?",
+          "options": [
+            "Thanatos",
+            "Charon",
+            "Hermes Psykopompos",
+            "Kerberos"
+          ],
+          "correctAnswer": "Hermes Psykopompos",
+          "explanation": "Hermes Psykopompos ledte derefter de døde til bredden af floden Styx, grænsen mellem de levendes og de dødes verden."
+        },
+        {
+          "id": "greek-q1-4",
+          "type": "trueFalse",
+          "question": "Keres var milde ånder, der ledte alle sjæle til Hades.",
+          "correctAnswer": "false",
+          "explanation": "For krigere kunne en voldsom død tiltrække Keres, mørke ånder, der drak blod og slæbte sjæle til Hades."
+        },
+        {
+          "id": "greek-q1-5",
+          "type": "multipleChoice",
+          "question": "Hvad var det græske ord for sjælen?",
+          "options": [
+            "Eidolon",
+            "Psyke",
+            "Pneuma",
+            "Soma"
+          ],
+          "correctAnswer": "Psyke",
+          "explanation": "Når sjælen, eller „psyken“, var skilt fra legemet, blev den derefter ledet af Hermes Psykopompos."
+        },
+        {
+          "id": "greek-q1-6",
+          "type": "trueFalse",
+          "question": "Thanatos og Hypnos var brødre i den græske mytologi.",
+          "correctAnswer": "true",
+          "explanation": "Thanatos, dødens personificering, som ofte blev afbildet som en mild, vinget yngling, var bror til Hypnos (søvnen)."
+        }
+      ]
+    },
+    {
+      "id": "greek-rivers-charon",
+      "title": "Underverdenens floder og Charons betaling",
+      "order": 2,
+      "content": "Underverdenens komplekse geografi var kunstfærdigt defineret af fem mystiske floder, som hver havde særlige egenskaber og betydninger. Den mest berømte var floden Styx, der bogstaveligt betyder „Had“, en mørk og hvirvlende strøm, der dannede den primære grænse til Hades' rige. Denne flod var så hellig og ukrænkelig, at selv de olympiske guder aflagde deres mest ubrydelige eder ved dens vand, med frygtelige følger for enhver, der vovede at bryde et sådant løfte. Hinsides Styx, eller i nogle beretninger dens biflod Acheron („Ulykkens flod“), lå Charons domæne. Charon, den barske og gamle færgemand, var den eneste, der sejlede sjælene. Med sit lange, ustyrlige skæg og sin laserede kappe stod han som den eneste navigatør af sjælene. Hans tjeneste havde dog en streng pris: en „obol“, en enkelt mønt, der blev lagt enten på de dødes øjne eller i munden under begravelsesritualerne. Denne gravskik var afgørende, for de ulykkelige sjæle, der ankom til flodbredden uden den krævede betaling, blev dømt til at vandre langs dens øde bredder i et pinefuldt hundrede år, evigt længselsfulde efter overfarten, en virkelig pinefuld skæbne. Andre centrale floder var Lethe, „Glemslens flod“, hvis vand, hvis man drak det, uigenkaldeligt ville udslette alle erindringer om det dødelige liv, og som dermed gav nogle skygger en melankolsk fred. Phlegethon, „Ildens flod“, glødede af smeltede flammer og flød direkte ind i Tartaros' dybeste afgrund og virkede som en brændende grænse. Endelig blev Kokytos, „Klagens flod“, fortalt at være dannet af de fordømte og sorgfulde sjæles evige tårer og klagesang, der var dømt til bredderne, og den føjede til underverdenens gennemtrængende dysterhed.",
+      "keyTerms": [
+        "Styx",
+        "Acheron",
+        "Lethe",
+        "Phlegethon",
+        "Kokytos",
+        "Charon",
+        "Obol",
+        "Ed",
+        "Begravelsesskik"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvad var formålet med floden Lethe?",
+          "options": [
+            "At brænde sjæle",
+            "At udslette dødelige erindringer",
+            "At sejle sjæle over",
+            "At give helbredende vand"
+          ],
+          "correctAnswer": "At udslette dødelige erindringer",
+          "explanation": "Lethe er Glemslens flod, og den udsletter dødelige erindringer."
+        },
+        {
+          "id": "greek-q2-2",
+          "type": "trueFalse",
+          "question": "Charon accepterede enhver form for betaling for overfarten.",
+          "correctAnswer": "false",
+          "explanation": "Charon krævede sin obol, en mønt for overfarten."
+        },
+        {
+          "id": "greek-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvilken flod brugte guderne til at aflægge ubrydelige eder?",
+          "options": [
+            "Acheron",
+            "Lethe",
+            "Phlegethon",
+            "Styx"
+          ],
+          "correctAnswer": "Styx",
+          "explanation": "Styx (had), ved hvilken guderne aflagde ubrydelige eder."
+        },
+        {
+          "id": "greek-q2-4",
+          "type": "trueFalse",
+          "question": "Sjæle uden en obol fik efter kort venten straks overfart.",
+          "correctAnswer": "false",
+          "explanation": "De, der manglede betaling, vandrede langs bredderne i hundrede år, og derfor lagde grækerne mønter på de dødes øjne eller i deres mund."
+        },
+        {
+          "id": "greek-q2-5",
+          "type": "multipleChoice",
+          "question": "Hvilken flod var kendt som „Ildens flod“?",
+          "options": [
+            "Styx",
+            "Kokytos",
+            "Phlegethon",
+            "Lethe"
+          ],
+          "correctAnswer": "Phlegethon",
+          "explanation": "Phlegethon, „Ildens flod“, glødede af smeltede flammer og flød direkte ind i Tartaros' dybeste afgrund."
+        },
+        {
+          "id": "greek-q2-6",
+          "type": "trueFalse",
+          "question": "Floden Kokytos blev dannet af de fordømtes tårer.",
+          "correctAnswer": "true",
+          "explanation": "Endelig blev Kokytos, „Klagens flod“, fortalt at være dannet af de fordømte og sorgfulde sjæles evige tårer og klagesang, der var dømt til bredderne."
+        }
+      ]
+    },
+    {
+      "id": "greek-cerberus",
+      "title": "Kerberos: Portenes ubøjelige vogter",
+      "order": 3,
+      "content": "Hinsides floderne og færgemandens betaling, ved selve tærsklen til den egentlige underverden, stod den frygtindgydende vogter: Kerberos. Denne monstrøse hund med tre hoveder var afkom af de forfærdelige kæmper Typhon og Echidna (som også fødte den lernæiske hydra og Chimæren), og den var Hades' loyale og skræmmende vagthund. Kerberos' primære funktion var ikke at forhindre indtræden af nye sjæle, for døden var en uundgåelig rejse for alle dødelige. I stedet var hans enorme opgave at sikre, at ingen sjæl, når den først var lukket ind, nogensinde slap tilbage til de levendes land, og omvendt at forhindre enhver levende dødelig i at trænge ind i de dødes hellige rige uden tilladelse. Hans tre hoveder var ikke blot en frygtindgydende æstetik; hvert hoved besad en særlig evne, så han samtidig kunne opfatte fortid, nutid og fremtid. Denne alvidende årvågenhed gjorde bedrag fuldstændig umuligt, for intet trick eller forklædning kunne undslippe hans opfattelse. Selv om få turde nærme sig hans hule, lykkedes det endnu færre levende helte nogensinde at omgå ham. Legendariske skikkelser som Orfeus, hvis fortryllende musik kunne berolige selv de vildeste dyr, formåede at lokke Kerberos i en midlertidig søvn. Herakles stod i sin tolvte og sidste bedrift over for hunden og underlagde ham med ren rå styrke og slæbte ham midlertidigt op til overfladen som bevis på sin heroiske gerning. Disse sjældne tilfælde understregede blot Kerberos' overvældende magt og hans urokkelige forpligtelse til sit vagthverv og befæstede hans ry som den ultimative hindring for ethvert forsøg på at vende tilbage fra dødens greb.",
+      "keyTerms": [
+        "Kerberos",
+        "Tre-hovedet hund",
+        "Orfeus",
+        "Herakles",
+        "Typhon",
+        "Echidna",
+        "Vogter",
+        "Forebyggelse af flugt"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvad var Kerberos' hovedformål?",
+          "options": [
+            "At lede sjæle til Hades",
+            "At forhindre sjæle i at flygte fra underverdenen",
+            "At dømme de døde",
+            "At sejle sjæle over floden"
+          ],
+          "correctAnswer": "At forhindre sjæle i at flygte fra underverdenen",
+          "explanation": "Kerberos, den tre-hovedede hund, vogtede portene, ikke for at holde sjæle ude, men for at forhindre flugt."
+        },
+        {
+          "id": "greek-q3-2",
+          "type": "trueFalse",
+          "question": "Kerberos blev let snydt af dødelige.",
+          "correctAnswer": "false",
+          "explanation": "Hvert hoved så fortid, nutid og fremtid, og det gjorde bedrag umuligt for Kerberos."
+        },
+        {
+          "id": "greek-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvem var Kerberos' forældre?",
+          "options": [
+            "Hades og Persefone",
+            "Zeus og Hera",
+            "Typhon og Echidna",
+            "Kronos og Rhea"
+          ],
+          "correctAnswer": "Typhon og Echidna",
+          "explanation": "Denne monstrøse tre-hovedede hund var afkom af de forfærdelige kæmper Typhon og Echidna."
+        },
+        {
+          "id": "greek-q3-4",
+          "type": "trueFalse",
+          "question": "Kerberos' hovedrolle var at forhindre nye sjæle i at komme ind i underverdenen.",
+          "correctAnswer": "false",
+          "explanation": "Kerberos' primære funktion var ikke at forhindre indtræden af nye sjæle ... I stedet var hans enorme opgave at sikre, at ingen sjæl, når den først var lukket ind, nogensinde slap ud."
+        },
+        {
+          "id": "greek-q3-5",
+          "type": "multipleChoice",
+          "question": "Hvordan overvandt Herakles Kerberos i sin tolvte bedrift?",
+          "options": [
+            "Med fortryllende musik",
+            "Med en magisk drik",
+            "Med ren rå styrke",
+            "Med snedige forklædninger"
+          ],
+          "correctAnswer": "Med ren rå styrke",
+          "explanation": "Herakles stod i sin tolvte og sidste bedrift over for hunden og underlagde ham med ren rå styrke."
+        },
+        {
+          "id": "greek-q3-6",
+          "type": "trueFalse",
+          "question": "Kerberos' tre hoveder kunne se fortid, nutid og fremtid samtidig.",
+          "correctAnswer": "true",
+          "explanation": "Hans tre hoveder var ikke blot en frygtindgydende æstetik; hvert hoved besad en særlig evne, så han samtidig kunne opfatte fortid, nutid og fremtid."
+        }
+      ]
+    },
+    {
+      "id": "greek-erebus-asphodel",
+      "title": "Erebos og Asfodeloverdrevet",
+      "order": 4,
+      "content": "Når en sjæl med held var passeret Kerberos, trådte den ind i det vidtstrakte område Erebos, der ofte betragtedes som underverdenens ydre forgård eller forhal. Dette dæmrende, skyggefulde rige var der, hvor de nydøde ventede på dom fra de tre underjordiske dommere: Minos, Rhadamanthys og Aiakos, Zeus' sønner, som vejede deres jordiske liv. Ud over dommen tjente Erebos også som et melankolsk opholdssted for bestemte kategorier af sjæle, der mødte for tidlig eller uretfærdig død og for evigt dvælede i et trist tusmørke. Det omfattede spædbørn, der blev revet bort, før deres tid var kommet, selvmordere, der trodsigt afsluttede deres eget liv, og dem, der blev henrettet uretfærdigt, hvis skæbne blev tragisk afbrudt. Det dominerende landskab for de fleste sjæle var det vidtstrakte Asfodeloverdrev, en ufattelig stor og træk- og kendetegnsløs slette dækket af spøgelsesagtige, bleg asfodilliljer. Her vandrede almindelige sjæle, dem der hverken var usædvanligt dydige eller grusomt onde, uden mål. De eksisterede som svage, sløve ekkoer af deres tidligere jeg, blottet for stærke følelser eller tydelig personlighed, dømt til en evighed af grå ensformighed. Deres tilværelse var en konstant tilstand af glemsel og stille fortvivlelse, i skarp kontrast til det levende liv, de engang kendte. Den berømte helt Odysseus mødte under sin rejse til underverdenen i Homers Odyssé disse ynkelige skygger. For at kommunikere med dem og få spådomme måtte han udføre et ritual med et offer, hvor skyggerne fik lov at drikke offerblodet. Dette fik deres erindringer til at vende tilbage et kort øjeblik, og de kunne tale med et skin af deres tidligere jeg, hvilket understregede det dybe tab af identitet og livskraft i dette rige.",
+      "keyTerms": [
+        "Erebos",
+        "Asfodeloverdrevet",
+        "Odysseus",
+        "Skygger",
+        "Minos",
+        "Rhadamanthys",
+        "Aiakos",
+        "Dom",
+        "For tidlig død",
+        "Ensformighed"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvem dvælede i Erebos?",
+          "options": [
+            "Kun helte",
+            "Kun de onde",
+            "Dem der døde før deres tid",
+            "Guderne"
+          ],
+          "correctAnswer": "Dem der døde før deres tid",
+          "explanation": "Her dvælede dem, der døde før deres tid: spædbørn, selvmordere og dem, der blev henrettet uretfærdigt."
+        },
+        {
+          "id": "greek-q4-2",
+          "type": "trueFalse",
+          "question": "Asfodeloverdrevet var et livligt paradis.",
+          "correctAnswer": "false",
+          "explanation": "Sjælene her eksisterede som svage ekkoer og tilbragte evigheden i grå ensformighed."
+        },
+        {
+          "id": "greek-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvad skulle skyggerne på Asfodeloverdrevet drikke for at huske livets fornemmelser?",
+          "options": [
+            "Vand fra floden Lethe",
+            "Gudernes nektar",
+            "Offerblod",
+            "Vin"
+          ],
+          "correctAnswer": "Offerblod",
+          "explanation": "Da Odysseus besøgte dem, drak skyggerne desperat offerblod for kort at huske livets fornemmelser."
+        },
+        {
+          "id": "greek-q4-4",
+          "type": "trueFalse",
+          "question": "Erebos blev betragtet som den endelige destination for alle sjæle.",
+          "correctAnswer": "false",
+          "explanation": "Erebos var indgangsforgården, hvor sjælene ventede på dom."
+        },
+        {
+          "id": "greek-q4-5",
+          "type": "multipleChoice",
+          "question": "Hvem var de tre underjordiske dommere over de døde?",
+          "options": [
+            "Zeus, Poseidon og Hades",
+            "Minos, Rhadamanthys og Aiakos",
+            "Thanatos, Hypnos og Morfeus",
+            "Klotho, Lachesis og Atropos"
+          ],
+          "correctAnswer": "Minos, Rhadamanthys og Aiakos",
+          "explanation": "Dette dæmrende, skyggefulde rige var der, hvor de nydøde ventede på dom fra de tre underjordiske dommere: Minos, Rhadamanthys og Aiakos, Zeus' sønner."
+        },
+        {
+          "id": "greek-q4-6",
+          "type": "trueFalse",
+          "question": "Skyggerne på Asfodeloverdrevet beholdt deres fulde personligheder og følelser.",
+          "correctAnswer": "false",
+          "explanation": "De eksisterede som svage, sløve ekkoer af deres tidligere jeg, blottet for stærke følelser eller tydelig personlighed, dømt til en evighed af grå ensformighed."
+        }
+      ]
+    },
+    {
+      "id": "greek-elysium-tartarus",
+      "title": "Elysion og Tartaros: Belønningens og straffens riger",
+      "order": 5,
+      "content": "Mens Asfodeloverdrevet rummede langt de fleste sjæle, indeholdt den græske underverden også riger med tydelig belønning og straf. Elysion, også kendt som Elysiske Marker, var et lyksaligt paradis forbeholdt helte, de usædvanligt dydige og dem, der var begunstiget af guderne. Det var et rige med evigt forår, badet i blødt lys, hvor de afdøde sjæle nød endeløse glæder: gilde, musik, atletiske lege og fredfyldt hvile. Nogle myter placerede Elysion i jordens vestlige kant, et fjernt paradis berørt af solnedgangen, mens andre placerede det dybt inde i underverdenen selv, som en lysende modsætning til det omgivende mørke. For de virkelig velsignede og tre gange fødte ventede en endnu mere ophøjet skæbne: De Salige Øer. Det var idylliske øer, langt fra dødeliges lidelser, hvor disse usædvanlige sjæle herskede over deres eget perfekte paradis og nød en tilværelse med hidtil uset ro og glæde. I skarp modsætning til Elysion lå Tartaros, den dybeste og mørkeste afgrund i underverdenen, der strakte sig længere ned under jorden end Hades selv. Denne kløft fungerede som et frygteligt fængsel, først og fremmest for de besejrede titaner, de oldgamle urguddomme, der havde kæmpet mod olympierne, og for de mest afskyelige og gudsforagtende dødelige sjæle. Straffene i Tartaros var evige og skræddersyet til de begåede forbrydelser, hvilket afspejlede en dyb kosmisk ironi. Berygtede indbyggere var Tantalos, der evigt pinedes af ustillelig sult og tørst, mens mad og vand altid var lige uden for hans rækkevidde. Sisyfos var dømt til den sisyfiske opgave evigt at skubbe en enorm klippeblok op ad en bakke, kun for at den skulle rulle tilbage, lige som den nærmede sig toppen. Ixion, der vovede at begære Hera, var bundet til et evigt snurrende, brændende hjul, evigt brændende og roterende. Disse ikoniske pinsler tjente som skarpe advarsler mod hybris og gudsforagt og illustrerede de alvorlige og evige konsekvenser af at trodse den guddommelige orden.",
+      "keyTerms": [
+        "Elysion",
+        "De Salige Øer",
+        "Tartaros",
+        "Tantalos",
+        "Sisyfos",
+        "Ixion",
+        "Dydige",
+        "Titaner",
+        "Kosmisk ironi",
+        "Evig straf"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvem blev budt velkommen i Elysion?",
+          "options": [
+            "Kun de onde",
+            "Almindelige sjæle",
+            "Helte og de dydige",
+            "Titaner"
+          ],
+          "correctAnswer": "Helte og de dydige",
+          "explanation": "Elysion (eller de Elysiske Marker) bød helte og de dydige velkommen."
+        },
+        {
+          "id": "greek-q5-2",
+          "type": "trueFalse",
+          "question": "Tartaros var et sted for midlertidig renselse.",
+          "correctAnswer": "false",
+          "explanation": "Tartaros var et fængsel for titaner og de ondeste sjæle med evige pinsler."
+        },
+        {
+          "id": "greek-q5-3",
+          "type": "multipleChoice",
+          "question": "Hvilken skikkelse var dømt til evigt at skubbe en klippeblok op ad en bakke i Tartaros?",
+          "options": [
+            "Tantalos",
+            "Ixion",
+            "Sisyfos",
+            "Orfeus"
+          ],
+          "correctAnswer": "Sisyfos",
+          "explanation": "Sisyfos var dømt til evigt at skubbe sin klippeblok."
+        },
+        {
+          "id": "greek-q5-4",
+          "type": "multipleChoice",
+          "question": "Hvad var det karakteristiske miljø i Elysion?",
+          "options": [
+            "Brændende og øde",
+            "Evigt mørke og stilhed",
+            "Evigt forår med lege og musik",
+            "En labyrint af endeløse gange"
+          ],
+          "correctAnswer": "Evigt forår med lege og musik",
+          "explanation": "Elysion (eller de Elysiske Marker) bød helte og de dydige velkommen, et sted med evigt forår, lege, gilde og musik."
+        },
+        {
+          "id": "greek-q5-5",
+          "type": "trueFalse",
+          "question": "De Salige Øer var en mindre belønning end Elysion.",
+          "correctAnswer": "false",
+          "explanation": "De virkelig velsignede kunne nå De Salige Øer, hvor de herskede over deres eget paradisøer."
+        },
+        {
+          "id": "greek-q5-6",
+          "type": "trueFalse",
+          "question": "Tantalos' straf bestod af evig sult og tørst, med mad og vand lige uden for rækkevidde.",
+          "correctAnswer": "true",
+          "explanation": "Berygtede indbyggere var Tantalos, der evigt pinedes af ustillelig sult og tørst, mens mad og vand altid var lige uden for hans rækkevidde."
+        }
+      ]
+    },
+    {
+      "id": "greek-hades-persephone",
+      "title": "Hades og Persefone: Underverdenens herskere",
+      "order": 6,
+      "content": "Den græske underverden stod fast under Hades' herredømme, de dødes solemne og ubøjelige konge, og under hans gådefulde dronning, Persefone. Hades, en af de tre store olympiske brødre (sammen med Zeus og Poseidon), trak den korteste strå ved fordelingen af kosmos og fik det usynlige rige som sit domæne. Han var en streng og ueftergivelig guddom, der sjældent forlod sit mørke rige og var mere optaget af at opretholde orden blandt de døde end af at blande sig i de levendes anliggender. Hans navn blev snart synonymt med hans rige. Persefone, Demeters strålende datter (høstens gudinde), blev bortført af Hades og blev til sidst hans dronning. Hendes årlige tilbagevenden til overfladen for at genforenes med sin mor symboliserede årstidernes kredsløb og agerbrugets fornyelse. Som dronning havde Persefone betydelig myndighed i underverdenen. Dødelige påkaldte hende ofte sammen med Hades, og hun rådede over skyggerne, og hun kunne undertiden give bønner om de dødes tilbagevenden medhold, som det ses i myten om Orfeus. Deres forhold, der var født af bortførelse, udviklede sig til sidst til et formidabelt partnerskab, der styrede det komplekse og vidtstrakte åndelige landskab for de døde. Deres herredømme sikrede, at dødens ubrydelige love blev overholdt, et begreb, der var centralt i den græske kosmologi.",
+      "keyTerms": [
+        "Hades",
+        "Persefone",
+        "De dødes konge",
+        "Underverdenens dronning",
+        "Demeter",
+        "Bortførelse",
+        "Kosmisk fordeling",
+        "Dødens uforanderlighed"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q6-1",
+          "type": "multipleChoice",
+          "question": "Hvem var de dødes konge i den græske mytologi?",
+          "options": [
+            "Zeus",
+            "Poseidon",
+            "Hades",
+            "Thanatos"
+          ],
+          "correctAnswer": "Hades",
+          "explanation": "Den græske underverden stod fast under Hades' herredømme, de dødes solemne og ubøjelige konge."
+        },
+        {
+          "id": "greek-q6-2",
+          "type": "trueFalse",
+          "question": "Persefone havde ingen myndighed i underverdenen.",
+          "correctAnswer": "false",
+          "explanation": "Som dronning havde Persefone betydelig myndighed i underverdenen. Dødelige påkaldte hende ofte sammen med Hades, og hun kunne undertiden give bønner om de dødes tilbagevenden medhold."
+        },
+        {
+          "id": "greek-q6-3",
+          "type": "multipleChoice",
+          "question": "Hvad symboliserede Persefones årlige tilbagevenden til overfladen?",
+          "options": [
+            "Vinterens komme",
+            "Alt livs ende",
+            "Årstidernes kredsløb og agerbrugets fornyelse",
+            "Gudernes sejr over titanerne"
+          ],
+          "correctAnswer": "Årstidernes kredsløb og agerbrugets fornyelse",
+          "explanation": "Hendes årlige tilbagevenden til overfladen for at genforenes med sin mor symboliserede årstidernes kredsløb og agerbrugets fornyelse."
+        },
+        {
+          "id": "greek-q6-4",
+          "type": "trueFalse",
+          "question": "Hades forlod ofte underverdenen for at blande sig i de levendes anliggender.",
+          "correctAnswer": "false",
+          "explanation": "Han var en streng og ueftergivelig guddom, der sjældent forlod sit mørke rige og var mere optaget af at opretholde orden blandt de døde end af at blande sig i de levendes anliggender."
+        },
+        {
+          "id": "greek-q6-5",
+          "type": "multipleChoice",
+          "question": "Hvem var Hades' brødre ved fordelingen af kosmos?",
+          "options": [
+            "Apollon og Artemis",
+            "Zeus og Poseidon",
+            "Ares og Hefaistos",
+            "Hermes og Dionysos"
+          ],
+          "correctAnswer": "Zeus og Poseidon",
+          "explanation": "Hades, en af de tre store olympiske brødre (sammen med Zeus og Poseidon), trak den korteste strå ved fordelingen af kosmos."
+        },
+        {
+          "id": "greek-q6-6",
+          "type": "trueFalse",
+          "question": "Persefone var datter af Demeter, høstens gudinde.",
+          "correctAnswer": "true",
+          "explanation": "Persefone, Demeters strålende datter (høstens gudinde), blev bortført af Hades og blev til sidst hans dronning."
+        }
+      ]
+    },
+    {
+      "id": "greek-return",
+      "title": "Dødelige, der vender tilbage: Et kort oprør mod dødens love",
+      "order": 7,
+      "content": "Trods underverdenens formidable vogtere og uforanderlige love er den græske mytologi rig på fortællinger om dristige dødelige, der trods alle odds formåede at stige ned i de dødes rige og endda, bemærkelsesværdigt nok, vende tilbage. Disse rejser var dog fulde af fare og endte ofte med en bitterssød succes eller en tragisk fiasko, og de tjente som stærke advarselshistorier om dødens område og dets ukrænkelighed. En af de mest rørende historier er den om Orfeus, den legendariske musiker. Forslået af sin elskede hustrus, Eurydikes, død efter et slangebid, rejste Orfeus modigt ned til underverdenen. Hans lyre, spillet med uovertruffen dygtighed og sorg, betog selv Hades' og Persefones ubøjelige hjerter. Berørt af hans musik gik de med til at lade Eurydike gå på én streng betingelse: Når Orfeus steg op fra underverdenen, måtte han ikke se sig tilbage på sin hustru, før de begge havde nået de øvre verdeners lys. I et øjeblik af pinefuldt tvivl og frygt, lige da han nåede tærskelen til de levendes verden, så Orfeus sig tilbage, og Eurydike blev øjeblikkeligt revet væk og var dømt til for evigt at blive i skyggerne. Denne tragiske udgang understregede kraftfuldt, at dødens love, når de først var påkaldt, ikke kunne ophæves fuldstændigt eller legeres med uden alvorlige konsekvenser. En anden helt, der et kort øjeblik trodsede døden, var Herakles, som i sin tolvte bedrift fik til opgave at bringe Kerberos op til overfladen. Han lykkedes ved ren styrke og guddommelig gunst, men han bragte dog straks uhyret tilbage. Disse fortællinger, der viser heltenes ekstraordinære evner, forstærkede i sidste ende dødens dybe endelighed i det græske verdensbillede og understregede, at selv guddommelig indgriben ofte kom med en høj pris eller strenge betingelser.",
+      "keyTerms": [
+        "Orfeus",
+        "Eurydike",
+        "Hades",
+        "Persefone",
+        "Underverdenens love",
+        "Herakles",
+        "Advarselshistorie",
+        "Dødens endelighed"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q7-1",
+          "type": "multipleChoice",
+          "question": "Hvad var betingelsen for, at Eurydike kunne slippe fra underverdenen?",
+          "options": [
+            "Orfeus måtte aldrig tale igen",
+            "Orfeus måtte ikke se sig tilbage under opstigningen",
+            "Orfeus måtte ofre en gud",
+            "Orfeus måtte besejre Hades i kamp"
+          ],
+          "correctAnswer": "Orfeus måtte ikke se sig tilbage under opstigningen",
+          "explanation": "De gik med til at lade hende gå på én betingelse: at han ikke måtte se sig tilbage under opstigningen."
+        },
+        {
+          "id": "greek-q7-2",
+          "type": "trueFalse",
+          "question": "Orfeus bragte med succes Eurydike tilbage fra underverdenen.",
+          "correctAnswer": "false",
+          "explanation": "Hans tvivl ved tærsklen dømte hans brud til for evigt at blive i skyggerne."
+        },
+        {
+          "id": "greek-q7-3",
+          "type": "multipleChoice",
+          "question": "Hvilken helt fik til opgave at bringe Kerberos op til overfladen?",
+          "options": [
+            "Odysseus",
+            "Perseus",
+            "Herakles",
+            "Jason"
+          ],
+          "correctAnswer": "Herakles",
+          "explanation": "En anden helt, der et kort øjeblik trodsede døden, var Herakles, som i sin tolvte bedrift fik til opgave at bringe Kerberos op til overfladen."
+        },
+        {
+          "id": "greek-q7-4",
+          "type": "trueFalse",
+          "question": "Fortællingerne om dødelige, der vender tilbage fra underverdenen, viser, at dødens love let kunne omgås.",
+          "correctAnswer": "false",
+          "explanation": "Disse rejser var dog fulde af fare og endte ofte med en bitterssød succes eller en tragisk fiasko, og de tjente som advarselshistorier om dødens ukrænkelighed."
+        },
+        {
+          "id": "greek-q7-5",
+          "type": "multipleChoice",
+          "question": "Hvad betog Hades og Persefone, så de lod Eurydike gå?",
+          "options": [
+            "Orfeus' fysiske styrke",
+            "En guddommelig befaling fra Zeus",
+            "Orfeus' musik og sorg",
+            "En magisk drik"
+          ],
+          "correctAnswer": "Orfeus' musik og sorg",
+          "explanation": "Hans lyre, spillet med uovertruffen dygtighed og sorg, betog selv Hades' og Persefones ubøjelige hjerter."
+        },
+        {
+          "id": "greek-q7-6",
+          "type": "trueFalse",
+          "question": "Herakles beholdt Kerberos på overfladen, efter at han havde fanget ham.",
+          "correctAnswer": "false",
+          "explanation": "Han lykkedes ved ren styrke og guddommelig gunst, men han bragte dog straks uhyret tilbage."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "greek-mastery",
+    "title": "Prøve i den græske underverden",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "greek-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvilken flod i den græske underverden var forbundet med glemsel?",
+        "options": [
+          "Styx",
+          "Acheron",
+          "Lethe",
+          "Phlegethon"
+        ],
+        "correctAnswer": "Lethe",
+        "explanation": "Lethe er Glemslens flod, og den udsletter dødelige erindringer."
+      },
+      {
+        "id": "greek-mt-q2",
+        "type": "trueFalse",
+        "question": "Kerberos vogtede underverdenens porte for at forhindre sjæle i at komme ind.",
+        "correctAnswer": "false",
+        "explanation": "Kerberos vogtede portene, ikke for at holde sjæle ude, men for at forhindre flugt."
+      },
+      {
+        "id": "greek-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hvor vandrede almindelige sjæle i evig ensformighed?",
+        "options": [
+          "Elysion",
+          "Tartaros",
+          "Asfodeloverdrevet",
+          "De Salige Øer"
+        ],
+        "correctAnswer": "Asfodeloverdrevet",
+        "explanation": "Asfodeloverdrevet strakte sig endeløst ... hvor almindelige sjæle vandrede."
+      },
+      {
+        "id": "greek-mt-q4",
+        "type": "matching",
+        "question": "Par den græske underverdens figur eller sted med dets beskrivelse:",
+        "pairs": [
+          {
+            "left": "Charon",
+            "right": "De dødes færgemand"
+          },
+          {
+            "left": "Elysion",
+            "right": "Paradis for helte og de dydige"
+          },
+          {
+            "left": "Tartaros",
+            "right": "Fængsel for titaner og de ondeste sjæle"
+          },
+          {
+            "left": "Thanatos",
+            "right": "Dødens gud, bror til Søvnen"
+          }
+        ],
+        "correctAnswer": [
+          "Charon",
+          "De dødes færgemand",
+          "Elysion",
+          "Paradis for helte og de dydige",
+          "Tartaros",
+          "Fængsel for titaner og de ondeste sjæle",
+          "Thanatos",
+          "Dødens gud, bror til Søvnen"
+        ],
+        "explanation": "Disse er centrale skikkelser og steder i den græske underverden."
+      },
+      {
+        "id": "greek-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvem var Keres?",
+        "options": [
+          "Milde søvnånder",
+          "Mørke ånder, der drak blod og slæbte sjæle til Hades",
+          "Gudernes guddommelige budbringere",
+          "Vogtere af floden Styx"
+        ],
+        "correctAnswer": "Mørke ånder, der drak blod og slæbte sjæle til Hades",
+        "explanation": "For krigere kunne en voldsom død tiltrække Keres, mørke ånder, der drak blod og slæbte sjæle til Hades."
+      },
+      {
+        "id": "greek-mt-q6",
+        "type": "trueFalse",
+        "question": "Alle sjæle i det græske efterliv beholdt deres fulde erindringer og personligheder.",
+        "correctAnswer": "false",
+        "explanation": "Den græske mytologi skildrede efterlivet som et skyggefuldt rige, hvor alle sjæle, både helte og almindelige mennesker, blev til bleg skygge af deres tidligere jeg."
+      },
+      {
+        "id": "greek-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hvad var den krævede betaling for Charons færgetjeneste?",
+        "options": [
+          "En ædelsten",
+          "Et offer",
+          "En obol",
+          "En lok hår"
+        ],
+        "correctAnswer": "En obol",
+        "explanation": "Charon, den barske færgemand, krævede en „obol“, en mønt for overfarten."
+      },
+      {
+        "id": "greek-mt-q8",
+        "type": "matching",
+        "question": "Par underverdenens flod med dens kendetegn:",
+        "pairs": [
+          {
+            "left": "Acheron",
+            "right": "Ulykke"
+          },
+          {
+            "left": "Phlegethon",
+            "right": "Ild"
+          },
+          {
+            "left": "Kokytos",
+            "right": "Klage"
+          },
+          {
+            "left": "Styx",
+            "right": "Had; den flod guderne svor ved"
+          }
+        ],
+        "correctAnswer": [
+          "Acheron",
+          "Ulykke",
+          "Phlegethon",
+          "Ild",
+          "Kokytos",
+          "Klage",
+          "Styx",
+          "Had; den flod guderne svor ved"
+        ],
+        "explanation": "Disse er underverdenens fem floder og deres tilknyttede betydninger."
+      },
+      {
+        "id": "greek-mt-q9",
+        "type": "multipleChoice",
+        "question": "Hvem var dronningen i underverdenen, bortført af Hades?",
+        "options": [
+          "Hera",
+          "Demeter",
+          "Persefone",
+          "Afrodite"
+        ],
+        "correctAnswer": "Persefone",
+        "explanation": "Persefone, Demeters strålende datter (høstens gudinde), blev bortført af Hades og blev til sidst hans dronning."
+      },
+      {
+        "id": "greek-mt-q10",
+        "type": "trueFalse",
+        "question": "Orfeus fik med succes Eurydike permanent tilbage fra underverdenen.",
+        "correctAnswer": "false",
+        "explanation": "Hans tvivl ved tærsklen dømte hans brud til for evigt at blive i skyggerne."
+      }
+    ]
+  }
+}

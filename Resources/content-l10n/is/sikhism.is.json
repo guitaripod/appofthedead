@@ -1,0 +1,469 @@
+{
+  "id": "sikhism",
+  "name": "Sikhismi",
+  "description": "Kynntu þér einstaka leið sikhisma gegnum indverska heimsmynd, þar sem áhersla er lögð á guðlega náð, hlutverk Nam Simran, Dharam Raj og lokaáfangastaðinn Sachkhand.",
+  "icon": "khanda",
+  "color": "#DDA0DD",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "sikhism-intro",
+      "title": "Sikhismi: hin fullvalda leið og ferð sálarinnar",
+      "order": 1,
+      "content": "Sikhismi býður upp á sérstaka og djúpa leið í gegnum indverska heimsmynd og leggur mikla áherslu á guðlega náð (Nadar) fremur en stífa, vélræna beitingu karma. Þótt sikhismi viðurkenni hugmyndina um endurholdgun greinir hann sig verulega frá henni með því að benda á einstakt tækifæri sem mannsfæðingin veitir. Talið er að sálin ferðist gegnum 8,4 milljónir lífsforma (tala sem er táknræn fyrir víðáttu sköpunarinnar) áður en hún öðlast mannsfæðingu, en hún er talin eina lífsformið sem getur stundað 'nam simran' (að minnast Nafns Guðs eða hugleiða guðlega eiginleika). Þessi iðkun er miðlæg í andlegu lífi sikhsins, því hún gerir sálinni kleift að losna úr hringrás endurfæðinga (Chaurasi Lakh Joon) og sameinast hinu guðdómlega. Dauðinn sjálfur er hvorki talinn góður né illur í eðli sínu, og hann er heldur ekki tilefni til óhóflegrar sorgar. Í staðinn er hann skilinn sem 'hukam', guðlegur vilji, eðlileg og óumflýjanleg umskipti sem skaparinn stýrir. Gúrú Nanak, stofnandi sikhisma, orðaði þetta sjónarhorn fallega: 'Dögun nýs dags boðar sólsetur. Jörðin er ekki þitt varanlega heimili.' Þessi setning dregur saman skammvinnt eðli veraldlegrar tilveru og beinir athyglinni að andlegri frelsun. Tilgangur mannslífsins er því að rækta djúpt samband við Guð með nam simran og réttlátu lífi, og undirbúa sálina fyrir endanlega endurkomu til uppsprettu sinnar.",
+      "keyTerms": [
+        "Nam Simran",
+        "Hukam",
+        "Dharam Raj",
+        "Sachkhand",
+        "Gúrú Nanak",
+        "Guðleg náð (Nadar)",
+        "Chaurasi Lakh Joon",
+        "Frelsun"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvað er 'nam simran' í sikhisma?",
+          "options": [
+            "Tegund hugleiðslu",
+            "Form refsingar",
+            "Minning um Guð",
+            "Helgisiðafórn"
+          ],
+          "correctAnswer": "Minning um Guð",
+          "explanation": "Nam Simran er minning um Guð, ein helsta iðkun sikhisma."
+        },
+        {
+          "id": "sikhism-q1-2",
+          "type": "trueFalse",
+          "question": "Sikhismi leggur áherslu á vélrænt karma fremur en guðlega náð.",
+          "correctAnswer": "false",
+          "explanation": "Sikhismi leggur mikla áherslu á guðlega náð (Nadar) fremur en vélrænt karma."
+        },
+        {
+          "id": "sikhism-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvað merkir 'hukam' í skilningi sikha á dauðanum?",
+          "options": [
+            "Bölvun",
+            "Guðleg refsing",
+            "Guðlegur vilji og eðlileg umskipti",
+            "Tilviljun"
+          ],
+          "correctAnswer": "Guðlegur vilji og eðlileg umskipti",
+          "explanation": "Dauðinn er skilinn sem 'hukam', guðlegur vilji, eðlileg og óumflýjanleg umskipti."
+        },
+        {
+          "id": "sikhism-q1-4",
+          "type": "trueFalse",
+          "question": "Sálin ferðast gegnum óteljandi lífsform áður en hún fær mannsfæðingu í sikhisma.",
+          "correctAnswer": "false",
+          "explanation": "Sálin ferðast gegnum 8,4 milljónir lífsforma (táknrænn fjöldi) áður en hún öðlast mannsfæðingu."
+        },
+        {
+          "id": "sikhism-q1-5",
+          "type": "multipleChoice",
+          "question": "Samkvæmt Gúrú Nanak, hvað boðar dögun nýs dags?",
+          "options": [
+            "Eilíft líf",
+            "Sólsetur",
+            "Guðlegan dóm",
+            "Tafarlausa frelsun"
+          ],
+          "correctAnswer": "Sólsetur",
+          "explanation": "Gúrú Nanak, stofnandi sikhisma, orðaði þetta sjónarhorn fallega: 'Dögun nýs dags boðar sólsetur. Jörðin er ekki þitt varanlega heimili.'"
+        },
+        {
+          "id": "sikhism-q1-6",
+          "type": "trueFalse",
+          "question": "Mannsfæðingin er eina lífsformið sem getur náð andlegri frelsun í sikhisma.",
+          "correctAnswer": "true",
+          "explanation": "Mannsfæðingin er talin eina lífsformið sem getur stundað 'nam simran' (minningu um Nafn Guðs eða hugleiðslu um guðlega eiginleika)."
+        }
+      ]
+    },
+    {
+      "id": "sikhism-dharam-raj-seva",
+      "title": "Dharam Raj, dómurinn og náð gúrúsins",
+      "order": 2,
+      "content": "Eftir dauðann gengur sálin inn í millibilsskeið þar sem hún stendur frammi fyrir Dharam Raj, sem oft er kallaður 'dómari réttlætisins', í dómstól Yama. Þessi hugmynd er fengin úr hindú-búddískri heimsmynd, en sikhismi endurskilgreinir hana í ljósi guðlegrar náðar. Ólíkt hinu stranga bókhaldi góðra og illra verka í öðrum trúarbrögðum umbreytist reynslan af þessum dómi í grundvallaratriðum fyrir 'sikh gúrúsins', það er þann sem hefur lifað eftir kenningum gúrúanna, stundað nam simran og lagt sig fram í óeigingjarnri þjónustu (seva). Talið er að Gúrú Nanak sjálfur, eða sameiginleg náð gúrúanna, gangi í milli fyrir slíka hollvini. Þessi málsvörn er ekki aðeins táknræn heldur er talið að hún hafi gífurlegt andlegt vægi og vegi þyngra en heil ævi uppsafnaðs karma (karam khand). Þessi djúpa trú undirstrikar hversu mikilvæg hollusta, réttlátt líferni og óeigingjörn þjónusta (seva) eru í sikh-guðfræði, og hún leggur áherslu á að einlæg andleg iðkun og náð Guðs séu öflugri en vélræn söfnun karmískra skulda. 'Sanna nafnið' vísar til guðlegs eðlis Guðs sem opinberast í kenningum gúrúanna, og það að hugleiða það er talið æðsta form andlegrar iðkunar og tryggir sálinni friðsæla för.",
+      "keyTerms": [
+        "Dharam Raj",
+        "Dómstóll Yama",
+        "Málsvörn Gúrú Nanaks",
+        "Guðleg náð",
+        "Sanna nafnið",
+        "Seva (óeigingjörn þjónusta)",
+        "Karam Khand (ríki athafna)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q2-1",
+          "type": "multipleChoice",
+          "question": "Hver ber fram mál gúrú-sikha í dómstól Yama?",
+          "options": [
+            "Yama sjálfur",
+            "Chitragupta",
+            "Gúrú Nanak",
+            "Hver heilagur maður sem er"
+          ],
+          "correctAnswer": "Gúrú Nanak",
+          "explanation": "Þeir sem hugleiddu hið sanna nafn finna að Gúrú Nanak sjálfur ber fram mál þeirra, og talið er að málsvörn hans vegi þyngra en heil ævi karma."
+        },
+        {
+          "id": "sikhism-q2-2",
+          "type": "trueFalse",
+          "question": "Í sikhisma er óeigingjörn þjónusta (seva) talin skipta engu máli fyrir ferð sálarinnar.",
+          "correctAnswer": "false",
+          "explanation": "Þessi djúpa trú undirstrikar hversu mikilvæg hollusta, réttlátt líferni og óeigingjörn þjónusta (seva) eru í sikh-guðfræði."
+        },
+        {
+          "id": "sikhism-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvaða hugtak táknar Dharam Raj í sikhisma?",
+          "options": [
+            "Guðleg miskunn",
+            "Guðlegt réttlæti",
+            "Guðleg reiði",
+            "Guðleg sköpun"
+          ],
+          "correctAnswer": "Guðlegt réttlæti",
+          "explanation": "Við dauðann stendur sálin frammi fyrir Dharam Raj (guðlegu réttlæti) í dómstól Yama."
+        },
+        {
+          "id": "sikhism-q2-4",
+          "type": "trueFalse",
+          "question": "Hugtakið karma er alveg hafnað í sikhisma.",
+          "correctAnswer": "false",
+          "explanation": "Þótt sikhismi viðurkenni hugmyndina um endurholdgun greinir hann sig frá henni með því að benda á einstakt tækifæri mannsfæðingarinnar."
+        },
+        {
+          "id": "sikhism-q2-5",
+          "type": "multipleChoice",
+          "question": "Hvað er öflugra en vélræn söfnun karma í sikhisma?",
+          "options": [
+            "Auður og völd",
+            "Einlæg andleg iðkun og náð Guðs",
+            "Félagsleg staða",
+            "Líkamlegur styrkur"
+          ],
+          "correctAnswer": "Einlæg andleg iðkun og náð Guðs",
+          "explanation": "Einlæg andleg iðkun og náð Guðs eru öflugri en vélræn söfnun karmískra skulda."
+        },
+        {
+          "id": "sikhism-q2-6",
+          "type": "trueFalse",
+          "question": "Hið sanna nafn í sikhisma vísar til leynilegs orðs sem aðeins gúrúarnir þekkja.",
+          "correctAnswer": "false",
+          "explanation": "'Sanna nafnið' vísar til guðlegs eðlis Guðs sem opinberast í kenningum gúrúanna, og það að hugleiða það er talið æðsta form andlegrar iðkunar."
+        }
+      ]
+    },
+    {
+      "id": "sikhism-sachkhand-realms",
+      "title": "Sachkhand og andlegu heimarnir",
+      "order": 3,
+      "content": "Æðstu andlegu áfangastaðir sikhisma draga vissulega hliðstæður við hindú-búddíska heimsmynd, en þeir fela í sér mikilvæga og sérstaka guðfræðilega mismuni. Sachkhand, oft þýtt sem 'ríki sannleikans' eða 'bústaður Guðs', er æðsta andlega ríki sem sál getur náð. Það kemur í stað hugtaksins moksha (samruni við hið algera), sem finnst í sumum indverskum hefðum, og leggur í þess stað áherslu á ekki upplausn heldur eilífa tilveru í beinni, elskandi nærveru Guðs, þar sem eigin sjálfsmynd varðveitist. Þetta er ástand djúprar sælu, æðsta sameiningar og fullkomins samhljóms við guðlegan vilja. Í sikhisma er leiðin til Sachkhand stigskipt og lýst í gegnum ýmis andleg þrep eða 'Khand' (svið andlegrar viðleitni) eins og þau eru rakin í Japji Sahib, grunntexta Gúrú Nanaks. Þar á meðal eru Dharam Khand (ríki réttlætisins), Gyan Khand (ríki þekkingarinnar), Saram Khand (ríki áreynslu og viðleitni) og Karam Khand (ríki náðar og athafna), og hvert þeirra táknar vaxandi stig andlegs skilnings og tengsla við hið guðdómlega. Þar að auki eru hefðbundnar hugmyndir um helvíti og himnaríki sem varanlega líkamlega áfangastaði kvalar eða sælu endurskilgreindar. Í sikhisma eru þau talin tímabundið ástand vitundar eða tilveru, sem skapast af gjörðum manns (karma) og andlegum þroska. Sál upplifir 'helvíti' sem aðskilnað frá Guði, þjáningu sem fæðist af egói og viðhengi, en 'himnaríki' er ástand nálægðar og gleði sem sprettur af tengslum við hið guðdómlega. Þessi ástand eru ekki eilíf heldur endurspegla þau andlegan þroska sálarinnar á hverjum tíma, og þau gera kleift að halda áfram framþróun og hreinsun.",
+      "keyTerms": [
+        "Sachkhand",
+        "Moksha (endurskilgreint í sikhisma)",
+        "Eilíf tilvera í nærveru Guðs",
+        "Einstaklingsbundin sjálfsmynd",
+        "Tímabundið helvíti/himnaríki (ástand vitundar)",
+        "Japji Sahib",
+        "Dharam Khand",
+        "Gyan Khand",
+        "Saram Khand",
+        "Karam Khand"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvað táknar Sachkhand í sikhisma?",
+          "options": [
+            "Upplausn sálarinnar",
+            "Eilíf tilvera í nærveru Guðs en með viðhaldi sjálfsmyndar",
+            "Tímabundið helvíti til hreinsunar",
+            "Svið endurholdgunar"
+          ],
+          "correctAnswer": "Eilíf tilvera í nærveru Guðs en með viðhaldi sjálfsmyndar",
+          "explanation": "Sachkhand (ríki sannleikans) kemur í stað moksha: það er ekki upplausn heldur eilíf tilvera í nærveru Guðs þar sem sjálfsmyndin varðveitist."
+        },
+        {
+          "id": "sikhism-q3-2",
+          "type": "trueFalse",
+          "question": "Í sikhisma er helvíti eilíf refsing.",
+          "correctAnswer": "false",
+          "explanation": "Helvíti og himnaríki eru tímabundin ástand sem skapast af gjörðum manns og vitund."
+        },
+        {
+          "id": "sikhism-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvert af þessum er EKKI Khand (andlegt svið eða þrep) sem nefnt er í sikhisma?",
+          "options": [
+            "Dharam Khand",
+            "Karma Khand",
+            "Sukh Khand",
+            "Gyan Khand"
+          ],
+          "correctAnswer": "Sukh Khand",
+          "explanation": "Khandarnir eru Dharam Khand, Gyan Khand, Saram Khand og Karam Khand. Sukh Khand er ekki eitt þeirra."
+        },
+        {
+          "id": "sikhism-q3-4",
+          "type": "trueFalse",
+          "question": "Sálir leysa einstaklingsbundna sjálfsmynd sína alveg upp þegar þær ná Sachkhand.",
+          "correctAnswer": "false",
+          "explanation": "Sachkhand felur í sér eilífa tilveru í nærveru Guðs þar sem einstaklingsbundin sjálfsmynd varðveitist."
+        },
+        {
+          "id": "sikhism-q3-5",
+          "type": "multipleChoice",
+          "question": "Í hvaða helgitexta sikha eru andlegu Khandarnir (heimarnir) lýstir?",
+          "options": [
+            "Aðeins Guru Granth Sahib",
+            "Japji Sahib",
+            "Dasam Granth",
+            "Rehat Maryada"
+          ],
+          "correctAnswer": "Japji Sahib",
+          "explanation": "Í sikhisma er leiðin til Sachkhand stigskipt og lýst í gegnum andleg þrep eða 'Khand' (svið andlegrar viðleitni) eins og þau eru rakin í Japji Sahib, grunntexta Gúrú Nanaks."
+        },
+        {
+          "id": "sikhism-q3-6",
+          "type": "trueFalse",
+          "question": "Upplifun sálar af 'helvíti' í sikhisma er ástand aðskilnaðar frá Guði.",
+          "correctAnswer": "true",
+          "explanation": "Sál upplifir 'helvíti' sem aðskilnað frá Guði, þjáningu sem fæðist af egói og viðhengi."
+        }
+      ]
+    },
+    {
+      "id": "sikhism-rituals-support",
+      "title": "Sikhsiðir við dauðann og stuðningur samfélagsins",
+      "order": 4,
+      "content": "Sikhsiðir við dauðann eru djúpstæðir í andlegum skilningi og miða að því að greiða sálinni friðsælt skref yfir og veita syrgjandi fjölskyldu huggun og styrk. Þegar manneskja er nærri dauðanum er algengt og huggandi að hún sopi 'amrit' (vígt vatn) ef hún er skírður sikh, eða einfaldlega að Gurbani (sálmar úr Guru Granth Sahib, helgiritinu) séu flutt í návist hennar. Á þessum tíma og eftir dauðann er áherslan ekki á grát, kveinstafi eða óhóflega sorg, sem talin er tjá viðhengi og tefja för sálarinnar. Þess í stað er 'kirtan' (andaktugur söngur Gurbani) miðlægur. Þessi helgi söngur fagnar för sálarinnar heim til Waheguru (Guðs) og umbreytir sorg í sátt og andlega upplyftingu. Líkami hins látna er yfirleitt brenndur, sem táknar það að efnislegu frumefnin hverfi aftur til uppruna síns. Þessi siður byggir á þeirri trú að líkaminn sé aðeins tímabundið ílát, og að endurkoma hans til frumefnanna leyfi guðlega neistanum, sálinni, að halda ótrufluð áfram för sinni samkvæmt guðlegum vilja. Öskunni er yfirleitt dreift í á eða hún grafin, oft með einfaldri athöfn. Formlegu syrgingartímabili lýkur með 'Akhand Path', óslitinni upplestrarathöfn á öllum Guru Granth Sahib, sem yfirleitt er lokið innan 48 klukkustunda. Upplesturinn er framkvæmdur af fjölskyldumeðlimum eða atvinnulesurum og er talinn öflug trúariðkun sem færir hinum látna andlegan ávinning og veitir hinum lifandi huggun og styrk. Á þessu tímabili gegnir samfélagið (Sangat) mikilvægu hlutverki með tilfinningalegum og hagnýtum stuðningi, og það lýsir sikh-meginreglunni um samstöðu í samfélaginu.",
+      "keyTerms": [
+        "Amrit (vígt vatn)",
+        "Kirtan (andaktugur söngur)",
+        "Bruni",
+        "Guðlegi neistinn (sálin)",
+        "Gurbani",
+        "Waheguru",
+        "Akhand Path",
+        "Sangat (samfélagið)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvað er 'amrit' í sikh-siðum við dauðann?",
+          "options": [
+            "Tegund matar",
+            "Helgur söngur",
+            "Vígt vatn",
+            "Útfararklæði"
+          ],
+          "correctAnswer": "Vígt vatn",
+          "explanation": "Hinn deyjandi sopar 'amrit' (vígt vatn) á meðan bænir hljóma."
+        },
+        {
+          "id": "sikhism-q4-2",
+          "type": "trueFalse",
+          "question": "Grátur er algengur siður í sikh-útförum.",
+          "correctAnswer": "false",
+          "explanation": "Grátur fylgir yfirleitt ekki dauðanum; í staðinn fagnar 'kirtan' (andaktugur söngur) för sálarinnar heim."
+        },
+        {
+          "id": "sikhism-q4-3",
+          "type": "multipleChoice",
+          "question": "Hver er megintilgangur 'kirtan' í sikh-siðum við dauðann?",
+          "options": [
+            "Að tjá mikla sorg",
+            "Að kalla sálina til baka",
+            "Að fagna för sálarinnar heim og veita andlega upplyftingu",
+            "Að hrífa gesti"
+          ],
+          "correctAnswer": "Að fagna för sálarinnar heim og veita andlega upplyftingu",
+          "explanation": "'Kirtan' (andaktugur söngur) fagnar för sálarinnar heim til Waheguru (Guðs) og umbreytir sorg í sátt og andlega upplyftingu."
+        },
+        {
+          "id": "sikhism-q4-4",
+          "type": "trueFalse",
+          "question": "'Akhand Path' er stuttur, eins klukkutíma upplestur á Guru Granth Sahib.",
+          "correctAnswer": "false",
+          "explanation": "Formlegu syrgingartímabili lýkur með 'Akhand Path', óslitnum upplestri á öllum Guru Granth Sahib, sem yfirleitt er lokið innan 48 klukkustunda."
+        },
+        {
+          "id": "sikhism-q4-5",
+          "type": "multipleChoice",
+          "question": "Af hverju er líkaminn brenndur í sikh-hefð?",
+          "options": [
+            "Til að refsa sálinni",
+            "Til að koma í veg fyrir upprisu",
+            "Til að tákna endurkomu efnislegu frumefnanna og frelsa sálina",
+            "Til að spara grafreit"
+          ],
+          "correctAnswer": "Til að tákna endurkomu efnislegu frumefnanna og frelsa sálina",
+          "explanation": "Þessi siður byggir á þeirri trú að líkaminn sé aðeins tímabundið ílát og að endurkoma hans til frumefnanna leyfi guðlega neistanum, sálinni, að halda ótrufluð áfram för sinni."
+        },
+        {
+          "id": "sikhism-q4-6",
+          "type": "trueFalse",
+          "question": "Sangat (samfélagið) gegnir mikilvægu hlutverki í að styðja syrgjandi fjölskyldur í sikhisma.",
+          "correctAnswer": "true",
+          "explanation": "Á þessu tímabili gegnir samfélagið (Sangat) mikilvægu hlutverki með tilfinningalegum og hagnýtum stuðningi, og það lýsir sikh-meginreglunni um samstöðu í samfélaginu."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "sikhism-mastery",
+    "title": "Sikhismi: lokapróf",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "sikhism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvað er mannsfæðingin talin geta áorkað í sikhisma?",
+        "options": [
+          "Að ná moksha",
+          "Að framkvæma flókna helgisiði",
+          "Nam simran (minning um Guð)",
+          "Að safna miklum auði"
+        ],
+        "correctAnswer": "Nam simran (minning um Guð)",
+        "explanation": "Sálin ferðast gegnum 8,4 milljónir lífsforma áður en hún öðlast mannsfæðingu, sem er eina lífsformið sem getur stundað 'nam simran' (minningu um Guð)."
+      },
+      {
+        "id": "sikhism-mt-q2",
+        "type": "trueFalse",
+        "question": "Sikhismi lítur á dauðann sem illan atburð.",
+        "correctAnswer": "false",
+        "explanation": "Dauðinn er skilinn sem guðlegur vilji ('hukam'), eðlileg umskipti frekar en gott eða illt í eðli sínu."
+      },
+      {
+        "id": "sikhism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hvað táknar Sachkhand í sikhisma?",
+        "options": [
+          "Upplausn sálarinnar",
+          "Eilíf tilvera í nærveru Guðs en með viðhaldi sjálfsmyndar",
+          "Tímabundið helvíti til hreinsunar",
+          "Svið endurholdgunar"
+        ],
+        "correctAnswer": "Eilíf tilvera í nærveru Guðs en með viðhaldi sjálfsmyndar",
+        "explanation": "Sachkhand (ríki sannleikans) kemur í stað moksha: það er ekki upplausn heldur eilíf tilvera í nærveru Guðs þar sem sjálfsmyndin varðveitist."
+      },
+      {
+        "id": "sikhism-mt-q4",
+        "type": "matching",
+        "question": "Paraðu saman sikh-hugtak og lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Hukam",
+            "right": "Guðlegur vilji"
+          },
+          {
+            "left": "Dharam Raj",
+            "right": "Guðlegt réttlæti"
+          },
+          {
+            "left": "Kirtan",
+            "right": "Andaktugur söngur"
+          },
+          {
+            "left": "Amrit",
+            "right": "Vígt vatn"
+          }
+        ],
+        "correctAnswer": [
+          "Hukam",
+          "Guðlegur vilji",
+          "Dharam Raj",
+          "Guðlegt réttlæti",
+          "Kirtan",
+          "Andaktugur söngur",
+          "Amrit",
+          "Vígt vatn"
+        ],
+        "explanation": "Þetta eru lykilhugtök í trú og iðkun sikha."
+      },
+      {
+        "id": "sikhism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hver er helsta afleiðing málsvarnar Gúrú Nanaks í dómstól Yama fyrir gúrú-sikh?",
+        "options": [
+          "Hún tefur dóminn um 100 ár",
+          "Hún tryggir tafarlausa endurholdgun",
+          "Hún vegur þyngra en heil ævi uppsafnaðs karma",
+          "Hún veitir aðgang aðeins að tímabundnu himnaríki"
+        ],
+        "correctAnswer": "Hún vegur þyngra en heil ævi uppsafnaðs karma",
+        "explanation": "Talið er að málsvörn hans vegi þyngra en heil ævi uppsafnaðs karma."
+      },
+      {
+        "id": "sikhism-mt-q6",
+        "type": "trueFalse",
+        "question": "Sikhismi lítur á himnaríki og helvíti sem varanlega líkamlega áfangastaði.",
+        "correctAnswer": "false",
+        "explanation": "Helvíti og himnaríki eru talin tímabundin ástand sem skapast af gjörðum manns og vitund, en ekki varanlegir áfangastaðir kvalar eða sælu."
+      },
+      {
+        "id": "sikhism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hvaða andlega iðkun er talin æðst til að rjúfa hringrás endurfæðinga í sikhisma?",
+        "options": [
+          "Að framkvæma flókna helgisiði",
+          "Pílagrímsferðir til helgra staða",
+          "Nam Simran (minning um Nafn Guðs)",
+          "Að safna veraldlegum auði"
+        ],
+        "correctAnswer": "Nam Simran (minning um Nafn Guðs)",
+        "explanation": "Iðkun 'nam simran' er miðlæg í andlegu lífi sikhsins, því hún gerir sálinni kleift að losna úr hringrás endurfæðinga."
+      },
+      {
+        "id": "sikhism-mt-q8",
+        "type": "matching",
+        "question": "Paraðu saman andlegt þrep sikhisma (Khand) og hugmynd þess:",
+        "pairs": [
+          {
+            "left": "Dharam Khand",
+            "right": "Ríki réttlætisins"
+          },
+          {
+            "left": "Gyan Khand",
+            "right": "Ríki þekkingarinnar"
+          },
+          {
+            "left": "Saram Khand",
+            "right": "Ríki áreynslu og viðleitni"
+          },
+          {
+            "left": "Karam Khand",
+            "right": "Ríki náðar og athafna"
+          }
+        ],
+        "correctAnswer": [
+          "Dharam Khand",
+          "Ríki réttlætisins",
+          "Gyan Khand",
+          "Ríki þekkingarinnar",
+          "Saram Khand",
+          "Ríki áreynslu og viðleitni",
+          "Karam Khand",
+          "Ríki náðar og athafna"
+        ],
+        "explanation": "Þetta eru andlegu þrepin eða 'Khandarnir' sem lýst er í Japji Sahib."
+      }
+    ]
+  }
+}

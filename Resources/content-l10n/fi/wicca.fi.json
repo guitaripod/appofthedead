@@ -1,0 +1,699 @@
+{
+  "id": "wicca",
+  "name": "Wicca",
+  "description": "Tutustu nykypaganismin lempeämpään kuolemankäsitykseen, jossa kuolema nähdään vuoden pyörän uutena käännöksenä. Se johtaa Kesämaahan lepoon, pohdintaan ja uusiin inkarnaatioihin valmistautumiseen.",
+  "icon": "triple_goddess",
+  "color": "#800080",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "wicca-intro",
+      "title": "Wicca: Kesämaa, syklinen matka kuoleman tuolle puolen",
+      "order": 1,
+      "content": "Nykypaganismi, johon Wicca kuuluu, tarjoaa lempeämpiä ja syklisempiä näkemyksiä kuolemasta. Se korostaa luonnollisia prosesseja ja jatkuvuutta jäykän tuomion sijaan. Wiccalaiset eivät näe kuolemaa äkillisenä päätöksenä tai viimeisenä tuomiona, vaan yksinkertaisesti yhtenä ’vuoden pyörän’ käännöksenä eli luonnossa havaittavana syntymän, elämän, kuoleman ja jälleensyntymän luonnollisena kiertona. Sielun matka fyysisen kuoleman jälkeen vie ’Kesämaahan’. Sitä kuvataan usein vähemmän kiinteänä kirjaimellisena paikkana ja enemmän autuaana, eteerisenä olemisen tilana tai ulottuvuutena inkarnaatioiden välissä. Siellä sielut löytävät syvän levon, paranemisen ja mahdollisuuden pohdintaan ilman maallisen tuomion, rangaistuksen tai koston taakkaa. Se on toipumisen ja edellisen elämän kokemusten sulattamisen aika, rauhallinen ’ikuinen kesäinen hämärä’ ennen kuin sielu valmistautuu palaamaan fyysiseen maailmaan. Tämä käsitys poistaa kuoleman usein liittyvän pelon ja esittää sen välttämättömänä ja sopusointuisena osana jatkuvaa henkistä kehitystä.",
+      "keyTerms": [
+        "Kesämaa",
+        "Vuoden pyörä",
+        "Jälleensyntymä",
+        "Pohdinta",
+        "Luonnolliset syklit",
+        "Henkinen kehitys"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q1-1",
+          "type": "multipleChoice",
+          "question": "Miten wiccalaiset näkevät kuoleman pääasiassa?",
+          "options": [
+            "Rangaistuksena",
+            "Ikuisena kadotuksena",
+            "Vuoden pyörän uutena käännöksenä",
+            "Olemassaolon lopullisena päätöksenä"
+          ],
+          "correctAnswer": "Vuoden pyörän uutena käännöksenä",
+          "explanation": "Wiccalaiset näkevät kuoleman yksinkertaisesti yhtenä vuoden pyörän käännöksenä."
+        },
+        {
+          "id": "wicca-q1-2",
+          "type": "trueFalse",
+          "question": "Kesämaa on ikuisen tuomion paikka.",
+          "correctAnswer": "false",
+          "explanation": "Kesämaassa sielut lepäävät ja pohtivat ilman tuomiota tai rangaistusta."
+        },
+        {
+          "id": "wicca-q1-3",
+          "type": "multipleChoice",
+          "question": "Miten Kesämaa kuvataan wiccalaisessa uskossa?",
+          "options": [
+            "Kirjaimellisena alamaailmana",
+            "Tulisena puhdistuksen paikkana",
+            "Olemisen tilana tai ulottuvuutena inkarnaatioiden välissä",
+            "Jatkuvan konfliktin paikkana"
+          ],
+          "correctAnswer": "Olemisen tilana tai ulottuvuutena inkarnaatioiden välissä",
+          "explanation": "Sielu matkustaa Kesämaahan, joka ei ole kirjaimellinen paikka vaan olemisen tila inkarnaatioiden välissä."
+        },
+        {
+          "id": "wicca-q1-4",
+          "type": "trueFalse",
+          "question": "Wiccan käsitykset kuolemasta korostavat pelkoa, rangaistusta ja koston jatkumista.",
+          "correctAnswer": "false",
+          "explanation": "Tämä käsitys poistaa kuoleman usein liittyvän pelon, sillä sielut löytävät levon ilman maallisen tuomion, rangaistuksen tai koston taakkaa."
+        },
+        {
+          "id": "wicca-q1-5",
+          "type": "multipleChoice",
+          "question": "Mitä Kesämaassa tapahtuu wiccalaisen uskon mukaan?",
+          "options": [
+            "Sielut joutuvat oikeudenkäyntiin ja tuomioon",
+            "Sielut löytävät levon, paranemisen ja mahdollisuuden pohdintaan",
+            "Sielut syntyvät välittömästi uudelleen",
+            "Sielut lakkaavat olemasta"
+          ],
+          "correctAnswer": "Sielut löytävät levon, paranemisen ja mahdollisuuden pohdintaan",
+          "explanation": "Siellä sielut löytävät syvän levon, paranemisen ja mahdollisuuden pohdintaan ilman maallisen tuomion taakkaa."
+        },
+        {
+          "id": "wicca-q1-6",
+          "type": "trueFalse",
+          "question": "Kesämaata kuvataan usein ’ikuisena kesäisenä hämäränä’ ennen kuin sielut valmistautuvat palaamaan.",
+          "correctAnswer": "true",
+          "explanation": "Se on rauhallinen ’ikuinen kesäinen hämärä’ ennen kuin sielu valmistautuu palaamaan fyysiseen maailmaan."
+        }
+      ]
+    },
+    {
+      "id": "wicca-summerland-experience",
+      "title": "Kesämaan kokemus: paraneminen, pohdinta ja elämän läpikäynti",
+      "order": 2,
+      "content": "Kesämaata kuvataan usein ihannoidun luonnon valtakuntana: rehevinä muinaisina metsinä, kirkkaina niittypuroina, auringonvalon läikittämine lehtoineen ja voimakkaine seisovine kiviä, jotka merkitsevät pyhiä paikkoja. Sitä kuvataan lohduttavana ja kauniina maisemana, joka tuo sielulle rauhan. Tässä lempeässä valtakunnassa sielut kohtaavat jälleen rakkaat eläinkumppaninsa, ystävänsä ja perheenjäsenensä eri elämien ajalta, mikä luo syvän jatkuvuuden ja yhteyden tunteen. Ratkaisevaa on, että Kesämaa on syvän paranemisen paikka, jossa traumaattiset muistot, tunnehaavat ja edellisen elämän rasitukset haalistuvat vähitellen, jolloin selkeys ja viisaus kiteytyvät kokemuksista. Aika virtaa täällä eri tavalla: se on joustavaa ja subjektiivista, joten päivä voi tuntua maan päällä sadalta vuodelta tai päinvastoin. Näin levolle ja sulattamiselle jää runsaasti aikaa. Kesämaan kokemuksen keskeinen osa on ’elämän läpikäynti’, jossa sielut tarkastelevat menneen elämänsä tapahtumia tunteettomasti kuin elokuvaa. Näin he ymmärtävät syvällisesti tekojaan, niiden seurauksia itselleen ja muille, suhteitaan ja oppeja, jotka heidän oli tarkoitus oppia. Tämä läpikäynti on tuomitsematon ja puhtaasti oivalluksen ja kasvun tarkoitukseen tehty, ja se on tärkeä valmistautuminen seuraavaan inkarnaatioon.",
+      "keyTerms": [
+        "Ihannoitu luonto",
+        "Paraneminen",
+        "Ajan kulku",
+        "Elämän läpikäynti",
+        "Karmallinen ymmärrys",
+        "Sielujen jälleennäkeminen"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q2-1",
+          "type": "multipleChoice",
+          "question": "Mitä traumaattisille muistoille tapahtuu Kesämaassa?",
+          "options": [
+            "Ne voimistuvat",
+            "Ne eläväthän uudelleen ikuisesti",
+            "Ne haalistuvat ja viisaus kiteytyy",
+            "Ne unohtuvat kokonaan"
+          ],
+          "correctAnswer": "Ne haalistuvat ja viisaus kiteytyy",
+          "explanation": "Kesämaa on paranemisen paikka, jossa traumaattiset muistot haalistuvat ja viisaus kiteytyy."
+        },
+        {
+          "id": "wicca-q2-2",
+          "type": "trueFalse",
+          "question": "Aika kulkee Kesämaassa samalla nopeudella kuin maan päällä.",
+          "correctAnswer": "false",
+          "explanation": "Aika virtaa eri tavalla: päivä voi tuntua maan päällä sadalta vuodelta tai päinvastoin."
+        },
+        {
+          "id": "wicca-q2-3",
+          "type": "multipleChoice",
+          "question": "Millainen ’elämän läpikäynti’ Kesämaassa on luonteeltaan?",
+          "options": [
+            "Jumalten johtama tuomio",
+            "Tunteeton tarkastelu oivalluksen ja kasvun tarkoituksessa",
+            "Tuskallinen uudelleenkokeminen menneistä virheistä",
+            "Prosessi, jolla kaikki muistot pyyhitään pois"
+          ],
+          "correctAnswer": "Tunteeton tarkastelu oivalluksen ja kasvun tarkoituksessa",
+          "explanation": "Sielut tarkastelevat menneen elämänsä tapahtumia kuin elokuvaa ja ymmärtävät seurauksia. Läpikäynti on tuomitsematon ja puhtaasti oivalluksen ja kasvun tarkoitukseen tehty."
+        },
+        {
+          "id": "wicca-q2-4",
+          "type": "trueFalse",
+          "question": "Kesämaassa sielut kohtaavat jälleen rakkaita kumppaneita eri elämien ajalta.",
+          "correctAnswer": "true",
+          "explanation": "Tässä lempeässä valtakunnassa sielut kohtaavat jälleen rakkaat eläinkumppaninsa, ystävänsä ja perheenjäsenensä eri elämien ajalta."
+        },
+        {
+          "id": "wicca-q2-5",
+          "type": "multipleChoice",
+          "question": "Miten Kesämaan ympäristöä kuvataan tyypillisesti?",
+          "options": [
+            "Karuna erämaana",
+            "Nykyaikaisena kaupunkina",
+            "Ihannoituna luontona metsineen ja niittyineen",
+            "Tyhjänä tyhjiönä"
+          ],
+          "correctAnswer": "Ihannoituna luontona metsineen ja niittyineen",
+          "explanation": "Kesämaata kuvataan usein ihannoidun luonnon valtakuntana: rehevinä muinaisina metsinä, kirkkaina niittypuroina ja auringonvalon läikittämine lehtoineen."
+        },
+        {
+          "id": "wicca-q2-6",
+          "type": "trueFalse",
+          "question": "Kesämaan elämän läpikäynti valmistaa sielua seuraavaan inkarnaatioon.",
+          "correctAnswer": "true",
+          "explanation": "Läpikäynti on tuomitsematon ja puhtaasti oivalluksen ja kasvun tarkoitukseen tehty, ja se on tärkeä valmistautuminen seuraavaan inkarnaatioon."
+        }
+      ]
+    },
+    {
+      "id": "wicca-next-life-samhain",
+      "title": "Seuraavan elämän valinta ja Samhainin merkitys",
+      "order": 3,
+      "content": "Kun sielu on riittävästi levännyt, parantunut ja sisäistänyt elämän läpikäynnissä saadut opit Kesämaassa, se valmistautuu seuraavaan inkarnaatioon. Wiccan perinteissä sieluilla uskotaan olevan toimijuutta tässä prosessissa: ne valitsevat seuraavan elämänsä aktiivisesti eikä niitä määrätä sattumanvaraisesti. Joissakin kuvauksissa on pyhä seremonia, jossa sielut valitsevat ne haasteet, suhteet ja opit, joita haluavat kokea tulevassa inkarnaatiossaan henkisen kasvunsa edistämiseksi ja karmallisten kaavojen ratkaisemiseksi. Erittäin kehittyneet sielut saattavat jopa vapaaehtoisesti valita erityisen vaikeita tai haastavia elämiä, koska ymmärtävät, että tällaiset kokemukset voivat nopeasti ’polttaa pois’ merkittävää karmaa tai palvella suurempaa tarkoitusta ihmiskunnan yhteisen kehityksen tukemisessa. Elämien välissä tai Kesämaassa levätessään sielut voivat toimia hyväntahtoisina henkiopastajina: ne antavat inspiraatiota taiteilijoille, tarjoavat lohtua tai valvovat maan päällä vielä olevia rakkaitaan. Erityisen merkittävä elävien ja kuolleiden yhteyden aika on Samhain (lausutaan ’sou-in’), wiccalaisten uudenvuoden juhla, jota vietetään yleensä 31. lokakuuta. Samhainin aikana maailmojen välisen verhon uskotaan ohenevan, mikä helpottaa viestintää ja vuorovaikutusta fyysisen ja henkisen todellisuuden välillä. Tätä yhteyttä ei nähdä pelottavana kummituksena vaan rakastavana ja kunnioittavana siteenä kuoleman rajan yli, ja se juhlistaa elämän, kuoleman ja jälleensyntymän jatkuvaa kiertoa.",
+      "keyTerms": [
+        "Seuraava inkarnaatio",
+        "Elämän valinta",
+        "Karman polttaminen",
+        "Henkiopastajat",
+        "Samhain",
+        "Ohenevat verhot",
+        "Henkinen kasvu"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q3-1",
+          "type": "multipleChoice",
+          "question": "Mitä Kesämaassa tapahtuu, kun sielut ovat valmiita seuraavaan inkarnaatioon?",
+          "options": [
+            "Niille annetaan uusi elämä sattumanvaraisesti",
+            "Ne valitsevat seuraavan elämänsä ja sen haasteet",
+            "Ne pakotetaan vaikeaan elämään",
+            "Elävät unohtavat ne"
+          ],
+          "correctAnswer": "Ne valitsevat seuraavan elämänsä ja sen haasteet",
+          "explanation": "Kun sielut ovat valmiita, ne valitsevat seuraavan elämänsä. Joissakin perinteissä kuvataan seremonia, jossa sielut valitsevat haasteensa, suhteensa ja oppinsa."
+        },
+        {
+          "id": "wicca-q3-2",
+          "type": "trueFalse",
+          "question": "Verho maailmojen välillä on aina paksu, eikä elävien ja kuolleiden välinen viestintä ole mahdollista.",
+          "correctAnswer": "false",
+          "explanation": "Verho maailmojen välillä ohenee Samhainin aikana, mikä helpottaa viestintää."
+        },
+        {
+          "id": "wicca-q3-3",
+          "type": "multipleChoice",
+          "question": "Mikä Samhain on wiccalaisessa uskossa kuolemanjälkeisen elämän kannalta?",
+          "options": [
+            "Viimeisen tuomion aika",
+            "Maailmojen tiukan erillisyyden jakso",
+            "Aika, jolloin verho maailmojen välillä ohenee ja viestintä helpottuu",
+            "Surupäivä ilman vuorovaikutusta"
+          ],
+          "correctAnswer": "Aika, jolloin verho maailmojen välillä ohenee ja viestintä helpottuu",
+          "explanation": "Verho maailmojen välillä ohenee Samhainin aikana, mikä helpottaa viestintää ja vuorovaikutusta fyysisen ja henkisen todellisuuden välillä."
+        },
+        {
+          "id": "wicca-q3-4",
+          "type": "trueFalse",
+          "question": "Erittäin kehittyneet sielut saattavat vapaaehtoisesti valita vaikeita elämiä karmallisten kaavojen nopeaksi ratkaisemiseksi.",
+          "correctAnswer": "true",
+          "explanation": "Erittäin kehittyneet sielut saattavat vapaaehtoisesti valita erityisen vaikeita tai haastavia elämiä, koska tällaiset kokemukset voivat nopeasti ’polttaa pois’ karmaa."
+        },
+        {
+          "id": "wicca-q3-5",
+          "type": "multipleChoice",
+          "question": "Mikä rooli sieluilla voi olla inkarnaatioiden välissä wiccalaisen uskon mukaan?",
+          "options": [
+            "Niistä tulee demoneja",
+            "Ne toimivat hyväntahtoisina henkiopastajina",
+            "Ne ovat jumissa välitilassa",
+            "Niillä ei ole vaikutusta eläviin"
+          ],
+          "correctAnswer": "Ne toimivat hyväntahtoisina henkiopastajina",
+          "explanation": "Elämien välissä tai Kesämaassa levätessään sielut voivat toimia hyväntahtoisina henkiopastajina, antaen inspiraatiota taiteilijoille ja tarjoten lohtua."
+        },
+        {
+          "id": "wicca-q3-6",
+          "type": "trueFalse",
+          "question": "Wiccan uskossa kuolleiden kanssa käytävää viestintää Samhainin aikana pidetään pelottavana kummitteluna.",
+          "correctAnswer": "false",
+          "explanation": "Tätä yhteyttä ei nähdä pelottavana kummitteluna vaan rakastavana ja kunnioittavana siteenä kuoleman rajan yli."
+        }
+      ]
+    },
+    {
+      "id": "wicca-divine-roles",
+      "title": "Jumalattaren ja Jumalan roolit kuoleman jälkeisessä elämässä",
+      "order": 4,
+      "content": "Wiccan teologiassa jumalallinen naisellisuus (Jumalatar) ja jumalallinen miehisyys (Jumala) ovat keskeisessä asemassa elämän, kuoleman ja jälleensyntymän kierrossa. Jumalatarta, jota kunnioitetaan hänen aspektiensa Neidon, Äidin ja Crone-vanhuksen kautta, yhdistetään erityisesti kuolemaan ja jälleensyntymään. Crone-aspektina hän on viisas vanha nainen, joka ohjaa sieluja kuoleman siirtymässä ja tarjoaa lohtua ja hoivaa heidän astuessaan Kesämaahan. Hän on hedelmällinen maa, johon ruumiit palaavat ja josta uusi elämä versoo. Jumala, joka tunnetaan usein Sarvipäisenä Jumalana tai kuoleman ja jälleensyntymän herrana, on myös opas alamaailmassa tai Kesämaassa. Hän saattaa sielut levolleen ja valvoo valmistavaa aikaa ennen jälleensyntymää. Hän edustaa luonnon villiä, kesyttämätöntä puolta ja elämän jatkuvaa uudistumista. Jumalatar ja Jumala yhdessä edustavat luomisen ja tuhoutumisen, elämän ja kuoleman pyhää tasapainoa ja ilmentävät olemassaolon kiertävää luonnetta. Heitä ei nähdä tuomareina vaan rakastavina ja hoivaavina jumalina, jotka helpottavat sielun matkaa sen ikuisen olemassaolon eri vaiheissa ja varmistavat, että opit oppii ja kasvu jatkuu.",
+      "keyTerms": [
+        "Jumalatar",
+        "Jumala",
+        "Crone-aspekti",
+        "Sarvipäinen Jumala",
+        "Jumalallinen naisellisuus",
+        "Jumalallinen miehisyys",
+        "Jälleensyntymän kehä",
+        "Pyhä tasapaino"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q4-1",
+          "type": "multipleChoice",
+          "question": "Mikä Jumalattaren aspekti yhdistetään erityisesti sielujen ohjaamiseen kuoleman ja jälleensyntymän läpi?",
+          "options": [
+            "Neito",
+            "Äiti",
+            "Crone",
+            "Soturi"
+          ],
+          "correctAnswer": "Crone",
+          "explanation": "Crone-aspektina hän on viisas vanha nainen, joka ohjaa sieluja kuoleman siirtymässä ja tarjoaa lohtua ja hoivaa heidän astuessaan Kesämaahan."
+        },
+        {
+          "id": "wicca-q4-2",
+          "type": "trueFalse",
+          "question": "Wiccan Jumala ja Jumalatar nähdään ensisijaisesti tuomitsevina hahmoina tuonpuoleisessa.",
+          "correctAnswer": "false",
+          "explanation": "Heitä ei nähdä tuomareina vaan rakastavina ja hoivaavina jumalina, jotka helpottavat sielun matkaa."
+        },
+        {
+          "id": "wicca-q4-3",
+          "type": "multipleChoice",
+          "question": "Mitä Sarvipäinen Jumala edustaa kuolemanjälkeisen elämän kannalta?",
+          "options": [
+            "Ikuista rangaistusta",
+            "Sielujen tuhoajaa",
+            "Opas Kesämaassa ja jälleensyntymän valvoja",
+            "Helvetin portinvartija"
+          ],
+          "correctAnswer": "Opas Kesämaassa ja jälleensyntymän valvoja",
+          "explanation": "Jumala, joka tunnetaan usein Sarvipäisenä Jumalana tai kuoleman ja jälleensyntymän herrana, on opas alamaailmassa tai Kesämaassa ja valvoo valmistavaa aikaa ennen jälleensyntymää."
+        },
+        {
+          "id": "wicca-q4-4",
+          "type": "trueFalse",
+          "question": "Jumalatar yhdistetään hedelmälliseen maahan, johon ruumiit palaavat ja josta uusi elämä versoo.",
+          "correctAnswer": "true",
+          "explanation": "Hän on hedelmällinen maa, johon ruumiit palaavat ja josta uusi elämä versoo."
+        },
+        {
+          "id": "wicca-q4-5",
+          "type": "multipleChoice",
+          "question": "Mitä Jumalatar ja Jumala yhdessä edustavat wiccalaisessa uskossa?",
+          "options": [
+            "Ikuista konfliktia hyvän ja pahan välillä",
+            "Luomisen ja tuhoutumisen, elämän ja kuoleman pyhää tasapainoa",
+            "Rangaistusta ja palkintoa",
+            "Erillisiä, toisiinsa yhteydettömiä valtakuntia"
+          ],
+          "correctAnswer": "Luomisen ja tuhoutumisen, elämän ja kuoleman pyhää tasapainoa",
+          "explanation": "Jumalatar ja Jumala yhdessä edustavat luomisen ja tuhoutumisen, elämän ja kuoleman pyhää tasapainoa ja ilmentävät olemassaolon kiertävää luonnetta."
+        },
+        {
+          "id": "wicca-q4-6",
+          "type": "trueFalse",
+          "question": "Wiccan uskossa Jumala edustaa luonnon villiä, kesyttämätöntä puolta ja jatkuvaa uudistumista.",
+          "correctAnswer": "true",
+          "explanation": "Hän edustaa luonnon villiä, kesyttämätöntä puolta ja elämän jatkuvaa uudistumista."
+        }
+      ]
+    },
+    {
+      "id": "wicca-ancestors-spirits",
+      "title": "Yhteys esi-isiin ja henkimaailmaan",
+      "order": 5,
+      "content": "Samhainin vuosittaisen juhlan lisäksi wiccalaiset ylläpitävät usein jatkuvaa, kunnioittavaa suhdetta esi-isiinsä ja laajempaan henkimaailmaan läpi vuoden. Tämä yhteys ei perustu pelkoon vaan kunnioitukseen niitä kohtaan, jotka ovat tulleet ennen heitä, ja ymmärrykseen energian jatkuvasta virtauksesta todellisuuksien välillä. Monet wiccalaiset perustavat kotiinsa esi-isäalttareita eli omistettuja tiloja, joissa he voivat kunnioittaa sukulinjaansa. Näillä alttareilla voi olla valokuvia kuolleista rakkaista, perintöesineitä ja muita esineitä, jotka muistuttavat esi-isistä. Ruokauhrit (kuten leipä tai hedelmät), juoma (vesi, viini tai mehu), kukat, kynttilät ja suitsukkeet asetetaan alttareille yleisesti rakkauden ja muistamisen osoituksina. Niiden uskotaan ravitsevan henkiä ja vahvistavan siteitä. Yhteys esi-isiin tai hyväntahtoisiin henkiin voi tapahtua monin tavoin, kuten meditaation, rukouksen, ennustamisen (esim. tarot, kristallipallon katselu) tai rituaalin kautta. Tavoitteena on usein saada ohjausta, viisautta ja lohtua tai yksinkertaisesti tunnustaa heidän läsnäolonsa ja ilmaista kiitollisuutta. Tämä jatkuva vuorovaikutus vahvistaa wiccalaista käsitystä siitä, että kuolema on siirtymä eikä loppu, ja että kuolleiden kanssa säilyvä henkinen yhteys on eläville tärkeä ja tukeva.",
+      "keyTerms": [
+        "Esi-isäalttarit",
+        "Uhrilahjat",
+        "Henkimaailma",
+        "Kunnioitus",
+        "Ennustaminen",
+        "Henkinen yhteys"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q5-1",
+          "type": "multipleChoice",
+          "question": "Mikä on esi-isäalttareiden pääasiallinen tarkoitus wiccassa?",
+          "options": [
+            "Henkien vangitseminen",
+            "Sukulinjan kunnioittaminen ja yhteyden ylläpitäminen kuolleisiin",
+            "Aineellisen vaurauden hankkiminen",
+            "Vahingollisen magian harjoittaminen"
+          ],
+          "correctAnswer": "Sukulinjan kunnioittaminen ja yhteyden ylläpitäminen kuolleisiin",
+          "explanation": "Monet wiccalaiset perustavat kotiinsa esi-isäalttareita, joissa he voivat kunnioittaa sukulinjaansa."
+        },
+        {
+          "id": "wicca-q5-2",
+          "type": "trueFalse",
+          "question": "Wiccalaisen esi-isiin kohdistuvan toiminnan ajavat ensisijaisesti pelko pahoista hengistä.",
+          "correctAnswer": "false",
+          "explanation": "Tämä yhteys ei perustu pelkoon vaan kunnioitukseen niitä kohtaan, jotka ovat tulleet ennen heitä."
+        },
+        {
+          "id": "wicca-q5-3",
+          "type": "multipleChoice",
+          "question": "Mitkä ovat yleisiä uhrilahjoja wiccalaisilla esi-isäalttareilla?",
+          "options": [
+            "Verhoja ja jalokiviä",
+            "Ruoka, juoma, kukat, kynttilät ja suitsukkeet",
+            "Pelkästään rahaa ja kultakolikoita",
+            "Nykyaikaiset elektroniikkatuotteet"
+          ],
+          "correctAnswer": "Ruoka, juoma, kukat, kynttilät ja suitsukkeet",
+          "explanation": "Ruokauhrit (kuten leipä tai hedelmät), juoma (vesi, viini tai mehu), kukat, kynttilät ja suitsukkeet asetetaan alttareille yleisesti."
+        },
+        {
+          "id": "wicca-q5-4",
+          "type": "trueFalse",
+          "question": "Wiccalaiset ovat yhteydessä esi-isiinsä vain Samhainin aikana ja jättävät heidät huomiotta muina vuodenaikoina.",
+          "correctAnswer": "false",
+          "explanation": "Samhainin vuosittaisen juhlan lisäksi wiccalaiset ylläpitävät usein jatkuvaa, kunnioittavaa suhdetta esi-isiinsä läpi vuoden."
+        },
+        {
+          "id": "wicca-q5-5",
+          "type": "multipleChoice",
+          "question": "Minkä muotoisena yhteys esi-isiin voi wiccan käytännössä ilmetä?",
+          "options": [
+            "Vain ammattimaisten välittäjien kautta",
+            "Yksinomaan unien kautta",
+            "Meditaation, rukouksen, ennustamisen tai rituaalin kautta",
+            "Vain elektronisten laitteiden kautta"
+          ],
+          "correctAnswer": "Meditaation, rukouksen, ennustamisen tai rituaalin kautta",
+          "explanation": "Yhteys esi-isiin tai hyväntahtoisiin henkiin voi tapahtua monin tavoin, kuten meditaation, rukouksen, ennustamisen (esim. tarot, kristallipallon katselu) tai rituaalin kautta."
+        },
+        {
+          "id": "wicca-q5-6",
+          "type": "trueFalse",
+          "question": "Alttareille asetettujen uhrilahjojen uskotaan ravitsevan henkiä ja vahvistavan siteitä eläviin.",
+          "correctAnswer": "true",
+          "explanation": "Uhrilahjat asetetaan alttareille rakkauden ja muistamisen osoituksina, ja niiden uskotaan ravitsevan henkiä ja vahvistavan siteitä."
+        }
+      ]
+    },
+    {
+      "id": "wicca-karma-threefold",
+      "title": "Karma ja kolminkertaisen paluun laki",
+      "order": 6,
+      "content": "Karman eli kosmisen seurauksen käsite on läsnä wiccalaisessa uskossa, vaikka sitä ilmaistaan usein erityisesti ’kolminkertaisen paluun lain’ (tai ’kolminkertaisen lain’) kautta. Tämä periaate sanoo, että mitä energiaa ihminen lähettää maailmaan, olipa se myönteistä tai kielteistä, palaa hänelle kolminkertaisena. Tämä koskee paitsi tekoja myös ajatuksia ja aikeita, ja sen vaikutukset voivat ilmetä nykyisessä elämässä tai tulevissa inkarnaatioissa. Toisin kuin jotkin itämaiset filosofiat, joissa karma on tiukka velkajärjestelmä, wiccassa sitä ymmärretään useammin henkisenä opintojen antajana ja luonnollisena energisenä kaiunkaltaisena ilmiönä. Kolminkertaisen paluun laki toimii vahvana eettisenä ohjenuorana, joka kannustaa wiccalaisia toimimaan vastuullisesti, myötätuntoisesti ja tarkkaavaisesti, sillä heidän tekonsa kaikuvat väistämättä takaisin heille. Kun puhutaan jälleensyntymästä, kolminkertaisen paluun laki vaikuttaa siihen, millaisia olosuhteita ja haasteita sielu valitsee seuraavalle elämälleen. Nykyisen elämän vaikeuksia voidaan ymmärtää joko menneessä elämässä lähetetyn kielteisen energian suorana paluuna tai valittuna haasteena, jolla kertynyt karmallinen velka nopeasti ’poltetaan pois’ ja henkinen kasvu nopeutuu. Päinvastoin myönteiset teot ja hyveellinen elämä yhdessä elämässä voivat johtaa suotuisampiin olosuhteisiin ja kasvumahdollisuuksiin tulevissa inkarnaatioissa, mikä vahvistaa oppimisen ja henkisen etenemisen syklistä luonnetta vuoden pyörän sisällä.",
+      "keyTerms": [
+        "Karma",
+        "Kolminkertaisen paluun laki",
+        "Kolminkertainen laki",
+        "Kosminen seuraus",
+        "Henkiset opetukset",
+        "Eettinen ohjenuora",
+        "Karmallinen velka",
+        "Henkinen kasvu"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "wicca-q6-1",
+          "type": "multipleChoice",
+          "question": "Mitä ’kolminkertaisen paluun laki’ toteaa?",
+          "options": [
+            "Mitä energiaa ihminen lähettää maailmaan, palaa kerran",
+            "Mitä energiaa ihminen lähettää maailmaan, palaa kymmenkertaisena",
+            "Mitä energiaa ihminen lähettää maailmaan, palaa kolminkertaisena",
+            "Karma ei ole wiccalainen käsite"
+          ],
+          "correctAnswer": "Mitä energiaa ihminen lähettää maailmaan, palaa kolminkertaisena",
+          "explanation": "Periaate sanoo, että mitä energiaa ihminen lähettää maailmaan, olipa se myönteistä tai kielteistä, palaa hänelle kolminkertaisena."
+        },
+        {
+          "id": "wicca-q6-2",
+          "type": "trueFalse",
+          "question": "Kolminkertaisen paluun lain vaikutukset ovat aina välittömiä ja rajoittuvat nykyiseen elämään.",
+          "correctAnswer": "false",
+          "explanation": "Sen vaikutukset voivat ilmetä nykyisessä elämässä tai tulevissa inkarnaatioissa."
+        },
+        {
+          "id": "wicca-q6-3",
+          "type": "multipleChoice",
+          "question": "Miten karmaa ymmärretään pääasiassa wiccassa?",
+          "options": [
+            "Tiukkana rangaistavana velkajärjestelmänä",
+            "Sattumanvaraisena tapahtumana",
+            "Henkisenä opetusten antajana ja luonnollisena energisenä kaiunkaltaisena ilmiönä",
+            "Merkityksettömänä käsitteenä"
+          ],
+          "correctAnswer": "Henkisenä opetusten antajana ja luonnollisena energisenä kaiunkaltaisena ilmiönä",
+          "explanation": "Wiccassa karmaa ymmärretään useammin henkisenä opintojen antajana ja luonnollisena energisenä kaiunkaltaisena ilmiönä kuin tiukkana velkajärjestelmänä."
+        },
+        {
+          "id": "wicca-q6-4",
+          "type": "trueFalse",
+          "question": "Kolminkertaisen paluun laki koskee vain tekoja, ei ajatuksia tai aikeita.",
+          "correctAnswer": "false",
+          "explanation": "Tämä koskee paitsi tekoja myös ajatuksia ja aikeita."
+        },
+        {
+          "id": "wicca-q6-5",
+          "type": "multipleChoice",
+          "question": "Miten nykyisen elämän vaikeuksia voidaan ymmärtää kolminkertaisen paluun lain kautta?",
+          "options": [
+            "Sattumanvaraisena huonona onnena",
+            "Jumalallisena rangaistuksena",
+            "Kielteisen energian paluuna tai valittuina haasteina henkiselle kasvulle",
+            "Todisteena siitä, ettei karmaa ole olemassa"
+          ],
+          "correctAnswer": "Kielteisen energian paluuna tai valittuina haasteina henkiselle kasvulle",
+          "explanation": "Vaikeuksia voidaan ymmärtää menneessä elämässä lähetetyn kielteisen energian suorana paluuna tai valittuna haasteena, jolla kertynyt karmallinen velka nopeasti ’poltetaan pois’."
+        },
+        {
+          "id": "wicca-q6-6",
+          "type": "trueFalse",
+          "question": "Myönteiset teot yhdessä elämässä voivat johtaa suotuisampiin olosuhteisiin tulevissa inkarnaatioissa.",
+          "correctAnswer": "true",
+          "explanation": "Myönteiset teot ja hyveellinen elämä yhdessä elämässä voivat johtaa suotuisampiin olosuhteisiin ja kasvumahdollisuuksiin tulevissa inkarnaatioissa."
+        }
+      ]
+    },
+    {
+      "id": "wicca-funerary-memorials",
+      "title": "Wiccalaiset hautajaiset ja muistamisen käytännöt",
+      "order": 7,
+      "content": "Wiccalaiset hautajaisrituaalit ja muistamisen käytännöt ovat usein yksilöllisiä ja heijastavat vainajan hengellistä polkua. Niillä on kuitenkin yleisesti yhteisiä teemoja: vainajan kunnioittaminen, hänen elämänsä juhliminen ja hänen rauhallinen siirtymänsä Kesämaahan sekä lopulta jälleensyntymään. Toisin kuin perinteet, jotka keskittyvät tuomioon, wiccalaiset seremoniat korostavat rakkautta, hyväksyntää ja kuoleman ja uudistumisen luonnollista kiertoa. Tilaisuudet voidaan järjestää ulkona luonnossa tai pyhässä tilassa, usein auringonlaskun tai hämärän aikaan, jotta siirtymä symboloituu. Keskeisiä elementtejä voivat olla: \n\n* **Valvojaiset/vainajan vartiointi:** Aika, jolloin läheiset kokoontuvat jakamaan muistoja ja tarjoamaan lohtua, usein vainajan ruumiin tai sen symbolisen edustajan ääressä. \n* **Vapautuksen seremonia:** Rituaalit, jotka on suunniteltu auttamaan sielua hellästi irtautumaan fyysisestä ruumiista ja maallisen maailman kiintymyksistä, jotta se voi liikkua vapaasti kohti Kesämaata. \n* **Uhrilahjat:** Vainajalle tai alttarille voidaan asettaa symbolisia uhrilahjoja kukkien, yrttien, ruoan tai henkilökohtaisten esineiden muodossa kunnioittamaan hänen matkaansa. \n* **Elementtien kunnioittaminen:** Usein kutsutaan neljä klassista elementtiä (Maa, Ilma, Tuli, Vesi) symboloimaan ruumiin hajoamista ja kestävää henkeä, ja jokaiselle elementille on omat rituaalinsa. \n* **Puun istutus/muistopuutarha:** Suosittu tapa on istuttaa puu tai perustaa muistopuutarha vainajan kunniaksi, mikä vahvistaa yhteyttä luontoon ja elämän kiertoon. \n* **Elämän juhlinta:** Monet wiccalaiset hautajaiset muistuttavat enemmän ’elämän juhlia’, joissa keskitytään vainajan tuomaan iloon, hänen ainutlaatuiseen henkeensä ja lohtuun siitä, että hän on vain ’elämien välissä’ eikä todella poissa. \n\nTuhkaus on yleinen valinta ja symboloi paluuta elementteihin, mutta myös luonnonmukainen hautaus on suosittua. Nämä rituaalit tuovat lohtua jääneille vahvistamalla uskoa jatkuvuuteen ja lupaukseen tulevasta jälleennäkemisestä vuoden pyörän sisällä.",
+      "keyTerms": [
+        "Hautajaisrituaalit",
+        "Muistamisen käytännöt",
+        "Elämän juhliminen",
+        "Vapautuksen seremonia",
+        "Uhrilahjat",
+        "Elementit",
+        "Tuhkaus",
+        "Luonnonmukainen hautaus",
+        "Vuoden pyörä"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "wicca-q7-1",
+          "type": "multipleChoice",
+          "question": "Mikä on yhteinen teema wiccalaisissa hautajaisrituaaleissa?",
+          "options": [
+            "Vainajan tiukka tuomitseminen",
+            "Ikuisen kadotuksen korostaminen",
+            "Vainajan kunnioittaminen ja elämän juhliminen uudistumisen kierron sisällä",
+            "Luonnon elementtien poissulkeminen"
+          ],
+          "correctAnswer": "Vainajan kunnioittaminen ja elämän juhliminen uudistumisen kierron sisällä",
+          "explanation": "Wiccalaiset seremoniat korostavat rakkautta, hyväksyntää ja kuoleman ja uudistumisen luonnollista kiertoa. Monet wiccalaiset hautajaiset muistuttavat ’elämän juhlia’."
+        },
+        {
+          "id": "wicca-q7-2",
+          "type": "trueFalse",
+          "question": "Wiccalaiset hautajaispalvelut pidetään yleensä sisätiloissa ja luonnosta tietoisesti poisjäädään.",
+          "correctAnswer": "false",
+          "explanation": "Tilaisuudet voidaan järjestää ulkona luonnossa tai pyhässä tilassa."
+        },
+        {
+          "id": "wicca-q7-3",
+          "type": "multipleChoice",
+          "question": "Mikä on ’vapautuksen seremonian’ tarkoitus wiccalaisissa hautajaisissa?",
+          "options": [
+            "Pitää sielu fyysisessä maailmassa",
+            "Kannustaa kummittelua",
+            "Auttaa sielua irtautumaan fyysisestä ruumiista ja kiintymyksistä",
+            "Rangaista vainajaa"
+          ],
+          "correctAnswer": "Auttaa sielua irtautumaan fyysisestä ruumiista ja kiintymyksistä",
+          "explanation": "Rituaalit on suunniteltu auttamaan sielua hellästi irtautumaan fyysisestä ruumiista ja maallisen maailman kiintymyksistä, jotta se voi liikkua vapaasti kohti Kesämaata."
+        },
+        {
+          "id": "wicca-q7-4",
+          "type": "trueFalse",
+          "question": "Tuhkaus ja luonnonmukainen hautaus ovat wiccalaisissa hautajaiskäytännöissä yleisiä valintoja.",
+          "correctAnswer": "true",
+          "explanation": "Tuhkaus on yleinen valinta, joka symboloi paluuta elementteihin, mutta myös luonnonmukainen hautaus on suosittua."
+        },
+        {
+          "id": "wicca-q7-5",
+          "type": "multipleChoice",
+          "question": "Mikä symbolinen käytäntö vahvistaa yhteyttä luontoon ja elämän kiertoon wiccalaisissa muistoissa?",
+          "options": [
+            "Betonimuistomerkkien rakentaminen",
+            "Puun istuttaminen tai muistopuutarhan perustaminen",
+            "Metallisten patsaiden pystyttäminen",
+            "Pelkästään digitaaliset muistomerkit"
+          ],
+          "correctAnswer": "Puun istuttaminen tai muistopuutarhan perustaminen",
+          "explanation": "Suosittu tapa on istuttaa puu tai perustaa muistopuutarha vainajan kunniaksi, mikä vahvistaa yhteyttä luontoon ja elämän kiertoon."
+        },
+        {
+          "id": "wicca-q7-6",
+          "type": "trueFalse",
+          "question": "Neljää klassista elementtiä kutsutaan usein wiccalaisissa hautajaisissa symboloimaan ruumiin hajoamista ja kestävää henkeä.",
+          "correctAnswer": "true",
+          "explanation": "Usein kutsutaan neljä klassista elementtiä (Maa, Ilma, Tuli, Vesi) symboloimaan ruumiin hajoamista ja kestävää henkeä."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "wicca-mastery",
+    "title": "Wiccan mestaruuskoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "wicca-mt-q1",
+        "type": "multipleChoice",
+        "question": "Mikä on Kesämaa wiccalaisessa uskossa?",
+        "options": [
+          "Ikuisen rangaistuksen paikka",
+          "Fyysinen paratiisi",
+          "Olemisen tila inkarnaatioiden välissä",
+          "Pimeyden valtakunta"
+        ],
+        "correctAnswer": "Olemisen tila inkarnaatioiden välissä",
+        "explanation": "Sielu matkustaa Kesämaahan, joka ei ole paikka vaan olemisen tila inkarnaatioiden välissä."
+      },
+      {
+        "id": "wicca-mt-q2",
+        "type": "trueFalse",
+        "question": "Wicca korostaa tuomiota ja rangaistusta kuoleman tuonpuoleisessa.",
+        "correctAnswer": "false",
+        "explanation": "Wiccalaiset näkevät kuoleman yksinkertaisesti yhtenä vuoden pyörän käännöksenä, ilman tuomiota tai rangaistusta."
+      },
+      {
+        "id": "wicca-mt-q3",
+        "type": "multipleChoice",
+        "question": "Milloin verho maailmojen välillä ohenee ja viestintä helpottuu?",
+        "options": [
+          "Yulena",
+          "Beltanena",
+          "Samhainina",
+          "Litha-juhlana"
+        ],
+        "correctAnswer": "Samhainina",
+        "explanation": "Verho maailmojen välillä ohenee Samhainin aikana, mikä helpottaa viestintää."
+      },
+      {
+        "id": "wicca-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä wiccalainen käsite sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Kesämaa",
+            "right": "Lepo ja pohdinta inkarnaatioiden välissä"
+          },
+          {
+            "left": "Vuoden pyörä",
+            "right": "Luonnolliset elämän, kuoleman ja jälleensyntymän kierrot"
+          },
+          {
+            "left": "Elämän läpikäynti",
+            "right": "Menneiden tekojen ja seurausten ymmärtäminen"
+          },
+          {
+            "left": "Samhain",
+            "right": "Aika, jolloin verho maailmojen välillä ohenee"
+          }
+        ],
+        "correctAnswer": [
+          "Kesämaa",
+          "Lepo ja pohdinta inkarnaatioiden välissä",
+          "Vuoden pyörä",
+          "Luonnolliset elämän, kuoleman ja jälleensyntymän kierrot",
+          "Elämän läpikäynti",
+          "Menneiden tekojen ja seurausten ymmärtäminen",
+          "Samhain",
+          "Aika, jolloin verho maailmojen välillä ohenee"
+        ],
+        "explanation": "Nämä ovat wiccalaisen kuolemanjälkeisen opin keskeisiä elementtejä."
+      },
+      {
+        "id": "wicca-mt-q5",
+        "type": "multipleChoice",
+        "question": "Mikä Jumalattaren aspekti yhdistetään usein sielujen ohjaamiseen kuoleman ja jälleensyntymän läpi?",
+        "options": [
+          "Neito",
+          "Äiti",
+          "Crone",
+          "Soturi"
+        ],
+        "correctAnswer": "Crone",
+        "explanation": "Crone-aspektina hän on viisas vanha nainen, joka ohjaa sieluja kuoleman siirtymässä."
+      },
+      {
+        "id": "wicca-mt-q6",
+        "type": "trueFalse",
+        "question": "Kolminkertaisen paluun laki toteaa, että kielteinen energia palaa lähettäjälle vain kerran.",
+        "correctAnswer": "false",
+        "explanation": "Mitä energiaa ihminen lähettää maailmaan, olipa se myönteistä tai kielteistä, palaa hänelle kolminkertaisena."
+      },
+      {
+        "id": "wicca-mt-q7",
+        "type": "multipleChoice",
+        "question": "Mikä on elämän läpikäynnin ensisijainen tavoite Kesämaassa?",
+        "options": [
+          "Tuomion antaminen",
+          "Menneiden väärintekojen rankaiseminen",
+          "Oivalluksen ja kasvun saavuttaminen tulevia inkarnaatioita varten",
+          "Traumaattisten kokemusten uudelleenkokeminen"
+        ],
+        "correctAnswer": "Oivalluksen ja kasvun saavuttaminen tulevia inkarnaatioita varten",
+        "explanation": "Elämän läpikäynti on puhtaasti oivalluksen ja kasvun tarkoitukseen tehty ja valmistaa seuraavaan inkarnaatioon."
+      },
+      {
+        "id": "wicca-mt-q8",
+        "type": "matching",
+        "question": "Yhdistä wiccalainen hautaus- tai muistamiskäytäntö sen tarkoitukseen:",
+        "pairs": [
+          {
+            "left": "Esi-isäalttarit",
+            "right": "Sukulinjan kunnioittaminen ja yhteyden ylläpitäminen vainajaan"
+          },
+          {
+            "left": "Vapautuksen seremonia",
+            "right": "Sielun irtautuminen fyysisestä ruumiista"
+          },
+          {
+            "left": "Paperiset uhrilahjat",
+            "right": "Aineelliset esineet, jotka välitetään vainajalle henkimaailmassa"
+          },
+          {
+            "left": "Kolminkertainen laki",
+            "right": "Eettinen ohjenuora karmallisille seurauksille"
+          }
+        ],
+        "correctAnswer": [
+          "Esi-isäalttarit",
+          "Sukulinjan kunnioittaminen ja yhteyden ylläpitäminen vainajaan",
+          "Vapautuksen seremonia",
+          "Sielun irtautuminen fyysisestä ruumiista",
+          "Paperiset uhrilahjat",
+          "Aineelliset esineet, jotka välitetään vainajalle henkimaailmassa",
+          "Kolminkertainen laki",
+          "Eettinen ohjenuora karmallisille seurauksille"
+        ],
+        "explanation": "Nämä käsitteet liittyvät wiccalaisiin käytäntöihin ja uskomuksiin kuolemasta ja kuoleman tuonpuoleisesta."
+      }
+    ]
+  }
+}

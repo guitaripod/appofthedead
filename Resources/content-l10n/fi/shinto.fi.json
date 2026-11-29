@@ -1,0 +1,451 @@
+{
+  "id": "shinto",
+  "name": "Shinto",
+  "description": "Tutustu shintolaisuuden käsitykseen kuolemasta saastumisena ja muutoksena: matkasta Yomi-no-kuniin aina henkeen, joka puhdistuu suojelevaksi kamiksi, ja jatkuvaan yhteyteen esi-isien henkien kanssa.",
+  "icon": "torii_gate",
+  "color": "#8B0000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "shinto-intro",
+      "title": "Shinto: kamiksi muuttuminen ja kegare",
+      "order": 1,
+      "content": "Shinto pitää kuolemaa suurimpana saastumisena (”kegare”) ja tunnistaa samalla siinä muutoksen, joka tekee vainajasta suojelevan kamin. Tämä paradoksi määrittelee japanilaisen tavan suhtautua kuolevaisuuteen. Kuoleman hetkellä ”tamashii” (sielu tai henki) irtautuu ruumiista ja alkaa muuttua kamiksi, mikä vaatii aikaa ja oikeita riittejä. Käsite ”kegare” ulottuu kuoleman lisäksi myös muunlaiseen epäpuhtauteen tai tahriintumiseen, sekä fyysiseen että henkiseen. Nämä epäpuhtaudet häiritsevät ihmisten ja kamien välistä harmoniaa, ja ne on puhdistettava riiteillä tasapainon ja hyvinvoinnin palauttamiseksi. Siksi kuolema, joka on äärimmäisen kegaren lähde, vaatii erityisiä riittejä, joilla sen häiritsevää vaikutusta hallitaan.",
+      "keyTerms": [
+        "Kami",
+        "Kegare (saastumus)",
+        "Tamashii (sielu, henki)",
+        "Onryō",
+        "Yomi-no-kuni",
+        "Puhdistusriitit"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q1-1",
+          "type": "multipleChoice",
+          "question": "Miten shinto pääasiallisesti näkee kuoleman?",
+          "options": [
+            "Iloisena jälleennäkemisenä",
+            "Suurimpana saastumisena ja muutoksena",
+            "Rangaistuksena synneistä",
+            "Olemassaolon täydellisenä loppuna"
+          ],
+          "correctAnswer": "Suurimpana saastumisena ja muutoksena",
+          "explanation": "Shinto näkee kuoleman suurimpana saastumisena (kegare), ja samalla se muuttaa vainajan suojelevaksi kamiksi."
+        },
+        {
+          "id": "shinto-q1-2",
+          "type": "trueFalse",
+          "question": "Tamashiin muuttuminen kamiksi tapahtuu kuoleman hetkellä välittömästi.",
+          "correctAnswer": "false",
+          "explanation": "Kuoleman hetkellä sielu irtautuu täysin ja alkaa muuttua kamiksi, mutta tämä prosessi vie aikaa ja vaatii oikeita riittejä."
+        },
+        {
+          "id": "shinto-q1-3",
+          "type": "multipleChoice",
+          "question": "Mitä ”kegare” tarkoittaa shintossa?",
+          "options": [
+            "Eräänlaista siunausta",
+            "Eräänlaista uhria",
+            "Saastumista tai tahriintumista",
+            "Jumalallista henkeä"
+          ],
+          "correctAnswer": "Saastumista tai tahriintumista",
+          "explanation": "Käsite ”kegare” ulottuu kuoleman lisäksi myös muunlaiseen epäpuhtauteen tai tahriintumiseen, sekä fyysiseen että henkiseen."
+        },
+        {
+          "id": "shinto-q1-4",
+          "type": "trueFalse",
+          "question": "Puhdistusriiteillä on shintossa tärkeä tehtävä kegaren käsittelyssä.",
+          "correctAnswer": "true",
+          "explanation": "Nämä epäpuhtaudet häiritsevät ihmisten ja kamien välistä harmoniaa, ja ne on puhdistettava riiteillä tasapainon palauttamiseksi."
+        },
+        {
+          "id": "shinto-q1-5",
+          "type": "multipleChoice",
+          "question": "Mikä on ”tamashii” shintossa?",
+          "options": [
+            "Fyysinen ruumis",
+            "Sielu tai henki",
+            "Eräänlainen riitti",
+            "Paha olento"
+          ],
+          "correctAnswer": "Sielu tai henki",
+          "explanation": "Kuoleman hetkellä ”tamashii” (sielu tai henki) irtautuu ruumiista ja alkaa muuttua kamiksi."
+        },
+        {
+          "id": "shinto-q1-6",
+          "type": "trueFalse",
+          "question": "Kuolema katsotaan shintossa vähäiseksi kegaren muodoksi.",
+          "correctAnswer": "false",
+          "explanation": "Siksi kuolema, joka on äärimmäisen kegaren lähde, vaatii erityisiä riittejä, joilla sen häiritsevää vaikutusta hallitaan."
+        }
+      ]
+    },
+    {
+      "id": "shinto-souls-onryo",
+      "title": "Useita sieluja ja onryō: kostonhimoisten henkien hallinta",
+      "order": 2,
+      "content": "Perinteisen shintouskomuksen mukaan ihmisellä on useita sieluja: ”aramitama” (karkea henki) ja ”nigimitama” (lempeä henki). Ilman asianmukaisia riittejä aramitama voi muuttua kostonhimoiseksi ”onryōksi”, joka kummittelee elävien keskuudessa ja aiheuttaa onnettomuuksia, kuten luonnonkatastrofeja, sairauksia tai yhteiskunnallisia levottomuuksia. Tämä korostaa ihmisen omien tekojen merkitystä vainajan hengen tilaan. Asianmukaiset toimitukset, kuten laajat hautajaisriitit, puhdistusriitit ja jatkuvat uhrilahjat esi-isien alttareilla, ovat ratkaisevia aramitaman rauhoittamiseksi, jotta nigimitama voi kohota suojelevaksi esi-isäksi. Näiden sielun puolten erottelu osoittaa dynaamista suhdetta elävien ja vainajien välillä, sillä yhteisön hyvinvointi riippuu esi-isien henkien kunnioittavasta kohtelusta. Jos onryō ilmenee, shintopapit voivat suorittaa erityisiä karkotusriittejä, joilla sitä lepytetään tai karkotetaan.",
+      "keyTerms": [
+        "Aramitama (karkea henki)",
+        "Nigimitama (lempeä henki)",
+        "Onryō (kostonhimoinen henki)",
+        "Suojeleva esi-isä",
+        "Hautajaisriitit",
+        "Esi-isien alttarit",
+        "Karkotusriitit"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q2-1",
+          "type": "multipleChoice",
+          "question": "Mikä henki voi muuttua kostonhimoiseksi onryōksi ilman asianmukaisia riittejä?",
+          "options": [
+            "Nigimitama",
+            "Tamashii",
+            "Aramitama",
+            "Kami"
+          ],
+          "correctAnswer": "Aramitama",
+          "explanation": "Ilman asianmukaisia riittejä aramitama voi muuttua kostonhimoiseksi onryōksi, joka kummittelee elävien keskuudessa."
+        },
+        {
+          "id": "shinto-q2-2",
+          "type": "trueFalse",
+          "question": "Nigimitama on karkea henki, joka pitää rauhoittaa.",
+          "correctAnswer": "false",
+          "explanation": "Aramitama on karkea henki, joka ilman asianmukaisia riittejä voi muuttua onryōksi. Nigimitama kohoaa suojelevaksi esi-isäksi."
+        },
+        {
+          "id": "shinto-q2-3",
+          "type": "multipleChoice",
+          "question": "Mikä on rauhoittamattoman onryōn seuraus?",
+          "options": [
+            "Se tuo onnea",
+            "Se aiheuttaa onnettomuuksia ja kummittelee elävien keskuudessa",
+            "Siitä tulee suojelushenki",
+            "Se syntyy heti uudelleen"
+          ],
+          "correctAnswer": "Se aiheuttaa onnettomuuksia ja kummittelee elävien keskuudessa",
+          "explanation": "Ilman asianmukaisia riittejä aramitama voi muuttua kostonhimoiseksi onryōksi, joka kummittelee elävien keskuudessa ja aiheuttaa onnettomuuksia."
+        },
+        {
+          "id": "shinto-q2-4",
+          "type": "trueFalse",
+          "question": "Shinto korostaa, että ihmisen teoilla ei ole vaikutusta vainajien henkien tilaan.",
+          "correctAnswer": "false",
+          "explanation": "Tämä korostaa ihmisen omien tekojen merkitystä vainajan hengen tilaan."
+        },
+        {
+          "id": "shinto-q2-5",
+          "type": "multipleChoice",
+          "question": "Mikä mahdollistaa sen, että nigimitama kohoaa suojelevaksi esi-isäksi?",
+          "options": [
+            "Luonnollinen hajoaminen ajan myötä",
+            "Hengen oma tahto",
+            "Asianmukaiset toimitukset ja jatkuvat uhrilahjat",
+            "Hallituksen määräys"
+          ],
+          "correctAnswer": "Asianmukaiset toimitukset ja jatkuvat uhrilahjat",
+          "explanation": "Asianmukaiset toimitukset, kuten laajat hautajaisriitit, puhdistusriitit ja jatkuvat uhrilahjat esi-isien alttareilla, ovat ratkaisevia aramitaman rauhoittamiseksi, jotta nigimitama voi kohota suojelevaksi esi-isäksi."
+        },
+        {
+          "id": "shinto-q2-6",
+          "type": "trueFalse",
+          "question": "Jos onryō ilmenee, mitään ei voi tehdä asian ratkaisemiseksi.",
+          "correctAnswer": "false",
+          "explanation": "Jos onryō ilmenee, shintopapit voivat suorittaa erityisiä karkotusriittejä, joilla sitä lepytetään tai karkotetaan."
+        }
+      ]
+    },
+    {
+      "id": "shinto-yomi-no-kuni",
+      "title": "Yomi-no-kuni: varjoisa alamaailma",
+      "order": 3,
+      "content": "Kuoleman jälkeen vainaja matkaa tavallisesti ”Yomi-no-kuniin”, varjoisaan alamaailmaan. Muinaisissa japanilaisissa myyteissä, kuten Kojikissa, Yomi kuvataan autiona, saastuneena ja mätänevänä paikkana, jota liittyy pimeys ja epäpuhtaus. Se ei ole rangaistuspaikka länsimaisessa mielessä eli ikuisen kidutuksen paikka, vaan riittiin liittyvän tahriintumisen valtakunta, josta vainajan pitäisi palata puhdistuneena. Eläviä varoitetaan menemästä Yomiin sen saastuttavan luonteen vuoksi. Tästä kertoo myytti Izanagista, joka yritti hakea Izanamin Yomista ja joka puhdistautui riitillisesti palattuaan elävien maailmaan. Matka Yomiin ja oleskelu siellä kuuluvat prosessiin, jossa ”tamashii” vähitellen karistaa maalliset epäpuhtautensa ja muuttuu puhdistuneeksi esi-isähengeksi tai kamiksi ja ottaa lopulta paikkansa kollektiivisten esi-isähenkien joukossa.",
+      "keyTerms": [
+        "Yomi-no-kuni (alamaailma)",
+        "Kojiki (muinainen teos)",
+        "Autio ja saastunut",
+        "Riitillinen tahriintuminen",
+        "Izanagi",
+        "Izanami",
+        "Esi-isähenki"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q3-1",
+          "type": "multipleChoice",
+          "question": "Mihin äskettäin kuolleet pääasiallisesti matkustavat shintouskomuksen mukaan?",
+          "options": [
+            "Takamagaharaan",
+            "Tokoyo-no-kuniin",
+            "Yomi-no-kuniin",
+            "Ne-no-kuniin"
+          ],
+          "correctAnswer": "Yomi-no-kuniin",
+          "explanation": "Äskettäin kuolleet matkustavat Yomi-no-kuniin, varjoisaan alamaailmaan."
+        },
+        {
+          "id": "shinto-q3-2",
+          "type": "trueFalse",
+          "question": "Yomi-no-kunia kuvaillaan paikkana, jossa on eloisaa kauneutta ja iloa.",
+          "correctAnswer": "false",
+          "explanation": "Yomi on autio, saastunut ja mätänevä paikka, jota liittyy pimeys ja epäpuhtaus."
+        },
+        {
+          "id": "shinto-q3-3",
+          "type": "multipleChoice",
+          "question": "Mikä on Yomi-no-kunin pääominaisuus henkiin kohdistuvan vaikutuksensa kannalta?",
+          "options": [
+            "Se antaa ikuisen autuuden",
+            "Se puhdistaa henget heti",
+            "Se on riitillisen tahriintumisen valtakunta",
+            "Se tarjoaa jälleensyntymän"
+          ],
+          "correctAnswer": "Se on riitillisen tahriintumisen valtakunta",
+          "explanation": "Se ei ole rangaistuspaikka länsimaisessa mielessä eli ikuisen kidutuksen paikka, vaan riittiin liittyvän tahriintumisen valtakunta, josta vainajan pitäisi palata puhdistuneena."
+        },
+        {
+          "id": "shinto-q3-4",
+          "type": "trueFalse",
+          "question": "Izanagin ja Izanamin myytti havainnollistaa Yomi-no-kunin myönteistä ja kutsuvaa luonnetta.",
+          "correctAnswer": "false",
+          "explanation": "Eläviä varoitetaan menemästä Yomiin sen saastuttavan luonteen vuoksi. Tästä kertoo myytti Izanagista, joka yritti hakea Izanamin Yomista ja joka puhdistautui riitillisesti palattuaan elävien maailmaan."
+        },
+        {
+          "id": "shinto-q3-5",
+          "type": "multipleChoice",
+          "question": "Missä muinaisessa tekstissä Yomi-no-kuni kuvataan?",
+          "options": [
+            "Genjin tarinassa",
+            "Kojikissa",
+            "Pelkässä Nihon Shokissa",
+            "Teekirjassa"
+          ],
+          "correctAnswer": "Kojikissa",
+          "explanation": "Muinaisissa japanilaisissa myyteissä, kuten Kojikissa, Yomi kuvataan autiona, saastuneena ja mätänevänä paikkana."
+        },
+        {
+          "id": "shinto-q3-6",
+          "type": "trueFalse",
+          "question": "Matka Yomiin on osa hengen lopullista muuttumista kamiksi.",
+          "correctAnswer": "true",
+          "explanation": "Matka Yomiin ja oleskelu siellä kuuluvat prosessiin, jossa tamashii vähitellen karistaa maalliset epäpuhtautensa ja muuttuu puhdistuneeksi esi-isähengeksi tai kamiksi."
+        }
+      ]
+    },
+    {
+      "id": "shinto-ancestor-worship-obon",
+      "title": "Esi-isät kamina ja Obon-juhla",
+      "order": 4,
+      "content": "Shintossa esi-isähenkiä ei pelkästään muisteta, vaan heitä kunnioitetaan aktiivisesti, ja heistä voi tulla ”kamia”, jumalallisia henkiä, jotka vaikuttavat yhä jälkeläistensä elämään. Perheen pyhäkköt (”kamidana”) ovat tämän käytännön keskiössä, ja ne toimivat päivittäisten uhrilahjojen ja rukousten paikkoina, mikä vahvistaa jatkuvaa yhteyttä elävien ja vainajien välillä. Kuolleesta henkilöstä tulee kunnioitettu esi-isäkami tavallisesti useiden sukupolvien kuluessa johdonmukaisten hautausriittien ja kunnioittamisen kautta, ja se merkitsee hänen puhdistumistaan ja kohoamistaan pyhään asemaan. Tämä jatkuva suhde takaa, että esi-isät antavat suojelua, ohjausta ja siunauksia omille jälkeläisilleen. Vuosittainen Obon-juhla (tavallisesti elokuussa) on merkittävä tapahtuma, jolloin japanilaiset perheet toivottavat esi-isiensä henget tervetulleiksi kotiinsa. Henkien tielle sytytetään lyhtyjä, valmistetaan erityisiä ruokia, ja perheen kokoontumiset vahvistavat yhteisöllisiä siteitä. Juhla korostaa esi-isien kunnioittamisen iloisempaa puolta sekä uskoa poisnukkuneiden jatkuvaan läsnäoloon ja hyväntahtoiseen vaikutukseen.",
+      "keyTerms": [
+        "Esi-isäkami",
+        "Kamidana (perhepyhäkköt)",
+        "Uhrilahjat ja rukoukset",
+        "Obon-juhla",
+        "Jatkuva läsnäolo",
+        "Hyväntahtoinen vaikutus",
+        "Muuttuminen kamiksi"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q4-1",
+          "type": "multipleChoice",
+          "question": "Mitä ”kamidana” tarkoittaa shintossa?",
+          "options": [
+            "Pyhiä vuoria",
+            "Esi-isähenkien perhepyhäkköjä",
+            "Eräänlaisia puhdistusriittejä",
+            "Kostonhimoisia henkiä"
+          ],
+          "correctAnswer": "Esi-isähenkien perhepyhäkköjä",
+          "explanation": "Perheen pyhäkköt (”kamidana”) ovat tämän käytännön keskiössä, ja ne toimivat päivittäisten uhrilahjojen ja rukousten paikkoina."
+        },
+        {
+          "id": "shinto-q4-2",
+          "type": "trueFalse",
+          "question": "Shintossa esi-isähengillä ei ole vaikutusta eläviin.",
+          "correctAnswer": "false",
+          "explanation": "Esi-isähenkiä kunnioitetaan aktiivisesti, ja heistä voi tulla kamia, jotka vaikuttavat yhä jälkeläistensä elämään."
+        },
+        {
+          "id": "shinto-q4-3",
+          "type": "multipleChoice",
+          "question": "Mikä on Obon-juhlan pääasiallinen tarkoitus?",
+          "options": [
+            "Karkottaa pahoja henkiä",
+            "Juhlia uutta satoa",
+            "Toivottaa esi-isien henget tervetulleiksi kotiin",
+            "Suorittaa karkotusriittejä"
+          ],
+          "correctAnswer": "Toivottaa esi-isien henget tervetulleiksi kotiin",
+          "explanation": "Vuosittainen Obon-juhla on merkittävä tapahtuma, jolloin japanilaiset perheet toivottavat esi-isiensä henget tervetulleiksi kotiinsa."
+        },
+        {
+          "id": "shinto-q4-4",
+          "type": "trueFalse",
+          "question": "Muuttuminen esi-isäkamiksi tapahtuu heti kuoleman jälkeen.",
+          "correctAnswer": "false",
+          "explanation": "Kuolleesta henkilöstä tulee kunnioitettu esi-isäkami tavallisesti useiden sukupolvien kuluessa johdonmukaisten hautausriittien ja kunnioittamisen kautta."
+        },
+        {
+          "id": "shinto-q4-5",
+          "type": "multipleChoice",
+          "question": "Mitä Obon-juhlassa käytetään henkien opastamiseen?",
+          "options": [
+            "Kelloja ja rumpuja",
+            "Lyhtyjä",
+            "Pyhiä tekstejä",
+            "Kukanlehtiä"
+          ],
+          "correctAnswer": "Lyhtyjä",
+          "explanation": "Henkien tielle sytytetään lyhtyjä, valmistetaan erityisiä ruokia, ja perheen kokoontumiset vahvistavat yhteisöllisiä siteitä."
+        },
+        {
+          "id": "shinto-q4-6",
+          "type": "trueFalse",
+          "question": "Esi-isäkamit antavat suojelua, ohjausta ja siunauksia elävälle perheelleen.",
+          "correctAnswer": "true",
+          "explanation": "Tämä jatkuva suhde takaa, että esi-isät antavat suojelua, ohjausta ja siunauksia omille jälkeläisilleen."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "shinto-mastery",
+    "title": "Shintolaisen kuoleman jälkeisen elämän hallintakoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "shinto-mt-q1",
+        "type": "multipleChoice",
+        "question": "Mikä on shintossa suurin saastumisen muoto?",
+        "options": [
+          "Valehtelu",
+          "Varastaminen",
+          "Kuolema (kegare)",
+          "Vanhempien kunnioittamattomuus"
+        ],
+        "correctAnswer": "Kuolema (kegare)",
+        "explanation": "Shinto pitää kuolemaa suurimpana saastumisena (”kegare”)."
+      },
+      {
+        "id": "shinto-mt-q2",
+        "type": "trueFalse",
+        "question": "Nigimitama on karkea henki, josta voi tulla onryō.",
+        "correctAnswer": "false",
+        "explanation": "Ilman asianmukaisia riittejä aramitama (karkea henki) voi muuttua kostonhimoiseksi onryōksi."
+      },
+      {
+        "id": "shinto-mt-q3",
+        "type": "multipleChoice",
+        "question": "Mistä Yomi-no-kuni on pääasiallisesti tunnettu?",
+        "options": [
+          "Ikuisesta autuudesta",
+          "Eloisista maisemista",
+          "Varjoisasta ja saastuneesta autiudesta",
+          "Jälleensyntymien kierrosta"
+        ],
+        "correctAnswer": "Varjoisasta ja saastuneesta autiudesta",
+        "explanation": "Yomi on autio, saastunut ja mätänevä paikka, jota liittyy pimeys ja epäpuhtaus."
+      },
+      {
+        "id": "shinto-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä shintokäsite sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Tamashii",
+            "right": "Sielu tai henki"
+          },
+          {
+            "left": "Onryō",
+            "right": "Kostonhimoinen henki"
+          },
+          {
+            "left": "Kamidana",
+            "right": "Perhepyhäkkö"
+          },
+          {
+            "left": "Obon",
+            "right": "Juhla, jolla esi-isät toivotetaan tervetulleiksi kotiin"
+          }
+        ],
+        "correctAnswer": [
+          "Tamashii",
+          "Sielu tai henki",
+          "Onryō",
+          "Kostonhimoinen henki",
+          "Kamidana",
+          "Perhepyhäkkö",
+          "Obon",
+          "Juhla, jolla esi-isät toivotetaan tervetulleiksi kotiin"
+        ],
+        "explanation": "Nämä ovat keskeisiä termejä shintouskomuksessa ja käytännöissä."
+      },
+      {
+        "id": "shinto-mt-q5",
+        "type": "multipleChoice",
+        "question": "Mitä vainajan hengelle tapahtuu useiden sukupolvien asianmukaisen kunnioittamisen jälkeen?",
+        "options": [
+          "Se katoaa kokonaan",
+          "Siitä tulee kunnioitettu esi-isäkami",
+          "Siitä tulee onryō",
+          "Se syntyy uudelleen"
+        ],
+        "correctAnswer": "Siitä tulee kunnioitettu esi-isäkami",
+        "explanation": "Kuolleesta henkilöstä tulee kunnioitettu esi-isäkami tavallisesti useiden sukupolvien kuluessa johdonmukaisten hautausriittien ja kunnioittamisen kautta."
+      },
+      {
+        "id": "shinto-mt-q6",
+        "type": "trueFalse",
+        "question": "Yomi-no-kuni on ikuisen rangaistuksen paikka jumalattomille.",
+        "correctAnswer": "false",
+        "explanation": "Se ei ole rangaistuspaikka länsimaisessa mielessä eli ikuisen kidutuksen paikka, vaan riittiin liittyvän tahriintumisen valtakunta, josta vainajan pitäisi palata puhdistuneena."
+      },
+      {
+        "id": "shinto-mt-q7",
+        "type": "multipleChoice",
+        "question": "Mikä on esi-isäkamien pääasiallinen tehtävä elävien suhteen?",
+        "options": [
+          "Aiheuttaa onnettomuuksia",
+          "Antaa suojelua, ohjausta ja siunauksia",
+          "Vaatia uhreja",
+          "Pysyä irrallaan maallisista asioista"
+        ],
+        "correctAnswer": "Antaa suojelua, ohjausta ja siunauksia",
+        "explanation": "Tämä jatkuva suhde takaa, että esi-isät antavat suojelua, ohjausta ja siunauksia omille jälkeläisilleen."
+      },
+      {
+        "id": "shinto-mt-q8",
+        "type": "matching",
+        "question": "Yhdistä shintolaisen sielun puoli sen ominaisuuteen:",
+        "pairs": [
+          {
+            "left": "Aramitama",
+            "right": "Karkea henki, mahdollisesti kostonhimoinen"
+          },
+          {
+            "left": "Nigimitama",
+            "right": "Lempeä henki, suojeleva esi-isä"
+          }
+        ],
+        "correctAnswer": [
+          "Aramitama",
+          "Karkea henki, mahdollisesti kostonhimoinen",
+          "Nigimitama",
+          "Lempeä henki, suojeleva esi-isä"
+        ],
+        "explanation": "Nämä ovat kaksi sielun puolta perinteisessä shintouskomuksessa."
+      }
+    ]
+  }
+}

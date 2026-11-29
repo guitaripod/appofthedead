@@ -1,0 +1,446 @@
+{
+  "id": "egyptian-afterlife",
+  "name": "Ägyptisches Jenseits",
+  "description": "Tauche ein in die ausgefeilte spirituelle Technik des alten Ägypten für das Leben nach dem Tod, von der gefahrvollen Reise durch die Duat bis zur Halle der zwei Wahrheiten und dem endgültigen Gefilde des Schilfs.",
+  "icon": "ankh",
+  "color": "#C19A6B",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "egyptian-intro",
+      "title": "Altes Ägypten: Die Reise durch die Duat",
+      "order": 1,
+      "content": "Das alte Ägypten war berühmt für seine detaillierte Auseinandersetzung mit Tod und Jenseits und entwickelte über dreitausend Jahre hinweg eine ausgefeilte spirituelle Technik. Diese „spirituelle Technik“ umfasste alles, vom Bau der Gräber und den Mumifizierungsritualen bis zu den kunstvollen Texten und Zaubersprüchen, die den Verstorbenen auf der gefährlichen Reise zum ewigen Leben leiten sollten. Für die alten Ägypter war der Tod kein Ende, sondern ein Übergang, eine entscheidende Phase in einem fortwährenden Kreislauf des Daseins, der die tägliche Reise der Sonne widerspiegelte. Mit dem Tod begann eine gefahrvolle Reise durch die Duat, die verborgene Welt unter der Erde, durch die Ras Sonnenbarke jede Nacht segelte, um die Mächte des Chaos zu bekämpfen und jeden Morgen neu geboren zu werden. Der Verstorbene, ausgestattet mit wichtigem Wissen und Zaubersprüchen aus dem Totenbuch (ursprünglich als „Buch vom Hervorkommen am Tag“ bekannt), durchquerte zwölf Stunden der Finsternis, die den Nachtstunden entsprachen. Jede Stunde stellte eigene Herausforderungen, furchterregende Wächter und göttliche Begegnungen bereit, was den stark ritualisierten und sorgfältig vorbereiteten Charakter des ägyptischen Jenseits betont.",
+      "keyTerms": [
+        "Duat",
+        "Totenbuch",
+        "Mumifizierung",
+        "Ras Sonnenbarke",
+        "Ewiges Leben",
+        "Buch vom Hervorkommen am Tag",
+        "Chaos (Isfet)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q1-1",
+          "type": "multipleChoice",
+          "question": "Welchem Zweck diente die „spirituelle Technik“ im alten Ägypten?",
+          "options": [
+            "Dem schnelleren Bau von Pyramiden",
+            "Dem Verstorbenen den Weg zum ewigen Leben zu weisen",
+            "Der Vorhersage der Zukunft",
+            "Der Verständigung mit lebenden Tieren"
+          ],
+          "correctAnswer": "Dem Verstorbenen den Weg zum ewigen Leben zu weisen",
+          "explanation": "Diese „spirituelle Technik“ umfasste alles, vom Grabbau und den Mumifizierungsritualen bis zu den kunstvollen Texten und Zaubersprüchen, die den Verstorbenen auf der gefährlichen Reise zum ewigen Leben leiten sollten."
+        },
+        {
+          "id": "egyptian-q1-2",
+          "type": "trueFalse",
+          "question": "Im alten Ägypten galt der Tod als das endgültige Ende der Existenz.",
+          "correctAnswer": "false",
+          "explanation": "Für die alten Ägypter war der Tod kein Ende, sondern ein Übergang, eine entscheidende Phase in einem fortwährenden Kreislauf des Daseins."
+        },
+        {
+          "id": "egyptian-q1-3",
+          "type": "multipleChoice",
+          "question": "Wie hieß das Totenbuch ursprünglich?",
+          "options": [
+            "Buch des ewigen Lebens",
+            "Buch vom Hervorkommen am Tag",
+            "Buch der Unterwelt",
+            "Buch des Osiris"
+          ],
+          "correctAnswer": "Buch vom Hervorkommen am Tag",
+          "explanation": "Das Totenbuch war ursprünglich als „Buch vom Hervorkommen am Tag“ bekannt."
+        },
+        {
+          "id": "egyptian-q1-4",
+          "type": "trueFalse",
+          "question": "Die Reise durch die Duat galt als einfach und ohne Herausforderungen.",
+          "correctAnswer": "false",
+          "explanation": "Mit dem Tod begann eine gefahrvolle Reise durch die Duat … Jede Stunde stellte eigene Herausforderungen, furchterregende Wächter und göttliche Begegnungen bereit."
+        },
+        {
+          "id": "egyptian-q1-5",
+          "type": "multipleChoice",
+          "question": "Wie viele Stunden der Finsternis durchquerte der Verstorbene in der Duat?",
+          "options": [
+            "Sechs Stunden",
+            "Acht Stunden",
+            "Zwölf Stunden",
+            "Vierundzwanzig Stunden"
+          ],
+          "correctAnswer": "Zwölf Stunden",
+          "explanation": "Der Verstorbene durchquerte zwölf Stunden der Finsternis, die den Nachtstunden entsprachen."
+        },
+        {
+          "id": "egyptian-q1-6",
+          "type": "trueFalse",
+          "question": "Der tägliche Lauf der Sonne spiegelte sich im ägyptischen Verständnis von Tod und Wiedergeburt wider.",
+          "correctAnswer": "true",
+          "explanation": "Der Tod war eine entscheidende Phase in einem fortwährenden Kreislauf des Daseins, der den täglichen Lauf der Sonne widerspiegelte: Ras Sonnenbarke segelte jede Nacht, um die Mächte des Chaos zu bekämpfen und jeden Morgen neu geboren zu werden."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-souls",
+      "title": "Bestandteile der Seele: Ka, Ba und Ach",
+      "order": 2,
+      "content": "Die alten Ägypter glaubten, der Mensch bestehe aus mehreren geistigen Bestandteilen, die im Leben wie im Jenseits jeweils eine entscheidende Rolle spielten. Das „Ka“ war die Lebenskraft oder das geistige Doppel, das mit einem Menschen geboren wurde und nach dem Tod im Grab weiterlebte. Es benötigte Nahrung in Form von Opfergaben (Speisen, Getränke und Räucherwerk) von den Lebenden, um zu überleben. Das „Ba“ stand für die Persönlichkeit, die Individualität und die Beweglichkeit des Verstorbenen. Es wurde oft als Vogel mit menschlichem Kopf dargestellt und konnte zwischen der irdischen Welt und der Unterwelt reisen, um die Lebenden zu besuchen und die Bedürfnisse des Ka zu versorgen. Das „Ach“ war der verklärte, verherrlichte Geist, der das ewige Leben erlangte, indem es Ka und Ba nach der erfolgreichen Prüfung in der Halle der zwei Wahrheiten und den Gefahren der Duat vereinte. Weitere, weniger bekannte Bestandteile waren das „Ib“ (Herz, Sitz des Denkens und der Gefühle), das „Ren“ (wahrer Name, unverzichtbar für die Existenz) und das „Schut“ (Schatten, ein geistiges Doppel). Alle diese Elemente mussten bewahrt und rituell aktiviert werden, damit der Verstorbene ein gesegnetes Jenseits erreichen konnte. Die Mumifizierung war von größter Bedeutung, denn sie gab dem Ka einen körperlichen Halt, falls es jemals in den Leib zurückkehren musste.",
+      "keyTerms": [
+        "Ka (Lebenskraft)",
+        "Ba (Persönlichkeit)",
+        "Ach (verklärter Geist)",
+        "Ib (Herz)",
+        "Ren (Name)",
+        "Schut (Schatten)",
+        "Mumifizierung",
+        "Opfergaben"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q2-1",
+          "type": "multipleChoice",
+          "question": "Welcher Bestandteil der Seele stand für die Lebenskraft und blieb im Grab?",
+          "options": [
+            "Ba",
+            "Ach",
+            "Schatten",
+            "Ka"
+          ],
+          "correctAnswer": "Ka",
+          "explanation": "Das Ka, die Lebenskraft oder das geistige Doppel, wurde mit einem Menschen geboren und blieb im Grab, wo es Opfergaben benötigte."
+        },
+        {
+          "id": "egyptian-q2-2",
+          "type": "trueFalse",
+          "question": "Das Ba war für die körperliche Erhaltung des Leichnams zuständig.",
+          "correctAnswer": "false",
+          "explanation": "Das Ba stand für die Persönlichkeit, die Individualität und die Beweglichkeit des Verstorbenen. Es wurde oft als Vogel mit menschlichem Kopf dargestellt und konnte zwischen der irdischen Welt und der Unterwelt reisen."
+        },
+        {
+          "id": "egyptian-q2-3",
+          "type": "multipleChoice",
+          "question": "Wofür stand das „Ach“?",
+          "options": [
+            "Für den physischen Körper",
+            "Für das Herz",
+            "Für den verklärten, verherrlichten Geist, der das ewige Leben erlangte",
+            "Für den Schatten"
+          ],
+          "correctAnswer": "Für den verklärten, verherrlichten Geist, der das ewige Leben erlangte",
+          "explanation": "Das „Ach“ war der verklärte, verherrlichte Geist, der das ewige Leben erlangte, indem es Ka und Ba nach der Prüfung vereinte."
+        },
+        {
+          "id": "egyptian-q2-4",
+          "type": "trueFalse",
+          "question": "Die Mumifizierung war für das Überleben des Ka unwichtig.",
+          "correctAnswer": "false",
+          "explanation": "Die Mumifizierung war von größter Bedeutung, denn sie gab dem Ka einen körperlichen Halt, falls es jemals in den Leib zurückkehren musste."
+        },
+        {
+          "id": "egyptian-q2-5",
+          "type": "multipleChoice",
+          "question": "Wie wurde das Ba in der ägyptischen Kunst meist dargestellt?",
+          "options": [
+            "Als Skarabäus",
+            "Als Vogel mit menschlichem Kopf",
+            "Als Schakal",
+            "Als goldenes Ankh"
+          ],
+          "correctAnswer": "Als Vogel mit menschlichem Kopf",
+          "explanation": "Das „Ba“ stand für die Persönlichkeit, die Individualität und die Beweglichkeit des Verstorbenen und wurde oft als Vogel mit menschlichem Kopf dargestellt."
+        },
+        {
+          "id": "egyptian-q2-6",
+          "type": "trueFalse",
+          "question": "Das Ib war der ägyptische Name für das Herz, den Sitz von Denken und Gefühl.",
+          "correctAnswer": "true",
+          "explanation": "Weitere, weniger bekannte Bestandteile waren das „Ib“ (Herz, Sitz des Denkens und der Gefühle)."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-judgment",
+      "title": "Halle der zwei Wahrheiten: Die Wägung des Herzens",
+      "order": 3,
+      "content": "Der Höhepunkt der ägyptischen Jenseitsreise war die „Halle der zwei Wahrheiten“, der Osiris, der Herr der Unterwelt, vorstand. Hier unterzog sich der Verstorbene der entscheidenden Zeremonie der „Wägung des Herzens“. Das Herz des Verstorbenen (Ib), das als Sitz von Verstand, Gefühl und Gewissen galt, wurde auf eine Seite der „Waage der Ma'at“ gelegt (Göttin der Wahrheit, der Gerechtigkeit und der kosmischen Ordnung). Auf der anderen Seite lag die Wahrheitsfeder der Ma'at. Ein erfolgreiches Ergebnis bedeutete, dass das Herz mit der Feder vollkommen im Gleichgewicht war, was auf ein Leben im Einklang mit den Grundsätzen der Ma'at hinwies: Wahrheit, Gerechtigkeit und Ordnung. Während dieses Vorgangs sprach der Verstorbene das „Negative Sündenbekenntnis“ oder die „Unschuldserklärung“ und zählte 42 Sünden auf, die er angeblich nicht begangen hatte, vor 42 göttlichen Richtern. War das Herz durch Unrecht schwer, wurde es von dem furchterregenden „Ammit“ verschlungen (einem Mischwesen aus Krokodil, Löwe und Nilpferd). Das führte zum „zweiten Tod“, einer schrecklichen Vernichtung der Seele, die den Zugang zur ewigen Seligkeit verwehrte. Eine erfolgreiche Wägung hingegen öffnete dem Verstorbenen den Weg zum seligen „Gefilde des Schilfs“, dem ägyptischen Paradies. Thot, der Gott der Weisheit und der Schrift, hielt das Ergebnis dieses heiligen Urteils fest.",
+      "keyTerms": [
+        "Halle der zwei Wahrheiten",
+        "Osiris",
+        "Wägung des Herzens",
+        "Ma'at (Feder)",
+        "Negatives Sündenbekenntnis",
+        "Ammit (Verschlingerin)",
+        "Zweiter Tod (Vernichtung)",
+        "Gefilde des Schilfs",
+        "Thot"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q3-1",
+          "type": "multipleChoice",
+          "question": "Wer stand der Halle der zwei Wahrheiten vor?",
+          "options": [
+            "Ra",
+            "Isis",
+            "Osiris",
+            "Horus"
+          ],
+          "correctAnswer": "Osiris",
+          "explanation": "Die Halle der zwei Wahrheiten stand unter der Leitung des Osiris, des Herrn der Unterwelt."
+        },
+        {
+          "id": "egyptian-q3-2",
+          "type": "trueFalse",
+          "question": "Das Herz wurde gegen eine goldene Statue des Osiris gewogen.",
+          "correctAnswer": "false",
+          "explanation": "Das Herz des Verstorbenen wurde auf eine Seite der „Waage der Ma'at“ gelegt (Göttin der Wahrheit, der Gerechtigkeit und der kosmischen Ordnung). Auf der anderen Seite lag die Wahrheitsfeder der Ma'at."
+        },
+        {
+          "id": "egyptian-q3-3",
+          "type": "multipleChoice",
+          "question": "Welches Wesen verschlang das Herz, wenn die Wägung misslang?",
+          "options": [
+            "Anubis",
+            "Sphinx",
+            "Sobek",
+            "Ammit"
+          ],
+          "correctAnswer": "Ammit",
+          "explanation": "War das Herz durch Unrecht schwer, wurde es von dem furchterregenden Ammit verschlungen."
+        },
+        {
+          "id": "egyptian-q3-4",
+          "type": "trueFalse",
+          "question": "Das „Negative Sündenbekenntnis“ bestand darin, alle im Leben begangenen Sünden zu bekennen.",
+          "correctAnswer": "false",
+          "explanation": "Der Verstorbene sprach das „Negative Sündenbekenntnis“ oder die „Unschuldserklärung“ und zählte 42 Sünden auf, die er angeblich nicht begangen hatte, vor 42 göttlichen Richtern."
+        },
+        {
+          "id": "egyptian-q3-5",
+          "type": "multipleChoice",
+          "question": "Welcher Gott hielt das Ergebnis der Wägung des Herzens fest?",
+          "options": [
+            "Anubis",
+            "Horus",
+            "Thot",
+            "Seth"
+          ],
+          "correctAnswer": "Thot",
+          "explanation": "Thot, der Gott der Weisheit und der Schrift, hielt das Ergebnis dieses heiligen Urteils fest."
+        },
+        {
+          "id": "egyptian-q3-6",
+          "type": "trueFalse",
+          "question": "Eine erfolgreiche Wägung bedeutete, dass das Herz leichter war als die Feder der Ma'at.",
+          "correctAnswer": "false",
+          "explanation": "Ein erfolgreiches Ergebnis bedeutete, dass das Herz mit der Feder vollkommen im Gleichgewicht war, was auf ein Leben im Einklang mit den Grundsätzen der Ma'at hinwies."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-paradise-special-fates",
+      "title": "Gefilde des Schilfs und besondere Schicksale für Pharaonen",
+      "order": 4,
+      "content": "Eine erfolgreiche Wägung des Herzens eröffnete den Zugang zum „Gefilde des Schilfs“ (Aaru), dem ägyptischen Paradies. Man stellte es sich als ein idealisiertes Abbild des irdischen Lebens vor, als ein fruchtbares und reiches Land, in dem der Verstorbene ewigen Frieden genoss, prächtige Ernten einbrachte und sich mit seinen Lieben wiedervereinte. Es war ein Reich ohne Mangel, Krankheit und Kummer, ein vollkommenes Spiegelbild des Niltals, in dem die Gerechten in Harmonie mit den Göttern ewig leben konnten. Die Erwartungen an das Jenseits waren für Pharaonen und die Oberschicht jedoch oft andere. Während gewöhnliche Menschen das Gefilde des Schilfs anstrebten, erwarteten Pharaonen größere Schicksale. Sie wollten sich oft der Sonnenbarke des Ra anschließen, um ewig über den Himmel zu segeln und am täglichen Kreislauf der kosmischen Erneuerung teilzuhaben. Manche Pharaonen strebten auch an, zu den „Unvergänglichen“ (Sternen) am nördlichen Himmel zu werden und in alle Ewigkeit zu bestehen. Für alle war das Konzept der „Uschebtis“ (Grabfiguren) entscheidend. Diese kleinen Statuen wurden magisch belebt, um im Jenseits für den Verstorbenen zu arbeiten, und sicherten so ewige Ruhe ohne Mühsal. Für den einfachen Menschen bedeutete ein Uschebti, im Gefilde des Schilfs keine körperliche Arbeit verrichten zu müssen. Für Pharaonen konnte es bedeuten, Pflichten für die Götter zu übernehmen oder die kosmische Reise des Ra zu unterstützen.",
+      "keyTerms": [
+        "Gefilde des Schilfs (Aaru)",
+        "Idealisiertes irdisches Leben",
+        "Ewiger Frieden",
+        "Ras Sonnenbarke",
+        "Unvergängliche (Sterne)",
+        "Uschebtis (Grabfiguren)",
+        "Jenseits der Pharaonen"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q4-1",
+          "type": "multipleChoice",
+          "question": "Wie stellte man sich das „Gefilde des Schilfs“ vor?",
+          "options": [
+            "Als karge Wüste",
+            "Als feurige Unterwelt",
+            "Als idealisierte Version des irdischen Lebens",
+            "Als dunkles, schattenhaftes Reich"
+          ],
+          "correctAnswer": "Als idealisierte Version des irdischen Lebens",
+          "explanation": "Das Gefilde des Schilfs (Aaru) stellte man sich als idealisierte Version des irdischen Lebens vor, als fruchtbares und reiches Land, in dem der Verstorbene ewigen Frieden genoss."
+        },
+        {
+          "id": "egyptian-q4-2",
+          "type": "trueFalse",
+          "question": "Pharaonen strebten in der Regel dasselbe Jenseits an wie gewöhnliche Menschen, das Gefilde des Schilfs.",
+          "correctAnswer": "false",
+          "explanation": "Während gewöhnliche Menschen das Gefilde des Schilfs anstrebten, erwarteten Pharaonen größere Schicksale: Sie wollten sich der Sonnenbarke des Ra anschließen oder zu „Unvergänglichen“ (Sternen) werden."
+        },
+        {
+          "id": "egyptian-q4-3",
+          "type": "multipleChoice",
+          "question": "Wofür dienten die „Uschebtis“?",
+          "options": [
+            "Zur Bewachung der Gräber",
+            "Zur Versorgung des Ka",
+            "Um im Jenseits für den Verstorbenen zu arbeiten",
+            "Um die Lebensgeschichte des Verstorbenen festzuhalten"
+          ],
+          "correctAnswer": "Um im Jenseits für den Verstorbenen zu arbeiten",
+          "explanation": "Uschebtis (Grabfiguren) wurden magisch belebt, um im Jenseits für den Verstorbenen zu arbeiten, und sicherten so ewige Ruhe ohne Mühsal."
+        },
+        {
+          "id": "egyptian-q4-4",
+          "type": "trueFalse",
+          "question": "Das Gefilde des Schilfs war ein Ort der Mühsal und des Leidens.",
+          "correctAnswer": "false",
+          "explanation": "Es war ein Reich ohne Mangel, Krankheit und Kummer, ein vollkommenes Spiegelbild des Niltals, in dem die Gerechten in Harmonie mit den Göttern ewig leben konnten."
+        },
+        {
+          "id": "egyptian-q4-5",
+          "type": "multipleChoice",
+          "question": "Welche Verwandlung strebten manche Pharaonen im Jenseits an?",
+          "options": [
+            "Zu Krokodilen im Nil zu werden",
+            "Sich in „Unvergängliche“ (Sterne) zu verwandeln",
+            "Mit dem Wüstensand zu verschmelzen",
+            "Zu irdischen Geistern zu werden"
+          ],
+          "correctAnswer": "Sich in „Unvergängliche“ (Sterne) zu verwandeln",
+          "explanation": "Manche Pharaonen strebten auch an, zu „Unvergänglichen“ (Sternen) am nördlichen Himmel zu werden und in alle Ewigkeit zu bestehen."
+        },
+        {
+          "id": "egyptian-q4-6",
+          "type": "trueFalse",
+          "question": "Das Gefilde des Schilfs wurde als vollkommenes Spiegelbild des Niltals beschrieben.",
+          "correctAnswer": "true",
+          "explanation": "Es war ein Reich ohne Mangel, Krankheit und Kummer, ein vollkommenes Spiegelbild des Niltals, in dem die Gerechten in Harmonie mit den Göttern ewig leben konnten."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "egyptian-mastery",
+    "title": "Test zur Meisterschaft: Ägyptisches Jenseits",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "egyptian-mt-q1",
+        "type": "multipleChoice",
+        "question": "Was war die „Duat“ im altägyptischen Glauben?",
+        "options": [
+          "Das Land der Lebenden",
+          "Die verborgene Welt unter der Erde",
+          "Das himmlische Paradies",
+          "Der Ort, an dem die Mumifizierung stattfand"
+        ],
+        "correctAnswer": "Die verborgene Welt unter der Erde",
+        "explanation": "Mit dem Tod begann eine gefahrvolle Reise durch die Duat, die verborgene Welt unter der Erde."
+      },
+      {
+        "id": "egyptian-mt-q2",
+        "type": "trueFalse",
+        "question": "Das „Ba“ war die Lebenskraft, die im Grab blieb.",
+        "correctAnswer": "false",
+        "explanation": "Das „Ka“ war die Lebenskraft oder das geistige Doppel, das mit einem Menschen geboren wurde und im Grab weiterlebte. Das „Ba“ stand für die Persönlichkeit, die Individualität und die Beweglichkeit des Verstorbenen."
+      },
+      {
+        "id": "egyptian-mt-q3",
+        "type": "multipleChoice",
+        "question": "Wer leitete die Zeremonie der „Wägung des Herzens“?",
+        "options": [
+          "Ra",
+          "Anubis",
+          "Isis",
+          "Osiris"
+        ],
+        "correctAnswer": "Osiris",
+        "explanation": "Die Halle der zwei Wahrheiten stand unter der Leitung des Osiris, des Herrn der Unterwelt, in der die Zeremonie der „Wägung des Herzens“ stattfand."
+      },
+      {
+        "id": "egyptian-mt-q4",
+        "type": "matching",
+        "question": "Ordne jedem Bestandteil der ägyptischen Seele seine Beschreibung zu:",
+        "pairs": [
+          {
+            "left": "Ka",
+            "right": "Lebenskraft/geistiges Doppel"
+          },
+          {
+            "left": "Ba",
+            "right": "Persönlichkeit/Beweglichkeit"
+          },
+          {
+            "left": "Ach",
+            "right": "Verklärter Geist"
+          },
+          {
+            "left": "Ib",
+            "right": "Herz, Sitz von Denken und Gefühl"
+          }
+        ],
+        "correctAnswer": [
+          "Ka",
+          "Lebenskraft/geistiges Doppel",
+          "Ba",
+          "Persönlichkeit/Beweglichkeit",
+          "Ach",
+          "Verklärter Geist",
+          "Ib",
+          "Herz, Sitz von Denken und Gefühl"
+        ],
+        "explanation": "Dies sind die zentralen geistigen Bestandteile, von denen man glaubte, dass sie im alten Ägypten den Menschen ausmachten."
+      },
+      {
+        "id": "egyptian-mt-q5",
+        "type": "multipleChoice",
+        "question": "Was geschah, wenn das Herz schwerer war als die Feder der Ma'at?",
+        "options": [
+          "Die Seele gelangte sofort in das Gefilde des Schilfs",
+          "Das Herz wurde von Ammit verschlungen, was zum zweiten Tod führte",
+          "Die Seele wurde wiedergeboren",
+          "Die Seele schloss sich der Sonnenbarke des Ra an"
+        ],
+        "correctAnswer": "Das Herz wurde von Ammit verschlungen, was zum zweiten Tod führte",
+        "explanation": "War das Herz durch Unrecht schwer, wurde es von dem furchterregenden „Ammit“ verschlungen, was zum „zweiten Tod“ führte, einer schrecklichen Vernichtung der Seele."
+      },
+      {
+        "id": "egyptian-mt-q6",
+        "type": "trueFalse",
+        "question": "Pharaonen waren wie gewöhnliche Menschen stets zum Gefilde des Schilfs bestimmt.",
+        "correctAnswer": "false",
+        "explanation": "Pharaonen erwarteten größere Schicksale: Sie strebten an, sich der Sonnenbarke des Ra anzuschließen oder zu „Unvergänglichen“ (Sternen) am nördlichen Himmel zu werden."
+      },
+      {
+        "id": "egyptian-mt-q7",
+        "type": "multipleChoice",
+        "question": "Wie hieß das Totenbuch ursprünglich?",
+        "options": [
+          "Buch des ewigen Lebens",
+          "Buch vom Hervorkommen am Tag",
+          "Buch der Unterwelt",
+          "Buch des Osiris"
+        ],
+        "correctAnswer": "Buch vom Hervorkommen am Tag",
+        "explanation": "Der Verstorbene, ausgestattet mit Wissen und Zaubersprüchen aus dem Totenbuch (ursprünglich „Buch vom Hervorkommen am Tag“), durchquerte zwölf Stunden der Finsternis."
+      },
+      {
+        "id": "egyptian-mt-q8",
+        "type": "multipleChoice",
+        "question": "Welcher Bestandteil der Seele stand für die Lebenskraft und blieb im Grab?",
+        "options": [
+          "Ba",
+          "Ach",
+          "Schatten",
+          "Ka"
+        ],
+        "correctAnswer": "Ka",
+        "explanation": "Das Ka, die Lebenskraft oder das geistige Doppel, wurde mit einem Menschen geboren und blieb im Grab, wo es Opfergaben benötigte."
+      }
+    ]
+  }
+}

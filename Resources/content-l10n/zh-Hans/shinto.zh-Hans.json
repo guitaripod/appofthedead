@@ -1,0 +1,451 @@
+{
+  "id": "shinto",
+  "name": "神道",
+  "description": "探索神道将死亡视为秽与转化的观念：从前往黄泉国的旅程，到灵魂净化为护佑之神（神，kami），以及与祖先之灵持续的联系。",
+  "icon": "torii_gate",
+  "color": "#8B0000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "shinto-intro",
+      "title": "神道：神的转化与秽",
+      "order": 1,
+      "content": "神道将死亡视为最严重的秽（kegare），同时又承认它是一种转化，使逝者成为护佑人间的神（kami）。这一悖论定义了日本人面对死亡的方式。人死之时，魂（tamashii，灵魂或灵）脱离肉身，开始向神转化的过程，而这一过程需要时间，并要依靠恰当的仪式。秽的概念并不止于死亡，它还包括各种形式的不洁或玷污，既有身体上的，也有灵性上的。这些不洁会扰乱人与神之间的和谐，必须通过仪式加以净化，才能恢复平衡与安康。正因如此，死亡作为极度的秽之源，需要特定的仪式来约束其扰乱的力量。",
+      "keyTerms": [
+        "神（kami）",
+        "秽（Kegare，玷污）",
+        "魂（Tamashii，灵魂/灵）",
+        "怨灵（Onryō）",
+        "黄泉国",
+        "净化仪式"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q1-1",
+          "type": "multipleChoice",
+          "question": "神道主要如何看待死亡？",
+          "options": [
+            "作为欢乐的团聚",
+            "作为最严重的秽与转化",
+            "作为对罪过的惩罚",
+            "作为存在的彻底终结"
+          ],
+          "correctAnswer": "作为最严重的秽与转化",
+          "explanation": "神道将死亡视为最严重的秽（kegare），同时又使逝者转化为护佑人间的神。"
+        },
+        {
+          "id": "shinto-q1-2",
+          "type": "trueFalse",
+          "question": "魂向神的转化在死亡的瞬间即刻完成。",
+          "correctAnswer": "false",
+          "explanation": "死亡之时魂便完全脱离肉身，并开始转化为神，但这一过程需要时间与恰当的仪式。"
+        },
+        {
+          "id": "shinto-q1-3",
+          "type": "multipleChoice",
+          "question": "神道中的“秽”是什么？",
+          "options": [
+            "一种祝福",
+            "一种供品",
+            "玷污或不洁",
+            "一位神灵"
+          ],
+          "correctAnswer": "玷污或不洁",
+          "explanation": "秽的概念不止于死亡，还包括各种形式的不洁或玷污，既有身体上的，也有灵性上的。"
+        },
+        {
+          "id": "shinto-q1-4",
+          "type": "trueFalse",
+          "question": "在神道中，净化仪式对于处理秽十分重要。",
+          "correctAnswer": "true",
+          "explanation": "这些不洁扰乱人与神之间的和谐，必须通过仪式加以净化，才能恢复平衡与安康。"
+        },
+        {
+          "id": "shinto-q1-5",
+          "type": "multipleChoice",
+          "question": "神道中的“魂”是什么？",
+          "options": [
+            "肉身",
+            "灵魂或灵",
+            "一种仪式",
+            "一个邪恶的存在"
+          ],
+          "correctAnswer": "灵魂或灵",
+          "explanation": "死亡之时，魂（tamashii，灵魂或灵）脱离肉身，开始转化为神。"
+        },
+        {
+          "id": "shinto-q1-6",
+          "type": "trueFalse",
+          "question": "在神道中，死亡被视为轻微的秽。",
+          "correctAnswer": "false",
+          "explanation": "正因死亡是极度的秽之源，才需要特定的仪式来约束其扰乱的力量。"
+        }
+      ]
+    },
+    {
+      "id": "shinto-souls-onryo",
+      "title": "多重之魂与怨灵：安抚复仇的亡灵",
+      "order": 2,
+      "content": "传统神道信仰认为，每个人都拥有多重的魂：荒魂（aramitama，粗暴之灵）与和魂（nigimitama，温和之灵）。若缺乏恰当的仪式，荒魂可能会化为复仇的怨灵（onryō），纠缠生者，并引发自然灾害、疾病或社会动荡等灾祸。这突显了人的行为对逝者灵魂状态的影响。恰当的礼仪，包括隆重的葬礼仪式、净化仪式以及在祖先祭坛上持续的供奉，对于安抚荒魂至关重要，使和魂得以显现，成为护佑的祖先。这两种魂的区分揭示了生者与亡者之间动态的关系，社群的福祉取决于对祖先之灵的恭敬对待。若怨灵显现，神道祭司可能会举行特定的驱邪仪式，以安抚或驱除它。",
+      "keyTerms": [
+        "荒魂（Aramitama，粗暴之灵）",
+        "和魂（Nigimitama，温和之灵）",
+        "怨灵（Onryō，复仇之灵）",
+        "护佑的祖先",
+        "葬礼仪式",
+        "祖先祭坛",
+        "驱邪仪式"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q2-1",
+          "type": "multipleChoice",
+          "question": "若缺乏恰当的仪式，哪一种魂可能化为复仇的怨灵？",
+          "options": [
+            "和魂",
+            "魂",
+            "荒魂",
+            "神"
+          ],
+          "correctAnswer": "荒魂",
+          "explanation": "若缺乏恰当的仪式，荒魂可能会化为复仇的怨灵，纠缠生者。"
+        },
+        {
+          "id": "shinto-q2-2",
+          "type": "trueFalse",
+          "question": "和魂是需要被安抚的粗暴之灵。",
+          "correctAnswer": "false",
+          "explanation": "荒魂是粗暴之灵，若缺乏恰当的仪式，可能化为怨灵；和魂则会在荒魂被安抚之后显现，成为护佑的祖先。"
+        },
+        {
+          "id": "shinto-q2-3",
+          "type": "multipleChoice",
+          "question": "未被安抚的怨灵会造成什么后果？",
+          "options": [
+            "它带来好运",
+            "它引发灾祸并纠缠生者",
+            "它成为守护之灵",
+            "它立即转世"
+          ],
+          "correctAnswer": "它引发灾祸并纠缠生者",
+          "explanation": "若缺乏恰当的仪式，荒魂可能化为怨灵，纠缠生者，并引发自然灾害、疾病或社会动荡等灾祸。"
+        },
+        {
+          "id": "shinto-q2-4",
+          "type": "trueFalse",
+          "question": "神道强调，人的行为对逝者灵魂的状态没有任何影响。",
+          "correctAnswer": "false",
+          "explanation": "这突显了人的行为对逝者灵魂状态的影响。"
+        },
+        {
+          "id": "shinto-q2-5",
+          "type": "multipleChoice",
+          "question": "是什么使和魂得以显现，成为护佑的祖先？",
+          "options": [
+            "时间自然的消逝",
+            "亡灵自身的意志",
+            "恰当的仪式与持续的供奉",
+            "政府的法令"
+          ],
+          "correctAnswer": "恰当的仪式与持续的供奉",
+          "explanation": "包括隆重葬礼仪式、净化仪式与祖先祭坛持续供奉在内的恰当礼仪，对于安抚荒魂至关重要，使和魂得以显现，成为护佑的祖先。"
+        },
+        {
+          "id": "shinto-q2-6",
+          "type": "trueFalse",
+          "question": "若怨灵显现，便没有任何办法可以应对。",
+          "correctAnswer": "false",
+          "explanation": "若怨灵显现，神道祭司可能会举行特定的驱邪仪式，以安抚或驱除它。"
+        }
+      ]
+    },
+    {
+      "id": "shinto-yomi-no-kuni",
+      "title": "黄泉国：幽暗的冥界",
+      "order": 3,
+      "content": "人死之后，新逝者通常会前往黄泉国（Yomi-no-kuni），一个幽暗的冥界或地下世界。在《古事记》等古代日本神话中，黄泉被描述为一个荒凉、污秽且腐朽的所在，常与黑暗和不洁相联系。它并非西方意义上永恒折磨的惩罚之地，而是一个充满仪式性玷污的境域，逝者应当从中归来并恢复洁净。生者被告诫不得擅入黄泉，因为那里具有污染的性质，伊邪那岐试图从黄泉带回伊邪那美的神话便是明证，此事最终以他返回生者的世界后进行仪式性净化而告终。前往黄泉与在黄泉中停留，是魂逐渐褪去尘世的不洁、转化为洁净的祖先之灵或神，并最终在集体的祖先之灵中占有一席之地的过程的一部分。",
+      "keyTerms": [
+        "黄泉国",
+        "《古事记》",
+        "荒芜与污秽",
+        "仪式性玷污",
+        "伊邪那岐",
+        "伊邪那美",
+        "祖先之灵"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q3-1",
+          "type": "multipleChoice",
+          "question": "根据神道信仰，新逝者通常前往何处？",
+          "options": [
+            "高天原",
+            "常世国",
+            "黄泉国",
+            "根之国"
+          ],
+          "correctAnswer": "黄泉国",
+          "explanation": "新逝者通常前往黄泉国，即幽暗的冥界。"
+        },
+        {
+          "id": "shinto-q3-2",
+          "type": "trueFalse",
+          "question": "黄泉国被描述为充满生机与欢愉的美丽之地。",
+          "correctAnswer": "false",
+          "explanation": "黄泉荒凉、污秽且腐朽，常与黑暗和不洁相联系。"
+        },
+        {
+          "id": "shinto-q3-3",
+          "type": "multipleChoice",
+          "question": "就对灵魂的影响而言，黄泉国的主要特征是什么？",
+          "options": [
+            "它提供永恒的福乐",
+            "它立即净化灵魂",
+            "它是一个仪式性玷污的境域",
+            "它提供转世的机会"
+          ],
+          "correctAnswer": "它是一个仪式性玷污的境域",
+          "explanation": "它并非西方意义上永恒折磨的惩罚之地，而是一个仪式性玷污的境域，逝者应当从中归来并恢复洁净。"
+        },
+        {
+          "id": "shinto-q3-4",
+          "type": "trueFalse",
+          "question": "伊邪那岐从黄泉带回伊邪那美的神话，说明了黄泉国有吸引人且邀请前往的性质。",
+          "correctAnswer": "false",
+          "explanation": "生者被告诫不得擅入黄泉，因为那里具有污染的性质；伊邪那岐的尝试最终以他返回生者世界后进行仪式性净化而告终。"
+        },
+        {
+          "id": "shinto-q3-5",
+          "type": "multipleChoice",
+          "question": "黄泉国是在哪部古代文献中被描述的？",
+          "options": [
+            "《源氏物语》",
+            "《古事记》",
+            "仅见于《日本书纪》",
+            "《茶之书》"
+          ],
+          "correctAnswer": "《古事记》",
+          "explanation": "在《古事记》等古代日本神话中，黄泉被描述为荒凉、污秽且腐朽之地。"
+        },
+        {
+          "id": "shinto-q3-6",
+          "type": "trueFalse",
+          "question": "前往黄泉是魂最终转化为神的过程的一部分。",
+          "correctAnswer": "true",
+          "explanation": "前往黄泉与在黄泉中停留，是魂逐渐褪去尘世不洁、转化为洁净祖先之灵或神的过程的一部分。"
+        }
+      ]
+    },
+    {
+      "id": "shinto-ancestor-worship-obon",
+      "title": "作为神的祖先与盂兰盆节",
+      "order": 4,
+      "content": "在神道中，祖先之灵不仅仅被纪念，它们还被积极地崇奉，并可以成为“神”，即继续影响子孙生活的神圣之灵。家庭神龛（神棚，kamidana）是这一实践的核心，作为日常供奉与祈祷的中心，强化了生者与亡者之间持续的联系。逝者转化为受尊崇的祖先神，通常需要经过数代人的时间，通过持续的葬礼仪式与崇奉而完成，这标志着他们已被净化，并提升至神圣的地位。这一持续的关系确保了祖先能够为其在世的家人提供护佑、指引与福泽。一年一度的盂兰盆节（通常在八月）是一个重要的节日，日本家庭在此迎接祖先之灵返回家中。人们点燃灯笼以指引灵魂，准备特别的食物，家人团聚，也因此强化了社群的纽带。这一节日彰显了祖先崇拜欢悦的一面，以及对逝者持续存在与善意影响的信念。",
+      "keyTerms": [
+        "祖先神",
+        "神棚（家庭神龛）",
+        "供奉与祈祷",
+        "盂兰盆节",
+        "持续的临在",
+        "善意的影响",
+        "转化为神"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q4-1",
+          "type": "multipleChoice",
+          "question": "神道中的“神棚”（kamidana）是什么？",
+          "options": [
+            "神圣的山峰",
+            "供奉祖先之灵的家庭神龛",
+            "净化仪式的一种",
+            "怨恨的亡灵"
+          ],
+          "correctAnswer": "供奉祖先之灵的家庭神龛",
+          "explanation": "家庭神龛（神棚，kamidana）是这一实践的核心，作为日常供奉与祈祷的中心。"
+        },
+        {
+          "id": "shinto-q4-2",
+          "type": "trueFalse",
+          "question": "神道认为，祖先之灵对生者没有任何影响。",
+          "correctAnswer": "false",
+          "explanation": "祖先之灵被积极地崇奉，并可以成为“神”，即继续影响子孙生活的神圣之灵。"
+        },
+        {
+          "id": "shinto-q4-3",
+          "type": "multipleChoice",
+          "question": "盂兰盆节的主要目的是什么？",
+          "options": [
+            "驱逐邪恶的灵体",
+            "庆祝新的丰收",
+            "迎接祖先之灵返回家中",
+            "举行驱邪仪式"
+          ],
+          "correctAnswer": "迎接祖先之灵返回家中",
+          "explanation": "一年一度的盂兰盆节是一个重要的节日，日本家庭在此迎接祖先之灵返回家中。"
+        },
+        {
+          "id": "shinto-q4-4",
+          "type": "trueFalse",
+          "question": "逝者在死后瞬间即转化为受尊崇的祖先神。",
+          "correctAnswer": "false",
+          "explanation": "逝者转化为受尊崇的祖先神，通常需要经过数代人的时间，通过持续的葬礼仪式与崇奉而完成。"
+        },
+        {
+          "id": "shinto-q4-5",
+          "type": "multipleChoice",
+          "question": "盂兰盆节期间，用什么来指引灵魂？",
+          "options": [
+            "钟与鼓",
+            "灯笼",
+            "神圣的经文",
+            "花瓣"
+          ],
+          "correctAnswer": "灯笼",
+          "explanation": "人们点燃灯笼以指引灵魂，准备特别的食物，家人团聚，并强化社群的纽带。"
+        },
+        {
+          "id": "shinto-q4-6",
+          "type": "trueFalse",
+          "question": "祖先神会为其在世的家人提供护佑、指引与福泽。",
+          "correctAnswer": "true",
+          "explanation": "这一持续的关系确保了祖先能够为其在世的家人提供护佑、指引与福泽。"
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "shinto-mastery",
+    "title": "神道来世终极测试",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "shinto-mt-q1",
+        "type": "multipleChoice",
+        "question": "在神道中，最严重的秽是什么？",
+        "options": [
+          "说谎",
+          "偷窃",
+          "死亡（秽）",
+          "不敬长辈"
+        ],
+        "correctAnswer": "死亡（秽）",
+        "explanation": "神道将死亡视为最严重的秽（kegare）。"
+      },
+      {
+        "id": "shinto-mt-q2",
+        "type": "trueFalse",
+        "question": "和魂是可能化为怨灵的粗暴之灵。",
+        "correctAnswer": "false",
+        "explanation": "缺乏恰当的仪式时，荒魂（粗暴之灵）可能化为复仇的怨灵。"
+      },
+      {
+        "id": "shinto-mt-q3",
+        "type": "multipleChoice",
+        "question": "黄泉国的主要特征是什么？",
+        "options": [
+          "永恒的福乐",
+          "绚丽的风景",
+          "幽暗且污秽的荒凉",
+          "轮回的循环"
+        ],
+        "correctAnswer": "幽暗且污秽的荒凉",
+        "explanation": "黄泉荒凉、污秽且腐朽，常与黑暗和不洁相联系。"
+      },
+      {
+        "id": "shinto-mt-q4",
+        "type": "matching",
+        "question": "将神道的概念与其描述配对：",
+        "pairs": [
+          {
+            "left": "魂（Tamashii）",
+            "right": "灵魂或灵"
+          },
+          {
+            "left": "怨灵（Onryō）",
+            "right": "复仇之灵"
+          },
+          {
+            "left": "神棚（Kamidana）",
+            "right": "家庭神龛"
+          },
+          {
+            "left": "盂兰盆节（Obon）",
+            "right": "迎接祖先返家的节日"
+          }
+        ],
+        "correctAnswer": [
+          "魂（Tamashii）",
+          "灵魂或灵",
+          "怨灵（Onryō）",
+          "复仇之灵",
+          "神棚（Kamidana）",
+          "家庭神龛",
+          "盂兰盆节（Obon）",
+          "迎接祖先返家的节日"
+        ],
+        "explanation": "这些都是神道信仰与实践中的关键术语。"
+      },
+      {
+        "id": "shinto-mt-q5",
+        "type": "multipleChoice",
+        "question": "经过数代恰当的崇奉之后，逝者的灵魂会发生什么？",
+        "options": [
+          "完全消失",
+          "成为受尊崇的祖先神",
+          "化为怨灵",
+          "被转世"
+        ],
+        "correctAnswer": "成为受尊崇的祖先神",
+        "explanation": "逝者转化为受尊崇的祖先神，通常需要经过数代人的时间，通过持续的葬礼仪式与崇奉而完成。"
+      },
+      {
+        "id": "shinto-mt-q6",
+        "type": "trueFalse",
+        "question": "黄泉国被视为对邪恶之人施以永恒惩罚的地方。",
+        "correctAnswer": "false",
+        "explanation": "它并非西方意义上永恒折磨的惩罚之地，而是一个仪式性玷污的境域，逝者应当从中归来并恢复洁净。"
+      },
+      {
+        "id": "shinto-mt-q7",
+        "type": "multipleChoice",
+        "question": "祖先神对生者的主要作用是什么？",
+        "options": [
+          "带来不幸",
+          "提供护佑、指引与福泽",
+          "索取祭品",
+          "与尘世之事保持距离"
+        ],
+        "correctAnswer": "提供护佑、指引与福泽",
+        "explanation": "这一持续的关系确保了祖先能够为其在世的家人提供护佑、指引与福泽。"
+      },
+      {
+        "id": "shinto-mt-q8",
+        "type": "matching",
+        "question": "将神道的魂的类别与其特征配对：",
+        "pairs": [
+          {
+            "left": "荒魂（Aramitama）",
+            "right": "粗暴之灵，可能化为复仇之灵"
+          },
+          {
+            "left": "和魂（Nigimitama）",
+            "right": "温和之灵，护佑的祖先"
+          }
+        ],
+        "correctAnswer": [
+          "荒魂（Aramitama）",
+          "粗暴之灵，可能化为复仇之灵",
+          "和魂（Nigimitama）",
+          "温和之灵，护佑的祖先"
+        ],
+        "explanation": "这是传统神道信仰中灵魂的两个面向。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "id": "sikhism",
+  "name": "Sikhizm",
+  "description": "Poznaj niepowtarzalną drogę sikhizmu przez kosmologię indyjską, akcentującą łaskę Bożą, rolę Nam Simran, Dharam Raja i ostateczne miejsce przeznaczenia, Sachkhand.",
+  "icon": "khanda",
+  "color": "#DDA0DD",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "sikhism-intro",
+      "title": "Sikhizm: Suwerenna droga i wędrówka duszy",
+      "order": 1,
+      "content": "Sikhizm oferuje odrębną i głęboką drogę w ramach kosmologii indyjskiej, kładąc silny nacisk na łaskę Bożą (Nadar) ponad sztywne, mechaniczne stosowanie karmy. Choć sikhijska filozofia uznaje koncepcję reinkarnacji, to w istotny sposób się od niej odchodzi, podkreślając wyjątkową szansę, jaką daje ludzkie narodziny. Wierzy się, że dusza przechodzi przez 8,4 miliona form życia (liczba symboliczna, oddająca ogrom stworzenia), zanim osiągnie ludzkie narodziny, uważane za jedyną formę zdolną do 'nam simran' (pamiętania o Imieniu Boga lub medytacji nad boskimi atrybutami). Ta praktyka stanowi centrum sikhijskiego życia duchowego, ponieważ pozwala duszy uwolnić się od cyklu odrodzeń (Chaurasi Lakh Joon) i połączyć się z Boskością. Sama śmierć nie jest postrzegana jako z natury dobra ani zła i nie jest powodem nadmiernego smutku. Rozumie się ją raczej jako 'hukam', czyli wolę Bożą, naturalne i nieuniknione przejście, zorganizowane przez Stwórcę. Guru Nanak, założyciel sikhizmu, pięknie wyraził tę perspektywę: 'Świt nowego dnia zwiastuje zachód słońca. Ziemia nie jest twoim stałym domem.' Ta wypowiedź ujmuje przemijający charakter doczesnej egzystencji i kieruje uwagę ku duchowemu wyzwoleniu. Celem ludzkiego życia jest zatem pielęgnowanie głębokiej relacji z Bogiem poprzez nam simran i prawe życie, przygotowując duszę do ostatecznego powrotu do jej boskiego źródła.",
+      "keyTerms": [
+        "Nam Simran",
+        "Hukam",
+        "Dharam Raj",
+        "Sachkhand",
+        "Guru Nanak",
+        "Łaska Boża (Nadar)",
+        "Chaurasi Lakh Joon",
+        "Wyzwolenie"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q1-1",
+          "type": "multipleChoice",
+          "question": "Czym jest 'nam simran' w sikhizmie?",
+          "options": [
+            "Rodzajem medytacji",
+            "Formą kary",
+            "Pamiętaniem o Bogu",
+            "Rytualną ofiarą"
+          ],
+          "correctAnswer": "Pamiętaniem o Bogu",
+          "explanation": "Nam Simran to pamiętanie o Bogu, centralna praktyka w sikhizmie."
+        },
+        {
+          "id": "sikhism-q1-2",
+          "type": "trueFalse",
+          "question": "Sikhizm kładzie nacisk na mechaniczną karmę ponad boską łaskę.",
+          "correctAnswer": "false",
+          "explanation": "Sikhizm mocno akcentuje boską łaskę (Nadar) ponad mechaniczną karmę."
+        },
+        {
+          "id": "sikhism-q1-3",
+          "type": "multipleChoice",
+          "question": "Co oznacza 'hukam' w sikhijskim rozumieniu śmierci?",
+          "options": [
+            "Klątwę",
+            "Boską karę",
+            "Wolę Bożą i naturalne przejście",
+            "Przypadkowe zdarzenie"
+          ],
+          "correctAnswer": "Wolę Bożą i naturalne przejście",
+          "explanation": "Śmierć rozumie się jako 'hukam', czyli wolę Bożą, naturalne i nieuniknione przejście."
+        },
+        {
+          "id": "sikhism-q1-4",
+          "type": "trueFalse",
+          "question": "W sikhizmie dusza przechodzi przez nieskończenie wiele form życia przed ludzkimi narodzinami.",
+          "correctAnswer": "false",
+          "explanation": "Wierzy się, że dusza przechodzi przez 8,4 miliona form życia (liczba symboliczna), zanim osiągnie ludzkie narodziny."
+        },
+        {
+          "id": "sikhism-q1-5",
+          "type": "multipleChoice",
+          "question": "Według Guru Nanaka, co zwiastuje świt nowego dnia?",
+          "options": [
+            "Życie wieczne",
+            "Zachód słońca",
+            "Boży sąd",
+            "Natychmiastowe wyzwolenie"
+          ],
+          "correctAnswer": "Zachód słońca",
+          "explanation": "Guru Nanak, założyciel sikhizmu, pięknie wyraził tę perspektywę: 'Świt nowego dnia zwiastuje zachód słońca. Ziemia nie jest twoim stałym domem.'"
+        },
+        {
+          "id": "sikhism-q1-6",
+          "type": "trueFalse",
+          "question": "Ludzkie narodziny są jedyną formą zdolną do osiągnięcia duchowego wyzwolenia w sikhizmie.",
+          "correctAnswer": "true",
+          "explanation": "Ludzkie narodziny uważa się za jedyną formę zdolną do 'nam simran' (pamiętania o Imieniu Boga lub medytacji nad boskimi atrybutami)."
+        }
+      ]
+    },
+    {
+      "id": "sikhism-dharam-raj-seva",
+      "title": "Dharam Raj, sąd i łaska Guru",
+      "order": 2,
+      "content": "Po śmierci dusza wchodzi w fazę przejściową, w której staje przed Dharam Rajem, często określanym jako 'Sędzia Sprawiedliwości', na dworze Yamy. Ta koncepcja, zapożyczona z kosmologii hinduistyczno-buddyjskiej, zostaje w sikhizmie reinterpretowana przez pryzmat łaski Bożej. W przeciwieństwie do ścisłego bilansowania dobrych i złych czynów, znanego z innych tradycji, doświadczenie tego sądu dla 'sikha Guru', czyli kogoś, kto żył zgodnie z naukami Guru i oddawał się Nam Simran oraz bezinteresownej służbie (Seva), zasadniczo się zmienia. Wierzy się, że sam Guru Nanak lub zbiorowa łaska Guru wstawia się za takimi wiernymi. Ten wstawiennictwo nie ma wyłącznie symbolicznego charakteru; uważa się, że ma ono ogromną wagę duchową i że skutecznie przeważa nad całymi życiami zgromadzonej karmy (karam khand). Ta głęboka wiara podkreśla najwyższe znaczenie oddania, prawego życia i bezinteresownej służby (Seva) w teologii sikhijskiej, akcentując, że szczera praktyka duchowa i łaska Boża są potężniejsze niż mechaniczne gromadzenie długu karmicznego. 'Prawdziwe Imię' odnosi się do boskiej istoty Boga, objawionej przez nauki Guru, a medytacja nad nim uchodzi za najwyższą formę praktyki duchowej, zapewniającą duszy spokojne przejście.",
+      "keyTerms": [
+        "Dharam Raj",
+        "Dwór Yamy",
+        "Wstawiennictwo Guru Nanaka",
+        "Łaska Boża",
+        "Prawdziwe Imię",
+        "Seva (bezinteresowna służba)",
+        "Karam Khand (sfera czynu)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q2-1",
+          "type": "multipleChoice",
+          "question": "Kto broni przed dworem Yamy sprawy sikhów Guru?",
+          "options": [
+            "Sam Yama",
+            "Chitragupta",
+            "Guru Nanak",
+            "Każda święta osoba"
+          ],
+          "correctAnswer": "Guru Nanak",
+          "explanation": "Tych, którzy medytowali nad Prawdziwym Imieniem, broni sam Guru Nanak, a jego wstawiennictwo uchodzi za przeważające nad całymi życiami karmy."
+        },
+        {
+          "id": "sikhism-q2-2",
+          "type": "trueFalse",
+          "question": "W sikhizmie bezinteresowna służba (Seva) jest uznawana za nieważną dla podróży duszy.",
+          "correctAnswer": "false",
+          "explanation": "Ta głęboka wiara podkreśla najwyższe znaczenie oddania, prawego życia i bezinteresownej służby (Seva) w sikhijskiej teologii."
+        },
+        {
+          "id": "sikhism-q2-3",
+          "type": "multipleChoice",
+          "question": "Czym jest Dharam Raj w sikhizmie?",
+          "options": [
+            "Boskim współczuciem",
+            "Boską sprawiedliwością",
+            "Boskim gniewem",
+            "Boskim stworzeniem"
+          ],
+          "correctAnswer": "Boską sprawiedliwością",
+          "explanation": "Po śmierci dusza staje przed Dharam Rajem (boską sprawiedliwością) na dworze Yamy."
+        },
+        {
+          "id": "sikhism-q2-4",
+          "type": "trueFalse",
+          "question": "Koncepcja karmy jest w sikhizmie całkowicie odrzucona.",
+          "correctAnswer": "false",
+          "explanation": "Choć sikhijska filozofia uznaje koncepcję reinkarnacji, to w istotny sposób odchodzi od niej, podkreślając wyjątkową szansę, jaką daje ludzkie narodziny."
+        },
+        {
+          "id": "sikhism-q2-5",
+          "type": "multipleChoice",
+          "question": "Co jest potężniejsze od mechanicznego gromadzenia karmy w sikhizmie?",
+          "options": [
+            "Bogactwo i władza",
+            "Szczera praktyka duchowa i łaska Boża",
+            "Status społeczny",
+            "Siła fizyczna"
+          ],
+          "correctAnswer": "Szczera praktyka duchowa i łaska Boża",
+          "explanation": "Ta głęboka wiara podkreśla, że szczera praktyka duchowa i łaska Boża są potężniejsze niż mechaniczne gromadzenie długu karmicznego."
+        },
+        {
+          "id": "sikhism-q2-6",
+          "type": "trueFalse",
+          "question": "Prawdziwe Imię w sikhizmie to tajne słowo znane wyłącznie Guru.",
+          "correctAnswer": "false",
+          "explanation": "'Prawdziwe Imię' odnosi się do boskiej istoty Boga, objawionej przez nauki Guru, a medytacja nad nim uchodzi za najwyższą formę praktyki duchowej."
+        }
+      ]
+    },
+    {
+      "id": "sikhism-sachkhand-realms",
+      "title": "Sachkhand i sfery duchowe",
+      "order": 3,
+      "content": "Ostateczne cele duchowe w sikhizmie, choć mają paralele w kosmologii hinduistyczno-buddyjskiej, wprowadzają istotne i odrębne różnice teologiczne. Sachkhand, często tłumaczony jako 'Sfera Prawdy' lub 'Siedziba Boga', jest najwyższą sferą duchową, jaką dusza może osiągnąć. Zastępuje ono koncepcję mokszy (wchłonięcia w absolut), znaną z niektórych tradycji indyjskich, i akcentuje nie rozpuszczenie, lecz wieczne istnienie w bezpośredniej, pełnej miłości obecności Boga, przy zachowaniu własnej tożsamości jednostkowej. Jest to stan głębokiego błogostanu, najwyższego zjednoczenia i doskonałej harmonii z Wolą Bożą. W sikhizmie droga ku Sachkhand jest stopniowa, opisana przez różne etapy duchowe, czyli 'Khandy' (sfery duchowego wysiłku), zgodnie z tym, co zawiera Japji Sahib, podstawowy utwór Guru Nanaka. Należą do nich Dharam Khand (sfera prawości), Gyan Khand (sfera wiedzy), Saram Khand (sfera wysiłku) i Karam Khand (sfera łaski lub czynu), z których każda oznacza rosnący poziom duchowego urzeczywistnienia i związku z Boskością. Ponadto konwencjonalne wyobrażenia piekła i nieba jako trwałych miejsc cierpienia lub szczęścia zostają zreinterpretowane. W sikhizmie są one postrzegane jako przejściowe stany bytu lub świadomości, wytworzone przez własne czyny (karmę) i rozwój duchowy. Dusza doświadcza 'piekła' jako stanu oddzielenia od Boga, cierpienia rodzącego się z ego i przywiązania, a 'niebo' jako stanu bliskości i radości płynącej z łączności z Bogiem. Stany te nie są wieczne; odzwierciedlają obecną dojrzałość duchową duszy i umożliwiają dalszy postęp oraz oczyszczenie.",
+      "keyTerms": [
+        "Sachkhand",
+        "Moksza (sikhijska reinterpretacja)",
+        "Wieczne istnienie w obecności Boga",
+        "Tożsamość jednostkowa",
+        "Przejściowe piekło/niebo (stany bytu)",
+        "Japji Sahib",
+        "Dharam Khand",
+        "Gyan Khand",
+        "Saram Khand",
+        "Karam Khand"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q3-1",
+          "type": "multipleChoice",
+          "question": "Co oznacza Sachkhand w sikhizmie?",
+          "options": [
+            "Rozpuszczenie duszy",
+            "Wieczne istnienie w obecności Boga przy zachowaniu tożsamości",
+            "Tymczasowe piekło służące oczyszczeniu",
+            "Sferę reinkarnacji"
+          ],
+          "correctAnswer": "Wieczne istnienie w obecności Boga przy zachowaniu tożsamości",
+          "explanation": "Sachkhand (Sfera Prawdy) zastępuje mokszę: nie jest rozpuszczeniem, lecz wiecznym istnieniem w obecności Boga przy zachowaniu tożsamości."
+        },
+        {
+          "id": "sikhism-q3-2",
+          "type": "trueFalse",
+          "question": "W sikhizmie piekło jest wieczną karą.",
+          "correctAnswer": "false",
+          "explanation": "Piekło i niebo są przejściowymi stanami, wytwarzanymi przez własne czyny i świadomość."
+        },
+        {
+          "id": "sikhism-q3-3",
+          "type": "multipleChoice",
+          "question": "Który z tych terminów NIE jest Khandą (sferą lub etapem duchowym) wymienianą w sikhizmie?",
+          "options": [
+            "Dharam Khand",
+            "Karma Khand",
+            "Sukh Khand",
+            "Gyan Khand"
+          ],
+          "correctAnswer": "Sukh Khand",
+          "explanation": "Khandy obejmują Dharam Khand, Gyan Khand, Saram Khand i Karam Khand. Sukh Khand nie jest wśród nich."
+        },
+        {
+          "id": "sikhism-q3-4",
+          "type": "trueFalse",
+          "question": "Dusze w pełni rozpuszczają swoją tożsamość jednostkową po osiągnięciu Sachkhand.",
+          "correctAnswer": "false",
+          "explanation": "Sachkhand oznacza wieczne istnienie w obecności Boga przy zachowaniu indywidualnej tożsamości."
+        },
+        {
+          "id": "sikhism-q3-5",
+          "type": "multipleChoice",
+          "question": "W którym sikhijskim tekście opisano duchowe Khandy (sfery)?",
+          "options": [
+            "Tylko w Guru Granth Sahib",
+            "Japji Sahib",
+            "Dasam Granth",
+            "Rehat Maryada"
+          ],
+          "correctAnswer": "Japji Sahib",
+          "explanation": "W sikhizmie droga ku Sachkhand jest stopniowa i opisana przez różne etapy duchowe, czyli 'Khandy' (sfery duchowego wysiłku), zawarte w Japji Sahib, podstawowym utworze Guru Nanaka."
+        },
+        {
+          "id": "sikhism-q3-6",
+          "type": "trueFalse",
+          "question": "Doświadczenie 'piekła' przez duszę w sikhizmie jest stanem oddzielenia od Boga.",
+          "correctAnswer": "true",
+          "explanation": "Dusza doświadcza 'piekła' jako stanu oddzielenia od Boga, cierpienia rodzącego się z ego i przywiązania."
+        }
+      ]
+    },
+    {
+      "id": "sikhism-rituals-support",
+      "title": "Sikhijskie obrzędy pogrzebowe i wsparcie wspólnoty",
+      "order": 4,
+      "content": "Sikhijskie obrzędy pogrzebowe mają głęboko duchowy charakter i służą temu, by ułatwić duszy spokojne przejście, a jednocześnie dać pociechę i siłę pogrążonej w żałobie rodzinie. Gdy ktoś zbliża się do śmierci, często praktykuje się, by jeśli jest ochrzczonym sikhem, upił łyk 'amritu' (poświęconej wody), albo po prostu by w jego obecności odczytywano Gurbani (hymny z Guru Granth Sahib, świętego pisma). W tym czasie, podobnie jak po śmierci, nacisk nie leży na płacz, lament ani nadmierną żałobę, które uważa się za wyraz przywiązania i przeszkodę na drodze duszy. Zamiast tego centralne miejsce zajmuje 'kirtan' (śpiewanie Gurbani z oddaniem). Ta święta pieśń celebruje powrót duszy do Waheguru (Boga), zamieniając żal w pogodzenie się i duchowe podniesienie. Ciało zmarłego zwykle się kremuje, co symbolizuje powrót elementów fizycznych do ich źródła. Praktyka ta opiera się na przekonaniu, że ciało jest jedynie tymczasowym naczyniem, a jego powrót do żywiołów pozwala boskiej iskrze, czyli duszy, kontynuować swoją drogę bez przeszkód, zgodnie z wolą Bożą. Prochy rozsypuje się zwykle w rzece lub grzebie, często w prostej ceremonii. Formalny okres żałoby kulminuje w 'Akhand Path', nieprzerwanym, ciągłym odczytaniu całego Guru Granth Sahib, zwykle ukończonym w ciągu 48 godzin. Czytanie wykonują członkowie rodziny lub zawodowi lektorzy i uważa się je za potężny akt oddania, który przynosi duchową zasługę odchodzącej duszy i daje pociechę oraz siłę żyjącym. W tym czasie istotną rolę odgrywa wspólnota (Sangat), zapewniając wsparcie emocjonalne i praktyczne, a tym samym ucieleśniając sikhijską zasadę wspólnotowej solidarności.",
+      "keyTerms": [
+        "Amrit (poświęcona woda)",
+        "Kirtan (śpiew oddania)",
+        "Kremacja",
+        "Boska iskra (dusza)",
+        "Gurbani",
+        "Waheguru",
+        "Akhand Path",
+        "Sangat (wspólnota)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q4-1",
+          "type": "multipleChoice",
+          "question": "Czym jest 'amrit' w sikhijskich obrzędach pogrzebowych?",
+          "options": [
+            "Rodzajem potrawy",
+            "Świętą pieśnią",
+            "Poświęconą wodą",
+            "Pogrzebową szatą"
+          ],
+          "correctAnswer": "Poświęconą wodą",
+          "explanation": "Umierająca osoba upija łyk 'amritu' (poświęconej wody), podczas gdy wybrzmiewają modlitwy."
+        },
+        {
+          "id": "sikhism-q4-2",
+          "type": "trueFalse",
+          "question": "Płacz jest typową praktyką podczas sikhijskich pogrzebów.",
+          "correctAnswer": "false",
+          "explanation": "Zwykle nie towarzyszy temu płacz; zamiast tego 'kirtan' (śpiew oddania) celebruje powrót duszy do domu."
+        },
+        {
+          "id": "sikhism-q4-3",
+          "type": "multipleChoice",
+          "question": "Jaki jest główny cel 'kirtanu' podczas sikhijskich obrzędów pogrzebowych?",
+          "options": [
+            "Wyrażenie skrajnego smutku",
+            "Przywołanie duszy z powrotem",
+            "Celebrowanie powrotu duszy do domu i duchowe podniesienie",
+            "Zrobienie wrażenia na gościach"
+          ],
+          "correctAnswer": "Celebrowanie powrotu duszy do domu i duchowe podniesienie",
+          "explanation": "'Kirtan' (śpiew oddania) celebruje powrót duszy do Waheguru (Boga), zamieniając żal w pogodzenie się i duchowe podniesienie."
+        },
+        {
+          "id": "sikhism-q4-4",
+          "type": "trueFalse",
+          "question": "'Akhand Path' to krótkie, godzinne czytanie Guru Granth Sahib.",
+          "correctAnswer": "false",
+          "explanation": "Formalny okres żałoby kulminuje w 'Akhand Path', nieprzerwanym, ciągłym odczytaniu całego Guru Granth Sahib, zwykle ukończonym w ciągu 48 godzin."
+        },
+        {
+          "id": "sikhism-q4-5",
+          "type": "multipleChoice",
+          "question": "Dlaczego ciało jest kremowane w tradycji sikhijskiej?",
+          "options": [
+            "Aby ukarać duszę",
+            "Aby zapobiec zmartwychwstaniu",
+            "Aby symbolizować powrót elementów fizycznych i uwolnić duszę",
+            "Aby oszczędzić miejsce na cmentarzu"
+          ],
+          "correctAnswer": "Aby symbolizować powrót elementów fizycznych i uwolnić duszę",
+          "explanation": "Praktyka ta opiera się na przekonaniu, że ciało jest jedynie tymczasowym naczyniem, a jego powrót do żywiołów pozwala boskiej iskrze, czyli duszy, kontynuować drogę bez przeszkód, zgodnie z wolą Bożą."
+        },
+        {
+          "id": "sikhism-q4-6",
+          "type": "trueFalse",
+          "question": "Sangat (wspólnota) odgrywa istotną rolę we wspieraniu pogrążonych w żałobie rodzin w sikhizmie.",
+          "correctAnswer": "true",
+          "explanation": "W tym czasie wspólnota (Sangat) odgrywa istotną rolę, zapewniając wsparcie emocjonalne i praktyczne, ucieleśniając sikhijską zasadę wspólnotowej solidarności."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "sikhism-mastery",
+    "title": "Test mistrzowski sikhizmu",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "sikhism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Do czego, według sikhizmu, zdolne są ludzkie narodziny?",
+        "options": [
+          "Osiągnięcia mokszy",
+          "Wykonywania rozbudowanych rytuałów",
+          "Nam simran (pamiętania o Bogu)",
+          "Zgromadzenia wielkiego bogactwa"
+        ],
+        "correctAnswer": "Nam simran (pamiętania o Bogu)",
+        "explanation": "Dusza przechodzi przez 8,4 miliona form życia, zanim osiągnie ludzkie narodziny, jedyną formę zdolną do 'nam simran' (pamiętania o Bogu)."
+      },
+      {
+        "id": "sikhism-mt-q2",
+        "type": "trueFalse",
+        "question": "Sikhizm postrzega śmierć jako zdarzenie złe.",
+        "correctAnswer": "false",
+        "explanation": "Śmierć rozumie się jako wolę Bożą ('hukam'), naturalne przejście, a nie coś z natury dobrego lub złego."
+      },
+      {
+        "id": "sikhism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Co oznacza Sachkhand w sikhizmie?",
+        "options": [
+          "Rozpuszczenie duszy",
+          "Wieczne istnienie w obecności Boga przy zachowaniu tożsamości",
+          "Tymczasowe piekło służące oczyszczeniu",
+          "Sferę reinkarnacji"
+        ],
+        "correctAnswer": "Wieczne istnienie w obecności Boga przy zachowaniu tożsamości",
+        "explanation": "Sachkhand (Sfera Prawdy) zastępuje mokszę: nie jest rozpuszczeniem, lecz wiecznym istnieniem w obecności Boga przy zachowaniu tożsamości."
+      },
+      {
+        "id": "sikhism-mt-q4",
+        "type": "matching",
+        "question": "Dopasuj pojęcie sikhijskie do jego opisu:",
+        "pairs": [
+          {
+            "left": "Hukam",
+            "right": "Wola Boża"
+          },
+          {
+            "left": "Dharam Raj",
+            "right": "Boska sprawiedliwość"
+          },
+          {
+            "left": "Kirtan",
+            "right": "Śpiew oddania"
+          },
+          {
+            "left": "Amrit",
+            "right": "Poświęcona woda"
+          }
+        ],
+        "correctAnswer": [
+          "Hukam",
+          "Wola Boża",
+          "Dharam Raj",
+          "Boska sprawiedliwość",
+          "Kirtan",
+          "Śpiew oddania",
+          "Amrit",
+          "Poświęcona woda"
+        ],
+        "explanation": "To kluczowe terminy sikhijskich wierzeń i praktyk."
+      },
+      {
+        "id": "sikhism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Jaki jest główny skutek wstawiennictwa Guru Nanaka na dworze Yamy dla sikha Guru?",
+        "options": [
+          "Opóźnia sąd o 100 lat",
+          "Zapewnia natychmiastowe odrodzenie",
+          "Przeważa nad całymi życiami zgromadzonej karmy",
+          "Daje dostęp wyłącznie do przejściowych niebios"
+        ],
+        "correctAnswer": "Przeważa nad całymi życiami zgromadzonej karmy",
+        "explanation": "Uważa się, że jego wstawiennictwo przeważa nad całymi życiami zgromadzonej karmy."
+      },
+      {
+        "id": "sikhism-mt-q6",
+        "type": "trueFalse",
+        "question": "Sikhizm postrzega niebo i piekło jako trwałe miejsca fizyczne.",
+        "correctAnswer": "false",
+        "explanation": "Piekło i niebo postrzega się jako przejściowe stany wytworzone przez własne czyny i świadomość, a nie jako trwałe miejsca cierpienia lub szczęścia."
+      },
+      {
+        "id": "sikhism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Która praktyka duchowa uchodzi w sikhizmie za najwyższą w przerywaniu cyklu odrodzeń?",
+        "options": [
+          "Wykonywanie rozbudowanych rytuałów",
+          "Pielgrzymki do świętych miejsc",
+          "Nam Simran (pamiętanie o Imieniu Boga)",
+          "Gromadzenie bogactwa materialnego"
+        ],
+        "correctAnswer": "Nam Simran (pamiętanie o Imieniu Boga)",
+        "explanation": "Praktyka 'nam simran' jest centralna dla sikhijskiego życia duchowego, ponieważ pozwala duszy uwolnić się od cyklu odrodzeń."
+      },
+      {
+        "id": "sikhism-mt-q8",
+        "type": "matching",
+        "question": "Dopasuj sikhijski etap duchowy (Khand) do jego znaczenia:",
+        "pairs": [
+          {
+            "left": "Dharam Khand",
+            "right": "Sfera prawości"
+          },
+          {
+            "left": "Gyan Khand",
+            "right": "Sfera wiedzy"
+          },
+          {
+            "left": "Saram Khand",
+            "right": "Sfera wysiłku"
+          },
+          {
+            "left": "Karam Khand",
+            "right": "Sfera łaski lub czynu"
+          }
+        ],
+        "correctAnswer": [
+          "Dharam Khand",
+          "Sfera prawości",
+          "Gyan Khand",
+          "Sfera wiedzy",
+          "Saram Khand",
+          "Sfera wysiłku",
+          "Karam Khand",
+          "Sfera łaski lub czynu"
+        ],
+        "explanation": "To są duchowe etapy, czyli 'Khandy', opisane w Japji Sahib."
+      }
+    ]
+  }
+}

@@ -1,0 +1,730 @@
+{
+  "id": "greek-underworld",
+  "name": "Gríska undirheimar",
+  "description": "Ferðastu um skuggalega gríska undirheima, sem Hades ræður yfir. Þú siglir yfir Styx, mætir Kerberosi og kynnist ríkjunum sem eru allt frá Asfódelasléttunum til Elýsíons og Tartarusar.",
+  "icon": "owl",
+  "color": "#6A0DAD",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "greek-intro",
+      "title": "Gríska undirheima: Óhjákvæmileg ferð til ríkis Hadesar",
+      "order": 1,
+      "content": "Gríska goðafræðin lýsti lífinu eftir dauðann ekki sem stað dóms í anda abrahamískra trúarbragða, heldur sem skuggalegt og óumflýjanlegt ríki þar sem allar sálir, hver sem verk hans höfðu verið á jörðinni, urðu að fölum og efnislausum skuggum síns fyrra sjálfs. Umskiptin frá lífi til dauða hófust með Þanatosi, persónugervingi dauðans, sem oft var sýndur sem blíður vængjaður ungur maður og var bróðir Hypnosar (svefns). Hlutverk hans var að slíta „silfurstrenginn“ sem tengdi sálina við líkamann, friðsæl athöfn fyrir flesta. Hins vegar beið stríðsmanna sem dóu voldugum endalokum á vígvellinum annar og harðneskjulegri fylgdarmaður: Keres. Þetta voru ógnvekjandi, dökkir andar, sýndir með blóðug klær og vængi, sem nutu ofbeldisfulls dauða og sugu gráðugir blóð hinna deyjandi og drógu sálir þeirra grimmilega til ríkis Hadesar. Þegar sálin hafði skilið við líkamann var hún leidd áfram af Hermesi Sálfylgjara, „sálarleiðsögumanninum“. Hermes, sem var guðlegur sendiboði, sté niður í heim dauðlegra manna til að leiða hina látnu um krókótta stíga og falin hlið sem lágu að bökkum árinnar Styx, en hún var óyfirstíganleg mörk milli heims lifenda og hins víðfeðma og dapurlega konungsríkis hinna dauðu. Þessi fyrsti hluti ferðarinnar undirstrikaði alhliða eðli dauðans: enginn dauðlegur maður, hvorki hetja né alþýðufólk, var undanþeginn því að ganga inn í ríki Hadesar.",
+      "keyTerms": [
+        "Hades",
+        "Þanatos",
+        "Keres",
+        "Hermes Sálfylgjari",
+        "Áin Styx",
+        "Psyche",
+        "Silfurstrengurinn",
+        "Hypnos"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvert var hlutverk Þanatosar?",
+          "options": [
+            "Að leiða sálir",
+            "Að slíta silfurstreng sálarinnar",
+            "Að kvelja hina dánu",
+            "Að gæta hliða Hadesar"
+          ],
+          "correctAnswer": "Að slíta silfurstreng sálarinnar",
+          "explanation": "Dauðinn hófst þegar Þanatos, blíður bróðir svefnsins, sleit silfurstreng sálarinnar."
+        },
+        {
+          "id": "greek-q1-2",
+          "type": "trueFalse",
+          "question": "Gríska lífið eftir dauðann var litríkt og bjart ríki.",
+          "correctAnswer": "false",
+          "explanation": "Gríska goðafræðin málaði lífið eftir dauðann í gráum litum, skuggalegt ríki þar sem hetjur og hugleysingjar urðu jafnt að fölum skuggum síns fyrra sjálfs."
+        },
+        {
+          "id": "greek-q1-3",
+          "type": "multipleChoice",
+          "question": "Hver sá um að leiða hina látnu að ánni Styx?",
+          "options": [
+            "Þanatos",
+            "Karon",
+            "Hermes Sálfylgjari",
+            "Kerberos"
+          ],
+          "correctAnswer": "Hermes Sálfylgjari",
+          "explanation": "Hermes Sálfylgjari leiddi síðan hina látnu að bökkum árinnar Styx, mörkum heims lifenda og dauðra."
+        },
+        {
+          "id": "greek-q1-4",
+          "type": "trueFalse",
+          "question": "Keres voru blíðir andar sem leiddu allar sálir til Hadesar.",
+          "correctAnswer": "false",
+          "explanation": "Fyrir stríðsmenn gat ofbeldisfullur dauði dregið að sér Keres, dökka anda sem nærðust á blóði og drógu sálir til Hadesar."
+        },
+        {
+          "id": "greek-q1-5",
+          "type": "multipleChoice",
+          "question": "Hvað var gríska orðið yfir sálina?",
+          "options": [
+            "Eidolon",
+            "Psyche",
+            "Pneuma",
+            "Soma"
+          ],
+          "correctAnswer": "Psyche",
+          "explanation": "Þegar sálin, eða „psyche“, hafði skilið við líkamann var hún leidd áfram af Hermesi Sálfylgjara."
+        },
+        {
+          "id": "greek-q1-6",
+          "type": "trueFalse",
+          "question": "Þanatos og Hypnos voru bræður í grískri goðafræði.",
+          "correctAnswer": "true",
+          "explanation": "Þanatos, persónugervingur dauðans, var oft sýndur sem blíður vængjaður ungur maður og var bróðir Hypnosar (svefns)."
+        }
+      ]
+    },
+    {
+      "id": "greek-rivers-charon",
+      "title": "Árnar í undirheimum og gjald Karons",
+      "order": 2,
+      "content": "Flókin landfræði undirheimanna var skilgreind af fimm dulúðugum ám, sem hver hafði sérstæða eiginleika og þýðingu. Frægust var áin Styx, sem þýðir bókstaflega „hatur“, dökkur og iðandi straumur sem myndaði meginmörk ríkis Hadesar. Áin var svo heilög og örugg að jafnvel ólympsku guðirnir sóru sína óbrjótandi eiða við vatn hennar, og þeir sem leyfðu sér að rjúfa slíkt heit máttu sæta skelfilegum afleiðingum. Hinum megin Styx, eða í sumum frásögnum við ána Acheron, sem tengd er Styx og nefnd „harmsins á“, var ríki Karons, hins illilega og forna ferjumanns. Með sitt langa, úfna skegg og tætta skikkju var Karon eini ferjumaðurinn sem flutti sálirnar. Þjónusta hans var þó háð ströngu gjaldi: „óbolus“, einn peningur sem var lagður annaðhvort á augu eða í munn hins látna við útfararathafnirnar. Þessi útfararsiður skipti sköpum, því þær ógæfusálir sem komu að bökkunum án tilskilins gjalds voru dæmdar til að reika um hrjóstrugar strendurnar í hundrað ár, sífellt þráandi far, sem var sannarlega kvalafullt hlutskipti. Aðrar mikilvægar ár voru Lete, „gleymskuáin“, en vatn hennar þurrkaði, ef drukkið var af því, út allar minningar um jarðlífið og bauð sumum skuggum dapurlegan frið. Flegeþon, „eldáin“, glóði af bráðnum logum og rann beint í dýpstu gjá Tartarusar og þjónaði sem eldheitt landamæri. Loks var Kókýtos, „harmáin“, sögð mynduð af endalausum tárum og veini hinna fordæmdu og sorgmæddu sála sem voru dæmdar til bakkanna, og bætti þannig við hinum yfirgripsmikla myrkri undirheimanna.",
+      "keyTerms": [
+        "Styx",
+        "Acheron",
+        "Lete",
+        "Flegeþon",
+        "Kókýtos",
+        "Karon",
+        "Óbolus",
+        "Eiður",
+        "Útfararsiður"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q2-1",
+          "type": "multipleChoice",
+          "question": "Hver var tilgangur árinnar Lete?",
+          "options": [
+            "Að brenna sálir",
+            "Að þurrka út minningar dauðlegra manna",
+            "Að ferja sálir yfir",
+            "Að veita græðandi vatn"
+          ],
+          "correctAnswer": "Að þurrka út minningar dauðlegra manna",
+          "explanation": "Lete er gleymskuáin sem þurrkar út minningar dauðlegra manna."
+        },
+        {
+          "id": "greek-q2-2",
+          "type": "trueFalse",
+          "question": "Karon tók við hvers kyns greiðslu fyrir ferðina.",
+          "correctAnswer": "false",
+          "explanation": "Karon krafðist óbolusins síns, peningsins sem greiddi fyrir ferðina."
+        },
+        {
+          "id": "greek-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvaða á sóru guðirnir óbrjótandi eiða við?",
+          "options": [
+            "Acheron",
+            "Lete",
+            "Flegeþon",
+            "Styx"
+          ],
+          "correctAnswer": "Styx",
+          "explanation": "Styx (hatur), áin sem guðirnir sóru óbrjótandi eiða við."
+        },
+        {
+          "id": "greek-q2-4",
+          "type": "trueFalse",
+          "question": "Sálir án óbolus fengu strax far eftir stutta bið.",
+          "correctAnswer": "false",
+          "explanation": "Þeir sem höfðu ekki greitt reikuðu um bakkana í hundrað ár, og þess vegna lögðu Grikkir peninga á augu eða í munn hinna látnu."
+        },
+        {
+          "id": "greek-q2-5",
+          "type": "multipleChoice",
+          "question": "Hvaða á var kölluð „eldáin“?",
+          "options": [
+            "Styx",
+            "Kókýtos",
+            "Flegeþon",
+            "Lete"
+          ],
+          "correctAnswer": "Flegeþon",
+          "explanation": "Flegeþon, „eldáin“, glóði af bráðnum logum og rann beint í dýpstu gjá Tartarusar."
+        },
+        {
+          "id": "greek-q2-6",
+          "type": "trueFalse",
+          "question": "Áin Kókýtos var mynduð af tárum hinna fordæmdu.",
+          "correctAnswer": "true",
+          "explanation": "Loks var Kókýtos, „harmáin“, sögð mynduð af endalausum tárum og veini hinna fordæmdu og sorgmæddu sála sem voru dæmdar til bakkanna."
+        }
+      ]
+    },
+    {
+      "id": "greek-cerberus",
+      "title": "Kerberos: Óbilgjarn vörður hliðanna",
+      "order": 3,
+      "content": "Handan ánna og gjalds ferjumannsins, á þröskuldi sjálfra undirheimanna, stóð hinn ógurlegi vörður: Kerberos. Þessi skrímslislegi þríhöfða hundur, afkvæmi hinna ógnvekjandi risa Týfons og Echidnu (sem einnig ólu Lernu-hýdruna og Kímæruna), var tryggur og ógnvekjandi varðhundur Hadesar. Hlutverk Kerberosar var ekki að koma í veg fyrir komu nýrra sála, því dauðinn var óhjákvæmileg ferð allra dauðlegra manna. Hans stórkostlega verkefni var frekar að tryggja að engin sál, þegar hún hafði verið tekin inn, slyppi aftur til lands lifenda, og öfugt, að koma í veg fyrir að lifandi dauðlegur maður brytist inn á heilagt yfirráðasvæði hinna dauðu án leyfis. Höfuðin þrjú voru ekki eingöngu ógnvekjandi útlit; hvert þeirra bjó yfir sérstökum hæfileika sem gerði honum kleift að skynja fortíð, nútíð og framtíð samtímis. Þessi alvitra vakandi athygli gerði blekkingar ómögulegar, því engin brella eða dulargervi gat sloppið undan skynjun hans. Þótt fáir þyrðu að nálgast bæli hans, tókst enn færri lifandi hetjum að komast framhjá honum. Þekktar hetjur á borð við Órfeif, sem með tónlist sinni gat mildað jafnvel grimmustu dýr, náðu að heilla Kerberos í tímabundinn svefn. Herakles, í tólfta og síðasta verki sínu, mætti hundinum beint og lagði hann undir sig með hreinum líkamlegum styrk, og dró hann um tíma upp á yfirborð jarðar sem sönnun um hetjudáð sína. Þessi sjaldgæfu dæmi undirstrikuðu aðeins yfirburðamátt Kerberosar og óbilandi skuldbindingu hans við vörsluhlutverk sitt, og festu í sessi orðspor hans sem helsta hindrunin fyrir hverri tilraun til að snúa aftur úr greipum dauðans.",
+      "keyTerms": [
+        "Kerberos",
+        "Þríhöfða hundur",
+        "Órfeifur",
+        "Herakles",
+        "Týfon",
+        "Echidna",
+        "Vörður",
+        "Hindrun flótta"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvert var meginhlutverk Kerberosar?",
+          "options": [
+            "Að leiða sálir til Hadesar",
+            "Að koma í veg fyrir að sálir slyppu úr undirheimum",
+            "Að dæma hina dánu",
+            "Að ferja sálir yfir ána"
+          ],
+          "correctAnswer": "Að koma í veg fyrir að sálir slyppu úr undirheimum",
+          "explanation": "Kerberos, þríhöfði hundurinn, gætti hliðanna, ekki til að halda sálum úti heldur til að koma í veg fyrir flótta."
+        },
+        {
+          "id": "greek-q3-2",
+          "type": "trueFalse",
+          "question": "Dauðlegum mönnum tókst auðveldlega að blekkja Kerberos.",
+          "correctAnswer": "false",
+          "explanation": "Hvert höfuð sá fortíð, nútíð og framtíð, sem gerði blekkingar ómögulegar fyrir Kerberos."
+        },
+        {
+          "id": "greek-q3-3",
+          "type": "multipleChoice",
+          "question": "Hverjir voru foreldrar Kerberosar?",
+          "options": [
+            "Hades og Persefóna",
+            "Seifur og Hera",
+            "Týfon og Echidna",
+            "Krónos og Rea"
+          ],
+          "correctAnswer": "Týfon og Echidna",
+          "explanation": "Þessi skrímslislegi þríhöfða hundur var afkvæmi hinna ógnvekjandi risa Týfons og Echidnu."
+        },
+        {
+          "id": "greek-q3-4",
+          "type": "trueFalse",
+          "question": "Meginhlutverk Kerberosar var að koma í veg fyrir að nýjar sálir kæmust inn í undirheima.",
+          "correctAnswer": "false",
+          "explanation": "Hlutverk Kerberosar var ekki að koma í veg fyrir komu nýrra sála... Hans stórkostlega verkefni var frekar að tryggja að engin sál, þegar hún hafði verið tekin inn, slyppi."
+        },
+        {
+          "id": "greek-q3-5",
+          "type": "multipleChoice",
+          "question": "Hvernig sigraði Herakles Kerberos í tólfta verki sínu?",
+          "options": [
+            "Með heillandi tónlist",
+            "Með töfradrykk",
+            "Með hreinum líkamlegum styrk",
+            "Með snjöllum dulargervum"
+          ],
+          "correctAnswer": "Með hreinum líkamlegum styrk",
+          "explanation": "Herakles, í tólfta og síðasta verki sínu, mætti hundinum beint og lagði hann undir sig með hreinum líkamlegum styrk."
+        },
+        {
+          "id": "greek-q3-6",
+          "type": "trueFalse",
+          "question": "Höfuð Kerberosar þriggja gátu séð fortíð, nútíð og framtíð samtímis.",
+          "correctAnswer": "true",
+          "explanation": "Höfuðin þrjú voru ekki eingöngu ógnvekjandi útlit; hvert þeirra bjó yfir sérstökum hæfileika sem gerði honum kleift að skynja fortíð, nútíð og framtíð samtímis."
+        }
+      ]
+    },
+    {
+      "id": "greek-erebus-asphodel",
+      "title": "Erebos og dapurlegu Asfódelasléttur",
+      "order": 4,
+      "content": "Eftir að hafa komist framhjá Kerberosi gengu sálirnar inn í víðfeðmt svæði Erebosar, sem oft var talið ytri forsalur undirheimanna. Þetta dimma, skuggalega svæði var þar sem þeir nýlátnu biðu dóms þriggja undirheimadómara: Mínosar, Rhadamanþusar og Eakosar, sona Seifs, sem vógu lífsbraut þeirra á jörðinni. Auk dómsins þjónaði Erebos einnig sem sorgmætt athvarf fyrir ákveðna flokka sála sem höfðu dáið ótímabærum eða óréttlátum dauðdaga og dvöldu þar um aldur og ævi í dapurlegri rökkurtilveru. Þar voru meðal annars ungbörn sem voru hrifin burt fyrir aldur fram, sjálfsvígsmenn sem höfðu djarflega bundið enda á eigið líf og þeir sem voru teknir af lífi án réttlætis, og örlög þeirra höfðu verið átakanlega skorin stutt. Ríkjandi landslag fyrir flestar sálir voru hinar víðáttumiklu Asfódelasléttur, óendanlega stórt og tilbreytingarlaust sléttlendi þakið fölum og draugalegum asfódelblómum. Hér reikuðu venjulegar sálir, þær sem hvorki voru sérlega dyggðugar né hrikalega illar, stefnulaust um. Þær lifðu sem veikburða og andlaus bergmál síns fyrra sjálfs, án sterkra tilfinninga eða skýrs persónuleika, dæmdar til eilífs grás einhæfis. Tilvera þeirra var sífelld gleymska og þögul örvænting, mikil andstæða við það líf fulla af lífsfjöri sem þær þekktu áður. Hetjan fræga Ódysseifur, í ferð sinni til undirheima í Ódysseifskviðu Hómers, mætti þessum aumkunarverðu skuggum. Til þess að eiga samskipti við þá og fá spádóma varð hann að framkvæma fórnarathöfn, og leyfa skuggunum að drekka fórnarblóðið. Þetta endurvakti stuttlega minningar þeirra og gerði þeim kleift að tala með keim af sínu fyrra sjálfi, sem sýndi glögglega hið mikla tap sjálfsmyndar og lífsþróttar í þessu ríki.",
+      "keyTerms": [
+        "Erebos",
+        "Asfódelasléttur",
+        "Ódysseifur",
+        "Skuggar",
+        "Mínos",
+        "Rhadamanþus",
+        "Eakos",
+        "Dómur",
+        "Ótímabær dauði",
+        "Einhæfi"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q4-1",
+          "type": "multipleChoice",
+          "question": "Hverjir dvöldu í Erebosi?",
+          "options": [
+            "Aðeins hetjur",
+            "Aðeins hinir illu",
+            "Þeir sem dóu fyrir aldur fram",
+            "Guðirnir"
+          ],
+          "correctAnswer": "Þeir sem dóu fyrir aldur fram",
+          "explanation": "Þar dvöldu þeir sem dóu fyrir aldur fram: ungbörn, sjálfsvígsmenn og þeir sem voru teknir af lífi án réttlætis."
+        },
+        {
+          "id": "greek-q4-2",
+          "type": "trueFalse",
+          "question": "Asfódelasléttur voru líflegt paradísarríki.",
+          "correctAnswer": "false",
+          "explanation": "Sálirnar þar lifðu sem veikburða bergmál og vörðu eilífðinni í gráum einhæfisins."
+        },
+        {
+          "id": "greek-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvað þurftu skuggarnir á Asfódelasléttunum að drekka til að muna eftir skynjun lífsins?",
+          "options": [
+            "Vatn úr ánni Lete",
+            "Nektar guðanna",
+            "Fórnarblóð",
+            "Vín"
+          ],
+          "correctAnswer": "Fórnarblóð",
+          "explanation": "Þegar Ódysseifur kom í heimsókn drukku skuggarnir fórnarblóð af mikilli áfergju til að muna stuttlega eftir skynjun lífsins."
+        },
+        {
+          "id": "greek-q4-4",
+          "type": "trueFalse",
+          "question": "Erebos var talinn endanlegur áfangastaður allra sála.",
+          "correctAnswer": "false",
+          "explanation": "Erebos þjónaði sem forsalurinn þar sem sálirnar biðu dóms."
+        },
+        {
+          "id": "greek-q4-5",
+          "type": "multipleChoice",
+          "question": "Hverjir voru þrír undirheimadómararnir?",
+          "options": [
+            "Seifur, Póseidon og Hades",
+            "Mínos, Rhadamanþus og Eakos",
+            "Þanatos, Hypnos og Morfeifur",
+            "Klóþó, Lakesis og Atrópos"
+          ],
+          "correctAnswer": "Mínos, Rhadamanþus og Eakos",
+          "explanation": "Þetta dimma, skuggalega svæði var þar sem þeir nýlátnu biðu dóms þriggja undirheimadómara: Mínosar, Rhadamanþusar og Eakosar, sona Seifs."
+        },
+        {
+          "id": "greek-q4-6",
+          "type": "trueFalse",
+          "question": "Skuggarnir á Asfódelasléttunum héldu fullum persónuleika og tilfinningum sínum.",
+          "correctAnswer": "false",
+          "explanation": "Þeir lifðu sem veikburða og andlaus bergmál síns fyrra sjálfs, án sterkra tilfinninga eða skýrs persónuleika, dæmdir til eilífs grás einhæfis."
+        }
+      ]
+    },
+    {
+      "id": "greek-elysium-tartarus",
+      "title": "Elýsíon og Tartarus: Ríki launa og refsingar",
+      "order": 5,
+      "content": "Þótt Asfódelasléttur hýstu langflestar sálirnar hafði gríski undirheimurinn einnig að geyma ríki sem voru skýrt aðgreind í laun og refsingu. Elýsíon, einnig þekkt sem Elýsísku akrarnir, var sæluríkt paradís sem var ætlað hetjum, afburðadyggðugu fólki og þeim sem guðirnir héldu upp á. Það var ríki eilífs vors, baðað mjúku ljósi, þar sem framliðnar sálir nutu endalausra unaðssemda: veisluhalda, tónlistarleiks, íþróttakeppni og friðsællar hvíldar. Sumar goðsagnir settu Elýsíon við vesturjaðar jarðar, fjarlægt paradís sem sólsetrið snerti, en aðrar staðsettu það djúpt inni í undirheimunum sjálfum, björtum andstæðum við umlykjandi myrkrið. Fyrir hina sannarlega blessuðu og þrisvar fæddu beið enn æðri örlög: Sælueyjarnar. Þetta voru draumkenndar eyjar, langt frá þjáningum mannanna, þar sem þessar einstöku sálir réðu sínu eigin fullkomna paradísarríki og nutu tilveru án hliðstæðu í friði og gleði. Andstæða Elýsíons var Tartarus, dýpsta og myrkasta gjá undirheimanna, sem sökk lengra undir jörðina en Hades sjálfur. Þessi gjá þjónaði sem skelfilegt fangelsi, fyrst og fremst fyrir sigraða Títana, hinar fornu frumgoðmögnur sem höfðu háð stríð við Ólympsguðina, og fyrir hinar hroðalegustu og guðlastandi sálir dauðlegra manna. Refsingarnar í Tartarusi voru eilífar og sniðnar sérstaklega að glæpunum, og endurspegluðu djúpa kosmíska kaldhæðni. Alræmdir íbúar voru meðal annars Tantalos, sem kvaldist eilíflega af óseðjandi hungri og þorsta, þar sem matur og vatn var sífellt rétt utan seilingar. Sísýfos var dæmdur til hins sísýfíska verks að ýta stórum steini upp brekku að eilífu, en hann valt alltaf niður aftur rétt áður en hann náði toppnum. Íxíon, sem leyfði sér að girnast Heru, var bundinn við sífellt snúandi logandi hjól, sem brann og snerist um alla eilífð. Þessar táknrænu þjáningar voru sláandi viðvaranir gegn ofmetnaði og guðlasti og sýndu hinar alvarlegu og eilífu afleiðingar þess að storka guðlegri skipan.",
+      "keyTerms": [
+        "Elýsíon",
+        "Sælueyjarnar",
+        "Tartarus",
+        "Tantalos",
+        "Sísýfos",
+        "Íxíon",
+        "Dyggðugir",
+        "Títanar",
+        "Kosmísk kaldhæðni",
+        "Eilíf refsing"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q5-1",
+          "type": "multipleChoice",
+          "question": "Hverjir fengu inngöngu í Elýsíon?",
+          "options": [
+            "Aðeins hinir illu",
+            "Venjulegar sálir",
+            "Hetjur og dyggðugir",
+            "Títanar"
+          ],
+          "correctAnswer": "Hetjur og dyggðugir",
+          "explanation": "Elýsíon (eða Elýsísku akrarnir) tók á móti hetjum og dyggðugu fólki."
+        },
+        {
+          "id": "greek-q5-2",
+          "type": "trueFalse",
+          "question": "Tartarus var staður tímabundinnar hreinsunar.",
+          "correctAnswer": "false",
+          "explanation": "Tartarus var fangelsi fyrir Títana og verstu sálirnar, með eilífum þjáningum."
+        },
+        {
+          "id": "greek-q5-3",
+          "type": "multipleChoice",
+          "question": "Hver var dæmdur til að ýta steini upp brekku að eilífu í Tartarusi?",
+          "options": [
+            "Tantalos",
+            "Íxíon",
+            "Sísýfos",
+            "Órfeifur"
+          ],
+          "correctAnswer": "Sísýfos",
+          "explanation": "Sísýfos var dæmdur til að ýta steini sínum að eilífu."
+        },
+        {
+          "id": "greek-q5-4",
+          "type": "multipleChoice",
+          "question": "Hvernig var umhverfi Elýsíons?",
+          "options": [
+            "Eldheitt og eyðilegt",
+            "Eilíft myrkur og þögn",
+            "Eilíft vor með leikjum og tónlist",
+            "Völundarhús endalausra ganga"
+          ],
+          "correctAnswer": "Eilíft vor með leikjum og tónlist",
+          "explanation": "Elýsíon (eða Elýsísku akrarnir) tók á móti hetjum og dyggðugu fólki, ríki eilífs vors með leikjum, veislum og tónlist."
+        },
+        {
+          "id": "greek-q5-5",
+          "type": "trueFalse",
+          "question": "Sælueyjarnar voru minni verðlaun en Elýsíon.",
+          "correctAnswer": "false",
+          "explanation": "Hinir sannarlega blessuðu gátu komist til Sælueyjanna og ráðið sínu eigin paradísarríki."
+        },
+        {
+          "id": "greek-q5-6",
+          "type": "trueFalse",
+          "question": "Refsing Tantalosar fól í sér eilíft hungur og þorsta, með mat og vatn rétt utan seilingar.",
+          "correctAnswer": "true",
+          "explanation": "Alræmdir íbúar voru meðal annars Tantalos, sem kvaldist eilíflega af óseðjandi hungri og þorsta, þar sem matur og vatn var sífellt rétt utan seilingar."
+        }
+      ]
+    },
+    {
+      "id": "greek-hades-persephone",
+      "title": "Hades og Persefóna: Valdhafar undirheima",
+      "order": 6,
+      "content": "Gríska undirheimana réð Hades, hinn alvarlegi og óbilgjarni konungur hinna dauðu, og dularfull drottning hans, Persefóna. Hades, einn af þremur miklu ólympsku bræðrunum (ásamt Seifi og Póseidon), dró stystu hálmstrána þegar heiminum var skipt, og hlaut hið ósýnilega ríki sem sitt yfirráðasvæði. Hann var strangur og ósveigjanlegur guð, sem sjaldan yfirgaf dimmt ríki sitt og hafði meiri áhyggjur af því að viðhalda reglu meðal hinna dauðu en að skipta sér af lífi lifenda. Nafn hans varð samheiti yfir ríki hans. Persefóna, glæsileg dóttir Demeter (uppskerugyðjunnar), var numin á brott af Hades og varð að lokum drottning hans. Árleg heimkoma hennar á yfirborðið til að sameinast móður sinni táknaði hringrás árstíðanna og endurnýjun akuryrkjunnar. Sem drottning hafði Persefóna mikið vald í undirheimunum; hennar var oft leitað af dauðlegum mönnum ásamt Hadesi og hún hafði vald yfir skuggunum, og stundum veitti hún jafnvel bænir um endurkomu hinna dánu, eins og sést í goðsögninni um Órfeif. Samband þeirra, sem fæddist af brottnámi, þróaðist að lokum í öfluga samvinnu sem stjórnaði hinu flókna og víðfeðma andlega landslagi hinna dauðu. Stjórn þeirra tryggði að óbreytanleg lögmál dauðans væru í heiðri höfð, hugmynd sem var miðlæg í grískri heimsmynd.",
+      "keyTerms": [
+        "Hades",
+        "Persefóna",
+        "Konungur hinna dauðu",
+        "Drottning undirheima",
+        "Demeter",
+        "Brottnám",
+        "Skipting alheimsins",
+        "Óbreytanleiki dauðans"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q6-1",
+          "type": "multipleChoice",
+          "question": "Hver var konungur hinna dauðu í grískri goðafræði?",
+          "options": [
+            "Seifur",
+            "Póseidon",
+            "Hades",
+            "Þanatos"
+          ],
+          "correctAnswer": "Hades",
+          "explanation": "Gríska undirheima réð Hades, hinn alvarlegi og óbilgjarni konungur hinna dauðu."
+        },
+        {
+          "id": "greek-q6-2",
+          "type": "trueFalse",
+          "question": "Persefóna hafði ekkert vald í undirheimunum.",
+          "correctAnswer": "false",
+          "explanation": "Sem drottning hafði Persefóna mikið vald í undirheimunum; hennar var oft leitað af dauðlegum mönnum ásamt Hadesi og hún hafði vald yfir skuggunum, og veitti stundum bænir um endurkomu hinna dánu."
+        },
+        {
+          "id": "greek-q6-3",
+          "type": "multipleChoice",
+          "question": "Hvað táknaði árleg heimkoma Persefónu á yfirborðið?",
+          "options": [
+            "Komu vetrarins",
+            "Endalok alls lífs",
+            "Hringrás árstíðanna og endurnýjun akuryrkjunnar",
+            "Sigur guðanna yfir Títönunum"
+          ],
+          "correctAnswer": "Hringrás árstíðanna og endurnýjun akuryrkjunnar",
+          "explanation": "Árleg heimkoma hennar á yfirborðið til að sameinast móður sinni táknaði hringrás árstíðanna og endurnýjun akuryrkjunnar."
+        },
+        {
+          "id": "greek-q6-4",
+          "type": "trueFalse",
+          "question": "Hades yfirgaf oft undirheimana til að skipta sér af lífi lifenda.",
+          "correctAnswer": "false",
+          "explanation": "Hann var strangur og ósveigjanlegur guð, sem sjaldan yfirgaf dimmt ríki sitt og hafði meiri áhyggjur af því að viðhalda reglu meðal hinna dauðu en að skipta sér af lífi lifenda."
+        },
+        {
+          "id": "greek-q6-5",
+          "type": "multipleChoice",
+          "question": "Hverjir voru bræður Hadesar þegar alheiminum var skipt?",
+          "options": [
+            "Apollon og Artemis",
+            "Seifur og Póseidon",
+            "Ares og Hefaistos",
+            "Hermes og Díónýsos"
+          ],
+          "correctAnswer": "Seifur og Póseidon",
+          "explanation": "Hades, einn af þremur miklu ólympsku bræðrunum (ásamt Seifi og Póseidon), dró stystu hálmstrána þegar heiminum var skipt."
+        },
+        {
+          "id": "greek-q6-6",
+          "type": "trueFalse",
+          "question": "Persefóna var dóttir Demeter, uppskerugyðjunnar.",
+          "correctAnswer": "true",
+          "explanation": "Persefóna, glæsileg dóttir Demeter (uppskerugyðjunnar), var numin á brott af Hades og varð að lokum drottning hans."
+        }
+      ]
+    },
+    {
+      "id": "greek-return",
+      "title": "Endurkoma dauðlegra manna: Brotið á lögmálum dauðans (stuttlega)",
+      "order": 7,
+      "content": "Þrátt fyrir ógurlega verði undirheimanna og óbreytanleg lögmál hennar er gríska goðafræðin full af sögum um djarfa dauðlega menn sem, gegn öllum líkum, tókst að stíga niður í ríki hinna dauðu og, ótrúlegt en satt, jafnvel að snúa aftur. Þessar ferðir voru þó fullar af hættum og enduðu oft með blendinni velgengni eða hörmulegum mistökum, og þjónuðu sem áhrifamiklar varúðarsögur um óhagganleika ríkis dauðans. Ein átakanlegasta sagan er um Órfeif, hinn goðsagnakennda tónlistarmann. Eftir að eiginkona hans, hin elskaða Evridíke, lést af snákabiti, tók Órfeifur sig til og hélt djarflega til undirheima. Lýra hans, leikin af óviðjafnanlegri snilld og sorg, heillaði jafnvel hin óbilgjörnu hjörtu Hadesar og Persefónu. Hrærð af tónlistinni féllust þau á að láta Evridíke lausa með einu ströngu skilyrði: Þegar Órfeifur gengi upp úr undirheimunum mætti hann ekki líta við eiginkonu sinni fyrr en þau væru bæði komin í ljós efri heimsins. Í augnabliki kvíða og ótta, rétt þegar hann nálgaðist þröskuld heims lifenda, leit Órfeifur við og Evridíke var samstundis hrifin burt og var dæmd til að dvelja meðal skuggana að eilífu. Þessi harmleikur undirstrikaði kröftuglega að lögmál dauðans, þegar þau hafa verið kölluð fram, verða ekki að fullu afturkölluð né höfð að engu án alvarlegra afleiðinga. Annar hetja sem stuttlega braut gegn dauðanum var Herakles, sem í tólfta verki sínu var falið að flytja Kerberos upp á yfirborð jarðar. Hann náði því með hreinum styrk og guðlegri velvild, en skilaði skepnunni þó umsvifalaust aftur. Þessar frásagnir, þótt þær sýndu einstaka getu hetjanna, styrktu að lokum hinn djúpa endanleika dauðans í grískri heimsmynd og sýndu að jafnvel guðleg íhlutun fylgdi oft þungt verð eða ströng skilyrði.",
+      "keyTerms": [
+        "Órfeifur",
+        "Evridíke",
+        "Hades",
+        "Persefóna",
+        "Lögmál undirheima",
+        "Herakles",
+        "Varúðarsaga",
+        "Endanleiki dauðans"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q7-1",
+          "type": "multipleChoice",
+          "question": "Hvert var skilyrðið fyrir því að Evridíke fengi að fara úr undirheimunum?",
+          "options": [
+            "Órfeifur mátti aldrei tala aftur",
+            "Órfeifur mátti ekki líta við á leiðinni upp",
+            "Órfeifur þurfti að fórna guði",
+            "Órfeifur þurfti að sigra Hades í einvígi"
+          ],
+          "correctAnswer": "Órfeifur mátti ekki líta við á leiðinni upp",
+          "explanation": "Þau féllust á að láta hana lausa með einu skilyrði: hann mætti ekki líta við á leiðinni upp."
+        },
+        {
+          "id": "greek-q7-2",
+          "type": "trueFalse",
+          "question": "Órfeifur tókst að koma Evridíke aftur úr undirheimunum.",
+          "correctAnswer": "false",
+          "explanation": "Efi hans á þröskuldinum dæmdi eiginkonu hans til að dvelja meðal skuggana að eilífu."
+        },
+        {
+          "id": "greek-q7-3",
+          "type": "multipleChoice",
+          "question": "Hvaða hetja var falið að flytja Kerberos upp á yfirborð jarðar?",
+          "options": [
+            "Ódysseifur",
+            "Perseifur",
+            "Herakles",
+            "Jason"
+          ],
+          "correctAnswer": "Herakles",
+          "explanation": "Annar hetja sem stuttlega braut gegn dauðanum var Herakles, sem í tólfta verki sínu var falið að flytja Kerberos upp á yfirborð jarðar."
+        },
+        {
+          "id": "greek-q7-4",
+          "type": "trueFalse",
+          "question": "Sögur af dauðlegum mönnum sem sneru aftur úr undirheimunum sýna að auðvelt var að komast fram hjá lögmálum dauðans.",
+          "correctAnswer": "false",
+          "explanation": "Þessar ferðir voru þó fullar af hættum og enduðu oft með blendinni velgengni eða hörmulegum mistökum, og þjónuðu sem áhrifamiklar varúðarsögur um óhagganleika ríkis dauðans."
+        },
+        {
+          "id": "greek-q7-5",
+          "type": "multipleChoice",
+          "question": "Hvað heillaði Hades og Persefónu til að láta Evridíke lausa?",
+          "options": [
+            "Líkamlegur styrkur Órfeifs",
+            "Guðleg skipun frá Seifi",
+            "Tónlist og sorg Órfeifs",
+            "Töfradrykkur"
+          ],
+          "correctAnswer": "Tónlist og sorg Órfeifs",
+          "explanation": "Lýra hans, leikin af óviðjafnanlegri snilld og sorg, heillaði jafnvel hin óbilgjörnu hjörtu Hadesar og Persefónu."
+        },
+        {
+          "id": "greek-q7-6",
+          "type": "trueFalse",
+          "question": "Herakles hélt Kerberosi á yfirborði jarðar eftir að hafa náð honum.",
+          "correctAnswer": "false",
+          "explanation": "Hann náði því með hreinum styrk og guðlegri velvild, en skilaði skepnunni þó umsvifalaust aftur."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "greek-mastery",
+    "title": "Próf um gríska undirheima",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "greek-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvaða á í grísku undirheimunum tengdist gleymsku?",
+        "options": [
+          "Styx",
+          "Acheron",
+          "Lete",
+          "Flegeþon"
+        ],
+        "correctAnswer": "Lete",
+        "explanation": "Lete er gleymskuáin sem þurrkar út minningar dauðlegra manna."
+      },
+      {
+        "id": "greek-mt-q2",
+        "type": "trueFalse",
+        "question": "Kerberos gætti hliða undirheimanna til að koma í veg fyrir að sálir kæmust þangað inn.",
+        "correctAnswer": "false",
+        "explanation": "Kerberos gætti hliðanna, ekki til að halda sálum úti heldur til að koma í veg fyrir flótta."
+      },
+      {
+        "id": "greek-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hvar reikuðu venjulegar sálir í endalausu einhæfi?",
+        "options": [
+          "Elýsíon",
+          "Tartarus",
+          "Asfódelasléttur",
+          "Sælueyjarnar"
+        ],
+        "correctAnswer": "Asfódelasléttur",
+        "explanation": "Asfódelasléttur náðu endalaust út... þar sem venjulegar sálir reikuðu."
+      },
+      {
+        "id": "greek-mt-q4",
+        "type": "matching",
+        "question": "Paraðu saman persónu eða stað í grísku undirheimunum og lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Karon",
+            "right": "Ferjumaður hinna dauðu"
+          },
+          {
+            "left": "Elýsíon",
+            "right": "Paradís fyrir hetjur og dyggðuga"
+          },
+          {
+            "left": "Tartarus",
+            "right": "Fangelsi fyrir Títana og verstu sálirnar"
+          },
+          {
+            "left": "Þanatos",
+            "right": "Dauðaguð, bróðir svefnsins"
+          }
+        ],
+        "correctAnswer": [
+          "Karon",
+          "Ferjumaður hinna dauðu",
+          "Elýsíon",
+          "Paradís fyrir hetjur og dyggðuga",
+          "Tartarus",
+          "Fangelsi fyrir Títana og verstu sálirnar",
+          "Þanatos",
+          "Dauðaguð, bróðir svefnsins"
+        ],
+        "explanation": "Þetta eru lykilpersónur og -staðir í grísku undirheimunum."
+      },
+      {
+        "id": "greek-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hverjir voru Keres?",
+        "options": [
+          "Blíðir svefnandar",
+          "Dökkir andar sem nærðust á blóði og drógu sálir til Hadesar",
+          "Guðlegir sendiboðar",
+          "Verðir árinnar Styx"
+        ],
+        "correctAnswer": "Dökkir andar sem nærðust á blóði og drógu sálir til Hadesar",
+        "explanation": "Fyrir stríðsmenn gat ofbeldisfullur dauði dregið að sér Keres, dökka anda sem nærðust á blóði og drógu sálir til Hadesar."
+      },
+      {
+        "id": "greek-mt-q6",
+        "type": "trueFalse",
+        "question": "Allar sálir í grísku lífi eftir dauðann héldu fullum minningum og persónuleika.",
+        "correctAnswer": "false",
+        "explanation": "Gríska goðafræðin lýsti lífinu eftir dauðann sem skuggalegu ríki þar sem allar sálir, hetjur og alþýðufólk jafnt, urðu að fölum skuggum síns fyrra sjálfs."
+      },
+      {
+        "id": "greek-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hvert var umsamið gjald fyrir ferjuþjónustu Karons?",
+        "options": [
+          "Gimsteinn",
+          "Fórn",
+          "Óbolus",
+          "Hárlokkur"
+        ],
+        "correctAnswer": "Óbolus",
+        "explanation": "Karon, hinn illilegi ferjumaður, krafðist „óbolusar“, peningsins sem greiddi fyrir ferðina."
+      },
+      {
+        "id": "greek-mt-q8",
+        "type": "matching",
+        "question": "Paraðu saman á undirheimanna og einkenni hennar:",
+        "pairs": [
+          {
+            "left": "Acheron",
+            "right": "Harmur"
+          },
+          {
+            "left": "Flegeþon",
+            "right": "Eldur"
+          },
+          {
+            "left": "Kókýtos",
+            "right": "Harmatölur"
+          },
+          {
+            "left": "Styx",
+            "right": "Hatur; þar sem guðirnir sóru eiða"
+          }
+        ],
+        "correctAnswer": [
+          "Acheron",
+          "Harmur",
+          "Flegeþon",
+          "Eldur",
+          "Kókýtos",
+          "Harmatölur",
+          "Styx",
+          "Hatur; þar sem guðirnir sóru eiða"
+        ],
+        "explanation": "Þetta eru fimm ár undirheimanna og merkingar þeirra."
+      },
+      {
+        "id": "greek-mt-q9",
+        "type": "multipleChoice",
+        "question": "Hver var drottning undirheima, numin á brott af Hadesi?",
+        "options": [
+          "Hera",
+          "Demeter",
+          "Persefóna",
+          "Afródíta"
+        ],
+        "correctAnswer": "Persefóna",
+        "explanation": "Persefóna, glæsileg dóttir Demeter (uppskerugyðjunnar), var numin á brott af Hades og varð að lokum drottning hans."
+      },
+      {
+        "id": "greek-mt-q10",
+        "type": "trueFalse",
+        "question": "Órfeifur tókst að fá Evridíke varanlega aftur úr undirheimunum.",
+        "correctAnswer": "false",
+        "explanation": "Efi hans á þröskuldinum dæmdi eiginkonu hans til að dvelja meðal skuggana að eilífu."
+      }
+    ]
+  }
+}

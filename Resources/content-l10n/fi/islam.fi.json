@@ -1,0 +1,623 @@
+{
+  "id": "islam",
+  "name": "Islam",
+  "description": "Tutustu kuoleman matkan tarkkaan ja yksityiskohtaiseen karttaan islamissa: Kuoleman enkelistä hautaan, viimeiseen hetkeen ja As-Siratin ylitykseen Jannahiin tai Jahannamiin.",
+  "icon": "star_and_crescent",
+  "color": "#009000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "islam-intro",
+      "title": "Islam: Näkymättömän tarkka kartta ja Kuoleman enkeli",
+      "order": 1,
+      "content": "Islamilainen eskatologia eli käsitys maailman lopusta ja tuonpuoleisesta tarjoaa erittäin monimutkaisen ja tarkkaan kuvatun kartan kuoleman jälkeisestä matkasta. Jokainen vaihe sielun erkaantumisen hetkestä iankaikkiseen asuinsijaan on kuvattu huolellisesti islamin perustekstien, Pyhän Koraanin, Allahin suoran sanan, ja profeetta Muhammedin (rauha hänelle) sanojen ja perinteiden eli hadithien pohjalta. Kun maallisen elämän viimeiset hetket lähestyvät, kuoleva ihminen saa syvän näkymän lähestyvään kohtaloonsa. Tässä ratkaisevassa hetkessä ilmestyy Asrail, pelottava Kuoleman enkeli, jota kutsutaan myös nimellä Malak al-Mawt. Asrailin olemus heijastaa kuolevan hengellistä tilaa. Hurskaille hän ilmestyy kauniina, rauhallisena ja lohdullisena, kun taas jumalattomille hän saa kauhistuttavan ja vastenmielisen muodon. Hurskaan uskovan sielua Asrail poistaa äärimmäisen hellästi, ja sen vertauskuvana on vesipisara, joka valuu vesipussista, tai hius, joka vedetään taikinasta. Tämä kivuton lähtö kuvastaa jumalallista armoa ja hyväksyntää. Jumalattomien kohdalla sielun poistaminen kuvataan puolestaan väkivaltaiseksi ja tuskalliseksi, kuin piikikkään oksan vetämistä märän villan läpi. Se kuvastaa sielun syvää vastahakoisuutta ja elämän seurauksia, kun sitä on vietetty kapinoiden jumalallisia käskyjä vastaan. Tämä ensikohtaaminen luo sävyn sielun myöhemmille kokemuksille tuonpuoleisessa ja korostaa maallisten tekojen ja uskomusten välitöntä ja syvällistä vaikutusta.",
+      "keyTerms": [
+        "Asrail (Malak al-Mawt)",
+        "Koraani",
+        "Hadith",
+        "Eskatologia",
+        "Sielun poistaminen",
+        "Hurskaat",
+        "Jumalattomat"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q1-1",
+          "type": "multipleChoice",
+          "question": "Mikä on Asrailin tehtävä islamilaisessa uskossa?",
+          "options": [
+            "Luomisen enkeli",
+            "Kuoleman enkeli",
+            "Armon enkeli",
+            "Tuomion enkeli"
+          ],
+          "correctAnswer": "Kuoleman enkeli",
+          "explanation": "Asrail tunnetaan islamilaisessa perinteessä Kuoleman enkelinä."
+        },
+        {
+          "id": "islam-q1-2",
+          "type": "multipleChoice",
+          "question": "Miltä Asrail näyttää hurskaalle kuolevalle?",
+          "options": [
+            "Kauhistuttavalta ja vastenmieliseltä",
+            "Kauniilta ja rauhalliselta",
+            "Sokaisevana valona",
+            "Näkymättömänä"
+          ],
+          "correctAnswer": "Kauniilta ja rauhalliselta",
+          "explanation": "Hurskaille Asrail ilmestyy kauniina, rauhallisena ja lohdullisena."
+        },
+        {
+          "id": "islam-q1-3",
+          "type": "multipleChoice",
+          "question": "Miten sielun poistaminen kuvataan jumalattomille?",
+          "options": [
+            "Kuin vettä vesipussista",
+            "Kuin hius taikinasta",
+            "Kuin piikikäs oksa märän villan läpi",
+            "Kuin lempeä tuulenvire"
+          ],
+          "correctAnswer": "Kuin piikikäs oksa märän villan läpi",
+          "explanation": "Jumalattomien kohdalla sielun poistaminen kuvataan väkivaltaiseksi ja tuskalliseksi, kuin piikikkään oksan vetämiseksi märän villan läpi."
+        },
+        {
+          "id": "islam-q1-4",
+          "type": "trueFalse",
+          "question": "Islamilaisesta eskatologiasta puuttuvat yksityiskohtaiset kuvaukset tuonpuoleisesta.",
+          "correctAnswer": "false",
+          "explanation": "Islamilainen eskatologia tarjoaa ehkä kaikista yksityiskohtaisimman kartan kuoleman matkasta, joka on kuvattu tarkasti Koraanissa ja hadithissa."
+        },
+        {
+          "id": "islam-q1-5",
+          "type": "trueFalse",
+          "question": "Kuoleva ihminen saa näkymän lähestyvään kohtaloonsa.",
+          "correctAnswer": "true",
+          "explanation": "Kun maallisen elämän viimeiset hetket lähestyvät, kuoleva ihminen saa syvän näkymän lähestyvään kohtaloonsa."
+        },
+        {
+          "id": "islam-q1-6",
+          "type": "trueFalse",
+          "question": "Asrailin muoto on sama kaikille kuoleville.",
+          "correctAnswer": "false",
+          "explanation": "Asrailin muoto heijastaa kuolevan hengellistä tilaa: hurskaille kaunis, jumalattomille kauhistuttava."
+        }
+      ]
+    },
+    {
+      "id": "islam-ascension",
+      "title": "Nousu ja haudan koettelemus (Barzakh)",
+      "order": 2,
+      "content": "Heti sielun poistamisen jälkeen sielu lähtee taivaalliselle matkalle ja nousee seitsemän taivaan kerrosten läpi. Jokainen taivas on oma jumalallisen luomisen todellisuutensa. Hurskaiden sielujen, jotka ovat puhtaita ja tehneet hyviä tekoja, kohdalla kunkin taivaan portit aukeavat helposti enkelten tervehdysten ja rukousten saattamina. Matka on nopea ja rauhallinen, ja se päättyy väliaikaiseen lepopaikkaan korkeimmissa taivaissa. Joskus sielut myös palautetaan hautoihinsa odottamaan Tuomion päivää, mutta silloin ne ovat mukavuudessa. Jumalattomien sielujen kohtaamana on sen sijaan välitön ja murskaava torjunta. Taivaan portit pysyvät suljettuina, ja sielut paiskataan takaisin maan päälle, eikä niille sallita pääsyä taivaallisiin piireihin. Palattuaan maan päälle alkaa kuoleman jälkeisen elämän uusi vaihe haudassa, jota kutsutaan Barzakhiksi. Tämä jakso, jota käännetään usein ”väliseinäksi” tai ”välitilaksi”, on siirtymätila kuoleman ja lopullisen ylösnousemuksen välillä. Vainaja säilyttää tietynlaisen tietoisen tajunnan, vaikka hänet on haudattu, ja hän kykenee kuulemaan surijoiden poistuvat askeleet. Pian sen jälkeen kaksi pelottavaa ja vaikuttavaa enkeliä, Munkar ja Nakir, joilla on kauhistuttavat kasvot ja ukkosen kaltainen ääni, saapuvat hautaan. He esittävät kolme keskeistä ja perustavaa kysymystä, joiden vastaukset määräävät välittömästi sielun kohtalon Barzakhissa: ”Kuka on Herrasi?”, ”Mikä on uskontosi?” ja ”Kuka on profeettasi?” Hurskas uskova vastaa uskonsa ja tekojensa voimin varmasti: ”Allah on Herrani, islam on uskontoni ja Muhammed on profeettani.” Hänen hautansa laajenee sitten ihmeen kaupalla tilavaksi ja täyttyy jumalallisesta valosta. Taivaallisten tuulien tuoksu täyttää sen, ja se muuttuu rauhalliseksi puutarhaksi ylösnousemukseen asti. Jumalattomille, jotka eivät kykene antamaan oikeita vastauksia uskon puutteen tai teeskentelyn vuoksi, hauta puristuu väkivaltaisesti kasaan. Se murskaa kylkiluut yhteen ja täyttyy tukahduttavalla pimeydellä ja polttavalla kuumuudella, ja siitä tulee tuskallinen esinäytös helvetin tulen suuremmalle kidutukselle. Haudan koettelemus korostaa vastuullisuuden välittömyyttä ja sitä, kuinka suuri merkitys ydinuskomuksilla ja teoilla on islamissa.",
+      "keyTerms": [
+        "Seitsemän taivasta",
+        "Barzakh",
+        "Munkar ja Nakir",
+        "Haudan kidutus",
+        "Haudan lohtu",
+        "Qiyamah (ylösnousemus)"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q2-1",
+          "type": "multipleChoice",
+          "question": "Mikä on Barzakh islamilaisessa uskossa?",
+          "options": [
+            "Silta helvetin yllä",
+            "Kuoleman enkeli",
+            "Väliseinä kuoleman ja ylösnousemuksen välillä",
+            "Paratiisi sieluille"
+          ],
+          "correctAnswer": "Väliseinä kuoleman ja ylösnousemuksen välillä",
+          "explanation": "Haudassa alkaa Barzakh, väliseinä kuoleman ja ylösnousemuksen välillä."
+        },
+        {
+          "id": "islam-q2-2",
+          "type": "multipleChoice",
+          "question": "Mitä jumalattomien haudalle tapahtuu Munkarin ja Nakirin kysymysten jälkeen?",
+          "options": [
+            "Se laajenee ja täyttyy valolla",
+            "Siitä tulee kaunis puutarha",
+            "Se puristuu väkivaltaisesti kasaan ja täyttyy pimeydellä ja kuumuudella",
+            "Se pysyy muuttumattomana"
+          ],
+          "correctAnswer": "Se puristuu väkivaltaisesti kasaan ja täyttyy pimeydellä ja kuumuudella",
+          "explanation": "Jumalattomien haudan uskotaan puristuvan väkivaltaisesti kasaan ja täyttyvän tukahduttavalla pimeydellä ja polttavalla kuumuudella, mikä on tuskallinen esinäytös helvetin tulen kidutukselle."
+        },
+        {
+          "id": "islam-q2-3",
+          "type": "multipleChoice",
+          "question": "Mitä hurskaiden sieluille tapahtuu taivaallisella matkalla?",
+          "options": [
+            "Ne torjutaan jokaisessa taivaassa",
+            "Kunkin taivaan portit aukeavat helposti enkelten tervehdysten saattamina",
+            "Ne jäävät maan päälle",
+            "Ne menevät välittömästi helvettiin"
+          ],
+          "correctAnswer": "Kunkin taivaan portit aukeavat helposti enkelten tervehdysten saattamina",
+          "explanation": "Hurskaiden sielujen kohdalla kunkin taivaan portit aukeavat helposti, enkelten tervehdysten ja rukousten saattamina."
+        },
+        {
+          "id": "islam-q2-4",
+          "type": "trueFalse",
+          "question": "Munkar ja Nakir ovat enkeleitä, jotka puolustavat hurskaita haudassa.",
+          "correctAnswer": "false",
+          "explanation": "Munkar ja Nakir ovat pelottavia enkeleitä, jotka esittävät kolme kysymystä ratkaistakseen välittömän kohtalon."
+        },
+        {
+          "id": "islam-q2-5",
+          "type": "trueFalse",
+          "question": "Vainaja kuulee surijoidensa poistuvat askeleet.",
+          "correctAnswer": "true",
+          "explanation": "Vainaja säilyttää tietoisen tajunnan, vaikka hänet on haudattu, ja hän kykenee kuulemaan surijoidensa poistuvat askeleet."
+        },
+        {
+          "id": "islam-q2-6",
+          "type": "trueFalse",
+          "question": "Jumalattomat otetaan taivaaseen nousunsa aikana vastaan.",
+          "correctAnswer": "false",
+          "explanation": "Jumalattomat kohtaavat välittömän ja murskaavan torjunnan: taivaan portit pysyvät suljettuina ja heidät paiskataan takaisin maan päälle."
+        }
+      ]
+    },
+    {
+      "id": "islam-final-hour",
+      "title": "Viimeinen hetki: kosmiset mullistukset ja ylösnousemus",
+      "order": 3,
+      "content": "Viimeisen hetken (Yawm al-Qiyamah), ylösnousemuksen päivän, saapumista ennustaa joukko ennennäkemättömiä ja mullistavia kosmisia merkkejä, kuten islamilaisissa profetioissa on kerrottu. Näihin merkkeihin kuuluvat suuret tapahtumat, kuten auringon nousu lännestä, Dajjalin (antikristuksen) ilmestyminen, profeetta Jeesuksen (Isan) paluu, Gogin ja Magogin (Yajuj ja Majuj) esiintyminen sekä imaami Mahdin tuleminen. Viimeisen hetken lopullinen laukaisija on suuren enkelin Israfilin, yhden neljästä arkkienkelistä, puhaltama torvi (Sur). Israfil puhaltaa torveen kahdesti. Ensimmäinen pasuuna on kauhistuttava ja korvia huumaava. Se saa jokaisen elävän olennon, ihmiset, eläimet ja enkelit mukaan lukien, kuolemaan välittömästi, ja koko luomakunta päättyy. Tuntemattoman pituisen ajan kuluttua Israfil puhaltaa torveen toisen kerran, ja se merkitsee ihmeellistä ylösnousemusta. Tällöin ihmiskunta nousee hautoistaan alastomana ja ympärileikkaamattomana, juuri sellaisena kuin syntyessään, ja sitä ajaa vastustamaton halu kiirehtiä Kokoontumisen tasangolle (Yawm al-Hashr). Tämä laaja, tasainen alue, jolla ei ole suojaa eikä turvapaikkaa, on näyttämö kaikkien sielujen ensimmäiselle kokoontumiselle Aadamista viimeiseen ihmiseen asti. Aurinko, joka on aiemmin noussut lännestä, laskeutuu vain mailin päähän pään yläpuolelle, ja kuumuus kiihtyy käsittämättömän suureksi. Ihmiset uppoavat omaan hikeensä, ja sen syvyys on suhteessa kertyneisiin syntiin. Hurskaat uskovat löytävät kuitenkin ihmeellisen varjon Allahin mahtavan valtaistuimen alta, ja kuumuus ei heitä kosketa. Odotusaika tällä tasangolla voi kestää käsittämättömän pitkään. Joidenkin kertomusten mukaan se voi kestää jopa 50 000 vuotta. Tänä aikana ihmiskunta kärsii suurta hätää ja ahdistusta ja kaipaa tilitystilaisuuden alkamista sekä profeetta Muhammedin (rauha hänelle) esirukousta.",
+      "keyTerms": [
+        "Viimeinen hetki (Yawm al-Qiyamah)",
+        "Israfil",
+        "Torvi (Sur)",
+        "Kokoontumisen tasanko (Yawm al-Hashr)",
+        "Allahin valtaistuin",
+        "Dajjal",
+        "Imaam Mahdi",
+        "Gog ja Magog",
+        "Esirukous"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q3-1",
+          "type": "multipleChoice",
+          "question": "Mikä taivaankappaleiden tapahtuma edeltää viimeistä hetkeä islamissa?",
+          "options": [
+            "Kuun muuttuminen siniseksi",
+            "Auringon nouseminen lännestä",
+            "Uuden tähden ilmestyminen",
+            "Komeetan törmäys maahan"
+          ],
+          "correctAnswer": "Auringon nouseminen lännestä",
+          "explanation": "Viimeistä hetkeä edeltävät kosmiset merkit, joihin kuuluu auringon nouseminen lännestä."
+        },
+        {
+          "id": "islam-q3-2",
+          "type": "multipleChoice",
+          "question": "Kuka puhaltaa torveen viimeisen hetken ja ylösnousemuksen alkamiseksi?",
+          "options": [
+            "Jibril",
+            "Mikaʼil",
+            "Asrail",
+            "Israfil"
+          ],
+          "correctAnswer": "Israfil",
+          "explanation": "Israfil puhaltaa torveen, jolloin koko luomakunta kuolee ja herää sitten taas eloon."
+        },
+        {
+          "id": "islam-q3-3",
+          "type": "multipleChoice",
+          "question": "Miten ihmiset nousevat hautoistaan ylösnousemuksessa?",
+          "options": [
+            "Täysin puettuina hautavaatteisiinsa",
+            "Henkinä ilman ruumista",
+            "Alastomina ja ympärileikkaamattomina, juuri kuten syntyessään",
+            "Kirkastetuissa ruumiissa"
+          ],
+          "correctAnswer": "Alastomina ja ympärileikkaamattomina, juuri kuten syntyessään",
+          "explanation": "Ihmiskunta nousee hautoistaan alastomana ja ympärileikkaamattomana, juuri sellaisena kuin syntyessään."
+        },
+        {
+          "id": "islam-q3-4",
+          "type": "trueFalse",
+          "question": "Odotusaika Kokoontumisen tasangolla on kaikille lyhyt.",
+          "correctAnswer": "false",
+          "explanation": "Odotusaika tasangolla pitenee, ja joidenkin kertomusten mukaan se voi kestää jopa 50 000 vuotta."
+        },
+        {
+          "id": "islam-q3-5",
+          "type": "trueFalse",
+          "question": "Hurskaat uskovat löytävät varjon Allahin valtaistuimen alta Kokoontumisen tasangolla.",
+          "correctAnswer": "true",
+          "explanation": "Hurskaat uskovat löytävät ihmeellisen varjon Allahin mahtavan valtaistuimen alta, suojassa polttavalta kuumuudelta."
+        },
+        {
+          "id": "islam-q3-6",
+          "type": "trueFalse",
+          "question": "Hiki Kokoontumisen tasangolla on kaikille yhtä syvää.",
+          "correctAnswer": "false",
+          "explanation": "Ihmiset uppoavat omaan hikeensä, ja sen syvyys on suhteessa kertyneisiin syntiin."
+        }
+      ]
+    },
+    {
+      "id": "islam-judgment",
+      "title": "Tuomion päivä: tilitys ja esirukous",
+      "order": 4,
+      "content": "Kokoontumisen tasangolla odotuksen jälkeen alkaa tuomion päivä (Yawm al-Hisab), jolloin jokaisen sielun teot tilitetään tarkasti. Prosessi alkaa Tekojen kirjan esittämisellä. Se on täydellinen tallenne jokaisesta ajatuksesta, sanasta ja teosta maallisen elämän aikana. Hurskaat saavat kirjansa oikeaan käteensä, ja se on heidän menestyksensä ja Allahin hyväksynnän merkki. Jumalattomat saavat kirjansa vasempaan käteensä tai selkänsä takaa, ja se symboloi heidän tuomitsemistaan ja katumustaan. Sen jälkeen teot punnitaan mahtavassa vaa’assa (Mizan). Se on jumalallinen laite, joka mittaa tarkasti hyvien ja pahojen tekojen painon. Jopa pienimmän atomin painon verran hyvää tai pahaa otetaan huomioon. Vaa’an tasapaino ratkaisee sielun lopullisen kohteen. Tämän prosessin keskiössä on esirukouksen käsite (Shafaʼah). Allah on lopullinen tuomari, mutta profeetta Muhammed (rauha hänelle) saa tänä päivänä ”suuren esirukouksen” (Shafaʼah al-Kubra). Hän rukoilee yhteisönsä (Ummahn) puolesta, jotta tuomio etenisi nopeammin ja hän pyytäisi heidän syntiensä anteeksiantoa. Muutkin profeetat, marttyyrit ja hurskaat ihmiset voivat saada luvan rukoilla niiden puolesta, joita he tuntevat, mutta vain Allahin nimenomaisella luvalla. Esirukous on todiste Allahin armosta ja profeetta Muhammedin korkeasta asemasta. Tuomion päivä on syvän totuuden ja oikeudenmukaisuuden päivä, jolloin kenellekään ei tehdä vääryyttä ja jokainen teko saa oikeutetun palkkionsa ennen lopullista siirtymistä joko iankaikkiseen autuuteen tai iankaikkiseen kidutukseen.",
+      "keyTerms": [
+        "Tuomion päivä (Yawm al-Hisab)",
+        "Tekojen kirja",
+        "Vaaka (Mizan)",
+        "Esirukous (Shafaʼah)",
+        "Shafaʼah al-Kubra",
+        "Ummah",
+        "Tilitys"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q4-1",
+          "type": "multipleChoice",
+          "question": "Mikä on Mizan islamilaisessa uskossa?",
+          "options": [
+            "Eräs ruoka Jannahissa",
+            "Vaaka, jolla teot punnitaan",
+            "Helvetin taso",
+            "Enkeli"
+          ],
+          "correctAnswer": "Vaaka, jolla teot punnitaan",
+          "explanation": "Teot punnitaan mahtavassa vaa’assa (Mizan), jumalallisessa laitteessa, joka mittaa tarkasti hyvien ja pahojen tekojen painon."
+        },
+        {
+          "id": "islam-q4-2",
+          "type": "multipleChoice",
+          "question": "Miten hurskaat saavat Tekojen kirjansa tuomion päivänä?",
+          "options": [
+            "Vasemmassa kädessä",
+            "Selän takaa",
+            "Oikeassa kädessä",
+            "He eivät saa kirjaa"
+          ],
+          "correctAnswer": "Oikeassa kädessä",
+          "explanation": "Hurskaat saavat kirjansa oikeaan käteensä, ja se on heidän menestyksensä ja Allahin hyväksynnän merkki."
+        },
+        {
+          "id": "islam-q4-3",
+          "type": "multipleChoice",
+          "question": "Mikä on ”suuri esirukous” (Shafaʼah al-Kubra)?",
+          "options": [
+            "Eräänlainen rukous",
+            "Profeetta Muhammedin esirukous yhteisönsä puolesta",
+            "Tuomitsemisen rituaali",
+            "Taivaallinen palkkio"
+          ],
+          "correctAnswer": "Profeetta Muhammedin esirukous yhteisönsä puolesta",
+          "explanation": "Profeetta Muhammed (rauha hänelle) saa ”suuren esirukouksen” rukoillakseen yhteisönsä (Ummahn) puolesta, jotta tuomio etenisi nopeammin."
+        },
+        {
+          "id": "islam-q4-4",
+          "type": "trueFalse",
+          "question": "Esirukous ei ole mahdollista tuomion päivänä.",
+          "correctAnswer": "false",
+          "explanation": "Profeetta Muhammed saa tänä päivänä ”suuren esirukouksen” (Shafaʼah al-Kubra) rukoillakseen yhteisönsä puolesta."
+        },
+        {
+          "id": "islam-q4-5",
+          "type": "trueFalse",
+          "question": "Myös jopa pienimmän atomin painon verran hyvää tai pahaa otetaan huomioon.",
+          "correctAnswer": "true",
+          "explanation": "Jopa pienimmän atomin painon verran hyvää tai pahaa otetaan huomioon vaa’assa (Mizan)."
+        },
+        {
+          "id": "islam-q4-6",
+          "type": "trueFalse",
+          "question": "Vain profeetta Muhammed voi rukoilla esirukousta tuomion päivänä.",
+          "correctAnswer": "false",
+          "explanation": "Muutkin profeetat, marttyyrit ja hurskaat ihmiset voivat saada luvan rukoilla niiden puolesta, joita he tuntevat, mutta vain Allahin nimenomaisella luvalla."
+        }
+      ]
+    },
+    {
+      "id": "islam-as-sirat",
+      "title": "As-Sirat: silta helvetin yllä ja viimeinen ylitys",
+      "order": 5,
+      "content": "Tuomion ja tilityksen jälkeen kaikkien sielujen, sekä hurskaiden että jumalattomien, on kohdattava viimeinen ja vaarallisin koettelemus: As-Siratin ylitys. Se on silta, joka on jännitetty helvetin (Jahannamin) tulen yli. Sen kerrotaan olevan hiusta ohuempi ja miekan terää terävämpi, kauhistuttava ja käsittämätön polku, joka on kuljettava, jotta paratiisiin (Jannahiin) voi päästä. Ylityksen tapa heijastaa suoraan uskon puhtautta ja hyvien tekojen painoa. Hurskaille Allahin armon ja valon kautta As-Sirat leviää ja muuttuu helposti kuljettavaksi poluksi. He ylittävät sen uskomattoman nopeasti, osa salaman nopeudella, toiset voimakkaina tuulina, kuin nopeat hevoset tai jopa kuin lintu lennossa. Heidän hyvät tekonsa valaisevat tien ja opastavat heidät turvallisesti pelottavan syvyyden yli. Jumalattomille ja uskottomille silta sen sijaan kapenee käsittämättömän ohueksi reunaksi, ja siitä tulee petollinen ja horjuva. Alhaalta nousee kauhistuttavia koukkuja ja tarttumiskoukkuja, joita kutsutaan kalaleeb-koukuiksi. Ne raahaavat syntisiä helvetin syvyyteen. Jopa jotkut uskovat, joilla on vähäisiä syntejä, voivat horjahtaa tai kaatua. Heidät puhdistetaan helvetissä, ja lopulta Allahin armo tai profeetta Muhammedin esirukous pelastaa heidät. Tämän kauhistuttavan koettelemuksen aikana profeetta Muhammed (rauha hänelle) seisoo sillan toisessa päässä kiihkeässä rukouksessa ja huutaa: ”Yhteisöni! Yhteisöni!” Hän valvoo seuraajiaan, kun he yrittävät ylittää sillan. Tämä on todiste hänen syvästä myötätunnostaan ja huolenpidostaan kannattajiaan kohtaan. Tämä ylitys on viimeinen seula, joka varmistaa, että vain ne, jotka ovat todella määrätyt iankaikkiseen autuuteen, pääsevät Jannahin portille.",
+      "keyTerms": [
+        "As-Sirat",
+        "Silta helvetin yllä",
+        "Profeetta Muhammed",
+        "Ummah",
+        "Kalaleeb",
+        "Jannah",
+        "Jahannam"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q5-1",
+          "type": "multipleChoice",
+          "question": "Mitä As-Siratille tapahtuu jumalattomille?",
+          "options": [
+            "Se leviää",
+            "Se katoaa",
+            "Se kapenee miekan terän kaltaiseksi",
+            "Siitä tulee pehmeä polku"
+          ],
+          "correctAnswer": "Se kapenee miekan terän kaltaiseksi",
+          "explanation": "Jumalattomille As-Sirat kapenee miekan terän kaltaiseksi."
+        },
+        {
+          "id": "islam-q5-2",
+          "type": "multipleChoice",
+          "question": "Miten hurskaat ylittävät As-Siratin?",
+          "options": [
+            "Hitaasti ja suurella vaivalla",
+            "Enkelien kantamina",
+            "Uskomattoman nopeasti, kuin salama tai tuuli",
+            "He eivät ylitä sitä"
+          ],
+          "correctAnswer": "Uskomattoman nopeasti, kuin salama tai tuuli",
+          "explanation": "Hurskaille As-Sirat leviää, ja he ylittävät sen uskomattoman nopeasti, osa kuin salama, toiset kuin voimakkaat tuulet, nopeat hevoset tai lintu lennossa."
+        },
+        {
+          "id": "islam-q5-3",
+          "type": "multipleChoice",
+          "question": "Mitä ovat As-Siratin kalaleeb-koukut?",
+          "options": [
+            "Ohjaavia valoja",
+            "Suojelevia enkeleitä",
+            "Kauhistuttavia koukkuja, jotka raahaavat syntisiä helvettiin",
+            "Portaita, joita kiivetä"
+          ],
+          "correctAnswer": "Kauhistuttavia koukkuja, jotka raahaavat syntisiä helvettiin",
+          "explanation": "Alhaalta nousee kauhistuttavia koukkuja ja tarttumiskoukkuja, joita kutsutaan kalaleeb-koukuiksi, ja ne raahaavat syntisiä helvetin syvyyteen."
+        },
+        {
+          "id": "islam-q5-4",
+          "type": "trueFalse",
+          "question": "Profeetta Muhammed huutaa jumalattomien puolesta heidän ylittäessään As-Siratin.",
+          "correctAnswer": "false",
+          "explanation": "Profeetta Muhammed seisoo sillan toisessa päässä ja huutaa: ”Yhteisöni! Yhteisöni!”, kun hän valvoo uskovien seuraajiensa ylitystä."
+        },
+        {
+          "id": "islam-q5-5",
+          "type": "trueFalse",
+          "question": "As-Siratia kuvataan hiusta ohuemmaksi ja miekan terää terävämmäksi.",
+          "correctAnswer": "true",
+          "explanation": "Silta kuvataan hiusta ohuemmaksi ja miekan terää terävämmäksi, kauhistuttavaksi ja käsittämättömäksi poluksi."
+        },
+        {
+          "id": "islam-q5-6",
+          "type": "trueFalse",
+          "question": "Kaikkien sielujen on ylitettävä As-Sirat, sekä hurskaiden että jumalattomien.",
+          "correctAnswer": "true",
+          "explanation": "Tuomion ja tilityksen jälkeen kaikkien sielujen, sekä hurskaiden että jumalattomien, on kohdattava As-Siratin ylitys."
+        }
+      ]
+    },
+    {
+      "id": "islam-jannah-jahannam",
+      "title": "Jannah ja Jahannam: palkinnon ja rangaistuksen iankaikkiset asuinsijat",
+      "order": 6,
+      "content": "Kun sielu on ylittänyt As-Siratin, se saapuu iankaikkiseen asuinsijaansa. Hurskaat menevät Jannahiin (paratiisiin) ja jumalattomat Jahannamiin (helvettiin). Jannah, uskovien suurin palkinto, on käsittämättömän autuuden ja rajattoman kauneuden todellisuus. Se avautuu kahdeksana loistokkaana tasona, joista jokainen on edellistään loistokkaampi ja laajempi. Korkein taso on Firdaws, joka on varattu hartaimmille. Jannahia kuvataan puhtaan veden, herkullisen maidon, huumaamattomaksi tehdyn viinin ja puhtaan hunajan virtoina. Ne virtaavat ylellisten palatsien alla, jotka on rakennettu kullasta, hopeasta, helmistä ja jalokivistä. Uskovat saavat käsittämättömiä palkintoja, kuten iankaikkisen nuoruuden, silkki- ja brokadivaatteita sekä lukemattomia siunauksia. Heitä palvelevat hurit, kauniit seuralaiset, jotka on luotu erityisesti paratiisia varten, ja nuoret palvelijat (gilmaan). Jannahin suurin palkinto ylittää kuitenkin kaikki fyysiset nautinnot: se on autuaallinen näky, ylimaallinen ilo nähdä suoraan Allahin kirkas kasvot ilman verhoa tai esteitä. Tämän näyn kerrotaan olevan niin ylevä, että kaikki muut paratiisin nautinnot kalpenevat sen rinnalla. Jahannam sen sijaan on iankaikkinen kärsimyksen asuinsija, jonka on kuvattu kauhistuttavaksi todellisuudeksi, jossa kärsimys on äärimmäistä. Se laskeutuu seitsemän eri portin tai tason kautta, ja jokainen on tarkoitettu tietynlaisille synneille. Sen liekit palavat seitsemänkymmenkertaisesti maallista tulta kuumempina, ja se on polttava hiidenlieska, joka on tarkoitettu puhdistamaan tai rankaisemaan. Kadotetut pukeutuvat sulan tervan tai kuuman kuparin vaatteisiin, jotka tarttuvat ihoon. Heidän ihonsa palaa jatkuvasti, mutta se kasvaa hetkessä takaisin kokonaiseksi, ja näin kärsimyksen kierre jatkuu loputtomiin. Heidän on pakko syödä Zaqqum-puun hedelmiä. Se on piikikäs ja katkera puu, jonka hedelmät ovat kuin sulaa messinkiä ja kiehuvat vatsassa kuin öljy. Heidän juomanaan on kiehuva, polttava vesi (Hameem) ja märkä (Ghasaq), joka repii suolet. Huolimatta tuskasta heiltä evätään kuoleman vapautus. Heidän anelunsa tuhoutumisesta kohtaa kylmä jumalallinen julistus: ”Et kuole etkä elä.” Tämä iankaikkinen kidutus on suora seuraus heidän epäuskostaan, kapinastaan ja katumattomista synneistään maallisessa elämässä. Se toimii voimakkaana pelotteena ja jumalallisen oikeudenmukaisuuden ilmentymänä.",
+      "keyTerms": [
+        "Jannah",
+        "Jahannam",
+        "Autuaallinen näky",
+        "Hurit",
+        "Zaqqum",
+        "Firdaws",
+        "Hameem",
+        "Ghasaq",
+        "Iankaikkinen palkinto",
+        "Iankaikkinen rangaistus"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q6-1",
+          "type": "multipleChoice",
+          "question": "Mitä pidetään Jannahin suurimpana palkintona?",
+          "options": [
+            "Kulta- ja hopeapalatsit",
+            "Maidon ja hunajan virrat",
+            "Seitsemänkymmentäkaksi huria",
+            "Allahin kasvojen katseleminen"
+          ],
+          "correctAnswer": "Allahin kasvojen katseleminen",
+          "explanation": "Suurin palkinto on edelleen autuaallinen näky: Allahin kasvojen katseleminen."
+        },
+        {
+          "id": "islam-q6-2",
+          "type": "multipleChoice",
+          "question": "Kuinka monelle tasolle Jannah avautuu?",
+          "options": [
+            "Viiteen",
+            "Seitsemään",
+            "Kahdeksaan",
+            "Kymmeneen"
+          ],
+          "correctAnswer": "Kahdeksaan",
+          "explanation": "Jannah avautuu kahdeksaan tasoon."
+        },
+        {
+          "id": "islam-q6-3",
+          "type": "multipleChoice",
+          "question": "Mikä on Jahannamissa oleva Zaqqum-puu?",
+          "options": [
+            "Puu, jolla on makeita hedelmiä",
+            "Piikikäs ja katkera puu, jonka hedelmät ovat kuin sulaa messinkiä",
+            "Puu, joka antaa varjoa",
+            "Puu, joka täyttää toiveet"
+          ],
+          "correctAnswer": "Piikikäs ja katkera puu, jonka hedelmät ovat kuin sulaa messinkiä",
+          "explanation": "Heidän on pakko syödä Zaqqum-puun hedelmiä, piikikkään ja katkeran puun, jonka hedelmät ovat kuin sulaa messinkiä ja kiehuvat vatsassa kuin öljy."
+        },
+        {
+          "id": "islam-q6-4",
+          "type": "trueFalse",
+          "question": "Jahannamissa kadotettujen iho ei kasva takaisin, joten kärsimys päättyy nopeasti.",
+          "correctAnswer": "false",
+          "explanation": "Jahannamissa kadotettujen iho kasvaa takaisin palon jälkeen, ja kärsimys jatkuu iankaikkisesti."
+        },
+        {
+          "id": "islam-q6-5",
+          "type": "trueFalse",
+          "question": "Jannahin korkein taso on nimeltään Firdaws.",
+          "correctAnswer": "true",
+          "explanation": "Korkein taso on Firdaws, joka on varattu hartaimmille."
+        },
+        {
+          "id": "islam-q6-6",
+          "type": "trueFalse",
+          "question": "Jahannamin kadotetuille myönnetään kuoleman vapautus.",
+          "correctAnswer": "false",
+          "explanation": "Tuskasta huolimatta heiltä evätään kuoleman vapautus, ja heidän anelunsa tuhoutumisesta kohtaa julistus: ”Et kuole etkä elä.”"
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "islam-mastery",
+    "title": "Islamin hallintakoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "islam-mt-q1",
+        "type": "multipleChoice",
+        "question": "Keitä Munkar ja Nakir ovat?",
+        "options": [
+          "Enkeleitä, jotka johdattavat sielut Jannahiin",
+          "Enkeleitä, jotka kysyvät vainajalta haudassa",
+          "Enkeleitä, jotka vartioivat helvetin portteja",
+          "Enkeleitä, jotka jakavat palkinnot paratiisissa"
+        ],
+        "correctAnswer": "Enkeleitä, jotka kysyvät vainajalta haudassa",
+        "explanation": "Munkar ja Nakir ovat pelottavia enkeleitä, jotka saapuvat hautaan kysymään vainajalta."
+      },
+      {
+        "id": "islam-mt-q2",
+        "type": "trueFalse",
+        "question": "As-Siratin ylitys on helppoa kaikille.",
+        "correctAnswer": "false",
+        "explanation": "Jumalattomille silta kapenee miekan terän kaltaiseksi, ja koukut raahaavat syntisiä syvyyteen."
+      },
+      {
+        "id": "islam-mt-q3",
+        "type": "multipleChoice",
+        "question": "Mikä on Kuoleman enkelin nimi islamilaisessa uskossa?",
+        "options": [
+          "Israfil",
+          "Jibril",
+          "Asrail",
+          "Mikaʼil"
+        ],
+        "correctAnswer": "Asrail",
+        "explanation": "Asrail on Kuoleman enkeli islamilaisessa perinteessä."
+      },
+      {
+        "id": "islam-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä islamilainen käsite sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Barzakh",
+            "right": "Väliseinä kuoleman ja ylösnousemuksen välillä"
+          },
+          {
+            "left": "As-Sirat",
+            "right": "Silta helvetin yllä"
+          },
+          {
+            "left": "Jannah",
+            "right": "Paratiisi"
+          },
+          {
+            "left": "Jahannam",
+            "right": "Helvetti"
+          }
+        ],
+        "correctAnswer": [
+          "Barzakh",
+          "Väliseinä kuoleman ja ylösnousemuksen välillä",
+          "As-Sirat",
+          "Silta helvetin yllä",
+          "Jannah",
+          "Paratiisi",
+          "Jahannam",
+          "Helvetti"
+        ],
+        "explanation": "Nämä ovat keskeisiä käsitteitä islamilaisessa eskatologiassa."
+      },
+      {
+        "id": "islam-mt-q5",
+        "type": "multipleChoice",
+        "question": "Kuka puhaltaa torveen viimeisen hetken ja ylösnousemuksen alkamiseksi?",
+        "options": [
+          "Jibril",
+          "Mikaʼil",
+          "Asrail",
+          "Israfil"
+        ],
+        "correctAnswer": "Israfil",
+        "explanation": "Israfil puhaltaa torveen, jolloin koko luomakunta kuolee ja herää sitten taas eloon."
+      },
+      {
+        "id": "islam-mt-q6",
+        "type": "trueFalse",
+        "question": "Auringon nouseminen lännestä on yksi islamin viimeisen hetken tärkeistä merkeistä.",
+        "correctAnswer": "true",
+        "explanation": "Viimeistä hetkeä edeltävät kosmiset merkit, joihin kuuluu auringon nouseminen lännestä."
+      },
+      {
+        "id": "islam-mt-q7",
+        "type": "multipleChoice",
+        "question": "Mitä pidetään Jannahin suurimpana palkintona?",
+        "options": [
+          "Kulta- ja hopeapalatsit",
+          "Maidon ja hunajan virrat",
+          "Seitsemänkymmentäkaksi huria",
+          "Allahin kasvojen katseleminen"
+        ],
+        "correctAnswer": "Allahin kasvojen katseleminen",
+        "explanation": "Suurin palkinto on edelleen autuaallinen näky: Allahin kasvojen katseleminen."
+      },
+      {
+        "id": "islam-mt-q8",
+        "type": "trueFalse",
+        "question": "Jahannamissa kadotettujen iho ei kasva takaisin, joten kärsimys päättyy nopeasti.",
+        "correctAnswer": "false",
+        "explanation": "Jahannamissa kadotettujen iho kasvaa takaisin palon jälkeen, ja kärsimys jatkuu iankaikkisesti."
+      },
+      {
+        "id": "islam-mt-q9",
+        "type": "multipleChoice",
+        "question": "Miten hurskaat saavat Tekojen kirjansa tuomion päivänä?",
+        "options": [
+          "Vasemmassa kädessä",
+          "Selän takaa",
+          "Oikeassa kädessä",
+          "He eivät saa kirjaa"
+        ],
+        "correctAnswer": "Oikeassa kädessä",
+        "explanation": "Hurskaat saavat kirjansa oikeaan käteensä, ja se on heidän menestyksensä ja Allahin hyväksynnän merkki."
+      },
+      {
+        "id": "islam-mt-q10",
+        "type": "multipleChoice",
+        "question": "Mikä on piikikkään ja katkeran puun nimi, jonka hedelmiä Jahannamin kadotetut syövät?",
+        "options": [
+          "Sidr",
+          "Zaqqum",
+          "Tuuba",
+          "Lote"
+        ],
+        "correctAnswer": "Zaqqum",
+        "explanation": "Heidän on pakko syödä Zaqqum-puun hedelmiä, piikikkään ja katkeran puun, jonka hedelmät ovat kuin sulaa messinkiä ja kiehuvat vatsassa kuin öljy."
+      }
+    ]
+  }
+}

@@ -1,0 +1,715 @@
+{
+  "id": "zoroastrianism",
+  "name": "Zoroastrisme",
+  "description": "Utforsk den dype zoroastriske eskatologien, med sjelens reise etter døden, den kosmiske dommen ved Chinvat-broen, helvetes midlertidige natur og den endelige universelle frelsen og fornyelsen av verden, kjent som Frashokereti.",
+  "icon": "faravahar",
+  "color": "#FF4500",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "zoroastrianism-soul-nature",
+      "title": "Sjelens natur: Urvan og Fravashi",
+      "order": 1,
+      "content": "I zoroastrisk tankegang er mennesket en sammensatt enhet, der det fysiske legemet (tan) er et midlertidig kar for flere åndelige bestanddeler. Den viktigste av dem er «Urvan», eller sjelen. Det er Urvan som er sete for bevisstheten, den frie viljen og det moralske ansvaret, og den delen av individet som møter dommen etter døden. Hver Urvan følges av en «Fravashi», en evig guddommelig vokterånd eller et høyere jeg. Fravashi fungerer som åndelig veileder og beskytter gjennom hele livet. Mens Urvan stiger ned i den materielle verden for å kjempe mot det onde, blir Fravashi værende i den åndelige verden som en fullkommen modell. Ved livets slutt forenes den rettferdige Urvan med sin Fravashi og oppnår en tilstand av helhet og fullkommenhet.",
+      "keyTerms": [
+        "Urvan (sjelen)",
+        "Fravashi (vokterånd)",
+        "Tan (legemet)",
+        "Fri vilje",
+        "Åndelig veileder"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q1-1",
+          "type": "multipleChoice",
+          "question": "Hva er «Urvan» i zoroastrismen?",
+          "options": [
+            "Det fysiske legemet",
+            "Vokterånden",
+            "Sjelen, som har ansvar for moralske valg",
+            "En himmelsk dommer"
+          ],
+          "correctAnswer": "Sjelen, som har ansvar for moralske valg",
+          "explanation": "Urvan er sjelen, som rommer individets bevissthet og frie vilje, og den står til dom etter døden."
+        },
+        {
+          "id": "zoroastrianism-q1-2",
+          "type": "trueFalse",
+          "question": "Fravashi er en del av sjelen som kan bli fordervet av det onde.",
+          "correctAnswer": "false",
+          "explanation": "Fravashi er en evig, fullkommen vokterånd som blir værende i den åndelige verden og fungerer som beskytter, og den stiger ikke ned for å bekjempe det onde direkte."
+        },
+        {
+          "id": "zoroastrianism-q1-3",
+          "type": "multipleChoice",
+          "question": "Hva er Fravashis rolle?",
+          "options": [
+            "Å dømme sjelen etter døden",
+            "Å bekjempe det onde i den materielle verden",
+            "Å fungere som åndelig veileder og beskytter",
+            "Å straffe de ugjerningsfolk"
+          ],
+          "correctAnswer": "Å fungere som åndelig veileder og beskytter",
+          "explanation": "Fravashi fungerer som åndelig veileder og beskytter gjennom hele livet, og blir værende i den åndelige verden som en fullkommen modell."
+        },
+        {
+          "id": "zoroastrianism-q1-4",
+          "type": "trueFalse",
+          "question": "Det menneskelige legemet (tan) regnes som evig i zoroastrisk tro.",
+          "correctAnswer": "false",
+          "explanation": "Det fysiske legemet (tan) er et midlertidig kar for flere åndelige bestanddeler."
+        },
+        {
+          "id": "zoroastrianism-q1-5",
+          "type": "multipleChoice",
+          "question": "Hva skjer med den rettferdige Urvan ved livets slutt?",
+          "options": [
+            "Den holder op å eksistere",
+            "Den forenes med sin Fravashi",
+            "Den blir til en demon",
+            "Den gjenfødes umiddelbart"
+          ],
+          "correctAnswer": "Den forenes med sin Fravashi",
+          "explanation": "Ved livets slutt forenes den rettferdige Urvan med sin Fravashi og oppnår en tilstand av helhet og fullkommenhet."
+        },
+        {
+          "id": "zoroastrianism-q1-6",
+          "type": "trueFalse",
+          "question": "Fri vilje er en vesentlig del av Urvans natur.",
+          "correctAnswer": "true",
+          "explanation": "Urvan er sete for bevisstheten, den frie viljen og det moralske ansvaret."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-three-day-vigil",
+      "title": "Den tredagers vake og ritualene",
+      "order": 2,
+      "content": "Zoroastrismen ser døden som et avgjørende slag i den kosmiske krigen mellom lys og mørke. I tre dager etter døden blir Urvan (sjelen) værende på jorden nær legemet. I løpet av denne tiden gjør sjelen opp status over sitt tidligere liv. En rettferdig sjel sitter ifølge læren ved hodet til legemet, fryder seg over å synge de hellige gathaene og får en forsmak på paradiset, trøstet av engler. Den ugudelige sjelen derimot krøker seg ved føttene, klager over sine synder med klagesanger fra Yasna, plages av syner av sine misgjerninger og straffen som venter, og trakasseres av demoner. I denne perioden utføres begravelsesriter, blant annet den avgjørende «sagdid»-seremonien, der en hund føres fram for liket. Hundens blikk antas å drive bort «Druj Nasu», likdemonen, og å dempe den demoniske urenheten. Dette ritualet understreker hvor viktig renhet og beskyttelse er for den sjelen som forlater kroppen.",
+      "keyTerms": [
+        "Urvan",
+        "Gathaene",
+        "Yasna",
+        "Sagdid",
+        "Druj Nasu",
+        "Renhet"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q2-1",
+          "type": "multipleChoice",
+          "question": "Hva er hensikten med «sagdid»-seremonien?",
+          "options": [
+            "Å veilede sjelen til himmelen",
+            "Å veie sjelens gjerninger",
+            "Å få en hunds blikk til å drive bort demonisk påvirkning",
+            "Å sørge over den avdøde i tre dager"
+          ],
+          "correctAnswer": "Å få en hunds blikk til å drive bort demonisk påvirkning",
+          "explanation": "I sagdid-seremonien føres en hund fram for liket, fordi dens blikk antas å drive bort likdemonen Druj Nasu."
+        },
+        {
+          "id": "zoroastrianism-q2-2",
+          "type": "trueFalse",
+          "question": "I tre dager etter døden opplever både de rettferdige og de ugudelige sjelene fred og ro.",
+          "correctAnswer": "false",
+          "explanation": "Den rettferdige sjelen får en forsmak på paradiset, mens den ugudelige sjelen plages av syner av den straffen som venter."
+        },
+        {
+          "id": "zoroastrianism-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvor lenge blir sjelen værende på jorden etter døden?",
+          "options": [
+            "En dag",
+            "Tre dager",
+            "Syv dager",
+            "Førti dager"
+          ],
+          "correctAnswer": "Tre dager",
+          "explanation": "I tre dager etter døden blir Urvan (sjelen) værende på jorden nær legemet."
+        },
+        {
+          "id": "zoroastrianism-q2-4",
+          "type": "trueFalse",
+          "question": "Den rettferdige sjelen sitter ved føttene til legemet under den tredagers vaken.",
+          "correctAnswer": "false",
+          "explanation": "En rettferdig sjel sitter ifølge læren ved hodet til legemet, mens den ugudelige sjelen krøker seg ved føttene."
+        },
+        {
+          "id": "zoroastrianism-q2-5",
+          "type": "multipleChoice",
+          "question": "Hva er «Druj Nasu»?",
+          "options": [
+            "En hellig bønn",
+            "Likdemonen",
+            "En type offer",
+            "Broen til himmelen"
+          ],
+          "correctAnswer": "Likdemonen",
+          "explanation": "Druj Nasu er likdemonen som fører med seg urenhet, og som må drives bort gjennom ritualer."
+        },
+        {
+          "id": "zoroastrianism-q2-6",
+          "type": "trueFalse",
+          "question": "Døden i zoroastrismen regnes som et avgjørende slag mellom lys og mørke.",
+          "correctAnswer": "true",
+          "explanation": "Zoroastrismen ser døden som et avgjørende slag i den kosmiske krigen mellom lys og mørke."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-chinvat-bridge",
+      "title": "Chinvat-broen og jomfruen Daena",
+      "order": 3,
+      "content": "Ved daggry på den fjerde dagen tar sjelens vake slutt, og den begir seg mot Chinvat-broen, «skillebroen», som spenner over avgrunnen mellom den materielle verden og de åndelige rikene («Ahu» og «Manahya»). Broen er en avgjørende prøve, og den forandrer form etter sjelens «asha» (rettferdighet). For de rettferdige utvider den seg til en bred og lett vei. For de ugudelige smalner den inn til en skarp eggs skarphet, slik at passasjen blir umulig, og sjelen styrter ned i helvetes avgrunn. Her møter sjelen «Daena», som personifiserer dens samvittighet og summen av dens gjerninger. For en rettferdig sjel framstår Daena som en vakker, duftende jomfru på femten år, som erklærer: «Jeg er dine egne gode tanker, gode ord og gode gjerninger.» For den ugudelige sjelen tar hun form av en monstrøs, illeluktende heks, som legemliggjør alle synder og leder den mot undergangen.",
+      "keyTerms": [
+        "Chinvat-broen",
+        "Skillebroen",
+        "Daena",
+        "Asha",
+        "Samvittigheten personifisert"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q3-1",
+          "type": "multipleChoice",
+          "question": "Hva skjer med Chinvat-broen for en ugudelig sjel?",
+          "options": [
+            "Den blir en vei av blomster.",
+            "Den forsvinner helt.",
+            "Den smalner inn til en skarp eggs skarphet.",
+            "Den vokter av en drage."
+          ],
+          "correctAnswer": "Den smalner inn til en skarp eggs skarphet.",
+          "explanation": "For de ugudelige smalner Chinvat-broen inn til en skarp eggs skarphet, og de faller ned i avgrunnen."
+        },
+        {
+          "id": "zoroastrianism-q3-2",
+          "type": "trueFalse",
+          "question": "Daena er en selvstendig engel som dømmer sjelen etter en hellig tekst.",
+          "correctAnswer": "false",
+          "explanation": "Daena er personifiseringen av sjelens egen samvittighet og de samlede gjerningene, ikke en ytre enhet."
+        },
+        {
+          "id": "zoroastrianism-q3-3",
+          "type": "multipleChoice",
+          "question": "Når begynner sjelens reise mot Chinvat-broen?",
+          "options": [
+            "Umiddelbart etter døden",
+            "Etter én dag",
+            "Ved daggry på den fjerde dagen",
+            "Etter førti dager"
+          ],
+          "correctAnswer": "Ved daggry på den fjerde dagen",
+          "explanation": "Ved daggry på den fjerde dagen tar sjelens vake slutt, og den begir seg mot Chinvat-broen."
+        },
+        {
+          "id": "zoroastrianism-q3-4",
+          "type": "trueFalse",
+          "question": "Chinvat-broen har alltid samme bredde, uavhengig av sjelens rettferdighet.",
+          "correctAnswer": "false",
+          "explanation": "Broen forandrer form etter sjelens asha (rettferdighet): den utvider seg for de rettferdige og smalner inn for de ugudelige."
+        },
+        {
+          "id": "zoroastrianism-q3-5",
+          "type": "multipleChoice",
+          "question": "Hvordan framstår Daena for en rettferdig sjel?",
+          "options": [
+            "Som en kampglad kriger",
+            "Som en vakker, duftende jomfru på femten år",
+            "Som en vis gammel mann",
+            "Som en himmelsk dommer"
+          ],
+          "correctAnswer": "Som en vakker, duftende jomfru på femten år",
+          "explanation": "For en rettferdig sjel framstår Daena som en vakker, duftende jomfru på femten år."
+        },
+        {
+          "id": "zoroastrianism-q3-6",
+          "type": "trueFalse",
+          "question": "Chinvat-broen er også kjent som «skillebroen».",
+          "correctAnswer": "true",
+          "explanation": "Chinvat-broen, «skillebroen», spenner over avgrunnen mellom den materielle og den åndelige verden."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-judges-destinations",
+      "title": "Den guddommelige domstolen og rettferdighetens vekt",
+      "order": 4,
+      "content": "En guddommelig domstol leder dommen ved Chinvat-broen. Den består av tre store åndelige vesener, eller yazataer. Den første er Mithra, løftenes, sannhetens og kontraktenes herre, som fører tilsyn med forhandlingene. Den andre er Sraosha, yazataen for lydighet og disiplin og sjelens beskytter, som leder de verdige over broen. Den tredje er Rashnu, personifiseringen av guddommelig rettferdighet. Rashnu holder den gylne rettferdighetsvekten og veier sjelens gjerninger. Alle tanker, ord og handlinger fra livet legges på vekten. Gode gjerninger er lette og duftende, mens onde gjerninger er tunge og illeluktende. Ut fra denne veiingen avgjøres sjelens bestemmelsessted. Det finnes tre hovedmuligheter: Sangens hus (paradiset), Løgnens hus (helvete) eller de blandedes sted.",
+      "keyTerms": [
+        "Mithra",
+        "Sraosha",
+        "Rashnu",
+        "Kosmisk vekt",
+        "Yazataer"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvilken yazata veier sjelens gjerninger på en gylden vekt?",
+          "options": [
+            "Mithra",
+            "Sraosha",
+            "Daena",
+            "Rashnu"
+          ],
+          "correctAnswer": "Rashnu",
+          "explanation": "Rashnu er rettferdighetens yazata, som veier sjelens gjerninger på sin kosmiske vekt."
+        },
+        {
+          "id": "zoroastrianism-q4-2",
+          "type": "trueFalse",
+          "question": "Sraoshas hovedrolle er å anklage sjelen for ulydighet.",
+          "correctAnswer": "false",
+          "explanation": "Sraosha er yazataen for lydighet og fungerer som beskytter, og han leder den verdige sjelen over Chinvat-broen."
+        },
+        {
+          "id": "zoroastrianism-q4-3",
+          "type": "multipleChoice",
+          "question": "Hva er Mithras rolle i den guddommelige domstolen?",
+          "options": [
+            "Å veie sjelens gjerninger",
+            "Å lede sjelene over broen",
+            "Å føre tilsyn med forhandlingene som løftenes og sannhetens herre",
+            "Å straffe de ugudelige"
+          ],
+          "correctAnswer": "Å føre tilsyn med forhandlingene som løftenes og sannhetens herre",
+          "explanation": "Mithra, løftenes, sannhetens og kontraktenes herre, fører tilsyn med forhandlingene."
+        },
+        {
+          "id": "zoroastrianism-q4-4",
+          "type": "trueFalse",
+          "question": "Gode gjerninger er tunge og illeluktende på Rashnus vekt.",
+          "correctAnswer": "false",
+          "explanation": "Gode gjerninger er lette og duftende, mens onde gjerninger er tunge og illeluktende."
+        },
+        {
+          "id": "zoroastrianism-q4-5",
+          "type": "multipleChoice",
+          "question": "Hvor mange hovedbestemmelsessteder avgjør den guddommelige domstolen?",
+          "options": [
+            "To",
+            "Tre",
+            "Fire",
+            "Syv"
+          ],
+          "correctAnswer": "Tre",
+          "explanation": "Det finnes tre hovedmuligheter: Sangens hus (paradiset), Løgnens hus (helvete) eller de blandedes sted."
+        },
+        {
+          "id": "zoroastrianism-q4-6",
+          "type": "trueFalse",
+          "question": "Den guddommelige domstolen består av tre yazataer.",
+          "correctAnswer": "true",
+          "explanation": "Domstolen består av tre store åndelige vesener: Mithra, Sraosha og Rashnu."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-heaven-hell",
+      "title": "Himmelrikene og helvetene: Gradvise virkeligheter",
+      "order": 5,
+      "content": "Det zoroastriske etterlivet har et gradvis system av himler og helveter, i samsvar med gjerningenes art. Paradiset, kjent som «Garo Demana» eller Sangens hus, har flere stigende nivåer. De tre første er oppkalt etter den grunnleggende zoroastriske trosbekjennelsen: «Humata» (himmelen for gode tanker), «Hukhta» (himmelen for gode ord) og «Hvarshta» (himmelen for gode gjerninger). Det høyeste riket er «Anagra Raocha», Det endeløse lysets rike, der de mest rettferdige sjelene opplever Ahura Mazdas direkte nærvær. Omvendt har «Druj-o Demana», Løgnens hus (helvete), også synkende nivåer som speiler disse kategoriene: et rike for onde tanker, et for onde ord og et for onde gjerninger. Straffene er ikke vilkårlige, men står i direkte forbindelse med synden som ble begått på jorden. Den grusomme opplever grusomhet, og løgneren plages av svik. Og viktigst: dette helvetet er et midlertidig sted for renselse, ikke en evig fordømmelse.",
+      "keyTerms": [
+        "Garo Demana (Sangens hus)",
+        "Druj-o Demana (Løgnens hus)",
+        "Humata, Hukhta, Hvarshta",
+        "Anagra Raocha (det endeløse lys)",
+        "Midlertidig renselse"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q5-1",
+          "type": "multipleChoice",
+          "question": "Hva kalles det høyeste himmelplanet, med direkte nærvær av Ahura Mazda?",
+          "options": [
+            "Hukhta",
+            "Humata",
+            "Garo Demana",
+            "Anagra Raocha"
+          ],
+          "correctAnswer": "Anagra Raocha",
+          "explanation": "Det endeløse lysets rike, «Anagra Raocha», er den høyeste himmelen, der sjelene oppholder seg i Ahura Mazdas nærvær. Garo Demana er det alminnelige navnet på paradiset."
+        },
+        {
+          "id": "zoroastrianism-q5-2",
+          "type": "trueFalse",
+          "question": "Straffene i Løgnens hus er evige.",
+          "correctAnswer": "false",
+          "explanation": "Det zoroastriske helvetet er en midlertidig tilstand for renselse av de ugudelige, og det er ikke et sted for evig fordømmelse."
+        },
+        {
+          "id": "zoroastrianism-q5-3",
+          "type": "multipleChoice",
+          "question": "Hva er de tre første nivåene i paradiset oppkalt etter?",
+          "options": [
+            "De tre dommerne",
+            "Naturens elementer",
+            "Gode tanker, gode ord og gode gjerninger",
+            "Navnene på gamle profeter"
+          ],
+          "correctAnswer": "Gode tanker, gode ord og gode gjerninger",
+          "explanation": "De tre første er oppkalt etter den grunnleggende zoroastriske trosbekjennelsen: Humata, Hukhta og Hvarshta."
+        },
+        {
+          "id": "zoroastrianism-q5-4",
+          "type": "trueFalse",
+          "question": "Straffene i helvete er vilkårlige og uten forbindelse til synder begått på jorden.",
+          "correctAnswer": "false",
+          "explanation": "Straffene er ikke vilkårlige, men står i direkte forbindelse med synden som ble begått på jorden: den grusomme opplever grusomhet, og løgneren plages av svik."
+        },
+        {
+          "id": "zoroastrianism-q5-5",
+          "type": "multipleChoice",
+          "question": "Hva er «Garo Demana»?",
+          "options": [
+            "Det laveste nivået i helvete",
+            "Det alminnelige navnet på paradiset og Sangens hus",
+            "Dommens bro",
+            "En bestemt bønn"
+          ],
+          "correctAnswer": "Det alminnelige navnet på paradiset og Sangens hus",
+          "explanation": "Paradiset, kjent som «Garo Demana» eller Sangens hus, har flere stigende nivåer."
+        },
+        {
+          "id": "zoroastrianism-q5-6",
+          "type": "trueFalse",
+          "question": "Helvetet i zoroastrismen tjener som et sted for renselse.",
+          "correctAnswer": "true",
+          "explanation": "Dette helvetet er et midlertidig sted for renselse, ikke en evig fordømmelse."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-misvan-universal-salvation",
+      "title": "Misvan Gatu og løftet om universell frelse",
+      "order": 6,
+      "content": "«Misvan Gatu», «de blandedes sted», er bestemmelsesstedet for de sjeldne sjelene hvis gode og onde gjerninger balanserer perfekt på Rashnus vekt. Det er et nøytralt, grått rike av skygger, uten både glede og sorg. Sjeler i Misvan Gatu befinner seg i en åndelig stillstand og venter på verdens endelige fornyelse. Eksistensen av dette riket, sammen med helvetets midlertidige natur, peker mot en kjernelære i zoroastrisk eskatologi: universell frelse. Ingen sjel er tapt for alltid. Målet med Ahura Mazdas skaperverk er å utslette det onde fullstendig og forløse hver eneste sjel. Denne perioden med atskillelse og renselse er bare en nødvendig fase før den endelige, fullkomne tilstanden etableres for alle.",
+      "keyTerms": [
+        "Misvan Gatu",
+        "De blandedes sted",
+        "Universell frelse",
+        "Åndelig stillstand",
+        "Forløsning"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q6-1",
+          "type": "multipleChoice",
+          "question": "Hvem havner i Misvan Gatu?",
+          "options": [
+            "De mest rettferdige sjelene",
+            "De mest ugudelige sjelene",
+            "Sjeler der gode og onde gjerninger er perfekt balansert",
+            "Ikke-zoroastrere"
+          ],
+          "correctAnswer": "Sjeler der gode og onde gjerninger er perfekt balansert",
+          "explanation": "Misvan Gatu er «de blandedes sted» for sjeler hvis gjerninger balanserer perfekt på rettferdighetens vekt."
+        },
+        {
+          "id": "zoroastrianism-q6-2",
+          "type": "trueFalse",
+          "question": "Begrepet universell frelse betyr at noen sjeler vil bli utslettet ved tidens slutt.",
+          "correctAnswer": "false",
+          "explanation": "Universell frelse i zoroastrismen lover at alle sjeler til slutt vil bli forløst og renset, og at ingen blir utslettet eller evig fordømt."
+        },
+        {
+          "id": "zoroastrianism-q6-3",
+          "type": "multipleChoice",
+          "question": "Hva kjennetegner tilværelsen i Misvan Gatu?",
+          "options": [
+            "Ekstrem glede og nytelse",
+            "Forferdelig lidelse og smerte",
+            "Et nøytralt, grått rike uten glede og sorg",
+            "Konstant dom og prøvelser"
+          ],
+          "correctAnswer": "Et nøytralt, grått rike uten glede og sorg",
+          "explanation": "Det er et nøytralt, grått rike av skygger, uten både glede og sorg."
+        },
+        {
+          "id": "zoroastrianism-q6-4",
+          "type": "trueFalse",
+          "question": "Sjeler i Misvan Gatu venter på verdens endelige fornyelse.",
+          "correctAnswer": "true",
+          "explanation": "Sjeler i Misvan Gatu befinner seg i en åndelig stillstand og venter på verdens endelige fornyelse."
+        },
+        {
+          "id": "zoroastrianism-q6-5",
+          "type": "multipleChoice",
+          "question": "Hva er det endelige målet med Ahura Mazdas skaperverk?",
+          "options": [
+            "Å straffe de onde evig",
+            "Å skille godt og ondt for alltid",
+            "Å utslette det onde fullstendig og forløse hver eneste sjel",
+            "Å opprettholde balansen mellom godt og ondt"
+          ],
+          "correctAnswer": "Å utslette det onde fullstendig og forløse hver eneste sjel",
+          "explanation": "Målet med Ahura Mazdas skaperverk er å utslette det onde fullstendig og forløse hver eneste sjel."
+        },
+        {
+          "id": "zoroastrianism-q6-6",
+          "type": "trueFalse",
+          "question": "Perioden med atskillelse og renselse er varig i zoroastrismen.",
+          "correctAnswer": "false",
+          "explanation": "Denne perioden er bare en nødvendig fase før den endelige, fullkomne tilstanden etableres for alle."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-frashokereti",
+      "title": "Frashokereti: Den endelige fornyelsen",
+      "order": 7,
+      "content": "Zoroastrismen kulminerer i en storslått kosmisk hendelse som kalles «Frashokereti», den endelige fornyelsen eller «gjøringen vakker» av universet. Ved slutten av den nåværende historiske tidsalderen skal en siste frelserskikkelse, «Saoshyant», fødes av en jomfru av sæden til profeten Zarathustra. Saoshyant skal innlede «Ristakhiz», de dødes oppstandelse. Alle de døde, fra alle tider, skal stige opp av jorden, og familier skal gjenforenes. Etter oppstandelsen kommer den store prøven. En komet eller en meteor skal treffe jorden, og alle dens fjell og metaller skal smelte til en stor, renselsesbringende elv av glødende metall. Hver sjel, både de levende og de oppstandne, må gå gjennom denne elven. For de rettferdige skal det kjennes som et behagelig bad i varm melk. For de ugudelige blir det en pinefull, men endelig renselse, som brenner bort all gjenværende synd og flekk. Denne prøven renser hele verden og hver sjel i den.",
+      "keyTerms": [
+        "Frashokereti",
+        "Saoshyant",
+        "Ristakhiz (oppstandelse)",
+        "Den store prøven",
+        "Glødende metall",
+        "Universell renselse"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q7-1",
+          "type": "multipleChoice",
+          "question": "Hva er «Frashokereti»?",
+          "options": [
+            "Den endelige kampen mellom guder og demoner",
+            "Navnet på det zoroastriske helvetet",
+            "Den endelige fornyelsen og gjøringen vakker av verden",
+            "En bok med profetier"
+          ],
+          "correctAnswer": "Den endelige fornyelsen og gjøringen vakker av verden",
+          "explanation": "«Frashokereti» er betegnelsen på universets endelige fornyelse i zoroastrisk eskatologi."
+        },
+        {
+          "id": "zoroastrianism-q7-2",
+          "type": "trueFalse",
+          "question": "I den store prøven ødelegger elven av glødende metall de ugudelige for alltid.",
+          "correctAnswer": "false",
+          "explanation": "Elven av glødende metall er en endelig, intens renselse for de ugudelige, ikke deres undergang. For de rettferdige føles den som varm melk."
+        },
+        {
+          "id": "zoroastrianism-q7-3",
+          "type": "multipleChoice",
+          "question": "Hvem er Saoshyant?",
+          "options": [
+            "Den nåværende yppersteprest",
+            "Den siste frelserskikkelsen, født av en jomfru",
+            "Helvetes herre",
+            "En ond demon"
+          ],
+          "correctAnswer": "Den siste frelserskikkelsen, født av en jomfru",
+          "explanation": "En siste frelserskikkelse, «Saoshyant», skal fødes av en jomfru av sæden til profeten Zarathustra."
+        },
+        {
+          "id": "zoroastrianism-q7-4",
+          "type": "trueFalse",
+          "question": "Ristakhiz betegner verdens undergang.",
+          "correctAnswer": "false",
+          "explanation": "Saoshyant skal innlede «Ristakhiz», de dødes oppstandelse."
+        },
+        {
+          "id": "zoroastrianism-q7-5",
+          "type": "multipleChoice",
+          "question": "Hvordan vil elven av glødende metall kjennes for de rettferdige?",
+          "options": [
+            "Som brennende ild",
+            "Som kald is",
+            "Som et behagelig bad i varm melk",
+            "De trenger ikke gå gjennom den"
+          ],
+          "correctAnswer": "Som et behagelig bad i varm melk",
+          "explanation": "For de rettferdige skal det kjennes som et behagelig bad i varm melk."
+        },
+        {
+          "id": "zoroastrianism-q7-6",
+          "type": "trueFalse",
+          "question": "Alle de døde fra alle tider skal stige opp under Ristakhiz.",
+          "correctAnswer": "true",
+          "explanation": "Alle de døde, fra alle tider, skal stige opp av jorden, og familier skal gjenforenes."
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-perfected-world",
+      "title": "Den fullkomnede verden og den endelige seieren",
+      "order": 8,
+      "content": "Etter at den store prøven med glødende metall har renset hver sjel og selve verdens vev, oppnås den endelige seieren. Saoshyant, som Ahura Mazdas utsending, skal ofre en siste offergave som gjør alle sjeler udødelige. Angra Mainyu, det onde prinsippet, og alle hans demoniske krefter skal enten bli fullstendig utslettet eller gjort maktesløse for alltid og drevet bort fra skaperverket. Den rensede jorden skal fornyes og gjøres helt flat og jevn, et fullkomment materielt hjem for den fullkomne menneskeheten. Alle sjeler, nå renset og forent med sine Fravashier, skal leve i en tilstand av evig lykke, ungdom og glede i Ahura Mazdas fysiske nærvær. I denne fornyede verden vil det ikke lenger finnes smerte, lidelse, sult, tørst eller død. Menneskeheten skal tale ett språk og leve som én familie i en tilstand av evig lys og godhet, og oppfylle den opprinnelige, fullkomne planen for skapelsen.",
+      "keyTerms": [
+        "Ahura Mazda",
+        "Angra Mainyu",
+        "Udødelighet",
+        "Fornyet jord",
+        "Evig lykke"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q8-1",
+          "type": "multipleChoice",
+          "question": "Hva skjer med Angra Mainyu (det onde) ved tidens slutt?",
+          "options": [
+            "Han blir tilgitt og slutter seg til Ahura Mazda",
+            "Han blir evig hersker i helvete",
+            "Han blir fullstendig utslettet eller gjort maktesløs for alltid",
+            "Han flykter og skaper en ny, ond verden"
+          ],
+          "correctAnswer": "Han blir fullstendig utslettet eller gjort maktesløs for alltid",
+          "explanation": "Ved den endelige seieren blir Angra Mainyu og det onde fullstendig og permanent beseiret og fjernet fra skaperverket."
+        },
+        {
+          "id": "zoroastrianism-q8-2",
+          "type": "trueFalse",
+          "question": "I den fullkomnede verden eksisterer sjelene bare som åndelige vesener uten legemer.",
+          "correctAnswer": "false",
+          "explanation": "Den endelige tilstanden omfatter oppstandelsen av legemet og fornyelsen av den fysiske jorden. Menneskeheten lever som fullkomne vesener i en fullkomnet materiell verden."
+        },
+        {
+          "id": "zoroastrianism-q8-3",
+          "type": "multipleChoice",
+          "question": "Hva gjør alle sjeler udødelige i de siste dagene?",
+          "options": [
+            "Den store prøven med glødende metall",
+            "Et siste offer fra Saoshyant",
+            "Ahura Mazdas direkte inngripen",
+            "Naturlig evolusjon"
+          ],
+          "correctAnswer": "Et siste offer fra Saoshyant",
+          "explanation": "Saoshyant, som Ahura Mazdas utsending, skal ofre en siste offergave som gjør alle sjeler udødelige."
+        },
+        {
+          "id": "zoroastrianism-q8-4",
+          "type": "trueFalse",
+          "question": "Den fornyede jorden beholder sine fjell og daler.",
+          "correctAnswer": "false",
+          "explanation": "Den rensede jorden skal fornyes og gjøres helt flat og jevn."
+        },
+        {
+          "id": "zoroastrianism-q8-5",
+          "type": "multipleChoice",
+          "question": "I den fullkomnede verden vil menneskeheten:",
+          "options": [
+            "Være delt av ulike språk",
+            "Leve i adskilte kongedømmer",
+            "Tale ett språk og leve som én familie",
+            "Vende tilbake til primitive forhold"
+          ],
+          "correctAnswer": "Tale ett språk og leve som én familie",
+          "explanation": "Menneskeheten skal tale ett språk og leve som én familie i en tilstand av evig lys og godhet."
+        },
+        {
+          "id": "zoroastrianism-q8-6",
+          "type": "trueFalse",
+          "question": "Det vil fortsatt finnes død i den fornyede verden etter Frashokereti.",
+          "correctAnswer": "false",
+          "explanation": "I denne fornyede verden vil det ikke lenger finnes smerte, lidelse, sult, tørst eller død."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "zoroastrianism-mastery",
+    "title": "Mestringsprøve: Zoroastrisme",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "zoroastrianism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hva er navnet på den zoroastriske tanken om verdens endelige fornyelse?",
+        "options": [
+          "Ristakhiz",
+          "Frashokereti",
+          "Garo Demana",
+          "Sagdid"
+        ],
+        "correctAnswer": "Frashokereti",
+        "explanation": "Frashokereti er universets «gjøring vakker», kulminasjonen av den kosmiske historien i zoroastrismen."
+      },
+      {
+        "id": "zoroastrianism-mt-q2",
+        "type": "trueFalse",
+        "question": "I zoroastrismen møter sjelens egen samvittighet, Daena, den ved Chinvat-broen.",
+        "correctAnswer": "true",
+        "explanation": "Daena, sjelens egen religion og samvittighet personifisert, framstår enten som en vakker jomfru eller en grufull heks, avhengig av sjelens gjerninger i livet."
+      },
+      {
+        "id": "zoroastrianism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hva kalles den forhåndseksisterende guddommelige vokterånden som følger hver sjel?",
+        "options": [
+          "Urvan",
+          "Saoshyant",
+          "Asha",
+          "Fravashi"
+        ],
+        "correctAnswer": "Fravashi",
+        "explanation": "Fravashi er den fullkomne vokterånden som fungerer som veileder og beskytter for Urvan (sjelen)."
+      },
+      {
+        "id": "zoroastrianism-mt-q4",
+        "type": "matching",
+        "question": "Koble hvert zoroastrisk begrep til beskrivelsen:",
+        "pairs": [
+          {
+            "left": "Chinvat-broen",
+            "right": "Skillebroen der dommen begynner."
+          },
+          {
+            "left": "Rashnu",
+            "right": "Rettferdighetens yazata som veier gjerningene."
+          },
+          {
+            "left": "Saoshyant",
+            "right": "Den siste frelseren som vekker de døde."
+          },
+          {
+            "left": "Misvan Gatu",
+            "right": "«De blandedes sted» for balanserte sjeler."
+          }
+        ],
+        "correctAnswer": [
+          "Chinvat-broen",
+          "Skillebroen der dommen begynner.",
+          "Rashnu",
+          "Rettferdighetens yazata som veier gjerningene.",
+          "Saoshyant",
+          "Den siste frelseren som vekker de døde.",
+          "Misvan Gatu",
+          "«De blandedes sted» for balanserte sjeler."
+        ],
+        "explanation": "Dette er sentrale begreper i zoroastrisk eskatologi."
+      },
+      {
+        "id": "zoroastrianism-mt-q5",
+        "type": "trueFalse",
+        "question": "Det zoroastriske helvetet, Druj-o Demana, er et sted for evig fordømmelse av de ugudelige.",
+        "correctAnswer": "false",
+        "explanation": "Løgnens hus er et midlertidig sted for renselse, ettersom zoroastrismen lover universell frelse for alle sjeler."
+      },
+      {
+        "id": "zoroastrianism-mt-q6",
+        "type": "multipleChoice",
+        "question": "Etter hvilket prinsipp er de tre himlene som fører til Ahura Mazdas nærvær oppkalt?",
+        "options": [
+          "De hellige elementene: ild, vann og jord",
+          "De tre dommerne: Mithra, Sraosha og Rashnu",
+          "Trosbekjennelsen: gode tanker, gode ord og gode gjerninger",
+          "Årstidene: vår, sommer og høst"
+        ],
+        "correctAnswer": "Trosbekjennelsen: gode tanker, gode ord og gode gjerninger",
+        "explanation": "De tre første nivåene i paradiset er Humata (gode tanker), Hukhta (gode ord) og Hvarshta (gode gjerninger)."
+      }
+    ]
+  }
+}

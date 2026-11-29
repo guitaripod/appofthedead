@@ -1,0 +1,446 @@
+{
+  "id": "egyptian-afterlife",
+  "name": "Egypskt líf eftir dauðann",
+  "description": "Kynntu þér flókna andlega tækni Forn-Egypta fyrir lífið eftir dauðann, frá hættulegri ferðinni um Duat til Salar sannleikanna tveggja og loks til Reyrsvæðisins.",
+  "icon": "ankh",
+  "color": "#C19A6B",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "egyptian-intro",
+      "title": "Forn-Egyptaland: ferðin um Duat",
+      "order": 1,
+      "content": "Forn-Egyptaland var þekkt fyrir nákvæma þráhyggju sína gagnvart dauðanum og lífinu eftir dauðann og þróaði flókna andlega tækni í yfir þrjú þúsund ár. Þessi „andlega tækni“ náði yfir allt frá smíði grafhýsa og smurningarhelgisiða til flókinna texta og galdra sem áttu að leiða hinn látna í gegnum hina svikulu ferð til eilífs lífs. Fyrir Forn-Egypta var dauðinn ekki endir heldur umbreytandi leið, mikilvægur áfangi í sífelldri hringrás tilverunnar sem endurspeglaði daglega ferð sólarinnar. Dauðinn hratt af stað hættulegri ferð um Duat, hið falda ríki undir jörðinni þar sem sólarbátur Ra sigldi á hverri nóttu og barðist við öfl óreiðunnar til að fæðast að nýju við hverja dögun. Hinn látni, búinn lífsnauðsynlegri þekkingu og göldrum úr Dauðabókinni (upphaflega þekkt sem „Bókin um að ganga fram á daginn“), fór í gegnum tólf klukkustundir myrkurs sem samsvöruðu næturstundunum. Hver stund bauð upp á einstakar áskoranir, ófreskjulega verði og guðlega fundi, sem undirstrikar hversu mjög helgisiðum var fylgt og hversu vel undirbúið egypska lífið eftir dauðann var.",
+      "keyTerms": [
+        "Duat",
+        "Dauðabókin",
+        "Smurning",
+        "Sólarbátur Ra",
+        "Eilíft líf",
+        "Bókin um að ganga fram á daginn",
+        "Óreiða (Isfet)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q1-1",
+          "type": "multipleChoice",
+          "question": "Hver var tilgangur „andlegu tækninnar“ í Forn-Egyptalandi?",
+          "options": [
+            "Að byggja pýramída hraðar",
+            "Að leiða hinn látna til eilífs lífs",
+            "Að spá fyrir um framtíðina",
+            "Að eiga samskipti við lifandi dýr"
+          ],
+          "correctAnswer": "Að leiða hinn látna til eilífs lífs",
+          "explanation": "Þessi „andlega tækni“ náði yfir allt frá smíði grafhýsa og smurningarhelgisiða til flókinna texta og galdra sem áttu að leiða hinn látna í gegnum hina svikulu ferð til eilífs lífs."
+        },
+        {
+          "id": "egyptian-q1-2",
+          "type": "trueFalse",
+          "question": "Dauðinn í Forn-Egyptalandi var talinn vera endanleg lok tilverunnar.",
+          "correctAnswer": "false",
+          "explanation": "Fyrir Forn-Egypta var dauðinn ekki endir heldur umbreytandi leið, mikilvægur áfangi í sífelldri hringrás tilverunnar."
+        },
+        {
+          "id": "egyptian-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvert var upphaflega heiti „Dauðabókarinnar“?",
+          "options": [
+            "Bók um eilíft líf",
+            "Bókin um að ganga fram á daginn",
+            "Bók undirheimanna",
+            "Bók Ósíris"
+          ],
+          "correctAnswer": "Bókin um að ganga fram á daginn",
+          "explanation": "Dauðabókin var upphaflega þekkt sem „Bókin um að ganga fram á daginn“."
+        },
+        {
+          "id": "egyptian-q1-4",
+          "type": "trueFalse",
+          "question": "Ferðin um Duat var talin auðveld og án áskorana.",
+          "correctAnswer": "false",
+          "explanation": "Dauðinn hratt af stað hættulegri ferð um Duat... Hver stund bauð upp á einstakar áskoranir, ófreskjulega verði og guðlega fundi."
+        },
+        {
+          "id": "egyptian-q1-5",
+          "type": "multipleChoice",
+          "question": "Hversu margar klukkustundir myrkurs fór hinn látni í gegnum í Duat?",
+          "options": [
+            "Sex klukkustundir",
+            "Átta klukkustundir",
+            "Tólf klukkustundir",
+            "Tuttugu og fjórar klukkustundir"
+          ],
+          "correctAnswer": "Tólf klukkustundir",
+          "explanation": "Hinn látni fór í gegnum tólf klukkustundir myrkurs sem samsvöruðu næturstundunum."
+        },
+        {
+          "id": "egyptian-q1-6",
+          "type": "trueFalse",
+          "question": "Daglega ferð sólarinnar endurspeglaðist í egypskri hugmynd um dauða og endurfæðingu.",
+          "correctAnswer": "true",
+          "explanation": "Dauðinn var mikilvægur áfangi í sífelldri hringrás tilverunnar sem endurspeglaði daglega ferð sólarinnar, þar sem sólarbátur Ra sigldi á hverri nóttu og barðist við öfl óreiðunnar til að fæðast að nýju við hverja dögun."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-souls",
+      "title": "Hlutar sálarinnar: Ka, Ba og Akh",
+      "order": 2,
+      "content": "Forn-Egyptar trúðu því að manneskjan væri samsett úr mörgum andlegum hlutum sem gegndu hver um sig mikilvægu hlutverki í lífinu og eftir dauðann. „Ka“ var lífskrafturinn eða andlegi tvífarinn, fæddur með einstaklingnum og hélt áfram að dvelja í grafhýsinu eftir dauðann. Það þurfti næringu í formi fórna (matar, drykkjar og reykelsis) frá hinum lifandi til að lifa af. „Ba“ táknaði persónuleika, sérstöðu og hreyfanleika hins látna. Það var oft sýnt sem fugl með mannshöfuð, sem gat ferðast milli jarðneska ríkisins og undirheimanna, heimsótt hina lifandi og sinnt þörfum Ka. „Akh“ var umbreyttur, dýrlegur andi sem náði eilífu lífi og sameinaði Ka og Ba eftir að hafa staðist dóminn í Sal sannleikanna tveggja og hættur Duat. Aðrir minna þekktir hlutar voru „Ib“ (hjartað, sæti hugsunar og tilfinninga), „Ren“ (sanna nafnið, nauðsynlegt til að vera til) og „Shut“ (skuggi, andlegur tvífari). Öll þessi atriði þurftu að varðveitast og virkjast með helgisiðum svo hinn látni næði sælu lífi eftir dauðann. Smurning var afar mikilvæg því hún tryggði Ka líkamlegt akkeri, ef það þyrfti að snúa aftur í líkamann.",
+      "keyTerms": [
+        "Ka (lífskraftur)",
+        "Ba (persónuleiki)",
+        "Akh (dýrlegur andi)",
+        "Ib (hjarta)",
+        "Ren (nafn)",
+        "Shut (skuggi)",
+        "Smurning",
+        "Fórnir"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvaða hluti sálarinnar táknaði lífskraftinn og dvaldi í grafhýsinu?",
+          "options": [
+            "Ba",
+            "Akh",
+            "Skuggi",
+            "Ka"
+          ],
+          "correctAnswer": "Ka",
+          "explanation": "Ka, sem táknar lífskraftinn eða andlega tvífarann, fæddist með einstaklingnum og hélt áfram að dvelja í grafhýsinu og þurfti næringu í formi fórna."
+        },
+        {
+          "id": "egyptian-q2-2",
+          "type": "trueFalse",
+          "question": "Ba bar ábyrgð á líkamlegri varðveislu líkamans.",
+          "correctAnswer": "false",
+          "explanation": "Ba táknaði persónuleika, sérstöðu og hreyfanleika hins látna. Það var oft sýnt sem fugl með mannshöfuð og gat ferðast milli jarðneska ríkisins og undirheimanna."
+        },
+        {
+          "id": "egyptian-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvað táknaði „Akh“?",
+          "options": [
+            "Líkamann",
+            "Hjartað",
+            "Umbreyttan, dýrlegan anda sem náði eilífu lífi",
+            "Skuggann"
+          ],
+          "correctAnswer": "Umbreyttan, dýrlegan anda sem náði eilífu lífi",
+          "explanation": "„Akh“ var umbreyttur, dýrlegur andi sem náði eilífu lífi og sameinaði Ka og Ba eftir að hafa staðist dóminn."
+        },
+        {
+          "id": "egyptian-q2-4",
+          "type": "trueFalse",
+          "question": "Smurning skipti engu máli fyrir afkomu Ka.",
+          "correctAnswer": "false",
+          "explanation": "Smurning var afar mikilvæg því hún tryggði Ka líkamlegt akkeri, ef það þyrfti að snúa aftur í líkamann."
+        },
+        {
+          "id": "egyptian-q2-5",
+          "type": "multipleChoice",
+          "question": "Hvernig var Ba yfirleitt sýnt í egypskri list?",
+          "options": [
+            "Sem skarabæ",
+            "Sem fugl með mannshöfuð",
+            "Sem sjakali",
+            "Sem gullinn ankh"
+          ],
+          "correctAnswer": "Sem fugl með mannshöfuð",
+          "explanation": "Ba táknaði persónuleika, sérstöðu og hreyfanleika hins látna og var oft sýnt sem fugl með mannshöfuð."
+        },
+        {
+          "id": "egyptian-q2-6",
+          "type": "trueFalse",
+          "question": "Ib var egypska heitið á hjartanu, talið vera sæti hugsunar og tilfinninga.",
+          "correctAnswer": "true",
+          "explanation": "Aðrir minna þekktir hlutar voru „Ib“ (hjartað, sæti hugsunar og tilfinninga)."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-judgment",
+      "title": "Salur sannleikanna tveggja: hjartað vegið",
+      "order": 3,
+      "content": "Hápunktur ferðarinnar í egypska lífinu eftir dauðann var „Salur sannleikanna tveggja“, sem Ósíris, herra undirheimanna, stýrði. Hér gekkst hinn látni undir hina afgerandi athöfn „vigtunar hjartans“. Hjarta hins látna (Ib), sem talið var vera sæti greindar, tilfinninga og samvisku, var lagt á aðra skál „Vogar Ma'at“ (gyðju sannleikans, réttlætis og heimsreglunnar). Á hinni skálinni lá fjöður Ma'at, fjöður sannleikans. Farsæl niðurstaða þýddi að hjartað vó jafnt á móti fjöðrinni, sem benti til lífs lifuðu í samræmi við reglur Ma'at, sannleika, réttlæti og reglu. Í þessu ferli las hinn látni upp „Neikvæðu játninguna“ eða „Yfirlýsingu sakleysis“ og taldi upp 42 syndir sem hann sagðist ekki hafa framið, fyrir framan 42 guðlega dómara. Ef hjartað var þungt af misgjörðum var það étið af hinni ófreskjulegu Ammit (blendingsveru úr krókódíl, ljóni og flóðhesti), sem leiddi til „annars dauðans“, skelfilegrar tortímingar sálarinnar sem kom í veg fyrir aðgang að eilífri sælu. Farsæl vigtun veitti hinum látna hins vegar aðgang að sæluríkinu „Reyrsvæðinu“, egypsku paradís. Þót, guð visku og ritlistar, skráði niðurstöðu þessa helga dóms.",
+      "keyTerms": [
+        "Salur sannleikanna tveggja",
+        "Ósíris",
+        "Vigtun hjartans",
+        "Ma'at (fjöður)",
+        "Neikvæða játningin",
+        "Ammit (Gleypirinn)",
+        "Annar dauðinn (tortíming)",
+        "Reyrsvæðið",
+        "Þót"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q3-1",
+          "type": "multipleChoice",
+          "question": "Hver stýrði Sal sannleikanna tveggja?",
+          "options": [
+            "Ra",
+            "Ísis",
+            "Ósíris",
+            "Hórus"
+          ],
+          "correctAnswer": "Ósíris",
+          "explanation": "Salur sannleikanna tveggja var stýrður af Ósíris, herra undirheimanna."
+        },
+        {
+          "id": "egyptian-q3-2",
+          "type": "trueFalse",
+          "question": "Hjartað var vegið á móti gullnu líkneski af Ósíris.",
+          "correctAnswer": "false",
+          "explanation": "Hjarta hins látna var lagt á aðra skál „Vogar Ma'at“ (gyðju sannleikans, réttlætis og heimsreglunnar). Á hinni skálinni lá fjöður Ma'at, fjöður sannleikans."
+        },
+        {
+          "id": "egyptian-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvaða skepna át hjartað ef það stóðst ekki vigtunina?",
+          "options": [
+            "Anúbis",
+            "Sfinx",
+            "Sobek",
+            "Ammit"
+          ],
+          "correctAnswer": "Ammit",
+          "explanation": "Ef hjartað var þungt af misgjörðum var það étið af hinni ófreskjulegu Ammit."
+        },
+        {
+          "id": "egyptian-q3-4",
+          "type": "trueFalse",
+          "question": "Í „Neikvæðu játningunni“ var játað allar syndir sem framdar voru á ævinni.",
+          "correctAnswer": "false",
+          "explanation": "Hinn látni las upp „Neikvæðu játninguna“ eða „Yfirlýsingu sakleysis“ og taldi upp 42 syndir sem hann sagðist ekki hafa framið, fyrir framan 42 guðlega dómara."
+        },
+        {
+          "id": "egyptian-q3-5",
+          "type": "multipleChoice",
+          "question": "Hvaða guð skráði niðurstöðu vigtunar hjartans?",
+          "options": [
+            "Anúbis",
+            "Hórus",
+            "Þót",
+            "Set"
+          ],
+          "correctAnswer": "Þót",
+          "explanation": "Þót, guð visku og ritlistar, skráði niðurstöðu þessa helga dóms."
+        },
+        {
+          "id": "egyptian-q3-6",
+          "type": "trueFalse",
+          "question": "Farsæl vigtun þýddi að hjartað var léttara en fjöður Ma'at.",
+          "correctAnswer": "false",
+          "explanation": "Farsæl niðurstaða þýddi að hjartað vó jafnt á móti fjöðrinni, sem benti til lífs lifuðu í samræmi við reglur Ma'at, sannleika, réttlæti og reglu."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-paradise-special-fates",
+      "title": "Reyrsvæðið og sérstök örlög faraóa",
+      "order": 4,
+      "content": "Farsæl vigtun hjartans veitti aðgang að „Reyrsvæðinu“ (Aaru), egypsku paradís. Það var hugsað sem hugsjónaútgáfa af jarðnesku lífi, frjótt og auðugt land þar sem hinn látni naut eilífs friðar, ræktaði gnægð uppskeru og hitti ástvini á ný. Þetta var ríki laust við skort, sjúkdóma og sorg, fullkomin endurspeglun Nílardalsins, þar sem hinir réttlátu gátu lifað að eilífu í sátt við guðina. Væntingar um líf eftir dauðann voru þó oft ólíkar fyrir faraóa og yfirstéttina. Þótt almenningur þráði Reyrsvæðið sóttust faraóar eftir stórkostlegri örlögum, oft með því að ganga til liðs við sólarbát Ra til að sigla um himininn að eilífu og taka þátt í daglegri hringrás alheimsendurnýjunar. Sumir faraóar stefndu einnig að því að umbreytast í „Hina óforgengilegu“ (stjörnur) á norðurhimninum og lifa að eilífu. Hugtakið „ushabtis“ (grafarlíkön) var mikilvægt fyrir alla. Þessar litlu styttur voru töfrum gæddar lífi til að vinna erfiðisverk fyrir hinn látna í lífinu eftir dauðann, svo hann gæti hvílst án striks. Fyrir almennan mann þýddi það að eiga ushabtis að hann losnaði við líkamlega vinnu á Reyrsvæðinu. Fyrir faraóa gat það falið í sér að sinna skyldum fyrir guðina eða aðstoða við ferð Ra um himininn.",
+      "keyTerms": [
+        "Reyrsvæðið (Aaru)",
+        "Hugsjónaútgáfa af jarðnesku lífi",
+        "Eilífur friður",
+        "Sólarbátur Ra",
+        "Hinir óforgengilegu (stjörnur)",
+        "Ushabtis (grafarlíkön)",
+        "Líf faraóa eftir dauðann"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvernig var „Reyrsvæðið“ hugsað?",
+          "options": [
+            "Sem auðn eyðimörk",
+            "Sem eldheimur undirheimanna",
+            "Sem hugsjónaútgáfa af jarðnesku lífi",
+            "Sem dimmt og skuggalegt ríki"
+          ],
+          "correctAnswer": "Sem hugsjónaútgáfa af jarðnesku lífi",
+          "explanation": "Reyrsvæðið (Aaru) var hugsað sem hugsjónaútgáfa af jarðnesku lífi, frjótt og auðugt land þar sem hinn látni naut eilífs friðar."
+        },
+        {
+          "id": "egyptian-q4-2",
+          "type": "trueFalse",
+          "question": "Faraóar stefndu yfirleitt að sama lífi eftir dauðann og almenningur, Reyrsvæðinu.",
+          "correctAnswer": "false",
+          "explanation": "Þótt almenningur þráði Reyrsvæðið sóttust faraóar eftir stórkostlegri örlögum, svo sem að ganga til liðs við sólarbát Ra eða umbreytast í „Hina óforgengilegu“ (stjörnur)."
+        },
+        {
+          "id": "egyptian-q4-3",
+          "type": "multipleChoice",
+          "question": "Til hvers voru „ushabtis“ notuð?",
+          "options": [
+            "Til að gæta grafhýsanna",
+            "Til að næra Ka",
+            "Til að vinna erfiðisverk fyrir hinn látna í lífinu eftir dauðann",
+            "Til að skrá ævisögu hins látna"
+          ],
+          "correctAnswer": "Til að vinna erfiðisverk fyrir hinn látna í lífinu eftir dauðann",
+          "explanation": "Ushabtis (grafarlíkön) voru töfrum gædd lífi til að vinna erfiðisverk fyrir hinn látna í lífinu eftir dauðann, svo hann gæti hvílst án striks."
+        },
+        {
+          "id": "egyptian-q4-4",
+          "type": "trueFalse",
+          "question": "Reyrsvæðið var staður erfiðis og þjáninga.",
+          "correctAnswer": "false",
+          "explanation": "Þetta var ríki laust við skort, sjúkdóma og sorg, fullkomin endurspeglun Nílardalsins, þar sem hinir réttlátu gátu lifað að eilífu í sátt við guðina."
+        },
+        {
+          "id": "egyptian-q4-5",
+          "type": "multipleChoice",
+          "question": "Hvaða umbreytingu stefndu sumir faraóar að í lífinu eftir dauðann?",
+          "options": [
+            "Að verða krókódílar í Níl",
+            "Að umbreytast í „Hina óforgengilegu“ (stjörnur)",
+            "Að renna saman við eyðimerkursandinn",
+            "Að verða jarðneskir andar"
+          ],
+          "correctAnswer": "Að umbreytast í „Hina óforgengilegu“ (stjörnur)",
+          "explanation": "Sumir faraóar stefndu einnig að því að umbreytast í „Hina óforgengilegu“ (stjörnur) á norðurhimninum og lifa að eilífu."
+        },
+        {
+          "id": "egyptian-q4-6",
+          "type": "trueFalse",
+          "question": "Reyrsvæðið var lýst sem fullkominni endurspeglun Nílardalsins.",
+          "correctAnswer": "true",
+          "explanation": "Þetta var ríki laust við skort, sjúkdóma og sorg, fullkomin endurspeglun Nílardalsins, þar sem hinir réttlátu gátu lifað að eilífu í sátt við guðina."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "egyptian-mastery",
+    "title": "Lokapróf um egypskt líf eftir dauðann",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "egyptian-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvað var „Duat“ í trú Forn-Egypta?",
+        "options": [
+          "Land hinna lifandi",
+          "Hið falda ríki undir jörðinni",
+          "Himnesk paradís",
+          "Staðurinn þar sem smurning fór fram"
+        ],
+        "correctAnswer": "Hið falda ríki undir jörðinni",
+        "explanation": "Dauðinn hratt af stað hættulegri ferð um Duat, hið falda ríki undir jörðinni."
+      },
+      {
+        "id": "egyptian-mt-q2",
+        "type": "trueFalse",
+        "question": "„Ba“ var lífskrafturinn sem dvaldi í grafhýsinu.",
+        "correctAnswer": "false",
+        "explanation": "„Ka“ var lífskrafturinn eða andlegi tvífarinn, fæddur með einstaklingnum og hélt áfram að dvelja í grafhýsinu. „Ba“ táknaði persónuleika, sérstöðu og hreyfanleika hins látna."
+      },
+      {
+        "id": "egyptian-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hver stýrði vigtun hjartans?",
+        "options": [
+          "Ra",
+          "Anúbis",
+          "Ísis",
+          "Ósíris"
+        ],
+        "correctAnswer": "Ósíris",
+        "explanation": "Salur sannleikanna tveggja var stýrður af Ósíris, herra undirheimanna, þar sem vigtun hjartans fór fram."
+      },
+      {
+        "id": "egyptian-mt-q4",
+        "type": "matching",
+        "question": "Paraðu hvern hluta egypskrar sálar við lýsingu hans:",
+        "pairs": [
+          {
+            "left": "Ka",
+            "right": "Lífskraftur/andlegur tvífari"
+          },
+          {
+            "left": "Ba",
+            "right": "Persónuleiki/hreyfanleiki"
+          },
+          {
+            "left": "Akh",
+            "right": "Dýrlegur andi"
+          },
+          {
+            "left": "Ib",
+            "right": "Hjarta, sæti hugsunar og tilfinninga"
+          }
+        ],
+        "correctAnswer": [
+          "Ka",
+          "Lífskraftur/andlegur tvífari",
+          "Ba",
+          "Persónuleiki/hreyfanleiki",
+          "Akh",
+          "Dýrlegur andi",
+          "Ib",
+          "Hjarta, sæti hugsunar og tilfinninga"
+        ],
+        "explanation": "Þetta eru helstu andlegu hlutar sem talið var að mynduðu manneskju í Forn-Egyptalandi."
+      },
+      {
+        "id": "egyptian-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvað myndi gerast ef hjartað væri þyngra en fjöður Ma'at?",
+        "options": [
+          "Sálin færi strax á Reyrsvæðið",
+          "Ammit myndi éta hjartað, sem leiddi til annars dauðans",
+          "Sálin yrði endurholdguð",
+          "Sálin myndi ganga til liðs við sólarbát Ra"
+        ],
+        "correctAnswer": "Ammit myndi éta hjartað, sem leiddi til annars dauðans",
+        "explanation": "Ef hjartað var þungt af misgjörðum var það étið af hinni ófreskjulegu Ammit, sem leiddi til „annars dauðans“, skelfilegrar tortímingar sálarinnar."
+      },
+      {
+        "id": "egyptian-mt-q6",
+        "type": "trueFalse",
+        "question": "Faraóar áttu alltaf von á Reyrsvæðinu, rétt eins og almenningur.",
+        "correctAnswer": "false",
+        "explanation": "Faraóar áttu von á stórkostlegri örlögum, svo sem að ganga til liðs við sólarbát Ra eða umbreytast í „Hina óforgengilegu“ (stjörnur) á norðurhimninum."
+      },
+      {
+        "id": "egyptian-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hvert var upphaflega heiti „Dauðabókarinnar“?",
+        "options": [
+          "Bók um eilíft líf",
+          "Bókin um að ganga fram á daginn",
+          "Bók undirheimanna",
+          "Bók Ósíris"
+        ],
+        "correctAnswer": "Bókin um að ganga fram á daginn",
+        "explanation": "Hinn látni, búinn lífsnauðsynlegri þekkingu og göldrum úr Dauðabókinni (upphaflega þekkt sem „Bókin um að ganga fram á daginn“), fór í gegnum tólf klukkustundir myrkurs."
+      },
+      {
+        "id": "egyptian-mt-q8",
+        "type": "multipleChoice",
+        "question": "Hvaða hluti sálarinnar táknaði lífskraftinn og dvaldi í grafhýsinu?",
+        "options": [
+          "Ba",
+          "Akh",
+          "Skuggi",
+          "Ka"
+        ],
+        "correctAnswer": "Ka",
+        "explanation": "Ka, sem táknar lífskraftinn eða andlega tvífarann, fæddist með einstaklingnum og hélt áfram að dvelja í grafhýsinu og þurfti næringu í formi fórna."
+      }
+    ]
+  }
+}

@@ -1,0 +1,623 @@
+{
+  "id": "islam",
+  "name": "Islam",
+  "description": "Odkryj precyzyjną i szczegółową kartografię drogi śmierci w islamie: od Anioła Śmierci, przez grób i Godzinę Ostateczną, po przejście przez As-Sirat do Dżanny lub Dżahannam.",
+  "icon": "star_and_crescent",
+  "color": "#009000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "islam-intro",
+      "title": "Islam: Precyzyjna kartografia tego, co niewidzialne, i Anioł Śmierci",
+      "order": 1,
+      "content": "Eschatologia islamska, czyli nauka o czasach ostatecznych i życiu pozagrobowym, oferuje wyjątkowo złożoną i precyzyjnie opisaną mapę drogi po śmierci. Każdy etap, od chwili oddzielenia duszy po wieczne mieszkanie, jest drobiazgowo opisany i wyjaśniony w fundamentalnych tekstach islamu: w Świętym Koranie, bezpośrednim słowie Allaha, oraz w hadisach, czyli powiedzeniach i tradycjach Proroka Muhammada (niech będzie z nim pokój). Gdy zbliżają się ostatnie chwile ziemskiego życia, umierający otrzymuje głębokie spojrzenie na swój nieuchronny los. W tym krytycznym momencie pojawia się Azrael, groźny Anioł Śmierci (znany także jako Malak al-Mawt). Postać, w jakiej ukazuje się Azrael, odzwierciedla duchowy stan umierającego: wobec sprawiedliwych przybiera piękne, spokojne i pocieszające oblicze, a wobec niegodziwych przyjmuje postać przerażającą i odpychającą. Sprawiedliwemu wierzącemu Azrael wypełnia swoje zadanie z najwyższą delikatnością, wydobywając duszę z łatwością, porównywaną do kropli wody wyślizgującej się z bukłaka lub włosa wyciąganego z ciasta. To bezbolesne odejście oznacza boskie miłosierdzie i przyjęcie. Natomiast w przypadku niegodziwych wydobycie przedstawia się jako gwałtowne i bolesne, jak ciernistą gałąź wyciąganą przez mokrą wełnę, co symbolizuje głęboki opór duszy i konsekwencje życia spędzonego w buncie przeciwko boskim przykazaniom. To pierwsze spotkanie wyznacza ton dalszych doświadczeń duszy w życiu pozagrobowym, podkreślając natychmiastowy i głęboki wpływ ziemskich czynów i przekonań.",
+      "keyTerms": [
+        "Azrael (Malak al-Mawt)",
+        "Koran",
+        "Hadisy",
+        "Eschatologia",
+        "Wydobycie duszy",
+        "Sprawiedliwi",
+        "Niegodziwi"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q1-1",
+          "type": "multipleChoice",
+          "question": "Jaka jest rola Azraela w wierzeniach islamskich?",
+          "options": [
+            "Anioła stworzenia",
+            "Anioła Śmierci",
+            "Anioła miłosierdzia",
+            "Anioła sądu"
+          ],
+          "correctAnswer": "Anioła Śmierci",
+          "explanation": "Azrael jest znany w tradycji islamskiej jako Anioł Śmierci."
+        },
+        {
+          "id": "islam-q1-2",
+          "type": "multipleChoice",
+          "question": "Jak Azrael ukazuje się sprawiedliwemu umierającemu?",
+          "options": [
+            "Przerażająco i odpychająco",
+            "Pięknie i spokojnie",
+            "Jako oślepiające światło",
+            "Niewidzialnie"
+          ],
+          "correctAnswer": "Pięknie i spokojnie",
+          "explanation": "Wobec sprawiedliwych Azrael ukazuje się w pięknym, spokojnym i pocieszającym obliczu."
+        },
+        {
+          "id": "islam-q1-3",
+          "type": "multipleChoice",
+          "question": "Jak opisano wydobycie duszy niegodziwego?",
+          "options": [
+            "Jak wodę z bukłaka",
+            "Jak włos z ciasta",
+            "Jak ciernistą gałąź przez mokrą wełnę",
+            "Jak łagodny powiew wiatru"
+          ],
+          "correctAnswer": "Jak ciernistą gałąź przez mokrą wełnę",
+          "explanation": "W przypadku niegodziwych wydobycie przedstawia się jako gwałtowne i bolesne, jak ciernistą gałąź wyciąganą przez mokrą wełnę."
+        },
+        {
+          "id": "islam-q1-4",
+          "type": "trueFalse",
+          "question": "Eschatologia islamska nie zawiera szczegółowych opisów życia pozagrobowego.",
+          "correctAnswer": "false",
+          "explanation": "Eschatologia islamska przedstawia być może najbardziej szczegółową mapę drogi śmierci, precyzyjnie opisaną w Koranie i hadisach."
+        },
+        {
+          "id": "islam-q1-5",
+          "type": "trueFalse",
+          "question": "Umierający otrzymuje spojrzenie na swój nieuchronny los.",
+          "correctAnswer": "true",
+          "explanation": "Gdy zbliżają się ostatnie chwile ziemskiego życia, umierający otrzymuje głębokie spojrzenie na swój nieuchronny los."
+        },
+        {
+          "id": "islam-q1-6",
+          "type": "trueFalse",
+          "question": "Postać Azraela jest taka sama dla wszystkich umierających.",
+          "correctAnswer": "false",
+          "explanation": "Postać, w jakiej ukazuje się Azrael, odzwierciedla duchowy stan umierającego: piękna wobec sprawiedliwych, przerażająca wobec niegodziwych."
+        }
+      ]
+    },
+    {
+      "id": "islam-ascension",
+      "title": "Wniebowstąpienie i próba grobu (barzach)",
+      "order": 2,
+      "content": "Bezpośrednio po wydobyciu dusza rozpoczyna niebiańską podróż, wznosząc się przez warstwy siedmiu niebios, z których każde stanowi odrębną sferę boskiego stworzenia. Dla dusz sprawiedliwych, ozdobionych czystością i dobrymi uczynkami, bramy każdego nieba otwierają się bez oporu, w towarzystwie pozdrowień i modlitw aniołów. Ich wędrówka jest szybka i spokojna, kończy się czasowym miejscem spoczynku w najwyższych niebiosach albo czasem powrotem do grobów aż do Dnia Sądu, ale w stanie ukojenia. Natomiast dusze niegodziwych doświadczają natychmiastowego i druzgocącego odrzucenia: bramy nieba pozostają zamknięte, a one zostają odrzucone z powrotem na ziemię, pozbawione dostępu do sfer niebieskich. Po powrocie na ziemię rozpoczyna się nowa faza życia pozagrobowego w grobie, zwana barzach. Ten okres, często tłumaczony jako 'rozdział' lub 'okres pośredni', stanowi przejściową sferę między śmiercią a ostatecznym zmartwychwstaniem. Zmarły, nawet gdy jest fizycznie pochowany, zachowuje pewną formę świadomości, zdolną do słyszenia oddalających się kroków żałobników. Wkrótce potem w grobie pojawiają się dwaj groźni i potężni aniołowie, Munkar i Nakir, o przerażających obliczach i głosach jak grzmot. Zadają trzy zasadnicze pytania, których odpowiedzi natychmiast determinują los duszy w barzach: 'Kto jest twoim Panem?', 'Jaka jest twoja religia?' i 'Kto jest twoim prorokiem?'. Sprawiedliwy wierzący, wsparty wiarą i uczynkami, pewnie odpowie: 'Allah jest moim Panem, islam jest moją religią, a Muhammad jest moim prorokiem'. Jego grób wówczas cudownie się rozszerzy, stanie się przestronny i wypełniony boskim światłem, przesycony niebiańską wonią, i będzie spokojnym ogrodem aż do zmartwychwstania. Dla niegodziwych, którzy z powodu braku wiary lub obłudy nie potrafią udzielić właściwych odpowiedzi, grób zacznie gwałtownie zaciskać się do wewnątrz, miażdżąc im żebra, wypełni się dusznymi ciemnościami i palącym upałem, stając się bolesnym preludium do większej męki Ognia Piekielnego. Ta próba grobu podkreśla natychmiastowość rozliczenia oraz doniosłość najgłębszych przekonań i czynów w islamie.",
+      "keyTerms": [
+        "Siedem niebios",
+        "Barzach",
+        "Munkar i Nakir",
+        "Męka grobu",
+        "Ukojenie grobu",
+        "Kijamat (Zmartwychwstanie)"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q2-1",
+          "type": "multipleChoice",
+          "question": "Czym jest 'barzach' w wierzeniach islamskich?",
+          "options": [
+            "Mostem nad piekłem",
+            "Aniołem Śmierci",
+            "Granicą między śmiercią a zmartwychwstaniem",
+            "Rajem dla dusz"
+          ],
+          "correctAnswer": "Granicą między śmiercią a zmartwychwstaniem",
+          "explanation": "W grobie zaczyna się barzach, przejściowy okres między śmiercią a zmartwychwstaniem."
+        },
+        {
+          "id": "islam-q2-2",
+          "type": "multipleChoice",
+          "question": "Co dzieje się z grobem niegodziwego po przesłuchaniu przez Munkara i Nakira?",
+          "options": [
+            "Rozszerza się i wypełnia światłem",
+            "Staje się pięknym ogrodem",
+            "Gwałtownie zaciska się do wewnątrz i wypełnia ciemnością oraz żarem",
+            "Pozostaje bez zmian"
+          ],
+          "correctAnswer": "Gwałtownie zaciska się do wewnątrz i wypełnia ciemnością oraz żarem",
+          "explanation": "Dla niegodziwych grób gwałtownie zaciśnie się do wewnątrz, wypełniając się duszącymi ciemnościami i palącym upałem, co stanie się bolesnym preludium do męki Ognia Piekielnego."
+        },
+        {
+          "id": "islam-q2-3",
+          "type": "multipleChoice",
+          "question": "Co dzieje się z duszami sprawiedliwych podczas ich niebiańskiej podróży?",
+          "options": [
+            "Są odrzucane przy każdym niebie",
+            "Bramy każdego nieba otwierają się bez oporu, z pozdrowieniami aniołów",
+            "Pozostają na ziemi",
+            "Natychmiast trafiają do piekła"
+          ],
+          "correctAnswer": "Bramy każdego nieba otwierają się bez oporu, z pozdrowieniami aniołów",
+          "explanation": "Dla dusz sprawiedliwych, ozdobionych czystością i dobrymi uczynkami, bramy każdego nieba otwierają się bez oporu, w towarzystwie pozdrowień i modlitw aniołów."
+        },
+        {
+          "id": "islam-q2-4",
+          "type": "trueFalse",
+          "question": "Munkar i Nakir to aniołowie, którzy w grobie bronią sprawiedliwych.",
+          "correctAnswer": "false",
+          "explanation": "Munkar i Nakir to groźni aniołowie, którzy zadają trzy pytania, determinujące natychmiastowy los."
+        },
+        {
+          "id": "islam-q2-5",
+          "type": "trueFalse",
+          "question": "Zmarły słyszy oddalające się kroki swoich żałobników.",
+          "correctAnswer": "true",
+          "explanation": "Zmarły, nawet gdy jest fizycznie pochowany, zachowuje pewną formę świadomości, zdolną do słyszenia oddalających się kroków żałobników."
+        },
+        {
+          "id": "islam-q2-6",
+          "type": "trueFalse",
+          "question": "Dusze niegodziwych są przyjmowane do niebios podczas wniebowstąpienia.",
+          "correctAnswer": "false",
+          "explanation": "Dusze niegodziwych doświadczają natychmiastowego i druzgocącego odrzucenia: bramy nieba pozostają zamknięte, a one zostają odrzucone z powrotem na ziemię."
+        }
+      ]
+    },
+    {
+      "id": "islam-final-hour",
+      "title": "Godzina Ostateczna: Kosmiczne przewroty i zmartwychwstanie",
+      "order": 3,
+      "content": "Nadejście Godziny Ostatecznej (Yawm al-Kijamah), Dnia Zmartwychwstania, zapowiadają seria bezprecedensowych i kataklizmicznych znaków kosmicznych, przepowiedzianych w islamskich proroctwach. Należą do nich monumentalne wydarzenia, takie jak wschód słońca na zachodzie, pojawienie się Dadżdżala (Antychrysta), zstąpienie Proroka Jezusa (Isy), wyjście Jadżudża i Madżudża (Gog i Magog) oraz nadejście Imama Mahdiego. Ostatecznym impulsem Godziny Ostatecznej jest zatrąbienie w Surę przez wielkiego anioła Israfila, jednego z czterech archaniołów. Israfil zatrąbi dwukrotnie. Pierwszy dźwięk, przerażający i ogłuszający, sprawi, że każda żywa istota, od ludzi po zwierzęta i anioły, natychmiast umrze, kładąc kres całemu stworzeniu. Po czasie o nieznanej długości Israfil zatrąbi po raz drugi, oznajmiając cudowne zmartwychwstanie. W tym momencie ludzkość powstanie z grobów, wychodząc naga i nieobrzezana, dokładnie tak, jak była w chwili narodzin, pchana nieodpartą potrzebą pędu ku Równinie Zgromadzenia (Yawm al-Haszr). Ta rozległa, płaska przestrzeń, pozbawiona jakiegokolwiek schronienia, stanie się sceną pierwszego zgromadzenia wszystkich dusz, od Adama po ostatniego człowieka. Słońce, które wcześniej wzeszło na zachodzie, opuści się na odległość zaledwie mili nad głowami, a upał wzrośnie do niewyobrażalnego stopnia. Ludzie zanurzą się we własnym pocie, którego głębokość będzie proporcjonalna do nagromadzonych grzechów. Sprawiedliwi wierzący znajdą jednak cudowny cień pod majestatycznym Tronem Allaha, ochronieni przed palącym skwarem. Czas oczekiwania na tej równinie może trwać niezmierzoną wieczność, w niektórych przekazach szacowaną nawet na 50 000 lat, a w tym czasie ludzkość będzie znosić ogromne cierpienie i niepokój, tęskniąc za rozpoczęciem Rozliczenia i wstawiennictwem Proroka Muhammada (niech będzie z nim pokój).",
+      "keyTerms": [
+        "Godzina Ostateczna (Yawm al-Kijamah)",
+        "Israfil",
+        "Sura (Trąba)",
+        "Równina Zgromadzenia (Yawm al-Haszr)",
+        "Tron Allaha",
+        "Dadżdżal",
+        "Imam Mahdi",
+        "Jadżudż i Madżudż",
+        "Wstawiennictwo"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q3-1",
+          "type": "multipleChoice",
+          "question": "Jakie zjawisko niebieskie poprzedza Godzinę Ostateczną w islamie?",
+          "options": [
+            "Księżyc zmieniający kolor na niebieski",
+            "Wschód słońca na zachodzie",
+            "Pojawienie się nowej gwiazdy",
+            "Kometa uderzająca w Ziemię"
+          ],
+          "correctAnswer": "Wschód słońca na zachodzie",
+          "explanation": "Godzinę Ostateczną poprzedzają znaki kosmiczne, w tym wschód słońca na zachodzie."
+        },
+        {
+          "id": "islam-q3-2",
+          "type": "multipleChoice",
+          "question": "Kto zatrąbi w Surę, rozpoczynając Godzinę Ostateczną i zmartwychwstanie?",
+          "options": [
+            "Dżibril",
+            "Mika'il",
+            "Azrael",
+            "Israfil"
+          ],
+          "correctAnswer": "Israfil",
+          "explanation": "Israfil zatrąbi w Surę, powodując śmierć całego stworzenia, a następnie jego ożywienie."
+        },
+        {
+          "id": "islam-q3-3",
+          "type": "multipleChoice",
+          "question": "W jaki sposób ludzie wychodzą z grobów przy zmartwychwstaniu?",
+          "options": [
+            "W pełni ubrani w całuny pogrzebowe",
+            "Jako duchy bez ciał",
+            "Nadzy i nieobrzezani, tak jak w chwili narodzin",
+            "W uwielbionych ciałach"
+          ],
+          "correctAnswer": "Nadzy i nieobrzezani, tak jak w chwili narodzin",
+          "explanation": "Ludzkość powstanie z grobów, wychodząc naga i nieobrzezana, dokładnie tak, jak była w chwili narodzin."
+        },
+        {
+          "id": "islam-q3-4",
+          "type": "trueFalse",
+          "question": "Czas oczekiwania na Równinie Zgromadzenia jest dla wszystkich krótki.",
+          "correctAnswer": "false",
+          "explanation": "Oczekiwanie na Równinie Zgromadzenia się przedłuża, a niektóre hadisy mówią nawet o 50 000 lat."
+        },
+        {
+          "id": "islam-q3-5",
+          "type": "trueFalse",
+          "question": "Sprawiedliwi wierzący znajdą cień pod Tronem Allaha na Równinie Zgromadzenia.",
+          "correctAnswer": "true",
+          "explanation": "Sprawiedliwi wierzący znajdą cudowny cień pod majestatycznym Tronem Allaha, ochronieni przed palącym skwarem."
+        },
+        {
+          "id": "islam-q3-6",
+          "type": "trueFalse",
+          "question": "Pot, w którym zanurzają się ludzie na Równinie Zgromadzenia, ma tę samą głębokość dla wszystkich.",
+          "correctAnswer": "false",
+          "explanation": "Ludzie zanurzą się we własnym pocie, którego głębokość będzie proporcjonalna do nagromadzonych grzechów."
+        }
+      ]
+    },
+    {
+      "id": "islam-judgment",
+      "title": "Dzień Sądu: Rozliczenie i wstawiennictwo",
+      "order": 4,
+      "content": "Po męczącym oczekiwaniu na Równinie Zgromadzenia rozpoczyna się Dzień Sądu (Yawm al-Hisab), dzień drobiazgowego rozliczenia, w którym każda dusza zostanie rozliczona ze swoich czynów. Proces zaczyna się od przedstawienia Księgi Uczynków, pełnego zapisu każdej myśli, słowa i czynu dokonanego w ziemskim życiu. Sprawiedliwi otrzymają swoją księgę w prawej ręce, co jest znakiem ich powodzenia i przyjęcia przez Allaha, podczas gdy niegodziwi otrzymają swoją w lewej ręce lub zza pleców, co symbolizuje ich potępienie i żal. Następnie uczynki zostaną zważone na potężnej Wadze (Mizan), boskim urządzeniu, które precyzyjnie mierzy ciężar dobrych i złych czynów. Nawet ciężar najmniejszego atomu dobra lub zła zostanie uwzględniony. Równowaga tej wagi określi ostateczne przeznaczenie duszy. Centralnym elementem tego procesu jest pojęcie wstawiennictwa (szafa'a). Choć Allah jest ostatecznym sędzią, Prorok Muhammad (niech będzie z nim pokój) otrzyma w tym dniu 'Wielkie Wstawiennictwo' (Szafa'at al-Kubra), wstawiając się za swoją ummą (wspólnotą), by przyspieszyć proces sądu i wyprosić przebaczenie grzechów. Również inni prorocy, męczennicy i sprawiedliwi mogą otrzymać pozwolenie na wstawiennictwo za tych, których znają, ale wyłącznie za wyraźnym pozwoleniem Allaha. To wstawiennictwo jest świadectwem miłosierdzia Allaha i wysokiej rangi Proroka Muhammada. Dzień Sądu jest dniem głębokiej prawdy i sprawiedliwości, w którym żadnej duszy nie wyrządzi się krzywdy, a każdy czyn otrzyma należną zapłatę, zanim nastąpi ostateczne przejście do wiecznej błogości lub wiecznej męki.",
+      "keyTerms": [
+        "Dzień Sądu (Yawm al-Hisab)",
+        "Księga Uczynków",
+        "Waga (Mizan)",
+        "Wstawiennictwo (szafa'a)",
+        "Szafa'at al-Kubra",
+        "Umma",
+        "Rozliczenie"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q4-1",
+          "type": "multipleChoice",
+          "question": "Czym jest 'Mizan' w wierzeniach islamskich?",
+          "options": [
+            "Rodzajem pokarmu w Dżannie",
+            "Wagą, na której ważone są uczynki",
+            "Poziomem piekła",
+            "Aniołem"
+          ],
+          "correctAnswer": "Wagą, na której ważone są uczynki",
+          "explanation": "Uczynki zostaną zważone na potężnej Wadze (Mizan), boskim urządzeniu, które precyzyjnie mierzy ciężar dobrych i złych czynów."
+        },
+        {
+          "id": "islam-q4-2",
+          "type": "multipleChoice",
+          "question": "Jak w Dniu Sądu sprawiedliwi otrzymują Księgę Uczynków?",
+          "options": [
+            "W lewej ręce",
+            "Zza pleców",
+            "W prawej ręce",
+            "Nie otrzymują księgi"
+          ],
+          "correctAnswer": "W prawej ręce",
+          "explanation": "Sprawiedliwi otrzymają swoją księgę w prawej ręce, co jest znakiem ich powodzenia i przyjęcia przez Allaha."
+        },
+        {
+          "id": "islam-q4-3",
+          "type": "multipleChoice",
+          "question": "Czym jest 'Wielkie Wstawiennictwo' (Szafa'at al-Kubra)?",
+          "options": [
+            "Rodzajem modlitwy",
+            "Wstawiennictwem Proroka Muhammada za jego wspólnotę",
+            "Rytuałem sądu",
+            "Niebiańską nagrodą"
+          ],
+          "correctAnswer": "Wstawiennictwem Proroka Muhammada za jego wspólnotę",
+          "explanation": "Prorok Muhammad (niech będzie z nim pokój) otrzyma 'Wielkie Wstawiennictwo', by wstawiać się za swoją ummą (wspólnotą) i przyspieszyć proces sądu."
+        },
+        {
+          "id": "islam-q4-4",
+          "type": "trueFalse",
+          "question": "Wstawiennictwo jest w Dniu Sądu niemożliwe.",
+          "correctAnswer": "false",
+          "explanation": "Prorok Muhammad otrzyma tego dnia 'Wielkie Wstawiennictwo' (Szafa'at al-Kubra), wstawiając się za swoją ummą (wspólnotą)."
+        },
+        {
+          "id": "islam-q4-5",
+          "type": "trueFalse",
+          "question": "Nawet ciężar najmniejszego atomu dobra lub zła zostanie uwzględniony.",
+          "correctAnswer": "true",
+          "explanation": "Nawet ciężar najmniejszego atomu dobra lub zła zostanie uwzględniony na Wadze (Mizan)."
+        },
+        {
+          "id": "islam-q4-6",
+          "type": "trueFalse",
+          "question": "Wstawiać się może wyłącznie Prorok Muhammad.",
+          "correctAnswer": "false",
+          "explanation": "Również inni prorocy, męczennicy i sprawiedliwi mogą otrzymać pozwolenie na wstawiennictwo za tych, których znają, ale wyłącznie za wyraźnym pozwoleniem Allaha."
+        }
+      ]
+    },
+    {
+      "id": "islam-as-sirat",
+      "title": "As-Sirat: Most nad piekłem i ostateczne przejście",
+      "order": 5,
+      "content": "Po sądzie i rozliczeniu wszystkie dusze, zarówno sprawiedliwe, jak i niegodziwe, stają przed ostateczną i najbardziej niebezpieczną próbą: przejściem przez As-Sirat, most rozpięty nad otchłanią piekła (Dżahannam). Ten most opisuje się jako cieńszy od włosa i ostrzejszy od ostrza miecza, przerażającą i niepojętą ścieżkę, którą trzeba przebyć, by dotrzeć do Raju (Dżanny). Sposób przejścia bezpośrednio odzwierciedla czystość wiary i ciężar dobrych uczynków. Sprawiedliwym, dzięki miłosierdziu i światłu Allaha, As-Sirat się poszerza i staje się ścieżką łatwą do przebycia. Przejdą z niewiarygodną szybkością, jedni jak błyskawica, inni jak silne wiatry, jak szybkie konie, a nawet jak ptak w locie. Ich dobre uczynki rozświetlą im drogę, prowadząc ich bezpiecznie przez przerażającą przestrzeń. Natomiast dla niegodziwych i niewiernych most zwęża się do niemożliwie cienkiej krawędzi, staje się zdradziecki i niestabilny. Z dołu wyłaniają się straszliwe haki i żelazne haczyki, zwane kalaleeb, które wciągają grzeszników w otchłań piekła. Nawet niektórzy wierzący, obciążeni drobnymi grzechami, mogą się potknąć lub spaść, przechodząc okres oczyszczenia w piekle, zanim w końcu zostaną wybawieni przez miłosierdzie Allaha lub wstawiennictwo Proroka Muhammada. Przez całą tę przerażającą próbę Prorok Muhammad (niech będzie z nim pokój) stoi na dalekim końcu mostu, pogrążony w gorliwej modlitwie, wołając: 'Moja umma! Moja umma!' (Moja wspólnota! Moja wspólnota!), czuwając nad swoimi wiernymi, gdy próbują przejść, co świadczy o jego głębokim współczuciu i trosce o wyznawców. To przejście jest ostatnim sitem, zapewniającym, że do bram Dżanny dotrą wyłącznie ci, którzy są naprawdę przeznaczeni do wiecznej błogości.",
+      "keyTerms": [
+        "As-Sirat",
+        "Most nad piekłem",
+        "Prorok Muhammad",
+        "Umma",
+        "Kalaleeb",
+        "Dżanna",
+        "Dżahannam"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q5-1",
+          "type": "multipleChoice",
+          "question": "Co dzieje się z mostem As-Sirat dla niegodziwych?",
+          "options": [
+            "Poszerza się",
+            "Znika",
+            "Zwęża się do krawędzi ostrza",
+            "Staje się miękką ścieżką"
+          ],
+          "correctAnswer": "Zwęża się do krawędzi ostrza",
+          "explanation": "Dla niegodziwych most As-Sirat zwęża się do krawędzi ostrza."
+        },
+        {
+          "id": "islam-q5-2",
+          "type": "multipleChoice",
+          "question": "Jak sprawiedliwi przechodzą As-Sirat?",
+          "options": [
+            "Powoli i z dużym trudem",
+            "Niesieni przez anioły",
+            "Z niewiarygodną szybkością, jak błyskawica lub wiatr",
+            "Nie przechodzą go"
+          ],
+          "correctAnswer": "Z niewiarygodną szybkością, jak błyskawica lub wiatr",
+          "explanation": "Dla sprawiedliwych As-Sirat się poszerza, a oni przechodzą z niewiarygodną szybkością, jedni jak błyskawica, inni jak silne wiatry, jak szybkie konie, a nawet jak ptak w locie."
+        },
+        {
+          "id": "islam-q5-3",
+          "type": "multipleChoice",
+          "question": "Czym są 'kalaleeb' na As-Sirat?",
+          "options": [
+            "Światłami prowadzącymi",
+            "Ochronnymi aniołami",
+            "Straszliwymi hakami, które wciągają grzeszników do piekła",
+            "Schodami do wspinaczki"
+          ],
+          "correctAnswer": "Straszliwymi hakami, które wciągają grzeszników do piekła",
+          "explanation": "Straszliwe haki i żelazne haczyki, zwane kalaleeb, wyłaniają się z dołu i wciągają grzeszników w otchłań piekła."
+        },
+        {
+          "id": "islam-q5-4",
+          "type": "trueFalse",
+          "question": "Prorok Muhammad woła za niegodziwymi, gdy ci przechodzą As-Sirat.",
+          "correctAnswer": "false",
+          "explanation": "Prorok Muhammad stoi przy moście, wołając 'Moja umma! Moja umma!', gdy czuwa nad swoimi wiernymi, którzy próbują przejść."
+        },
+        {
+          "id": "islam-q5-5",
+          "type": "trueFalse",
+          "question": "As-Sirat opisuje się jako cieńszy od włosa i ostrzejszy od ostrza miecza.",
+          "correctAnswer": "true",
+          "explanation": "Most ten opisuje się jako cieńszy od włosa i ostrzejszy od ostrza miecza, przerażającą i niepojętą ścieżkę."
+        },
+        {
+          "id": "islam-q5-6",
+          "type": "trueFalse",
+          "question": "Wszystkie dusze muszą przejść As-Sirat, zarówno sprawiedliwe, jak i niegodziwe.",
+          "correctAnswer": "true",
+          "explanation": "Po sądzie i rozliczeniu wszystkie dusze, zarówno sprawiedliwe, jak i niegodziwe, muszą stawić czoło ostatecznej próbie: przejściu przez As-Sirat."
+        }
+      ]
+    },
+    {
+      "id": "islam-jannah-jahannam",
+      "title": "Dżanna i Dżahannam: Wieczne mieszkania nagrody i kary",
+      "order": 6,
+      "content": "Po pomyślnym przejściu As-Sirat dusze wstępują do swych wiecznych siedzib: albo do Dżanny (Raju) dla sprawiedliwych, albo do Dżahannam (piekła) dla niegodziwych. Dżanna, najwyższa nagroda dla wierzących, jest sferą niewyobrażalnej błogości i bezgranicznego piękna, rozwijającą się w ośmiu wspaniałych poziomach, z których każdy jest wspanialszy i rozleglejszy od poprzedniego. Najwyższym poziomem jest Firdaus, zarezerwowany dla najbardziej pobożnych. Dżanna opisywana jest jako kraina rzek czystej wody, wyborowego mleka, upajającego wina (które nie odurza) i czystego miodu, płynących pod okazałymi pałacami zbudowanymi ze złota, srebra, pereł i drogich kamieni. Wierzący otrzymają niewyobrażalne nagrody, w tym wieczną młodość, szaty z jedwabiu i brokatu oraz niezliczone błogosławieństwa. Otaczać ich będą huri, piękne towarzyszki stworzone specjalnie dla Raju, oraz ghilman, młodzi słudzy. Największa nagroda w Dżannie przewyższa jednak wszystkie przyjemności fizyczne: jest nią Wizja Uszczęśliwiająca, niezrównana radość bezpośredniego oglądania chwalebnego oblicza Allaha, wolnego od jakiejkolwiek zasłony czy przeszkody. Ta wizja jest opisywana jako tak wzniosła, że wszystkie inne przyjemności Raju blakną w porównaniu z nią. Natomiast Dżahannam, wieczna siedziba kary, jest przerażającą krainą intensywnego cierpienia, schodzącą przez siedem odrębnych bram lub poziomów, z których każdy przeznaczony jest dla określonych kategorii grzechów. Jej płomienie płoną siedemdziesiąt razy gorąciej niż jakikolwiek ziemski ogień, to palące piekło zaprojektowane, by oczyszczać lub karać. Potępieni noszą szaty z ciekłej smoły lub stopionej miedzi, które przylegają do ich skóry. Ich skóra, nieustannie spalana, cudownie odnawia się natychmiast, zapewniając niekończący się cykl cierpienia. Są zmuszeni jeść z drzewa Zakkum, ciernistego i gorzkiego drzewa, którego owoce przypominają stopiony mosiądz i w ich brzuchach wrą jak oliwa. Ich napojem jest wrząca woda (hamim) i ropa (ghassaq), która rozrywa jelita. Mimo swej udręki zostają pozbawieni wybawienia w postaci śmierci; ich błagania o unicestwienie spotykają się z przeraźliwym boskim wyrokiem: 'Nie umrzesz i nie będziesz żyć'. Ta wieczna męka jest bezpośrednią konsekwencją ich niewiary, buntu i niepokutowanych grzechów w ziemskim życiu, służąc jako potężne odstraszenie i przejaw boskiej sprawiedliwości.",
+      "keyTerms": [
+        "Dżanna",
+        "Dżahannam",
+        "Wizja Uszczęśliwiająca",
+        "Huri",
+        "Zakkum",
+        "Firdaus",
+        "Hamim",
+        "Ghassaq",
+        "Wieczna nagroda",
+        "Wieczna kara"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q6-1",
+          "type": "multipleChoice",
+          "question": "Co uchodzi za największą nagrodę w Dżannie?",
+          "options": [
+            "Pałace ze złota i srebra",
+            "Rzeki mleka i miodu",
+            "Siedemdziesiąt dwie huri",
+            "Oglądanie oblicza Allaha"
+          ],
+          "correctAnswer": "Oglądanie oblicza Allaha",
+          "explanation": "Największą nagrodą pozostaje Wizja Uszczęśliwiająca, czyli oglądanie oblicza Allaha."
+        },
+        {
+          "id": "islam-q6-2",
+          "type": "multipleChoice",
+          "question": "Ile poziomów ma Dżanna?",
+          "options": [
+            "Pięć",
+            "Siedem",
+            "Osiem",
+            "Dziesięć"
+          ],
+          "correctAnswer": "Osiem",
+          "explanation": "Dżanna rozwija się w ośmiu poziomach."
+        },
+        {
+          "id": "islam-q6-3",
+          "type": "multipleChoice",
+          "question": "Czym jest drzewo Zakkum w Dżahannam?",
+          "options": [
+            "Drzewem o słodkich owocach",
+            "Ciernistym, gorzkim drzewem, którego owoce przypominają stopiony mosiądz",
+            "Drzewem dającym cień",
+            "Drzewem spełniającym życzenia"
+          ],
+          "correctAnswer": "Ciernistym, gorzkim drzewem, którego owoce przypominają stopiony mosiądz",
+          "explanation": "Są zmuszeni jeść z drzewa Zakkum, ciernistego i gorzkiego drzewa, którego owoce przypominają stopiony mosiądz i w ich brzuchach wrą jak oliwa."
+        },
+        {
+          "id": "islam-q6-4",
+          "type": "trueFalse",
+          "question": "W Dżahannam skóra potępionych nie odnawia się, co zapewnia szybki koniec cierpienia.",
+          "correctAnswer": "false",
+          "explanation": "W Dżahannam skóra potępionych odnawia się po spaleniu, co zapewnia wieczne cierpienie."
+        },
+        {
+          "id": "islam-q6-5",
+          "type": "trueFalse",
+          "question": "Najwyższy poziom Dżanny nazywa się Firdaus.",
+          "correctAnswer": "true",
+          "explanation": "Najwyższym poziomem jest Firdaus, zarezerwowany dla najbardziej pobożnych."
+        },
+        {
+          "id": "islam-q6-6",
+          "type": "trueFalse",
+          "question": "Potępionym w Dżahannam przyznano wybawienie w postaci śmierci.",
+          "correctAnswer": "false",
+          "explanation": "Mimo swej udręki zostają pozbawieni wybawienia w postaci śmierci; ich błagania o unicestwienie spotykają się z wyrokiem: 'Nie umrzesz i nie będziesz żyć'."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "islam-mastery",
+    "title": "Test mistrzowski: Islam",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "islam-mt-q1",
+        "type": "multipleChoice",
+        "question": "Kim są Munkar i Nakir?",
+        "options": [
+          "Aniołami prowadzącymi dusze do Dżanny",
+          "Aniołami przesłuchującymi zmarłego w grobie",
+          "Aniołami strzegącymi bram piekła",
+          "Aniołami przynoszącymi nagrody w Raju"
+        ],
+        "correctAnswer": "Aniołami przesłuchującymi zmarłego w grobie",
+        "explanation": "Munkar i Nakir to groźni aniołowie, którzy przychodzą do grobu, by przesłuchać zmarłego."
+      },
+      {
+        "id": "islam-mt-q2",
+        "type": "trueFalse",
+        "question": "Przejście przez As-Sirat jest łatwe dla wszystkich.",
+        "correctAnswer": "false",
+        "explanation": "Dla niegodziwych most zwęża się do krawędzi ostrza, a haki wciągają grzeszników w otchłań."
+      },
+      {
+        "id": "islam-mt-q3",
+        "type": "multipleChoice",
+        "question": "Jak nazywa się Anioł Śmierci w wierzeniach islamskich?",
+        "options": [
+          "Israfil",
+          "Dżibril",
+          "Azrael",
+          "Mika'il"
+        ],
+        "correctAnswer": "Azrael",
+        "explanation": "Azrael jest Aniołem Śmierci w tradycji islamskiej."
+      },
+      {
+        "id": "islam-mt-q4",
+        "type": "matching",
+        "question": "Dopasuj pojęcie islamskie do jego opisu:",
+        "pairs": [
+          {
+            "left": "Barzach",
+            "right": "Granica między śmiercią a zmartwychwstaniem"
+          },
+          {
+            "left": "As-Sirat",
+            "right": "Most nad piekłem"
+          },
+          {
+            "left": "Dżanna",
+            "right": "Raj"
+          },
+          {
+            "left": "Dżahannam",
+            "right": "Piekło"
+          }
+        ],
+        "correctAnswer": [
+          "Barzach",
+          "Granica między śmiercią a zmartwychwstaniem",
+          "As-Sirat",
+          "Most nad piekłem",
+          "Dżanna",
+          "Raj",
+          "Dżahannam",
+          "Piekło"
+        ],
+        "explanation": "To kluczowe pojęcia islamskiej eschatologii."
+      },
+      {
+        "id": "islam-mt-q5",
+        "type": "multipleChoice",
+        "question": "Kto zatrąbi w Surę, rozpoczynając Godzinę Ostateczną i zmartwychwstanie?",
+        "options": [
+          "Dżibril",
+          "Mika'il",
+          "Azrael",
+          "Israfil"
+        ],
+        "correctAnswer": "Israfil",
+        "explanation": "Israfil zatrąbi w Surę, powodując śmierć całego stworzenia, a następnie jego ożywienie."
+      },
+      {
+        "id": "islam-mt-q6",
+        "type": "trueFalse",
+        "question": "Wschód słońca na zachodzie jest jednym z głównych znaków Godziny Ostatecznej w islamie.",
+        "correctAnswer": "true",
+        "explanation": "Godzinę Ostateczną poprzedzają znaki kosmiczne, w tym wschód słońca na zachodzie."
+      },
+      {
+        "id": "islam-mt-q7",
+        "type": "multipleChoice",
+        "question": "Co uchodzi za największą nagrodę w Dżannie?",
+        "options": [
+          "Pałace ze złota i srebra",
+          "Rzeki mleka i miodu",
+          "Siedemdziesiąt dwie huri",
+          "Oglądanie oblicza Allaha"
+        ],
+        "correctAnswer": "Oglądanie oblicza Allaha",
+        "explanation": "Największą nagrodą pozostaje Wizja Uszczęśliwiająca, czyli oglądanie oblicza Allaha."
+      },
+      {
+        "id": "islam-mt-q8",
+        "type": "trueFalse",
+        "question": "W Dżahannam skóra potępionych nie odnawia się, co zapewnia szybki koniec ich cierpienia.",
+        "correctAnswer": "false",
+        "explanation": "W Dżahannam skóra potępionych odnawia się po spaleniu, co zapewnia wieczne cierpienie."
+      },
+      {
+        "id": "islam-mt-q9",
+        "type": "multipleChoice",
+        "question": "Jak sprawiedliwi otrzymują Księgę Uczynków w Dniu Sądu?",
+        "options": [
+          "W lewej ręce",
+          "Zza pleców",
+          "W prawej ręce",
+          "Nie otrzymują księgi"
+        ],
+        "correctAnswer": "W prawej ręce",
+        "explanation": "Sprawiedliwi otrzymają swoją księgę w prawej ręce, co jest znakiem ich powodzenia i przyjęcia przez Allaha."
+      },
+      {
+        "id": "islam-mt-q10",
+        "type": "multipleChoice",
+        "question": "Jak nazywa się cierniste i gorzkie drzewo, którego owoców jedzą potępieni w Dżahannam?",
+        "options": [
+          "Sidr",
+          "Zakkum",
+          "Tuba",
+          "Lote"
+        ],
+        "correctAnswer": "Zakkum",
+        "explanation": "Są zmuszeni jeść z drzewa Zakkum, ciernistego i gorzkiego drzewa, którego owoce przypominają stopiony mosiądz i wrą w ich brzuchach jak oliwa."
+      }
+    ]
+  }
+}

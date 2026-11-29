@@ -1,0 +1,730 @@
+{
+  "id": "greek-underworld",
+  "name": "Podziemie greckie",
+  "description": "Wędruj przez mroczne greckie podziemie, rządzone przez Hadesa, przekraczaj Styks, spotkaj Kerbera i odkrywaj różne krainy, od Łąk Asfodelosu po Elizjum i Tartar.",
+  "icon": "owl",
+  "color": "#6A0DAD",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "greek-intro",
+      "title": "Podziemie greckie: nieunikniona droga do krainy Hadesa",
+      "order": 1,
+      "content": "Mitologia grecka przedstawiała życie pozagrobowe nie jako miejsce sądu w sensie abrahamowym, lecz jako mroczną, nieuniknioną krainę, w której wszystkie dusze, niezależnie od swych ziemskich czynów, stawały się bladymi, bezcielesnymi cieniami dawnych siebie. Przejście od życia do śmierci zapoczątkowywał Tanatos, uosobienie śmierci, często przedstawiany jako łagodny, skrzydlaty młodzieniec, brat Hypnosa (Snu). Jego zadaniem było przecięcie „srebrnego sznura”, który łączył duszę z ciałem, co dla większości było aktem spokojnym. Jednak dla wojowników, którzy ponieśli gwałtowną śmierć na polu bitwy, czekał brutalniejszy przewodnik: Kery. Były to przerażające, mroczne duchy, przedstawiane z krwawymi szponami i skrzydłami, które rozkoszowały się gwałtowną śmiercią i żarłocznie pożywiały się krwią umierających, brutalnie wlokąc ich dusze do domeny Hadesa. Oddzielona od ciała dusza, czyli „psyche”, była następnie prowadzona przez Hermesa Psychopomposa, „Przewodnika Dusz”. Hermes, pełniący rolę boskiego posłańca, schodził do świata śmiertelników, by prowadzić zmarłych krętymi ścieżkami i ukrytymi wejściami aż na brzegi rzeki Styks, która stanowiła nieprzekraczalną granicę między światem żywych a rozległym, ponurym królestwem zmarłych. Ta początkowa faza podróży podkreślała powszechny charakter śmierci: żaden śmiertelnik, ani bohater, ani zwykły człowiek, nie był zwolniony z wejścia do domeny Hadesa.",
+      "keyTerms": [
+        "Hades",
+        "Tanatos",
+        "Kery",
+        "Hermes Psychopompos",
+        "Rzeka Styks",
+        "Psyche",
+        "Srebrny sznur",
+        "Hypnos"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q1-1",
+          "type": "multipleChoice",
+          "question": "Jaka była rola Tanatosa?",
+          "options": [
+            "Prowadzenie dusz",
+            "Przecinanie srebrnego sznura duszy",
+            "Dręczenie zmarłych",
+            "Strzeżenie bram Hadesu"
+          ],
+          "correctAnswer": "Przecinanie srebrnego sznura duszy",
+          "explanation": "Śmierć zaczynała się od Tanatosa, łagodnego brata Snu, który przecinał srebrny sznur duszy."
+        },
+        {
+          "id": "greek-q1-2",
+          "type": "trueFalse",
+          "question": "Grecki zaświat był żywą i barwną krainą.",
+          "correctAnswer": "false",
+          "explanation": "Mitologia grecka malowała zaświaty w odcieniach szarości, jako mroczną krainę, w której zarówno bohaterowie, jak i tchórze stawali się bladymi cieniami dawnych siebie."
+        },
+        {
+          "id": "greek-q1-3",
+          "type": "multipleChoice",
+          "question": "Kto był odpowiedzialny za prowadzenie zmarłych do rzeki Styks?",
+          "options": [
+            "Tanatos",
+            "Charon",
+            "Hermes Psychopompos",
+            "Kerber"
+          ],
+          "correctAnswer": "Hermes Psychopompos",
+          "explanation": "Hermes Psychopompos prowadził następnie zmarłych na brzegi rzeki Styks, granicę między światem żywych a światem umarłych."
+        },
+        {
+          "id": "greek-q1-4",
+          "type": "trueFalse",
+          "question": "Kery były łagodnymi duchami, które prowadziły do Hadesu wszystkie dusze.",
+          "correctAnswer": "false",
+          "explanation": "W przypadku wojowników gwałtowna śmierć mogła przyciągać Kery, mroczne duchy, które żywiły się krwią i wlokły dusze do Hadesu."
+        },
+        {
+          "id": "greek-q1-5",
+          "type": "multipleChoice",
+          "question": "Jak po grecku nazywała się dusza?",
+          "options": [
+            "Eidolon",
+            "Psyche",
+            "Pneuma",
+            "Soma"
+          ],
+          "correctAnswer": "Psyche",
+          "explanation": "Oddzielona od ciała dusza, czyli „psyche”, była następnie prowadzona przez Hermesa Psychopomposa."
+        },
+        {
+          "id": "greek-q1-6",
+          "type": "trueFalse",
+          "question": "Tanatos i Hypnos byli braćmi w mitologii greckiej.",
+          "correctAnswer": "true",
+          "explanation": "Tanatos, uosobienie śmierci, często przedstawiany jako łagodny, skrzydlaty młodzieniec, był bratem Hypnosa (Snu)."
+        }
+      ]
+    },
+    {
+      "id": "greek-rivers-charon",
+      "title": "Rzeki podziemia i opłata Charona",
+      "order": 2,
+      "content": "Złożona geografia podziemia była precyzyjnie określona przez pięć mistycznych rzek, z których każda miała unikalne właściwości i znaczenie. Najsłynniejszą była rzeka Styks, dosłownie znaczące „Nienawiść”, mroczny, wirujący nurt, który tworzył główną granicę domeny Hadesa. Ta rzeka była tak święta i nienaruszalna, że nawet olimpijscy bogowie składali na jej wodach najbardziej nierozerwalne przysięgi, a każdy, kto odważył się złamać takie ślubowanie, ponosił straszliwe konsekwencje. Za Styksem, a w niektórych przekazach za jej dopływem Acherontem („Rzeką Smutku”), rozciągała się domena Charona, ponurego i starożytnego przewoźnika. Ze swą długą, nieuczesaną brodą i podartym płaszczem Charon był jedynym przewoźnikiem dusz. Jego usługa miała jednak ścisłą cenę: „obol”, pojedynczą monetę, umieszczaną podczas obrzędów pogrzebowych na oczach lub w ustach zmarłego. Ten zwyczaj pogrzebowy był kluczowy, gdyż nieszczęsne dusze, które dotarły na brzeg bez wymaganej opłaty, skazywano na błąkanie się po jego pustynnych brzegach przez dręczące sto lat, na zawsze tęskniąc za przeprawą, co było naprawdę przejmującym losem. Do innych kluczowych rzek należała Lete, „Rzeka Zapomnienia”, której woda, wypita, nieodwracalnie wymazywała wszystkie wspomnienia śmiertelnego życia, oferując melancholijny spokój niektórym cieniom. Flegeton, „Rzeka Ognia”, lśniła rozżarzonymi płomieniami i wpadała wprost w najgłębszą otchłań Tartaru, tworząc ognistą granicę. Wreszcie Kokytos, „Rzeka Lamentu”, miał powstawać z nieustannych łez i jęków potępionych i smutnych dusz, skazanych na jego brzegi, co pogłębiało przenikający podziemie mrok.",
+      "keyTerms": [
+        "Styks",
+        "Acheront",
+        "Lete",
+        "Flegeton",
+        "Kokytos",
+        "Charon",
+        "Obol",
+        "Przysięga",
+        "Zwyczaj pogrzebowy"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q2-1",
+          "type": "multipleChoice",
+          "question": "Jaki był cel rzeki Lete?",
+          "options": [
+            "Palenie dusz",
+            "Wymazywanie ziemskich wspomnień",
+            "Przewożenie dusz na drugi brzeg",
+            "Dostarczanie uzdrawiającej wody"
+          ],
+          "correctAnswer": "Wymazywanie ziemskich wspomnień",
+          "explanation": "Lete to Rzeka Zapomnienia, wymazująca ziemskie wspomnienia."
+        },
+        {
+          "id": "greek-q2-2",
+          "type": "trueFalse",
+          "question": "Charon przyjmował każdą formę zapłaty za przeprawę.",
+          "correctAnswer": "false",
+          "explanation": "Charon żądał swojego obola, monety za przeprawę."
+        },
+        {
+          "id": "greek-q2-3",
+          "type": "multipleChoice",
+          "question": "Którą rzeką bogowie składali nierozerwalne przysięgi?",
+          "options": [
+            "Acheront",
+            "Lete",
+            "Flegeton",
+            "Styks"
+          ],
+          "correctAnswer": "Styks",
+          "explanation": "Styks (nienawiść), na której bogowie składali nierozerwalne przysięgi."
+        },
+        {
+          "id": "greek-q2-4",
+          "type": "trueFalse",
+          "question": "Dusze bez obola otrzymywały przeprawę po krótkim oczekiwaniu.",
+          "correctAnswer": "false",
+          "explanation": "Ci, którzy nie mieli zapłaty, błąkali się po brzegach przez sto lat, dlatego Grecy kładli monety na oczach lub w ustach swych zmarłych."
+        },
+        {
+          "id": "greek-q2-5",
+          "type": "multipleChoice",
+          "question": "Którą rzeką nazywano „Rzeką Ognia”?",
+          "options": [
+            "Styks",
+            "Kokytos",
+            "Flegeton",
+            "Lete"
+          ],
+          "correctAnswer": "Flegeton",
+          "explanation": "Flegeton, „Rzeka Ognia”, lśniła rozżarzonymi płomieniami i wpadała wprost w najgłębszą otchłań Tartaru."
+        },
+        {
+          "id": "greek-q2-6",
+          "type": "trueFalse",
+          "question": "Rzeka Kokytos powstawała z łez potępionych.",
+          "correctAnswer": "true",
+          "explanation": "Wreszcie Kokytos, „Rzeka Lamentu”, miał powstawać z nieustannych łez i jęków potępionych i smutnych dusz, skazanych na jego brzegi."
+        }
+      ]
+    },
+    {
+      "id": "greek-cerberus",
+      "title": "Kerber: nieugięty strażnik bram",
+      "order": 3,
+      "content": "Poza rzekami i opłatą przewoźnika, na samym progu właściwego podziemia stał potężny strażnik: Kerber. Ten potworny trzygłowy pies, potomek przerażających olbrzymów Tyfona i Echidny (którzy spłodzili również Hydrę Lernejską i Chimerę), był wiernym i budzącym grozę stróżem Hadesa. Jego podstawowym zadaniem nie było zapobieganie wejściu nowych dusz, gdyż śmierć była nieuniknioną drogą dla wszystkich śmiertelników. Jego monumentalnym zadaniem było natomiast dopilnowanie, by żadna dusza, raz wpuszczona, nigdy nie uciekła z powrotem do krainy żywych, a odwrotnie, by żaden żywy śmiertelnik nie wkraczał bez pozwolenia do świętej domeny umarłych. Jego trzy głowy nie były jedynie straszliwym wyglądem; każda z nich posiadała odrębną zdolność, pozwalając mu jednocześnie dostrzegać przeszłość, teraźniejszość i przyszłość. Ta wszechwiedząca czujność sprawiała, że oszustwo było całkowicie niemożliwe, gdyż żaden podstęp ani przebranie nie mogły umknąć jego spostrzegawczości. Choć niewielu odważało się zbliżyć do jego legowiska, jeszcze mniej żywych bohaterów zdołało go ominąć. Legendarne postacie, takie jak Orfeusz, którego zaczarowana muzyka potrafiła uspokoić nawet najdziksze bestie, zdołały uśpić Kerbera na chwilę. Herakles, podczas dwunastej i ostatniej pracy, zmierzył się z psem bezpośrednio, pokonując go czystą, brutalną siłą i wlokąc go na chwilę na powierzchnię jako dowód swego bohaterskiego czynu. Te rzadkie przypadki tylko podkreślały przemożną moc Kerbera i jego niezachwianą wierność strażniczej służbie, utrwalając jego reputację najwyższej przeszkody dla każdego, kto próbował powrócić z objęć śmierci.",
+      "keyTerms": [
+        "Kerber",
+        "Trzygłowy pies",
+        "Orfeusz",
+        "Herakles",
+        "Tyfon",
+        "Echidna",
+        "Strażnik",
+        "Zapobieganie ucieczkom"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q3-1",
+          "type": "multipleChoice",
+          "question": "Jakie było główne zadanie Kerbera?",
+          "options": [
+            "Prowadzenie dusz do Hadesu",
+            "Zapobieganie ucieczce dusz z podziemia",
+            "Osądzanie zmarłych",
+            "Przewożenie dusz przez rzekę"
+          ],
+          "correctAnswer": "Zapobieganie ucieczce dusz z podziemia",
+          "explanation": "Kerber, trzygłowy pies, strzegł bram, nie po to, by nie wpuszczać dusz, lecz by zapobiegać ich ucieczce."
+        },
+        {
+          "id": "greek-q3-2",
+          "type": "trueFalse",
+          "question": "Kerber był łatwo oszukiwany przez śmiertelników.",
+          "correctAnswer": "false",
+          "explanation": "Każda z jego głów widziała przeszłość, teraźniejszość i przyszłość, co czyniło oszustwo dla Kerbera niemożliwym."
+        },
+        {
+          "id": "greek-q3-3",
+          "type": "multipleChoice",
+          "question": "Kim byli rodzice Kerbera?",
+          "options": [
+            "Hades i Persefona",
+            "Zeus i Hera",
+            "Tyfon i Echidna",
+            "Kronos i Rea"
+          ],
+          "correctAnswer": "Tyfon i Echidna",
+          "explanation": "Ten potworny trzygłowy pies był potomkiem przerażających olbrzymów Tyfona i Echidny."
+        },
+        {
+          "id": "greek-q3-4",
+          "type": "trueFalse",
+          "question": "Główną rolą Kerbera było zapobieganie wejściu nowych dusz do podziemia.",
+          "correctAnswer": "false",
+          "explanation": "Jego podstawowym zadaniem nie było zapobieganie wejściu nowych dusz... Jego monumentalnym zadaniem było dopilnowanie, by żadna dusza, raz wpuszczona, nigdy nie uciekła."
+        },
+        {
+          "id": "greek-q3-5",
+          "type": "multipleChoice",
+          "question": "Jak Herakles pokonał Kerbera podczas swojej dwunastej pracy?",
+          "options": [
+            "Zaczarowaną muzyką",
+            "Magicznym eliksirem",
+            "Czystą, brutalną siłą",
+            "Sprytnym przebraniem"
+          ],
+          "correctAnswer": "Czystą, brutalną siłą",
+          "explanation": "Herakles, podczas dwunastej i ostatniej pracy, zmierzył się z psem bezpośrednio, pokonując go czystą, brutalną siłą."
+        },
+        {
+          "id": "greek-q3-6",
+          "type": "trueFalse",
+          "question": "Trzy głowy Kerbera mogły jednocześnie widzieć przeszłość, teraźniejszość i przyszłość.",
+          "correctAnswer": "true",
+          "explanation": "Jego trzy głowy nie były jedynie straszliwym wyglądem; każda z nich posiadała odrębną zdolność, pozwalając mu jednocześnie dostrzegać przeszłość, teraźniejszość i przyszłość."
+        }
+      ]
+    },
+    {
+      "id": "greek-erebus-asphodel",
+      "title": "Erebos i ponure Łąki Asfodelosu",
+      "order": 4,
+      "content": "Po pomyślnym minięciu Kerbera dusze wchodziły do rozległego regionu Erebos, często uważanego za zewnętrzny dziedziniec lub przedsionek podziemia. Ten mroczny, przyćmiony obszar był miejscem, w którym nowo zmarli czekali na sąd trzech podziemnych sędziów: Minosa, Radamantysa i Eakosa, synów Zeusa, którzy rozważali ich ziemskie życie. Poza sądem Erebos służył także jako melancholijne miejsce pobytu dla określonych kategorii dusz, które spotkał przedwczesny lub niesprawiedliwy koniec, na zawsze pozostających w ponurym zmierzchu. Należeli do nich niemowlęta zabrane przed czasem, samobójcy, którzy buntowniczo zakończyli własne życie, oraz ci, którzy zostali niesprawiedliwie straceni, a ich losy były tragicznie przerwane. Dominującym krajobrazem dla większości dusz były rozległe Łąki Asfodelosu, niewyobrażalnie wielka, bezbarwna równina, pokryta upiornymi, bladymi kwiatami asfodelu. Tu zwykłe dusze, ani wyjątkowo cnotliwe, ani haniebnie złe, błąkały się bez celu. Istniały jako słabe, apatyczne echa dawnych siebie, pozbawione silnych emocji i wyraźnej osobowości, skazane na wieczność szarej monotonii. Ich egzystencja była nieustannym stanem zapomnienia i cichej rozpaczy, ostro kontrastującym z żywym życiem, które kiedyś znały. Słynny bohater Odyseusz, podczas swej podróży do podziemia w Odysei Homera, spotkał te żałosne cienie. Aby porozmawiać z nimi i wydobyć przepowiednie, musiał odprawić rytualną ofiarę, pozwalając cieniom wypić krew ofiarną. Ten akt na chwilę przywracał im wspomnienia i pozwalał mówić z odrobiną dawnego siebie, co uwidaczniało głęboką utratę tożsamości i witalności w tej krainie.",
+      "keyTerms": [
+        "Erebos",
+        "Łąki Asfodelosu",
+        "Odyseusz",
+        "Cienie",
+        "Minos",
+        "Radamantys",
+        "Eakos",
+        "Sąd",
+        "Przedwczesna śmierć",
+        "Monotonia"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q4-1",
+          "type": "multipleChoice",
+          "question": "Kto przebywał w Erebos?",
+          "options": [
+            "Tylko bohaterowie",
+            "Tylko występni",
+            "Ci, którzy umarli przed czasem",
+            "Bogowie"
+          ],
+          "correctAnswer": "Ci, którzy umarli przed czasem",
+          "explanation": "Przebywali tam ci, którzy umarli przed czasem: niemowlęta, samobójcy i ci, którzy zostali niesprawiedliwie straceni."
+        },
+        {
+          "id": "greek-q4-2",
+          "type": "trueFalse",
+          "question": "Łąki Asfodelosu były tętniącym życiem rajem.",
+          "correctAnswer": "false",
+          "explanation": "Dusze tam istniały jako słabe echa, spędzając wieczność w szarej monotonii."
+        },
+        {
+          "id": "greek-q4-3",
+          "type": "multipleChoice",
+          "question": "Co cienie na Łąkach Asfodelosu musiały wypić, by przypomnieć sobie doznania życia?",
+          "options": [
+            "Wodę z rzeki Lete",
+            "Nektar bogów",
+            "Krew ofiarną",
+            "Wino"
+          ],
+          "correctAnswer": "Krew ofiarną",
+          "explanation": "Gdy Odyseusz je odwiedził, cienie desperacko piły krew ofiarną, by na chwilę przypomnieć sobie doznania życia."
+        },
+        {
+          "id": "greek-q4-4",
+          "type": "trueFalse",
+          "question": "Erebos uchodził za ostateczne miejsce przeznaczenia wszystkich dusz.",
+          "correctAnswer": "false",
+          "explanation": "Erebos był przedsionkiem, w którym dusze czekały na sąd."
+        },
+        {
+          "id": "greek-q4-5",
+          "type": "multipleChoice",
+          "question": "Kim byli trzej podziemni sędziowie zmarłych?",
+          "options": [
+            "Zeus, Posejdon i Hades",
+            "Minos, Radamantys i Eakos",
+            "Tanatos, Hypnos i Morfeusz",
+            "Kloto, Lachesis i Atropos"
+          ],
+          "correctAnswer": "Minos, Radamantys i Eakos",
+          "explanation": "Ten mroczny, przyćmiony obszar był miejscem, w którym nowo zmarli czekali na sąd trzech podziemnych sędziów: Minosa, Radamantysa i Eakosa, synów Zeusa."
+        },
+        {
+          "id": "greek-q4-6",
+          "type": "trueFalse",
+          "question": "Cienie na Łąkach Asfodelosu zachowywały pełną osobowość i emocje.",
+          "correctAnswer": "false",
+          "explanation": "Istniały jako słabe, apatyczne echa dawnych siebie, pozbawione silnych emocji i wyraźnej osobowości, skazane na szarą monotonię."
+        }
+      ]
+    },
+    {
+      "id": "greek-elysium-tartarus",
+      "title": "Elizjum i Tartar: krainy nagrody i kary",
+      "order": 5,
+      "content": "Podczas gdy Łąki Asfodelosu mieściły zdecydowaną większość dusz, grecka kraina podziemi zawierała także obszary wyraźnej nagrody i kary. Elizjum, zwane również Polami Elizejskimi, było błogosławionym rajem zarezerwowanym dla bohaterów, wyjątkowo cnotliwych i tych, którym sprzyjali bogowie. Była to kraina wiecznej wiosny, skąpana w łagodnym świetle, gdzie zmarłe dusze cieszyły się niekończącymi się rozkoszami: ucztowały, grały na instrumentach, uczestniczyły w zawodach sportowych i wygrzewały się w spokojnym odpoczynku. Niektóre mity umiejscawiały Elizjum na zachodnim krańcu ziemi, odległym raju muśniętym przez zachodzące słońce, inne zaś głęboko w samym podziemiu, jako promienny kontrast dla otaczającego mroku. Dla prawdziwie błogosławionych i trzykroć narodzonych czekało jeszcze wyższe przeznaczenie: Wyspy Szczęśliwych. Były to urocze wyspy, odległe od ludzkiego cierpienia, na których ci wyjątkowi zmarli rządzili własnym doskonałym rajem, ciesząc się istnieniem o niezrównanym spokoju i radości. W ostrym przeciwieństwie do Elizjum stał Tartar, najgłębsza i najciemniejsza otchłań podziemia, sięgająca głębiej pod ziemię niż sam Hades. Ta przepaść służyła jako potężne więzienie, przede wszystkim dla pokonanych Tytanów, prastarych bóstw, które walczyły z olimpijczykami, oraz dla najbardziej haniebnych i bezbożnych dusz śmiertelników. Kary wymierzane w Tartarze były wieczne i dopasowane do popełnionych zbrodni, odzwierciedlając głęboki sens kosmicznej ironii. Do najsłynniejszych mieszkańców należał Tantal, na zawsze dręczony nienasyconym głodem i pragnieniem, z jedzeniem i wodą nieustannie tuż poza zasięgiem. Syzyf został skazany na syzyfową pracę, czyli wieczne pchanie ogromnego głazu pod górę, który staczał się z powrotem tuż przed szczytem. Ikson, który odważył się pożądać Hery, został przywiązany do wiecznie wirującego, płonącego koła, na zawsze płonąc i obracając się. Te sławne męki służyły jako wyraźne ostrzeżenia przed pychą i bezbożnością, ukazując surowe i trwałe konsekwencje buntu przeciwko boskiemu porządkowi.",
+      "keyTerms": [
+        "Elizjum",
+        "Wyspy Szczęśliwych",
+        "Tartar",
+        "Tantal",
+        "Syzyf",
+        "Ikson",
+        "Cnotliwi",
+        "Tytani",
+        "Kosmiczna ironia",
+        "Wieczna kara"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q5-1",
+          "type": "multipleChoice",
+          "question": "Kogo witano w Elizjum?",
+          "options": [
+            "Tylko występnych",
+            "Zwykłe dusze",
+            "Bohaterów i cnotliwych",
+            "Tytanów"
+          ],
+          "correctAnswer": "Bohaterów i cnotliwych",
+          "explanation": "Elizjum, zwane również Polami Elizejskimi, witało bohaterów i cnotliwych."
+        },
+        {
+          "id": "greek-q5-2",
+          "type": "trueFalse",
+          "question": "Tartar był miejscem tymczasowego oczyszczenia.",
+          "correctAnswer": "false",
+          "explanation": "Tartar był więzieniem dla Tytanów i najgorszych dusz, z wiecznymi mękami."
+        },
+        {
+          "id": "greek-q5-3",
+          "type": "multipleChoice",
+          "question": "Kto został skazany na wieczne pchanie głazu pod górę w Tartarze?",
+          "options": [
+            "Tantal",
+            "Ikson",
+            "Syzyf",
+            "Orfeusz"
+          ],
+          "correctAnswer": "Syzyf",
+          "explanation": "Syzyf został skazany na wieczne pchanie swojego głazu."
+        },
+        {
+          "id": "greek-q5-4",
+          "type": "multipleChoice",
+          "question": "Jakie było charakterystyczne środowisko Elizjum?",
+          "options": [
+            "Ogniste i pustynne",
+            "Wieczny mrok i cisza",
+            "Wieczna wiosna z igrzyskami i muzyką",
+            "Labirynt niekończących się korytarzy"
+          ],
+          "correctAnswer": "Wieczna wiosna z igrzyskami i muzyką",
+          "explanation": "Elizjum, zwane również Polami Elizejskimi, witało bohaterów i cnotliwych, będąc miejscem wiecznej wiosny z igrzyskami, ucztami i muzyką."
+        },
+        {
+          "id": "greek-q5-5",
+          "type": "trueFalse",
+          "question": "Wyspy Szczęśliwych były mniejszą nagrodą niż Elizjum.",
+          "correctAnswer": "false",
+          "explanation": "Prawdziwie błogosławieni mogli dotrzeć na Wyspy Szczęśliwych, rządząc własnymi rajskimi wyspami."
+        },
+        {
+          "id": "greek-q5-6",
+          "type": "trueFalse",
+          "question": "Kara Tantala polegała na wiecznym głodzie i pragnieniu, z jedzeniem i wodą tuż poza zasięgiem.",
+          "correctAnswer": "true",
+          "explanation": "Do najsłynniejszych mieszkańców należał Tantal, na zawsze dręczony nienasyconym głodem i pragnieniem, z jedzeniem i wodą nieustannie tuż poza zasięgiem."
+        }
+      ]
+    },
+    {
+      "id": "greek-hades-persephone",
+      "title": "Hades i Persefona: władcy podziemia",
+      "order": 6,
+      "content": "Greckie podziemie znajdowało się pod stałą władzą Hadesa, surowego i nieugiętego króla zmarłych, oraz jego zagadkowej królowej, Persefony. Hades, jeden z trzech wielkich olimpijskich braci (obok Zeusa i Posejdona), przegrał w losowaniu podziału kosmosu, otrzymując jako swoją domenę niewidzialny świat. Był surowym, bezkompromisowym bóstwem, rzadko opuszczającym swoje mroczne królestwo, i bardziej dbał o utrzymanie porządku wśród zmarłych niż o ingerowanie w życie żywych. Jego imię stało się synonimem jego królestwa. Persefona, promienna córka Demeter (bogini urodzaju), została porwana przez Hadesa i ostatecznie została jego królową. Jej coroczny powrót na powierzchnię, by spotkać się z matką, symbolizował cykl pór roku i odnowę plonów. Jako królowa Persefona posiadała znaczną władzę w podziemiu; śmiertelnicy wzywali ją często razem z Hadesem, a ona sprawowała władzę nad cieniami, czasem nawet spełniając prośby o powrót zmarłych, jak w micie o Orfeuszu. Ich związek, zrodzony z porwania, z czasem przekształcił się w potężne partnerstwo, rządzące złożonym i rozległym duchowym krajobrazem zmarłych. Ich rządy zapewniały, że niezmienne prawa śmierci były przestrzegane, co było pojęciem centralnym dla greckiej kosmologii.",
+      "keyTerms": [
+        "Hades",
+        "Persefona",
+        "Król zmarłych",
+        "Królowa podziemia",
+        "Demeter",
+        "Porwanie",
+        "Podział kosmosu",
+        "Niezmienność śmierci"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q6-1",
+          "type": "multipleChoice",
+          "question": "Kto był królem zmarłych w mitologii greckiej?",
+          "options": [
+            "Zeus",
+            "Posejdon",
+            "Hades",
+            "Tanatos"
+          ],
+          "correctAnswer": "Hades",
+          "explanation": "Greckie podziemie znajdowało się pod stałą władzą Hadesa, surowego i nieugiętego króla zmarłych."
+        },
+        {
+          "id": "greek-q6-2",
+          "type": "trueFalse",
+          "question": "Persefona nie miała żadnej władzy w podziemiu.",
+          "correctAnswer": "false",
+          "explanation": "Jako królowa Persefona posiadała znaczną władzę w podziemiu; śmiertelnicy wzywali ją razem z Hadesem, a ona sprawowała władzę nad cieniami, czasem spełniając prośby o powrót zmarłych."
+        },
+        {
+          "id": "greek-q6-3",
+          "type": "multipleChoice",
+          "question": "Co symbolizował coroczny powrót Persefony na powierzchnię?",
+          "options": [
+            "Nadejście zimy",
+            "Koniec wszelkiego życia",
+            "Cykl pór roku i odnowę plonów",
+            "Triumf bogów nad Tytanami"
+          ],
+          "correctAnswer": "Cykl pór roku i odnowę plonów",
+          "explanation": "Jej coroczny powrót na powierzchnię, by spotkać się z matką, symbolizował cykl pór roku i odnowę plonów."
+        },
+        {
+          "id": "greek-q6-4",
+          "type": "trueFalse",
+          "question": "Hades często opuszczał podziemie, by ingerować w życie żywych.",
+          "correctAnswer": "false",
+          "explanation": "Był surowym, bezkompromisowym bóstwem, rzadko opuszczającym swoje mroczne królestwo, bardziej dbającym o porządek wśród zmarłych niż o ingerowanie w życie żywych."
+        },
+        {
+          "id": "greek-q6-5",
+          "type": "multipleChoice",
+          "question": "Którzy byli braćmi Hadesa w podziale kosmosu?",
+          "options": [
+            "Apollo i Artemida",
+            "Zeus i Posejdon",
+            "Ares i Hefajstos",
+            "Hermes i Dionizos"
+          ],
+          "correctAnswer": "Zeus i Posejdon",
+          "explanation": "Hades, jeden z trzech wielkich olimpijskich braci (obok Zeusa i Posejdona), przegrał w losowaniu podziału kosmosu."
+        },
+        {
+          "id": "greek-q6-6",
+          "type": "trueFalse",
+          "question": "Persefona była córką Demeter, bogini urodzaju.",
+          "correctAnswer": "true",
+          "explanation": "Persefona, promienna córka Demeter (bogini urodzaju), została porwana przez Hadesa i ostatecznie została jego królową."
+        }
+      ]
+    },
+    {
+      "id": "greek-return",
+      "title": "Powroty śmiertelników: łamanie praw śmierci (na chwilę)",
+      "order": 7,
+      "content": "Mimo potężnych strażników i niezmiennych praw podziemia mitologia grecka obfituje w opowieści o odważnych śmiertelnikach, którzy wbrew wszelkim przeciwnościom zdołali zejść do krainy zmarłych, a niezwykle nawet powrócić. Te wyprawy były jednak pełne niebezpieczeństw i często kończyły się gorzkim sukcesem lub tragiczną porażką, stanowiąc potężne opowieści przestrogi o nienaruszalności domeny śmierci. Jedną z najbardziej przejmujących historii jest opowieść o Orfeuszu, legendarnym muzyku. Zrozpaczony śmiercią ukochanej żony, Eurydyki, ukąszonej przez węża, Orfeusz odważnie wyruszył do podziemia. Jego lira, grana z niezrównaną zręcznością i smutkiem, oczarowała nawet nieugięte serca Hadesa i Persefony. Poruszeni jego muzyką zgodzili się uwolnić Eurydykę pod jednym ścisłym warunkiem: gdy Orfeusz będzie wychodził z podziemia, nie może spojrzeć za siebie na żonę, aż oboje dotrą do światła wyższego świata. W chwili agonalnej niepewności i strachu, gdy tylko dotarł do progu świata żywych, Orfeusz obejrzał się, a Eurydyka natychmiast została wyrwana, skazana na wieczne przebywanie wśród cieni. Ten tragiczny finał dobitnie podkreślał, że prawa śmierci, raz wezwane, nie mogą być w pełni cofnięte ani lekceważone bez poważnych konsekwencji. Innym bohaterem, który na chwilę pokonał śmierć, był Herakles, który w swojej dwunastej pracy miał sprowadzić Kerbera na powierzchnię ziemi. Udało mu się to dzięki czystej sile i boskiej przychylności, lecz potem bestię szybko odniósł z powrotem. Te opowieści, choć pokazywały niezwykłe możliwości herosów, ostatecznie wzmacniały głęboką ostateczność śmierci w greckim świecie, podkreślając, że nawet boska interwencja często wiązała się z wysoką ceną lub ścisłymi warunkami.",
+      "keyTerms": [
+        "Orfeusz",
+        "Eurydyka",
+        "Hades",
+        "Persefona",
+        "Prawa podziemia",
+        "Herakles",
+        "Opowieść przestrogi",
+        "Ostateczność śmierci"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q7-1",
+          "type": "multipleChoice",
+          "question": "Jaki był warunek uwolnienia Eurydyki z podziemia?",
+          "options": [
+            "Orfeusz nigdy więcej nie może mówić",
+            "Orfeusz nie może się oglądać podczas wyjścia",
+            "Orfeusz musi złożyć w ofierze boga",
+            "Orfeusz musi pokonać Hadesa w walce"
+          ],
+          "correctAnswer": "Orfeusz nie może się oglądać podczas wyjścia",
+          "explanation": "Zgodzili się uwolnić ją pod jednym warunkiem: nie może się oglądać, gdy wychodzi."
+        },
+        {
+          "id": "greek-q7-2",
+          "type": "trueFalse",
+          "question": "Orfeusz z sukcesem wyprowadził Eurydykę z podziemia.",
+          "correctAnswer": "false",
+          "explanation": "Jego zwątpienie na progu skazało jego ukochaną na wieczne przebywanie wśród cieni."
+        },
+        {
+          "id": "greek-q7-3",
+          "type": "multipleChoice",
+          "question": "Który bohater miał sprowadzić Kerbera na powierzchnię ziemi?",
+          "options": [
+            "Odyseusz",
+            "Perseusz",
+            "Herakles",
+            "Jazon"
+          ],
+          "correctAnswer": "Herakles",
+          "explanation": "Innym bohaterem, który na chwilę pokonał śmierć, był Herakles, który w swojej dwunastej pracy miał sprowadzić Kerbera na powierzchnię ziemi."
+        },
+        {
+          "id": "greek-q7-4",
+          "type": "trueFalse",
+          "question": "Opowieści o śmiertelnikach powracających z podziemia wskazują, że prawa śmierci dało się łatwo obejść.",
+          "correctAnswer": "false",
+          "explanation": "Te wyprawy były jednak pełne niebezpieczeństw i często kończyły się gorzkim sukcesem lub tragiczną porażką, stanowiąc opowieści przestrogi o nienaruszalności domeny śmierci."
+        },
+        {
+          "id": "greek-q7-5",
+          "type": "multipleChoice",
+          "question": "Co oczarowało Hadesa i Persefonę, by uwolnili Eurydykę?",
+          "options": [
+            "Fizyczna siła Orfeusza",
+            "Boski rozkaz Zeusa",
+            "Muzyka i smutek Orfeusza",
+            "Magiczny eliksir"
+          ],
+          "correctAnswer": "Muzyka i smutek Orfeusza",
+          "explanation": "Jego lira, grana z niezrównaną zręcznością i smutkiem, oczarowała nawet nieugięte serca Hadesa i Persefony."
+        },
+        {
+          "id": "greek-q7-6",
+          "type": "trueFalse",
+          "question": "Herakles zatrzymał Kerbera na powierzchni po jego schwytaniu.",
+          "correctAnswer": "false",
+          "explanation": "Udało mu się to dzięki czystej sile i boskiej przychylności, lecz potem bestię szybko odniósł z powrotem."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "greek-mastery",
+    "title": "Test mistrzowski: podziemie greckie",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "greek-mt-q1",
+        "type": "multipleChoice",
+        "question": "Która rzeka w greckim podziemiu kojarzyła się z zapomnieniem?",
+        "options": [
+          "Styks",
+          "Acheront",
+          "Lete",
+          "Flegeton"
+        ],
+        "correctAnswer": "Lete",
+        "explanation": "Lete to Rzeka Zapomnienia, wymazująca ziemskie wspomnienia."
+      },
+      {
+        "id": "greek-mt-q2",
+        "type": "trueFalse",
+        "question": "Kerber strzegł bram podziemia, by nie wpuszczać dusz.",
+        "correctAnswer": "false",
+        "explanation": "Kerber strzegł bram nie po to, by nie wpuszczać dusz, lecz by zapobiegać ich ucieczce."
+      },
+      {
+        "id": "greek-mt-q3",
+        "type": "multipleChoice",
+        "question": "Gdzie zwykłe dusze błąkały się w niekończącej się monotonii?",
+        "options": [
+          "Elizjum",
+          "Tartar",
+          "Łąki Asfodelosu",
+          "Wyspy Szczęśliwych"
+        ],
+        "correctAnswer": "Łąki Asfodelosu",
+        "explanation": "Łąki Asfodelosu rozciągały się bez końca, a zwykłe dusze błąkały się po nich."
+      },
+      {
+        "id": "greek-mt-q4",
+        "type": "matching",
+        "question": "Dopasuj postać lub miejsce z greckiego podziemia do jego opisu:",
+        "pairs": [
+          {
+            "left": "Charon",
+            "right": "Przewoźnik zmarłych"
+          },
+          {
+            "left": "Elizjum",
+            "right": "Raj dla bohaterów i cnotliwych"
+          },
+          {
+            "left": "Tartar",
+            "right": "Więzienie dla Tytanów i najgorszych dusz"
+          },
+          {
+            "left": "Tanatos",
+            "right": "Bóg śmierci, brat Snu"
+          }
+        ],
+        "correctAnswer": [
+          "Charon",
+          "Przewoźnik zmarłych",
+          "Elizjum",
+          "Raj dla bohaterów i cnotliwych",
+          "Tartar",
+          "Więzienie dla Tytanów i najgorszych dusz",
+          "Tanatos",
+          "Bóg śmierci, brat Snu"
+        ],
+        "explanation": "To kluczowe postacie i miejsca greckiego podziemia."
+      },
+      {
+        "id": "greek-mt-q5",
+        "type": "multipleChoice",
+        "question": "Kim były Kery?",
+        "options": [
+          "Łagodnymi duchami snu",
+          "Mrocznymi duchami, które żywiły się krwią i wlokły dusze do Hadesu",
+          "Boskimi posłańcami bogów",
+          "Strażnikami rzeki Styks"
+        ],
+        "correctAnswer": "Mrocznymi duchami, które żywiły się krwią i wlokły dusze do Hadesu",
+        "explanation": "W przypadku wojowników gwałtowna śmierć mogła przyciągać Kery, mroczne duchy, które żywiły się krwią i wlokły dusze do Hadesu."
+      },
+      {
+        "id": "greek-mt-q6",
+        "type": "trueFalse",
+        "question": "Wszystkie dusze w greckim zaświecie zachowywały pełne wspomnienia i osobowość.",
+        "correctAnswer": "false",
+        "explanation": "Mitologia grecka przedstawiała zaświaty jako mroczną krainę, w której wszystkie dusze, zarówno bohaterowie, jak i zwykli ludzie, stawały się bladymi cieniami dawnych siebie."
+      },
+      {
+        "id": "greek-mt-q7",
+        "type": "multipleChoice",
+        "question": "Jaka była wymagana zapłata za usługę przewozu Charona?",
+        "options": [
+          "Klejnot",
+          "Ofiara",
+          "Obol",
+          "Kosmyk włosów"
+        ],
+        "correctAnswer": "Obol",
+        "explanation": "Charon, ponury przewoźnik, żądał „obola”, monety za przeprawę."
+      },
+      {
+        "id": "greek-mt-q8",
+        "type": "matching",
+        "question": "Dopasuj rzekę podziemia do jej cechy:",
+        "pairs": [
+          {
+            "left": "Acheront",
+            "right": "Smutek"
+          },
+          {
+            "left": "Flegeton",
+            "right": "Ogień"
+          },
+          {
+            "left": "Kokytos",
+            "right": "Lament"
+          },
+          {
+            "left": "Styks",
+            "right": "Nienawiść; na niej bogowie składali przysięgi"
+          }
+        ],
+        "correctAnswer": [
+          "Acheront",
+          "Smutek",
+          "Flegeton",
+          "Ogień",
+          "Kokytos",
+          "Lament",
+          "Styks",
+          "Nienawiść; na niej bogowie składali przysięgi"
+        ],
+        "explanation": "To pięć rzek podziemia i ich znaczenia."
+      },
+      {
+        "id": "greek-mt-q9",
+        "type": "multipleChoice",
+        "question": "Która królowa podziemia została porwana przez Hadesa?",
+        "options": [
+          "Hera",
+          "Demeter",
+          "Persefona",
+          "Afrodyta"
+        ],
+        "correctAnswer": "Persefona",
+        "explanation": "Persefona, promienna córka Demeter (bogini urodzaju), została porwana przez Hadesa i ostatecznie została jego królową."
+      },
+      {
+        "id": "greek-mt-q10",
+        "type": "trueFalse",
+        "question": "Orfeusz z powodzeniem przywrócił Eurydykę na stałe z podziemia.",
+        "correctAnswer": "false",
+        "explanation": "Jego zwątpienie na progu skazało jego ukochaną na wieczne przebywanie wśród cieni."
+      }
+    ]
+  }
+}

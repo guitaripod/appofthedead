@@ -1,0 +1,645 @@
+{
+  "id": "buddhism",
+  "name": "Buddyzm",
+  "description": "Poznaj mechanizmy cierpienia i wyzwolenia w buddyzmie, skupiając się na cyklu samsary, rozpadzie żywiołów, sześciu krainach, bardo i ostatecznym celu, jakim jest nirwana.",
+  "icon": "dharma_wheel",
+  "color": "#FF8C00",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "buddhism-intro",
+      "title": "Buddyzm: architektura cierpienia i rozpad żywiołów",
+      "order": 1,
+      "content": "Buddyzm, odróżniając się od wielu innych tradycji duchowych, koncentruje swoje nauki nie na kosmicznym stwórcy ani na jednym sądzie ostatecznym, lecz na misternych mechanizmach cierpienia (dukkha) i drodze do wyzwolenia (nirwany). Śmierć w tych ramach nie jest ostatecznym końcem, lecz kolejnym głębokim przejściem w odwiecznej wędrówce przez samsarę, nieustanny cykl istnienia, odrodzenia i ponownej śmierci. Cykl ten napędzają pragnienie, awersja i niewiedza, wiążąc istoty z różnymi krainami istnienia. Budda z głęboką wnikliwością opisał moment śmierci z zadziwiającą kliniczną precyzją, przedstawiając etapowy rozpad żywiołów tworzących istotę żywą: najpierw żywioł „ziemi” (stałość, funkcje ciała) rozpuszcza się w „wodzie” (płynność, wilgoć), co przynosi wrażenie tonięcia lub miażdżenia. Następnie żywioł „wody” rozpuszcza się w „ogniu” (ciepło, metabolizm), prowadząc do utraty ciepła ciała i braku odczuwania pragnienia i głodu. Potem żywioł „ognia” rozpuszcza się w „powietrzu” (ruch, oddech), co kończy się ustaniem oddechu i doświadczeniem silnych wiatrów lub wewnętrznego niepokoju. Po tym żywioł „powietrza” rozpuszcza się w „świadomości” (zmysłowym poznawaniu), a doznania zewnętrzne i wewnętrzne ulegają zanikowi. Wreszcie sama „świadomość” rozpuszcza się w „przestrzeni”, kulminując w głębokiej, przenikliwej jasności. Każdy etap niesie ze sobą konkretne wewnętrzne i zewnętrzne wizje oraz doświadczenia, dając ostatnią szansę na wgląd i wyzwolenie tym, którzy są na nią przygotowani dzięki medytacji i zrozumieniu. Ta precyzyjna dekonstrukcja procesu umierania podkreśla przemijalność wszystkich złożonych zjawisk i ciągłą, napędzaną karmą naturę istnienia w samsarze.",
+      "keyTerms": [
+        "Samsara",
+        "Nirwana",
+        "Rozpad żywiołów",
+        "Dukkha",
+        "Przemijalność",
+        "Karma"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q1-1",
+          "type": "multipleChoice",
+          "question": "Co przede wszystkim oznacza śmierć w buddyzmie?",
+          "options": [
+            "Koniec istnienia",
+            "Początek wiecznej błogości",
+            "Kolejne przejście w samsarze",
+            "Bezpośrednią drogę do nirwany"
+          ],
+          "correctAnswer": "Kolejne przejście w samsarze",
+          "explanation": "Śmierć jest tylko kolejnym przejściem w odwiecznej wędrówce przez samsarę."
+        },
+        {
+          "id": "buddhism-q1-2",
+          "type": "trueFalse",
+          "question": "Budda nie opisał szczegółowo momentu śmierci.",
+          "correctAnswer": "false",
+          "explanation": "Budda opisał moment śmierci z kliniczną precyzją, przedstawiając rozpad żywiołów."
+        },
+        {
+          "id": "buddhism-q1-3",
+          "type": "multipleChoice",
+          "question": "Który żywioł rozpuszcza się jako pierwszy w procesie umierania według nauk buddyjskich?",
+          "options": [
+            "Woda",
+            "Ogień",
+            "Ziemia",
+            "Powietrze"
+          ],
+          "correctAnswer": "Ziemia",
+          "explanation": "Żywioł „ziemi” (stałość, funkcje ciała) rozpuszcza się jako pierwszy w „wodzie”."
+        },
+        {
+          "id": "buddhism-q1-4",
+          "type": "trueFalse",
+          "question": "Samsara oznacza nieustanny cykl istnienia, odrodzenia i ponownej śmierci.",
+          "correctAnswer": "true",
+          "explanation": "Ten cykl napędzają pragnienie, awersja i niewiedza, wiążąc istoty z różnymi krainami istnienia."
+        },
+        {
+          "id": "buddhism-q1-5",
+          "type": "multipleChoice",
+          "question": "Co napędza cykl samsary według buddyzmu?",
+          "options": [
+            "Boska wola",
+            "Przypadek",
+            "Pragnienie, awersja i niewiedza",
+            "Wyłącznie prawo natury"
+          ],
+          "correctAnswer": "Pragnienie, awersja i niewiedza",
+          "explanation": "Ten cykl napędzają pragnienie, awersja i niewiedza, wiążąc istoty z różnymi krainami istnienia."
+        },
+        {
+          "id": "buddhism-q1-6",
+          "type": "trueFalse",
+          "question": "Świadomość rozpuszcza się w przestrzeni jako ostatni etap procesu umierania.",
+          "correctAnswer": "true",
+          "explanation": "Wreszcie sama „świadomość” rozpuszcza się w „przestrzeni”, kulminując w głębokiej, przenikliwej jasności."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-god-asura",
+      "title": "Krainy bogów i asurów: przyjemność, konflikt i przemijalność",
+      "order": 2,
+      "content": "Sześć krain istnienia (lub odrodzenia), obejmujących wszystkie możliwości w obrębie samsary, nie są wyłącznie dosłownymi miejscami przeznaczenia, lecz są też głęboko powiązane ze stanami świadomości i odciskami karmicznymi. Krainy bogów (dewaloka) mienią się niewyobrażalną przyjemnością i nieograniczonym komfortem. Przebywają tam istoty zwane dewami, żyjące niewyobrażalnie długo, niekiedy przez miliony lat, zamieszkujące subtelne ciała czystego światła, w których każde pragnienie zdaje się spełniać bez wysiłku. Posiadają ogromną moc i przebywają w wspaniałych niebiańskich pałacach, doświadczając nieustannej radości i zmysłowych rozkoszy. Ten sam komfort stanowi jednak poważną przeszkodę duchową: postęp duchowy, taki jak praktykowanie dharmy czy pielęgnowanie mądrości, jest niezwykle trudny, a wręcz niemożliwy, w stanie pozbawionym cierpienia i pilności. Dewy, pochłonięte swoimi przyjemnościami, często zapominają o przemijalnej naturze swojego istnienia. Gdy ich ogromne zgromadzenie dodatniej karmy w końcu się wyczerpie, doświadczają druzgocącego „upadku”, uświadamiając sobie nadchodzący kres szczęśliwej egzystencji, co często prowadzi do wielkiego smutku i późniejszego odrodzenia w niższych krainach z powodu ich przywiązania i chwytania się. Krainy asurów zamieszkują asurowie, potężne półbogi o niemal boskiej sile i długowieczności, często przebywające w wystawnych miastach. Są jednak nieustannie trawione przez ogromną zazdrość, zawiść i pychę. Ich kraina charakteryzuje się ciągłymi waśniami i wieczną wojną przeciwko dewom, których zazdroszczą. Mimo swojej mocy asurowie marnują wspaniałe siły na nieustanny konflikt i niezadowolenie, nigdy nie odnajdując prawdziwego pokoju ani zadowolenia. Odrodzenie w krainie asurów jest zwykle konsekwencją przeszłych czynów napędzanych silną rywalizacją, zazdrością, arogancją i pragnieniem dominowania nad innymi. Zarówno krainy bogów, jak i asurów, mimo pozornego przepychu lub mocy, są ostatecznie przemijającymi miejscami przeznaczenia w samsarze, nieoferującymi trwałego wyzwolenia od cierpienia.",
+      "keyTerms": [
+        "Sześć krain",
+        "Krainy bogów (dewaloka)",
+        "Dewowie",
+        "Asurowie",
+        "Wyczerpanie karmiczne",
+        "Przemijalność",
+        "Zazdrość",
+        "Pycha"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q2-1",
+          "type": "multipleChoice",
+          "question": "Dlaczego postęp duchowy jest trudny w krainach bogów?",
+          "options": [
+            "Zbyt wiele cierpienia",
+            "Zbyt wiele komfortu",
+            "Brak pragnienia",
+            "Brak wiedzy"
+          ],
+          "correctAnswer": "Zbyt wiele komfortu",
+          "explanation": "W krainach bogów postęp duchowy okazuje się niemożliwy wśród takiego komfortu."
+        },
+        {
+          "id": "buddhism-q2-2",
+          "type": "trueFalse",
+          "question": "Asurowie słyną ze spokojnej i współpracującej natury.",
+          "correctAnswer": "false",
+          "explanation": "Asurowie płoną zazdrością i prowadzą wieczną wojnę przeciwko bogom."
+        },
+        {
+          "id": "buddhism-q2-3",
+          "type": "multipleChoice",
+          "question": "Co dzieje się z dewami, gdy wyczerpie się ich dodatnia karma?",
+          "options": [
+            "Osiągają nirwanę",
+            "Stają się asurami",
+            "Doświadczają druzgocącego upadku i odrodzenia w niższych krainach",
+            "Pozostają na zawsze w krainach bogów"
+          ],
+          "correctAnswer": "Doświadczają druzgocącego upadku i odrodzenia w niższych krainach",
+          "explanation": "Gdy ich ogromne zgromadzenie dodatniej karmy w końcu się wyczerpie, doświadczają druzgocącego „upadku”, co często prowadzi do wielkiego smutku i odrodzenia w niższych krainach."
+        },
+        {
+          "id": "buddhism-q2-4",
+          "type": "trueFalse",
+          "question": "Dewowie mogą żyć miliony lat w niebiańskich pałacach.",
+          "correctAnswer": "true",
+          "explanation": "Przebywają tam istoty zwane dewami, żyjące niewyobrażalnie długo, niekiedy przez miliony lat, w subtelnych ciałach czystego światła."
+        },
+        {
+          "id": "buddhism-q2-5",
+          "type": "multipleChoice",
+          "question": "Co przede wszystkim charakteryzuje krainę asurów?",
+          "options": [
+            "Doskonały pokój i zadowolenie",
+            "Ciągłe waśnie i wieczna wojna",
+            "Głęboka medytacja i mądrość",
+            "Skrajna bieda i głód"
+          ],
+          "correctAnswer": "Ciągłe waśnie i wieczna wojna",
+          "explanation": "Ich kraina charakteryzuje się ciągłymi waśniami i wieczną wojną przeciwko dewom, których zazdroszczą."
+        },
+        {
+          "id": "buddhism-q2-6",
+          "type": "trueFalse",
+          "question": "Zarówno krainy bogów, jak i asurów oferują trwałe wyzwolenie od cierpienia.",
+          "correctAnswer": "false",
+          "explanation": "Zarówno krainy bogów, jak i asurów, mimo pozornego przepychu lub mocy, są ostatecznie przemijającymi miejscami przeznaczenia w samsarze, nieoferującymi trwałego wyzwolenia."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-human-animal",
+      "title": "Krainy ludzi i zwierząt: szansa i przeszkoda",
+      "order": 3,
+      "content": "Kraina ludzi (manusja loka) uchodzi za wyjątkowo cenną i optymalnie sprzyjającą rozwojowi duchowemu w obrębie cyklu samsary. Jest jedyną krainą, w której oświecenie (bodhi), a ostatecznie nirwana, są rzeczywiście osiągalne. Dzieje się tak, ponieważ ludzkie doświadczenie oferuje delikatną i kluczową równowagę cierpienia i szczęścia. W przeciwieństwie do skrajności krain bogów, gdzie komfort czyni duchowe poszukiwanie zbędnym, lub niższych krain, gdzie cierpienie jest zbyt przytłaczające dla skupionej praktyki, ludzka kondycja zapewnia akurat tyle cierpienia, by motywować do poszukiwania wyzwolenia, oraz dość wolności i inteligencji, by je podjąć. Dlatego „cenne ludzkie narodziny” porównuje się często do rzadkiego klejnotu, ulotnej okazji, której nie wolno zmarnować. To idealny grunt do zrozumienia Czterech Szlachetnych Prawd i praktykowania Szlachetnej Ośmiorakiej Ścieżki. Odrodzenie w krainie ludzi jest wynikiem równowagi karmy dobrej i złej, połączonej z aspiracjami do przyszłej ludzkiej egzystencji. Kraina zwierząt (tiryak joni) cechuje się świadomością przesłoniętą przez niewiedzę, instynkt i powszechną niezdolność do zrozumienia lub praktykowania dharmy. Zwierzęta znoszą ogromne cierpienie w wyniku drapieżnictwa, wyzysku ze strony ludzi i nieustannego strachu. Ich istnienie jest w dużej mierze napędzane prymitywnymi popędami, takimi jak głód, przetrwanie i rozmnażanie, pozostawiając niewiele miejsca na kontemplację duchową czy rozeznanie etyczne. Tybetańskie teksty buddyjskie podają szczegółowe opisy konkretnych przyczyn karmicznych, które mogą prowadzić do odrodzenia w krainie zwierząt. Na przykład poważne przewinienia seksualne, zwłaszcza cudzołóstwo lub wykorzystywanie, mają prowadzić do odrodzenia jako robak, owad lub ptak. Kradzież od innych może skutkować odrodzeniem jako zwierzę domowe, nieustannie wyzyskiwane do pracy lub konsumpcji. Zabijanie może prowadzić do odrodzenia jako zwierzę łowne, nieustannie polowane. Opisy te podkreślają bezpośredni, przyczynowy związek między czynami (karmą) a późniejszymi stanami istnienia, a także pilną potrzebę etycznego postępowania w krainie ludzi, by uniknąć takich niefortunnych odrodzeń.",
+      "keyTerms": [
+        "Kraina ludzi",
+        "Oświecenie (bodhi)",
+        "Cenne ludzkie narodziny",
+        "Kraina zwierząt",
+        "Dharma",
+        "Cztery Szlachetne Prawdy",
+        "Szlachetna Ośmioraka Ścieżka",
+        "Przyczyny karmiczne"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q3-1",
+          "type": "multipleChoice",
+          "question": "Która kraina uchodzi w buddyzmie za optymalną dla rozwoju duchowego i oświecenia?",
+          "options": [
+            "Kraina bogów",
+            "Kraina zwierząt",
+            "Kraina ludzi",
+            "Kraina piekielna"
+          ],
+          "correctAnswer": "Kraina ludzi",
+          "explanation": "Kraina ludzi optymalnie równoważy cierpienie i szczęście, czyniąc oświecenie możliwym."
+        },
+        {
+          "id": "buddhism-q3-2",
+          "type": "trueFalse",
+          "question": "Zwierzęta w krainie zwierząt są zdolne do zrozumienia dharmy.",
+          "correctAnswer": "false",
+          "explanation": "Zwierzęta doświadczają świadomości przesłoniętej niewiedzą i nieumiejętnością zrozumienia dharmy."
+        },
+        {
+          "id": "buddhism-q3-3",
+          "type": "multipleChoice",
+          "question": "Dlaczego ludzkie narodziny uważa się w buddyzmie za „cenne”?",
+          "options": [
+            "Ludzie żyją najdłużej",
+            "Ludzie są najpotężniejszymi istotami",
+            "Oferują idealną równowagę dla duchowego wyzwolenia",
+            "Ludzie nie doświadczają cierpienia"
+          ],
+          "correctAnswer": "Oferują idealną równowagę dla duchowego wyzwolenia",
+          "explanation": "Ludzkie doświadczenie oferuje delikatną i kluczową równowagę cierpienia i szczęścia, czyniąc oświecenie możliwym jedynie w tej krainie."
+        },
+        {
+          "id": "buddhism-q3-4",
+          "type": "trueFalse",
+          "question": "„Cenne ludzkie narodziny” są powszechne i łatwo osiągalne.",
+          "correctAnswer": "false",
+          "explanation": "„Cenne ludzkie narodziny” porównuje się często do rzadkiego klejnotu, ulotnej okazji, której nie wolno zmarnować."
+        },
+        {
+          "id": "buddhism-q3-5",
+          "type": "multipleChoice",
+          "question": "Według tekstów tybetańskich, co może prowadzić do odrodzenia jako zwierzę domowe?",
+          "options": [
+            "Praktyka medytacji",
+            "Kradzież od innych",
+            "Akty miłosierdzia",
+            "Poszukiwanie mądrości"
+          ],
+          "correctAnswer": "Kradzież od innych",
+          "explanation": "Kradzież od innych może skutkować odrodzeniem jako zwierzę domowe, nieustannie wyzyskiwane do pracy lub konsumpcji."
+        },
+        {
+          "id": "buddhism-q3-6",
+          "type": "trueFalse",
+          "question": "Kraina zwierząt charakteryzuje się świadomością kierowaną głównie przez instynkt i prymitywne popędy.",
+          "correctAnswer": "true",
+          "explanation": "Ich istnienie jest w dużej mierze napędzane prymitywnymi popędami, takimi jak głód, przetrwanie i rozmnażanie, pozostawiając niewiele miejsca na kontemplację duchową."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-hungry-ghosts",
+      "title": "Kraina głodnych duchów: wieczne pragnienie i niedostatek",
+      "order": 4,
+      "content": "Kraina głodnych duchów (pretaloka) to szczególnie wzruszający i trudny stan istnienia w samsarze, charakteryzujący się nienasycalnym pragnieniem i wiecznym niedostatkiem. Głodne duchy (prety) zamieszkują krainę półmroku, często uważaną za nakładającą się na nasz świat ludzki, pozostając niewidzialnymi, lecz zawsze obecnymi. Ich najbardziej uderzające cechy fizyczne to szyje cienkie jak igła, często tak wąskie jak ucho igielne, oraz brzuchy wielkości gór, nieustannie nabrzmiałe i puste. Ta deformacja fizyczna doskonale symbolizuje ich stan wewnętrzny: nienasycony głód i pragnienie, których nie da się zaspokoić, bez względu na to, ile pochłoną. Mogą znaleźć jedzenie lub wodę, lecz często zamienia się ono w ogień, ropę lub inne odrażające substancje, gdy dotrze do ich ust, albo po prostu przechodzi przez ich malutkie gardła, nie dając pożywienia. Cierpienie pretów jest intensywne: dręczy je nieustanny, gryzący głód, skrajne pragnienie, wyczerpanie od ciągłego poszukiwania pożywienia oraz głęboka frustracja i rozpacz. Mogą też cierpieć z powodu narażenia na surowe warunki i skrajne temperatury. Odrodzenie w krainie głodnych duchów wynika przede wszystkim z działań zakorzenionych w skrajnej chciwości, skąpstwie, sknerstwie i gromadzeniu dóbr w poprzednich życiach. Ci, którzy nadmiernie przywiązywali się do swoich posiadań, odmawiali dzielenia się z innymi lub wyzyskiwali innych dla materialnego zysku, często trafiają w tę krainę, doświadczając niedostatku, który sami wywołali lub którego się bali. Na przykład odmowa dawania jałmużny, gromadzenie zasobów lub manipulowanie innymi dla osobistego zysku to przyczyny karmiczne prowadzące do tego męczącego stanu. Kraina ta jest wyraźną ilustracją buddyjskiej zasady, że niekorzystne stany umysłu i działania bezpośrednio przejawiają się jako odpowiadające im cierpienie w przyszłych egzystencjach.",
+      "keyTerms": [
+        "Głodne duchy (prety)",
+        "Pretaloka",
+        "Nienasycone pragnienie",
+        "Wieczny niedostatek",
+        "Chciwość",
+        "Skąpstwo",
+        "Gromadzenie dóbr",
+        "Przyczyna karmiczna"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q4-1",
+          "type": "multipleChoice",
+          "question": "Jaka jest główna cecha głodnego ducha?",
+          "options": [
+            "Doskonała mądrość",
+            "Wieczna radość",
+            "Szyje cienkie jak igła i brzuchy wielkości gór",
+            "Wyjątkowa siła"
+          ],
+          "correctAnswer": "Szyje cienkie jak igła i brzuchy wielkości gór",
+          "explanation": "Głodne duchy opisuje się z szyjami cienkimi jak igła i brzuchami wielkości gór, wiecznie wygłodzonymi."
+        },
+        {
+          "id": "buddhism-q4-2",
+          "type": "multipleChoice",
+          "question": "Jaka jest główna przyczyna karmiczna odrodzenia w krainie głodnych duchów?",
+          "options": [
+            "Skrajna hojność",
+            "Skrajna chciwość i skąpstwo",
+            "Dokonywanie dobrych uczynków",
+            "Dążenie do oświecenia"
+          ],
+          "correctAnswer": "Skrajna chciwość i skąpstwo",
+          "explanation": "Odrodzenie w krainie głodnych duchów wynika przede wszystkim z działań zakorzenionych w skrajnej chciwości, skąpstwie, sknerstwie i gromadzeniu dóbr w poprzednich życiach."
+        },
+        {
+          "id": "buddhism-q4-3",
+          "type": "trueFalse",
+          "question": "Głodne duchy mogą łatwo zaspokoić swój głód i pragnienie.",
+          "correctAnswer": "false",
+          "explanation": "Mogą znaleźć jedzenie lub wodę, lecz często zamienia się ono w ogień, ropę lub inne odrażające substancje, albo przechodzi przez ich gardła bez dawania pożywienia."
+        },
+        {
+          "id": "buddhism-q4-4",
+          "type": "trueFalse",
+          "question": "Kraina głodnych duchów istnieje całkowicie oddzielnie od świata ludzi.",
+          "correctAnswer": "false",
+          "explanation": "Głodne duchy (prety) zamieszkują krainę półmroku, często uważaną za nakładającą się na nasz świat ludzki, pozostając niewidzialnymi, lecz zawsze obecnymi."
+        },
+        {
+          "id": "buddhism-q4-5",
+          "type": "multipleChoice",
+          "question": "W co może zamienić się jedzenie, gdy dotrze do ust głodnego ducha?",
+          "options": [
+            "W złoto i klejnoty",
+            "W słodki nektar",
+            "W ogień, ropę lub odrażające substancje",
+            "W czystą wodę"
+          ],
+          "correctAnswer": "W ogień, ropę lub odrażające substancje",
+          "explanation": "Mogą znaleźć jedzenie lub wodę, lecz często zamienia się ono w ogień, ropę lub inne odrażające substancje, gdy dotrze do ich ust."
+        },
+        {
+          "id": "buddhism-q4-6",
+          "type": "trueFalse",
+          "question": "Odmowa dawania jałmużny w poprzednim życiu może prowadzić do odrodzenia jako głodny duch.",
+          "correctAnswer": "true",
+          "explanation": "Odmowa dawania jałmużny, gromadzenie zasobów lub manipulowanie innymi dla osobistego zysku to przyczyny karmiczne prowadzące do tego męczącego stanu."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-hell",
+      "title": "Krainy piekielne: intensywne cierpienie i oczyszczenie karmiczne",
+      "order": 5,
+      "content": "Krainy piekielne (narakaloka) stanowią najniższe i najbardziej dręczące stany istnienia w samsarze, charakteryzujące się intensywnym i długotrwałym cierpieniem. Nie są to miejsca wiecznego potępienia w rozumieniu abrahamicznym, lecz stany, w których istoty doświadczają pełnego dojrzewania niezwykle negatywnej karmy, aż dług karmiczny zostanie wyczerpany. Choć czas trwania może sięgać eonów, to jednak jest skończony. Kosmologia buddyjska szczegółowo opisuje różne rodzaje piekieł, dzieląc je głównie na osiem gorących piekieł i osiem zimnych piekieł, a także liczne piekła peryferyjne. Osiem gorących piekieł zadaje cierpienie za pomocą ekstremalnego upału i ognia: 1. **Sandźiwa (piekło ożywiania):** Istoty są nieustannie zabijane i przywracane do życia, by na nowo doświadczać tortur. 2. **Kala Sutra (piekło czarnej nici):** Ciała są znaczone czarnymi liniami i przecinane wzdłuż nich piłą. 3. **Sanghata (piekło miażdżenia):** Istoty są miażdżone między górami lub żelaznymi prasami. 4. **Raurawa (piekło krzyku):** Mieszkańcy wydają przeraźliwe krzyki bólu. 5. **Maha Raurawa (wielkie piekło krzyku):** Jeszcze intensywniejsze krzyki i cierpienie. 6. **Tapana (piekło rozgrzewania):** Istoty są nabijane na gorące żelazne pale. 7. **Pratapana (piekło intensywnego rozgrzewania):** Jeszcze gorętsze nabijanie na pale. 8. **Awici (piekło nieprzerwane):** Najstraszliwsze z gorących piekieł, gdzie cierpienie jest stałe i nieprzerwane przez niewyobrażalnie długi czas. Osiem zimnych piekieł zadaje cierpienie za pomocą ekstremalnego zimna: 1. **Arbuda (piekło pęcherzy):** Ciało pokryte pęcherzami. 2. **Nirarbuda (piekło pękających pęcherzy):** Pęcherze pękają. 3. **Atata (piekło drżenia):** Nieustanne drżenie połączone z dźwiękami. 4. **Hahawa (piekło lamentu):** Cierpiący wydają żałosne jęki. 5. **Huhuwa (piekło jęku):** Jęki z powodu ekstremalnego zimna. 6. **Utpala (piekło błękitnego lotosu):** Ciało staje się błękitne i pęka jak błękitny lotos. 7. **Padma (piekło lotosu):** Ciało staje się czerwone i pęka jak czerwony lotos. 8. **Maha Padma (wielkie piekło lotosu):** Ciało rozpada się na niezliczone kawałki jak wielki lotos. Te piekła są bezpośrednim skutkiem działań napędzanych silną nienawiścią, gniewem, okrucieństwem i przemocą. Na przykład morderstwo, poważne uszkodzenie ciała lub długotrwały złośliwy zamiar mogą prowadzić do odrodzenia w tych przerażających krainach. Mimo ich przerażającego charakteru celem tych piekieł jest oczyszczenie przez cierpienie, dzięki któremu odciski karmiczne zostają wyrównane, co ostatecznie prowadzi do odrodzenia w wyższych krainach, gdy negatywna karma się wyczerpie.",
+      "keyTerms": [
+        "Krainy piekielne (narakaloka)",
+        "Gorące piekła",
+        "Zimne piekła",
+        "Piekło Sandźiwa",
+        "Piekło Awici",
+        "Dług karmiczny",
+        "Skończone cierpienie",
+        "Nienawiść",
+        "Okrucieństwo"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q5-1",
+          "type": "multipleChoice",
+          "question": "Które z poniższych NIE jest jednym z ośmiu gorących piekieł?",
+          "options": [
+            "Sandźiwa",
+            "Awici",
+            "Kala Sutra",
+            "Arbuda"
+          ],
+          "correctAnswer": "Arbuda",
+          "explanation": "Arbuda jest jednym z ośmiu zimnych piekieł, a nie gorących."
+        },
+        {
+          "id": "buddhism-q5-2",
+          "type": "trueFalse",
+          "question": "Buddyjskie piekła uchodzą za wieczne potępienie.",
+          "correctAnswer": "false",
+          "explanation": "W przeciwieństwie do wiecznego potępienia, te stany trwają dokładnie tak długo, jak nakazuje karma, może eony, lecz są skończone."
+        },
+        {
+          "id": "buddhism-q5-3",
+          "type": "multipleChoice",
+          "question": "Jaka jest główna przyczyna karmiczna odrodzenia w krainach piekielnych?",
+          "options": [
+            "Skrajna hojność",
+            "Intensywna nienawiść, gniew i okrucieństwo",
+            "Dążenie do oświecenia",
+            "Intelektualna pycha"
+          ],
+          "correctAnswer": "Intensywna nienawiść, gniew i okrucieństwo",
+          "explanation": "Te piekła są bezpośrednim skutkiem działań napędzanych intensywną nienawiścią, gniewem, okrucieństwem i przemocą."
+        },
+        {
+          "id": "buddhism-q5-4",
+          "type": "multipleChoice",
+          "question": "W którym gorącym piekle istoty są nieustannie zabijane i przywracane do życia, by na nowo doświadczać tortur?",
+          "options": [
+            "Awici",
+            "Sanghata",
+            "Sandźiwa",
+            "Tapana"
+          ],
+          "correctAnswer": "Sandźiwa",
+          "explanation": "Sandźiwa (piekło ożywiania) to miejsce, w którym istoty są nieustannie zabijane i przywracane do życia, by na nowo doświadczać tortur."
+        },
+        {
+          "id": "buddhism-q5-5",
+          "type": "trueFalse",
+          "question": "Piekło Awici znane jest z okresowych przerw w cierpieniu.",
+          "correctAnswer": "false",
+          "explanation": "Awici (piekło nieprzerwane): najstraszliwsze z gorących piekieł, gdzie cierpienie jest stałe i nieprzerwane przez niewyobrażalnie długi czas."
+        },
+        {
+          "id": "buddhism-q5-6",
+          "type": "multipleChoice",
+          "question": "W którym zimnym piekle ciało staje się błękitne i pęka jak błękitny lotos?",
+          "options": [
+            "Arbuda",
+            "Atata",
+            "Utpala",
+            "Padma"
+          ],
+          "correctAnswer": "Utpala",
+          "explanation": "Utpala (piekło błękitnego lotosu): ciało staje się błękitne i pęka jak błękitny lotos."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-bardo-nirvana",
+      "title": "Bardo i nirwana: przejście, wyzwolenie i niewarunkowane",
+      "order": 6,
+      "content": "W tradycji buddyzmu tybetańskiego bardo, czyli stan pośredni po śmierci, to kluczowy i głęboki okres trwający do czterdziestu dziewięciu dni, oferujący znaczące możliwości wyzwolenia lub określający następne odrodzenie. Dzieli się go zasadniczo na trzy główne fazy: 1. **Chikhai bardo (bardo chwili śmierci):** W dokładnym momencie śmierci najsubtelniejszy poziom świadomości objawia się jako „czyste światło rzeczywistości”, fundamentalna czysta świadomość. U wysoko zrealizowanego praktykującego rozpoznanie tego czystego światła prowadzi do natychmiastowego wyzwolenia w nirwanie. 2. **Czonjid bardo (bardo dharmaty, doświadczania rzeczywistości):** Po czystym świetle świadomość wchodzi w żywą, często przytłaczającą fazę, w której napotyka świetliste wizje i dźwięki, w tym zarówno spokojne, jak i gniewne bóstwa. Bóstwa te nie są istotami zewnętrznymi, lecz dynamicznymi, energetycznymi projekcjami własnego umysłu, powstającymi z odcisków karmicznych z przeszłości. Rozpoznanie ich jako takich, a nie jako zewnętrznych zagrożeń lub zbawców, jest kluczem do wyzwolenia. Brak rozpoznania prowadzi do strachu i dezorientacji. 3. **Sidpa bardo (bardo stawania się, odrodzenia):** Jeśli wyzwolenie nie zostanie osiągnięte we wcześniejszych etapach, świadomość przechodzi w tę ostatnią fazę bardo, napędzana przez „wiatry karmiczne”. Tutaj doświadcza się silnych pragnień i wizji związanych z przyszłymi odrodzeniami, często dostrzegając przebłyski potencjalnych rodziców lub nowych środowisk. Umysł, będąc bardzo plastyczny, wciąż może wpływać na swoje przeznaczenie. Ostatecznym celem nauk o bardo jest prowadzenie świadomości przez te etapy, minimalizowanie strachu i dezorientacji oraz maksymalizowanie szans na korzystne odrodzenie lub, najlepiej, pełne wyzwolenie. Poza wszystkimi krainami samsary, poza istnieniem i nieistnieniem, leży nirwana. Ten ostateczny cel buddyzmu nie jest miejscem, niebem ani stanem bytu w konwencjonalnym sensie. Jest całkowitym ustaniem cierpienia (dukkhy), pragnienia i cyklu odrodzeń. Budda słynnie odmówił odpowiedzi na pytanie, czy oświeceni istnieją po śmierci, porównując to do „zgaszonego płomienia” – po prostu gaśnie, nie do zmierzenia i poza konwencjonalnym opisem. Niektóre szkoły buddyjskie opisują nirwanę jako głębokie ustanie, „zdmuchnięcie” ogni chciwości, nienawiści i niewiedzy. Inne podkreślają ją jako niewarunkowany, niezłożony stan najwyższej błogości, spokoju i wolności, wykraczający poza wszelkie konstrukcje umysłowe i dualizmy. Wszystkie jednak zgadzają się, że nirwana oznacza całkowity i nieodwracalny kres męczącego cyklu odrodzeń i cierpienia, ostateczną wolność od samsary.",
+      "keyTerms": [
+        "Bardo",
+        "Chikhai bardo",
+        "Czonjid bardo",
+        "Sidpa bardo",
+        "Czyste światło rzeczywistości",
+        "Bóstwa spokojne i gniewne",
+        "Wiatry karmiczne",
+        "Nirwana",
+        "Ustanie cierpienia",
+        "Niewarunkowana błogość",
+        "Samsara"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q6-1",
+          "type": "multipleChoice",
+          "question": "Jak długo może trwać stan bardo?",
+          "options": [
+            "Siedem dni",
+            "Dwadzieścia jeden dni",
+            "Czterdzieści dziewięć dni",
+            "Wiecznie"
+          ],
+          "correctAnswer": "Czterdzieści dziewięć dni",
+          "explanation": "Bardo (tradycja tybetańska) to stan pośredni po śmierci, trwający do czterdziestu dziewięciu dni."
+        },
+        {
+          "id": "buddhism-q6-2",
+          "type": "trueFalse",
+          "question": "Nirwana jest dosłownym miejscem istnienia, jak raj.",
+          "correctAnswer": "false",
+          "explanation": "Nirwana wykracza poza wszystkie krainy, ani istnienie, ani nieistnienie, poza wszelkimi kategoriami."
+        },
+        {
+          "id": "buddhism-q6-3",
+          "type": "multipleChoice",
+          "question": "Czym jest „czyste światło rzeczywistości” w bardo?",
+          "options": [
+            "Halucynacją",
+            "Szansą na natychmiastowe wyzwolenie",
+            "Wizją piekła",
+            "Znakiem odrodzenia"
+          ],
+          "correctAnswer": "Szansą na natychmiastowe wyzwolenie",
+          "explanation": "Moment śmierci przynosi czyste światło rzeczywistości, czyli szansę na natychmiastowe wyzwolenie, jeśli zostanie rozpoznane."
+        },
+        {
+          "id": "buddhism-q6-4",
+          "type": "multipleChoice",
+          "question": "Która faza bardo wiąże się ze spotkaniem spokojnych i gniewnych bóstw?",
+          "options": [
+            "Chikhai bardo",
+            "Czonjid bardo",
+            "Sidpa bardo",
+            "Bardo nirwany"
+          ],
+          "correctAnswer": "Czonjid bardo",
+          "explanation": "W czonjid bardo świadomość napotyka świetliste wizje i dźwięki, w tym zarówno spokojne, jak i gniewne bóstwa."
+        },
+        {
+          "id": "buddhism-q6-5",
+          "type": "trueFalse",
+          "question": "Spokojne i gniewne bóstwa w bardo są zewnętrznymi istotami wysłanymi, by osądzić duszę.",
+          "correctAnswer": "false",
+          "explanation": "Bóstwa te nie są istotami zewnętrznymi, lecz dynamicznymi, energetycznymi projekcjami własnego umysłu, powstającymi z odcisków karmicznych."
+        },
+        {
+          "id": "buddhism-q6-6",
+          "type": "multipleChoice",
+          "question": "Co napędza świadomość w sidpa bardo?",
+          "options": [
+            "Boskie prowadzenie",
+            "Wiatry karmiczne",
+            "Przypadek",
+            "Zewnętrzne bóstwa"
+          ],
+          "correctAnswer": "Wiatry karmiczne",
+          "explanation": "Jeśli wyzwolenie nie zostanie osiągnięte we wcześniejszych etapach, świadomość przechodzi w tę ostatnią fazę bardo, napędzaną przez „wiatry karmiczne”."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "buddhism-mastery",
+    "title": "Test mistrzowski: buddyzm",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "buddhism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Która z poniższych krain uchodzi w buddyzmie za optymalną dla rozwoju duchowego?",
+        "options": [
+          "Kraina bogów",
+          "Kraina zwierząt",
+          "Kraina ludzi",
+          "Kraina głodnych duchów"
+        ],
+        "correctAnswer": "Kraina ludzi",
+        "explanation": "Kraina ludzi optymalnie równoważy cierpienie i szczęście dla rozwoju duchowego."
+      },
+      {
+        "id": "buddhism-mt-q2",
+        "type": "trueFalse",
+        "question": "Buddyjskie krainy piekielne są wieczne.",
+        "correctAnswer": "false",
+        "explanation": "Buddyjskie krainy piekielne trwają dokładnie tak długo, jak nakazuje karma, może eony, lecz są skończone."
+      },
+      {
+        "id": "buddhism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Czym jest „bardo” w buddyzmie tybetańskim?",
+        "options": [
+          "Stanem wiecznej błogości",
+          "Cyklem odrodzeń",
+          "Stanem pośrednim po śmierci",
+          "Rodzajem medytacji"
+        ],
+        "correctAnswer": "Stanem pośrednim po śmierci",
+        "explanation": "Bardo to stan pośredni po śmierci, trwający do czterdziestu dziewięciu dni."
+      },
+      {
+        "id": "buddhism-mt-q4",
+        "type": "matching",
+        "question": "Dopasuj pojęcie buddyjskie do jego opisu:",
+        "pairs": [
+          {
+            "left": "Samsara",
+            "right": "Cykl śmierci i odrodzeń"
+          },
+          {
+            "left": "Nirwana",
+            "right": "Wykroczenie poza wszystkie krainy, koniec odrodzeń"
+          },
+          {
+            "left": "Dewowie",
+            "right": "Istoty w krainach bogów"
+          },
+          {
+            "left": "Prety",
+            "right": "Głodne duchy"
+          }
+        ],
+        "correctAnswer": [
+          "Samsara",
+          "Cykl śmierci i odrodzeń",
+          "Nirwana",
+          "Wykroczenie poza wszystkie krainy, koniec odrodzeń",
+          "Dewowie",
+          "Istoty w krainach bogów",
+          "Prety",
+          "Głodne duchy"
+        ],
+        "explanation": "To kluczowe pojęcia buddyjskich wierzeń o życiu pozagrobowym."
+      },
+      {
+        "id": "buddhism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Który żywioł rozpuszcza się jako pierwszy w procesie umierania według nauk buddyjskich?",
+        "options": [
+          "Woda",
+          "Ogień",
+          "Ziemia",
+          "Powietrze"
+        ],
+        "correctAnswer": "Ziemia",
+        "explanation": "Żywioł „ziemi” (stałość, funkcje ciała) rozpuszcza się jako pierwszy w „wodzie”."
+      },
+      {
+        "id": "buddhism-mt-q6",
+        "type": "multipleChoice",
+        "question": "Co dzieje się z dewami, gdy wyczerpie się ich dodatnia karma?",
+        "options": [
+          "Osiągają nirwanę",
+          "Stają się asurami",
+          "Doświadczają druzgocącego upadku i odrodzenia w niższych krainach",
+          "Pozostają na zawsze w krainach bogów"
+        ],
+        "correctAnswer": "Doświadczają druzgocącego upadku i odrodzenia w niższych krainach",
+        "explanation": "Gdy ich ogromne zgromadzenie dodatniej karmy się wyczerpie, doświadczają druzgocącego „upadku”, co często prowadzi do odrodzenia w niższych krainach z powodu przywiązania."
+      },
+      {
+        "id": "buddhism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Jaka jest główna przyczyna karmiczna odrodzenia w krainie głodnych duchów?",
+        "options": [
+          "Skrajna hojność",
+          "Skrajna chciwość i skąpstwo",
+          "Dokonywanie dobrych uczynków",
+          "Dążenie do oświecenia"
+        ],
+        "correctAnswer": "Skrajna chciwość i skąpstwo",
+        "explanation": "Odrodzenie w krainie głodnych duchów wynika przede wszystkim z działań zakorzenionych w skrajnej chciwości, skąpstwie, sknerstwie i gromadzeniu dóbr."
+      },
+      {
+        "id": "buddhism-mt-q8",
+        "type": "multipleChoice",
+        "question": "Które gorące piekło charakteryzuje się tym, że istoty są nieustannie zabijane i przywracane do życia, by doświadczać tortur?",
+        "options": [
+          "Awici",
+          "Sanghata",
+          "Sandźiwa",
+          "Tapana"
+        ],
+        "correctAnswer": "Sandźiwa",
+        "explanation": "Sandźiwa (piekło ożywiania) to miejsce, w którym istoty są nieustannie zabijane i przywracane do życia, by na nowo doświadczać tortur."
+      },
+      {
+        "id": "buddhism-mt-q9",
+        "type": "multipleChoice",
+        "question": "Która faza bardo wiąże się ze spotkaniem spokojnych i gniewnych bóstw?",
+        "options": [
+          "Chikhai bardo",
+          "Czonjid bardo",
+          "Sidpa bardo",
+          "Bardo nirwany"
+        ],
+        "correctAnswer": "Czonjid bardo",
+        "explanation": "W czonjid bardo świadomość napotyka świetliste wizje i dźwięki, w tym zarówno spokojne, jak i gniewne bóstwa."
+      },
+      {
+        "id": "buddhism-mt-q10",
+        "type": "trueFalse",
+        "question": "Kraina ludzi uchodzi za niesprzyjającą rozwojowi duchowemu z powodu zbyt wielkiego cierpienia.",
+        "correctAnswer": "false",
+        "explanation": "Kraina ludzi wyjątkowo równoważy cierpienie i szczęście, czyniąc ją optymalnie sprzyjającą rozwojowi duchowemu i oświeceniu."
+      }
+    ]
+  }
+}

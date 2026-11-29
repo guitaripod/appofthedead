@@ -1,0 +1,1194 @@
+{
+  "id": "aboriginal-dreamtime",
+  "name": "Australian aboriginaalien Unelma-aika",
+  "description": "Tutustu australialaisten aboriginaalien käsitykseen kuolemasta paluuna Dreamingiin, ajattomaan todellisuuteen, jossa yksilölliset henget sulautuvat esi-isiinsä ja maahan itseensä. Painopisteenä ovat oikeat seremoniat.",
+  "icon": "boomerang",
+  "color": "#800000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "aboriginal-intro",
+      "title": "Unelma-aika: paluu Dreamingiin",
+      "order": 1,
+      "content": "Australian aboriginaalit ymmärtävät kuoleman paluuna Dreamingiin, ajattomaan todellisuuteen, josta kaikki olemassaolo lähtee ja jossa se pysyy. Dreaming ei ole menneisyyden tapahtuma vaan ikuinen ”nyt”. Luomisen esi-isät kulkevat siellä yhä, ja heidän matkansa muovaavat ja ylläpitävät maisemaa. Kun ihmiset kuolevat, heidän henkensä palaavat tähän ikuiseen tarinaan ja sulautuvat esi-isiin ja maahan itseensä.",
+      "keyTerms": [
+        "Dreaming",
+        "Ikuinen nyt",
+        "Luomisen esi-isät",
+        "Mokoi",
+        "Jarnpa"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q1-1",
+          "type": "multipleChoice",
+          "question": "Mikä on ”Dreaming” australialaisten aboriginaalien uskossa?",
+          "options": [
+            "Tulevaisuuden paratiisi",
+            "Menneen historian aikakausi",
+            "Ajaton todellisuus, josta kaikki olemassaolo lähtee ja jossa se pysyy",
+            "Rangaistuksen muoto kuoleman jälkeen"
+          ],
+          "correctAnswer": "Ajaton todellisuus, josta kaikki olemassaolo lähtee ja jossa se pysyy",
+          "explanation": "Australian aboriginaalit ymmärtävät kuoleman paluuna Dreamingiin, ajattomaan todellisuuteen, josta kaikki olemassaolo lähtee ja jossa se pysyy."
+        },
+        {
+          "id": "aboriginal-q1-2",
+          "type": "trueFalse",
+          "question": "Dreamingia pidetään historiallisena tapahtumana, joka päättyi kauan sitten.",
+          "correctAnswer": "false",
+          "explanation": "Dreaming ei ole menneisyys, nykyisyys eikä tulevaisuus vaan ikuinen ”nyt”."
+        },
+        {
+          "id": "aboriginal-q1-3",
+          "type": "multipleChoice",
+          "question": "Miten luomisen esi-isät liittyvät fyysiseen maisemaan?",
+          "options": [
+            "He tuhosivat sen luomisen aikana",
+            "Heidän matkansa muovasivat maiseman ja ylläpitävät sitä yhä",
+            "Heillä ei ole yhteyttä fyysiseen todellisuuteen",
+            "He olivat olemassa vain ennen maan muodostumista"
+          ],
+          "correctAnswer": "Heidän matkansa muovasivat maiseman ja ylläpitävät sitä yhä",
+          "explanation": "Luomisen esi-isät kulkevat yhä Dreamingissa, ja heidän matkansa muovaavat ja ylläpitävät maisemaa."
+        },
+        {
+          "id": "aboriginal-q1-4",
+          "type": "trueFalse",
+          "question": "Kuolema on aboriginaalien uskossa loppu eikä muutos.",
+          "correctAnswer": "false",
+          "explanation": "Kun ihmiset kuolevat, heidän henkensä palaavat ikuiseen tarinaan ja sulautuvat esi-isiin ja maahan itseensä."
+        },
+        {
+          "id": "aboriginal-q1-5",
+          "type": "multipleChoice",
+          "question": "Mitä yksilöllisille hengille tapahtuu kuoleman jälkeen?",
+          "options": [
+            "Ne lakkaavat olemasta",
+            "Ne sulautuvat esi-isiin ja maahan",
+            "Niistä tulee tähtiä taivaalle",
+            "Ne tuomitaan ja lähetetään taivaaseen tai helvettiin"
+          ],
+          "correctAnswer": "Ne sulautuvat esi-isiin ja maahan",
+          "explanation": "Kun ihmiset kuolevat, heidän henkensä palaavat ikuiseen tarinaan ja sulautuvat esi-isiin ja maahan itseensä."
+        },
+        {
+          "id": "aboriginal-q1-6",
+          "type": "trueFalse",
+          "question": "Dreaming on samanaikaisesti menneisyys, nykyisyys ja tulevaisuus ikuisena ”nytnä”.",
+          "correctAnswer": "true",
+          "explanation": "Dreaming ei ole menneisyyttä vaan ikuinen ”nyt”."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-ceremonies-ghosts",
+      "title": "Seremoniat ja henget",
+      "order": 2,
+      "content": "Oikeat seremoniat ovat välttämättömiä, jotta henget pääsevät turvallisesti takaisin Dreamingiin. Ilman niitä henget voivat muuttua ”mokoiksi” tai ”jarnpaksi”, vaarallisiksi haamuiksi, jotka voivat tuoda elävien ylle sairautta ja onnettomuutta. Hautajaisriitit vaihtelevat paljon satojen aboriginaaliryhmien välillä, mutta niihin kuuluvat yleisesti savuseremoniat, joilla henkiä ohjataan, nimien ja omaisuuden kanssa liittyvät välttämiskiellot sekä lopulta ratkaisevat riitit, jotka antavat vainajan kokonaan sulautua Dreamingiin.",
+      "keyTerms": [
+        "Mokoi",
+        "Jarnpa",
+        "Savuseremoniat",
+        "Välttämiskiellot",
+        "Hautajaisriitit"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q2-1",
+          "type": "multipleChoice",
+          "question": "Miksi hengistä voi tulla ilman oikeita seremonioita?",
+          "options": [
+            "Luomisen esi-isiksi",
+            "Suojeleviksi kamiksi",
+            "Mokoiksi tai jarnpaksi (vaarallisiksi haamuiksi)",
+            "Tähdiksi"
+          ],
+          "correctAnswer": "Mokoiksi tai jarnpaksi (vaarallisiksi haamuiksi)",
+          "explanation": "Ilman oikeita seremonioita hengistä tulee mokoita tai jarnpaa, vaarallisia haamuja, jotka tuovat sairautta ja onnettomuutta."
+        },
+        {
+          "id": "aboriginal-q2-2",
+          "type": "trueFalse",
+          "question": "Hautajaisriitit ovat samat kaikissa australialaisissa aboriginaaliryhmissä.",
+          "correctAnswer": "false",
+          "explanation": "Hautajaisriitit vaihtelevat satojen ryhmien välillä, mutta niillä on yhteisiä piirteitä."
+        },
+        {
+          "id": "aboriginal-q2-3",
+          "type": "matching",
+          "question": "Yhdistä seremoniallinen käytäntö sen tarkoitukseen:",
+          "pairs": [
+            {
+              "left": "Savuseremoniat",
+              "right": "Ohjaavat henget turvallisesti"
+            },
+            {
+              "left": "Välttämiskiellot",
+              "right": "Kunnioitus vainajaa kohtaan"
+            },
+            {
+              "left": "Ratkaisevat riitit",
+              "right": "Mahdollistavat täyden sulautumisen Dreamingiin"
+            }
+          ],
+          "correctAnswer": [
+            "Savuseremoniat",
+            "Ohjaavat henget turvallisesti",
+            "Välttämiskiellot",
+            "Kunnioitus vainajaa kohtaan",
+            "Ratkaisevat riitit",
+            "Mahdollistavat täyden sulautumisen Dreamingiin"
+          ],
+          "explanation": "Nämä seremoniaan kuuluvat osat toimivat yhdessä ja varmistavat hengellisen siirtymän onnistumisen."
+        },
+        {
+          "id": "aboriginal-q2-4",
+          "type": "trueFalse",
+          "question": "Mokoit ja jarnpat ovat hyväntahtoisia henkiä, jotka suojelevat eläviä.",
+          "correctAnswer": "false",
+          "explanation": "Ilman oikeita seremonioita henget voivat muuttua mokoiksi tai jarnpaksi, vaarallisiksi haamuiksi, jotka tuovat elävien ylle sairautta ja onnettomuutta."
+        },
+        {
+          "id": "aboriginal-q2-5",
+          "type": "multipleChoice",
+          "question": "Mikä on välttämiskieltojen tarkoitus hautajaisriiteissä?",
+          "options": [
+            "Unohtaa vainaja nopeasti",
+            "Osoittaa kunnioitusta vainajaa kohtaan",
+            "Estää muita kuolemasta",
+            "Säästää rahaa seremonioissa"
+          ],
+          "correctAnswer": "Osoittaa kunnioitusta vainajaa kohtaan",
+          "explanation": "Nimien ja omaisuuden kanssa liittyvät välttämiskiellot osoittavat kunnioitusta vainajaa kohtaan."
+        },
+        {
+          "id": "aboriginal-q2-6",
+          "type": "trueFalse",
+          "question": "Ratkaisevat riitit antavat vainajan kokonaan sulautua Dreamingiin.",
+          "correctAnswer": "true",
+          "explanation": "Lopulta ratkaisevat riitit antavat vainajan kokonaan sulautua Dreamingiin."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-integration",
+      "title": "Sulautuminen maahan ja esi-isiin",
+      "order": 3,
+      "content": "Kun henki on täysin sulautunut, osa hengistä siirtyy tiettyihin maisemanpiirteisiin, kuten kiviin, puihin tai vesikuoppiin, ja niistä tulee ”lisääntymispaikkoja”. Niiden olemus vahvistaa niihin liittyvää totemilajia. Toiset henget liittyvät esi-isiin heidän ikuisilla matkoillaan, ja heidän yksilöllinen identiteettinsä sulautuu suurempiin arkkityyppisiin voimiin. Tämä syvä yhteys osoittaa, että kuolema ei ole loppu vaan muutos, jossa yksilöstä tulee osa suurempaa ja ajatonta Dreamingin ja maan itsensä kudosta.",
+      "keyTerms": [
+        "Lisääntymispaikat",
+        "Totemilaji",
+        "Arkkityypilliset voimat",
+        "Muutos"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q3-1",
+          "type": "multipleChoice",
+          "question": "Mitä ovat ”lisääntymispaikat”?",
+          "options": [
+            "Paikkoja, joissa henkiä rangaistaan",
+            "Paikkoja, joissa hengen olemus vahvistaa totemilajia",
+            "Henkien väliaikaisia lepopaikkoja",
+            "Alueita, joilla seremoniat ovat kiellettyjä"
+          ],
+          "correctAnswer": "Paikkoja, joissa hengen olemus vahvistaa totemilajia",
+          "explanation": "Osa hengistä siirtyy kiviin, puihin tai vesikuoppiin, ja niistä tulee lisääntymispaikkoja, joissa niiden olemus vahvistaa totemilajia."
+        },
+        {
+          "id": "aboriginal-q3-2",
+          "type": "trueFalse",
+          "question": "Yksilöllinen identiteetti pysyy aina erillään esi-isistä Dreamingissa.",
+          "correctAnswer": "false",
+          "explanation": "Toiset henget liittyvät esi-isiin heidän ikuisilla matkoillaan, ja heidän identiteettinsä sulautuu suurempiin arkkityyppisiin voimiin."
+        },
+        {
+          "id": "aboriginal-q3-3",
+          "type": "multipleChoice",
+          "question": "Miten maisemanpiirteisiin siirtyneet henget vaikuttavat luontoon?",
+          "options": [
+            "Ne tuhoavat maisemaa",
+            "Niillä ei ole vaikutusta luontoon",
+            "Niiden olemus vahvistaa totemilajeja",
+            "Ne estävät muita vierailemasta"
+          ],
+          "correctAnswer": "Niiden olemus vahvistaa totemilajeja",
+          "explanation": "Osa hengistä siirtyy tiettyihin maisemanpiirteisiin, kuten kiviin, puihin tai vesikuoppiin, ja niiden olemus vahvistaa totemilajeja."
+        },
+        {
+          "id": "aboriginal-q3-4",
+          "type": "trueFalse",
+          "question": "Aboriginaalien kosmologiassa kuolema nähdään loppuna.",
+          "correctAnswer": "false",
+          "explanation": "Tämä syvä yhteys osoittaa, että kuolema ei ole loppu vaan muutos, jossa yksilöstä tulee osa Dreamingin ja maan ajatonta kudosta."
+        },
+        {
+          "id": "aboriginal-q3-5",
+          "type": "multipleChoice",
+          "question": "Mitä tapahtuu, kun henget liittyvät esi-isiin?",
+          "options": [
+            "Ne säilyttävät täyden yksilöllisen identiteettinsä",
+            "Ne rangaistaan maallisista synneistä",
+            "Niiden identiteetti sulautuu suurempiin arkkityyppisiin voimiin",
+            "Ne muuttuvat heti takaisin ihmisiksi"
+          ],
+          "correctAnswer": "Niiden identiteetti sulautuu suurempiin arkkityyppisiin voimiin",
+          "explanation": "Toiset henget liittyvät esi-isiin heidän ikuisilla matkoillaan, ja heidän yksilöllinen identiteettinsä sulautuu suurempiin arkkityyppisiin voimiin."
+        },
+        {
+          "id": "aboriginal-q3-6",
+          "type": "trueFalse",
+          "question": "Lisääntymispaikat ovat paikkoja, joissa henget vahvistavat totemilajejaan.",
+          "correctAnswer": "true",
+          "explanation": "Osa hengistä siirtyy maisemanpiirteisiin, kuten kiviin, puihin tai vesikuoppiin, ja niistä tulee lisääntymispaikkoja, joissa niiden olemus vahvistaa totemilajeja."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-regional-variations",
+      "title": "Alueelliset erot kuolemanjälkeisissä uskomuksissa",
+      "order": 4,
+      "content": "Vaikka Dreaming on yhdistävä käsite, kuolemanjälkeiset uskomukset vaihtelevat voimakkaasti mantereen yli 250 kieliryhmän keskuudessa. Arnhemmaalla yolngu-kansan mukaan henget matkustavat kuolleiden saarelle Burralkuun kanootilla, jota vetävät aamutähden henget. Keskisen aavikon kansat puhuvat usein hengistä, jotka palaavat tiettyihin vesikuoppiin tai kallioihin. Rannikkoryhmät saattavat kuvitella henkien matkaavan meren yli kaukaisiin maihin. Nämä vaihtelut heijastavat syvää yhteyttä paikallisiin maisemiin ja osoittavat, miten maantiede muokkaa hengellistä ymmärrystä. Eroista huolimatta kaikki jakavat perususkomuksen siitä, että kuolema palauttaa hengen pyhään olemassaolon ulottuvuuteen.",
+      "keyTerms": [
+        "Burralku",
+        "Aamutähden henget",
+        "Alueellinen monimuotoisuus",
+        "Pyhä maantiede",
+        "Henkien matkat"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q4-1",
+          "type": "multipleChoice",
+          "question": "Mikä on Burralku yolngu-kansan uskossa?",
+          "options": [
+            "Eräänlainen hautajaisseremonia",
+            "Kuolleiden saari",
+            "Vaarallinen haamu",
+            "Luomisen esi-isä"
+          ],
+          "correctAnswer": "Kuolleiden saari",
+          "explanation": "Yolngu-kansan mukaan henget matkustavat Burralkuun, kuolleiden saarelle, kanootilla, jota vetävät aamutähden henget."
+        },
+        {
+          "id": "aboriginal-q4-2",
+          "type": "trueFalse",
+          "question": "Kaikilla aboriginaaliryhmillä on samat erityiset uskomukset siitä, minne henget menevät kuoleman jälkeen.",
+          "correctAnswer": "false",
+          "explanation": "Kuoleman jälkeiset uskomukset vaihtelevat voimakkaasti yli 250 kieliryhmän keskuudessa, vaikka kaikki jakavat uskon paluuseen pyhään ulottuvuuteen."
+        },
+        {
+          "id": "aboriginal-q4-3",
+          "type": "multipleChoice",
+          "question": "Miten maantiede vaikuttaa aboriginaalien kuolemanjälkeisiin uskomuksiin?",
+          "options": [
+            "Sillä ei ole vaikutusta hengellisiin uskomuksiin",
+            "Eri maisemat muokkaavat erilaista hengellistä ymmärrystä",
+            "Vain aavikkokansoilla on kuolemanjälkeisiä uskomuksia",
+            "Maantiede määrää, ketkä saavat järjestää seremonioita"
+          ],
+          "correctAnswer": "Eri maisemat muokkaavat erilaista hengellistä ymmärrystä",
+          "explanation": "Alueelliset erot heijastavat syvää yhteyttä paikallisiin maisemiin ja osoittavat, miten maantiede muokkaa hengellistä ymmärrystä."
+        },
+        {
+          "id": "aboriginal-q4-4",
+          "type": "trueFalse",
+          "question": "Aamutähden henget vetävät kanoottia Burralkuun yolngu-kansan uskossa.",
+          "correctAnswer": "true",
+          "explanation": "Yolngu-kansan mukaan henget matkustavat Burralkuun kanootilla, jota vetävät aamutähden henget."
+        },
+        {
+          "id": "aboriginal-q4-5",
+          "type": "multipleChoice",
+          "question": "Minne keskisen aavikon kansat uskovat henkien usein palaavan?",
+          "options": [
+            "Valtamerelle",
+            "Vuorenhuipuille",
+            "Tiettyihin vesikuoppiin tai kallioihin",
+            "Maanalaisiin luoliin"
+          ],
+          "correctAnswer": "Tiettyihin vesikuoppiin tai kallioihin",
+          "explanation": "Keskisen aavikon kansat puhuvat usein hengistä, jotka palaavat tiettyihin vesikuoppiin tai kallioihin."
+        },
+        {
+          "id": "aboriginal-q4-6",
+          "type": "trueFalse",
+          "question": "Alueellisista eroista huolimatta kaikki aboriginaaliryhmät uskovat kuoleman palauttavan hengen pyhään ulottuvuuteen.",
+          "correctAnswer": "true",
+          "explanation": "Eroista huolimatta kaikki jakavat perususkomuksen siitä, että kuolema palauttaa hengen pyhään olemassaolon ulottuvuuteen."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-ancestral-kinship",
+      "title": "Esi-isät, sukulaisuus ja jatkuvat suhteet",
+      "order": 5,
+      "content": "Aboriginaalien ymmärryksessä kuolema ei katkaise sukulaisuussiteitä. Vainajat ovat yhä perheen ja klaanin aktiivisia jäseniä, ja he vaativat jatkuvaa tunnustusta ja kunnioitusta. Elävät sukulaiset ylläpitävät suhteita unien, seremonioiden ja esi-isien läsnäolon tunnistamisen kautta maassa. Esi-isät viestivät luonnon merkkien kautta, kuten poikkeavan eläinkäytöksen, sääilmiöiden tai unien kautta, ohjaten jälkeläisiään ja joskus varoittaen heitä. Käsite ”sorry business” kattaa paitsi hautajaisriitit myös jatkuvan velvollisuuden kunnioittaa esi-isien yhteyksiä. Sukulaisuusjärjestelmät määräävät tiettyjä rituaalisia velvollisuuksia, ja äidin ja isän puolen sukulaisilla on usein erilliset seremoniaroolit. Tämä jatkuva suhde korostaa, että kuolema muuttaa mutta ei lopeta sosiaalisia siteitä.",
+      "keyTerms": [
+        "Sorry business",
+        "Sukulaisuusvelvollisuudet",
+        "Esi-isien viestintä",
+        "Unissa vierailu",
+        "Rituaalinen vastuu"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q5-1",
+          "type": "multipleChoice",
+          "question": "Mikä on ”sorry business” aboriginaalikulttuurissa?",
+          "options": [
+            "Muodollinen anteeksipyyntöseremonia",
+            "Liiketoimintaa surun kanssa",
+            "Hautajaisriitit ja jatkuvat velvollisuudet kunnioittaa esi-isiä",
+            "Eräänlainen meditaatio"
+          ],
+          "correctAnswer": "Hautajaisriitit ja jatkuvat velvollisuudet kunnioittaa esi-isiä",
+          "explanation": "Sorry business kattaa paitsi hautajaisriitit myös jatkuvan velvollisuuden kunnioittaa esi-isien yhteyksiä."
+        },
+        {
+          "id": "aboriginal-q5-2",
+          "type": "trueFalse",
+          "question": "Esi-isät voivat viestiä elävien sukulaisten kanssa luonnon merkkien ja unien kautta.",
+          "correctAnswer": "true",
+          "explanation": "Esi-isät viestivät luonnon merkkien, kuten poikkeavan eläinkäytöksen, sääilmiöiden tai unien kautta, ohjaten ja joskus varoittaen jälkeläisiään."
+        },
+        {
+          "id": "aboriginal-q5-3",
+          "type": "matching",
+          "question": "Yhdistä käsite sen merkitykseen:",
+          "pairs": [
+            {
+              "left": "Sukulaisuusvelvollisuudet",
+              "right": "Määräävät rituaaliset vastuut"
+            },
+            {
+              "left": "Unissa vierailu",
+              "right": "Esi-isien viestintätapa"
+            },
+            {
+              "left": "Luonnon merkit",
+              "right": "Sää- ja eläinviestit"
+            },
+            {
+              "left": "Sorry business",
+              "right": "Jatkuva esi-isien kunnioittaminen"
+            }
+          ],
+          "correctAnswer": [
+            "Sukulaisuusvelvollisuudet",
+            "Määräävät rituaaliset vastuut",
+            "Unissa vierailu",
+            "Esi-isien viestintätapa",
+            "Luonnon merkit",
+            "Sää- ja eläinviestit",
+            "Sorry business",
+            "Jatkuva esi-isien kunnioittaminen"
+          ],
+          "explanation": "Nämä elementit muodostavat elävien ja kuolleiden jatkuvien suhteiden monimutkaisen verkoston."
+        },
+        {
+          "id": "aboriginal-q5-4",
+          "type": "trueFalse",
+          "question": "Kuolema katkaisee kaikki sukulaisuussiteet aboriginaalien ymmärryksessä.",
+          "correctAnswer": "false",
+          "explanation": "Kuolema ei katkaise sukulaisuussiteitä aboriginaalien ymmärryksessä. Vainajat ovat yhä perheen ja klaanin aktiivisia jäseniä."
+        },
+        {
+          "id": "aboriginal-q5-5",
+          "type": "multipleChoice",
+          "question": "Miten elävät sukulaiset ylläpitävät suhdettaan vainajiin?",
+          "options": [
+            "Unohtamalla heidät kokonaan",
+            "Unien, seremonioiden ja esi-isien läsnäolon tunnistamisen kautta",
+            "Pelkästään kirjallisten muistiinpanojen kautta",
+            "Välttämällä kaikkea mainintaa heistä"
+          ],
+          "correctAnswer": "Unien, seremonioiden ja esi-isien läsnäolon tunnistamisen kautta",
+          "explanation": "Elävät sukulaiset ylläpitävät suhteita unien, seremonioiden ja esi-isien läsnäolon tunnistamisen kautta maassa."
+        },
+        {
+          "id": "aboriginal-q5-6",
+          "type": "trueFalse",
+          "question": "Sukulaisuusjärjestelmät määräävät äidin ja isän puolen sukulaisille erilliset rituaaliset roolit.",
+          "correctAnswer": "true",
+          "explanation": "Sukulaisuusjärjestelmät määräävät tiettyjä rituaalisia velvollisuuksia, ja äidin ja isän puolen sukulaisilla on usein erilliset seremoniaroolit."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-sacred-sites",
+      "title": "Pyhät paikat ja henkien maa",
+      "order": 6,
+      "content": "Pyhät paikat toimivat portteina fyysisen maailman ja Dreamingin välillä, paikkoina, joissa elämän ja kuoleman raja muuttuu läpäisevämmäksi. Nämä paikat, usein silmiinpistävät geologiset muodostelmat, merkitsevät kohtia, joissa luomisen esi-isät syntyivät, suorittivat merkittäviä tekoja tai vajosivat maahan. Uluru on esimerkiksi täynnä esi-isien toimintaan ja hengellisiin siirtymiin liittyviä paikkoja. Monet pyhät paikat ovat ”hedelmöityspaikkoja”, joissa henget odottavat syntymää, ja toiset ovat kuolleiden uusien vierailukohteita. Pääsy näihin paikkoihin on tiukasti säädelty perinteisellä lailla, ja joihinkin paikkoihin eivät pääse tietyn sukupuolen edustajat tai vihkimättömät. Pyhien paikkojen tuhoamisen tai häväistämisen uskotaan häiritsevän sekä esi-isien henkiä että kosmista järjestystä itseään. Näiden paikkojen ymmärtäminen ja suojeleminen on välttämätöntä maan ja ihmisten hengellisen terveyden säilyttämiseksi.",
+      "keyTerms": [
+        "Pyhät paikat",
+        "Hedelmöityspaikat",
+        "Henkien maa",
+        "Perinteinen laki",
+        "Kosminen järjestys"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q6-1",
+          "type": "multipleChoice",
+          "question": "Mikä rooli pyhillä paikoilla on aboriginaalien hengellisyydessä?",
+          "options": [
+            "Ne ovat turistinähtävyyksiä",
+            "Portteja fyysisen maailman ja Dreamingin välillä",
+            "Paikkoja, joita on vältettävä kaikin keinoin",
+            "Nykyaikaisia seremoniallisia keksintöjä"
+          ],
+          "correctAnswer": "Portteja fyysisen maailman ja Dreamingin välillä",
+          "explanation": "Pyhät paikat toimivat portteina fyysisen maailman ja Dreamingin välillä, paikkoina, joissa elämän ja kuoleman raja muuttuu läpäisevämmäksi."
+        },
+        {
+          "id": "aboriginal-q6-2",
+          "type": "trueFalse",
+          "question": "Kuka tahansa voi vapaasti päästä kaikkiin aboriginaalien pyhiin paikkoihin.",
+          "correctAnswer": "false",
+          "explanation": "Pääsy näihin paikkoihin on tiukasti säädelty perinteisellä lailla, ja joihinkin paikkoihin eivät pääse tietyn sukupuolen edustajat tai vihkimättömät."
+        },
+        {
+          "id": "aboriginal-q6-3",
+          "type": "multipleChoice",
+          "question": "Mitä ovat ”hedelmöityspaikat”?",
+          "options": [
+            "Nykyaikaisia lääketieteellisiä laitoksia",
+            "Paikkoja, joissa ideat syntyvät",
+            "Paikkoja, joissa henget odottavat syntymää",
+            "Paikkoja seremonioiden suunnittelua varten"
+          ],
+          "correctAnswer": "Paikkoja, joissa henget odottavat syntymää",
+          "explanation": "Monet pyhät paikat ovat hedelmöityspaikkoja, joissa henget odottavat syntymää."
+        },
+        {
+          "id": "aboriginal-q6-4",
+          "type": "trueFalse",
+          "question": "Pyhien paikkojen tuhoamisen uskotaan häiritsevän kosmista järjestystä.",
+          "correctAnswer": "true",
+          "explanation": "Pyhien paikkojen tuhoamisen tai häväistämisen uskotaan häiritsevän sekä esi-isien henkiä että kosmista järjestystä itseään."
+        },
+        {
+          "id": "aboriginal-q6-5",
+          "type": "multipleChoice",
+          "question": "Mitkä geologiset piirteet toimivat usein pyhinä paikkoina?",
+          "options": [
+            "Pelkästään ihmisten rakentamat rakennelmat",
+            "Pysäköintialueet",
+            "Silmiinpistävät geologiset muodostelmat",
+            "Nykyaikaiset rakennukset"
+          ],
+          "correctAnswer": "Silmiinpistävät geologiset muodostelmat",
+          "explanation": "Nämä paikat, usein silmiinpistävät geologiset muodostelmat, merkitsevät kohtia, joissa luomisen esi-isät syntyivät tai suorittivat merkittäviä tekoja."
+        },
+        {
+          "id": "aboriginal-q6-6",
+          "type": "trueFalse",
+          "question": "Pyhien paikkojen ymmärtäminen ja suojeleminen on välttämätöntä maan ja ihmisten hengelliselle terveydelle.",
+          "correctAnswer": "true",
+          "explanation": "Näiden paikkojen ymmärtäminen ja suojeleminen on välttämätöntä maan ja ihmisten hengellisen terveyden säilyttämiseksi."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-time-eternity",
+      "title": "Aika, ikuisuus ja olemassaolon luonne",
+      "order": 7,
+      "content": "Aboriginaalien käsitykset ajasta eroavat perustavanlaatuisesti lineaarisesta länsimaisesta ymmärryksestä. Dreaming on ikuinen nykyhetki, jossa menneisyys, nykyisyys ja tulevaisuus yhtyvät. Kuolema ei ole siirtymistä yhdestä ajasta toiseen vaan tietoisuuden ulottuvuuden muutos. Luomistapahtumat eivät ole historiallisia vaan tapahtuvat jatkuvasti: esi-isät luovat maailmaa ja asuvat siinä samanaikaisesti. Tämä kiertävä aikakäsitys tarkoittaa, että yksilöt ovat aina eläneet Dreamingissa ja tulevat aina elämään siellä. Elämä on lyhyt ilmaantuminen fyysiseen muotoon ennen paluuta ikuiseen ulottuvuuteen. Joidenkin ryhmien mukaan ihmisellä on useita sieluja tai henkiosia, joilla on eri kuoleman jälkeiset määränpäät. Tämä monimutkainen ajallinen filosofia haastaa länsimaisen käsityksen kuolevaisuudesta ja viittaa siihen, että kuolema on vain muutos ikuisen olemassaolon muodossa.",
+      "keyTerms": [
+        "Ikuinen nykyhetki",
+        "Kiertävä aika",
+        "Ulottuvuuden tietoisuus",
+        "Useita sieluja",
+        "Ikuinen olemassaolo"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q7-1",
+          "type": "multipleChoice",
+          "question": "Miten aboriginaalien aikakäsitys eroaa lineaarisesta länsimaisesta ajasta?",
+          "options": [
+            "Se kulkee taaksepäin eikä eteenpäin",
+            "Menneisyys, nykyisyys ja tulevaisuus yhtyvät ikuiseen nykyhetkeen",
+            "Aika kulkee nopeammin Dreamingissa",
+            "Aikaa ei ole lainkaan käsitteenä"
+          ],
+          "correctAnswer": "Menneisyys, nykyisyys ja tulevaisuus yhtyvät ikuiseen nykyhetkeen",
+          "explanation": "Dreaming on ikuinen nykyhetki, jossa menneisyys, nykyisyys ja tulevaisuus yhtyvät."
+        },
+        {
+          "id": "aboriginal-q7-2",
+          "type": "trueFalse",
+          "question": "Luomistapahtumat aboriginaalien uskossa ovat kertaalleen menneisyydessä tapahtuneita historiallisia tapahtumia.",
+          "correctAnswer": "false",
+          "explanation": "Luomistapahtumat eivät ole historiallisia vaan tapahtuvat jatkuvasti: esi-isät luovat maailmaa ja asuvat siinä samanaikaisesti."
+        },
+        {
+          "id": "aboriginal-q7-3",
+          "type": "multipleChoice",
+          "question": "Mitä kuolema merkitsee tässä ajallisessa kehyksessä?",
+          "options": [
+            "Olemassaolon loppua",
+            "Siirtymistä tulevaisuuteen",
+            "Tietoisuuden ulottuvuuden muutosta",
+            "Rangaistusta väärin tehdystä"
+          ],
+          "correctAnswer": "Tietoisuuden ulottuvuuden muutosta",
+          "explanation": "Kuolema ei ole siirtymistä yhdestä ajasta toiseen vaan tietoisuuden ulottuvuuden muutos."
+        },
+        {
+          "id": "aboriginal-q7-4",
+          "type": "trueFalse",
+          "question": "Joidenkin aboriginaaliryhmien mukaan ihmisellä on useita sieluja, joilla on eri kuoleman jälkeiset määränpäät.",
+          "correctAnswer": "true",
+          "explanation": "Joidenkin ryhmien mukaan ihmisellä on useita sieluja tai henkiosia, joilla on eri kuoleman jälkeiset määränpäät."
+        },
+        {
+          "id": "aboriginal-q7-5",
+          "type": "multipleChoice",
+          "question": "Mitä kiertävä aikakäsitys tarkoittaa yksilöllisen olemassaolon kannalta?",
+          "options": [
+            "Yksilöt elävät vain kerran",
+            "Yksilöt ovat aina eläneet Dreamingissa ja tulevat aina elämään siellä",
+            "Aika kulkee taaksepäin henkien kohdalla",
+            "Olemassaolo rajoittuu maalliseen elämään"
+          ],
+          "correctAnswer": "Yksilöt ovat aina eläneet Dreamingissa ja tulevat aina elämään siellä",
+          "explanation": "Tämä kiertävä aikakäsitys tarkoittaa, että yksilöt ovat aina eläneet Dreamingissa ja tulevat aina elämään siellä."
+        },
+        {
+          "id": "aboriginal-q7-6",
+          "type": "trueFalse",
+          "question": "Elämä on aboriginaalien uskossa pysyvä tila, kun taas kuolema on väliaikainen.",
+          "correctAnswer": "false",
+          "explanation": "Elämä on lyhyt ilmaantuminen fyysiseen muotoon ennen paluuta ikuiseen ulottuvuuteen."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-death-rituals",
+      "title": "Kuolemanriitit eri ryhmissä",
+      "order": 8,
+      "content": "Kuolemanriitit vaihtelevat suuresti Australian aboriginaaliyhteisöissä, mikä heijastaa kulttuurista monimuotoisuutta ja ympäristöön sopeutumista. Bathurstin ja Melvillen saarten tiwit toteuttavat monimutkaisia pukumani-seremonioita, joissa on koristeltuja pylväitä ja kuukausien mittaisia rituaalisia velvollisuuksia. Jotkin keskisen aavikon ryhmät harjoittavat toissijaista hautausta, jossa luut kerätään hajoamisen jälkeen ja niille toimitetaan lopulliset riitit. Pohjoisten rannikkokansojen keskuudessa käytetään joskus hautausalustoja, joilla elementit puhdistavat luut ennen lopullista hautaamista. Suruun kuuluu hiusten leikkaamista, ruumiin peittämistä savella tai tuhkalla sekä itse aiheutettuja haavoja surun osoittamiseksi. Surujakso kestää viikoista vuosiin, ja leskiä saattaa koskea puhekielto. Monet ryhmät tuhoavat tai jakavat vainajan omaisuuden uudelleen, nimeävät vainajaan liittyvät paikat uudelleen ja välttävät hänen nimensä käyttöä. Kaikki nämä erilaiset käytännöt palvelevat yhteistä tarkoitusta: erottaa elävät ja kuolleet asianmukaisesti ja samalla ylläpitää sopivia hengellisiä yhteyksiä.",
+      "keyTerms": [
+        "Pukumani-seremoniat",
+        "Toissijainen hautaus",
+        "Hautausalustat",
+        "Surun tavat",
+        "Puhekiellot"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q8-1",
+          "type": "multipleChoice",
+          "question": "Mitä pukumani-seremoniat ovat?",
+          "options": [
+            "Päivittäisiä rukousrituaaleja",
+            "Sadonkorjuujuhlia",
+            "Tiwi-kansan monimutkaisia kuolemanriittejä",
+            "Aikuistumisseremonioita"
+          ],
+          "correctAnswer": "Tiwi-kansan monimutkaisia kuolemanriittejä",
+          "explanation": "Bathurstin ja Melvillen saarten tiwit toteuttavat monimutkaisia pukumani-seremonioita, joissa on koristeltuja pylväitä ja kuukausien mittaisia rituaalisia velvollisuuksia."
+        },
+        {
+          "id": "aboriginal-q8-2",
+          "type": "trueFalse",
+          "question": "Kaikki aboriginaaliryhmät harjoittavat täysin samoja hautajaisriittejä.",
+          "correctAnswer": "false",
+          "explanation": "Kuolemanriitit vaihtelevat suuresti kulttuurisen monimuotoisuuden ja ympäristöön sopeutumisen mukaan."
+        },
+        {
+          "id": "aboriginal-q8-3",
+          "type": "matching",
+          "question": "Yhdistä riitti sen kuvaukseen:",
+          "pairs": [
+            {
+              "left": "Toissijainen hautaus",
+              "right": "Luut kerätään hajoamisen jälkeen"
+            },
+            {
+              "left": "Hautausalustat",
+              "right": "Elementit puhdistavat luut ennen hautaamista"
+            },
+            {
+              "left": "Savella peittäminen",
+              "right": "Surun tapa, joka osoittaa murhetta"
+            },
+            {
+              "left": "Puhekiellot",
+              "right": "Lesket välttävät tiettyjä sanoja"
+            }
+          ],
+          "correctAnswer": [
+            "Toissijainen hautaus",
+            "Luut kerätään hajoamisen jälkeen",
+            "Hautausalustat",
+            "Elementit puhdistavat luut ennen hautaamista",
+            "Savella peittäminen",
+            "Surun tapa, joka osoittaa murhetta",
+            "Puhekiellot",
+            "Lesket välttävät tiettyjä sanoja"
+          ],
+          "explanation": "Kaikki nämä erilaiset käytännöt palvelevat yhteistä tarkoitusta: erottaa elävät ja kuolleet asianmukaisesti."
+        },
+        {
+          "id": "aboriginal-q8-4",
+          "type": "trueFalse",
+          "question": "Surujaksot ovat standardoituja kaikissa aboriginaaliryhmissä.",
+          "correctAnswer": "false",
+          "explanation": "Surujakso kestää viikoista vuosiin, ja leskiä saattaa koskea puhekielto."
+        },
+        {
+          "id": "aboriginal-q8-5",
+          "type": "multipleChoice",
+          "question": "Mitä vainajan omaisuudelle usein tapahtuu?",
+          "options": [
+            "Se säilytetään ikuisesti",
+            "Se myydään voiton saamiseksi",
+            "Se tuhotaan tai jaetaan uudelleen",
+            "Se haudataan ruumiin mukana"
+          ],
+          "correctAnswer": "Se tuhotaan tai jaetaan uudelleen",
+          "explanation": "Monet ryhmät tuhoavat tai jakavat vainajan omaisuuden uudelleen, nimeävät vainajaan liittyvät paikat uudelleen ja välttävät hänen nimensä käyttöä."
+        },
+        {
+          "id": "aboriginal-q8-6",
+          "type": "trueFalse",
+          "question": "Kuolemanriiteillä erotetaan elävät ja kuolleet toisistaan samalla kun ylläpidetään hengellisiä yhteyksiä.",
+          "correctAnswer": "true",
+          "explanation": "Kaikki nämä erilaiset käytännöt palvelevat yhteistä tarkoitusta: erottaa elävät ja kuolleet asianmukaisesti ja samalla ylläpitää sopivia hengellisiä yhteyksiä."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-land-spirit-identity",
+      "title": "Pyhä kolmio: maa, henki ja identiteetti",
+      "order": 9,
+      "content": "Aboriginaalien hengellisyys yhdistää erottamattomasti maan, hengen ja henkilökohtaisen identiteetin. Jokainen ihminen on yhteydessä tiettyyn ”maahan” hedelmöitysunen kautta eli paikan kautta, johon hänen henkensä astui äidin kohdussa. Tämä luo katkeamattoman siteen yksilön, esi-isien henkien ja tiettyjen maisemien välille. Ilmaus ”maa omistaa sinut” ilmaisee, että maa muokkaa identiteettiä eikä ihmisillä ole hallussaan aluetta. Kuolema palauttaa hengen sen maahan ja sulkee olemassaolon kehän. Perinteisten maiden menettäminen aiheuttaa syvän hengellisen kriisin, koska se erottaa ihmiset esi-isistään ja heidän omasta hengellisestä ytimestään. Maanoikeusliikkeet eivät siksi ole pelkästään poliittisia vaan syvästi hengellisiä, ja niiden tavoitteena on ylläpitää näitä keskeisiä yhteyksiä. Maan, yhteisön ja hengen terveys ymmärretään yhtenäiseksi järjestelmäksi, jossa minkä tahansa osan vahingoittuminen vaikuttaa kaikkiin muihin.",
+      "keyTerms": [
+        "Hedelmöitysunelma",
+        "Maa",
+        "Hengellinen kriisi",
+        "Maanoikeudet",
+        "Yhtenäinen järjestelmä"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q9-1",
+          "type": "multipleChoice",
+          "question": "Mitä ”hedelmöitysunelma” on?",
+          "options": [
+            "Lapsien suunnittelu",
+            "Paikka, johon hengen astuminen äidin kohtuun liittyy",
+            "Raskausaikaiset unet",
+            "Nykyaikainen lääketieteellinen termi"
+          ],
+          "correctAnswer": "Paikka, johon hengen astuminen äidin kohtuun liittyy",
+          "explanation": "Jokainen ihminen on yhteydessä tiettyyn maahan hedelmöitysunen kautta, eli paikan kautta, johon hänen henkensä astui äidin kohdussa."
+        },
+        {
+          "id": "aboriginal-q9-2",
+          "type": "trueFalse",
+          "question": "Ilmaus ”maa omistaa sinut” tarkoittaa, että ihmiset omistavat ja hallitsevat aluetta.",
+          "correctAnswer": "false",
+          "explanation": "Ilmaus ”maa omistaa sinut” ilmaisee, että maa muokkaa identiteettiä eikä ihmisillä ole hallussaan aluetta."
+        },
+        {
+          "id": "aboriginal-q9-3",
+          "type": "multipleChoice",
+          "question": "Miksi perinteisten maiden menettäminen aiheuttaa hengellisen kriisin?",
+          "options": [
+            "Taloudellisten resurssien menetys",
+            "Uusien kielten oppimisen vaikeus",
+            "Erottaa ihmiset esi-isistään ja heidän hengellisestä olemuksestaan",
+            "Muutokset sääkuvioissa"
+          ],
+          "correctAnswer": "Erottaa ihmiset esi-isistään ja heidän hengellisestä olemuksestaan",
+          "explanation": "Perinteisten maiden menettäminen erottaa ihmiset esi-isistään ja heidän omasta hengellisestä ytimestään, mikä aiheuttaa syvän hengellisen kriisin."
+        },
+        {
+          "id": "aboriginal-q9-4",
+          "type": "trueFalse",
+          "question": "Maata, yhteisöä ja henkeä pidetään erillisinä ja toisistaan riippumattomina järjestelminä.",
+          "correctAnswer": "false",
+          "explanation": "Maan, yhteisön ja hengen terveys ymmärretään yhtenäiseksi järjestelmäksi, jossa minkä tahansa osan vahingoittuminen vaikuttaa kaikkiin muihin."
+        },
+        {
+          "id": "aboriginal-q9-5",
+          "type": "multipleChoice",
+          "question": "Miksi nykyaikaisia maanoikeusliikkeitä pidetään hengellisinä?",
+          "options": [
+            "Ne koskevat pelkästään omistusoikeuksia",
+            "Ne pyrkivät ylläpitämään keskeisiä hengellisiä yhteyksiä",
+            "Niillä ei ole hengellistä ulottuvuutta",
+            "Ne keskittyvät pelkästään taloudellisiin hyötyihin"
+          ],
+          "correctAnswer": "Ne pyrkivät ylläpitämään keskeisiä hengellisiä yhteyksiä",
+          "explanation": "Maanoikeusliikkeet eivät ole pelkästään poliittisia vaan syvästi hengellisiä, ja ne pyrkivät ylläpitämään keskeisiä yhteyksiä."
+        },
+        {
+          "id": "aboriginal-q9-6",
+          "type": "trueFalse",
+          "question": "Kuolema palauttaa hengen sen maahan ja sulkee olemassaolon kehän.",
+          "correctAnswer": "true",
+          "explanation": "Kuolema palauttaa hengen sen maahan ja sulkee olemassaolon kehän."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-taboos-restrictions",
+      "title": "Kuolemaan liittyvät kiellot ja hengelliset rajoitukset",
+      "order": 10,
+      "content": "Aboriginaalikulttuureissa kuoleman ympärillä on monimutkaisia kieltojärjestelmiä, joiden tehtävänä on suojella sekä eläviä että kuolleita hengelliseltä vahingolta. Nimikiellot kieltävät vainajan nimen lausumisen, joskus vuosiksi tai pysyvästi, ja ne vaativat kielellisiä kiertoilmauksia tai nimenvaihtoja niiltä eläviltä, jotka jakavat saman nimen. Kuvakiellot kieltävät vainajien valokuvien tai tallenteiden katselun, ja niistä on peräisin tuttu varoitus: ”tämä ohjelma sisältää kuvia edesmenneistä henkilöistä”. Paikkakiellot voivat tehdä tietyt paikat tilapäisesti tai pysyvästi kiellettyjä. Sukupuolikohtaiset kiellot rajoittavat miehiä ja naisia tiettyihin hautajaisriittien osiin tai kuolemaa koskevaan tietoon. Nämä rajoitukset eivät ole mielivaltaisia, vaan niitä pidetään olennaisina hengellisen saastumisen estämiseksi tai vainajan hengen suuttumisen välttämiseksi. Kieltojen rikkominen voi aiheuttaa sairautta, onnettomuutta tai hengellisen hyökkäyksen. Nykyaikaiset aboriginaaliyhteisöt joutuvat sovittamaan nämä perinteiset suojat yhteen elämän kanssa maailmassa, jossa media ja teknologia haastavat ne jatkuvasti.",
+      "keyTerms": [
+        "Nimikiellot",
+        "Kuvakiellot",
+        "Paikkakiellot",
+        "Sukupuolirajoitukset",
+        "Hengellinen saastuminen"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q10-1",
+          "type": "multipleChoice",
+          "question": "Miksi edesmenneiden nimiä vältetään monissa aboriginaalikulttuureissa?",
+          "options": [
+            "Jotta heidät unohdetaan nopeasti",
+            "Nimikiellot suojelevat hengelliseltä vahingolta",
+            "Nimet ovat yksityistä omaisuutta",
+            "Jotta hämätään pahoja henkiä"
+          ],
+          "correctAnswer": "Nimikiellot suojelevat hengelliseltä vahingolta",
+          "explanation": "Nimikiellot kieltävät vainajan nimen lausumisen suojellakseen sekä eläviä että kuolleita hengelliseltä vahingolta."
+        },
+        {
+          "id": "aboriginal-q10-2",
+          "type": "trueFalse",
+          "question": "Kuvakiellot koskevat vain käsin piirrettyjä kuvia, eivät valokuvia tai videoita.",
+          "correctAnswer": "false",
+          "explanation": "Kuvakiellot kieltävät vainajien valokuvien tai tallenteiden katselun, ja niistä on peräisin varoitus edesmenneistä henkilöistä mediassa."
+        },
+        {
+          "id": "aboriginal-q10-3",
+          "type": "multipleChoice",
+          "question": "Mitä voi tapahtua, jos kuolemaan liittyviä kieltoja rikotaan?",
+          "options": [
+            "Ei mitään merkittävää",
+            "Oikeudellinen syyte",
+            "Sairaus, onnettomuus tai hengellinen hyökkäys",
+            "Automaattinen anteeksianto"
+          ],
+          "correctAnswer": "Sairaus, onnettomuus tai hengellinen hyökkäys",
+          "explanation": "Kieltojen rikkominen voi aiheuttaa sairautta, onnettomuutta tai hengellisen hyökkäyksen."
+        },
+        {
+          "id": "aboriginal-q10-4",
+          "type": "matching",
+          "question": "Yhdistä kieltotyyppi sen rajoitukseen:",
+          "pairs": [
+            {
+              "left": "Nimikiellot",
+              "right": "Vainajan nimen lausuminen on kiellettyä"
+            },
+            {
+              "left": "Kuvakiellot",
+              "right": "Vainajien kuvien katsominen on kiellettyä"
+            },
+            {
+              "left": "Paikkakiellot",
+              "right": "Tietyt paikat ovat kiellettyjä"
+            },
+            {
+              "left": "Sukupuolikiellot",
+              "right": "Osallistuminen hautajaisiin on rajoitettua"
+            }
+          ],
+          "correctAnswer": [
+            "Nimikiellot",
+            "Vainajan nimen lausuminen on kiellettyä",
+            "Kuvakiellot",
+            "Vainajien kuvien katsominen on kiellettyä",
+            "Paikkakiellot",
+            "Tietyt paikat ovat kiellettyjä",
+            "Sukupuolikiellot",
+            "Osallistuminen hautajaisiin on rajoitettua"
+          ],
+          "explanation": "Nämä kieltojärjestelmät suojelevat sekä eläviä että kuolleita hengelliseltä vahingolta."
+        },
+        {
+          "id": "aboriginal-q10-5",
+          "type": "trueFalse",
+          "question": "Nimikiellot voivat edellyttää, että elävät ihmiset vaihtavat nimensä, jos heillä on sama nimi kuin vainajalla.",
+          "correctAnswer": "true",
+          "explanation": "Nimikiellot kieltävät vainajan nimen lausumisen, ja ne vaativat kielellisiä kiertoilmauksia tai nimenvaihtoja niiltä eläviltä, jotka jakavat saman nimen."
+        },
+        {
+          "id": "aboriginal-q10-6",
+          "type": "multipleChoice",
+          "question": "Miten nykyaikaiset aboriginaaliyhteisöt suhtautuvat perinteisiin kieltoihin?",
+          "options": [
+            "Ne hylkäävät kaikki perinteiset rajoitukset",
+            "Ne jättävät nykyteknologian kokonaan huomiotta",
+            "Ne sovittavat suojat yhteen nykymaailman kanssa",
+            "Ne panevat kiellot täytäntöön oikeustoimin"
+          ],
+          "correctAnswer": "Ne sovittavat suojat yhteen nykymaailman kanssa",
+          "explanation": "Nykyaikaiset aboriginaaliyhteisöt joutuvat sovittamaan nämä perinteiset suojat yhteen elämän kanssa maailmassa, jossa media ja teknologia haastavat ne jatkuvasti."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-elders-knowledge",
+      "title": "Vanhimmat, tiedon vaalijat ja pyhä viisaus",
+      "order": 11,
+      "content": "Vanhimmat toimivat siltoina fyysisen ja hengellisen maailman välillä. Heillä on tietoa kuolemasta, seremonioista ja esi-isien kanssa viestimisestä, ja tämä tieto takaa kulttuurin jatkuvuuden. Kaikki iäkkäät ihmiset eivät ole vanhimpia, sillä tämä asema vaatii syvällistä kulttuurista tietämystä, hengellistä auktoriteettia ja yhteisön tunnustusta. Vanhimmat tulkitsevat esi-isiltä tulevia merkkejä, johtavat hautajaisseremonioita ja päättävät, milloin surujaksot päättyvät. Heillä on ”sisäpiirin tietoa” kuoleman salaisuuksista, joka paljastuu vähitellen vihkimysvaiheiden kautta. Jotkut vanhimmat erikoistuvat ”viisaiksi ihmisiksi” tai perinteisiksi parantajiksi, jotka voivat viestiä suoraan henkien kanssa ja liikkua maailmojen välillä. Vanhimman menetys on erityisen raskasta, sillä se merkitsee paitsi henkilökohtaista surua myös korvaamattoman pyhän tiedon mahdollista katoamista. Nykyisiin haasteisiin kuuluu tiedon siirtäminen eteenpäin, kun perinteiset vihkimysjärjestelmät kohtaavat häiriöitä. Nuoret ihmiset etsivät yhä useammin vanhinten ohjausta ymmärtääkseen kuolemaa ja ylläpitääkseen hengellisiä yhteyksiä nykyajan keskellä.",
+      "keyTerms": [
+        "Vanhimmat",
+        "Sisäpiirin tieto",
+        "Viisaat ihmiset",
+        "Tiedon siirtäminen",
+        "Hengellinen auktoriteetti"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q11-1",
+          "type": "multipleChoice",
+          "question": "Mikä erottaa vanhimman pelkästä iäkkäästä ihmisestä?",
+          "options": [
+            "Pelkkä ikä määrää vanhimman aseman",
+            "Hallituksen nimitys",
+            "Syvä kulttuurinen tieto ja hengellinen auktoriteetti",
+            "Varallisuus ja omaisuus"
+          ],
+          "correctAnswer": "Syvä kulttuurinen tieto ja hengellinen auktoriteetti",
+          "explanation": "Kaikki iäkkäät ihmiset eivät ole vanhimpia, sillä asema vaatii syvällistä kulttuurista tietämystä, hengellistä auktoriteettia ja yhteisön tunnustusta."
+        },
+        {
+          "id": "aboriginal-q11-2",
+          "type": "trueFalse",
+          "question": "Kaikki pyhä tieto kuolemasta jaetaan vapaasti kaikille yhteisön jäsenille.",
+          "correctAnswer": "false",
+          "explanation": "Vanhimmilla on ”sisäpiirin tietoa” kuoleman salaisuuksista, joka paljastuu vähitellen vihkimysvaiheiden kautta."
+        },
+        {
+          "id": "aboriginal-q11-3",
+          "type": "multipleChoice",
+          "question": "Keitä ovat aboriginaalikulttuurin ”viisaat ihmiset”?",
+          "options": [
+            "Yliopistokoulutetut",
+            "Taitavat käsityöläiset",
+            "Perinteisiä parantajia, jotka viestivät henkien kanssa",
+            "Poliittisia johtajia"
+          ],
+          "correctAnswer": "Perinteisiä parantajia, jotka viestivät henkien kanssa",
+          "explanation": "Jotkut vanhimmat erikoistuvat ”viisaiksi ihmisiksi” tai perinteisiksi parantajiksi, jotka voivat viestiä suoraan henkien kanssa."
+        },
+        {
+          "id": "aboriginal-q11-4",
+          "type": "trueFalse",
+          "question": "Vanhimman menetys vaikuttaa pelkästään hänen lähiomaisiinsa.",
+          "correctAnswer": "false",
+          "explanation": "Vanhimman menetys on erityisen raskasta, sillä se merkitsee paitsi henkilökohtaista surua myös korvaamattoman pyhän tiedon mahdollista katoamista."
+        },
+        {
+          "id": "aboriginal-q11-5",
+          "type": "multipleChoice",
+          "question": "Mikä nykyaikainen haaste vaikeuttaa vanhimpien tiedon siirtämistä?",
+          "options": [
+            "Liian monta vanhinta",
+            "Liiallinen dokumentointi",
+            "Perinteiset vihkimysjärjestelmät kohtaavat häiriöitä",
+            "Vanhinten kiinnostuksen puute"
+          ],
+          "correctAnswer": "Perinteiset vihkimysjärjestelmät kohtaavat häiriöitä",
+          "explanation": "Nykyisiin haasteisiin kuuluu tiedon siirtäminen eteenpäin, kun perinteiset vihkimysjärjestelmät kohtaavat häiriöitä."
+        },
+        {
+          "id": "aboriginal-q11-6",
+          "type": "trueFalse",
+          "question": "Nuoret ihmiset etsivät yhä useammin vanhinten ohjausta ymmärtääkseen kuolemaa ja ylläpitääkseen hengellisiä yhteyksiä.",
+          "correctAnswer": "true",
+          "explanation": "Nuoret ihmiset etsivät yhä useammin vanhinten ohjausta ymmärtääkseen kuolemaa ja ylläpitääkseen hengellisiä yhteyksiä nykyajan keskellä."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-contemporary-challenges",
+      "title": "Nykyajan haasteet ja sopeutumiset",
+      "order": 12,
+      "content": "Nykyaikaiset aboriginaaliyhteisöt kohtaavat ainutlaatuisia haasteita ylläpitäessään perinteisiä kuolemakäytäntöjä nykyisessä Australian yhteiskunnassa. Kaupunkien aboriginaalit eivät aina pysty palauttamaan vainajia maahansa asianmukaista hautausta varten, ja siksi he ovat kehittäneet luovia sopeutumiskeinoja, kuten kotiseudun maan kuljettamisen kaupunkien hautajaisiin. Digitaalinen aika tuo mukanaan ongelmia, kun vainajien somejulkaisut ja verkkomuistot ovat ristiriidassa kuvakieltojen kanssa. Jotkin yhteisöt kehittävät ”digitaalisen sorry businessin” protokollia, joilla hallitaan verkkoläsnäoloa kuoleman jälkeen. Ilmastonmuutos uhkaa pyhiä paikkoja ja häiritsee vuodenaikojen mukaisia seremoniasyklejä. Lainsäädäntö on usein ristiriidassa perinteisten käytäntöjen kanssa hautauspaikkojen ja aikarajojen suhteen. Haasteista huolimatta sopeutumiskyky ja innovaatiot ovat merkittäviä. Yhteisöt yhdistävät perinteisiä ja nykyaikaisia elementtejä, käyttävät teknologiaa yhteyksien ylläpitoon valtavien etäisyyksien yli ja säilyttävät samalla olennaiset hengelliset osat. Nuoret aboriginaalit ottavat yhä useammin takaisin perinteistä tietoa kuolemasta, sillä he pitävät sitä keskeisenä kulttuuri-identiteetilleen ja hengelliselle hyvinvoinnilleen.",
+      "keyTerms": [
+        "Kaupunkisopeutuminen",
+        "Digitaalinen sorry business",
+        "Ilmastonmuutoksen vaikutukset",
+        "Lainsäädännön ristiriidat",
+        "Kulttuurinen kestävyys"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q12-1",
+          "type": "multipleChoice",
+          "question": "Miten kaupunkien aboriginaalit sopeuttavat hautaustapojaan?",
+          "options": [
+            "Luopuvat kaikista perinteisistä käytännöistä",
+            "Kuljettavat kotiseudun maata kaupunkien hautajaisiin",
+            "Käyttävät ainoastaan länsimaisia menetelmiä",
+            "Välttävät hautajaisia kokonaan"
+          ],
+          "correctAnswer": "Kuljettavat kotiseudun maata kaupunkien hautajaisiin",
+          "explanation": "Kaupunkien aboriginaalit eivät aina pysty palauttamaan vainajia maahansa, ja siksi he kuljettavat kotiseudun maata kaupunkien hautajaisiin."
+        },
+        {
+          "id": "aboriginal-q12-2",
+          "type": "trueFalse",
+          "question": "Sosiaalinen media ja digitaalinen muistaminen eivät aiheuta ristiriitoja perinteisten aboriginaalien kuolemakäytäntöjen kanssa.",
+          "correctAnswer": "false",
+          "explanation": "Digitaalinen aika tuo mukanaan ongelmia, kun somejulkaisut ja verkkomuistot ovat ristiriidassa kuvakieltojen kanssa."
+        },
+        {
+          "id": "aboriginal-q12-3",
+          "type": "multipleChoice",
+          "question": "Mitä on ”digitaalinen sorry business”?",
+          "options": [
+            "Verkkokauppa hautajaistarvikkeille",
+            "Kuolemaa käsittelevä videopeli",
+            "Verkkoläsnäolon hallintaa kuoleman jälkeen",
+            "Seremonioiden digitaalinen maksaminen"
+          ],
+          "correctAnswer": "Verkkoläsnäolon hallintaa kuoleman jälkeen",
+          "explanation": "Jotkin yhteisöt kehittävät ”digitaalisen sorry businessin” protokollia, joilla hallitaan verkkoläsnäoloa kuoleman jälkeen."
+        },
+        {
+          "id": "aboriginal-q12-4",
+          "type": "matching",
+          "question": "Yhdistä nykyajan haaste sen vaikutukseen:",
+          "pairs": [
+            {
+              "left": "Ilmastonmuutos",
+              "right": "Uhkaa pyhiä paikkoja"
+            },
+            {
+              "left": "Lainsäädäntö",
+              "right": "Ristiriidassa hautausperinteiden kanssa"
+            },
+            {
+              "left": "Sosiaalinen media",
+              "right": "Haastaa kuvakiellot"
+            },
+            {
+              "left": "Kaupunkielämä",
+              "right": "Etäisyys maasta"
+            }
+          ],
+          "correctAnswer": [
+            "Ilmastonmuutos",
+            "Uhkaa pyhiä paikkoja",
+            "Lainsäädäntö",
+            "Ristiriidassa hautausperinteiden kanssa",
+            "Sosiaalinen media",
+            "Haastaa kuvakiellot",
+            "Kaupunkielämä",
+            "Etäisyys maasta"
+          ],
+          "explanation": "Nykyelämä tuo mukanaan useita haasteita, jotka vaativat luovia sopeutumiskeinoja."
+        },
+        {
+          "id": "aboriginal-q12-5",
+          "type": "trueFalse",
+          "question": "Nuoret aboriginaalit osoittavat kasvavaa kiinnostusta perinteiseen tietoon kuolemasta.",
+          "correctAnswer": "true",
+          "explanation": "Nuoret aboriginaalit ottavat yhä useammin takaisin perinteistä tietoa kuolemasta, sillä he pitävät sitä keskeisenä kulttuuri-identiteetilleen ja hengelliselle hyvinvoinnilleen."
+        },
+        {
+          "id": "aboriginal-q12-6",
+          "type": "multipleChoice",
+          "question": "Miten yhteisöt yhdistävät perinteisiä ja nykyaikaisia lähestymistapoja kuolemaan?",
+          "options": [
+            "Hylkäämällä kokonaan toisen niistä",
+            "Teknologian avulla yhteyksiä ylläpitäen ja hengellisiä elementtejä säilyttäen",
+            "Pitämällä ne täysin erillään",
+            "Jättämällä nykyiset haasteet huomiotta"
+          ],
+          "correctAnswer": "Teknologian avulla yhteyksiä ylläpitäen ja hengellisiä elementtejä säilyttäen",
+          "explanation": "Yhteisöt yhdistävät perinteisiä ja nykyaikaisia elementtejä, käyttävät teknologiaa yhteyksien ylläpitoon valtavien etäisyyksien yli ja säilyttävät samalla olennaiset hengelliset osat."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "aboriginal-mastery",
+    "title": "Aboriginaalien Unelma-ajan hallintakoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "aboriginal-mt-q1",
+        "type": "multipleChoice",
+        "question": "Mitä Dreamingia usein kuvataan?",
+        "options": [
+          "Historialliseksi aikakaudeksi",
+          "Tulevaisuuden utopiaksi",
+          "Ikuiseksi ”nyt”-hetkeksi",
+          "Myyttiseksi unisekvenssiksi"
+        ],
+        "correctAnswer": "Ikuiseksi ”nyt”-hetkeksi",
+        "explanation": "Dreaming ei ole menneisyys, nykyisyys eikä tulevaisuus vaan ikuinen ”nyt”."
+      },
+      {
+        "id": "aboriginal-mt-q2",
+        "type": "trueFalse",
+        "question": "Oikeat seremoniat eivät ole tärkeitä hengen turvalliselle siirtymiselle Dreamingiin.",
+        "correctAnswer": "false",
+        "explanation": "Oikeat seremoniat takaavat turvallisen siirtymisen. Ilman niitä henget muuttuvat mokoiksi tai jarnpaksi, vaarallisiksi haamuiksi."
+      },
+      {
+        "id": "aboriginal-mt-q3",
+        "type": "multipleChoice",
+        "question": "Mitä kuolleiden henkien uskotaan aboriginaalien uskossa tapahtuvan?",
+        "options": [
+          "Ne syntyvät uudelleen ihmisiksi",
+          "Niitä tuomitaan teoistaan",
+          "Ne palaavat Dreamingiin ja sulautuvat esi-isiin ja maahan",
+          "Ne tuhoutuvat"
+        ],
+        "correctAnswer": "Ne palaavat Dreamingiin ja sulautuvat esi-isiin ja maahan",
+        "explanation": "Kun ihmiset kuolevat, heidän henkensä palaavat ikuiseen tarinaan ja sulautuvat esi-isiin ja maahan itseensä."
+      },
+      {
+        "id": "aboriginal-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä aboriginaalinen käsite sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Dreaming",
+            "right": "Ajaton olemassaolon todellisuus"
+          },
+          {
+            "left": "Mokoi/Jarnpa",
+            "right": "Vaarallisia haamuja"
+          },
+          {
+            "left": "Lisääntymispaikat",
+            "right": "Maisemanpiirteet, joissa henget vahvistavat totemilajia"
+          },
+          {
+            "left": "Savuseremoniat",
+            "right": "Riitit henkien ohjaamiseksi"
+          }
+        ],
+        "correctAnswer": [
+          "Dreaming",
+          "Ajaton olemassaolon todellisuus",
+          "Mokoi/Jarnpa",
+          "Vaarallisia haamuja",
+          "Lisääntymispaikat",
+          "Maisemanpiirteet, joissa henget vahvistavat totemilajia",
+          "Savuseremoniat",
+          "Riitit henkien ohjaamiseksi"
+        ],
+        "explanation": "Nämä ovat keskeisiä elementtejä australialaisten aboriginaalien uskomuksissa."
+      },
+      {
+        "id": "aboriginal-mt-q5",
+        "type": "multipleChoice",
+        "question": "Miten aboriginaalit näkevät maan ja identiteetin suhteen?",
+        "options": [
+          "Maa on pelkkää omaisuutta, joka omistetaan",
+          "Maa omistaa sinut — maa muokkaa identiteettiä",
+          "Maan ja hengen välillä ei ole yhteyttä",
+          "Vain tietyt heimot ovat yhteydessä maahan"
+        ],
+        "correctAnswer": "Maa omistaa sinut — maa muokkaa identiteettiä",
+        "explanation": "Ilmaus ”maa omistaa sinut” ilmaisee, että maa muokkaa identiteettiä eikä ihmisillä ole hallussaan aluetta."
+      },
+      {
+        "id": "aboriginal-mt-q6",
+        "type": "trueFalse",
+        "question": "Kuolemaan liittyvät kieltojärjestelmät ovat mielivaltaisia sosiaalisia tapoja ilman hengellistä merkitystä.",
+        "correctAnswer": "false",
+        "explanation": "Rajoituksia pidetään olennaisina hengellisen saastumisen estämiseksi tai vainajan hengen suuttumisen välttämiseksi."
+      },
+      {
+        "id": "aboriginal-mt-q7",
+        "type": "multipleChoice",
+        "question": "Mikä rooli vanhimmilla on kuolemaan liittyvissä asioissa?",
+        "options": [
+          "Ei erityistä roolia ikänsä lisäksi",
+          "Pelkästään hautajaisten hallinnollinen suunnittelu",
+          "Silta fyysisen ja hengellisen maailman välillä pyhän tiedon kanssa",
+          "Yksinomaan taloudelliset velvollisuudet"
+        ],
+        "correctAnswer": "Silta fyysisen ja hengellisen maailman välillä pyhän tiedon kanssa",
+        "explanation": "Vanhimmat toimivat siltoina fyysisen ja hengellisen maailman välillä, ja heillä on tietoa kuolemasta, seremonioista ja esi-isien kanssa viestimisestä."
+      },
+      {
+        "id": "aboriginal-mt-q8",
+        "type": "matching",
+        "question": "Yhdistä alueellinen käytäntö sen uskomukseen:",
+        "pairs": [
+          {
+            "left": "Yolngu-kansa",
+            "right": "Henget matkustavat Burralkun saarelle"
+          },
+          {
+            "left": "Keskisen aavikon kansat",
+            "right": "Henget palaavat vesikuoppiin"
+          },
+          {
+            "left": "Rannikkoryhmät",
+            "right": "Henget matkustavat meren yli"
+          },
+          {
+            "left": "Kaikki ryhmät",
+            "right": "Paluu pyhään ulottuvuuteen"
+          }
+        ],
+        "correctAnswer": [
+          "Yolngu-kansa",
+          "Henget matkustavat Burralkun saarelle",
+          "Keskisen aavikon kansat",
+          "Henget palaavat vesikuoppiin",
+          "Rannikkoryhmät",
+          "Henget matkustavat meren yli",
+          "Kaikki ryhmät",
+          "Paluu pyhään ulottuvuuteen"
+        ],
+        "explanation": "Vaikka uskomukset vaihtelevat alueittain, kaikki jakavat perususkomuksen paluusta pyhään ulottuvuuteen."
+      },
+      {
+        "id": "aboriginal-mt-q9",
+        "type": "trueFalse",
+        "question": "Nykyaikaiset aboriginaaliyhteisöt luopuvat kokonaan perinteisistä kuolemakäytännöistä kaupunkioloissa.",
+        "correctAnswer": "false",
+        "explanation": "Yhteisöt yhdistävät perinteisiä ja nykyaikaisia elementtejä, ja sopeutumiskyky ja innovaatiot ovat merkittäviä."
+      },
+      {
+        "id": "aboriginal-mt-q10",
+        "type": "multipleChoice",
+        "question": "Mitä ”hedelmöitysunelma” on?",
+        "options": [
+          "Raskausaikaiset unet",
+          "Lapsien suunnittelu",
+          "Paikka, johon hengen astuminen äidin kohtuun liittyy",
+          "Nykyaikainen hedelmöityshoito"
+        ],
+        "correctAnswer": "Paikka, johon hengen astuminen äidin kohtuun liittyy",
+        "explanation": "Jokainen ihminen on yhteydessä tiettyyn maahan hedelmöitysunen kautta, eli paikan kautta, johon hänen henkensä astui äidin kohdussa."
+      }
+    ]
+  }
+}

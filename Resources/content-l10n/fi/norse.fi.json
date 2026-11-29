@@ -1,0 +1,797 @@
+{
+  "id": "norse",
+  "name": "Pohjoismainen",
+  "description": "Matka pohjoismaiseen kuolemanjälkeiseen elämään, jossa kuolema taistelussa johtaa Valhallan ikuisiin juhliin, useimmat sielut vaeltavat Helin utuiseen valtakuntaan, ja kaikki odottavat Ragnarökin lopullista muutosta.",
+  "icon": "mjolnir",
+  "color": "#4B0082",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "norse-intro",
+      "title": "Pohjoismainen: soturin kuolemanjälkeinen elämä",
+      "order": 1,
+      "content": "Pohjoismainen mytologia ei esitä kuolemaa päätepisteenä, vaan siirtymänä valtakuntiin, jotka heijastavat sitä, miten kuolema tapahtui. Kuoleman tapa määräsi kuolemanjälkeisen kohteen enemmän kuin moraalinen käytös. Taistelussa kunniakkaasti kaatuneet soturit Odinin valkyyrit valitsivat Valhallaan, ne jotka hukkuivat kuuluivat Ránille, ja useimmat muut vaelsivat Helin valtakuntaan. Tämä kosmologia korosti, että rohkea kuolema toi suurimmat palkinnot, ja se muovasi viikinkikulttuurin pelottoman suhtautumisen sotaan ja retkeilyyn. Tämän näkemyksen mukaan kuoleman olosuhteet olivat ratkaisevia. Ne vaikuttivat paitsi lopulliseen lepopaikkaan myös siihen, mikä rooli sielulla oli kosmisessa draamassa Ragnarökiin asti ja sen jälkeen. Pohjoismainen maailmankuva liitti kuoleman syvästi elämän kudokseen ja näki sen olemassaolon jatkumona, joskin toisenlaisena, usein uusine velvollisuuksineen tai mahdollisuuksineen. Keskeinen oli ajatus ”kunniasta kuolemassa”. Urhoollisesti taistelussa kaatuneet tai rohkeasti kohtalonsa kohdanneet nostettiin esiin, ja heidän muistonsa säilyi sagoissa ja lauluissa, mikä oli sinällään eräänlaista kuolemattomuutta.",
+      "keyTerms": [
+        "Valhalla",
+        "Valkyyrit",
+        "Hel",
+        "Rán",
+        "Odin",
+        "Ragnarök",
+        "Kunnia kuolemassa"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q1-1",
+          "type": "multipleChoice",
+          "question": "Mikä määräsi kuolemanjälkeisen kohteen pohjoismaisessa uskossa?",
+          "options": [
+            "Moraalinen käytös elämässä",
+            "Kuoleman tapa",
+            "Varallisuus ja asema",
+            "Uskonnollinen hurskaus"
+          ],
+          "correctAnswer": "Kuoleman tapa",
+          "explanation": "Kuoleman tapa määräsi kuolemanjälkeisen kohteen enemmän kuin moraalinen käytös."
+        },
+        {
+          "id": "norse-q1-2",
+          "type": "trueFalse",
+          "question": "Kaikki pohjoismaiset soturit menivät kuoleman jälkeen automaattisesti Valhallaan.",
+          "correctAnswer": "false",
+          "explanation": "Vain taistelussa kunniakkaasti kaatuneet valkyyrit valitsivat Valhallaan."
+        },
+        {
+          "id": "norse-q1-3",
+          "type": "multipleChoice",
+          "question": "Kuka valitsi soturit Valhallaan?",
+          "options": [
+            "Odin itse",
+            "Nornat",
+            "Valkyyrit",
+            "Thor"
+          ],
+          "correctAnswer": "Valkyyrit",
+          "explanation": "Taistelussa kunniakkaasti kaatuneet valitsivat Odinin valkyyrit."
+        },
+        {
+          "id": "norse-q1-4",
+          "type": "multipleChoice",
+          "question": "Mikä käsite oli keskeinen pohjoismaisessa maailmankuvassa kuolemasta?",
+          "options": [
+            "Synnistä rankaiseminen",
+            "Ikuinen rauha ja lepo",
+            "Kunnia kuolemassa ja olemassaolon jatkuminen",
+            "Uudelleensyntyminen ihmisenä"
+          ],
+          "correctAnswer": "Kunnia kuolemassa ja olemassaolon jatkuminen",
+          "explanation": "Pohjoismainen maailmankuva liitti kuoleman syvästi elämän kudokseen ja näki sen olemassaolon jatkumona, joskin toisenlaisena. Keskeinen oli ajatus ”kunniasta kuolemassa”."
+        },
+        {
+          "id": "norse-q1-5",
+          "type": "trueFalse",
+          "question": "Pohjoismaisessa uskossa kuolema nähtiin täydellisenä loppuna ilman jatkumista.",
+          "correctAnswer": "false",
+          "explanation": "Pohjoismainen mytologia ei esitä kuolemaa päätepisteenä, vaan siirtymänä valtakuntiin, jotka heijastavat sitä, miten kuolema tapahtui."
+        },
+        {
+          "id": "norse-q1-6",
+          "type": "trueFalse",
+          "question": "Pohjoismaalaiset uskoivat, että hukkuneet kuuluivat jumalatar Ránille.",
+          "correctAnswer": "true",
+          "explanation": "Hukkuneet kuuluivat Ránille, kun taas useimmat muut vaelsivat Helin valtakuntaan."
+        }
+      ]
+    },
+    {
+      "id": "norse-valhalla",
+      "title": "Valhalla: surmattujen sali",
+      "order": 2,
+      "content": "Valhalla, ”surmattujen sali”, oli soturin paratiisi Asgårdissa, aesir-jumalten valtakunnassa. Sen loistokas arkkitehtuuri heijasti sen sotaista tarkoitusta: parrut oli tehty keihään varsista, katto oli taidokkaasti kattu kiiltävillä kilvillä, ja valtavat penkit sisällä oli peitetty panssarituniikoilla, valmiina soturien käyttöön. Täällä einherjar (sankarikuolleet) elivät loistokasta elämää. Päivät kuluivat jatkuvassa, jännittävässä taistelussa, jossa he kävivät kiivaasti kuolemaan asti suurissa harjoitussodissa. Ihmeen kaupalla iltahämärässä kaikki haavat paranivat, ja kaatuneet heräsivät henkiin ja liittyivät öisiin juhliin. He joivat loputtomia virtoja väkevää mesiä, joka virtasi lakkaamatta taikakauris Heiðrúnin utareista. Kauris söi maailmanpuu Yggdrasilin lehtiä. Heidän ravintonsa tuli myös villisian Sæhrímnirin jatkuvasti uudistuvasta lihasta, jonka jumalallinen kokki Andhrímnir keitti joka päivä Eldhrímnir-padassa. Tämä ikuinen taisteleminen, kuoleminen ja juhliminen ei ollut pelkkää hupia, vaan ratkaisevaa harjoittelua. Se valmisti heitä väistämättömään, viimeiseen Ragnarökin taisteluun, jossa he marssisivat ulos Valhallan 540 ovesta taistelemaan Odinin ja muiden jumalten rinnalla kaaoksen voimia vastaan. Odin, kaikkien isä, johti salia suurella arvokkuudella. Hän jakoi syvää viisauttaan ja sai tärkeää tietoa kahdelta korpilta, Huginnilta (Ajatus) ja Muninnilta (Muisti), jotka lensivät joka päivä yhdeksän maailman yli. Korppien läsnäolo korosti Odinin jatkuvaa valvontaa ja strategisia valmisteluja maailmanlopun varalta. Valhalla ei siis ollut rauhallisen levon paikka, vaan elävä, meluisa ja tarkoituksellinen kuolemanjälkeinen maailma, joka kiteytti pohjoismaisen soturikulttuurin korkeimmat ihanteet.",
+      "keyTerms": [
+        "Einherjar",
+        "Heiðrún",
+        "Sæhrímnir",
+        "Ragnarök",
+        "Huginn ja Muninn",
+        "Asgård",
+        "Yggdrasil",
+        "Andhrímnir",
+        "Eldhrímnir",
+        "Odin"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q2-1",
+          "type": "multipleChoice",
+          "question": "Mikä oli Valhallan soturien päivittäinen rutiini?",
+          "options": [
+            "Ikuinen lepo ja rauha",
+            "Taistelu päivällä, juhlat yöllä",
+            "Jatkuva rukous Odinille",
+            "Linnoitusten rakentaminen"
+          ],
+          "correctAnswer": "Taistelu päivällä, juhlat yöllä",
+          "explanation": "Einherjar viettivät päivät taistellen kuolemaan asti, ja iltahämärässä he heräsivät henkiin öisiin juhliin."
+        },
+        {
+          "id": "norse-q2-2",
+          "type": "trueFalse",
+          "question": "Villisika Sæhrímnir kulutettiin joka yö loppuun pysyvästi.",
+          "correctAnswer": "false",
+          "explanation": "He söivät Sæhrímnirin lihaa, joka uusiutui joka päivä."
+        },
+        {
+          "id": "norse-q2-3",
+          "type": "multipleChoice",
+          "question": "Miksi soturit harjoittelivat loputtomasti Valhallassa?",
+          "options": [
+            "Viihteen vuoksi",
+            "Odinin vaikuttamiseksi",
+            "Valmistautuakseen Ragnarökiin",
+            "Parempaa mesiä varten"
+          ],
+          "correctAnswer": "Valmistautuakseen Ragnarökiin",
+          "explanation": "Tämä ikuinen kierto valmisti heitä Ragnarökiin, jolloin he taistelisivat jumalten rinnalla viimeisessä taistelussa."
+        },
+        {
+          "id": "norse-q2-4",
+          "type": "multipleChoice",
+          "question": "Mistä Valhallan mesi virtasi loputtomasti?",
+          "options": [
+            "Taikalähteestä",
+            "Kaurista Heiðrúnista",
+            "Padasta Eldhrímnir",
+            "Joesta Gjöll"
+          ],
+          "correctAnswer": "Kaurista Heiðrúnista",
+          "explanation": "He joivat loputtomasti virtaavaa mesiä kaurista Heiðrún."
+        },
+        {
+          "id": "norse-q2-5",
+          "type": "trueFalse",
+          "question": "Valhalla sijaitsi Midgårdissa, ihmisten valtakunnassa.",
+          "correctAnswer": "false",
+          "explanation": "Valhalla oli soturin paratiisi Asgårdissa, aesir-jumalten valtakunnassa."
+        },
+        {
+          "id": "norse-q2-6",
+          "type": "trueFalse",
+          "question": "Einherjar heräsivät henkiin joka ilta, kun he olivat kuolleet taistelussa päivän aikana.",
+          "correctAnswer": "true",
+          "explanation": "Iltahämärässä kaikki haavat paranivat, ja kaatuneet heräsivät henkiin liittyäkseen öisiin juhliin."
+        }
+      ]
+    },
+    {
+      "id": "norse-hel-realm",
+      "title": "Helin valtakunta: yhteinen kohtalo",
+      "order": 3,
+      "content": "Suurimmalle osalle pohjoismaisista kuolleista, niille jotka eivät kuolleet kunniakkaasti taistelussa tai hukkumalla, matka johti Helin luo. Helin valtakunta on nimetty jumalattaren mukaan, ja sen hallitsi jumalatar Hel. Tämä varjoisa alue ei ollut kiusauksen paikka pahoille eikä paratiisi hurskaille, vaan kylmä ja himmeä olemassaolo tavallisille sieluille. Jumalatar Hel, Lokin ja jättiläisnaisen Angrboðan tytär, hallitsi tätä aluetta lujalla otteella. Hänet kuvattiin karmivalla kaksinaisuudella: toinen kasvonpuoli oli kaunis ja elävä, toinen lahonnut ja ruumismainen, mikä kuvasti hänen valtaansa sekä elämän että kuoleman yli. Hänen salinsa, Éljúðnir (”jäätävän kostea”), sijaitsi syvällä hänen valtakunnassaan ankaran Gjallarbrú-sillan takana. Silta ylitti Gjöll-joen, ja sitä vartioi kuuluisasti neito Móðguðr, joka salli vain kuolleiden kulkea ja vaati selvän tilin matkastaan. Matka Helin valtakuntaan kesti tyypillisesti yhdeksän päivää, ja se vei sielut pohjoiseen ja alas synkkien, usvaisten laaksojen läpi. Useimmille Hel tarjosi hiljaisen kuolemanjälkeisen elämän, jossa oli mahdollisuus tavata edesmenneitä sukulaisia hänen laajoissa, kylmissä saleissaan. Tietyt rikkojat kohtasivat kuitenkin ankaramman kohtalon hänen valtakunnassaan. Murhaajat, vannojen rikkojat ja erityisen raskaita rikoksia tehneet asuivat Niflhelissä, tai tarkemmin sanottuna Nastrondissa (”ruumisrannikko”). Tämä synkkä sali oli rakennettu punotuista käärmeistä, joiden seinistä tippui myrkkyä. Siellä lohikäärme Níðhöggr järsi häpeällisten kuolleiden ruumiita ja kulutti niiden jäännöksiä lakkaamatta. Helin valtakunta osoitti pohjoismaisen uskon mukaan, että myös kuoleman jälkeen olemassaolossa oli eriasteisia tiloja, joista osa oli synkempiä kuin toiset. Mikään niistä ei kuitenkaan ollut ikuinen rangaistus abrahamilaisessa mielessä.",
+      "keyTerms": [
+        "Hel",
+        "Éljúðnir",
+        "Gjallarbrú",
+        "Móðguðr",
+        "Nastrond",
+        "Níðhöggr",
+        "Lokin tytär",
+        "Niflhel",
+        "Gjöll-joki"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q3-1",
+          "type": "multipleChoice",
+          "question": "Miten jumalatar Hel kuvattiin fyysisesti?",
+          "options": [
+            "Täysin luuranko",
+            "Kaunis ja säteilevä",
+            "Puoliksi elävä, puoliksi ruumis",
+            "Jättimäisenä käärmeenä"
+          ],
+          "correctAnswer": "Puoliksi elävä, puoliksi ruumis",
+          "explanation": "Jumalatar Hel hallitsi tätä valtakuntaa ruumiilla, joka oli puoliksi elävä ja puoliksi ruumis."
+        },
+        {
+          "id": "norse-q3-2",
+          "type": "trueFalse",
+          "question": "Helin valtakunta oli pääasiallisesti kiusaamisen ja rangaistuksen paikka.",
+          "correctAnswer": "false",
+          "explanation": "Hel ei ollut rangaistuksen eikä palkinnon valtakunta, vaan varjoisan olemassaolon paikka."
+        },
+        {
+          "id": "norse-q3-3",
+          "type": "multipleChoice",
+          "question": "Missä murhaajat ja vannojen rikkojat asuivat Helin valtakunnassa?",
+          "options": [
+            "Éljúðnirissä",
+            "Valhallassa",
+            "Nastrondissa",
+            "Gjallarbrússa"
+          ],
+          "correctAnswer": "Nastrondissa",
+          "explanation": "Murhaajat ja vannojen rikkojat asuivat Nastrondissa (”ruumisrannikko”)."
+        },
+        {
+          "id": "norse-q3-4",
+          "type": "multipleChoice",
+          "question": "Kuka vartioi sillan Helin valtakuntaan?",
+          "options": [
+            "Fenrir",
+            "Jörmungandr",
+            "Móðguðr",
+            "Sleipnir"
+          ],
+          "correctAnswer": "Móðguðr",
+          "explanation": "Hänen salinsa Éljúðnir sijaitsi Gjallarbrún takana, ja siltaa vartioi neito Móðguðr."
+        },
+        {
+          "id": "norse-q3-5",
+          "type": "trueFalse",
+          "question": "Matka Helin valtakuntaan kesti tyypillisesti yhdeksän päivää.",
+          "correctAnswer": "true",
+          "explanation": "Matka Helin valtakuntaan kesti tyypillisesti yhdeksän päivää, ja se vei sielut pohjoiseen ja alas synkkien, usvaisten laaksojen läpi."
+        },
+        {
+          "id": "norse-q3-6",
+          "type": "trueFalse",
+          "question": "Hel oli maailmankäärmeen Jörmungandrin sisar.",
+          "correctAnswer": "true",
+          "explanation": "Jumalatar Hel oli Lokin ja jättiläisnaisen Angrboðan tytär, joten hän oli maailmankäärmeen ja susi Fenririn sisar."
+        }
+      ]
+    },
+    {
+      "id": "norse-other-deaths",
+      "title": "Vaihtoehtoiset kuolemanjälkeiset paikat ja jumalalliset kohtalot",
+      "order": 4,
+      "content": "Valhallan ja Helin lisäksi pohjoismainen kosmologia tunsi useita erikoistuneita kuolemanjälkeisiä kohteita, joista jokainen määräytyi kuoleman tai elämän tiettyjen olosuhteiden mukaan. Ne, jotka kuolivat hukkumalla tai muuhun merionnettomuuteen, eivät joutuneet Helin valtakuntaan, vaan merijumalatar Rán otti heidät vastaan. Hän ja hänen yhdeksän tytärtään hallitsivat verkkojen peittämää salia aaltojen alla, jossa hukkuneet sielut asuivat, ja heidän kuvataan joskus nauttivan rauhallisesta, vedenalaisesta olemassaolosta hänen valtakunnassaan. Ainutlaatuinen ja merkittävä kohde oli Fólkvangr, joka tarkoittaa ”taistelijoiden kenttää” tai ”kansan kenttää”, ja sitä johti jumalatar Freyja. Tämä rauhallinen ja kaunis sali, nimeltään Sessrúmnir (”istumahuone”), oli se paikka, jonne Freyja otti vastaan puolet taistelussa surmatuista ja jakoi nämä kunnioitetut soturit Odinin kanssa. Fólkvangria pidettiin usein Valhallan pehmeämpänä mutta yhtä kunniakkaana vaihtoehtona. Se korosti Freyjan roolia rakkauden, sodan ja hedelmällisyyden jumalattarena ja tarjosi erilaisen kuoleman jälkeisen kunnian. Toinen tärkeä käsite oli Gimlé, säteilevä sali, joka mainitaan joissakin eddaruunoissa. Sitä kuvattiin ”auringon kaunistimmaksi” ja ”kirkkaaksi”. Gimlén ennustettiin olevan turvapaikka vanhurskaille ja hyville ihmisille, jotka selviäisivät Ragnarökista. Se edusti uutta, puhdistunutta maailmaa maailmankaikkeuden tuhoutumisen ja uudelleensyntymisen jälkeen, ja se tarjosi ikuisen rauhan ja autuuden tulevaisuuden, vapaana konfliktin kierteistä. Rakastetun jumalan Balderin kuolema valaisi myös pohjoismaisen kuoleman jälkeisen elämän toista puolta: jopa jumalat saattoivat kuolla ja asua Helin valtakunnassa. Balderin matka alamaailmaan ja jumalten epäonnistuneet yritykset hakea hänet korostivat Helin vallan armottomuutta. Ennustukset lupasivat kuitenkin hänen lopullisen paluunsa Helistä maailman uudelleensyntymisen jälkeen Ragnarökin jälkeen, mikä symboloi toivoa ja uudistumista. Nämä monenlaiset kohteet heijastivat pohjoismaisen ajattelun monimutkaista ja vivahteikasta käsitystä siitä, että kuolemassa, kuten elämässäkin, oli monia mahdollisuuksia ja se palveli erilaisia kosmisia tarkoituksia.",
+      "keyTerms": [
+        "Rán",
+        "Fólkvangr",
+        "Freyja",
+        "Gimlé",
+        "Balder",
+        "Sessrúmnir",
+        "Hukkumiskuolemat",
+        "Ragnarökin selviytyjät"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q4-1",
+          "type": "multipleChoice",
+          "question": "Minne hukkuneet menivät kuoleman jälkeen?",
+          "options": [
+            "Valhallaan",
+            "Helin valtakuntaan",
+            "Ránin vedenalaisiin saliin",
+            "Fólkvangriin"
+          ],
+          "correctAnswer": "Ránin vedenalaisiin saliin",
+          "explanation": "Hukkuneet kuuluivat merijumalatar Ránille, ja he asuivat tämän saleissa aaltojen alla."
+        },
+        {
+          "id": "norse-q4-2",
+          "type": "trueFalse",
+          "question": "Freyja otti vastaan osan taistelussa surmatuista saliinsa.",
+          "correctAnswer": "true",
+          "explanation": "Kunniakkaasti kuolleet naiset saattoivat liittyä Freyjan seuraan Fólkvangriin, jossa hän otti vastaan puolet taistelussa surmatuista."
+        },
+        {
+          "id": "norse-q4-3",
+          "type": "multipleChoice",
+          "question": "Miten Gimlé kuvattiin?",
+          "options": [
+            "Synkkänä vankilana",
+            "Salina, joka on auringon kaunistin",
+            "Vedenalaisena palatsina",
+            "Taistelukenttänä"
+          ],
+          "correctAnswer": "Salina, joka on auringon kaunistin",
+          "explanation": "Gimlé, sali, joka on auringon kaunistin, jossa vanhurskaat ihmiset asuisivat Ragnarökin jälkeen."
+        },
+        {
+          "id": "norse-q4-4",
+          "type": "multipleChoice",
+          "question": "Mikä oli Freyjan salin nimi Fólkvangrissa?",
+          "options": [
+            "Éljúðnir",
+            "Sessrúmnir",
+            "Valaskjálf",
+            "Bilskirnir"
+          ],
+          "correctAnswer": "Sessrúmnir",
+          "explanation": "Tämä rauhallinen ja kaunis sali, nimeltään Sessrúmnir (”istumahuone”), oli se paikka, jonne Freyja otti vastaan puolet taistelussa surmatuista."
+        },
+        {
+          "id": "norse-q4-5",
+          "type": "trueFalse",
+          "question": "Balderin kuolema osoitti, että jopa jumalat saattoivat asua Helin valtakunnassa.",
+          "correctAnswer": "true",
+          "explanation": "Rakastetun jumalan Balderin kuolema valaisi kuoleman jälkeisen elämän toista puolta: jopa jumalat saattoivat kuolla ja asua Helin valtakunnassa."
+        },
+        {
+          "id": "norse-q4-6",
+          "type": "trueFalse",
+          "question": "Gimlé tuhoutui Ragnarökissa eikä sitä koskaan rakennettu uudelleen.",
+          "correctAnswer": "false",
+          "explanation": "Gimlén ennustettiin olevan turvapaikka vanhurskaille ja hyville ihmisille, jotka selviäisivät Ragnarökista, ja se edustaa uutta, puhdistunutta maailmaa tuhoutumisen jälkeen."
+        }
+      ]
+    },
+    {
+      "id": "norse-funeral-rites",
+      "title": "Hautajaisriitit ja hautatavarat: matkaan valmistautuminen",
+      "order": 5,
+      "content": "Pohjoismaiset hautajaiskäytännöt olivat tiiviisti kietoutuneet kuolemanjälkeisiin uskomuksiin, ja ne toimivat tärkeinä riitteinä, joilla varmistettiin vainajan onnistunut siirtymä ja kunnioitettu asema tuonpuoleisissa valtakunnissa. Nämä monimutkaiset toimitukset heijastivat käytännöllistä valmistautumista edessä olevalle matkalle. Laivahautaukset, tunnettu ja ikoninen viikinkien käytäntö, olivat joko todellisia laivoja, jotka poltettiin, tai massiivisia kivilaivoja, jotka piirsivät haudan ääriviivat. Ne kuvasivat vaarallista matkaa tuonpuoleisiin valtakuntiin ja tarjosivat vainajalle vertauskuvallisen (ja joskus kirjaimellisenkin) kulkuneuvon. Vainajat varustettiin huolellisesti monenlaisilla hautatavaroilla, jotka oli räätälöity heidän maallisen asemansa ja odotettujen tarpeidensa mukaan. Soturit haudattiin aseineen (miekat, keihäät, kilvet), panssareineen ja joskus hevosineen. Käsityöläisiä haudattiin työkaluineen, ja varakkaat saivat mukaansa taidokkaita koruja, kotitalousesineitä ja arvokkaita tavaroita. Käytäntö osoitti uskomuksen, että nämä esineet olisivat hyödyllisiä tai välttämättömiä seuraavassa elämässä. Joissakin korkea-arvoisissa hautauksissa orjia, ”thralleja”, saatettiin uhrata ja haudata isäntiensä kanssa. Tarkoituksena oli, että he jatkaisivat palvelusta kuolemassa, mikä korosti yhteiskunnallista kerrostuneisuutta, joka ulottui elämän ulkopuolelle. Polttaminen ja maahan hautaaminen olivat molemmat merkityksellisiä. Ruumiin polttamisen uskottiin vapauttavan sielun nopeammin, ja savun kuljettavan sitä ylös taivaisiin tai tiettyihin jumalallisiin valtakuntiin. Maahan hautaaminen puolestaan ylläpiti vahvempaa yhteyttä maahan ja esi-isiin ja piti vainajan sidottuna sukuunsa ja kotimaahansa. Ruokien, juomien ja muiden tarvikkeiden laittaminen hautoihin korosti entisestään matkan käytännöllistä ja jatkuvaa luonnetta. Hautajaisten jälkeen korkeat runokivet pystytettiin pysyviksi muistomerkeiksi, jotta vainajan nimi ja teot elivät eläville. Pohjoismaisille unohdetuksi tuleminen oli syvä tragedia, ”toinen kuolema”, joka oli paljon pahempi kuin fyysinen kuolema, sillä se merkitsi täydellistä pyyhkiytymistä yhteisestä muistista ja siten myös osasta iankaikkista olemassaoloa. Nämä käytännöt eivät olleet pelkkiä surun ilmauksia, vaan aktiivisia pyrkimyksiä turvata ja kunnioittaa vainajan paikkaa käynnissä olevassa kosmisessa kertomuksessa.",
+      "keyTerms": [
+        "Laivahautaukset",
+        "Hautatavarat",
+        "Thrallit",
+        "Runokivet",
+        "Toinen kuolema",
+        "Polttohautaus",
+        "Maahan hautaaminen",
+        "Esi-isät",
+        "Muistomerkit"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q5-1",
+          "type": "multipleChoice",
+          "question": "Mitä laivahautaukset symboloivat?",
+          "options": [
+            "Pelkkää vaurautta ja asemaa",
+            "Matkaa tuonpuoleisiin valtakuntiin",
+            "Pelkoa merta kohtaan",
+            "Rangaistusta rikoksista"
+          ],
+          "correctAnswer": "Matkaa tuonpuoleisiin valtakuntiin",
+          "explanation": "Laivahautaukset symboloivat matkaa tuonpuoleisiin valtakuntiin."
+        },
+        {
+          "id": "norse-q5-2",
+          "type": "trueFalse",
+          "question": "Kaikki pohjoismaiset vainajat poltettiin uskomustensa mukaan.",
+          "correctAnswer": "false",
+          "explanation": "Polttaminen vapautti sielun nopeasti, kun taas maahan hautaaminen ylläpiti yhteyttä maahan ja esi-isiin."
+        },
+        {
+          "id": "norse-q5-3",
+          "type": "multipleChoice",
+          "question": "Mitä pidettiin pohjoismaisessa kulttuurissa ”toisena kuolemana”?",
+          "options": [
+            "Kuolemista taistelussa",
+            "Polttamista",
+            "Unohdetuksi tulemista",
+            "Hukkumista merellä"
+          ],
+          "correctAnswer": "Unohdetuksi tulemista",
+          "explanation": "Unohdetuksi tulemista pidettiin toisena, pahempana kuolemana."
+        },
+        {
+          "id": "norse-q5-4",
+          "type": "multipleChoice",
+          "question": "Mikä oli orjien hautaamisen tarkoitus isäntiensä kanssa?",
+          "options": [
+            "Rankaista heitä",
+            "Tarjota seuraa",
+            "Palvella isäntiään kuolemassa",
+            "Osoittaa vaurautta"
+          ],
+          "correctAnswer": "Palvella isäntiään kuolemassa",
+          "explanation": "Thrallit saatettiin uhrata palvelemaan isäntiään kuolemassa."
+        },
+        {
+          "id": "norse-q5-5",
+          "type": "trueFalse",
+          "question": "Runokivet toimivat pysyvinä muistomerkkeinä, joilla estettiin ”toinen kuolema”, unohdetuksi tuleminen.",
+          "correctAnswer": "true",
+          "explanation": "Hautajaisten jälkeen korkeat kivet pystytettiin pysyviksi muistomerkeiksi, jotta vainajan nimi ja teot elivät eläville."
+        },
+        {
+          "id": "norse-q5-6",
+          "type": "trueFalse",
+          "question": "Pohjoismaiset hautajaiskäytännöt keskittyivät pelkkään suruun eikä niillä ollut käytännön tarkoitusta.",
+          "correctAnswer": "false",
+          "explanation": "Nämä käytännöt eivät olleet pelkkiä surun ilmauksia, vaan aktiivisia pyrkimyksiä turvata ja kunnioittaa vainajan paikkaa käynnissä olevassa kosmisessa kertomuksessa."
+        }
+      ]
+    },
+    {
+      "id": "norse-ragnarok-renewal",
+      "title": "Ragnarök ja uudistumisen kierto",
+      "order": 6,
+      "content": "Ragnarök, jota usein käännetään ”jumalten hämäryydeksi”, ei ollut pelkästään apokalyptinen loppu, vaan mullistava tapahtuma, joka johti syvälliseen kosmiseen muutokseen ja uudistumiseen. Ennustettu viimeinen taistelu näkisi einherjarien, Valhallan kunnioitettujen soturien, marssivan ulos sen 540 ovesta taistelemaan aesir-jumalten rinnalla kaaoksen voimia vastaan. Näitä voimia olivat jättiläiset, hirviömäiset pedot ja Helin joukot. Vaikka he tiesivät ennalta kohtalonsa, he taistelisivat urhoollisesti ja ruumiillistaisivat pohjoismaisen kohtalonuskon äärimmäisen ihanteen: rohkeuden kohtalon edessä. Kuuluisia hahmoja oli määrä kaatua. Valtava susi Fenrir pääsisi irti ja nielisi kaikkivaltiaan Odinin. Thor, ukkosjumala, tappaisi hirviömäisen maailmankäärmeen (Jörmungandrin), mutta kuolisi sen myrkkyyn ottaen yhdeksän askelta ennen kaatumistaan. Vahtijumala Heimdall ja huijari Loki kävisivät keskenään tuhoavan taistelun, jossa molemmat kuolisivat. Kosmoksen kudos repeytyisi; jättiläinen Surtrin tuli kuluttaisi maailmanpuu Yggdrasilin ja upottaisi maailmat ensin liekkeihin ja sitten mereen. Silti tuon täydellisen tuhon keskeltä syntyisi uusi maailma. Maa nousisi jälleen alkuvesistä vihreänä ja puhtaana, mikä merkitsisi uutta alkua. Uusi jumalten sukupolvi, mukaan lukien Balder, valon ja puhtauden rakastettu jumala, palaisi Helin valtakunnasta muutaman eloonjääneen aesirin kanssa. Kaksi ihmisselviytyjää, Líf ja Lífþrasir, suojautuisivat Yggdrasilin sisään ja asuttaisivat uudistuneen maailman uudelleen. Tämä kiertokulkuun perustuva näkemys korosti pohjoismaista perususkomusta: kuolema, edes kosmisessa mitassa, ei ollut ehdoton loppu, vaan välttämätön edeltäjä uudelleensyntymälle ja kultakaudelle. Maailmankaikkeuden, kuten elämänkin, oli määrä kestää tuhoamisen ja luomisen kierto, jossa menneisyyden opetukset ohjaisivat puhtaampaa tulevaisuutta.",
+      "keyTerms": [
+        "Ragnarök",
+        "Fenrir",
+        "Maailmankäärme",
+        "Yggdrasil",
+        "Balderin paluu",
+        "Uudistuminen",
+        "Líf ja Lífþrasir",
+        "Surtr",
+        "Jörmungandr",
+        "Heimdall",
+        "Loki"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q6-1",
+          "type": "multipleChoice",
+          "question": "Mitä einherjar tekisivät Ragnarökin aikana?",
+          "options": [
+            "Piiloutuisivat Valhallaan",
+            "Taistelisivat jumalten rinnalla",
+            "Pettäisivät jumalat",
+            "Pakenisivat Midgårdiin"
+          ],
+          "correctAnswer": "Taistelisivat jumalten rinnalla",
+          "explanation": "Einherjar marssisivat Valhallasta taistelemaan jumalten rinnalla jättiläisiä ja hirviöitä vastaan."
+        },
+        {
+          "id": "norse-q6-2",
+          "type": "trueFalse",
+          "question": "Ragnarök merkitsi kaiken pysyvää loppua.",
+          "correctAnswer": "false",
+          "explanation": "Tuhoamisen jälkeen tuli uudistuminen: maa nousisi jälleen merestä."
+        },
+        {
+          "id": "norse-q6-3",
+          "type": "multipleChoice",
+          "question": "Mikä jumala palaisi Helistä Ragnarökin jälkeen?",
+          "options": [
+            "Odin",
+            "Thor",
+            "Loki",
+            "Balder"
+          ],
+          "correctAnswer": "Balder",
+          "explanation": "Balder palaisi Helistä Ragnarökin jälkeen."
+        },
+        {
+          "id": "norse-q6-4",
+          "type": "multipleChoice",
+          "question": "Kuka nielisi Odinin Ragnarökin aikana?",
+          "options": [
+            "Jörmungandr",
+            "Fenrir",
+            "Surtr",
+            "Loki"
+          ],
+          "correctAnswer": "Fenrir",
+          "explanation": "Susi Fenrir nielisi Odinin."
+        },
+        {
+          "id": "norse-q6-5",
+          "type": "trueFalse",
+          "question": "Thor selviäisi taistelustaan maailmankäärmeen Jörmungandrin kanssa.",
+          "correctAnswer": "false",
+          "explanation": "Thor, ukkosjumala, tappaisi maailmankäärmeen, mutta kuolisi sen myrkkyyn ottaen yhdeksän askelta ennen kaatumistaan."
+        },
+        {
+          "id": "norse-q6-6",
+          "type": "trueFalse",
+          "question": "Kaksi ihmisselviytyjää suojautuisi Yggdrasilin sisään Ragnarökin aikana.",
+          "correctAnswer": "true",
+          "explanation": "Kaksi ihmisselviytyjää, Líf ja Lífþrasir, suojautuisivat Yggdrasilin sisään ja asuttaisivat uudistuneen maailman uudelleen."
+        }
+      ]
+    },
+    {
+      "id": "norse-soul-concepts",
+      "title": "Pohjoismaiset käsitykset sielusta",
+      "order": 7,
+      "content": "Toisin kuin jotkin muut mytologiat, joissa on selväpiirteisiä sielun osia, kuten egyptiläiset ka ja ba, pohjoismainen usko kuvasi ihmisen olemusta usein joustavammin ja toisiinsa kietoutuneina käsitteinä, vaikka tietyt osat olivat johdonmukaisesti läsnä. **Hugr** (ajatus, mieli) oli elintärkeä hengellinen osa, joka liittyi läheisesti ihmisen tajuntaan, älykkyyteen ja muistiin. Sen uskottiin pystyvän itsenäiseen matkaan unessa tai transsitilassa, tai jopa kuoleman jälkeen. **Fylgja** (seuraaja, ”saattaja”) oli suojeleva henki, joka ilmeni usein eläimenä, joka vastasi yksilön luonnetta, tai naishahmona. Se oli läheisesti sidoksissa ihmisen onneen ja kohtaloon, ja joskus sitä pidettiin hänen sielunsa ilmentymänä. Ihmisen **hamingja** (onni, menestys) nähtiin myös olennaisena osana hänen olemustaan, henkilökohtaisena onnen auraa, joka saattoi periytyä suvussa. **Líkami** (ruumis) oli fyysinen astia, välttämätön elämässä mutta lopulta katoava. Käsite **önd** (henkäys, henki) edusti elämän voimaa, jonka jumalat antoivat ja joka ylläpiti ruumista. Lisäksi ihmisen **minni** (muisti) oli ratkaisevan tärkeä: tulla muistetuksi tarkoitti jatkaa olemassaoloa mielekkäällä tavalla, mikä liittyi sagojen ja runokivien tärkeyteen. Nämä toisiinsa kietoutuneet käsitteet kuvaavat kokonaisvaltaista käsitystä yksilöstä, jossa henkiset ja fyysiset puolet olivat syvästi yhteydessä kohtaloon, sukuun ja maineen kestävään voimaan. Näiden osien eheys vaikutti ihmisen elinvoimaan elämässä ja hänen mahdollisuuteensa jatkaa olemassaoloaan tuonpuoleisessa, olipa se jumalten saleissa, Helissä tai pysyvän maineen kautta.",
+      "keyTerms": [
+        "Hugr",
+        "Fylgja",
+        "Hamingja",
+        "Líkami",
+        "Önd",
+        "Minni",
+        "Sielun osat",
+        "Onni",
+        "Muisti"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q7-1",
+          "type": "multipleChoice",
+          "question": "Mikä pohjoismainen sielukäsite liittyi ihmisen tajuntaan ja älykkyyteen?",
+          "options": [
+            "Fylgja",
+            "Hamingja",
+            "Hugr",
+            "Önd"
+          ],
+          "correctAnswer": "Hugr",
+          "explanation": "Hugr (ajatus, mieli) oli elintärkeä hengellinen osa, joka liittyi läheisesti ihmisen tajuntaan, älykkyyteen ja muistiin."
+        },
+        {
+          "id": "norse-q7-2",
+          "type": "trueFalse",
+          "question": "Fylgja oli pääasiallisesti ihmisen fyysinen osa.",
+          "correctAnswer": "false",
+          "explanation": "Fylgja oli suojeleva henki, joka ilmeni usein eläimenä tai naishahmona ja joka oli läheisesti sidoksissa onneen ja kohtaloon."
+        },
+        {
+          "id": "norse-q7-3",
+          "type": "multipleChoice",
+          "question": "Mitä käsite ”minni” edusti?",
+          "options": [
+            "Fyysistä voimaa",
+            "Tunteellista kestävyyttä",
+            "Muistia ja tärkeyttä tulla muistetuksi",
+            "Taikakykyjä"
+          ],
+          "correctAnswer": "Muistia ja tärkeyttä tulla muistetuksi",
+          "explanation": "Ihmisen minni (muisti) oli ratkaisevan tärkeä: tulla muistetuksi tarkoitti jatkaa olemassaoloa mielekkäällä tavalla."
+        },
+        {
+          "id": "norse-q7-4",
+          "type": "trueFalse",
+          "question": "Ihmisen hamingja (onni) saattoi periytyä suvussa.",
+          "correctAnswer": "true",
+          "explanation": "Ihmisen hamingja (onni, menestys) nähtiin olennaisena osana hänen olemustaan, henkilökohtaisena onnen auraa, joka saattoi periytyä suvussa."
+        },
+        {
+          "id": "norse-q7-5",
+          "type": "trueFalse",
+          "question": "Pohjoismainen sielukäsitys oli yksinkertainen ja yhtenäinen, eikä siinä ollut erillisiä osia.",
+          "correctAnswer": "false",
+          "explanation": "Pohjoismainen usko kuvasi ihmisen olemusta joustavina ja toisiinsa kietoutuneina käsitteinä, kuten hugr, fylgja, hamingja ja muut osat."
+        },
+        {
+          "id": "norse-q7-6",
+          "type": "multipleChoice",
+          "question": "Mitä önd edusti pohjoismaisissa sielukäsityksissä?",
+          "options": [
+            "Henkilökohtaista kohtaloa",
+            "Suojelevaa eläinhenkeä",
+            "Henkäystä ja elintärkeää elämänvoimaa",
+            "Esi-isien muistia"
+          ],
+          "correctAnswer": "Henkäystä ja elintärkeää elämänvoimaa",
+          "explanation": "Käsite önd (henkäys, henki) edusti elämän voimaa, jonka jumalat antoivat ja joka ylläpiti ruumista."
+        }
+      ]
+    },
+    {
+      "id": "norse-ancestor-worship",
+      "title": "Esi-isät, haudan asukkaat ja disirit",
+      "order": 8,
+      "content": "Esi-isien kunnioittamisella oli ratkaiseva merkitys pohjoismaisessa uskossa, ja se hämärsi rajaa elävien ja kuolleiden välillä. Edesmenneitä sukulaisia, erityisesti hautakummuissa lepääviä, kutsuttiin usein ”haudan asukkaiksi” (haugbúar). Nämä esi-isät eivät olleet täysin irrallisia elävien maailmasta. Heidän uskottiin säilyttävän jonkin verran vaikutusvaltaa jälkeläisiinsä, tarjoten suojelua, viisautta tai jopa aiheuttaen harmia, jos he olivat tyytymättömiä. Ruoan, juoman ja arvokkaiden esineiden uhrilahjoja jätettiin joskus hautakummuille hyvien suhteiden ylläpitämiseksi ja heidän suosionsa hakemiseksi, erityisesti ennen tärkeitä hankkeita. Esi-isät nähtiin osana laajempaa sukua ja yhteisöä, ja heidän läsnäolonsa vahvisti sukulinjaa ja perinteitä. Yksittäisten esi-isien lisäksi pohjoismaiset tunsivat myös disirit (yksikkö: dís), kokoelmanimityksen eri naisjumalille tai -hengille, jotka liittyivät kohtaloon, hedelmällisyyteen ja suojeluun. Usein ne olivat yhteydessä esi-isien sukulinjoihin tai tiettyihin paikkoihin. Näihin kuuluivat esimerkiksi nornat (jotka kutoivat kohtaloa), valkyyrit (jotka valitsivat kaatuneet) ja muut paikalliset suojelushenget. Vaikka disirit eivät olleet varsinaisesti ”kuoleman jälkeisen elämän” olentoja ihmisinä, ne ohjasivat usein yksilöiden ja yhteisöjen kohtaloa, ja niiden suosiota haettiin rituaaleilla, erityisesti dísablótin aikana, syksyisellä juhlalla, joka oli omistettu heille. Tämä usko aktiivisiin, vaikutusvaltaisiin esi-isiin ja suojeleviin henkiin korosti elämän ja kuoleman jatkuvaa kiertokulkua, jossa menneisyys oli edelleen voimakas tekijä nykyisyydessä. Se korosti sukupolvien välistä yhteyttä ja pysyvää hengellistä maisemaa.",
+      "keyTerms": [
+        "Esi-isät",
+        "Haudan asukkaat",
+        "Haugbúar",
+        "Disirit",
+        "Nornat",
+        "Valkyyrit",
+        "Dísablót",
+        "Kunnioittaminen",
+        "Sukulinja"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q8-1",
+          "type": "multipleChoice",
+          "question": "Mitä hautakummuissa haudattuja edesmenneitä sukulaisia usein kutsuttiin?",
+          "options": [
+            "Einherjar",
+            "Haudan asukkaat",
+            "Fylgjur",
+            "Draugr"
+          ],
+          "correctAnswer": "Haudan asukkaat",
+          "explanation": "Edesmenneitä sukulaisia, erityisesti hautakummuissa lepääviä, kutsuttiin usein ”haudan asukkaiksi” (haugbúar)."
+        },
+        {
+          "id": "norse-q8-2",
+          "type": "trueFalse",
+          "question": "Pohjoismaisilla esi-isillä ei ollut vaikutusta eläviin.",
+          "correctAnswer": "false",
+          "explanation": "Heidän uskottiin säilyttävän jonkin verran vaikutusvaltaa jälkeläisiinsä, tarjoten suojelua, viisautta tai aiheuttaen harmia, jos he olivat tyytymättömiä."
+        },
+        {
+          "id": "norse-q8-3",
+          "type": "multipleChoice",
+          "question": "Keitä disirit olivat?",
+          "options": [
+            "Pahoja jättiläisiä",
+            "Helin vartijoita",
+            "Kokoelmanimitys naisjumalille tai -hengille, jotka liittyvät kohtaloon ja suojeluun",
+            "Kuuluisia viikinkisotureita"
+          ],
+          "correctAnswer": "Kokoelmanimitys naisjumalille tai -hengille, jotka liittyvät kohtaloon ja suojeluun",
+          "explanation": "Disirit (yksikkö: dís) ovat kokoelmanimitys eri naisjumalille tai -hengille, jotka liittyvät kohtaloon, hedelmällisyyteen ja suojeluun, usein esi-isien sukulinjoihin tai tiettyihin paikkoihin."
+        },
+        {
+          "id": "norse-q8-4",
+          "type": "trueFalse",
+          "question": "Uhrilahjoja jätettiin joskus hautakummuille, jotta hyvät suhteet esi-isiin säilyisivät.",
+          "correctAnswer": "true",
+          "explanation": "Ruoan, juoman ja arvokkaiden esineiden uhrilahjoja jätettiin joskus hautakummuille hyvien suhteiden ylläpitämiseksi ja suosion hakemiseksi, erityisesti ennen tärkeitä hankkeita."
+        },
+        {
+          "id": "norse-q8-5",
+          "type": "trueFalse",
+          "question": "Nornat ja valkyyrit pidettiin disirien muotoina.",
+          "correctAnswer": "true",
+          "explanation": "Näihin kuuluivat esimerkiksi nornat (jotka kutoivat kohtaloa), valkyyrit (jotka valitsivat kaatuneet) ja muut paikalliset suojelushenget."
+        },
+        {
+          "id": "norse-q8-6",
+          "type": "multipleChoice",
+          "question": "Mikä oli dísablót?",
+          "options": [
+            "Eräänlainen hautakumpu",
+            "Taistelumuodostelma",
+            "Syksyinen juhla, joka oli omistettu disireille",
+            "Ennustamisen menetelmä"
+          ],
+          "correctAnswer": "Syksyinen juhla, joka oli omistettu disireille",
+          "explanation": "Niiden suosiota haettiin rituaaleilla, erityisesti dísablótin aikana, syksyisellä juhlalla, joka oli omistettu heille."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "norse-mastery",
+    "title": "Pohjoismainen kuoleman jälkeinen elämä: hallintakoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "norse-mt-q1",
+        "type": "multipleChoice",
+        "question": "Mikä jumalatar hallitsi puolta taistelussa surmatuista?",
+        "options": [
+          "Hel",
+          "Rán",
+          "Freyja",
+          "Frigg"
+        ],
+        "correctAnswer": "Freyja",
+        "explanation": "Freyja otti vastaan puolet taistelussa surmatuista Fólkvangrissa."
+      },
+      {
+        "id": "norse-mt-q2",
+        "type": "trueFalse",
+        "question": "Kuoleman tapa oli tärkeämpi kuin moraalinen käytös kuolemanjälkeisen kohteen määrittäjänä.",
+        "correctAnswer": "true",
+        "explanation": "Kuoleman tapa määräsi kuolemanjälkeisen kohteen enemmän kuin moraalinen käytös."
+      },
+      {
+        "id": "norse-mt-q3",
+        "type": "multipleChoice",
+        "question": "Mikä oli Helin salin nimi?",
+        "options": [
+          "Valhalla",
+          "Fólkvangr",
+          "Éljúðnir",
+          "Gimlé"
+        ],
+        "correctAnswer": "Éljúðnir",
+        "explanation": "Hänen salinsa Éljúðnir (”jäätävän kostea”) sijaitsi sillan takana."
+      },
+      {
+        "id": "norse-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä pohjoismainen kuoleman jälkeinen paikka sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Valhalla",
+            "right": "Taistelussa kaatuneiden soturien sali"
+          },
+          {
+            "left": "Nastrond",
+            "right": "Ruumisrannikko vannojen rikkojille"
+          },
+          {
+            "left": "Fólkvangr",
+            "right": "Freyjan sali jalojen kuolleiden tiloille"
+          },
+          {
+            "left": "Gimlé",
+            "right": "Sali, joka on auringon kaunistin Ragnarökin jälkeen"
+          }
+        ],
+        "correctAnswer": [
+          "Valhalla",
+          "Taistelussa kaatuneiden soturien sali",
+          "Nastrond",
+          "Ruumisrannikko vannojen rikkojille",
+          "Fólkvangr",
+          "Freyjan sali jalojen kuolleiden tiloille",
+          "Gimlé",
+          "Sali, joka on auringon kaunistin Ragnarökin jälkeen"
+        ],
+        "explanation": "Nämä ovat pohjoismaisen mytologian pääasialliset kuoleman jälkeiset paikat."
+      },
+      {
+        "id": "norse-mt-q5",
+        "type": "multipleChoice",
+        "question": "Mikä olento järsi häpeällisten kuolleiden ruumiita?",
+        "options": [
+          "Fenrir",
+          "Jörmungandr",
+          "Níðhöggr",
+          "Sleipnir"
+        ],
+        "correctAnswer": "Níðhöggr",
+        "explanation": "Lohikäärme Níðhöggr järsi häpeällisten kuolleiden ruumiita Nastrondissa."
+      },
+      {
+        "id": "norse-mt-q6",
+        "type": "multipleChoice",
+        "question": "Mitkä kaksi ihmisselviytyjää asuttaisivat uudistuneen maailman Ragnarökin jälkeen?",
+        "options": [
+          "Ask ja Embla",
+          "Balder ja Nanna",
+          "Líf ja Lífþrasir",
+          "Odin ja Frigg"
+        ],
+        "correctAnswer": "Líf ja Lífþrasir",
+        "explanation": "Kaksi ihmisselviytyjää, Líf ja Lífþrasir, suojautuisivat Yggdrasilin sisään ja asuttaisivat uudistuneen maailman uudelleen."
+      },
+      {
+        "id": "norse-mt-q7",
+        "type": "trueFalse",
+        "question": "Pohjoismaalaiset pitivät unohdetuksi tulemista toivottavana lopputuloksena kuoleman jälkeen.",
+        "correctAnswer": "false",
+        "explanation": "Pohjoismaalaisille unohdetuksi tuleminen oli syvä tragedia, ”toinen kuolema”, joka oli paljon pahempi kuin fyysinen kuolema."
+      },
+      {
+        "id": "norse-mt-q8",
+        "type": "multipleChoice",
+        "question": "Mikä pohjoismainen sielun osa oli suojeleva henki, joka ilmeni usein eläimenä?",
+        "options": [
+          "Hugr",
+          "Hamingja",
+          "Fylgja",
+          "Önd"
+        ],
+        "correctAnswer": "Fylgja",
+        "explanation": "Fylgja (seuraaja, ”saattaja”) oli suojeleva henki, joka ilmeni usein eläimenä, joka vastasi yksilön luonnetta."
+      },
+      {
+        "id": "norse-mt-q9",
+        "type": "multipleChoice",
+        "question": "Mikä oli dísablót?",
+        "options": [
+          "Suuri taistelu Ragnarökissa",
+          "Eräänlainen laivahautaus",
+          "Syksyinen juhla, joka oli omistettu disireille",
+          "Taikaloitsu kuolleiden herättämiseksi"
+        ],
+        "correctAnswer": "Syksyinen juhla, joka oli omistettu disireille",
+        "explanation": "Niiden suosiota haettiin rituaaleilla, erityisesti dísablótin aikana, syksyisellä juhlalla, joka oli omistettu heille."
+      },
+      {
+        "id": "norse-mt-q10",
+        "type": "multipleChoice",
+        "question": "Mikä oli maailmankäärmeen nimi, jonka kanssa Thor taistelisi Ragnarökin aikana?",
+        "options": [
+          "Fenrir",
+          "Níðhöggr",
+          "Jörmungandr",
+          "Garmr"
+        ],
+        "correctAnswer": "Jörmungandr",
+        "explanation": "Thor kaatuisi tappaessaan maailmankäärmeen (Jörmungandrin)."
+      }
+    ]
+  }
+}

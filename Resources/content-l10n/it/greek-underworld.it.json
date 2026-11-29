@@ -1,0 +1,730 @@
+{
+  "id": "greek-underworld",
+  "name": "Ade greco",
+  "description": "Viaggia attraverso il buio Ade greco, governato da Ade, attraversa lo Stige, incontra Cerbero e scopri i diversi regni, dai Prati di asfodelo agli Elisi e al Tartaro.",
+  "icon": "owl",
+  "color": "#6A0DAD",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "greek-intro",
+      "title": "Ade greco: il viaggio inevitabile verso il regno di Ade",
+      "order": 1,
+      "content": "La mitologia greca descriveva l'aldilà non come un luogo di giudizio in senso abramitico, ma come un regno ombroso e inevitabile in cui tutte le anime, indipendentemente dalle loro azioni terrene, diventavano pallide ombre prive di consistenza di ciò che erano state. Il passaggio dalla vita alla morte era avviato da Tanato, la personificazione della morte, spesso raffigurata come un giovane alato e gentile, fratello di Ipno (il Sonno). Il suo compito era recidere il «cordone d'argento» che legava l'anima al corpo, un atto sereno per la maggior parte delle persone. Tuttavia, per i guerrieri che trovavano una fine violenta in battaglia, attendeva una scorta molto più brutale: le Chere. Erano spiriti oscuri e temibili, raffigurati con artigli insanguinati e ali, che si compiacevano della morte violenta e si nutrivano avidamente del sangue dei morenti, trascinando con violenza le loro anime verso il dominio di Ade. Una volta separata dal corpo, l'anima, o «psiche», veniva guidata da Ermes Psicopompo, la «Guida delle anime». Ermes, messaggero degli dèi, scendeva nel mondo dei mortali per condurre i defunti attraverso i sentieri tortuosi e gli ingressi nascosti che portavano alle rive dello Stige, il confine invalicabile tra il mondo dei vivi e il vasto e cupo regno dei morti. Questa fase iniziale del viaggio sottolineava la natura universale della morte: nessun mortale, né eroe né uomo comune, era esentato dall'entrare nel dominio di Ade.",
+      "keyTerms": [
+        "Ade",
+        "Tanato",
+        "Chere",
+        "Ermes Psicopompo",
+        "Fiume Stige",
+        "Psiche",
+        "Cordone d'argento",
+        "Ipno"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q1-1",
+          "type": "multipleChoice",
+          "question": "Qual era il compito di Tanato?",
+          "options": [
+            "Guidare le anime",
+            "Recidere il cordone d'argento dell'anima",
+            "Tormentare i morti",
+            "Custodire le porte dell'Ade"
+          ],
+          "correctAnswer": "Recidere il cordone d'argento dell'anima",
+          "explanation": "La morte iniziava con Tanato, dolce fratello del Sonno, che recideva il cordone d'argento dell'anima."
+        },
+        {
+          "id": "greek-q1-2",
+          "type": "trueFalse",
+          "question": "L'aldilà greco era un regno vivace e colorato.",
+          "correctAnswer": "false",
+          "explanation": "La mitologia greca dipingeva l'aldilà in tonalità di grigio, un regno ombroso in cui eroi e codardi diventavano pallide ombre di ciò che erano stati."
+        },
+        {
+          "id": "greek-q1-3",
+          "type": "multipleChoice",
+          "question": "Chi era responsabile di guidare i defunti fino al fiume Stige?",
+          "options": [
+            "Tanato",
+            "Caronte",
+            "Ermes Psicopompo",
+            "Cerbero"
+          ],
+          "correctAnswer": "Ermes Psicopompo",
+          "explanation": "Ermes Psicopompo guidava poi i defunti fino alle rive dello Stige, il confine tra il mondo dei vivi e quello dei morti."
+        },
+        {
+          "id": "greek-q1-4",
+          "type": "trueFalse",
+          "question": "Le Chere erano spiriti gentili che guidavano tutte le anime verso l'Ade.",
+          "correctAnswer": "false",
+          "explanation": "Per i guerrieri, una morte violenta poteva attirare le Chere, spiriti oscuri che si nutrivano di sangue e trascinavano le anime nell'Ade."
+        },
+        {
+          "id": "greek-q1-5",
+          "type": "multipleChoice",
+          "question": "Qual era la parola greca per indicare l'anima?",
+          "options": [
+            "Eidolon",
+            "Psiche",
+            "Pneuma",
+            "Soma"
+          ],
+          "correctAnswer": "Psiche",
+          "explanation": "Una volta separata dal corpo, l'anima, o «psiche», veniva guidata da Ermes Psicopompo."
+        },
+        {
+          "id": "greek-q1-6",
+          "type": "trueFalse",
+          "question": "Tanato e Ipno erano fratelli nella mitologia greca.",
+          "correctAnswer": "true",
+          "explanation": "Tanato, la personificazione della morte, spesso raffigurato come un giovane alato e gentile, era fratello di Ipno (il Sonno)."
+        }
+      ]
+    },
+    {
+      "id": "greek-rivers-charon",
+      "title": "I fiumi dell'Ade e il pedaggio di Caronte",
+      "order": 2,
+      "content": "La geografia complessa del mondo sotterraneo era definita con precisione da cinque fiumi mistici, ciascuno con proprietà e significati unici. Il più celebre era lo Stige, il cui nome significa letteralmente «Odio», un torrente scuro e vorticoso che formava il confine principale del regno di Ade. Il fiume era così sacro e inviolabile che perfino gli dèi olimpici giuravano sulle sue acque i giuramenti più irrevocabili, con conseguenze terribili per chiunque avesse osato infrangere un tale voto. Al di là dello Stige, o secondo alcuni racconti del suo affluente Acheronte (il «fiume del dolore»), si estendeva il dominio di Caronte, il cupo e antico traghettatore. Con la sua lunga barba trascurata e il mantello lacero, Caronte era l'unico navigatore delle anime. Il suo servizio, però, aveva un prezzo preciso: un «obolo», una sola moneta, posta sugli occhi o in bocca al defunto durante i riti funebri. Questa usanza funeraria era cruciale, perché le anime sfortunate che arrivavano alle rive senza il pagamento richiesto erano condannate a vagare per cent'anni sulle sue sponde desolate, desiderando per sempre di essere traghettate, un destino davvero straziante. Altri fiumi importanti erano il Lete, il «fiume dell'oblio», le cui acque, se bevute, cancellavano irrimediabilmente tutti i ricordi della vita mortale, offrendo una pace malinconica ad alcune ombre. Il Flegetonte, il «fiume di fuoco», risplendeva di fiamme incandescenti e confluiva direttamente nell'abisso più profondo del Tartaro, fungendo da confine di fuoco. Infine il Cocito, il «fiume del lamento», si diceva fosse formato dalle lacrime incessanti e dai lamenti delle anime dannate e dolenti condannate alle sue rive, ad accrescere la cupezza diffusa dell'Ade.",
+      "keyTerms": [
+        "Stige",
+        "Acheronte",
+        "Lete",
+        "Flegetonte",
+        "Cocito",
+        "Caronte",
+        "Obolo",
+        "Giuramento",
+        "Usanza funeraria"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q2-1",
+          "type": "multipleChoice",
+          "question": "Qual era lo scopo del fiume Lete?",
+          "options": [
+            "Bruciare le anime",
+            "Cancellare i ricordi mortali",
+            "Traghettare le anime sull'altra sponda",
+            "Offrire acque curative"
+          ],
+          "correctAnswer": "Cancellare i ricordi mortali",
+          "explanation": "Il Lete è il fiume dell'oblio, che cancella i ricordi mortali."
+        },
+        {
+          "id": "greek-q2-2",
+          "type": "trueFalse",
+          "question": "Caronte accettava qualsiasi forma di pagamento per il passaggio.",
+          "correctAnswer": "false",
+          "explanation": "Caronte pretendeva il suo obolo, una moneta per il passaggio."
+        },
+        {
+          "id": "greek-q2-3",
+          "type": "multipleChoice",
+          "question": "Quale fiume era usato dagli dèi per giurare giuramenti irrevocabili?",
+          "options": [
+            "Acheronte",
+            "Lete",
+            "Flegetonte",
+            "Stige"
+          ],
+          "correctAnswer": "Stige",
+          "explanation": "Lo Stige («Odio»), sulle cui acque gli dèi giuravano giuramenti irrevocabili."
+        },
+        {
+          "id": "greek-q2-4",
+          "type": "trueFalse",
+          "question": "Le anime senza obolo ottenevano subito il passaggio dopo una breve attesa.",
+          "correctAnswer": "false",
+          "explanation": "Chi non pagava vagava sulle sponde per cent'anni, ed è per questo che i greci ponevano monete sugli occhi o in bocca ai loro morti."
+        },
+        {
+          "id": "greek-q2-5",
+          "type": "multipleChoice",
+          "question": "Quale fiume era conosciuto come il «fiume di fuoco»?",
+          "options": [
+            "Stige",
+            "Cocito",
+            "Flegetonte",
+            "Lete"
+          ],
+          "correctAnswer": "Flegetonte",
+          "explanation": "Il Flegetonte, il «fiume di fuoco», risplendeva di fiamme incandescenti e confluiva direttamente nell'abisso più profondo del Tartaro."
+        },
+        {
+          "id": "greek-q2-6",
+          "type": "trueFalse",
+          "question": "Il fiume Cocito era formato dalle lacrime dei dannati.",
+          "correctAnswer": "true",
+          "explanation": "Infine il Cocito, il «fiume del lamento», si diceva fosse formato dalle lacrime incessanti e dai lamenti delle anime dannate e dolenti condannate alle sue rive."
+        }
+      ]
+    },
+    {
+      "id": "greek-cerberus",
+      "title": "Cerbero: l'inflessibile guardiano delle porte",
+      "order": 3,
+      "content": "Oltre ai fiumi e al pedaggio del traghettatore, sulla soglia stessa del vero mondo sotterraneo sorgeva il temibile guardiano: Cerbero. Questo mostruoso cane a tre teste, figlio dei terribili giganti Tifone ed Echidna (che generarono anche l'Idra di Lerna e la Chimera), era il fedele e terribile cane da guardia di Ade. Il compito principale di Cerbero non era impedire l'ingresso alle nuove anime, poiché la morte era un viaggio inevitabile per tutti i mortali. Il suo immenso compito era piuttosto assicurare che nessuna anima, una volta ammessa, potesse mai tornare nella terra dei vivi, e, al contrario, impedire che un mortale vivo si introducesse nel sacro dominio dei morti senza permesso. Le sue tre teste non erano soltanto un aspetto terrificante: ciascuna possedeva una capacità distinta, che gli permetteva di percepire passato, presente e futuro nello stesso istante. Questa vigilanza onnisciente rendeva l'inganno del tutto impossibile, perché nessun trucco o travestimento poteva sfuggire alla sua percezione. Pochissimi osavano anche solo avvicinarsi alla sua tana e un numero ancora più ridotto di eroi viventi riuscì mai a superarlo. Figure leggendarie come Orfeo, la cui musica incantevole poteva placare perfino le bestie più feroci, riuscirono a incantare Cerbero e a farlo cadere in un sonno temporaneo. Eracle, nella sua dodicesima e ultima fatica, affrontò il cane direttamente, lo domò con pura forza bruta e lo trascinò per un tempo alla superficie, come prova della sua impresa eroica. Questi rari episodi non fecero che sottolineare il potere sovrastante di Cerbero e il suo incrollabile impegno nella custodia, consolidandone la fama di ostacolo supremo a ogni tentativo di tornare indietro dalle grinfie della morte.",
+      "keyTerms": [
+        "Cerbero",
+        "Cane a tre teste",
+        "Orfeo",
+        "Eracle",
+        "Tifone",
+        "Echidna",
+        "Guardiano",
+        "Prevenzione della fuga"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q3-1",
+          "type": "multipleChoice",
+          "question": "Qual era il compito principale di Cerbero?",
+          "options": [
+            "Guidare le anime verso l'Ade",
+            "Impedire alle anime di fuggire dal mondo sotterraneo",
+            "Giudicare i morti",
+            "Traghettare le anime attraverso il fiume"
+          ],
+          "correctAnswer": "Impedire alle anime di fuggire dal mondo sotterraneo",
+          "explanation": "Cerbero, il cane a tre teste, custodiva le porte non per tenere fuori le anime, ma per impedirne la fuga."
+        },
+        {
+          "id": "greek-q3-2",
+          "type": "trueFalse",
+          "question": "Cerbero veniva ingannato facilmente dai mortali.",
+          "correctAnswer": "false",
+          "explanation": "Ciascuna testa vedeva passato, presente e futuro, rendendo impossibile l'inganno per Cerbero."
+        },
+        {
+          "id": "greek-q3-3",
+          "type": "multipleChoice",
+          "question": "Chi erano i genitori di Cerbero?",
+          "options": [
+            "Ade e Persefone",
+            "Zeus ed Era",
+            "Tifone ed Echidna",
+            "Crono e Rea"
+          ],
+          "correctAnswer": "Tifone ed Echidna",
+          "explanation": "Questo mostruoso cane a tre teste era figlio dei terribili giganti Tifone ed Echidna."
+        },
+        {
+          "id": "greek-q3-4",
+          "type": "trueFalse",
+          "question": "Il compito principale di Cerbero era impedire alle nuove anime di entrare nel mondo sotterraneo.",
+          "correctAnswer": "false",
+          "explanation": "Il compito principale di Cerbero non era impedire l'ingresso alle nuove anime... Il suo immenso compito era assicurare che nessuna anima, una volta ammessa, potesse mai fuggire."
+        },
+        {
+          "id": "greek-q3-5",
+          "type": "multipleChoice",
+          "question": "Come riuscì Eracle a vincere Cerbero nella sua dodicesima fatica?",
+          "options": [
+            "Con una musica incantata",
+            "Con una pozione magica",
+            "Con pura forza bruta",
+            "Con travestimenti astuti"
+          ],
+          "correctAnswer": "Con pura forza bruta",
+          "explanation": "Eracle, nella sua dodicesima e ultima fatica, affrontò il cane direttamente e lo domò con pura forza bruta."
+        },
+        {
+          "id": "greek-q3-6",
+          "type": "trueFalse",
+          "question": "Le tre teste di Cerbero potevano vedere passato, presente e futuro nello stesso istante.",
+          "correctAnswer": "true",
+          "explanation": "Le sue tre teste non erano soltanto un aspetto terrificante: ciascuna possedeva una capacità distinta, che gli permetteva di percepire passato, presente e futuro nello stesso istante."
+        }
+      ]
+    },
+    {
+      "id": "greek-erebus-asphodel",
+      "title": "Erebo e i grigi Prati di asfodelo",
+      "order": 4,
+      "content": "Superato con successo Cerbero, le anime entravano nella vasta e sterminata regione di Erebo, spesso considerata l'atrio esterno o il vestibolo dell'Ade. Questo ambiente fosco e ombroso era il luogo in cui i nuovi morti attendevano il giudizio dei tre giudici infernali: Minosse, Radamanto ed Eaco, figli di Zeus, che esaminavano la loro vita terrena. Oltre al giudizio, Erebo serviva anche da dimora malinconica per alcune categorie di anime che avevano trovato una fine prematura o ingiusta, rimanendo per sempre in un crepuscolo tetro. Vi erano compresi i neonati strappati alla vita prima del tempo, i suicidi che si erano tolti la vita con atto deliberato, e coloro che erano stati giustiziati ingiustamente, con destini tragicamente interrotti. Il paesaggio dominante per la maggior parte delle anime erano gli sterminati Prati di asfodelo, una pianura immensa e senza tratti distintivi, coperta di asfodeli fantasmatici e pallidi. Qui le anime comuni, quelle che non erano né eccezionalmente virtuose né malvagie in modo atroce, vagavano senza meta. Esistevano come deboli e svogliate eco di ciò che erano state, prive di emozioni forti o di una personalità distinta, condannate a un'eternità di monotonia grigia. La loro esistenza era uno stato perpetuo di oblio e di silenziosa disperazione, in forte contrasto con la vita vibrante che avevano conosciuto. Il celebre eroe Odisseo, durante il suo viaggio nell'Ade narrato nell'Odissea di Omero, incontrò queste pietose ombre. Per parlare con loro e ottenere profezie, dovette compiere un rito sacrificale, permettendo alle ombre di bere il sangue del sacrificio. Questo atto restituì per breve tempo la loro memoria e permise loro di parlare con una parvenza dell'essere che erano state, mettendo in luce la profonda perdita di identità e di vitalità di questo regno.",
+      "keyTerms": [
+        "Erebo",
+        "Prati di asfodelo",
+        "Odisseo",
+        "Ombre",
+        "Minosse",
+        "Radamanto",
+        "Eaco",
+        "Giudizio",
+        "Morte prematura",
+        "Monotonia"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q4-1",
+          "type": "multipleChoice",
+          "question": "Chi rimaneva a lungo nell'Erebo?",
+          "options": [
+            "Solo gli eroi",
+            "Solo i malvagi",
+            "Coloro che morirono prima del tempo",
+            "Gli dèi"
+          ],
+          "correctAnswer": "Coloro che morirono prima del tempo",
+          "explanation": "Qui dimoravano coloro che erano morti prima del tempo: neonati, suicidi, persone giustiziate ingiustamente."
+        },
+        {
+          "id": "greek-q4-2",
+          "type": "trueFalse",
+          "question": "I Prati di asfodelo erano un paradiso pieno di vita.",
+          "correctAnswer": "false",
+          "explanation": "Qui le anime esistevano come deboli eco, trascorrendo l'eternità nella monotonia grigia."
+        },
+        {
+          "id": "greek-q4-3",
+          "type": "multipleChoice",
+          "question": "Che cosa dovevano bere le ombre dei Prati di asfodelo per ricordare le sensazioni della vita?",
+          "options": [
+            "Acqua del fiume Lete",
+            "Nettare degli dèi",
+            "Sangue sacrificale",
+            "Vino"
+          ],
+          "correctAnswer": "Sangue sacrificale",
+          "explanation": "Quando Odisseo le visitò, queste ombre bevvero avidamente sangue sacrificale per ricordare per breve tempo le sensazioni della vita."
+        },
+        {
+          "id": "greek-q4-4",
+          "type": "trueFalse",
+          "question": "L'Erebo era considerato la destinazione finale di tutte le anime.",
+          "correctAnswer": "false",
+          "explanation": "L'Erebo era l'atrio d'ingresso in cui le anime attendevano il giudizio."
+        },
+        {
+          "id": "greek-q4-5",
+          "type": "multipleChoice",
+          "question": "Chi erano i tre giudici infernali dei morti?",
+          "options": [
+            "Zeus, Poseidone e Ade",
+            "Minosse, Radamanto ed Eaco",
+            "Tanato, Ipno e Morfeo",
+            "Cloto, Lachesi e Atropo"
+          ],
+          "correctAnswer": "Minosse, Radamanto ed Eaco",
+          "explanation": "In questo ambiente fosco e ombroso i nuovi morti attendevano il giudizio dei tre giudici infernali: Minosse, Radamanto ed Eaco, figli di Zeus."
+        },
+        {
+          "id": "greek-q4-6",
+          "type": "trueFalse",
+          "question": "Le ombre dei Prati di asfodelo conservavano intatte la propria personalità e le proprie emozioni.",
+          "correctAnswer": "false",
+          "explanation": "Esistevano come deboli e svogliate eco di ciò che erano state, prive di emozioni forti o di una personalità distinta, condannate a un'eternità di monotonia grigia."
+        }
+      ]
+    },
+    {
+      "id": "greek-elysium-tartarus",
+      "title": "Elisi e Tartaro: i regni della ricompensa e della punizione",
+      "order": 5,
+      "content": "Mentre i Prati di asfodelo ospitavano la stragrande maggioranza delle anime, l'Ade greco comprendeva anche regni di ricompensa e di punizione ben distinti. Gli Elisi, detti anche Campi Elisi, erano un paradiso beato riservato agli eroi, ai virtuosi eccezionali e a coloro che erano favoriti dagli dèi. Era un regno di primavera eterna, avvolto da una luce morbida, dove le anime dei defunti godevano di delizie infinite: banchetti, musica, giochi atletici e un riposo sereno. Alcuni miti collocavano gli Elisi ai confini occidentali della terra, un paradiso lontano sfiorato dal sole al tramonto, mentre altri lo ponevano nel profondo stesso dell'Ade, come un contrasto luminoso con la tenebra circostante. Per i veramente benedetti, nati tre volte, attendeva un destino ancora più alto: le Isole dei Beati. Erano isole idilliache, lontanissime dalle sofferenze mortali, dove queste anime eccezionali regnavano su un paradiso perfetto tutto loro, godendo di un'esistenza di tranquillità e gioia senza pari. In netta opposizione agli Elisi c'era il Tartaro, l'abisso più profondo e più oscuro del mondo sotterraneo, che si spingeva sotto la terra ancora più in fondo dello stesso Ade. Questo baratro fungeva da prigione temibile, destinata principalmente ai Titani sconfitti, antiche divinità primordiali che avevano combattuto contro gli Olimpi, e alle anime mortali più empie e scellerate. Le punizioni inflitte nel Tartaro erano eterne e cucite su misura per i crimini commessi, a riflettere un profondo senso dell'ironia cosmica. Tra i residenti più infami c'era Tantalo, tormentato per sempre da una fame e una sete inestinguibili, con cibo e acqua costantemente fuori dalla sua portata. Sisifo era condannato all'eterno compito sisifeo di spingere in salita un enorme masso, che rotolava di nuovo giù proprio quando stava per raggiungere la cima. Issione, che osò desiderare Era, fu legato a una ruota infuocata che girava senza sosta, bruciando e ruotando per sempre. Questi tormenti iconici servivano da severo monito contro la tracotanza e l'empietà, illustrando le conseguenze severe e perenni di chi sfida l'ordine divino.",
+      "keyTerms": [
+        "Elisi",
+        "Isole dei Beati",
+        "Tartaro",
+        "Tantalo",
+        "Sisifo",
+        "Issione",
+        "Virtuosi",
+        "Titani",
+        "Ironia cosmica",
+        "Punizione eterna"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q5-1",
+          "type": "multipleChoice",
+          "question": "Chi era accolto negli Elisi?",
+          "options": [
+            "Solo i malvagi",
+            "Le anime comuni",
+            "Gli eroi e i virtuosi",
+            "I Titani"
+          ],
+          "correctAnswer": "Gli eroi e i virtuosi",
+          "explanation": "Gli Elisi, o Campi Elisi, accoglievano gli eroi e i virtuosi."
+        },
+        {
+          "id": "greek-q5-2",
+          "type": "trueFalse",
+          "question": "Il Tartaro era un luogo di purificazione temporanea.",
+          "correctAnswer": "false",
+          "explanation": "Il Tartaro era una prigione per i Titani e per le anime più scellerate, con tormenti eterni."
+        },
+        {
+          "id": "greek-q5-3",
+          "type": "multipleChoice",
+          "question": "Quale figura era condannata a spingere eternamente un masso in salita nel Tartaro?",
+          "options": [
+            "Tantalo",
+            "Issione",
+            "Sisifo",
+            "Orfeo"
+          ],
+          "correctAnswer": "Sisifo",
+          "explanation": "Sisifo era condannato a spingere il suo masso per l'eternità."
+        },
+        {
+          "id": "greek-q5-4",
+          "type": "multipleChoice",
+          "question": "Qual era l'ambiente caratteristico degli Elisi?",
+          "options": [
+            "Ardente e desolato",
+            "Tenebra e silenzio eterni",
+            "Primavera eterna con giochi e musica",
+            "Un labirinto di corridoi senza fine"
+          ],
+          "correctAnswer": "Primavera eterna con giochi e musica",
+          "explanation": "Gli Elisi, o Campi Elisi, accoglievano gli eroi e i virtuosi, un luogo di primavera eterna con giochi, banchetti e musica."
+        },
+        {
+          "id": "greek-q5-5",
+          "type": "trueFalse",
+          "question": "Le Isole dei Beati erano una ricompensa inferiore agli Elisi.",
+          "correctAnswer": "false",
+          "explanation": "I veramente benedetti potevano raggiungere le Isole dei Beati, regnando su isole paradisiache tutte loro."
+        },
+        {
+          "id": "greek-q5-6",
+          "type": "trueFalse",
+          "question": "La punizione di Tantalo consisteva in una fame e una sete eterne, con cibo e acqua appena fuori dalla sua portata.",
+          "correctAnswer": "true",
+          "explanation": "Tra i residenti più infami c'era Tantalo, tormentato per sempre da una fame e una sete inestinguibili, con cibo e acqua costantemente fuori dalla sua portata."
+        }
+      ]
+    },
+    {
+      "id": "greek-hades-persephone",
+      "title": "Ade e Persefone: i sovrani del mondo sotterraneo",
+      "order": 6,
+      "content": "Il mondo sotterraneo greco era saldamente sotto il dominio di Ade, solenne e inflessibile re dei morti, e della sua enigmatica regina, Persefone. Ade, uno dei tre grandi fratelli olimpici (insieme a Zeus e Posidone), ebbe in sorte, nella spartizione del cosmo, il regno invisibile. Era un dio severo e intransigente, che raramente lasciava il suo oscuro regno e si preoccupava più di mantenere l'ordine tra i morti che di interferire con i vivi. Il suo stesso nome divenne sinonimo del suo regno. Persefone, la radiosa figlia di Demetra (dea del raccolto), fu rapita da Ade e alla fine divenne sua regina. Il suo ritorno annuale in superficie per ricongiungersi con la madre simboleggiava il ciclo delle stagioni e il rinnovamento agricolo. Come regina, Persefone possedeva un'autorità notevole nel mondo sotterraneo: i mortali la invocavano insieme ad Ade ed esercitava il suo potere sulle ombre, concedendo talvolta richieste per il ritorno dei morti, come si vede nel mito di Orfeo. La loro relazione, nata da un rapimento, si consolidò infine in una potente alleanza che governava il complesso e vasto paesaggio spirituale dei morti. Il loro dominio garantiva che le leggi immutabili della morte fossero rispettate, un concetto centrale nella cosmologia greca.",
+      "keyTerms": [
+        "Ade",
+        "Persefone",
+        "Re dei morti",
+        "Regina del mondo sotterraneo",
+        "Demetra",
+        "Rapimento",
+        "Divisione del cosmo",
+        "Immutabilità della morte"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q6-1",
+          "type": "multipleChoice",
+          "question": "Chi era il re dei morti nella mitologia greca?",
+          "options": [
+            "Zeus",
+            "Poseidone",
+            "Ade",
+            "Tanato"
+          ],
+          "correctAnswer": "Ade",
+          "explanation": "Il mondo sotterraneo greco era saldamente sotto il dominio di Ade, solenne e inflessibile re dei morti."
+        },
+        {
+          "id": "greek-q6-2",
+          "type": "trueFalse",
+          "question": "Persefone non aveva alcuna autorità nel mondo sotterraneo.",
+          "correctAnswer": "false",
+          "explanation": "Come regina, Persefone possedeva un'autorità notevole nel mondo sotterraneo: i mortali la invocavano insieme ad Ade ed esercitava il suo potere sulle ombre, concedendo talvolta richieste per il ritorno dei morti."
+        },
+        {
+          "id": "greek-q6-3",
+          "type": "multipleChoice",
+          "question": "Che cosa simboleggiava il ritorno annuale di Persefone in superficie?",
+          "options": [
+            "L'arrivo dell'inverno",
+            "La fine di ogni vita",
+            "Il ciclo delle stagioni e il rinnovamento agricolo",
+            "Il trionfo degli dèi sui Titani"
+          ],
+          "correctAnswer": "Il ciclo delle stagioni e il rinnovamento agricolo",
+          "explanation": "Il suo ritorno annuale in superficie per ricongiungersi con la madre simboleggiava il ciclo delle stagioni e il rinnovamento agricolo."
+        },
+        {
+          "id": "greek-q6-4",
+          "type": "trueFalse",
+          "question": "Ade lasciava spesso il mondo sotterraneo per interferire con i vivi.",
+          "correctAnswer": "false",
+          "explanation": "Era un dio severo e intransigente, che raramente lasciava il suo oscuro regno e si preoccupava più di mantenere l'ordine tra i morti che di interferire con i vivi."
+        },
+        {
+          "id": "greek-q6-5",
+          "type": "multipleChoice",
+          "question": "Chi erano i fratelli di Ade nella spartizione del cosmo?",
+          "options": [
+            "Apollo e Artemide",
+            "Zeus e Posidone",
+            "Ares ed Efesto",
+            "Ermes e Dioniso"
+          ],
+          "correctAnswer": "Zeus e Posidone",
+          "explanation": "Ade, uno dei tre grandi fratelli olimpici (insieme a Zeus e Posidone), ebbe in sorte il regno invisibile nella spartizione del cosmo."
+        },
+        {
+          "id": "greek-q6-6",
+          "type": "trueFalse",
+          "question": "Persefone era la figlia di Demetra, dea del raccolto.",
+          "correctAnswer": "true",
+          "explanation": "Persefone, la radiosa figlia di Demetra (dea del raccolto), fu rapita da Ade e alla fine divenne sua regina."
+        }
+      ]
+    },
+    {
+      "id": "greek-return",
+      "title": "I ritorni dei mortali: sfidare le leggi della morte (per breve tempo)",
+      "order": 7,
+      "content": "Nonostante i formidabili guardiani e le leggi immutabili del mondo sotterraneo, la mitologia greca è ricca di racconti di mortali audaci che, contro ogni previsione, riuscirono a scendere nel regno dei morti e, sorprendentemente, perfino a tornare. Questi viaggi, tuttavia, erano pieni di pericoli e spesso si concludevano con un successo agrodolce o con un fallimento tragico, e servivano da potenti racconti ammonitori sull'inviolabilità del dominio della morte. Una delle storie più toccanti è quella di Orfeo, il leggendario musicista. Devastato dalla morte dell'amata moglie Euridice, morsa da un serpente, Orfeo intraprese con coraggio il viaggio verso il mondo sotterraneo. La sua lira, suonata con un'abilità e un dolore senza pari, incantò perfino i cuori inflessibili di Ade e Persefone. Commossi dalla sua musica, acconsentirono a restituire Euridice a una condizione rigorosa: mentre Orfeo risaliva dal mondo sotterraneo, non avrebbe dovuto voltarsi a guardare la moglie finché entrambi non avessero raggiunto la luce del mondo superiore. In un istante di angosciosa incertezza e di paura, proprio mentre raggiungeva la soglia del mondo dei vivi, Orfeo si voltò, e Euridice fu immediatamente strappata via, condannata a restare per sempre tra le ombre. Questo esito tragico sottolineò con forza che le leggi della morte, una volta invocate, non potevano essere completamente annullate né trattate con leggerezza senza gravi conseguenze. Un altro eroe che sfidò per un momento la morte fu Eracle, che, come sua dodicesima fatica, ebbe il compito di portare Cerbero in superficie. Vi riuscì con la pura forza e con il favore divino, ma restituì subito la bestia. Questi racconti, pur dimostrando le straordinarie capacità degli eroi, ribadirono in ultima analisi la definitività della morte nella visione greca del mondo, mettendo in luce che anche l'intervento divino spesso aveva un prezzo alto o condizioni severe.",
+      "keyTerms": [
+        "Orfeo",
+        "Euridice",
+        "Ade",
+        "Persefone",
+        "Leggi del mondo sotterraneo",
+        "Eracle",
+        "Racconto ammonitore",
+        "Definitività della morte"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q7-1",
+          "type": "multipleChoice",
+          "question": "Qual era la condizione per la liberazione di Euridice dal mondo sotterraneo?",
+          "options": [
+            "Orfeo non avrebbe mai più dovuto parlare",
+            "Orfeo non doveva voltarsi durante la risalita",
+            "Orfeo doveva sacrificare un dio",
+            "Orfeo doveva sconfiggere Ade in combattimento"
+          ],
+          "correctAnswer": "Orfeo non doveva voltarsi durante la risalita",
+          "explanation": "Acconsentirono a restituirla a una sola condizione: che lui non si voltasse durante la risalita."
+        },
+        {
+          "id": "greek-q7-2",
+          "type": "trueFalse",
+          "question": "Orfeo riportò con successo Euridice dal mondo sotterraneo.",
+          "correctAnswer": "false",
+          "explanation": "Il suo dubbio sulla soglia condannò la sposa a restare per sempre tra le ombre."
+        },
+        {
+          "id": "greek-q7-3",
+          "type": "multipleChoice",
+          "question": "Quale eroe ebbe il compito di portare Cerbero in superficie?",
+          "options": [
+            "Odisseo",
+            "Perseo",
+            "Eracle",
+            "Giasone"
+          ],
+          "correctAnswer": "Eracle",
+          "explanation": "Un altro eroe che sfidò per un momento la morte fu Eracle, che, come sua dodicesima fatica, ebbe il compito di portare Cerbero in superficie."
+        },
+        {
+          "id": "greek-q7-4",
+          "type": "trueFalse",
+          "question": "I racconti di mortali che tornano dal mondo sotterraneo indicano che le leggi della morte potevano essere facilmente aggirate.",
+          "correctAnswer": "false",
+          "explanation": "Questi viaggi, tuttavia, erano pieni di pericoli e spesso si concludevano con un successo agrodolce o con un fallimento tragico, servendo da racconti ammonitori sull'inviolabilità del dominio della morte."
+        },
+        {
+          "id": "greek-q7-5",
+          "type": "multipleChoice",
+          "question": "Che cosa incantò Ade e Persefone fino a liberare Euridice?",
+          "options": [
+            "La forza fisica di Orfeo",
+            "Un ordine divino di Zeus",
+            "La musica e il dolore di Orfeo",
+            "Una pozione magica"
+          ],
+          "correctAnswer": "La musica e il dolore di Orfeo",
+          "explanation": "La sua lira, suonata con un'abilità e un dolore senza pari, incantò perfino i cuori inflessibili di Ade e Persefone."
+        },
+        {
+          "id": "greek-q7-6",
+          "type": "trueFalse",
+          "question": "Eracle tenne Cerbero in superficie dopo averlo catturato.",
+          "correctAnswer": "false",
+          "explanation": "Vi riuscì con la pura forza e con il favore divino, ma restituì subito la bestia."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "greek-mastery",
+    "title": "Test di padronanza sull'Ade greco",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "greek-mt-q1",
+        "type": "multipleChoice",
+        "question": "Quale fiume dell'Ade greco era associato all'oblio?",
+        "options": [
+          "Stige",
+          "Acheronte",
+          "Lete",
+          "Flegetonte"
+        ],
+        "correctAnswer": "Lete",
+        "explanation": "Il Lete è il fiume dell'oblio, che cancella i ricordi mortali."
+      },
+      {
+        "id": "greek-mt-q2",
+        "type": "trueFalse",
+        "question": "Cerbero custodiva le porte del mondo sotterraneo per impedire alle anime di entrare.",
+        "correctAnswer": "false",
+        "explanation": "Cerbero custodiva le porte non per tenere fuori le anime, ma per impedirne la fuga."
+      },
+      {
+        "id": "greek-mt-q3",
+        "type": "multipleChoice",
+        "question": "Dove vagavano senza fine e in monotonia le anime comuni?",
+        "options": [
+          "Negli Elisi",
+          "Nel Tartaro",
+          "Nei Prati di asfodelo",
+          "Nelle Isole dei Beati"
+        ],
+        "correctAnswer": "Nei Prati di asfodelo",
+        "explanation": "I Prati di asfodelo si estendevano senza fine... dove vagavano le anime comuni."
+      },
+      {
+        "id": "greek-mt-q4",
+        "type": "matching",
+        "question": "Abbina la figura o il luogo del mondo sotterraneo greco alla sua descrizione:",
+        "pairs": [
+          {
+            "left": "Caronte",
+            "right": "Traghettatore dei morti"
+          },
+          {
+            "left": "Elisi",
+            "right": "Paradiso per eroi e virtuosi"
+          },
+          {
+            "left": "Tartaro",
+            "right": "Prigione per Titani e per le anime più scellerate"
+          },
+          {
+            "left": "Tanato",
+            "right": "Dio della morte, fratello del Sonno"
+          }
+        ],
+        "correctAnswer": [
+          "Caronte",
+          "Traghettatore dei morti",
+          "Elisi",
+          "Paradiso per eroi e virtuosi",
+          "Tartaro",
+          "Prigione per Titani e per le anime più scellerate",
+          "Tanato",
+          "Dio della morte, fratello del Sonno"
+        ],
+        "explanation": "Sono figure e luoghi chiave dell'Ade greco."
+      },
+      {
+        "id": "greek-mt-q5",
+        "type": "multipleChoice",
+        "question": "Chi erano le Chere?",
+        "options": [
+          "Spiriti gentili del sonno",
+          "Spiriti oscuri che si nutrivano di sangue e trascinavano le anime nell'Ade",
+          "Messaggeri divini degli dèi",
+          "Guardiani dello Stige"
+        ],
+        "correctAnswer": "Spiriti oscuri che si nutrivano di sangue e trascinavano le anime nell'Ade",
+        "explanation": "Per i guerrieri, una morte violenta poteva attirare le Chere, spiriti oscuri che si nutrivano di sangue e trascinavano le anime nell'Ade."
+      },
+      {
+        "id": "greek-mt-q6",
+        "type": "trueFalse",
+        "question": "Tutte le anime nell'aldilà greco conservavano intatti i propri ricordi e la propria personalità.",
+        "correctAnswer": "false",
+        "explanation": "La mitologia greca dipingeva l'aldilà come un regno ombroso in cui tutte le anime, eroi e gente comune, diventavano pallide ombre di ciò che erano state."
+      },
+      {
+        "id": "greek-mt-q7",
+        "type": "multipleChoice",
+        "question": "Quale era il pagamento richiesto per il servizio di traghetto di Caronte?",
+        "options": [
+          "Una gemma",
+          "Un sacrificio",
+          "Un obolo",
+          "Una ciocca di capelli"
+        ],
+        "correctAnswer": "Un obolo",
+        "explanation": "Caronte, il cupo traghettatore, pretendeva un «obolo», una moneta per il passaggio."
+      },
+      {
+        "id": "greek-mt-q8",
+        "type": "matching",
+        "question": "Abbina il fiume del mondo sotterraneo alla sua caratteristica:",
+        "pairs": [
+          {
+            "left": "Acheronte",
+            "right": "Dolore"
+          },
+          {
+            "left": "Flegetonte",
+            "right": "Fuoco"
+          },
+          {
+            "left": "Cocito",
+            "right": "Lamento"
+          },
+          {
+            "left": "Stige",
+            "right": "Odio; con esso giuravano gli dèi"
+          }
+        ],
+        "correctAnswer": [
+          "Acheronte",
+          "Dolore",
+          "Flegetonte",
+          "Fuoco",
+          "Cocito",
+          "Lamento",
+          "Stige",
+          "Odio; con esso giuravano gli dèi"
+        ],
+        "explanation": "Sono i cinque fiumi del mondo sotterraneo e i loro significati associati."
+      },
+      {
+        "id": "greek-mt-q9",
+        "type": "multipleChoice",
+        "question": "Chi era la regina del mondo sotterraneo, rapita da Ade?",
+        "options": [
+          "Era",
+          "Demetra",
+          "Persefone",
+          "Afrodite"
+        ],
+        "correctAnswer": "Persefone",
+        "explanation": "Persefone, la radiosa figlia di Demetra (dea del raccolto), fu rapita da Ade e alla fine divenne sua regina."
+      },
+      {
+        "id": "greek-mt-q10",
+        "type": "trueFalse",
+        "question": "Orfeo riportò Euridice dal mondo sotterraneo in modo permanente.",
+        "correctAnswer": "false",
+        "explanation": "Il suo dubbio sulla soglia condannò la sposa a restare per sempre tra le ombre."
+      }
+    ]
+  }
+}

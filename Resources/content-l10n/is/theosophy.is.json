@@ -1,0 +1,467 @@
+{
+  "id": "theosophy",
+  "name": "Guðspeki",
+  "description": "Kannaðu kenningar guðspekinnar um dauðann sem það að losa sig við farartæki meðvitundarinnar, ferð sálarinnar um hugar- og hugarheima og lokamarkmiðið, frelsun frá endurholdgun.",
+  "icon": "seal_of_theosophy",
+  "color": "#800000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "theosophy-intro",
+      "title": "Guðspeki: Sjö þættirnir og slæðan dauðans",
+      "order": 1,
+      "content": "Kenning guðspekinnar lýsir dauðanum ekki sem endi, heldur sem kerfisbundnu ferli þar sem losað er um „farartæki meðvitundarinnar“, líkt og þegar fötum er smám saman svipt af. Þessi flókna sýn byggir á hugmyndinni um sjö gagnvefjandi „þætti“ eða „líkama“ sem mynda manneskjuna, þar sem hver og einn samsvarar ólíku tilverustigi. Við líkamsdauðann hættir þéttasti líkaminn, „Sthula Sharira“ (efnislíkaminn), að starfa. Í kjölfarið, innan klukkustunda eða daga, leysist „Linga Sharira“ (eterískur tvífari eða lífslíkaminn) upp, en hann virkar sem teikning og orkugjafi efnislíkamans. Þegar þessir lægri þættir brotna niður tekur hin meðvitaða vera, hin raunverulega „sál“, sér bústað í „Kama Rupa“ (stjörnulíkamanum) á „Kama Loka“ (stjörnuplaninu). Þar upplifir nýlátinn einstaklingur langanir og tilfinningar án líkamlegra leiða til að seðja þær, sem getur verið tímabil hreinsunar og lausnar frá jarðneskum viðhengjum. Þessi fyrsti áfangi lífsins eftir dauðann er mikilvægur til að losna undan lægri ástríðum og undirbúa sálina fyrir ferð sína til æðri og fágaðri meðvitundarástanda. Ferlið er ekki dómur í hefðbundnum skilningi, heldur eðlileg framvinda þar sem sálin leitar á það tilverustig sem samsvarar andlegum þroska hennar, og áherslan er á mjög persónulega og sjálfstýrða þróun.",
+      "keyTerms": [
+        "Farartæki meðvitundarinnar",
+        "Sthula Sharira",
+        "Linga Sharira (eterískur tvífari)",
+        "Kama Rupa (stjörnulíkaminn)",
+        "Kama Loka (stjörnuplanið)",
+        "Sjö þættirnir",
+        "Hreinsun",
+        "Sjálfstýrð þróun"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "theosophy-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvernig er dauðinn lýstur í guðspeki?",
+          "options": [
+            "Sem lokadómur",
+            "Sem losun farartækja meðvitundarinnar",
+            "Sem endurholdgun í lægra form",
+            "Sem eingöngu líkamleg umbreyting"
+          ],
+          "correctAnswer": "Sem losun farartækja meðvitundarinnar",
+          "explanation": "Kenning guðspekinnar lýsir dauðanum sem ferli þar sem losað er um farartæki meðvitundarinnar, líkt og þegar fötum er smám saman svipt af."
+        },
+        {
+          "id": "theosophy-q1-2",
+          "type": "multipleChoice",
+          "question": "Hversu margir þættir eða líkamar mynda manneskjuna í guðspeki?",
+          "options": [
+            "Þrír",
+            "Fimm",
+            "Sjö",
+            "Níu"
+          ],
+          "correctAnswer": "Sjö",
+          "explanation": "Þessi sýn byggir á hugmyndinni um sjö gagnvefjandi „þætti“ eða „líkama“ sem mynda manneskjuna."
+        },
+        {
+          "id": "theosophy-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvaða líkama byggir sálin á stjörnuplaninu?",
+          "options": [
+            "Hugarlíkamann",
+            "Orsakalíkamann",
+            "Stjörnulíkamann (Kama Rupa)",
+            "Efnislíkamann"
+          ],
+          "correctAnswer": "Stjörnulíkamann (Kama Rupa)",
+          "explanation": "Sálin tekur þá sér bústað í stjörnulíkamanum (Kama Rupa) á stjörnuplaninu (Kama Loka)."
+        },
+        {
+          "id": "theosophy-q1-4",
+          "type": "trueFalse",
+          "question": "Eterískur tvífari hverfur strax við líkamsdauðann.",
+          "correctAnswer": "false",
+          "explanation": "Efnislíkaminn deyr fyrst og eterískur tvífari fylgir á eftir innan klukkustunda eða daga."
+        },
+        {
+          "id": "theosophy-q1-5",
+          "type": "trueFalse",
+          "question": "Upplifunin á stjörnuplaninu er fyrst og fremst til líkamlegrar fullnægju.",
+          "correctAnswer": "false",
+          "explanation": "Á stjörnuplaninu upplifir sálin langanir og tilfinningar án líkamlegra leiða til að seðja þær."
+        },
+        {
+          "id": "theosophy-q1-6",
+          "type": "trueFalse",
+          "question": "Ferlið eftir dauðann í guðspeki felur í sér hefðbundinn dóm guðdóms.",
+          "correctAnswer": "false",
+          "explanation": "Ferlið er ekki dómur í hefðbundnum skilningi, heldur eðlileg framvinda þar sem sálin leitar á það tilverustig sem samsvarar andlegum þroska hennar."
+        }
+      ]
+    },
+    {
+      "id": "theosophy-devachan-higher-planes",
+      "title": "Devachan: Hugarplanið og andleg fullnæging",
+      "order": 2,
+      "content": "Eftir að sálin hefur hreinsað sig af lægri þrám og tilfinningalegum viðhengjum á Kama Loka (stjörnuplaninu) stígur hún upp til „Devachan“, sem er sanskrítheiti og merkir „bústaður guðanna“ eða „bjart land“. Þetta samsvarar „Manasic“ (hugar) tilverustigi meðvitundarinnar. Devachan er sælt, draumkennt ástand vitsmunalegrar og andlegrar fullnægju, þar sem sálin upplifir uppfyllingu allra sinna æðstu þrárra, göfugustu hugsana og hreinustu kærleika úr jarðlífinu. Þetta er tímabil ákafrar hughrifareynslu þar sem ófullnægðar andlegar þrár og vitsmunaleg viðfangsefni fyrra holdgervings rætast til fulls. Dæmi um það er að listamaður sem átti í erfiðleikum með að ljúka verkum sínum gæti fengið að fullgera meistaraverk sín, eða fræðimaður gæti skilið djúp, almenn sannindi til fulls. Hversu lengi sálin dvelur í Devachan er mjög misjafnt, og fer eftir þeirri andlegu verðleika sem hún hefur safnað og styrkleika æðri þrár hennar í lífinu. Dvölin getur staðið í aldir, jafnvel árþúsundir, mælt í jarðneskum tíma. Þetta tilverustig gerir sálinni kleift að tileinka sér andlegt inntak fyrri reynslu og undirbúa næsta holdgervingu, og tryggir að engin sannarlega jákvæð hugsun eða athöfn úr jarðlífinu verði ófullnægð eða órætt. Handan Devachan liggja enn æðri og fíngerðari tilverustig, svo sem „Buddhi“ (andlegt innsæi) og „Atma“ (guðlegur andi), þar sem sálin nálgast sitt sanna guðlega eðli og einingu við hinn alheimslega anda. Þau tákna sífellt djúpstæðari stig andlegrar þróunar og einingar.",
+      "keyTerms": [
+        "Devachan",
+        "Hugarplanið (Manasic)",
+        "Vitsmunaleg og andleg fullnæging",
+        "Huglæg reynsla",
+        "Lengd Devachan",
+        "Buddhi-planið",
+        "Atma-planið",
+        "Andleg þróun"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "theosophy-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvers konar tilverusvið er „Devachan“ fyrst og fremst?",
+          "options": [
+            "Líkamlegra pyndinga",
+            "Vitsmunalegrar og andlegrar fullnægju",
+            "Endurholdgunar",
+            "Efnislegrar allsnægtar"
+          ],
+          "correctAnswer": "Vitsmunalegrar og andlegrar fullnægju",
+          "explanation": "Devachan er sælt ástand vitsmunalegrar og andlegrar fullnægju, þar sem sálin upplifir uppfyllingu æðstu þrárra sinna."
+        },
+        {
+          "id": "theosophy-q2-2",
+          "type": "multipleChoice",
+          "question": "Hvað merkir „Devachan“ á sanskrít?",
+          "options": [
+            "Staður þjáningar",
+            "Bústaður guðanna",
+            "Eilífur svefn",
+            "Lokadómur"
+          ],
+          "correctAnswer": "Bústaður guðanna",
+          "explanation": "Devachan er sanskrítheiti sem merkir „bústaður guðanna“ eða „bjart land“."
+        },
+        {
+          "id": "theosophy-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvað gerist við ófullnægðar andlegar þrár úr jarðlífinu í Devachan?",
+          "options": [
+            "Þær gleymast",
+            "Þær eru refsaðar",
+            "Þær rætast til fulls",
+            "Þær leiða til tafarlausrar endurholdgunar"
+          ],
+          "correctAnswer": "Þær rætast til fulls",
+          "explanation": "Í Devachan rætast ófullnægðar andlegar þrár og vitsmunaleg viðfangsefni fyrra holdgervings til fulls."
+        },
+        {
+          "id": "theosophy-q2-4",
+          "type": "trueFalse",
+          "question": "Lengd dvalar sálar í Devachan er föst fyrir allar sálir.",
+          "correctAnswer": "false",
+          "explanation": "Lengd dvalar sálar í Devachan er mjög misjöfn og fer eftir þeirri andlegu verðleika sem hún hefur safnað."
+        },
+        {
+          "id": "theosophy-q2-5",
+          "type": "trueFalse",
+          "question": "Devachan er talið æðsta mögulega tilverustig í guðspeki.",
+          "correctAnswer": "false",
+          "explanation": "Handan Devachan liggja enn æðri og fíngerðari tilverustig, svo sem „Buddhi“- og „Atma“-planið."
+        },
+        {
+          "id": "theosophy-q2-6",
+          "type": "trueFalse",
+          "question": "Dvöl sálar í Devachan getur staðið í öldum, jafnvel árþúsundum, mælt í jarðneskum tíma.",
+          "correctAnswer": "true",
+          "explanation": "Dvölin getur staðið í aldir, jafnvel árþúsundir, mælt í jarðneskum tíma."
+        }
+      ]
+    },
+    {
+      "id": "theosophy-reincarnation-karma",
+      "title": "Endurholdgun, karma og tilgangur þróunarinnar",
+      "order": 3,
+      "content": "Eftir að sæluskeiði sálarinnar í Devachan lýkur, eða þegar uppsöfnuð andleg orka úr fyrra lífi hefur verið tileinkuð til fulls, hefst niðurstigning hennar aftur í átt að endurfæðingu í nýjum efnislíkama. Þetta er lykilatriði í kenningum guðspekinnar um lífið eftir dauðann: endurholdgun er ekki refsing heldur nauðsynlegt þróunarferli. Sérhvert nýtt líf býður sálinni fleiri tækifæri til að öðlast reynslu, læra af lífinu og þroska æðri andlega eiginleika sem ekki náðist að rækta til fulls í fyrri holdgervingum. Allt endurfæðingarferlið stjórnast af almennu lögmáli „karma“, sem í guðspeki er skilið sem grundvallarlögmál orsaka og afleiðinga. Þar leiðir sérhver hugsun, orð og athöfn, hvort sem hún er góð eða slæm, óhjákvæmilega til samsvarandi viðbragða. Karma er ekki kerfi guðlegrar refsingar, heldur náttúrulegt, persónulaust afl sem tryggir réttlæti og greiðir fyrir námi og vexti sálarinnar yfir marga æviskeið. Jákvætt karma skapar hagstæðari skilyrði fyrir andlegan framgang í síðari lífum, en neikvætt karma skapar áskoranir og lærdóma sem þarf að sigrast á. Lokamarkmið þessarar miklu hringrásar endurholdgunar og þróunar er „Móksha“ eða „Frelsun“, það er að sleppa úr „hjóli endurfæðingarinnar“. Þessi frelsun næst þegar sálin hefur lært allar jarðneskar lærdómar sínar til fulls, fullkomnað andlegt eðli sitt og runnið einstaklingsbundinni meðvitund sinni saman við hina alheimslegu meðvitund, og þar með farið fram úr þörfinni fyrir frekari efnislega tilveru. Þetta ástand er ekki tortíming einstaklingshyggjunnar, heldur útvíkkun inn í alheimsvitund, endurkoma til uppsprettunnar.",
+      "keyTerms": [
+        "Endurholdgun (þróunarleg)",
+        "Karma (orsök og afleiðing)",
+        "Móksha (frelsun)",
+        "Hjól endurfæðingarinnar",
+        "Alheimsleg meðvitund",
+        "Nám og vöxtur sálarinnar",
+        "Guðleg refsing (ekki)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "theosophy-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvernig er endurholdgun fyrst og fremst litin í guðspeki?",
+          "options": [
+            "Sem form refsingar",
+            "Sem nauðsynlegt þróunarferli",
+            "Sem tilviljunarkennt fyrirbæri",
+            "Sem bölvun"
+          ],
+          "correctAnswer": "Sem nauðsynlegt þróunarferli",
+          "explanation": "Endurholdgun er nauðsynlegt þróunarferli, ekki refsing, og býður upp á tækifæri til náms og þroska."
+        },
+        {
+          "id": "theosophy-q3-2",
+          "type": "multipleChoice",
+          "question": "Hvað veldur því að sálin stígur niður aftur í átt að endurfæðingu?",
+          "options": [
+            "Guðleg skipun",
+            "Tilviljun",
+            "Þegar uppsöfnuð andleg orka hefur verið tileinkuð til fulls",
+            "Refsing fyrir syndir"
+          ],
+          "correctAnswer": "Þegar uppsöfnuð andleg orka hefur verið tileinkuð til fulls",
+          "explanation": "Eftir að sæluskeiði sálarinnar í Devachan lýkur, eða þegar uppsöfnuð andleg orka úr fyrra lífi hefur verið tileinkuð til fulls, hefst niðurstigning hennar aftur í átt að endurfæðingu."
+        },
+        {
+          "id": "theosophy-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvert er lokamarkmið hringrásar endurholdgunar í guðspeki?",
+          "options": [
+            "Að safna miklum efnislegum auði",
+            "Að ná Móksha (frelsun) frá endurfæðingu",
+            "Að verða andlegur leiðtogi á stjörnuplaninu",
+            "Að reika um Devachan að eilífu"
+          ],
+          "correctAnswer": "Að ná Móksha (frelsun) frá endurfæðingu",
+          "explanation": "Lokamarkmiðið er „Móksha“ eða „Frelsun“, það er að sleppa úr „hjóli endurfæðingarinnar“, sem næst með því að renna saman við alheimslega meðvitund."
+        },
+        {
+          "id": "theosophy-q3-4",
+          "type": "trueFalse",
+          "question": "Karma er í guðspeki skilið sem guðleg refsing.",
+          "correctAnswer": "false",
+          "explanation": "Karma er eðlilegt, persónulaust lögmál orsaka og afleiðinga, ekki guðleg refsing."
+        },
+        {
+          "id": "theosophy-q3-5",
+          "type": "trueFalse",
+          "question": "Frelsun frá endurfæðingu leiðir til tortímingar einstaklingsbundinnar meðvitundar.",
+          "correctAnswer": "false",
+          "explanation": "Þetta ástand er ekki tortíming einstaklingshyggjunnar, heldur útvíkkun inn í alheimsvitund, endurkoma til uppsprettunnar."
+        },
+        {
+          "id": "theosophy-q3-6",
+          "type": "trueFalse",
+          "question": "Jákvætt karma skapar hagstæðari skilyrði fyrir andlegan framgang í síðari lífum.",
+          "correctAnswer": "true",
+          "explanation": "Jákvætt karma skapar hagstæðari skilyrði fyrir andlegan framgang í síðari lífum, en neikvætt karma skapar áskoranir og lærdóma sem þarf að sigrast á."
+        }
+      ]
+    },
+    {
+      "id": "theosophy-after-liberation-adepts",
+      "title": "Handan frelsunar: Adeptar og þjónusta við mannkynið",
+      "order": 4,
+      "content": "Fyrir þá fáu einstaklinga sem ná frelsun (Móksha) og sleppa úr hjóli endurfæðingarinnar þarf ferð þeirra ekki endilega að enda í kyrrstæðu ástandi sælrar sjálfsgleymsku. Margar mjög þroskaðar sálir, þekktar sem „Adeptar“ eða „Mahatmar“ (miklar sálir), kjósa að halda tengslum við mannkynið og starfa frá æðri tilverustigum til að leiðbeina og styðja andlega þróun þeirra sem skemmra eru á veg komnir. Adeptarnir eru oft nefndir „eldri bræður“ mannkynsins og mynda „Hið mikla hvíta bræðralag“ (táknrænt hugtak um andlega hreinleika þeirra og alheimslegan kærleika, sem fer yfir kynþáttamun og kynjamun) sem hefur umsjón með andlegri framvindu heimsins. Þeir skipta sér ekki beint af frjálsum vilja mannanna heldur veita innblástur, upplýsa og bjóða lúmska leiðsögn í gegnum ýmsar leiðir, meðal annars með því að hvetja andlegar hreyfingar og einstaklinga og miðla þekkingu í gegnum valda lærisveina sína. Megintilgangur þeirra er að hraða sameiginlegri andlegri þróun mannkynsins og hjálpa einstaklingum að ná eigin frelsun. Þetta hugtak undirstrikar fórnfýsina í andlegri ástundun samkvæmt guðspeki, þar sem þroskaðar sálir leita ekki aðeins eigin æðsta friðar heldur helga sig velferð allra skynjandi vera. Þetta dregur fram djúpstæða altrúa sem býr í kjarna æðra andlegs lífs og sýnir að sönn upplýsing færir með sér enn meiri getu og löngun til alheimslegrar þjónustu.",
+      "keyTerms": [
+        "Móksha (frelsun)",
+        "Adeptar (Mahatmar)",
+        "Hið mikla hvíta bræðralag",
+        "Andleg þróun (sameiginleg)",
+        "Þjónusta við mannkynið",
+        "Altrúi",
+        "Æðri tilverustig",
+        "Lúmsk leiðsögn"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "theosophy-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvað kjósa margar frelsaðar sálir (Adeptar) að gera?",
+          "options": [
+            "Ganga inn í kyrrstætt ástand sjálfsgleymsku",
+            "Endurholdgast strax í nýja efnislíkama",
+            "Halda tengslum við mannkynið til að leiðbeina andlegri þróun þess",
+            "Gleyma allri fyrri reynslu"
+          ],
+          "correctAnswer": "Halda tengslum við mannkynið til að leiðbeina andlegri þróun þess",
+          "explanation": "Margir Adeptar kjósa að halda tengslum við mannkynið og starfa frá æðri tilverustigum til að leiðbeina andlegri þróun þess."
+        },
+        {
+          "id": "theosophy-q4-2",
+          "type": "multipleChoice",
+          "question": "Hvaða hugtak lýsir frelsuðum sálum sem leiðbeina mannkyninu?",
+          "options": [
+            "Týndar sálir",
+            "Flakkarar",
+            "Adeptar eða Mahatmar",
+            "Fallnir englar"
+          ],
+          "correctAnswer": "Adeptar eða Mahatmar",
+          "explanation": "Margar mjög þroskaðar sálir, þekktar sem „Adeptar“ eða „Mahatmar“ (miklar sálir), kjósa að halda tengslum við mannkynið."
+        },
+        {
+          "id": "theosophy-q4-3",
+          "type": "multipleChoice",
+          "question": "Hver er megintilgangur „Hins mikla hvíta bræðralags“?",
+          "options": [
+            "Að ráða yfir efnisheiminum",
+            "Að hraða sameiginlegri andlegri þróun mannkynsins",
+            "Að refsa illum sálum",
+            "Að safna efnislegum auði"
+          ],
+          "correctAnswer": "Að hraða sameiginlegri andlegri þróun mannkynsins",
+          "explanation": "Megintilgangur þeirra er að hraða sameiginlegri andlegri þróun mannkynsins og hjálpa einstaklingum að ná eigin frelsun."
+        },
+        {
+          "id": "theosophy-q4-4",
+          "type": "trueFalse",
+          "question": "Adeptar skipta sér beint af frjálsum vilja mannanna.",
+          "correctAnswer": "false",
+          "explanation": "Þeir skipta sér ekki beint af frjálsum vilja mannanna heldur veita innblástur og bjóða lúmska leiðsögn."
+        },
+        {
+          "id": "theosophy-q4-5",
+          "type": "trueFalse",
+          "question": "Sönn upplýsing í guðspeki leiðir til löngunar til að einangrast frá mannkyninu.",
+          "correctAnswer": "false",
+          "explanation": "Þetta dregur fram djúpstæða altrúa sem býr í kjarna æðra andlegs lífs og sýnir að sönn upplýsing færir með sér enn meiri getu og löngun til alheimslegrar þjónustu."
+        },
+        {
+          "id": "theosophy-q4-6",
+          "type": "trueFalse",
+          "question": "Nafnið „Hið mikla hvíta bræðralag“ vísar til kynþáttamunar eða kynjamunar.",
+          "correctAnswer": "false",
+          "explanation": "„Hið mikla hvíta bræðralag“ er táknrænt hugtak um andlega hreinleika þeirra og alheimslegan kærleika, sem fer yfir kynþáttamun og kynjamun."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "theosophy-mastery",
+    "title": "Lokapróf í guðspeki",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "theosophy-mt-q1",
+        "type": "multipleChoice",
+        "question": "Í hvaða röð leysast líkamarnir upp við dauðann samkvæmt guðspeki?",
+        "options": [
+          "Eterískur tvífari, síðan efnislíkaminn",
+          "Efnislíkaminn, síðan eterískur tvífari",
+          "Stjörnulíkaminn, síðan efnislíkaminn",
+          "Hugarlíkaminn, síðan eterískur tvífari"
+        ],
+        "correctAnswer": "Efnislíkaminn, síðan eterískur tvífari",
+        "explanation": "Efnislíkaminn deyr fyrst og eterískur tvífari fylgir á eftir innan klukkustunda eða daga."
+      },
+      {
+        "id": "theosophy-mt-q2",
+        "type": "trueFalse",
+        "question": "„Kama Loka“ (stjörnuplanið) er tilverusvið tafarlausrar andlegrar upplýsingar.",
+        "correctAnswer": "false",
+        "explanation": "Á Kama Loka (stjörnuplaninu) upplifir sálin langanir og tilfinningar án líkamlegra leiða til að seðja þær, sem getur verið tímabil hreinsunar og lausnar frá jarðneskum viðhengjum."
+      },
+      {
+        "id": "theosophy-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hvað er „Devachan“ í guðspeki?",
+        "options": [
+          "Staður líkamlegrar þjáningar",
+          "Tilverusvið vitsmunalegrar og andlegrar fullnægju",
+          "Plan endurholdgunar",
+          "Lægsta undirplan stjörnuheimsins"
+        ],
+        "correctAnswer": "Tilverusvið vitsmunalegrar og andlegrar fullnægju",
+        "explanation": "Devachan er sælt, draumkennt ástand vitsmunalegrar og andlegrar fullnægju, þar sem sálin upplifir uppfyllingu allra sinna æðstu þrárra."
+      },
+      {
+        "id": "theosophy-mt-q4",
+        "type": "matching",
+        "question": "Paraðu hugtak guðspekinnar við lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Kama Rupa",
+            "right": "Stjörnulíkaminn"
+          },
+          {
+            "left": "Kama Loka",
+            "right": "Stjörnuplanið"
+          },
+          {
+            "left": "Devachan",
+            "right": "Hugarplanið/tilverusvið andlegrar fullnægju"
+          },
+          {
+            "left": "Móksha",
+            "right": "Frelsun frá endurfæðingu"
+          }
+        ],
+        "correctAnswer": [
+          "Kama Rupa",
+          "Stjörnulíkaminn",
+          "Kama Loka",
+          "Stjörnuplanið",
+          "Devachan",
+          "Hugarplanið/tilverusvið andlegrar fullnægju",
+          "Móksha",
+          "Frelsun frá endurfæðingu"
+        ],
+        "explanation": "Þetta eru lykilþættir í kenningum guðspekinnar um lífið eftir dauðann."
+      },
+      {
+        "id": "theosophy-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvernig er karma skilið í guðspeki?",
+        "options": [
+          "Sem guðleg refsing fyrir syndir",
+          "Sem tilviljunarkennt afl í alheiminum",
+          "Sem persónulaust lögmál orsaka og afleiðinga",
+          "Sem föst örlög ákveðin við fæðingu"
+        ],
+        "correctAnswer": "Sem persónulaust lögmál orsaka og afleiðinga",
+        "explanation": "Karma er skilið sem grundvallarlögmál orsaka og afleiðinga, þar sem sérhver hugsun, orð og athöfn, hvort sem hún er góð eða slæm, óhjákvæmilega leiðir til samsvarandi viðbragða."
+      },
+      {
+        "id": "theosophy-mt-q6",
+        "type": "trueFalse",
+        "question": "Endurholdgun í guðspeki er eingöngu refsing fyrir fyrri misgjörðir.",
+        "correctAnswer": "false",
+        "explanation": "Endurholdgun er ekki refsing heldur nauðsynlegt þróunarferli. Sérhvert nýtt líf býður sálinni tækifæri til að öðlast reynslu, læra lærdóma og þroska æðri andlega eiginleika."
+      },
+      {
+        "id": "theosophy-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hvað nefnast þroskaðar sálir sem velja að halda tengslum við mannkynið eftir frelsun?",
+        "options": [
+          "Vofur",
+          "Draugar",
+          "Adeptar eða Mahatmar",
+          "Stjörnuvarpanir"
+        ],
+        "correctAnswer": "Adeptar eða Mahatmar",
+        "explanation": "Margar mjög þroskaðar sálir, þekktar sem „Adeptar“ eða „Mahatmar“ (miklar sálir), kjósa að halda tengslum við mannkynið."
+      },
+      {
+        "id": "theosophy-mt-q8",
+        "type": "matching",
+        "question": "Paraðu líkama/tilverustig guðspekinnar við samsvarandi þátt:",
+        "pairs": [
+          {
+            "left": "Sthula Sharira",
+            "right": "Efnislíkaminn"
+          },
+          {
+            "left": "Linga Sharira",
+            "right": "Eterískur tvífari"
+          },
+          {
+            "left": "Kama Rupa",
+            "right": "Stjörnulíkaminn"
+          },
+          {
+            "left": "Manasic-planið",
+            "right": "Hugarplanið (Devachan)"
+          }
+        ],
+        "correctAnswer": [
+          "Sthula Sharira",
+          "Efnislíkaminn",
+          "Linga Sharira",
+          "Eterískur tvífari",
+          "Kama Rupa",
+          "Stjörnulíkaminn",
+          "Manasic-planið",
+          "Hugarplanið (Devachan)"
+        ],
+        "explanation": "Þetta eru „þættir“ eða „líkamar“ guðspekinnar og samsvarandi tilverustig þeirra."
+      }
+    ]
+  }
+}

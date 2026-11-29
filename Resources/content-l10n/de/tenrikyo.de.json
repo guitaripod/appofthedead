@@ -1,0 +1,543 @@
+{
+  "id": "tenrikyo",
+  "name": "Tenrikyo",
+  "description": "Entdecke die eigenständige Sicht des Tenrikyo auf den Tod als Rückgabe eines geliehenen Körpers an den Elterngott, die zur Wiedergeburt für einen weiteren Versuch des 'Frohen Lebens' führt, sowie den Schwerpunkt auf der kollektiven geistigen Evolution.",
+  "icon": "sacred_fan",
+  "color": "#DC143C",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "tenrikyo-intro",
+      "title": "Tenrikyo: Die frohe Rückkehr und der geliehene Körper",
+      "order": 1,
+      "content": "Tenrikyo bietet ein tiefgreifendes und eigenständiges Verständnis des menschlichen Daseins, das auf dem Begriff des 'geliehenen Körpers' beruht. Aus der Sicht des Elterngottes, der letzten Quelle und Erhalterin allen Lebens, gehören unsere körperlichen Gestalten nicht wirklich uns, sondern werden uns gnädig für eine begrenzte Zeit überlassen, nach den Lehren Tenrikyos genau 115 Jahre, wobei dies eher ein Ideal als eine strenge Grenze ist. Dieser geliehene Körper ist ein kostbares Werkzeug, um den göttlichen Willen im Leben zu verwirklichen. Der Tod ist daher kein zu fürchtendes Ende, sondern ein natürlicher und notwendiger Akt, bei dem dieses geliehene Gefäß an den Elterngott zurückgegeben wird. Er ist ein 'Hinübergehen zur Wiedergeburt', das für einen fortwährenden Kreislauf der Erneuerung und des geistigen Fortschritts steht. Ein entscheidender Faktor für Dauer und Qualität des Lebens ist die Ansammlung von 'Staub des Geistes'. Dieser 'Staub' bezeichnet negative Gedanken, Haltungen und Verhaltensweisen wie Gier, Hochmut, Hass, Selbstliebe, Geiz, Rachsucht und Habsucht. Diese geistigen Verunreinigungen verdecken unsere angeborene göttliche Natur und behindern das harmonische Funktionieren unserer geliehenen Körper. Sammelt sich viel Staub an, kann das zu Krankheit, Unglück und sogar zu einem frühen Tod führen. Umgekehrt kannst du, indem du diesen Staub durch aufrichtige Selbstprüfung, Reue und tugendhaftes Handeln wie Geben, Helfen anderer und Dankbarkeit beseitigst, in größerer Übereinstimmung mit dem Willen Gottes leben. So sicherst du ein gesünderes, freudigeres Leben und einen reibungsloseren Übergang zurück zum Elterngott. Dieses Konzept betont die Verantwortung des Menschen für sein geistiges Wohl und die fortwährende Möglichkeit zur Selbstverbesserung innerhalb des Kreislaufs des Daseins.",
+      "keyTerms": [
+        "Elterngott",
+        "Geliehener Körper",
+        "Staub des Geistes",
+        "Frohes Leben",
+        "Hinübergehen zur Wiedergeburt",
+        "Göttliche Absicht",
+        "Geistige Verunreinigungen"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q1-1",
+          "type": "multipleChoice",
+          "question": "Wie betrachtet Tenrikyo den Tod vor allem?",
+          "options": [
+            "Als letztes Gericht",
+            "Als Rückgabe eines geliehenen Körpers an den Elterngott",
+            "Als Strafe für Sünden",
+            "Als Ende der Existenz"
+          ],
+          "correctAnswer": "Als Rückgabe eines geliehenen Körpers an den Elterngott",
+          "explanation": "Tenrikyo sieht den Tod als Rückgabe eines 'geliehenen Körpers' an den Elterngott, eine vorübergehende Rückkehr und Vorbereitung auf einen neuen Anfang."
+        },
+        {
+          "id": "tenrikyo-q1-2",
+          "type": "multipleChoice",
+          "question": "Was bezeichnet 'Staub des Geistes' in Tenrikyo?",
+          "options": [
+            "Physischer Schmutz",
+            "Negative Gedanken und Haltungen",
+            "Mangel an Wissen",
+            "Zu viel Reichtum"
+          ],
+          "correctAnswer": "Negative Gedanken und Haltungen",
+          "explanation": "'Staub des Geistes' bezeichnet negative Gedanken, Haltungen und Verhaltensweisen wie Gier, Hochmut, Hass und Selbstliebe."
+        },
+        {
+          "id": "tenrikyo-q1-3",
+          "type": "multipleChoice",
+          "question": "Welche Lebensdauer nennt Tenrikyo als Ideal für den geliehenen Körper?",
+          "options": [
+            "70 Jahre",
+            "100 Jahre",
+            "115 Jahre",
+            "Unbegrenzt"
+          ],
+          "correctAnswer": "115 Jahre",
+          "explanation": "Die Lehren Tenrikyos nennen 115 Jahre als ideale Lebensdauer des geliehenen Körpers, wobei dies eher ein Ideal als eine strenge Grenze ist."
+        },
+        {
+          "id": "tenrikyo-q1-4",
+          "type": "trueFalse",
+          "question": "Ein früher Tod wird im Tenrikyo auf Zufall zurückgeführt.",
+          "correctAnswer": "false",
+          "explanation": "Ein früher Tod entsteht, wenn sich 'Staub' im Geist ansammelt, also negative Gedanken und Haltungen, die die göttliche Gabe verderben."
+        },
+        {
+          "id": "tenrikyo-q1-5",
+          "type": "trueFalse",
+          "question": "Im Tenrikyo gelten unsere physischen Körper als wirklicher Besitz von uns.",
+          "correctAnswer": "false",
+          "explanation": "Aus der Sicht des Elterngottes gehören unsere körperlichen Gestalten nicht wirklich uns, sondern sind uns gnädig geliehen, es sind 'geliehene Körper'."
+        },
+        {
+          "id": "tenrikyo-q1-6",
+          "type": "trueFalse",
+          "question": "Wenn man 'Staub des Geistes' durch gute Taten beseitigt, kann das im Tenrikyo zu einem gesünderen und freudigeren Leben führen.",
+          "correctAnswer": "true",
+          "explanation": "Wer Staub des Geistes durch aufrichtige Selbstprüfung, Reue und tugendhaftes Handeln beseitigt, lebt in größerer Übereinstimmung mit dem Willen Gottes und führt ein gesünderes, freudigeres Leben."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-transition",
+      "title": "Der Übergang: Hinübergehen zur Wiedergeburt und geistige Kontinuität",
+      "order": 2,
+      "content": "Für Tenrikyo ist der Augenblick des Todes, das 'Hinübergehen', ein nahtloser und natürlicher Übergang und kein gewaltsamer Bruch. Er wird beschrieben als das Ablösen der Seele (oder 'Tama') vom physischen Körper, der dann an den Elterngott zurückgegeben wird. Diese Ablösung ist keine Vernichtung, sondern eine gnädige Freigabe, ähnlich einem Blatt, das vom Baum fällt, oder einem Kind, das zu einem liebevollen Elternteil nach Hause zurückkehrt. Die Zeit unmittelbar nach dem physischen Tod ist oft durch geistige Kontinuität gekennzeichnet: Die verstorbene Seele bleibt unter der unmittelbaren, wohlwollenden Fürsorge und Führung des Elterngottes. Ein Gericht oder ein festes Jenseitsziel wie Himmel oder Hölle im traditionellen Sinn gibt es nicht. Stattdessen wird die Seele gepflegt und auf ihre nächste Verkörperung vorbereitet. Der Elterngott ordnet in unendlicher elterlicher Liebe und Weisheit die Bedingungen für die nächste Wiedergeburt der Seele, sodass sie einen Körper und Umstände erhält, die ihrem geistigen Wachstum und der Erfüllung des göttlichen Willens für die Menschheit am besten dienen. So erhält jeder Mensch fortwährend Gelegenheiten, seinen angesammelten 'Staub' abzustreifen und dem Ideal des 'Frohen Lebens' näherzukommen. Das letzte Ziel ist nicht, dem Kreislauf der Wiedergeburt zu entkommen, sondern den Geist durch aufeinanderfolgende Leben zu läutern und zu vervollkommnen, um schließlich zur geistigen Entwicklung der Menschheit insgesamt beizutragen. Diese Sicht verwandelt den Tod von einem gefürchteten Ende in einen hoffnungsvollen Moment der Erneuerung, einen wichtigen Schritt auf einer fortlaufenden Reise des Lernens und der geistigen Verfeinerung, stets in der Geborgenheit des Elterngottes.",
+      "keyTerms": [
+        "Tama (Seele)",
+        "Geistige Kontinuität",
+        "Wiedergeburt",
+        "Göttliche Führung",
+        "Geistiges Wachstum",
+        "Kein Himmel und keine Hölle (im traditionellen Sinn)",
+        "Fortlaufende Reise"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q2-1",
+          "type": "multipleChoice",
+          "question": "Was geschieht mit der Seele unmittelbar nach dem Tod im Tenrikyo?",
+          "options": [
+            "Sie gelangt in einen bestimmten Himmel oder eine bestimmte Hölle",
+            "Sie wird vernichtet",
+            "Sie bleibt unter der unmittelbaren Fürsorge und Führung des Elterngottes",
+            "Sie irrt ziellos umher"
+          ],
+          "correctAnswer": "Sie bleibt unter der unmittelbaren Fürsorge und Führung des Elterngottes",
+          "explanation": "Die verstorbene Seele bleibt unter der unmittelbaren, wohlwollenden Fürsorge und Führung des Elterngottes."
+        },
+        {
+          "id": "tenrikyo-q2-2",
+          "type": "multipleChoice",
+          "question": "Was ist das letzte Ziel aufeinanderfolgender Wiedergeburten im Tenrikyo?",
+          "options": [
+            "Dem Kreislauf ganz zu entkommen",
+            "Mehr Reichtum anzuhäufen",
+            "Den Geist zu läutern und zu vervollkommnen und zur geistigen Entwicklung der Menschheit beizutragen",
+            "Mehr Macht zu gewinnen"
+          ],
+          "correctAnswer": "Den Geist zu läutern und zu vervollkommnen und zur geistigen Entwicklung der Menschheit beizutragen",
+          "explanation": "Das Ziel ist nicht, dem Kreislauf der Wiedergeburt zu entkommen, sondern den Geist durch aufeinanderfolgende Leben zu läutern und zu vervollkommnen, um zur geistigen Entwicklung der Menschheit insgesamt beizutragen."
+        },
+        {
+          "id": "tenrikyo-q2-3",
+          "type": "multipleChoice",
+          "question": "Wie wird der Augenblick des Todes im Tenrikyo beschrieben?",
+          "options": [
+            "Als gewaltsamer Bruch",
+            "Als Strafe",
+            "Als nahtloser, natürlicher Übergang, wie ein Blatt, das vom Baum fällt",
+            "Als vollständige Vernichtung"
+          ],
+          "correctAnswer": "Als nahtloser, natürlicher Übergang, wie ein Blatt, das vom Baum fällt",
+          "explanation": "Der Tod wird als nahtloser und natürlicher Übergang beschrieben, ähnlich einem Blatt, das vom Baum fällt, oder einem Kind, das zu einem Elternteil nach Hause zurückkehrt."
+        },
+        {
+          "id": "tenrikyo-q2-4",
+          "type": "trueFalse",
+          "question": "Tenrikyo glaubt an einen festen Himmel oder eine feste Hölle für die Seelen nach dem Tod.",
+          "correctAnswer": "false",
+          "explanation": "Ein Gericht oder ein festes Jenseitsziel wie Himmel oder Hölle im traditionellen Sinn gibt es nicht."
+        },
+        {
+          "id": "tenrikyo-q2-5",
+          "type": "trueFalse",
+          "question": "Der Elterngott ordnet die Bedingungen für die Wiedergeburt jeder Seele so, dass ihr geistiges Wachstum bestmöglich gefördert wird.",
+          "correctAnswer": "true",
+          "explanation": "Der Elterngott ordnet in unendlicher elterlicher Liebe und Weisheit die Bedingungen für die nächste Wiedergeburt, damit die Seele einen Körper und Umstände erhält, die ihrem geistigen Wachstum am besten dienen."
+        },
+        {
+          "id": "tenrikyo-q2-6",
+          "type": "trueFalse",
+          "question": "Die Seele oder 'Tama' wird vernichtet, wenn sie sich beim Tod vom physischen Körper löst.",
+          "correctAnswer": "false",
+          "explanation": "Die Ablösung ist keine Vernichtung, sondern eine gnädige Freigabe. Die Seele steht unter der Fürsorge Gottes und wird auf ihre nächste Verkörperung vorbereitet."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-joyous-life",
+      "title": "Das Ziel: Das Frohe Leben in dieser Welt",
+      "order": 3,
+      "content": "Anders als viele Religionen, die sich auf Erlösung oder ein seliges Jenseits in einer fernen Sphäre konzentrieren, legt Tenrikyo den Hauptakzent darauf, das 'Frohe Leben' (Yoki Gurashi) hier und jetzt, in dieser Welt, zu verwirklichen. Das 'Frohe Leben' ist nicht bloß ein Zustand persönlichen Glücks, sondern ein kollektives, gemeinschaftliches Dasein, das durch gegenseitige Hilfe, Ehrlichkeit, Aufrichtigkeit und universelle Liebe (Hinokishin) gekennzeichnet ist. Es ist eine Welt, in der alle Menschen in vollkommener Harmonie leben und ihre gemeinsame Herkunft als Kinder des Elterngottes erkennen. Der Tod ist daher eng mit diesem irdischen Streben verbunden. Die wiederholten Kreisläufe der Wiedergeburt dienen nicht dazu, das Leid zu verlängern, sondern bieten unendliche Gelegenheiten, den eigenen Charakter zu verfeinern, den 'Staub' zu überwinden und im Einklang mit dem Willen Gottes zu leben. Jedes Leben ist eine Chance, dem Ideal des Frohen Lebens näherzukommen. Gute Taten, selbstlose Dienste (Hinokishin) und das aufrichtige Bemühen, den eigenen Geist zu läutern, tragen unmittelbar dazu bei, die Bedingungen für das Frohe Leben zu schaffen, nicht nur für sich selbst, sondern für die gesamte Menschheit. Auch wenn Menschen Leid oder einen frühen Tod erfahren, wird dies als eine Form göttlicher Führung oder elterlicher Belehrung verstanden, die dazu anregt, über den eigenen 'Staub' nachzudenken und geistige Korrekturen vorzunehmen. Das Leid selbst ist keine Strafe, sondern ein wohlwollender Anstoß zur Selbstprüfung und zum Wachstum, der letztlich die gesamte Menschheit zur Verwirklichung dieser vollkommenen, harmonischen Welt auf Erden führen soll. Das 'Jenseits' im Tenrikyo ist daher ein fortlaufender Kreislauf der Rückkehr ins Leben, bis diese kollektive Umwandlung erreicht ist.",
+      "keyTerms": [
+        "Frohes Leben (Yoki Gurashi)",
+        "Hinokishin",
+        "Gegenseitige Hilfe",
+        "Universelle Liebe",
+        "Diese Welt",
+        "Kollektive Umwandlung",
+        "Göttliche Führung",
+        "Selbstläuterung"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q3-1",
+          "type": "multipleChoice",
+          "question": "Worauf richtet Tenrikyo hinsichtlich des Lebenssinns vor allem den Blick?",
+          "options": [
+            "Auf die Erlangung eines himmlischen Jenseits",
+            "Auf die Verwirklichung des 'Frohen Lebens' in dieser Welt",
+            "Auf das Entkommen aus dem Kreislauf der Wiedergeburt",
+            "Auf die Gewinnung persönlicher Macht"
+          ],
+          "correctAnswer": "Auf die Verwirklichung des 'Frohen Lebens' in dieser Welt",
+          "explanation": "Tenrikyo legt den Hauptakzent darauf, das 'Frohe Leben' hier und jetzt, in dieser Welt, zu verwirklichen."
+        },
+        {
+          "id": "tenrikyo-q3-2",
+          "type": "multipleChoice",
+          "question": "Was bezeichnet 'Hinokishin' im Tenrikyo?",
+          "options": [
+            "Eine Form der Meditation",
+            "Eine heilige Schrift",
+            "Taten selbstloser Hingabe und universeller Liebe",
+            "Ein ritualisiertes Gebet"
+          ],
+          "correctAnswer": "Taten selbstloser Hingabe und universeller Liebe",
+          "explanation": "Hinokishin bezeichnet Taten selbstloser Hingabe und universeller Liebe, die zum Frohen Leben beitragen."
+        },
+        {
+          "id": "tenrikyo-q3-3",
+          "type": "multipleChoice",
+          "question": "Was kennzeichnet das 'Frohe Leben' (Yoki Gurashi) im Tenrikyo?",
+          "options": [
+            "Persönlicher Reichtum und Erfolg",
+            "Flucht vor weltlichen Sorgen",
+            "Gegenseitige Hilfe, Ehrlichkeit, Aufrichtigkeit und universelle Liebe",
+            "Einsame Meditation"
+          ],
+          "correctAnswer": "Gegenseitige Hilfe, Ehrlichkeit, Aufrichtigkeit und universelle Liebe",
+          "explanation": "Das 'Frohe Leben' ist ein kollektives, gemeinschaftliches Dasein, das durch gegenseitige Hilfe, Ehrlichkeit, Aufrichtigkeit und universelle Liebe gekennzeichnet ist."
+        },
+        {
+          "id": "tenrikyo-q3-4",
+          "type": "trueFalse",
+          "question": "Leid und früher Tod gelten im Tenrikyo als Strafen.",
+          "correctAnswer": "false",
+          "explanation": "Auch Leid oder ein früher Tod werden als eine Form göttlicher Führung oder elterlicher Belehrung verstanden, die zur Selbstprüfung anregt, nicht als Strafe."
+        },
+        {
+          "id": "tenrikyo-q3-5",
+          "type": "trueFalse",
+          "question": "Die wiederholten Kreisläufe der Wiedergeburt sollen im Tenrikyo das Leid verlängern.",
+          "correctAnswer": "false",
+          "explanation": "Die wiederholten Kreisläufe der Wiedergeburt dienen nicht dazu, das Leid zu verlängern, sondern bieten Gelegenheiten, den Charakter zu verfeinern, den 'Staub' zu überwinden und im Einklang mit dem Willen Gottes zu leben."
+        },
+        {
+          "id": "tenrikyo-q3-6",
+          "type": "trueFalse",
+          "question": "Das Frohe Leben geht in erster Linie um persönliches Glück.",
+          "correctAnswer": "false",
+          "explanation": "Das 'Frohe Leben' ist nicht bloß ein Zustand persönlichen Glücks, sondern ein kollektives Dasein, in dem die ganze Menschheit in vollkommener Harmonie lebt."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-spiritual-evolution",
+      "title": "Geistige Evolution und das göttliche Reich",
+      "order": 4,
+      "content": "Zentral für die Eschatologie Tenrikyos ist der Gedanke der 'kollektiven geistigen Evolution'. Es geht nicht allein um individuelle Erleuchtung oder Erlösung, sondern darum, dass die gesamte Menschheit gemeinsam geistig voranschreitet, um die Welt in ein 'göttliches Reich' zu verwandeln, die Welt des 'Kanrodai' (Süßer-Tau-Stand). Diese ideale Welt, die als letzte Verwirklichung des Frohen Lebens gilt, ist ein Ort, an dem alle Menschen in vollkommener Harmonie leben, frei von Krankheit, Leid und Konflikt, und den Elterngott als gemeinsamen Ursprung anerkennen. Jedes einzelne Leben, auch jede Wiedergeburt, ist ein unverzichtbarer Schritt in diesem großen, sich entfaltenden Plan des Elterngottes. Aufeinanderfolgende Wiedergeburten gelten als wiederholte Gelegenheiten für die Seele, sich weiter zu läutern, den angesammelten 'Staub' abzustreifen und Tugenden wie Aufrichtigkeit, Ehrlichkeit und gegenseitige Hilfe zu kultivieren. Jede gute Handlung und jede Anstrengung, geistige Verunreinigungen abzustreifen, trägt nicht nur zur persönlichen geistigen Läuterung bei, sondern entscheidend auch zur geistigen Reife der Menschheit insgesamt. Der göttliche Wille zielt darauf, dass die Menschheit einen Zustand erreicht, in dem sie Gottes Willen vollständig verstehen und darauf antworten kann, und so eine Welt schafft, in der die göttliche Vorsehung ungehindert fließt. Der Tod ist in diesem Zusammenhang nur eine kurze Pause, eine Rückkehr in die Umarmung Gottes, bevor die Seele mit einem neuen Körper und neuen Umständen erneut entsandt wird, die optimal darauf abgestimmt sind, ihre persönliche und die gemeinsame geistige Reise fortzusetzen. Das Jenseits ist somit ein fortwährender, zielgerichteter Kreislauf der Teilnahme an Gottes andauernder Schöpfung und an der Verwirklichung einer vollkommenen Welt auf Erden, und keine Flucht in ein transzendentes Reich.",
+      "keyTerms": [
+        "Kollektive geistige Evolution",
+        "Göttliches Reich",
+        "Kanrodai (Süßer-Tau-Stand)",
+        "Geistige Reife",
+        "Aufeinanderfolgende Wiedergeburten",
+        "Göttliche Vorsehung",
+        "Gottes andauernde Schöpfung"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q4-1",
+          "type": "multipleChoice",
+          "question": "Was ist das letzte Ziel der 'kollektiven geistigen Evolution' im Tenrikyo?",
+          "options": [
+            "Individuelle Erlösung im Himmel",
+            "Das Entkommen aus allem Leid",
+            "Die Verwandlung der Welt in ein 'göttliches Reich'",
+            "Das Erlangen persönlichen Reichtums"
+          ],
+          "correctAnswer": "Die Verwandlung der Welt in ein 'göttliches Reich'",
+          "explanation": "Das letzte Ziel ist, die Welt in ein 'göttliches Reich' zu verwandeln, das 'Kanrodai' (Süßer-Tau-Stand), in dem alle Menschen in vollkommener Harmonie leben."
+        },
+        {
+          "id": "tenrikyo-q4-2",
+          "type": "multipleChoice",
+          "question": "Was ist das 'Kanrodai'?",
+          "options": [
+            "Ein heiliges Ritual",
+            "Eine Art Opfergabe",
+            "Die Bezeichnung für das göttliche Reich auf Erden",
+            "Ein bestimmter heiliger Text"
+          ],
+          "correctAnswer": "Die Bezeichnung für das göttliche Reich auf Erden",
+          "explanation": "Das 'Kanrodai' (Süßer-Tau-Stand) ist die ideale Welt, die als letzte Verwirklichung des Frohen Lebens gilt, in der alle Menschen in vollkommener Harmonie leben."
+        },
+        {
+          "id": "tenrikyo-q4-3",
+          "type": "multipleChoice",
+          "question": "Wie betrachtet Tenrikyo den Sinn aufeinanderfolgender Wiedergeburten?",
+          "options": [
+            "Als Strafe für vergangene Sünden",
+            "Als zufällige Ereignisse",
+            "Als wiederholte Gelegenheiten zu geistiger Läuterung und Wachstum",
+            "Als Weg, materiellen Reichtum anzuhäufen"
+          ],
+          "correctAnswer": "Als wiederholte Gelegenheiten zu geistiger Läuterung und Wachstum",
+          "explanation": "Aufeinanderfolgende Wiedergeburten gelten als wiederholte Gelegenheiten für die Seele, sich weiter zu läutern, den angesammelten 'Staub' abzustreifen und Tugenden wie Aufrichtigkeit, Ehrlichkeit und gegenseitige Hilfe zu kultivieren."
+        },
+        {
+          "id": "tenrikyo-q4-4",
+          "type": "trueFalse",
+          "question": "Jedes einzelne Leben ist im Tenrikyo für die kollektive geistige Evolution belanglos.",
+          "correctAnswer": "false",
+          "explanation": "Jedes einzelne Leben, auch jede Wiedergeburt, ist ein unverzichtbarer Schritt im Plan des Elterngottes und trägt zur geistigen Reife der Menschheit bei."
+        },
+        {
+          "id": "tenrikyo-q4-5",
+          "type": "trueFalse",
+          "question": "Das göttliche Reich im Tenrikyo wird frei von Krankheit, Leid und Konflikt sein.",
+          "correctAnswer": "true",
+          "explanation": "Die ideale Welt wird als Ort beschrieben, an dem alle Menschen in vollkommener Harmonie leben, frei von Krankheit, Leid und Konflikt, und den Elterngott als gemeinsamen Ursprung anerkennen."
+        },
+        {
+          "id": "tenrikyo-q4-6",
+          "type": "trueFalse",
+          "question": "Im Tenrikyo gilt der Tod als Flucht in ein transzendentes Reich.",
+          "correctAnswer": "false",
+          "explanation": "Der Tod ist nur eine kurze Pause, bevor die Seele erneut entsandt wird, um an Gottes andauernder Schöpfung und an der Verwirklichung einer vollkommenen Welt auf Erden teilzunehmen, und keine Flucht in ein transzendentes Reich."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-unseen-guidance",
+      "title": "Das unsichtbare Geleit: Wunder und göttliche Vorsehung",
+      "order": 5,
+      "content": "Im Tenrikyo wird der Weg zum Frohen Leben und zur umfassenderen kollektiven geistigen Evolution nicht allein den menschlichen Bemühungen überlassen. Er wird tiefgreifend vom beständigen, wohlwollenden Eingreifen des Elterngottes geprägt, das als 'göttliche Vorsehung' oder 'unsichtbares Geleit' verstanden wird. Dieses göttliche Geleit wirkt in allen Lebensbereichen und zeigt sich auf subtile wie auf offensichtliche Weise. Jedes Ereignis, ob scheinbar gut oder schlecht, wird als Ausdruck der elterlichen Liebe Gottes gedeutet, als Lektion oder Anstoß, der die Menschheit zu geistiger Läuterung lenken soll. Wunder werden zwar nicht um ihrer selbst willen gesucht, gelten aber als klare Zeichen des aktiven Wirkens und der Güte Gottes, die die göttliche Kraft zu heilen, zu beschützen und zu leiten zeigen. Sie sind keine übernatürlichen Durchbrechungen der Naturgesetze, sondern natürliche Wirkungen der göttlichen Vorsehung, die uns nur deshalb außergewöhnlich erscheinen, weil unser Verständnis der göttlichen Wege begrenzt ist. Eine plötzliche Genesung nach aufrichtigem Gebet und Selbstprüfung oder eine unerwartete Lösung eines schwierigen Problems kann etwa als unmittelbarer Ausdruck der Führung Gottes gelten. Selbst Leid, Krankheit oder Rückschläge, einschließlich des Todes selbst, werden grundsätzlich als 'elterliche Führung' oder 'Mahnungen' (Oshie) des Elterngottes verstanden, die zur Selbstprüfung und zum 'Abstreifen' des 'Staubs des Geistes' anregen sollen. Sie sind keine Strafen, sondern mitfühlende Lektionen, die dem Menschen helfen, seine Haltungen und Verhaltensweisen zu korrigieren, ihn dem Weg des Frohen Lebens näherbringen und zur Läuterung der Welt beitragen. Diese Auffassung weckt ein tiefes Gefühl der Dankbarkeit und des Vertrauens auf den Elterngott und verwandelt Herausforderungen in Chancen zu geistigem Wachstum. Sie bekräftigt die fortwährende, liebevolle Beziehung zwischen der Menschheit und ihrer göttlichen Quelle, auch über die Kreisläufe der Wiedergeburt hinweg.",
+      "keyTerms": [
+        "Göttliche Vorsehung",
+        "Unsichtbares Geleit",
+        "Wunder",
+        "Elterliche Führung (Oshie)",
+        "Geistige Läuterung",
+        "Selbstprüfung",
+        "Dankbarkeit",
+        "Aktives Wirken Gottes"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q5-1",
+          "type": "multipleChoice",
+          "question": "Wie werden Wunder im Tenrikyo gesehen?",
+          "options": [
+            "Als übernatürliche Durchbrechungen der Naturgesetze",
+            "Als Zeichen menschlicher Macht",
+            "Als klare Zeichen des aktiven Wirkens und der Güte Gottes",
+            "Als zufällige Ereignisse"
+          ],
+          "correctAnswer": "Als klare Zeichen des aktiven Wirkens und der Güte Gottes",
+          "explanation": "Wunder gelten als klare Zeichen des aktiven Wirkens und der Güte Gottes, die die göttliche Kraft zu heilen, zu beschützen und zu leiten zeigen."
+        },
+        {
+          "id": "tenrikyo-q5-2",
+          "type": "multipleChoice",
+          "question": "Was ist 'göttliche Vorsehung' im Tenrikyo?",
+          "options": [
+            "Ein Satz strenger Regeln, denen man folgen muss",
+            "Zufällige Ereignisse im Leben",
+            "Das beständige, wohlwollende Eingreifen des Elterngottes in alle Lebensbereiche",
+            "Eine Form menschlicher Bestimmung"
+          ],
+          "correctAnswer": "Das beständige, wohlwollende Eingreifen des Elterngottes in alle Lebensbereiche",
+          "explanation": "Göttliche Vorsehung ist das beständige, wohlwollende Eingreifen des Elterngottes, das in allen Lebensbereichen wirkt und die Menschheit zu geistiger Läuterung führt."
+        },
+        {
+          "id": "tenrikyo-q5-3",
+          "type": "multipleChoice",
+          "question": "Wie nennt man Leid und Rückschläge, wenn sie im Tenrikyo als göttliche Führung verstanden werden?",
+          "options": [
+            "Karma",
+            "Sünde",
+            "Oshie (elterliche Führung oder Mahnung)",
+            "Pech"
+          ],
+          "correctAnswer": "Oshie (elterliche Führung oder Mahnung)",
+          "explanation": "Leid, Krankheit oder Rückschläge gelten grundsätzlich als 'elterliche Führung' oder 'Mahnungen' (Oshie) des Elterngottes."
+        },
+        {
+          "id": "tenrikyo-q5-4",
+          "type": "trueFalse",
+          "question": "Leid und Krankheit gelten im Tenrikyo als Strafen des Elterngottes.",
+          "correctAnswer": "false",
+          "explanation": "Auch Leid, Krankheit oder Rückschläge, einschließlich des Todes selbst, sind grundsätzlich elterliche Führung oder Mahnungen (Oshie), die zur Selbstprüfung und zum Abstreifen des 'Staubs des Geistes' anregen. Sie sind keine Strafen, sondern mitfühlende Lektionen."
+        },
+        {
+          "id": "tenrikyo-q5-5",
+          "type": "trueFalse",
+          "question": "Wunder werden im Tenrikyo um ihrer selbst willen gesucht.",
+          "correctAnswer": "false",
+          "explanation": "Wunder werden nicht um ihrer selbst willen gesucht, gelten aber als klare Zeichen des aktiven Wirkens und der Güte Gottes."
+        },
+        {
+          "id": "tenrikyo-q5-6",
+          "type": "trueFalse",
+          "question": "Jedes Ereignis im Leben, ob gut oder schlecht, wird im Tenrikyo als Ausdruck der elterlichen Liebe Gottes gedeutet.",
+          "correctAnswer": "true",
+          "explanation": "Jedes Ereignis, ob scheinbar gut oder schlecht, wird als Ausdruck der elterlichen Liebe Gottes gedeutet, als Lektion oder Anstoß zur geistigen Läuterung."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "tenrikyo-mastery",
+    "title": "Tenrikyo-Meisterschaftstest",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "tenrikyo-mt-q1",
+        "type": "multipleChoice",
+        "question": "Wie betrachtet Tenrikyo den Tod?",
+        "options": [
+          "Als letztes Gericht",
+          "Als Rückgabe eines geliehenen Körpers an den Elterngott",
+          "Als Strafe für Sünden",
+          "Als Ende der Existenz"
+        ],
+        "correctAnswer": "Als Rückgabe eines geliehenen Körpers an den Elterngott",
+        "explanation": "Tenrikyo sieht den Tod als Rückgabe eines 'geliehenen Körpers' an den Elterngott, eine vorübergehende Rückkehr und Vorbereitung auf einen neuen Anfang."
+      },
+      {
+        "id": "tenrikyo-mt-q2",
+        "type": "trueFalse",
+        "question": "Ein früher Tod wird im Tenrikyo auf Zufall zurückgeführt.",
+        "correctAnswer": "false",
+        "explanation": "Ein früher Tod entsteht, wenn sich 'Staub' im Geist ansammelt, also negative Gedanken und Haltungen, die die göttliche Gabe verderben."
+      },
+      {
+        "id": "tenrikyo-mt-q3",
+        "type": "multipleChoice",
+        "question": "Worauf richtet Tenrikyo hinsichtlich des Lebenssinns vor allem den Blick?",
+        "options": [
+          "Auf die Erlangung eines himmlischen Jenseits",
+          "Auf die Verwirklichung des 'Frohen Lebens' in dieser Welt",
+          "Auf das Entkommen aus dem Kreislauf der Wiedergeburt",
+          "Auf die Gewinnung persönlicher Macht"
+        ],
+        "correctAnswer": "Auf die Verwirklichung des 'Frohen Lebens' in dieser Welt",
+        "explanation": "Tenrikyo legt den Hauptakzent darauf, das 'Frohe Leben' hier und jetzt, in dieser Welt, zu verwirklichen."
+      },
+      {
+        "id": "tenrikyo-mt-q4",
+        "type": "matching",
+        "question": "Ordne das Konzept aus dem Tenrikyo seiner Beschreibung zu:",
+        "pairs": [
+          {
+            "left": "Geliehener Körper",
+            "right": "Vom Elterngott geliehene menschliche Gestalt"
+          },
+          {
+            "left": "Staub des Geistes",
+            "right": "Negative Gedanken, die einen frühen Tod verursachen"
+          },
+          {
+            "left": "Frohes Leben",
+            "right": "Menschheit lebt in Harmonie, wie Gott es gewollt hat"
+          },
+          {
+            "left": "Hinübergehen zur Wiedergeburt",
+            "right": "Die Seele kehrt in Gottes Umarmung zurück, um einen neuen Körper zu erhalten"
+          }
+        ],
+        "correctAnswer": [
+          "Geliehener Körper",
+          "Vom Elterngott geliehene menschliche Gestalt",
+          "Staub des Geistes",
+          "Negative Gedanken, die einen frühen Tod verursachen",
+          "Frohes Leben",
+          "Menschheit lebt in Harmonie, wie Gott es gewollt hat",
+          "Hinübergehen zur Wiedergeburt",
+          "Die Seele kehrt in Gottes Umarmung zurück, um einen neuen Körper zu erhalten"
+        ],
+        "explanation": "Diese Begriffe sind zentrale Schlüsselbegriffe in Tenrikyos Verständnis von Leben und Tod."
+      },
+      {
+        "id": "tenrikyo-mt-q5",
+        "type": "multipleChoice",
+        "question": "Was geschieht mit der Seele unmittelbar nach dem Tod im Tenrikyo?",
+        "options": [
+          "Sie gelangt in einen bestimmten Himmel oder eine bestimmte Hölle",
+          "Sie wird vernichtet",
+          "Sie bleibt unter der unmittelbaren Fürsorge und Führung des Elterngottes",
+          "Sie irrt ziellos umher"
+        ],
+        "correctAnswer": "Sie bleibt unter der unmittelbaren Fürsorge und Führung des Elterngottes",
+        "explanation": "Die verstorbene Seele bleibt unter der unmittelbaren, wohlwollenden Fürsorge und Führung des Elterngottes."
+      },
+      {
+        "id": "tenrikyo-mt-q6",
+        "type": "trueFalse",
+        "question": "Tenrikyo glaubt an einen festen Himmel oder eine feste Hölle für die Seelen nach dem Tod.",
+        "correctAnswer": "false",
+        "explanation": "Ein Gericht oder ein festes Jenseitsziel wie Himmel oder Hölle im traditionellen Sinn gibt es nicht."
+      },
+      {
+        "id": "tenrikyo-mt-q7",
+        "type": "multipleChoice",
+        "question": "Was ist das letzte Ziel der 'kollektiven geistigen Evolution' im Tenrikyo?",
+        "options": [
+          "Individuelle Erlösung im Himmel",
+          "Das Entkommen aus allem Leid",
+          "Die Verwandlung der Welt in ein 'göttliches Reich'",
+          "Das Erlangen persönlichen Reichtums"
+        ],
+        "correctAnswer": "Die Verwandlung der Welt in ein 'göttliches Reich'",
+        "explanation": "Das letzte Ziel ist, die Welt in ein 'göttliches Reich' zu verwandeln, das 'Kanrodai' (Süßer-Tau-Stand), in dem alle Menschen in vollkommener Harmonie leben."
+      },
+      {
+        "id": "tenrikyo-mt-q8",
+        "type": "trueFalse",
+        "question": "Leid und Krankheit gelten im Tenrikyo als Strafen des Elterngottes.",
+        "correctAnswer": "false",
+        "explanation": "Auch Leid, Krankheit oder Rückschläge, einschließlich des Todes selbst, sind grundsätzlich elterliche Führung oder Mahnungen (Oshie), die zur Selbstprüfung und zum Abstreifen des 'Staubs des Geistes' anregen. Sie sind keine Strafen, sondern mitfühlende Lektionen."
+      },
+      {
+        "id": "tenrikyo-mt-q9",
+        "type": "multipleChoice",
+        "question": "Wie werden Wunder im Tenrikyo gesehen?",
+        "options": [
+          "Als übernatürliche Durchbrechungen der Naturgesetze",
+          "Als Zeichen menschlicher Macht",
+          "Als klare Zeichen des aktiven Wirkens und der Güte Gottes",
+          "Als zufällige Ereignisse"
+        ],
+        "correctAnswer": "Als klare Zeichen des aktiven Wirkens und der Güte Gottes",
+        "explanation": "Wunder gelten als klare Zeichen des aktiven Wirkens und der Güte Gottes, die die göttliche Kraft zu heilen, zu beschützen und zu leiten zeigen."
+      },
+      {
+        "id": "tenrikyo-mt-q10",
+        "type": "multipleChoice",
+        "question": "Was ist 'göttliche Vorsehung' im Tenrikyo?",
+        "options": [
+          "Ein Satz strenger Regeln, denen man folgen muss",
+          "Zufällige Ereignisse im Leben",
+          "Das beständige, wohlwollende Eingreifen des Elterngottes in alle Lebensbereiche",
+          "Eine Form menschlicher Bestimmung"
+        ],
+        "correctAnswer": "Das beständige, wohlwollende Eingreifen des Elterngottes in alle Lebensbereiche",
+        "explanation": "Göttliche Vorsehung ist das beständige, wohlwollende Eingreifen des Elterngottes, das in allen Lebensbereichen wirkt und die Menschheit zu geistiger Läuterung führt."
+      }
+    ]
+  }
+}

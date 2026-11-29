@@ -1,0 +1,745 @@
+{
+  "id": "hinduism",
+  "name": "Hinduismus",
+  "description": "Entdecke die ewige Wiederkehr im Hinduismus: den Kreislauf des Samsara, die Rolle des Karma, die Reise durch verschiedene Daseinsbereiche und die letzte Befreiung, Moksha.",
+  "icon": "om",
+  "color": "#FF9933",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "hinduism-intro",
+      "title": "Hinduismus: Die ewige Wiederkehr und der kosmische Tanz",
+      "order": 1,
+      "content": "Die hinduistische Kosmologie versteht das Dasein als unendlichen, grenzenlosen Ozean des Bewusstseins (Brahman), aus dem einzelne Seelen (Atman) als vorübergehende, eigenständige Wellen entstehen, die schließlich wieder in den weiten Ozean zurückfließen. Der Tod ist in diesem Zusammenhang keine Vernichtung, sondern ein grundlegender Übergang, ein Abstreifen des physischen Körpers, der der Seele erlaubt, ihre Reise fortzusetzen. Der Verlauf dieser Reise wird von einem Dreiklang entscheidender Faktoren geprägt: dem angesammelten Karma aus unzähligen früheren Leben, dem vorherrschenden Bewusstseinszustand im genauen Augenblick des Todes und der Wirksamkeit verschiedener Rituale, die die überlebenden Familienmitglieder vollziehen. Das alte Werk Garuda Purana, eine grundlegende Schrift der hinduistischen Eschatologie, beschreibt eindringlich eine dreizehntägige Übergangszeit nach dem Tod. In dieser kritischen Zeit baut die körperlose Seele, die oft als 'Preta' oder Geist bezeichnet wird, aus den Gaben ihrer lebenden Angehörigen, etwa Pindas (Reisbällchen) und Wasser, aktiv einen neuen feinstofflichen Leib (Linga Sharira) auf. Man glaubt, dass diese Gaben die scheidende Seele nähren und ihre Reise durch die ätherischen Bereiche erleichtern, sodass sie sich auf eine neue Verkörperung zubewegen kann. Qualität und Aufrichtigkeit dieser Riten nach dem Tod gelten als entscheidend dafür, dass der Verstorbene einen reibungsloseren und günstigeren Übergang erlebt. Dieses komplexe System unterstreicht die tiefe Verflechtung von Lebenden und Toten und die große Wirkung von Handlungen und Absichten, sowohl im Leben als auch danach, auf die fortwährende Reise der Seele.",
+      "keyTerms": [
+        "Samsara",
+        "Karma",
+        "Moksha",
+        "Garuda Purana",
+        "Feinstofflicher Leib",
+        "Atman",
+        "Brahman",
+        "Preta",
+        "Linga Sharira",
+        "Pindas"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q1-1",
+          "type": "multipleChoice",
+          "question": "Was bestimmt vor allem den Weg einer Seele nach dem Tod im Hinduismus?",
+          "options": [
+            "Nur das Karma",
+            "Nur die Rituale der Hinterbliebenen",
+            "Karma, Bewusstsein im Augenblick des Todes und die Rituale der Hinterbliebenen",
+            "Der im Leben angesammelte Reichtum"
+          ],
+          "correctAnswer": "Karma, Bewusstsein im Augenblick des Todes und die Rituale der Hinterbliebenen",
+          "explanation": "Am Tod hängt der Weg der Seele von mehreren Faktoren ab: dem über viele Leben angesammelten Karma, dem Bewusstsein im Augenblick des Todes und den Ritualen der Hinterbliebenen."
+        },
+        {
+          "id": "hinduism-q1-2",
+          "type": "trueFalse",
+          "question": "In der hinduistischen Kosmologie sind einzelne Seelen dauerhafte, unveränderliche Wesen, getrennt von Brahman.",
+          "correctAnswer": "false",
+          "explanation": "Die hinduistische Kosmologie stellt einzelne Seelen als Wellen dar, die vorübergehend entstehen, bevor sie in das Ganze zurückfließen. Sie sind also nicht dauerhaft und stehen in Verbindung mit Brahman."
+        },
+        {
+          "id": "hinduism-q1-3",
+          "type": "multipleChoice",
+          "question": "Was ist laut dem Garuda Purana der Zweck der dreizehntägigen Übergangszeit nach dem Tod?",
+          "options": [
+            "Dass die Seele sofort Moksha erlangt",
+            "Dass die Seele aus Gaben einen feinstofflichen Leib aufbaut",
+            "Dass Yama die Seele sofort richtet",
+            "Dass die Seele in ein ewiges Paradies eingeht"
+          ],
+          "correctAnswer": "Dass die Seele aus Gaben einen feinstofflichen Leib aufbaut",
+          "explanation": "Das Garuda Purana beschreibt eine dreizehntägige Übergangszeit, in der die Seele aus den Gaben der Angehörigen einen feinstofflichen Leib aufbaut, der ihre Reise erleichtert."
+        },
+        {
+          "id": "hinduism-q1-4",
+          "type": "trueFalse",
+          "question": "Der Tod gilt im Hinduismus als vollständige Vernichtung der Seele.",
+          "correctAnswer": "false",
+          "explanation": "Der Tod ist in diesem Zusammenhang keine Vernichtung, sondern ein grundlegender Übergang, ein Abstreifen des physischen Körpers, der der Seele erlaubt, ihre Reise fortzusetzen."
+        },
+        {
+          "id": "hinduism-q1-5",
+          "type": "multipleChoice",
+          "question": "Was sind 'Pindas' in hinduistischen Totenritualen?",
+          "options": [
+            "Heilige Mantras",
+            "Den Verstorbenen dargebrachte Reisbällchen",
+            "Scheiterhaufen",
+            "Heiliges Wasser"
+          ],
+          "correctAnswer": "Den Verstorbenen dargebrachte Reisbällchen",
+          "explanation": "In dieser Zeit baut die Seele aus Gaben wie Pindas (Reisbällchen) und Wasser einen neuen feinstofflichen Leib auf."
+        },
+        {
+          "id": "hinduism-q1-6",
+          "type": "trueFalse",
+          "question": "Die Seele (Atman) gilt als vorübergehende Welle, die aus dem Ozean des Bewusstseins (Brahman) entsteht.",
+          "correctAnswer": "true",
+          "explanation": "Die hinduistische Kosmologie versteht das Dasein als unendlichen Ozean des Bewusstseins (Brahman), aus dem einzelne Seelen (Atman) als vorübergehende, eigenständige Wellen entstehen."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-yamas-court",
+      "title": "Yamas Gericht und die kosmische Prüfung des Dharma",
+      "order": 2,
+      "content": "Yama, der als Vaivasvata verehrt wird und ein Sohn der Sonne Surya ist, trägt den ehrwürdigen und gewaltigen Titel des ersten sterblichen Wesens, das den Weg ins Jenseits beschritt. Diese einzigartige Reise verlieh ihm das tiefe Wissen über Tod und Wiedergeburt und machte ihn zum rechtmäßigen Herrscher über die Verstorbenen. In seinem strengen Gericht innerhalb von Yamaloka, dem Reich der Toten, wird Yama von seinem gewissenhaften Buchhalter Chitragupta unterstützt. Chitragupta trägt die gewaltige Verantwortung, vollkommene kosmische Aufzeichnungen zu führen, die als 'Akasha-Chronik' oder 'Chitraguptas Buch' bekannt sind und jede einzelne Handlung, jeden Gedanken und jedes Wort (Karma) aller Wesen während ihrer gesamten Existenz verzeichnen. Nach dem Tod begibt sich die Seele auf eine gefährliche Reise nach Yamaloka, die oft als voller Herausforderungen dargestellt wird. Eines der berühmtesten Hindernisse ist der Vaitarani, ein furchterregender Fluss aus Blut, Eiter und Unrat, in dem es von Raubtieren wimmelt. Tugendhafte Seelen, deren Karma-Buch rein ist, überqueren ihn angeblich mit bemerkenswerter Leichtigkeit, oft mit Hilfe göttlicher Führer oder indem sie sich in Vögel verwandeln, um darüberzufliegen. Die Sünder dagegen kämpfen sich gewaltig ab, gehen oft unter oder werden von den Bewohnern des Flusses gequält, ihre Reise ist ein direkter Spiegel ihrer angesammelten Verfehlungen. Im Gericht Yamas erwartet die Seele ein unparteiisches Urteil. Dort wird ihr der 'Spiegel der Wahrheit' (Dharma-darshana) vorgehalten, ein mystisches Artefakt, das das gesamte vergangene Leben der Seele makellos widerspiegelt, jeden Gedanken, jedes geheime Verlangen und jede Handlung enthüllt und alle Selbsttäuschung entfernt. Diese kosmische Prüfung erfolgt mit vollkommener Gerechtigkeit, frei von Vorurteil und Gefühl. Auf Grundlage dieses umfassenden und unveränderlichen Verzeichnisses und der Selbsterkenntnis, die der Spiegel auslöst, wird das weitere Ziel der Seele im kunstvollen Gewebe des Samsara genau bestimmt. Dieses Ziel kann von einem vorübergehenden Aufenthalt in Svarga (Himmelsreichen) oder Naraka (Höllenreichen) bis zur sofortigen Wiedergeburt in eine neue irdische Gestalt reichen, und alles richtet sich nach dem genauen Gleichgewicht von karmischem Verdienst und Schuld.",
+      "keyTerms": [
+        "Yama",
+        "Chitragupta",
+        "Yamaloka",
+        "Vaitarani-Fluss",
+        "Spiegel der Wahrheit (Dharma-darshana)",
+        "Akasha-Chronik",
+        "Karma",
+        "Dharma"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q2-1",
+          "type": "multipleChoice",
+          "question": "Wer ist der gewissenhafte Buchhalter, der in Yamas Gericht die vollkommenen kosmischen Aufzeichnungen führt?",
+          "options": [
+            "Yama selbst",
+            "Chitragupta",
+            "Indra",
+            "Brahma"
+          ],
+          "correctAnswer": "Chitragupta",
+          "explanation": "Yama leitet das Gericht über die Toten zusammen mit seinem Buchhalter Chitragupta, der das vollständige Verzeichnis im kosmischen Buch führt."
+        },
+        {
+          "id": "hinduism-q2-2",
+          "type": "trueFalse",
+          "question": "Der Fluss Vaitarani ist für alle Seelen unabhängig von ihren früheren Taten leicht zu überqueren.",
+          "correctAnswer": "false",
+          "explanation": "Tugendhafte Seelen überqueren den Vaitarani leicht, Sünder dagegen kämpfen sich durch Blut und Eiter, was die direkte karmische Folge zeigt."
+        },
+        {
+          "id": "hinduism-q2-3",
+          "type": "multipleChoice",
+          "question": "Wofür dient der 'Spiegel der Wahrheit' (Dharma-darshana) in Yamas Gericht?",
+          "options": [
+            "Um künftige Leben zu zeigen",
+            "Um der Seele ihr vergangenes Leben, jeden Gedanken und jeden geheimen Wunsch zu zeigen",
+            "Um den Verstorbenen Wünsche zu erfüllen",
+            "Um zu bestimmen, wer ewiges Leben verdient"
+          ],
+          "correctAnswer": "Um der Seele ihr vergangenes Leben, jeden Gedanken und jeden geheimen Wunsch zu zeigen",
+          "explanation": "Im Gericht Yamas erlebt die Seele ihr ganzes Leben im Spiegel der Wahrheit, in dem jeder Gedanke und jeder geheime Wunsch offenbar wird."
+        },
+        {
+          "id": "hinduism-q2-4",
+          "type": "trueFalse",
+          "question": "Yama war das erste sterbliche Wesen, das den Weg ins Jenseits beschritt.",
+          "correctAnswer": "true",
+          "explanation": "Yama, der als Vaivasvata verehrt wird und ein Sohn der Sonne Surya ist, trägt den Titel des ersten sterblichen Wesens, das den Weg ins Jenseits beschritt."
+        },
+        {
+          "id": "hinduism-q2-5",
+          "type": "multipleChoice",
+          "question": "Was geschieht mit tugendhaften Seelen beim Überqueren des Vaitarani?",
+          "options": [
+            "Sie kämpfen sich gewaltig ab",
+            "Sie ertrinken im Fluss",
+            "Sie überqueren ihn mit Leichtigkeit, oft mit Hilfe oder als Vögel",
+            "Sie müssen auf das Urteil warten"
+          ],
+          "correctAnswer": "Sie überqueren ihn mit Leichtigkeit, oft mit Hilfe oder als Vögel",
+          "explanation": "Tugendhafte Seelen, deren Karma-Buch rein ist, überqueren den Fluss mit bemerkenswerter Leichtigkeit, oft mit Hilfe göttlicher Führer oder indem sie sich in Vögel verwandeln."
+        },
+        {
+          "id": "hinduism-q2-6",
+          "type": "trueFalse",
+          "question": "Chitraguptas Aufzeichnungen können nach dem Niederschreiben verändert oder überarbeitet werden.",
+          "correctAnswer": "false",
+          "explanation": "Auf Grundlage dieses umfassenden und unveränderlichen Verzeichnisses wird das weitere Ziel der Seele im Samsara genau bestimmt."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-svarga-naraka",
+      "title": "Svarga und Naraka: Vorübergehende Reiche karmischer Vergeltung",
+      "order": 3,
+      "content": "Im Hinduismus sind Svarga (Himmelsreiche) und Naraka (Höllenreiche) keine ewigen Bestimmungsorte, sondern vorübergehende Aufenthaltsorte, gleichsam kosmische Wartesäle oder Läuterungsstätten, an denen die Seelen die angemessenen Folgen ihres guten oder schlechten Karmas erfahren. Svarga umfasst mehrere Stufen des Paradieses, die jeweils immer feinere und erhabenere Erfahrungen bieten, die dem angesammelten geistigen Verdienst entsprechen. Das bekannteste ist der Himmel Indras (Indraloka oder Svargaloka), ein Reich grenzenloser sinnlicher Freuden, göttlicher Musik, himmlischer Nymphen (Apsaras) und reichlicher Genüsse, das jenen vorbehalten ist, die gute Werke vollbracht, Almosen gegeben und dem Dharma gefolgt sind. Höhere Reiche wie Mahar-loka, Jana-loka, Tapo-loka und schließlich Brahmaloka (der Wohnsitz des Gottes Brahma) bieten immer feinere und geistigere Freuden und gipfeln in der Möglichkeit, in der Nähe des Schöpfers zu wohnen und unermesslichen Frieden und Erkenntnis zu erfahren. Ein entscheidender Aspekt der hinduistischen Eschatologie ist jedoch, dass auch diese seligen Zustände vergänglich sind. Die Seelen bleiben in Svarga nur so lange, bis ihr angesammeltes positives Verdienst (Punya) völlig aufgebraucht ist. Sobald sich das karmische Gleichgewicht neigt, steigen sie hinab, oft um auf der Erde oder sogar in niederen Reichen wiedergeboren zu werden, was die zyklische Natur des Daseins widerspiegelt. Naraka dagegen umfasst achtundzwanzig verschiedene Höllen, die jeweils genau auf bestimmte Sünden zugeschnitten sind und so eine präzise und gerechte Folge für unterschiedliche Vergehen sicherstellen. Kumbhipaka zum Beispiel ist eine gefürchtete Hölle für jene, die äußerste Grausamkeit begingen, etwa Tiere lebendig kochten, wobei die Seelen selbst in Öl gesotten werden. Andere Narakas sind Raurava für Lügner, Maharaurava für selbstsüchtige Menschen, Tamisra für jene, die den Reichtum anderer stahlen, und Andhatamisra für betrügerische Menschen. Diese Höllen sind keine Orte ewiger Verdammnis im abrahamitischen Sinn, sondern eher Besserungsanstalten, in denen die Seelen intensives Leid erdulden, um sich von negativen karmischen Schulden zu reinigen. Dauer und Intensität des Leidens in jeder Naraka stehen in direktem Verhältnis zur Schwere der begangenen Vergehen. Ist das negative Karma (Papa) gesühnt, wird die Seele aus der Naraka entlassen und in der Regel in ein neues irdisches Dasein wiedergeboren, oft unter ungünstigeren Umständen, um ihre karmische Reise fortzusetzen. Sowohl Svarga als auch Naraka dienen als wirksame Abschreckung vor unrechtem Verhalten und als Ansporn zu tugendhaftem Leben und betonen das unausweichliche Gesetz des Karma.",
+      "keyTerms": [
+        "Svarga",
+        "Naraka",
+        "Himmel Indras (Indraloka)",
+        "Brahmaloka",
+        "Kumbhipaka",
+        "Vorübergehende Höllen",
+        "Karmische Schuld",
+        "Punya",
+        "Papa",
+        "Apsaras",
+        "Mahar-loka",
+        "Jana-loka",
+        "Tapo-loka",
+        "Raurava",
+        "Maharaurava",
+        "Tamisra",
+        "Andhatamisra"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q3-1",
+          "type": "multipleChoice",
+          "question": "Sind die Paradiese von Svarga im Hinduismus ewige Bestimmungsorte?",
+          "options": [
+            "Ja, immer",
+            "Nein, sie enden, wenn das angesammelte Verdienst aufgebraucht ist",
+            "Nur für die tugendhaftesten Seelen",
+            "Nur in Brahmaloka"
+          ],
+          "correctAnswer": "Nein, sie enden, wenn das angesammelte Verdienst aufgebraucht ist",
+          "explanation": "Auch diese seligen Zustände (Svarga) enden, sobald das Verdienst aufgebraucht ist, was ihre vorübergehende Natur zeigt."
+        },
+        {
+          "id": "hinduism-q3-2",
+          "type": "trueFalse",
+          "question": "Die hinduistischen Höllen (Naraka) sind ewige Orte der Verdammnis, an denen Seelen für immer bleiben.",
+          "correctAnswer": "false",
+          "explanation": "Naraka-Höllen sind vorübergehend und dauern nur so lange, bis die karmischen Schulden beglichen sind. Sie dienen der Läuterung und sind keine ewige Verdammnis."
+        },
+        {
+          "id": "hinduism-q3-3",
+          "type": "multipleChoice",
+          "question": "Für welche bestimmte Sünde ist die Naraka Kumbhipaka vorgesehen?",
+          "options": [
+            "Lügen",
+            "Stehlen",
+            "Das lebendige Kochen von Tieren",
+            "Selbstsucht"
+          ],
+          "correctAnswer": "Das lebendige Kochen von Tieren",
+          "explanation": "Naraka umfasst achtundzwanzig Höllen, die jeweils auf bestimmte Sünden zugeschnitten sind, etwa Kumbhipaka für jene, die Tiere lebendig kochten."
+        },
+        {
+          "id": "hinduism-q3-4",
+          "type": "multipleChoice",
+          "question": "Was geschieht mit einer Seele, nachdem ihr negatives Karma in der Naraka gesühnt ist?",
+          "options": [
+            "Sie erlangt sofort Moksha",
+            "Sie wird in ein neues irdisches Dasein wiedergeboren",
+            "Sie bleibt für immer in der Naraka",
+            "Sie wird zu einer Gottheit"
+          ],
+          "correctAnswer": "Sie wird in ein neues irdisches Dasein wiedergeboren",
+          "explanation": "Ist das negative Karma (Papa) gesühnt, wird die Seele aus der Naraka entlassen und in der Regel in ein neues irdisches Dasein wiedergeboren."
+        },
+        {
+          "id": "hinduism-q3-5",
+          "type": "trueFalse",
+          "question": "Der Himmel Indras (Indraloka) ist das höchste Reich innerhalb von Svarga.",
+          "correctAnswer": "false",
+          "explanation": "Höhere Reiche wie Mahar-loka, Jana-loka, Tapo-loka und schließlich Brahmaloka (der Wohnsitz des Gottes Brahma) bieten immer feinere und geistigere Freuden."
+        },
+        {
+          "id": "hinduism-q3-6",
+          "type": "multipleChoice",
+          "question": "Wie viele verschiedene Höllen werden in Naraka beschrieben?",
+          "options": [
+            "Sieben",
+            "Vierzehn",
+            "Achtundzwanzig",
+            "Neunundvierzig"
+          ],
+          "correctAnswer": "Achtundzwanzig",
+          "explanation": "Naraka umfasst achtundzwanzig verschiedene Höllen, die jeweils genau auf bestimmte Sünden zugeschnitten sind."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-reincarnation",
+      "title": "Wiedergeburt und Pretas: Das Rad der Geburt und die hungrigen Geister",
+      "order": 4,
+      "content": "Die große Mehrheit der Seelen im Hinduismus verweilt nicht lange in Zwischenreichen, sondern wird fast unmittelbar wiedergeboren. Dieser Vorgang wird vom tiefen Einfluss des Karma bestimmt und vor allem vom Bewusstseinszustand im genauen Augenblick des Todes. Wie die Bhagavad Gita (Kapitel 8, Vers 6) darlegt, ist der entscheidende Faktor für die nächste Geburt der Seinszustand oder der Gedanke, an den man sich beim Verlassen des Körpers erinnert: 'Welchen Zustand des Seins jemand im Augenblick des Verlassens des Körpers vor Augen hat, den wird er gewiss erreichen.' Das bedeutet, dass tief verwurzelte Wünsche, Anhaftungen und die vorherrschende geistige Haltung am Lebensende die Bedingungen der nächsten Verkörperung unmittelbar prägen. Wenn etwa der Geist eines Sterbenden ganz in Gedanken an Gott oder geistige Befreiung versunken ist, wird er wahrscheinlich göttliche Reiche oder eine geistig förderlichere Geburt erreichen. Umgekehrt können starke irdische Anhaftungen, unerfüllte Wünsche oder negative Gefühle zur Wiedergeburt unter ähnlichen, oft schwierigen Umständen führen. Der Kreislauf der Wiedergeburt umfasst eine erstaunliche Vielfalt von Formen, die oft mit 8,4 Millionen Arten (Yoni) angegeben wird, von leblosen Dingen und Pflanzen über Tiere und Menschen bis zu verschiedenen göttlichen Wesen. Innerhalb dieser gewaltigen Ordnung gilt die menschliche Geburt als außergewöhnlich selten und höchst kostbar. Nur ein menschlicher Leib besitzt die einzigartige Fähigkeit zur Selbstwahrnehmung, zur ethischen Unterscheidung (Viveka) sowie die intellektuellen und geistigen Fähigkeiten, um den Dharma (rechtschaffenes Verhalten) zu begreifen, geistige Übungen (Sadhana) zu betreiben und schließlich Moksha (Befreiung) zu erlangen. Eine menschliche Geburt an rein materialistische oder niedere Bestrebungen zu verschwenden, gilt als tiefe Tragödie. Seelen können durch andauernde Tugend, selbstlose Handlungen und geistige Hingabe zu göttlichem Status aufsteigen. Sie können aber auch durch äußerste Unwissenheit (Avidya), Trägheit oder wiederholte Taten des Adharma (Unrechts) in niedere Verkörperungen fallen, etwa als Tiere oder sogar Pflanzen. Ein besonders bedrückender und herausfordernder Zustand der Wiedergeburt ist der der Pretas, der hungrigen Geister. Diese Wesen leben in einem Zwielichtreich, ständig gequält von qualvollem Hunger und Durst. Sie werden oft mit grotesken Gestalten dargestellt: nadeldünnen Hälsen, die das Schlucken verhindern, und gewaltigen, aufgeblähten Bäuchen, die nie gefüllt werden können, was ihre unstillbaren Begierden und ihre endlose Frustration symbolisiert. Die karmischen Ursachen für eine Wiedergeburt als Preta entspringen typischerweise äußerster Gier, Geiz und Knauserigkeit sowie dem Versäumnis, die richtigen Totenriten zu vollziehen oder dem Verstorbenen Nahrung zu opfern. Ihr Leid ist eine eindringliche Mahnung an die Folgen übermäßiger Anhaftung und Selbstsucht. Doch das Leid der Pretas kann manchmal durch bestimmte Rituale der Lebenden gelindert werden, etwa durch das Darbringen von Wasser, Nahrung oder wohltätige Taten, die Verdienst übertragen und diesen bedrängten Seelen helfen können, von ihrer Qual erlöst zu werden.",
+      "keyTerms": [
+        "Reinkarnation",
+        "Bhagavad Gita",
+        "Menschliche Geburt",
+        "Pretas",
+        "Karma",
+        "Moksha",
+        "Yoni",
+        "Viveka",
+        "Dharma",
+        "Adharma",
+        "Avidya",
+        "Sadhana",
+        "Feinstofflicher Leib"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q4-1",
+          "type": "multipleChoice",
+          "question": "Was bestimmt nach der Bhagavad Gita vor allem die Wiedergeburt eines Sterbenden?",
+          "options": [
+            "Sein Vermögen",
+            "Sein gesellschaftlicher Rang",
+            "Der Seinszustand, an den er sich beim Verlassen des Körpers erinnert",
+            "Seine körperliche Kraft"
+          ],
+          "correctAnswer": "Der Seinszustand, an den er sich beim Verlassen des Körpers erinnert",
+          "explanation": "Die Bhagavad Gita beschreibt, dass das Bewusstsein im Tod die Wiedergeburt bestimmt: 'Welchen Zustand des Seins jemand im Augenblick des Verlassens des Körpers vor Augen hat, den wird er gewiss erreichen.'"
+        },
+        {
+          "id": "hinduism-q4-2",
+          "type": "trueFalse",
+          "question": "Menschliche Geburt gilt im Hinduismus nicht als besonders kostbar, da Befreiung in jeder Form möglich ist.",
+          "correctAnswer": "false",
+          "explanation": "Menschliche Geburt ist kostbar, denn nur in menschlicher Gestalt kann man aufgrund der einzigartigen geistigen Verständnisfähigkeit Befreiung erreichen."
+        },
+        {
+          "id": "hinduism-q4-3",
+          "type": "multipleChoice",
+          "question": "Was ist eine übliche karmische Ursache dafür, dass eine Seele zum 'Preta' oder hungrigen Geist wird?",
+          "options": [
+            "Äußerste Großzügigkeit und Selbstlosigkeit",
+            "Äußerste Gier, Geiz oder unzureichende Riten der Angehörigen",
+            "Gute Taten und Hingabe",
+            "Das Erreichen hoher geistiger Erleuchtung"
+          ],
+          "correctAnswer": "Äußerste Gier, Geiz oder unzureichende Riten der Angehörigen",
+          "explanation": "Pretas entstehen durch äußerste Gier, falsche Rede oder das Versäumnis der Angehörigen, die richtigen Riten zu vollziehen, was zu ständigem Hunger und Durst führt."
+        },
+        {
+          "id": "hinduism-q4-4",
+          "type": "trueFalse",
+          "question": "Das Leid der Pretas ist ewig und durch keine Mittel zu lindern.",
+          "correctAnswer": "false",
+          "explanation": "Das Leid der Pretas kann manchmal durch bestimmte Rituale der Lebenden gelindert werden, etwa durch das Darbringen von Wasser, Nahrung oder wohltätige Taten."
+        },
+        {
+          "id": "hinduism-q4-5",
+          "type": "multipleChoice",
+          "question": "Wie viele Arten (Yoni) kann eine Seele als Wiedergeburt annehmen?",
+          "options": [
+            "108 Tausend",
+            "1,2 Millionen",
+            "8,4 Millionen",
+            "84 Millionen"
+          ],
+          "correctAnswer": "8,4 Millionen",
+          "explanation": "Der Kreislauf der Wiedergeburt umfasst eine erstaunliche Vielfalt von Formen, die oft mit 8,4 Millionen Arten (Yoni) angegeben wird."
+        },
+        {
+          "id": "hinduism-q4-6",
+          "type": "trueFalse",
+          "question": "Nur Menschen können geistiges Verständnis und Unterscheidungskraft (Viveka) entwickeln.",
+          "correctAnswer": "true",
+          "explanation": "Nur ein menschlicher Leib besitzt die einzigartige Fähigkeit zur Selbstwahrnehmung, zur ethischen Unterscheidung (Viveka) und zum Begreifen des Dharma."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-moksha",
+      "title": "Moksha: Die letzte Befreiung und die Wege zur Einheit",
+      "order": 5,
+      "content": "Jenseits der endlosen Kreisläufe von Geburt, Tod und Wiedergeburt, dem unerbittlichen Rad des Samsara, wartet Moksha, die letzte Befreiung im Hinduismus. Moksha ist nicht bloß ein Ende des Leidens oder eine vorübergehende Flucht aus den niederen Reichen. Es ist eine tiefgreifende und vollkommene Freiheit vom Mechanismus der Wiedergeburt selbst und bedeutet die dauerhafte Loslösung der Seele von der materiellen Welt. Im Kern bedeutet Moksha, dass die einzelne Seele (Atman) ihre wahre, ewige Natur als eins mit Brahman, dem universellen Bewusstsein oder der letzten Wirklichkeit, vollständig erkennt. Diese Erkenntnis wird oft in schönen Bildern beschrieben: Es ist nicht die Auslöschung des einzelnen 'Tropfens' des Bewusstseins, sondern seine Ausweitung und die Wiederentdeckung, dass er im Grunde immer der unendliche 'Ozean' Brahman war. Es ist das Abstreifen aller Täuschungen (Maya) und das Überschreiten der Gegensätze. Verschiedene spirituelle Disziplinen und philosophische Schulen innerhalb des Hinduismus bieten unterschiedliche, dennoch miteinander verbundene Wege (Yogas), um diesen höchsten Zustand der Befreiung zu erreichen. Die vier Hauptwege sind: \n\n1.  **Jnana Yoga (Der Weg der Erkenntnis):** Dieser Weg betont die geistige Unterscheidungskraft und das gründliche Studium der heiligen Texte (Veden, Upanishaden), um spirituelle Weisheit (Jnana) zu erlangen und die nicht-duale Natur der Wirklichkeit zu verwirklichen. Er umfasst tiefe Selbstbesinnung, Meditation und philosophische Untersuchung, um das Ewige (Atman/Brahman) vom Vergänglichen (Maya) zu unterscheiden.\n2.  **Bhakti Yoga (Der Weg der Hingabe):** Für jene, die zu gefühlvollem und hingebungsvollem Ausdruck neigen, umfasst Bhakti Yoga das Entfalten intensiver Liebe, Hingabe und unerschütterlicher Ergebenheit gegenüber einer persönlichen Gottheit (Ishta-Devata) in einer ihrer Gestalten (etwa Vishnu, Shiva oder Devi). Durch selbstlosen Dienst, Chanten (Kirtan), Gebet und Rituale sucht der Gläubige aus reiner Liebe mit dem Göttlichen zu verschmelzen.\n3.  **Karma Yoga (Der Weg des Handelns):** Dieser Weg konzentriert sich darauf, die eigenen Pflichten (Dharma) und Handlungen (Karma) in der Welt auszuführen, ohne an deren Früchte oder Ergebnisse gebunden zu sein. Er lehrt selbstlosen Dienst, Handeln mit Hingabe und Geschick sowie das Darbringen aller Handlungen als Opfer an das Göttliche, wodurch das Ego gereinigt und die Anhäufung karmischer Wirkungen durchbrochen wird.\n4.  **Raja Yoga (Der königliche Weg der Meditation):** Oft mit den Yoga-Sutras des Patanjali verbunden, ist Raja Yoga ein systematischer Weg, Geist und Sinne durch den Ashtanga-Yoga (acht Glieder) zu beherrschen. Dazu gehören ethische Enthaltungen (Yamas), Übungen der Selbstzucht (Niyamas), Körperhaltungen (Asanas), Atemkontrolle (Pranayama), Rückzug der Sinne (Pratyahara), Konzentration (Dharana), Meditation (Dhyana) und schließlich das Versinken in höheres Bewusstsein (Samadhi). \n\nMit dem Erreichen von Moksha existiert die Seele in einem Zustand ewiger Seligkeit, Bewusstheit und Wahrheit, der oft als *sat-chit-ananda* (Sein-Bewusstsein-Seligkeit) beschrieben wird. Dieser bedingungslose Zustand ist durch vollkommenen Frieden, Freiheit von allem Leid und ein tiefes Gefühl der Einheit mit dem Absoluten gekennzeichnet. Er bedeutet das endgültige Ende der mühsamen Reise durch das Samsara und die Rückkehr zur innersten göttlichen Natur der Seele.",
+      "keyTerms": [
+        "Moksha",
+        "Brahman",
+        "Atman",
+        "Jnana Yoga",
+        "Bhakti Yoga",
+        "Karma Yoga",
+        "Raja Yoga",
+        "Sat-chit-ananda",
+        "Samsara",
+        "Maya",
+        "Veden",
+        "Upanishaden",
+        "Ishta-Devata",
+        "Dharma",
+        "Patanjalis Yoga-Sutras",
+        "Ashtanga-Yoga",
+        "Samadhi"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q5-1",
+          "type": "multipleChoice",
+          "question": "Was ist Moksha im Hinduismus?",
+          "options": [
+            "Ewiges Leid",
+            "Befreiung von der Wiedergeburt und Erkenntnis der Einheit mit Brahman",
+            "Vorübergehendes Paradies für gute Taten",
+            "Wiedergeburt in eine höhere Tierform"
+          ],
+          "correctAnswer": "Befreiung von der Wiedergeburt und Erkenntnis der Einheit mit Brahman",
+          "explanation": "Jenseits aller Kreisläufe wartet Moksha, die Befreiung selbst, in der die einzelne Seele ihre wahre Natur als eins mit Brahman erkennt."
+        },
+        {
+          "id": "hinduism-q5-2",
+          "type": "trueFalse",
+          "question": "Moksha gilt als Auslöschung der einzelnen Seele.",
+          "correctAnswer": "false",
+          "explanation": "Moksha ist keine Auslöschung, sondern eine Ausweitung: Der Tropfen entdeckt, dass er immer der Ozean war."
+        },
+        {
+          "id": "hinduism-q5-3",
+          "type": "multipleChoice",
+          "question": "Welcher der folgenden Wege gehört NICHT zu den primären Wegen (Yogas) zur Befreiung?",
+          "options": [
+            "Jnana Yoga (Weg der Erkenntnis)",
+            "Bhakti Yoga (Weg der Hingabe)",
+            "Loka Yoga (Weg der materiellen Anhäufung)",
+            "Karma Yoga (Weg des Handelns)"
+          ],
+          "correctAnswer": "Loka Yoga (Weg der materiellen Anhäufung)",
+          "explanation": "Verschiedene Wege führen zur Moksha: Erkenntnis (Jnana), Hingabe (Bhakti), Handeln (Karma) oder Meditation (Raja)."
+        },
+        {
+          "id": "hinduism-q5-4",
+          "type": "multipleChoice",
+          "question": "Welcher Zustand wird beim Erreichen von Moksha als 'Sein-Bewusstsein-Seligkeit' beschrieben?",
+          "options": [
+            "Dukkha",
+            "Samsara",
+            "Sat-chit-ananda",
+            "Nirwana"
+          ],
+          "correctAnswer": "Sat-chit-ananda",
+          "explanation": "Nach dem Erreichen entkommt die Seele der Wiedergeburt für immer und existiert in sat-chit-ananda: Sein, Bewusstsein, Seligkeit."
+        },
+        {
+          "id": "hinduism-q5-5",
+          "type": "trueFalse",
+          "question": "Karma Yoga bedeutet, Handlungen mit Anhaftung an deren Früchte auszuführen.",
+          "correctAnswer": "false",
+          "explanation": "Karma Yoga (Der Weg des Handelns): Dieser Weg konzentriert sich darauf, Pflichten und Handlungen ohne Anhaftung an die Früchte oder Ergebnisse auszuführen."
+        },
+        {
+          "id": "hinduism-q5-6",
+          "type": "multipleChoice",
+          "question": "Welcher Yoga-Weg betont geistige Unterscheidungskraft und das Studium heiliger Texte?",
+          "options": [
+            "Bhakti Yoga",
+            "Karma Yoga",
+            "Jnana Yoga",
+            "Raja Yoga"
+          ],
+          "correctAnswer": "Jnana Yoga",
+          "explanation": "Jnana Yoga (Der Weg der Erkenntnis): Dieser Weg betont geistige Unterscheidungskraft und das gründliche Studium heiliger Texte (Veden, Upanishaden), um spirituelle Weisheit zu erlangen."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-death-rituals",
+      "title": "Hinduistische Totenriten: Den Übergang der Seele begleiten",
+      "order": 6,
+      "content": "Die hinduistischen Totenriten (Antyesti) sind aufwendige und tief bedeutsame Zeremonien, die die verstorbene Seele beim Übergang vom irdischen Reich zu ihrem nächsten Bestimmungsort unterstützen und den trauernden Angehörigen Trost und Abschluss schenken sollen. Diese Riten wurzeln in alten Schriften wie den Veden und den Puranas und unterscheiden sich in Indien regional. Das wichtigste Ritual ist die Einäscherung (Agnisanskara), denn das Feuer gilt als Reiniger und als Bote zu den Göttern. Der Leichnam wird auf einen Scheiterhaufen gelegt, meist nahe einem Fluss, und der älteste Sohn entzündet den Scheiterhaufen in der Regel. Während der Einäscherung werden Opfergaben wie Ghee (geklärte Butter), Sandelholz und andere aromatische Stoffe dargebracht. Man glaubt, dass die Einäscherung die Seele von ihren körperlichen Bindungen löst, sie daran hindert, als Geist (Preta) zurückzubleiben, und ihre Reise erleichtert. Nach der Einäscherung werden die Aschen gesammelt und häufig in heiligen Flüssen versenkt, vor allem im Ganges, von dem man glaubt, dass er Sünden reinigt und ein günstiges Jenseits sichert. Ein entscheidender Teil der Riten nach der Einäscherung sind die Shraddha-Zeremonien. Sie werden regelmäßig vollzogen, etwa am zehnten und dreizehnten Tag, monatlich und jährlich, von den überlebenden Angehörigen, besonders den männlichen Nachkommen. Während des Shraddha werden den Ahnen (Pitrs) Pindas (mit Sesam und anderen Zutaten vermischte Reisbällchen) dargebracht. Man glaubt, diese Gaben nähren den feinstofflichen Leib des Verstorbenen während seines Übergangs durch den Preta-Zustand und helfen ihm, als Ahne im Reich der Ahnen (Pitru Loka) einen höheren, entwickelteren Zustand zu erreichen oder seine Wiedergeburt zu ermöglichen. Die korrekte Durchführung dieser Riten gilt als lebenswichtig, denn Fehlen oder unsachgemäße Ausführung können dazu führen, dass die Seele als ruheloser Preta zurückbleibt und nicht weiterziehen kann. Diese Riten erfüllen nicht nur familiäre Pflichten, sondern spiegeln auch das hinduistische Verständnis von der Verflechtung allen Lebens und dem fortwährenden Kreislauf von Ursache und Wirkung wider, selbst nach dem Tod.",
+      "keyTerms": [
+        "Antyesti",
+        "Agnisanskara",
+        "Einäscherung",
+        "Shraddha",
+        "Pindas",
+        "Pitrs",
+        "Pitru Loka",
+        "Preta",
+        "Ganges",
+        "Veden",
+        "Puranas"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "hinduism-q6-1",
+          "type": "multipleChoice",
+          "question": "Welche Form der Bestattung ist in hinduistischen Totenriten vorrangig?",
+          "options": [
+            "Erdbestattung",
+            "Einbalsamierung",
+            "Einäscherung",
+            "Mumifizierung"
+          ],
+          "correctAnswer": "Einäscherung",
+          "explanation": "Das wichtigste Ritual ist die Einäscherung (Agnisanskara), denn Feuer gilt als Reiniger und als Bote zu den Göttern."
+        },
+        {
+          "id": "hinduism-q6-2",
+          "type": "trueFalse",
+          "question": "Hinduistische Totenriten dienen allein der Trauer um den Verstorbenen und haben keinen Einfluss auf die Reise der Seele.",
+          "correctAnswer": "false",
+          "explanation": "Die hinduistischen Totenriten (Antyesti) sind aufwendige Zeremonien, die die Seele beim Übergang zu ihrem nächsten Bestimmungsort unterstützen sollen."
+        },
+        {
+          "id": "hinduism-q6-3",
+          "type": "multipleChoice",
+          "question": "Was sind die 'Pindas', die bei den Shraddha-Zeremonien dargebracht werden?",
+          "options": [
+            "Eine Art Blume",
+            "Mit Sesam und anderen Zutaten vermischte Reisbällchen",
+            "Eine Form heiliger Musik",
+            "Kleidung für den Verstorbenen"
+          ],
+          "correctAnswer": "Mit Sesam und anderen Zutaten vermischte Reisbällchen",
+          "explanation": "Während des Shraddha werden den Ahnen (Pitrs) Pindas dargebracht, Reisbällchen, vermischt mit Sesam und anderen Zutaten."
+        },
+        {
+          "id": "hinduism-q6-4",
+          "type": "trueFalse",
+          "question": "Die Einäscherung soll verhindern, dass die Seele als Geist (Preta) zurückbleibt.",
+          "correctAnswer": "true",
+          "explanation": "Man glaubt, dass die Einäscherung die Seele von ihren körperlichen Bindungen löst und verhindert, dass sie als Geist (Preta) zurückbleibt."
+        },
+        {
+          "id": "hinduism-q6-5",
+          "type": "multipleChoice",
+          "question": "Wo werden die Totenaschen nach hinduistischer Tradition meist versenkt?",
+          "options": [
+            "Im Ozean",
+            "In heiligen Flüssen, besonders im Ganges",
+            "In Bergseen",
+            "Sie werden zu Hause aufbewahrt"
+          ],
+          "correctAnswer": "In heiligen Flüssen, besonders im Ganges",
+          "explanation": "Nach der Einäscherung werden die Aschen häufig in heiligen Flüssen versenkt, vor allem im Ganges, der Sünden reinigen und ein günstiges Jenseits sichern soll."
+        },
+        {
+          "id": "hinduism-q6-6",
+          "type": "trueFalse",
+          "question": "Eine unsachgemäße Durchführung der Totenriten hat keinen Einfluss auf die Reise der Seele.",
+          "correctAnswer": "false",
+          "explanation": "Die korrekte Durchführung ist lebenswichtig, denn Fehlen oder unsachgemäße Ausführung können die Seele als ruheloses Preta zurückhalten."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-ancestors-pitru-loka",
+      "title": "Ahnen und Pitru Loka: Das Reich der Verstorbenen",
+      "order": 7,
+      "content": "Im Hinduismus wird die Beziehung zu den Ahnen, den Pitrs, hoch verehrt, und sie bildet einen festen Bestandteil der Kosmologie des Lebens nach dem Tod. Die Pitrs sind nicht bloß verstorbene Verwandte, sondern gelten als vergöttlichte Wesen, die im Pitru Loka wohnen, dem Reich der Ahnen. Dieses Reich unterscheidet sich von Svarga (Himmel) und Naraka (Hölle) und dient als Zwischenaufenthalt für Seelen, die ihr irdisches Dasein vollendet, aber noch nicht Moksha erlangt oder eine unmittelbare Wiedergeburt erfahren haben. Seelen treten in der Regel nach der erfolgreichen Vollendung der Antyesti (Totenriten) und der ersten Shraddha-Zeremonien in das Pitru Loka ein, die ihnen helfen, den Zustand des Preta (hungrigen Geistes) zu überwinden. Im Pitru Loka setzen die Ahnen ihre Existenz fort, oft in feinstofflichen Leibern. Sie genießen die Früchte ihrer guten Taten auf Erden und warten auf ihre nächste Wiedergeburt. Sie gelten als wohlwollende Wesen, die ihren lebenden Nachkommen Segen schenken können. Umgekehrt kann die Vernachlässigung der gebührenden Verehrung und der Shraddha-Riten Kummer unter den Ahnen verursachen, was den Lebenden in der Familie Unglück bringen könnte. Die Ausführung von Tarpan (Wasserspende mit Sesam) und verschiedenen Shraddha-Zeremonien zu bestimmten Zeiten, etwa während des Pitru Paksha, einer den Ahnen gewidmeten Zeit von zwei Wochen, ist entscheidend. Man glaubt, dass diese Riten den Pitrs Nahrung, Frieden und geistige Erhebung schenken, ihr fortdauerndes Wohlergehen im Pitru Loka sichern und ihren Fortschritt zu einem höheren Zustand oder zur endgültigen Befreiung unterstützen. Diese fortwährende, wechselseitige Beziehung zwischen Lebenden und Toten zeugt vom tief verwurzelten Glauben an die Kontinuität der Familie über den physischen Tod hinaus und an den bleibenden Einfluss vergangener Generationen auf die Gegenwart.",
+      "keyTerms": [
+        "Pitrs",
+        "Pitru Loka",
+        "Ahnen",
+        "Shraddha",
+        "Antyesti",
+        "Preta",
+        "Tarpan",
+        "Pitru Paksha",
+        "Feinstofflicher Leib"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "hinduism-q7-1",
+          "type": "multipleChoice",
+          "question": "Was sind 'Pitrs' im Hinduismus?",
+          "options": [
+            "Dämonische Wesen",
+            "Vergöttlichte Ahnen, die in einem Ahnenreich leben",
+            "Neugeborene Seelen",
+            "Hinduistische Gottheiten"
+          ],
+          "correctAnswer": "Vergöttlichte Ahnen, die in einem Ahnenreich leben",
+          "explanation": "Pitrs sind nicht bloß verstorbene Verwandte, sondern gelten als vergöttlichte Wesen, die im Pitru Loka, dem Reich der Ahnen, leben."
+        },
+        {
+          "id": "hinduism-q7-2",
+          "type": "trueFalse",
+          "question": "Pitru Loka gilt im Hinduismus als endgültiges Ziel für alle Seelen.",
+          "correctAnswer": "false",
+          "explanation": "Pitru Loka ist ein Zwischenaufenthalt für Seelen, die ihr irdisches Dasein vollendet, aber noch nicht Moksha erlangt oder eine unmittelbare Wiedergeburt erfahren haben."
+        },
+        {
+          "id": "hinduism-q7-3",
+          "type": "multipleChoice",
+          "question": "Welchen Sinn hat die Durchführung von Shraddha-Zeremonien für die Ahnen?",
+          "options": [
+            "Sie für vergangene Sünden zu bestrafen",
+            "Ihnen Nahrung und geistige Erhebung zu schenken und ihren Fortschritt zu unterstützen",
+            "Sie ins Leben zurückzuholen",
+            "Sie vollständig zu vergessen"
+          ],
+          "correctAnswer": "Ihnen Nahrung und geistige Erhebung zu schenken und ihren Fortschritt zu unterstützen",
+          "explanation": "Tarpan und verschiedene Shraddha-Zeremonien zu bestimmten Zeiten, etwa während des Pitru Paksha, sollen den Pitrs Nahrung, Frieden und geistige Erhebung schenken und ihren Fortschritt unterstützen."
+        },
+        {
+          "id": "hinduism-q7-4",
+          "type": "trueFalse",
+          "question": "Die Vernachlässigung der Ahnen kann den lebenden Familienmitgliedern Unglück bringen.",
+          "correctAnswer": "true",
+          "explanation": "Umgekehrt kann die Vernachlässigung der gebührenden Verehrung und der Shraddha-Riten Kummer unter den Ahnen verursachen, was den Lebenden Unglück bringen kann."
+        },
+        {
+          "id": "hinduism-q7-5",
+          "type": "multipleChoice",
+          "question": "Was ist der 'Pitru Paksha' in der hinduistischen Tradition?",
+          "options": [
+            "Ein Fest für Kinder",
+            "Eine den Ahnen gewidmete Zeit von zwei Wochen",
+            "Ein Erntefest",
+            "Ein Neujahrsfest"
+          ],
+          "correctAnswer": "Eine den Ahnen gewidmete Zeit von zwei Wochen",
+          "explanation": "Der Pitru Paksha ist eine den Ahnen gewidmete Zeit von zwei Wochen, in der Tarpan und Shraddha-Zeremonien vollzogen werden."
+        },
+        {
+          "id": "hinduism-q7-6",
+          "type": "trueFalse",
+          "question": "Man glaubt, die Pitrs hätten ihre Reise vollendet und seien endgültig befreit.",
+          "correctAnswer": "false",
+          "explanation": "Das Pitru Loka unterscheidet sich von Svarga und Naraka und ist ein Zwischenaufenthalt. Moksha ist dort noch nicht erreicht."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "hinduism-mastery",
+    "title": "Hinduismus-Meisterschaftstest",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "hinduism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Wer leitet im Hinduismus zusammen mit seinem Buchhalter Chitragupta das Gericht über die Toten?",
+        "options": [
+          "Indra",
+          "Brahma",
+          "Yama",
+          "Vishnu"
+        ],
+        "correctAnswer": "Yama",
+        "explanation": "Yama, der erste Sterbliche, der den Weg ins Jenseits fand, leitet das Gericht über die Toten zusammen mit seinem Buchhalter Chitragupta."
+      },
+      {
+        "id": "hinduism-mt-q2",
+        "type": "trueFalse",
+        "question": "Hinduistische Höllen (Naraka) sind ewig und enden nie.",
+        "correctAnswer": "false",
+        "explanation": "Hinduistische Höllen sind vorübergehend und dauern nur, bis die karmischen Schulden beglichen sind."
+      },
+      {
+        "id": "hinduism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Welcher Faktor bestimmt nach der Bhagavad Gita im Hinduismus vor allem die Wiedergeburt?",
+        "options": [
+          "Körperliche Schönheit",
+          "Gesellschaftlicher Rang",
+          "Das Bewusstsein im Augenblick des Todes",
+          "Die Höhe des angesammelten Vermögens"
+        ],
+        "correctAnswer": "Das Bewusstsein im Augenblick des Todes",
+        "explanation": "Die Bhagavad Gita beschreibt, dass das Bewusstsein im Augenblick des Todes die Wiedergeburt bestimmt."
+      },
+      {
+        "id": "hinduism-mt-q4",
+        "type": "matching",
+        "question": "Ordne den hinduistischen Begriff seiner Beschreibung zu:",
+        "pairs": [
+          {
+            "left": "Samsara",
+            "right": "Kreislauf von Tod und Wiedergeburt"
+          },
+          {
+            "left": "Moksha",
+            "right": "Befreiung von der Wiedergeburt"
+          },
+          {
+            "left": "Svarga",
+            "right": "Vorübergehendes Paradies"
+          },
+          {
+            "left": "Naraka",
+            "right": "Vorübergehende Höllen"
+          }
+        ],
+        "correctAnswer": [
+          "Samsara",
+          "Kreislauf von Tod und Wiedergeburt",
+          "Moksha",
+          "Befreiung von der Wiedergeburt",
+          "Svarga",
+          "Vorübergehendes Paradies",
+          "Naraka",
+          "Vorübergehende Höllen"
+        ],
+        "explanation": "Dies sind zentrale Begriffe der hinduistischen Vorstellungen vom Leben nach dem Tod."
+      },
+      {
+        "id": "hinduism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Welchen Zweck hat die dreizehntägige Übergangszeit nach dem Garuda Purana?",
+        "options": [
+          "Die Seele erlangt sofort Moksha",
+          "Die Seele baut aus Gaben einen feinstofflichen Leib auf",
+          "Die Seele wird sofort von Yama gerichtet",
+          "Die Seele tritt in ein ewiges Paradies ein"
+        ],
+        "correctAnswer": "Die Seele baut aus Gaben einen feinstofflichen Leib auf",
+        "explanation": "Das Garuda Purana beschreibt eine dreizehntägige Übergangszeit, in der die Seele aus den Gaben der Angehörigen einen feinstofflichen Leib aufbaut."
+      },
+      {
+        "id": "hinduism-mt-q6",
+        "type": "trueFalse",
+        "question": "Der Fluss Vaitarani ist für alle Seelen im Gericht Yamas leicht zu überqueren.",
+        "correctAnswer": "false",
+        "explanation": "Tugendhafte Seelen überqueren den Vaitarani leicht, Sünder dagegen kämpfen sich durch Blut und Eiter."
+      },
+      {
+        "id": "hinduism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Welcher der folgenden Wege ist NICHT einer der vier Hauptwege (Yogas) zu Moksha?",
+        "options": [
+          "Jnana Yoga",
+          "Bhakti Yoga",
+          "Raja Yoga",
+          "Roga Yoga"
+        ],
+        "correctAnswer": "Roga Yoga",
+        "explanation": "Die vier Hauptwege zu Moksha sind Jnana, Bhakti, Karma und Raja Yoga."
+      },
+      {
+        "id": "hinduism-mt-q8",
+        "type": "multipleChoice",
+        "question": "Welcher Zustand wird beim Erreichen von Moksha als 'Sein-Bewusstsein-Seligkeit' beschrieben?",
+        "options": [
+          "Dukkha",
+          "Samsara",
+          "Sat-chit-ananda",
+          "Nirwana"
+        ],
+        "correctAnswer": "Sat-chit-ananda",
+        "explanation": "Nach dem Erreichen von Moksha existiert die Seele in sat-chit-ananda: Sein, Bewusstsein, Seligkeit."
+      },
+      {
+        "id": "hinduism-mt-q9",
+        "type": "trueFalse",
+        "question": "Das Leid der Pretas (hungrigen Geister) kann durch keine Rituale der Lebenden gelindert werden.",
+        "correctAnswer": "false",
+        "explanation": "Das Leid der Pretas kann manchmal durch Rituale der Lebenden gelindert werden, etwa durch das Darbringen von Wasser, Nahrung oder wohltätige Taten."
+      },
+      {
+        "id": "hinduism-mt-q10",
+        "type": "multipleChoice",
+        "question": "Was werden bei Shraddha-Zeremonien typischerweise als Pindas dargebracht?",
+        "options": [
+          "Blumen",
+          "Reisbällchen",
+          "Räucherstäbchen",
+          "Kerzen"
+        ],
+        "correctAnswer": "Reisbällchen",
+        "explanation": "Während des Shraddha werden den Ahnen Pindas dargebracht, Reisbällchen, vermischt mit Sesam und anderen Zutaten."
+      }
+    ]
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "id": "egyptian-afterlife",
+  "name": "Aldilà egizio",
+  "description": "Approfondisci l'elaborata tecnologia spirituale dell'antico Egitto per l'aldilà, dal viaggio pericoloso attraverso il Duat alla Sala delle Due Verità fino al Campo dei Giunchi, meta ultima.",
+  "icon": "ankh",
+  "color": "#C19A6B",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "egyptian-intro",
+      "title": "Antico Egitto: il viaggio attraverso il Duat",
+      "order": 1,
+      "content": "L'antico Egitto era noto per la sua minuziosa ossessione per la morte e l'aldilà, e per aver sviluppato nell'arco di tremila anni un'elaborata tecnologia spirituale. Questa «tecnologia spirituale» comprendeva tutto, dalla costruzione delle tombe e dai riti di mummificazione ai complessi testi e incantesimi pensati per guidare il defunto attraverso il pericoloso viaggio verso la vita eterna. Per gli antichi Egizi la morte non era una fine, ma un passaggio di trasformazione, una fase cruciale in un ciclo di esistenza continuo che rispecchiava il viaggio quotidiano del sole. La morte dava inizio a un viaggio pericoloso attraverso il Duat, il regno nascosto sotto la terra dove la barca solare di Ra navigava ogni notte, combattendo le forze del caos per rinascere ogni alba. Il defunto, munito di conoscenze essenziali e di incantesimi tratti dal Libro dei Morti (originariamente noto come «Libro dell'uscire al giorno»), attraversava dodici ore di oscurità, corrispondenti alle ore notturne. Ogni ora presentava sfide uniche, guardiani mostruosi e incontri divini, a sottolineare la natura altamente ritualizzata e preparata dell'aldilà egizio.",
+      "keyTerms": [
+        "Duat",
+        "Libro dei Morti",
+        "Mummificazione",
+        "Barca solare di Ra",
+        "Vita eterna",
+        "Libro dell'uscire al giorno",
+        "Caos (Isfet)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q1-1",
+          "type": "multipleChoice",
+          "question": "Qual era lo scopo della «tecnologia spirituale» nell'antico Egitto?",
+          "options": [
+            "Costruire le piramidi più velocemente",
+            "Guidare il defunto verso la vita eterna",
+            "Predire il futuro",
+            "Comunicare con gli animali vivi"
+          ],
+          "correctAnswer": "Guidare il defunto verso la vita eterna",
+          "explanation": "Questa «tecnologia spirituale» comprendeva tutto, dalla costruzione delle tombe e dai riti di mummificazione ai testi e agli incantesimi pensati per guidare il defunto verso la vita eterna."
+        },
+        {
+          "id": "egyptian-q1-2",
+          "type": "trueFalse",
+          "question": "Nell'antico Egitto la morte era considerata la fine definitiva dell'esistenza.",
+          "correctAnswer": "false",
+          "explanation": "Per gli antichi Egizi la morte non era una fine, ma un passaggio di trasformazione, una fase cruciale in un ciclo di esistenza continuo."
+        },
+        {
+          "id": "egyptian-q1-3",
+          "type": "multipleChoice",
+          "question": "Qual era il nome originale del «Libro dei Morti»?",
+          "options": [
+            "Libro della vita eterna",
+            "Libro dell'uscire al giorno",
+            "Libro del mondo sotterraneo",
+            "Libro di Osiride"
+          ],
+          "correctAnswer": "Libro dell'uscire al giorno",
+          "explanation": "Il Libro dei Morti era originariamente noto come «Libro dell'uscire al giorno»."
+        },
+        {
+          "id": "egyptian-q1-4",
+          "type": "trueFalse",
+          "question": "Il viaggio attraverso il Duat era considerato facile e privo di ostacoli.",
+          "correctAnswer": "false",
+          "explanation": "La morte dava inizio a un viaggio pericoloso attraverso il Duat... Ogni ora presentava sfide uniche, guardiani mostruosi e incontri divini."
+        },
+        {
+          "id": "egyptian-q1-5",
+          "type": "multipleChoice",
+          "question": "Quante ore di oscurità attraversava il defunto nel Duat?",
+          "options": [
+            "Sei ore",
+            "Otto ore",
+            "Dodici ore",
+            "Ventiquattro ore"
+          ],
+          "correctAnswer": "Dodici ore",
+          "explanation": "Il defunto attraversava dodici ore di oscurità, corrispondenti alle ore notturne."
+        },
+        {
+          "id": "egyptian-q1-6",
+          "type": "trueFalse",
+          "question": "Il viaggio quotidiano del sole rispecchiava la concezione egizia di morte e rinascita.",
+          "correctAnswer": "true",
+          "explanation": "La morte era una fase cruciale in un ciclo di esistenza che rispecchiava il viaggio quotidiano del sole, con la barca solare di Ra che navigava ogni notte, combattendo il caos per rinascere ogni alba."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-souls",
+      "title": "Le componenti dell'anima: Ka, Ba e Akh",
+      "order": 2,
+      "content": "Gli antichi Egizi credevano che l'essere umano fosse composto da più componenti spirituali, ciascuna con un ruolo cruciale nella vita e nell'aldilà. Il «Ka» era la forza vitale o doppio spirituale, nato con ogni individuo e destinato a restare nella tomba dopo la morte, dove aveva bisogno di nutrimento sotto forma di offerte (cibo, bevande e incenso) da parte dei vivi per sopravvivere. Il «Ba» rappresentava la personalità, l'individualità e la mobilità del defunto, spesso raffigurato come un uccello con la testa umana, che poteva viaggiare tra il mondo terreno e il mondo sotterraneo per far visita ai vivi e occuparsi dei bisogni del Ka. L'«Akh» era lo spirito trasfigurato e glorificato che otteneva la vita eterna, unendo il Ka e il Ba dopo il superamento con successo del giudizio nella Sala delle Due Verità e dei pericoli del Duat. Altre componenti meno note includevano l'«Ib» (il cuore, sede del pensiero e delle emozioni), il «Ren» (il nome vero, essenziale per l'esistenza) e lo «Shut» (l'ombra, un doppio spirituale). Tutti questi elementi dovevano essere preservati e attivati con i riti perché il defunto potesse raggiungere un aldilà benedetto. La mummificazione era fondamentale per garantire al Ka un ancoraggio fisico, nel caso in cui avesse dovuto tornare al corpo.",
+      "keyTerms": [
+        "Ka (forza vitale)",
+        "Ba (personalità)",
+        "Akh (spirito glorificato)",
+        "Ib (cuore)",
+        "Ren (nome)",
+        "Shut (ombra)",
+        "Mummificazione",
+        "Offerte"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q2-1",
+          "type": "multipleChoice",
+          "question": "Quale parte dell'anima rappresentava la forza vitale e restava nella tomba?",
+          "options": [
+            "Il Ba",
+            "L'Akh",
+            "L'ombra",
+            "Il Ka"
+          ],
+          "correctAnswer": "Il Ka",
+          "explanation": "Il Ka, che rappresenta la forza vitale o doppio spirituale, nasce con l'individuo e resta nella tomba, dove ha bisogno di nutrimento sotto forma di offerte."
+        },
+        {
+          "id": "egyptian-q2-2",
+          "type": "trueFalse",
+          "question": "Il Ba era responsabile della conservazione fisica del corpo.",
+          "correctAnswer": "false",
+          "explanation": "Il Ba rappresentava la personalità, l'individualità e la mobilità del defunto, spesso raffigurato come un uccello con la testa umana, che poteva viaggiare tra il mondo terreno e il mondo sotterraneo."
+        },
+        {
+          "id": "egyptian-q2-3",
+          "type": "multipleChoice",
+          "question": "Che cosa rappresentava l'«Akh»?",
+          "options": [
+            "Il corpo fisico",
+            "Il cuore",
+            "Lo spirito trasfigurato e glorificato che otteneva la vita eterna",
+            "L'ombra"
+          ],
+          "correctAnswer": "Lo spirito trasfigurato e glorificato che otteneva la vita eterna",
+          "explanation": "L'Akh era lo spirito trasfigurato e glorificato che otteneva la vita eterna, unendo il Ka e il Ba dopo aver superato il giudizio."
+        },
+        {
+          "id": "egyptian-q2-4",
+          "type": "trueFalse",
+          "question": "La mummificazione non era importante per la sopravvivenza del Ka.",
+          "correctAnswer": "false",
+          "explanation": "La mummificazione era fondamentale per garantire al Ka un ancoraggio fisico, nel caso in cui avesse dovuto tornare al corpo."
+        },
+        {
+          "id": "egyptian-q2-5",
+          "type": "multipleChoice",
+          "question": "Come veniva tipicamente raffigurato il Ba nell'arte egizia?",
+          "options": [
+            "Come uno scarabeo",
+            "Come un uccello con la testa umana",
+            "Come uno sciacallo",
+            "Come un ankh dorato"
+          ],
+          "correctAnswer": "Come un uccello con la testa umana",
+          "explanation": "Il Ba rappresentava la personalità, l'individualità e la mobilità del defunto, spesso raffigurato come un uccello con la testa umana."
+        },
+        {
+          "id": "egyptian-q2-6",
+          "type": "trueFalse",
+          "question": "L'Ib era il nome egizio del cuore, considerato sede del pensiero e delle emozioni.",
+          "correctAnswer": "true",
+          "explanation": "Altre componenti meno note includevano l'Ib (il cuore, sede del pensiero e delle emozioni)."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-judgment",
+      "title": "La Sala delle Due Verità: la pesatura del cuore",
+      "order": 3,
+      "content": "Il culmine del viaggio egizio nell'aldilà era la «Sala delle Due Verità», presieduta da Osiride, Signore del mondo sotterraneo. Qui il defunto si sottoponeva alla decisiva cerimonia della «pesatura del cuore». Il cuore del defunto (Ib), ritenuto sede dell'intelletto, delle emozioni e della coscienza, veniva posto su uno dei piatti della «Bilancia di Ma'at» (dea della verità, della giustizia e dell'ordine cosmico). Sull'altro piatto poggiava la piuma di verità di Ma'at. Un esito favorevole significava che il cuore si bilanciava perfettamente con la piuma, a indicare una vita vissuta in accordo con i principi di Ma'at: verità, giustizia e ordine. Durante questo processo, il defunto recitava la «Confessione negativa» o «Dichiarazione d'innocenza», elencando 42 peccati che si supponeva non avesse commesso davanti a 42 giudici divini. Se il cuore era appesantito dalle colpe, veniva divorato dalla mostruosa «Ammit» (una creatura ibrida di coccodrillo, leone e ippopotamo), con la conseguenza della «seconda morte», un terrificante annientamento dell'anima che impediva l'accesso alla beatitudine eterna. Un esito positivo della pesatura, invece, concedeva al defunto il passaggio verso il beato «Campo dei Giunchi», il paradiso egizio. Thot, dio della saggezza e della scrittura, registrava l'esito di questo sacro giudizio.",
+      "keyTerms": [
+        "Sala delle Due Verità",
+        "Osiride",
+        "Pesatura del cuore",
+        "Ma'at (piuma)",
+        "Confessione negativa",
+        "Ammit (la Divoratrice)",
+        "Seconda morte (annientamento)",
+        "Campo dei Giunchi",
+        "Thot"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q3-1",
+          "type": "multipleChoice",
+          "question": "Chi presiedeva la Sala delle Due Verità?",
+          "options": [
+            "Ra",
+            "Iside",
+            "Osiride",
+            "Horus"
+          ],
+          "correctAnswer": "Osiride",
+          "explanation": "La Sala delle Due Verità era presieduta da Osiride, Signore del mondo sotterraneo."
+        },
+        {
+          "id": "egyptian-q3-2",
+          "type": "trueFalse",
+          "question": "Il cuore veniva pesato contro una statua d'oro di Osiride.",
+          "correctAnswer": "false",
+          "explanation": "Il cuore del defunto veniva posto su uno dei piatti della Bilancia di Ma'at (dea della verità, della giustizia e dell'ordine cosmico). Sull'altro piatto poggiava la piuma di verità di Ma'at."
+        },
+        {
+          "id": "egyptian-q3-3",
+          "type": "multipleChoice",
+          "question": "Quale creatura divorava il cuore se non superava la pesatura?",
+          "options": [
+            "Anubi",
+            "Sfinge",
+            "Sobek",
+            "Ammit"
+          ],
+          "correctAnswer": "Ammit",
+          "explanation": "Se il cuore era appesantito dalle colpe, veniva divorato dalla mostruosa Ammit."
+        },
+        {
+          "id": "egyptian-q3-4",
+          "type": "trueFalse",
+          "question": "La «Confessione negativa» consisteva nel confessare tutti i peccati commessi in vita.",
+          "correctAnswer": "false",
+          "explanation": "Il defunto recitava la «Confessione negativa» o «Dichiarazione d'innocenza», elencando 42 peccati che si supponeva non avesse commesso davanti a 42 giudici divini."
+        },
+        {
+          "id": "egyptian-q3-5",
+          "type": "multipleChoice",
+          "question": "Quale dio registrava l'esito della pesatura del cuore?",
+          "options": [
+            "Anubi",
+            "Horus",
+            "Thot",
+            "Seth"
+          ],
+          "correctAnswer": "Thot",
+          "explanation": "Thot, dio della saggezza e della scrittura, registrava l'esito di questo sacro giudizio."
+        },
+        {
+          "id": "egyptian-q3-6",
+          "type": "trueFalse",
+          "question": "Un esito favorevole significava che il cuore era più leggero della piuma di Ma'at.",
+          "correctAnswer": "false",
+          "explanation": "Un esito favorevole significava che il cuore si bilanciava perfettamente con la piuma, a indicare una vita vissuta in accordo con i principi di Ma'at: verità, giustizia e ordine."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-paradise-special-fates",
+      "title": "Il Campo dei Giunchi e i destini speciali dei faraoni",
+      "order": 4,
+      "content": "Un esito positivo della pesatura del cuore concedeva l'accesso al «Campo dei Giunchi» (Aaru), il paradiso egizio. Era immaginato come una versione idealizzata della vita terrena, una terra fertile e rigogliosa in cui il defunto godeva di pace eterna, coltivava raccolti abbondanti e si riuniva con i propri cari. Era un regno libero dal bisogno, dalla malattia e dal dolore, un perfetto riflesso della valle del Nilo, dove i giusti potevano vivere in eterno in armonia con gli dèi. Tuttavia, le aspettative sull'aldilà dei faraoni e dell'élite erano spesso diverse. Mentre la gente comune aspirava al Campo dei Giunchi, i faraoni si attendevano destini più grandiosi, cercando spesso di unirsi alla barca solare di Ra per navigare in eterno attraverso i cieli, partecipando al ciclo quotidiano del rinnovamento cosmico. Alcuni faraoni aspiravano anche a trasformarsi negli «Imperituri» (le stelle) del cielo settentrionale, per durare in eterno. Il concetto di «ushabti» (statuette funerarie) era fondamentale per tutti. Queste piccole statue venivano animate magicamente per svolgere lavori al posto del defunto nell'aldilà, assicurando un riposo eterno senza fatica. Per la gente comune, avere ushabti significava evitare il lavoro manuale nel Campo dei Giunchi; per i faraoni, poteva significare svolgere compiti per gli dèi o assistere nel viaggio cosmico di Ra.",
+      "keyTerms": [
+        "Campo dei Giunchi (Aaru)",
+        "Vita terrena idealizzata",
+        "Pace eterna",
+        "Barca solare di Ra",
+        "Imperituri (stelle)",
+        "Ushabti (statuette funerarie)",
+        "Aldilà del faraone"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q4-1",
+          "type": "multipleChoice",
+          "question": "Come veniva immaginato il «Campo dei Giunchi»?",
+          "options": [
+            "Come un deserto arido",
+            "Come un mondo sotterraneo di fuoco",
+            "Come una versione idealizzata della vita terrena",
+            "Come un regno oscuro e ombroso"
+          ],
+          "correctAnswer": "Come una versione idealizzata della vita terrena",
+          "explanation": "Il Campo dei Giunchi (Aaru) era immaginato come una versione idealizzata della vita terrena, una terra fertile e rigogliosa in cui il defunto godeva di pace eterna."
+        },
+        {
+          "id": "egyptian-q4-2",
+          "type": "trueFalse",
+          "question": "I faraoni aspiravano normalmente allo stesso aldilà della gente comune, il Campo dei Giunchi.",
+          "correctAnswer": "false",
+          "explanation": "Mentre la gente comune aspirava al Campo dei Giunchi, i faraoni si attendevano destini più grandiosi, come unirsi alla barca solare di Ra o trasformarsi in «Imperituri» (stelle)."
+        },
+        {
+          "id": "egyptian-q4-3",
+          "type": "multipleChoice",
+          "question": "A che cosa servivano gli «ushabti»?",
+          "options": [
+            "A custodire le tombe",
+            "A fornire nutrimento al Ka",
+            "A svolgere lavori per il defunto nell'aldilà",
+            "A registrare la storia di vita del defunto"
+          ],
+          "correctAnswer": "A svolgere lavori per il defunto nell'aldilà",
+          "explanation": "Gli ushabti (statuette funerarie) venivano animati magicamente per svolgere lavori per il defunto nell'aldilà, assicurando un riposo eterno senza fatica."
+        },
+        {
+          "id": "egyptian-q4-4",
+          "type": "trueFalse",
+          "question": "Il Campo dei Giunchi era un luogo di fatica e sofferenza.",
+          "correctAnswer": "false",
+          "explanation": "Era un regno libero dal bisogno, dalla malattia e dal dolore, dove i giusti potevano vivere in eterno in armonia con gli dèi."
+        },
+        {
+          "id": "egyptian-q4-5",
+          "type": "multipleChoice",
+          "question": "Quale trasformazione aspiravano a raggiungere alcuni faraoni nell'aldilà?",
+          "options": [
+            "Diventare coccodrilli nel Nilo",
+            "Trasformarsi negli «Imperituri» (stelle)",
+            "Fondersi con le sabbie del deserto",
+            "Diventare spiriti terreni"
+          ],
+          "correctAnswer": "Trasformarsi negli «Imperituri» (stelle)",
+          "explanation": "Alcuni faraoni aspiravano a trasformarsi negli «Imperituri» (stelle) del cielo settentrionale, per durare in eterno."
+        },
+        {
+          "id": "egyptian-q4-6",
+          "type": "trueFalse",
+          "question": "Il Campo dei Giunchi era descritto come un riflesso perfetto della valle del Nilo.",
+          "correctAnswer": "true",
+          "explanation": "Era un regno libero dal bisogno, dalla malattia e dal dolore, un perfetto riflesso della valle del Nilo, dove i giusti potevano vivere in eterno in armonia con gli dèi."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "egyptian-mastery",
+    "title": "Test di padronanza dell'aldilà egizio",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "egyptian-mt-q1",
+        "type": "multipleChoice",
+        "question": "Che cos'era il «Duat» nella credenza egizia?",
+        "options": [
+          "La terra dei vivi",
+          "Il regno nascosto sotto la terra",
+          "Il paradiso celeste",
+          "Il luogo in cui avveniva la mummificazione"
+        ],
+        "correctAnswer": "Il regno nascosto sotto la terra",
+        "explanation": "La morte dava inizio a un viaggio pericoloso attraverso il Duat, il regno nascosto sotto la terra."
+      },
+      {
+        "id": "egyptian-mt-q2",
+        "type": "trueFalse",
+        "question": "Il Ba era la forza vitale che restava nella tomba.",
+        "correctAnswer": "false",
+        "explanation": "Il Ka era la forza vitale o doppio spirituale, nato con l'individuo e destinato a restare nella tomba. Il Ba rappresentava la personalità, l'individualità e la mobilità del defunto."
+      },
+      {
+        "id": "egyptian-mt-q3",
+        "type": "multipleChoice",
+        "question": "Chi presiedeva la cerimonia della «pesatura del cuore»?",
+        "options": [
+          "Ra",
+          "Anubi",
+          "Iside",
+          "Osiride"
+        ],
+        "correctAnswer": "Osiride",
+        "explanation": "La Sala delle Due Verità era presieduta da Osiride, Signore del mondo sotterraneo, dove si svolgeva la cerimonia della pesatura del cuore."
+      },
+      {
+        "id": "egyptian-mt-q4",
+        "type": "matching",
+        "question": "Abbina la componente dell'anima egizia alla sua descrizione:",
+        "pairs": [
+          {
+            "left": "Ka",
+            "right": "Forza vitale/doppio spirituale"
+          },
+          {
+            "left": "Ba",
+            "right": "Personalità/mobilità"
+          },
+          {
+            "left": "Akh",
+            "right": "Spirito glorificato"
+          },
+          {
+            "left": "Ib",
+            "right": "Cuore, sede del pensiero e delle emozioni"
+          }
+        ],
+        "correctAnswer": [
+          "Ka",
+          "Forza vitale/doppio spirituale",
+          "Ba",
+          "Personalità/mobilità",
+          "Akh",
+          "Spirito glorificato",
+          "Ib",
+          "Cuore, sede del pensiero e delle emozioni"
+        ],
+        "explanation": "Questi sono i componenti spirituali fondamentali che, secondo l'antico Egitto, costituivano l'essere umano."
+      },
+      {
+        "id": "egyptian-mt-q5",
+        "type": "multipleChoice",
+        "question": "Che cosa accadeva se il cuore era più pesante della piuma di Ma'at?",
+        "options": [
+          "L'anima andava subito nel Campo dei Giunchi",
+          "Il cuore veniva divorato da Ammit, con la seconda morte",
+          "L'anima si reincarnava",
+          "L'anima si univa alla barca solare di Ra"
+        ],
+        "correctAnswer": "Il cuore veniva divorato da Ammit, con la seconda morte",
+        "explanation": "Se il cuore era appesantito dalle colpe, veniva divorato dalla mostruosa Ammit, con la conseguenza della «seconda morte», un terrificante annientamento dell'anima."
+      },
+      {
+        "id": "egyptian-mt-q6",
+        "type": "trueFalse",
+        "question": "I faraoni erano sempre destinati al Campo dei Giunchi, esattamente come la gente comune.",
+        "correctAnswer": "false",
+        "explanation": "I faraoni si attendevano destini più grandiosi, unirsi alla barca solare di Ra o trasformarsi in «Imperituri» (stelle) nel cielo settentrionale."
+      },
+      {
+        "id": "egyptian-mt-q7",
+        "type": "multipleChoice",
+        "question": "Qual era il nome originale del «Libro dei Morti»?",
+        "options": [
+          "Libro della vita eterna",
+          "Libro dell'uscire al giorno",
+          "Libro del mondo sotterraneo",
+          "Libro di Osiride"
+        ],
+        "correctAnswer": "Libro dell'uscire al giorno",
+        "explanation": "Il defunto, munito di conoscenze e incantesimi del Libro dei Morti (originariamente noto come «Libro dell'uscire al giorno»), attraversava dodici ore di oscurità."
+      },
+      {
+        "id": "egyptian-mt-q8",
+        "type": "multipleChoice",
+        "question": "Quale parte dell'anima rappresentava la forza vitale e restava nella tomba?",
+        "options": [
+          "Il Ba",
+          "L'Akh",
+          "L'ombra",
+          "Il Ka"
+        ],
+        "correctAnswer": "Il Ka",
+        "explanation": "Il Ka, che rappresenta la forza vitale o doppio spirituale, nasce con l'individuo e resta nella tomba, dove ha bisogno di nutrimento sotto forma di offerte."
+      }
+    ]
+  }
+}

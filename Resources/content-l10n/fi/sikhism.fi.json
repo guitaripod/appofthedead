@@ -1,0 +1,469 @@
+{
+  "id": "sikhism",
+  "name": "Sikhismi",
+  "description": "Tutustu sikhismin omaleimaiseen polkuun indialaisessa kosmologiassa. Painopisteinä ovat jumalallinen armo, nam simranin merkitys, Dharam Raj ja lopullinen päämäärä, Sachkhand.",
+  "icon": "khanda",
+  "color": "#DDA0DD",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "sikhism-intro",
+      "title": "Sikhismi: Itsenäinen polku ja sielun matka",
+      "order": 1,
+      "content": "Sikhismi tarjoaa omaleimaisen ja syvällisen polun indialaisessa kosmologiassa. Se korostaa jumalallista armoa (Nadar) enemmän kuin karman jäykkää, mekaanista soveltamista. Sikhiläinen filosofia hyväksyy jälleensyntymisen ajatuksen, mutta eroaa siitä merkittävästi siinä, että se korostaa ihmisenä syntymisen ainutlaatuista mahdollisuutta. Sielun uskotaan kulkevan 8,4 miljoonan elämänmuodon läpi (symbolinen luku, joka kuvastaa luomakunnan laajuutta) ennen ihmisenä syntymistä. Ihmismuoto on ainoa, joka pystyy ”nam simraniin” (Jumalan nimen muistamiseen tai jumalallisten ominaisuuksien mietiskelyyn). Tämä harjoitus on keskeinen osa sikhien hengellistä elämää, sillä sen avulla sielu voi vapautua uudelleensyntymisen kierteestä (Chaurasi Lakh Joon) ja sulautua jumalallisuuteen. Kuolemaa ei pidetä sinänsä hyvänä tai pahana, eikä se ole syy liialliseen surulliseen. Sen sijaan se ymmärretään ”hukamiksi”, eli jumalalliseksi tahdoksi, luonnolliseksi ja väistämättömäksi siirtymäksi, jonka Luoja on järjestänyt. Sikhismin perustaja, guru Nanak, muotoili tämän näkemyksen kauniisti: ”Uuden päivän koitto on auringonlaskun enne. Maa ei ole pysyvä kotisi.” Lause tiivistää maallisen olemassaolon ohikiitävyyden ja ohjaa katseen hengelliseen vapautumiseen. Ihmiselämän tarkoitus on siis rakentaa syvä suhde Jumalaan nam simranin ja oikeamielisen elämän kautta ja valmistaa sielu palaamaan lopulta jumalalliseen lähteeseensä.",
+      "keyTerms": [
+        "Nam Simran",
+        "Hukam",
+        "Dharam Raj",
+        "Sachkhand",
+        "Guru Nanak",
+        "Jumalallinen armo (Nadar)",
+        "Chaurasi Lakh Joon",
+        "Vapautuminen"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q1-1",
+          "type": "multipleChoice",
+          "question": "Mitä ”nam simran” tarkoittaa sikhismissä?",
+          "options": [
+            "Eräänlainen meditaatio",
+            "Rangaistuksen muoto",
+            "Jumalan muistaminen",
+            "Rituaalinen uhri"
+          ],
+          "correctAnswer": "Jumalan muistaminen",
+          "explanation": "Nam simran on Jumalan muistamista, joka on sikhismin keskeinen harjoitus."
+        },
+        {
+          "id": "sikhism-q1-2",
+          "type": "trueFalse",
+          "question": "Sikhismi korostaa mekaanista karmaa jumalallisen armon sijaan.",
+          "correctAnswer": "false",
+          "explanation": "Sikhismi korostaa voimakkaasti jumalallista armoa (Nadar) mekaanisen karman sijaan."
+        },
+        {
+          "id": "sikhism-q1-3",
+          "type": "multipleChoice",
+          "question": "Mitä ”hukam” merkitsee sikhien käsityksessä kuolemasta?",
+          "options": [
+            "Kirous",
+            "Jumalallinen rangaistus",
+            "Jumalallinen tahto ja luonnollinen siirtymä",
+            "Sattumanvarainen tapahtuma"
+          ],
+          "correctAnswer": "Jumalallinen tahto ja luonnollinen siirtymä",
+          "explanation": "Kuolema ymmärretään ”hukamiksi”, eli jumalalliseksi tahdoksi, luonnolliseksi ja väistämättömäksi siirtymäksi."
+        },
+        {
+          "id": "sikhism-q1-4",
+          "type": "trueFalse",
+          "question": "Sikhismin mukaan sielu kulkee äärettömän monen elämänmuodon läpi ennen ihmisenä syntymistä.",
+          "correctAnswer": "false",
+          "explanation": "Sielun uskotaan kulkevan 8,4 miljoonan elämänmuodon läpi (symbolinen luku) ennen ihmisenä syntymistä."
+        },
+        {
+          "id": "sikhism-q1-5",
+          "type": "multipleChoice",
+          "question": "Mitä guru Nanakin mukaan uuden päivän koitto ennustaa?",
+          "options": [
+            "Iankaikkista elämää",
+            "Auringonlaskua",
+            "Jumalallista tuomiota",
+            "Välitöntä vapautumista"
+          ],
+          "correctAnswer": "Auringonlaskua",
+          "explanation": "Sikhismin perustaja guru Nanak muotoili tämän näkemyksen kauniisti: ”Uuden päivän koitto on auringonlaskun enne. Maa ei ole pysyvä kotisi.”"
+        },
+        {
+          "id": "sikhism-q1-6",
+          "type": "trueFalse",
+          "question": "Ihmisenä syntyminen on sikhismissä ainoa muoto, joka voi johtaa hengelliseen vapautumiseen.",
+          "correctAnswer": "true",
+          "explanation": "Ihmisenä syntyminen on ainoa muoto, joka pystyy ”nam simraniin” (Jumalan nimen muistamiseen tai jumalallisten ominaisuuksien mietiskelyyn)."
+        }
+      ]
+    },
+    {
+      "id": "sikhism-dharam-raj-seva",
+      "title": "Dharam Raj, tuomio ja gurun armo",
+      "order": 2,
+      "content": "Kuoleman jälkeen sielu siirtyy välivaiheeseen, jossa se kohtaa Dharam Rajin, jota kutsutaan usein ”vanhurskauden tuomariksi” Yaman tuomioistuimessa. Tämä käsite on lainattu hindu- ja buddhalaisesta kosmologiasta, mutta sikhismi tulkitsee sen uudelleen jumalallisen armon valossa. Toisin kuin monissa muissa perinteissä, joissa hyvät ja pahat teot punnitaan tarkasti, ”gurun sikhin” kohdalla tuomion kokemus muuttuu perustavanlaatuisesti. Gurun sikhi on se, joka on elänyt gurujen opetusten mukaan ja harjoittanut nam simrania ja epäitsekästä palvelua (Seva). Uskotaan, että guru Nanak itse tai gurujen yhteinen armo puolustaa tällaisia harjoittajia. Tämä puolustus ei ole pelkästään symbolista. Sen uskotaan olevan valtavan hengellisen painoarvon omaava ja kumoavan useiden elinaikojen kertyneen karman. Tämä vahva usko korostaa sikhiläisessä teologiassa hartauden, oikeamielisen elämän ja epäitsekkään palvelun (Seva) ensisijaista merkitystä. Se myös painottaa, että vilpitön hengellinen harjoitus ja Jumalan armo ovat voimakkaampia kuin karmasta kertyvä mekaaninen velka. ”Todellisella nimellä” tarkoitetaan Jumalan jumalallista olemusta, joka ilmenee gurujen opetuksissa. Sen mietiskely on korkein hengellinen harjoitus, ja se varmistaa sielun rauhallisen siirtymän.",
+      "keyTerms": [
+        "Dharam Raj",
+        "Yaman tuomioistuin",
+        "Guru Nanakin puolustus",
+        "Jumalallinen armo",
+        "Todellinen nimi",
+        "Seva (epäitsekäs palvelu)",
+        "Karam Khand (toiminnan taso)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q2-1",
+          "type": "multipleChoice",
+          "question": "Kuka puolustaa gurun sikhejä Yaman tuomioistuimessa?",
+          "options": [
+            "Yama itse",
+            "Chitragupta",
+            "Guru Nanak",
+            "Mikä tahansa pyhimys"
+          ],
+          "correctAnswer": "Guru Nanak",
+          "explanation": "Ne, jotka ovat mietiskelleet todellista nimeä, saavat puolustajakseen guru Nanakin itsensä, ja hänen puolustuksensa uskotaan kumoavan useiden elinaikojen karman."
+        },
+        {
+          "id": "sikhism-q2-2",
+          "type": "trueFalse",
+          "question": "Sikhismissä epäitsekäs palvelu (Seva) on sielun matkan kannalta merkityksetöntä.",
+          "correctAnswer": "false",
+          "explanation": "Tämä vahva usko korostaa hartauden, oikeamielisen elämän ja epäitsekkään palvelun (Seva) ensisijaista merkitystä sikhiläisessä teologiassa."
+        },
+        {
+          "id": "sikhism-q2-3",
+          "type": "multipleChoice",
+          "question": "Mitä Dharam Raj edustaa sikhismissä?",
+          "options": [
+            "Jumalallista myötätuntoa",
+            "Jumalallista oikeudenmukaisuutta",
+            "Jumalallista vihaa",
+            "Jumalallista luomista"
+          ],
+          "correctAnswer": "Jumalallista oikeudenmukaisuutta",
+          "explanation": "Kuoleman jälkeen sielu kohtaa Dharam Rajin (jumalallisen oikeudenmukaisuuden) Yaman tuomioistuimessa."
+        },
+        {
+          "id": "sikhism-q2-4",
+          "type": "trueFalse",
+          "question": "Karman käsite on sikhismissä kokonaan hylätty.",
+          "correctAnswer": "false",
+          "explanation": "Vaikka sikhismi hyväksyy jälleensyntymisen ajatuksen, se eroaa siitä merkittävästi korostamalla ihmisenä syntymisen ainutlaatuista mahdollisuutta."
+        },
+        {
+          "id": "sikhism-q2-5",
+          "type": "multipleChoice",
+          "question": "Mikä on voimakkaampaa kuin mekaaninen karman kertyminen sikhismissä?",
+          "options": [
+            "Vauraus ja valta",
+            "Vilpitön hengellinen harjoitus ja Jumalan armo",
+            "Yhteiskunnallinen asema",
+            "Fyysinen voima"
+          ],
+          "correctAnswer": "Vilpitön hengellinen harjoitus ja Jumalan armo",
+          "explanation": "Tämä vahva usko korostaa hartauden, oikeamielisen elämän ja epäitsekkään palvelun (Seva) ensisijaista merkitystä sikhiläisessä teologiassa ja painottaa, että vilpitön hengellinen harjoitus ja Jumalan armo ovat voimakkaampia kuin karmallinen velka."
+        },
+        {
+          "id": "sikhism-q2-6",
+          "type": "trueFalse",
+          "question": "Sikhismin ”todellinen nimi” on salainen sana, jonka vain guruet tuntevat.",
+          "correctAnswer": "false",
+          "explanation": "”Todellinen nimi” tarkoittaa Jumalan jumalallista olemusta, joka ilmenee gurujen opetuksissa, ja sen mietiskely on korkein hengellinen harjoitus."
+        }
+      ]
+    },
+    {
+      "id": "sikhism-sachkhand-realms",
+      "title": "Sachkhand ja hengelliset todellisuudet",
+      "order": 3,
+      "content": "Sikhismin lopulliset hengelliset päämäärät muistuttavat hindu- ja buddhalaisen kosmologian käsitteitä, mutta ne sisältävät tärkeitä ja selviä teologisia eroja. Sachkhand, jota usein käännetään ”totuuden todellisuudeksi” tai ”Jumalan asuinsijaksi”, on korkein hengellinen todellisuus, jonka sielu voi saavuttaa. Se korvaa joissakin indialaisissa perinteissä esiintyvän käsitteen moksha (sulautuminen absoluuttiseen). Sachkhandissa ei korosteta hajoamista vaan ikuista olemassaoloa Jumalan välittömässä, rakastavassa läsnäolossa siten, että yksilöllinen identiteetti säilyy. Tämä on syvän autuuden, lopullisen yhteyden ja täydellisen harmonian tila suhteessa jumalalliseen tahtoon. Sikhismissä matka Sachkhandiin on asteittainen. Sitä kuvataan eri hengellisinä vaiheina eli ”khandeina” (hengellisen pyrkimyksen todellisuuksina), jotka esitetään guru Nanakin perusteoksessa Japji Sahibissa. Näitä ovat Dharam Khand (vanhurskauden todellisuus), Gyan Khand (tiedon todellisuus), Saram Khand (pyrkimyksen ja ponnistelun todellisuus) ja Karam Khand (armon ja toiminnan todellisuus). Jokainen niistä edustaa kasvavaa hengellisen oivalluksen tasoa ja yhteyttä jumalallisuuteen. Lisäksi perinteiset käsitykset helvetistä ja taivaasta pysyvinä fyysisinä kohteina, joissa kärsitään tai nautitaan, tulkitaan uudelleen. Sikhismissä niitä pidetään tilapäisinä olemisen tai tietoisuuden tiloina, jotka syntyvät omista teoista (karma) ja hengellisestä kehityksestä. Sielu kokee ”helvetin” erillisyyden tilana Jumalasta, kärsimyksenä, joka syntyy egosta ja kiintymyksestä. ”Taivas” on puolestaan läheisyyden ja ilon tila, joka syntyy jumalallisesta yhteydestä. Nämä tilat eivät ole ikuisia, vaan ne heijastavat sielun nykyistä hengellistä kypsyyttä ja mahdollistavat jatkuvan edistymisen ja puhdistumisen.",
+      "keyTerms": [
+        "Sachkhand",
+        "Moksha (sikhiläinen tulkinta)",
+        "Ikuinen olemassaolo Jumalan läsnäolossa",
+        "Yksilöllinen identiteetti",
+        "Tilapäinen helvetti/taivas (olemisen tiloina)",
+        "Japji Sahib",
+        "Dharam Khand",
+        "Gyan Khand",
+        "Saram Khand",
+        "Karam Khand"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q3-1",
+          "type": "multipleChoice",
+          "question": "Mitä Sachkhand edustaa sikhismissä?",
+          "options": [
+            "Sielun hajoamista",
+            "Ikuista olemassaoloa Jumalan läsnäolossa yksilöllisyyden säilyessä",
+            "Tilapäistä helvettiä puhdistumista varten",
+            "Jälleensyntymisen todellisuutta"
+          ],
+          "correctAnswer": "Ikuista olemassaoloa Jumalan läsnäolossa yksilöllisyyden säilyessä",
+          "explanation": "Sachkhand (totuuden todellisuus) korvaa mokshan: se ei ole hajoamista vaan ikuista olemassaoloa Jumalan läsnäolossa yksilöllisyyden säilyessä."
+        },
+        {
+          "id": "sikhism-q3-2",
+          "type": "trueFalse",
+          "question": "Sikhismissä helvetti on ikuinen rangaistus.",
+          "correctAnswer": "false",
+          "explanation": "Helvetti ja taivas ovat tilapäisiä tiloja, jotka syntyvät omista teoista ja tietoisuudesta."
+        },
+        {
+          "id": "sikhism-q3-3",
+          "type": "multipleChoice",
+          "question": "Mikä näistä EI ole sikhismissä mainittu khand (hengellinen todellisuus tai vaihe)?",
+          "options": [
+            "Dharam Khand",
+            "Karma Khand",
+            "Sukh Khand",
+            "Gyan Khand"
+          ],
+          "correctAnswer": "Sukh Khand",
+          "explanation": "Khandeja ovat Dharam Khand, Gyan Khand, Saram Khand ja Karam Khand. Sukh Khand ei kuulu niihin."
+        },
+        {
+          "id": "sikhism-q3-4",
+          "type": "trueFalse",
+          "question": "Sielu menettää yksilöllisen identiteettinsä kokonaan saavuttaessaan Sachkhandin.",
+          "correctAnswer": "false",
+          "explanation": "Sachkhand merkitsee ikuista olemassaoloa Jumalan läsnäolossa yksilöllisyyden säilyessä."
+        },
+        {
+          "id": "sikhism-q3-5",
+          "type": "multipleChoice",
+          "question": "Missä sikhiläisessä teoksessa hengelliset khandit (todellisuudet) kuvataan?",
+          "options": [
+            "Pelkässä Guru Granth Sahibissa",
+            "Japji Sahibissa",
+            "Dasam Granthissa",
+            "Rehat Maryadassa"
+          ],
+          "correctAnswer": "Japji Sahibissa",
+          "explanation": "Matka kohti Sachkhandia on asteittainen, ja sitä kuvataan eri hengellisinä vaiheina eli khandeina, jotka esitetään guru Nanakin perusteoksessa Japji Sahibissa."
+        },
+        {
+          "id": "sikhism-q3-6",
+          "type": "trueFalse",
+          "question": "Sielun kokema ”helvetti” sikhismissä on erillisyyden tila Jumalasta.",
+          "correctAnswer": "true",
+          "explanation": "Sielu kokee ”helvetin” erillisyyden tilana Jumalasta, kärsimyksenä, joka syntyy egosta ja kiintymyksestä."
+        }
+      ]
+    },
+    {
+      "id": "sikhism-rituals-support",
+      "title": "Sikhien kuolemanriitit ja yhteisön tuki",
+      "order": 4,
+      "content": "Sikhien kuolemanriitit ovat syvästi hengellisiä. Niiden tarkoitus on helpottaa sielun rauhallista siirtymää ja antaa lohtua ja voimaa omaisille. Kun ihminen on kuolemaisillaan, on yleinen ja lohdullinen tapa antaa hänen siemaista ”amritia” (pyhitettyä vettä), jos hän on kastettu sikhi, tai yksinkertaisesti kuulla Gurbania (hymnejä Guru Granth Sahibista, pyhästä kirjoituksesta) hänen läsnäollessaan. Tänä aikana ja kuoleman jälkeen painopiste ei ole itkussa, valituksessa eikä liiallisessa surussa. Niitä pidetään kiintymyksen ilmauksina, jotka hidastavat sielun matkaa. Sen sijaan keskiössä on ”kirtan” (Gurbanin hartaudellinen laulaminen). Tämä pyhä laulu juhlistaa sielun matkaa kotiin Waheguruun (Jumalaan) ja muuttaa surun hyväksymiseksi ja hengelliseksi kohoamiseksi. Vainaja poltetaan yleensä, mikä symboloi fyysisten aineosien palaamista alkuperäiseensä. Käytäntö perustuu uskomukseen, että ruumis on vain tilapäinen astia. Sen palaaminen aineisiinsa antaa jumalallisen kipinän eli sielun jatkaa matkaansa esteettä jumalallisen tahdon mukaan. Tuhkat hajotetaan yleensä jokeen tai ne haudataan, usein yksinkertaisen seremonian yhteydessä. Virallinen surujakso päättyy ”Akhand Pathiin”, Guru Granth Sahibin koko tekstin keskeytymättömään lukemiseen, joka tehdään yleensä 48 tunnin kuluessa. Lukemista tekevät perheenjäsenet tai ammattilukijat, ja sitä pidetään voimakkaana hartaudenosoituksena. Se tuo kuolleelle sielulle hengellistä ansiota ja antaa lohtua ja hengellistä voimaa eläville. Tänä aikana yhteisö (sangat) on tärkeässä roolissa tarjoamalla tunnetukea ja käytännön apua, ja se ilmentää sikhiläistä periaatetta yhteisöllisestä solidaarisuudesta.",
+      "keyTerms": [
+        "Amrit (pyhitetty vesi)",
+        "Kirtan (hartaudellinen laulu)",
+        "Polttaminen",
+        "Jumalallinen kipinä (sielu)",
+        "Gurbani",
+        "Waheguru",
+        "Akhand Path",
+        "Sangat (yhteisö)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "sikhism-q4-1",
+          "type": "multipleChoice",
+          "question": "Mitä ”amrit” tarkoittaa sikhien kuolemanriiteissä?",
+          "options": [
+            "Eräänlainen ruoka",
+            "Pyhä laulu",
+            "Pyhitetty vesi",
+            "Hautavaatteet"
+          ],
+          "correctAnswer": "Pyhitetty vesi",
+          "explanation": "Kuoleva ihminen siemaisee ”amritia” (pyhitettyä vettä), kun rukouksia lausutaan."
+        },
+        {
+          "id": "sikhism-q4-2",
+          "type": "trueFalse",
+          "question": "Itkeminen on yleinen käytäntö sikhien hautajaisissa.",
+          "correctAnswer": "false",
+          "explanation": "Itkua ja valitusta ei yleensä ole kuoleman yhteydessä. Sen sijaan ”kirtan” (hartaudellinen laulu) juhlistaa sielun matkaa kotiin."
+        },
+        {
+          "id": "sikhism-q4-3",
+          "type": "multipleChoice",
+          "question": "Mikä on ”kirtanin” ensisijainen tarkoitus sikhien kuolemanriiteissä?",
+          "options": [
+            "Ilmaista äärimmäistä surua",
+            "Kutsua sielu takaisin",
+            "Juhlistaa sielun matkaa kotiin ja antaa hengellistä kohoamista",
+            "Vaikuttaa vieraisiin"
+          ],
+          "correctAnswer": "Juhlistaa sielun matkaa kotiin ja antaa hengellistä kohoamista",
+          "explanation": "”Kirtan” (hartaudellinen laulu) juhlistaa sielun matkaa kotiin Waheguruun (Jumalaan) ja muuttaa surun hyväksymiseksi ja hengelliseksi kohoamiseksi."
+        },
+        {
+          "id": "sikhism-q4-4",
+          "type": "trueFalse",
+          "question": "”Akhand Path” on lyhyt, tunnin mittainen Guru Granth Sahibin lukeminen.",
+          "correctAnswer": "false",
+          "explanation": "Virallinen surujakso päättyy ”Akhand Pathiin”, Guru Granth Sahibin koko tekstin keskeytymättömään lukemiseen, joka tehdään yleensä 48 tunnin kuluessa."
+        },
+        {
+          "id": "sikhism-q4-5",
+          "type": "multipleChoice",
+          "question": "Miksi vainaja poltetaan sikhiläisessä perinteessä?",
+          "options": [
+            "Rangaistakseen sielua",
+            "Estääkseen ruumiillisen ylösnousemuksen",
+            "Symboloidakseen fyysisten aineosien palaamista ja vapauttaakseen sielun",
+            "Säästääkseen hautausmaatilaa"
+          ],
+          "correctAnswer": "Symboloidakseen fyysisten aineosien palaamista ja vapauttaakseen sielun",
+          "explanation": "Käytäntö perustuu uskomukseen, että ruumis on vain tilapäinen astia, ja sen palaaminen aineisiinsa antaa jumalallisen kipinän eli sielun jatkaa matkaansa esteettä jumalallisen tahdon mukaan."
+        },
+        {
+          "id": "sikhism-q4-6",
+          "type": "trueFalse",
+          "question": "Sangat (yhteisö) on tärkeässä roolissa tukemassa omaisia sikhismissä.",
+          "correctAnswer": "true",
+          "explanation": "Tänä aikana yhteisö (sangat) on tärkeässä roolissa tarjoamalla tunnetukea ja käytännön apua, ja se ilmentää sikhiläistä yhteisöllisen solidaarisuuden periaatetta."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "sikhism-mastery",
+    "title": "Sikhismin hallintakoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "sikhism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Mihin ihmisenä syntyminen sikhismin mukaan kykenee?",
+        "options": [
+          "Saavuttamaan moksha",
+          "Suorittamaan monimutkaisia rituaaleja",
+          "Nam simraniin (Jumalan muistamiseen)",
+          "Keräämään suuria varallisuuksia"
+        ],
+        "correctAnswer": "Nam simraniin (Jumalan muistamiseen)",
+        "explanation": "Sielu kulkee 8,4 miljoonan elämänmuodon läpi ennen ihmisenä syntymistä, ja ihmismuoto on ainoa, joka pystyy ”nam simraniin” (Jumalan muistamiseen)."
+      },
+      {
+        "id": "sikhism-mt-q2",
+        "type": "trueFalse",
+        "question": "Sikhismi pitää kuolemaa pahana tapahtumana.",
+        "correctAnswer": "false",
+        "explanation": "Kuolema ymmärretään jumalalliseksi tahdoksi (”hukam”), luonnolliseksi siirtymäksi, jota ei pidetä sinänsä hyvänä tai pahana."
+      },
+      {
+        "id": "sikhism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Mitä Sachkhand edustaa sikhismissä?",
+        "options": [
+          "Sielun hajoamista",
+          "Ikuista olemassaoloa Jumalan läsnäolossa yksilöllisyyden säilyessä",
+          "Tilapäistä helvettiä puhdistumista varten",
+          "Jälleensyntymisen todellisuutta"
+        ],
+        "correctAnswer": "Ikuista olemassaoloa Jumalan läsnäolossa yksilöllisyyden säilyessä",
+        "explanation": "Sachkhand (totuuden todellisuus) korvaa mokshan: se ei ole hajoamista vaan ikuista olemassaoloa Jumalan läsnäolossa yksilöllisyyden säilyessä."
+      },
+      {
+        "id": "sikhism-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä sikhiläinen käsite sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Hukam",
+            "right": "Jumalallinen tahto"
+          },
+          {
+            "left": "Dharam Raj",
+            "right": "Jumalallinen oikeudenmukaisuus"
+          },
+          {
+            "left": "Kirtan",
+            "right": "Hartaudellinen laulu"
+          },
+          {
+            "left": "Amrit",
+            "right": "Pyhitetty vesi"
+          }
+        ],
+        "correctAnswer": [
+          "Hukam",
+          "Jumalallinen tahto",
+          "Dharam Raj",
+          "Jumalallinen oikeudenmukaisuus",
+          "Kirtan",
+          "Hartaudellinen laulu",
+          "Amrit",
+          "Pyhitetty vesi"
+        ],
+        "explanation": "Nämä ovat sikhiläisen uskon ja käytäntöjen keskeisiä termejä."
+      },
+      {
+        "id": "sikhism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Mikä on guru Nanakin puolustuksen ensisijainen vaikutus Yaman tuomioistuimessa gurun sikhille?",
+        "options": [
+          "Se lykkää tuomiota sadalla vuodella",
+          "Se takaa välittömän jälleensyntymisen",
+          "Se kumoaa useiden elinaikojen kertyneen karman",
+          "Se antaa pääsyn vain tilapäisiin taivaisiin"
+        ],
+        "correctAnswer": "Se kumoaa useiden elinaikojen kertyneen karman",
+        "explanation": "Hänen puolustuksensa uskotaan kumoavan useiden elinaikojen kertyneen karman."
+      },
+      {
+        "id": "sikhism-mt-q6",
+        "type": "trueFalse",
+        "question": "Sikhismi pitää taivasta ja helvettiä pysyvinä fyysisinä kohteina.",
+        "correctAnswer": "false",
+        "explanation": "Helvetti ja taivas ovat tilapäisiä tiloja, jotka syntyvät omista teoista ja tietoisuudesta, eivät pysyviä kohteita, joissa kärsitään tai nautitaan."
+      },
+      {
+        "id": "sikhism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Mikä hengellinen harjoitus on sikhismissä korkein sielun vapauttamiseksi uudelleensyntymisen kierteestä?",
+        "options": [
+          "Monimutkaisten rituaalien suorittaminen",
+          "Pyhiinvaellukset pyhille paikoille",
+          "Nam Simran (Jumalan nimen muistaminen)",
+          "Varallisuuden kerääminen"
+        ],
+        "correctAnswer": "Nam Simran (Jumalan nimen muistaminen)",
+        "explanation": "Nam simran on keskeinen osa sikhiläistä hengellistä elämää, koska sen avulla sielu voi vapautua uudelleensyntymisen kierteestä."
+      },
+      {
+        "id": "sikhism-mt-q8",
+        "type": "matching",
+        "question": "Yhdistä sikhiläinen hengellinen vaihe (khand) sen käsitteeseen:",
+        "pairs": [
+          {
+            "left": "Dharam Khand",
+            "right": "Vanhurskauden todellisuus"
+          },
+          {
+            "left": "Gyan Khand",
+            "right": "Tiedon todellisuus"
+          },
+          {
+            "left": "Saram Khand",
+            "right": "Pyrkimyksen ja ponnistelun todellisuus"
+          },
+          {
+            "left": "Karam Khand",
+            "right": "Armon ja toiminnan todellisuus"
+          }
+        ],
+        "correctAnswer": [
+          "Dharam Khand",
+          "Vanhurskauden todellisuus",
+          "Gyan Khand",
+          "Tiedon todellisuus",
+          "Saram Khand",
+          "Pyrkimyksen ja ponnistelun todellisuus",
+          "Karam Khand",
+          "Armon ja toiminnan todellisuus"
+        ],
+        "explanation": "Nämä ovat Japji Sahibissa kuvatut hengelliset vaiheet eli khandit."
+      }
+    ]
+  }
+}

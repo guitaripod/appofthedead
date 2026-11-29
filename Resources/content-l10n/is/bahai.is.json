@@ -1,0 +1,544 @@
+{
+  "id": "bahai",
+  "name": "Bahá’í-trúin",
+  "description": "Kynntu þér sýn Bahá’í-trúarinnar á dauðann sem fæðingu inn í meira tilverustig, endalausa framvindu um andlega heima og tilvist himnaríkis og helvítis sem ástand nálægðar eða fjarlægðar við Guð.",
+  "icon": "nine_pointed_star",
+  "color": "#FFC0CB",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "bahai-intro",
+      "title": "Bahá’í: Dauðinn sem boðberi gleði og andlegrar fæðingar",
+      "order": 1,
+      "content": "Bahá’í-trúin setur fram einstakan og djúpan skilning á dauðanum. Hún lítur á hann ekki sem endi, heldur sem fæðingu inn í meira og eilíft tilverustig. Jarðlífinu er líkt við móðurkviðinn, sem nauðsynlegt tímabil undirbúnings og þroska sálarinnar áður en hún fer yfir í næsta heim. Líkt og fóstur þroskar líffæri og hæfileika í móðurkviðnum sem eru nauðsynleg fyrir líf þess í efnisheiminum, er mannssálinni í þessu jarðneska lífi ætlað að rækta og fága andlega eiginleika. Þessar dyggðir, svo sem kærleikur, réttlæti, samúð, heiðarleiki, sannsögli, trúfesti og það að losa sig við efnisleg gæði, eru ekki einungis siðferðileg viðmið heldur taldar nauðsynleg andleg „verkfæri“ eða hæfileikar. Þær eru hinn sanni „auður“ sálarinnar og hafa bein áhrif á getu hennar til að dafna og þroskast í hreinum andlegum heimum eftir dauðann. Dauðinn er talinn frelsun sálarinnar frá takmörkunum og hömlunum líkamans, umskipti úr heimi formsins í heim andans. Bahá’u’lláh, spámaðurinn og stofnandi Bahá’í-trúarinnar, lýsti þessari sýn á snjallan hátt þegar hann sagði: „Ég hef gert dauðann að boðbera gleði fyrir þig. Hví harmar þú?“ Þetta leggur áherslu á að þótt eðlilegur söknuður eftir hinum látnu sé viðurkenndur, eigi hann að mildast af skilningi á andlegri frelsun þeirra og upphafi mikillar, endalausrar ferðar. Frá getnaðarstundu er sálin sköpuð og hefur ferð sína, og notar jarðlífið til að rækta og fága þessa andlegu eiginleika, sem skipta sköpum fyrir framgang hennar og velgengni í næsta, hreint andlega heimi. Líkaminn er einungis tækið sem sálin tjáir sig í gegnum í þessum heimi, og þegar hann hættir starfsemi getur sálin haldið áfram ferð sinni óhindruð.",
+      "keyTerms": [
+        "Andleg fæðing",
+        "Líking við móðurkviðinn",
+        "Andlegir eiginleikar",
+        "Frelsun sálarinnar",
+        "Bahá’u’lláh",
+        "Boðberi gleði",
+        "Andleg verkfæri"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvernig lítur Bahá’í-trúin fyrst og fremst á dauðann?",
+          "options": [
+            "Sem endi tilverunnar",
+            "Sem refsingu fyrir syndir",
+            "Sem fæðingu inn í meira tilverustig",
+            "Sem djúpan svefn"
+          ],
+          "correctAnswer": "Sem fæðingu inn í meira tilverustig",
+          "explanation": "Bahá’í-trúin lítur á dauðann sem fæðingu inn í meira og eilíft tilverustig, frelsun sálarinnar frá takmörkunum líkamans."
+        },
+        {
+          "id": "bahai-q1-2",
+          "type": "trueFalse",
+          "question": "Jarðlífið er í Bahá’í-trúnni talið tímabil refsingar.",
+          "correctAnswer": "false",
+          "explanation": "Jarðlífinu er líkt við móðurkviðinn, sem nauðsynlegt tímabil undirbúnings og þroska sálarinnar áður en hún fer yfir í næsta heim."
+        },
+        {
+          "id": "bahai-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvað er talið hinn „sanni auður“ sálarinnar á ferð hennar í næsta heimi?",
+          "options": [
+            "Efnislegar eignir",
+            "Andlegir eiginleikar ræktaðir í þessu lífi",
+            "Líkamleg fegurð",
+            "Félagsleg staða"
+          ],
+          "correctAnswer": "Andlegir eiginleikar ræktaðir í þessu lífi",
+          "explanation": "Andlegir eiginleikar, svo sem kærleikur, réttlæti, samúð, heiðarleiki og sannsögli, eru taldir nauðsynleg andleg „verkfæri“ eða hæfileikar sem eru hinn sanni „auður“ sálarinnar."
+        },
+        {
+          "id": "bahai-q1-4",
+          "type": "trueFalse",
+          "question": "Bahá’u’lláh lýsti dauðanum sem „boðbera gleði“ í ritum Bahá’í-trúarinnar.",
+          "correctAnswer": "true",
+          "explanation": "Bahá’u’lláh, spámaðurinn og stofnandi Bahá’í-trúarinnar, sagði: „Ég hef gert dauðann að boðbera gleði fyrir þig. Hví harmar þú?“"
+        },
+        {
+          "id": "bahai-q1-5",
+          "type": "multipleChoice",
+          "question": "Samkvæmt Bahá’í-trúnni, hvenær hefur sálin ferð sína?",
+          "options": [
+            "Við fæðingu",
+            "Frá getnaðarstundu",
+            "Við aldur andlegs þroska (15 ára)",
+            "Þegar maður lýsir yfir trú sinni"
+          ],
+          "correctAnswer": "Frá getnaðarstundu",
+          "explanation": "Frá getnaðarstundu er sálin sköpuð og hefur ferð sína, og notar jarðlífið til að rækta og fága andlega eiginleika."
+        },
+        {
+          "id": "bahai-q1-6",
+          "type": "trueFalse",
+          "question": "Í kenningum Bahá’í er líkaminn talinn mikilvægari en sálin.",
+          "correctAnswer": "false",
+          "explanation": "Líkaminn er einungis tækið sem sálin tjáir sig í gegnum í þessum heimi, og þegar hann hættir starfsemi getur sálin haldið áfram ferð sinni óhindruð."
+        }
+      ]
+    },
+    {
+      "id": "bahai-spiritual-worlds",
+      "title": "Andlegu heimarnir: endalaus framvinda og afhjúpun leyndardóma",
+      "order": 2,
+      "content": "Kenningar Bahá’í lýsa lífinu eftir dauðann sem endalausri framvindu gegnum ýmsa andlega heima, frekar en einum lokaáfangastað sem ekkert breytist á. Þessi ferð er stöðugur vöxtur og sífellt meiri nálægð við Guð. Engin efri takmörk eru á framförum sálarinnar; hún heldur áfram að opna duldar andlegar getur sínar og dýpka skilning sinn á guðlegum leyndardómum um alla eilífð. Eftir dauðann losnar sálin undan takmörkunum tíma og rúms, sem einkenna efnisheiminn. Hún fer inn í ríki þar sem skilningur byggist ekki lengur á skynjun, heldur á andlegri innsýn og upplýsingu. Andlegu heimarnir eru ekki efnislegir staðir í þeim skilningi sem við leggjum í efnisheiminn; þeir eru fremur ríki meðvitundar, þekkingar og guðlegra eiginleika. Staða sálarinnar í næsta heimi ræðst af því andlega þroskastigi sem hún náði í jarðlífinu. Því fleiri dyggðir sem voru ræktaðar og því nær sem maður lifði vilja Guðs, því meiri er geta hans til framfara og gleði í andlegu ríkjunum. Á hinn bóginn mun sál sem tókst ekki að þroska þessa andlegu hæfileika á jörðinni ekki geta notið eða tekið þátt í andlegum veruleika næsta heims til fulls, og upplifir skort miðað við möguleika sína. Þótt ferðin sé endalaus fer hver sál fram í sínum eigin takti og í samræmi við eigin andlegan undirbúning. Ritin í Bahá’í leggja áherslu á að andlegu heimarnir séu, eins og þeir eru nú, hærra yfir mannlegan skilning hafnir, en þeir séu ríki óhugsandi fegurðar, ljóss og gleði fyrir þær sálir sem búnar eru til að ganga inn í þá. Þetta eru ríki hreins anda, þar sem sálin finnur sanna frelsi og takmarkalaus tækifæri til þekkingar og andlegs samfélags.",
+      "keyTerms": [
+        "Endalaus framvinda",
+        "Andlegir heimar",
+        "Nálægð við Guð",
+        "Duldir andlegir hæfileikar",
+        "Takmörk tíma og rúms eru lögð af",
+        "Ríki meðvitundar",
+        "Guðlegir eiginleikar"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvers eðlis er ferð sálarinnar í lífinu eftir dauðann samkvæmt kenningum Bahá’í?",
+          "options": [
+            "Kyrrstæður lokaáfangastaður",
+            "Endalaus framvinda gegnum andlega heima",
+            "Afturhvarf til tómleikans",
+            "Endurholdgun í annan efnislíkama"
+          ],
+          "correctAnswer": "Endalaus framvinda gegnum andlega heima",
+          "explanation": "Kenningar Bahá’í lýsa lífinu eftir dauðann sem endalausri framvindu gegnum ýmsa andlega heima, án efri takmarka á framförum sálarinnar."
+        },
+        {
+          "id": "bahai-q2-2",
+          "type": "trueFalse",
+          "question": "Andlegu heimarnir eru efnislegir staðir sem hægt er að staðsetja í rúminu.",
+          "correctAnswer": "false",
+          "explanation": "Andlegu heimarnir eru ekki efnislegir staðir heldur ríki meðvitundar, þekkingar og guðlegra eiginleika, þar sem skilningur byggist á andlegri innsýn."
+        },
+        {
+          "id": "bahai-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvað ræður stöðu sálarinnar í næsta heimi?",
+          "options": [
+            "Auður sem safnaðist á jörðinni",
+            "Líkamleg fegurð",
+            "Andlegt þroskastig sem náðist í jarðlífinu",
+            "Félagsleg staða"
+          ],
+          "correctAnswer": "Andlegt þroskastig sem náðist í jarðlífinu",
+          "explanation": "Staða sálarinnar í næsta heimi ræðst af því andlega þroskastigi sem hún náði í jarðlífinu."
+        },
+        {
+          "id": "bahai-q2-4",
+          "type": "trueFalse",
+          "question": "Í Bahá’í-trúnni eru efri takmörk fyrir framförum sálarinnar eftir dauðann.",
+          "correctAnswer": "false",
+          "explanation": "Engin efri takmörk eru á framförum sálarinnar; hún heldur áfram að opna duldar andlegar getur sínar og dýpka skilning sinn um alla eilífð."
+        },
+        {
+          "id": "bahai-q2-5",
+          "type": "multipleChoice",
+          "question": "Hvað gerist við samband sálarinnar við tíma og rúm eftir dauðann?",
+          "options": [
+            "Hún frýs í tíma",
+            "Hún losnar undan takmörkunum tíma og rúms",
+            "Hún upplifir tímann hægar",
+            "Hún ferðast aftur í tímann"
+          ],
+          "correctAnswer": "Hún losnar undan takmörkunum tíma og rúms",
+          "explanation": "Eftir dauðann losnar sálin undan takmörkunum tíma og rúms, sem einkenna efnisheiminn."
+        },
+        {
+          "id": "bahai-q2-6",
+          "type": "trueFalse",
+          "question": "Allar sálir fara fram á sama hraða í andlegu heimunum.",
+          "correctAnswer": "false",
+          "explanation": "Þótt ferðin sé endalaus fer hver sál fram í sínum eigin takti og í samræmi við eigin andlegan undirbúning."
+        }
+      ]
+    },
+    {
+      "id": "bahai-heaven-hell",
+      "title": "Himnaríki og helvíti: ástand nálægðar eða fjarlægðar við Guð",
+      "order": 3,
+      "content": "Í Bahá’í-trúnni er himnaríki og helvíti ekki skilið sem bókstaflegir efnislegir staðir umbunar eða refsingar, heldur sem andleg ástand eða tilvistarhættir sem lýsa sambandi sálarinnar við Guð. **Himnaríki (paradís)** er ástand nálægðar við Guð, einkennt af gleði, andlegum skilningi, upplýsingu og blómgun. Þetta ástand upplifa þær sálir sem ræktuðu guðlegar dyggðir í jarðlífinu, leitast við að lifa í samræmi við vilja Guðs og birta eiginleika hans. Umbunin í himnaríki er því andleg: sífellt dýpri vitund um kærleika, fegurð og visku Guðs og stöðug opinberun eigin fullkomnunar sálarinnar. Þetta er ástand andlegrar ánægju og framfara, þar sem sálin gleðst yfir nálægð sinni við skapara sinn. Á hinn bóginn er **helvíti (Jahannam)** ástand andlegrar fjarlægðar frá Guði, einkennt af andlegum skorti, sorg, fáfræði og fjarlægð frá guðlegum eiginleikum. Þetta ástand upplifa þær sálir sem í jarðlífinu vanræktu að rækta andlega eiginleika, og lögðu þess í stað áherslu á efnisleg markmið og sjálfsmiðaðar langanir og sneru sér þannig frá Guði. „Refsing“ helvítis er ekki ytri kvöl sem reiður Guð leggur á, heldur sá innri þjáning sem sprettur af vanþroskuðu ástandi sálarinnar og getuleysi hennar til að skynja og taka þátt í þeim andlegu veruleika sem mynda sanna hamingju. Þetta er ástand iðrunar vegna glataðra tækifæra og náttúruleg afleiðing andlegs skorts. Bæði himnaríki og helvíti eru því innri ástand sem eiga upptök sín í þessum heimi og birtast til fulls í þeim næsta. Markmið lífsins í Bahá’í-trúnni er að nálgast Guð smám saman með bæn, hugleiðslu, þjónustu við mannkynið og fylgni við andleg lögmál, og komast þannig inn í ástand „himnaríkis“ þegar á jörðinni og halda þeirri framvindu áfram endalaust í andlegu heimunum.",
+      "keyTerms": [
+        "Himnaríki (paradís)",
+        "Helvíti (Jahannam)",
+        "Tilvistarhættir",
+        "Nálægð við Guð",
+        "Fjarlægð frá Guði",
+        "Andlegur skortur",
+        "Guðlegar dyggðir",
+        "Andleg ánægja"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvernig eru himnaríki og helvíti skilin í Bahá’í-trúnni?",
+          "options": [
+            "Sem bókstaflegir efnislegir staðir umbunar eða refsingar",
+            "Sem draumástand",
+            "Sem andleg ástand eða tilvistarhættir gagnvart Guði",
+            "Sem tímabundnar blekkingar"
+          ],
+          "correctAnswer": "Sem andleg ástand eða tilvistarhættir gagnvart Guði",
+          "explanation": "Himnaríki og helvíti eru skilin sem andleg ástand eða tilvistarhættir sem lýsa sambandi sálarinnar við Guð, en ekki sem bókstaflegir efnislegir staðir."
+        },
+        {
+          "id": "bahai-q3-2",
+          "type": "trueFalse",
+          "question": "„Refsing“ helvítis í trú Bahá’í er fyrst og fremst ytri kvöl sem Guð leggur á.",
+          "correctAnswer": "false",
+          "explanation": "„Refsing“ helvítis er ekki ytri kvöl sem reiður Guð leggur á, heldur innri þjáning sem sprettur af vanþroskuðu ástandi sálarinnar og getuleysi hennar til að skynja andlegan veruleika."
+        },
+        {
+          "id": "bahai-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvað skilgreinir „himnaríki“ í trú Bahá’í?",
+          "options": [
+            "Að vera á fallegum líkamlegum stað",
+            "Ástand algerrar hvíldar og athafnaleysis",
+            "Ástand nálægðar við Guð, einkennt af gleði og andlegum skilningi",
+            "Söfnun efnislegs auðs"
+          ],
+          "correctAnswer": "Ástand nálægðar við Guð, einkennt af gleði og andlegum skilningi",
+          "explanation": "Himnaríki er ástand nálægðar við Guð, einkennt af gleði, andlegum skilningi, upplýsingu og blómgun."
+        },
+        {
+          "id": "bahai-q3-4",
+          "type": "trueFalse",
+          "question": "Bæði himnaríki og helvíti eru innri ástand sem eiga upptök sín í þessum heimi.",
+          "correctAnswer": "true",
+          "explanation": "Bæði himnaríki og helvíti eru innri ástand sem eiga upptök sín í þessum heimi og birtast til fulls í þeim næsta."
+        },
+        {
+          "id": "bahai-q3-5",
+          "type": "multipleChoice",
+          "question": "Hvað einkennir ástand helvítis (Jahannam) í kenningum Bahá’í?",
+          "options": [
+            "Líkamlegar pyndingar og eldur",
+            "Algjör tortíming sálarinnar",
+            "Andleg fjarlægð frá Guði og getuleysi til að skynja andlegan veruleika",
+            "Eilífur svefn"
+          ],
+          "correctAnswer": "Andleg fjarlægð frá Guði og getuleysi til að skynja andlegan veruleika",
+          "explanation": "Helvíti er ástand andlegrar fjarlægðar frá Guði, einkennt af andlegum skorti og getuleysi sálarinnar til að skynja og taka þátt í þeim andlega veruleika sem mynda sanna hamingju."
+        },
+        {
+          "id": "bahai-q3-6",
+          "type": "trueFalse",
+          "question": "Umbunin í himnaríki í trú Bahá’í er fyrst og fremst efnisleg unaðssemd.",
+          "correctAnswer": "false",
+          "explanation": "Umbunin í himnaríki er andleg: sífellt dýpri vitund um kærleika, fegurð og visku Guðs og stöðug opinberun eigin fullkomnunar sálarinnar."
+        }
+      ]
+    },
+    {
+      "id": "bahai-prayers-deeds",
+      "title": "Hlutverk bæna og verka fyrir hina látnu",
+      "order": 4,
+      "content": "Í Bahá’í-trúnni er staða sálarinnar í lífinu eftir dauðann fyrst og fremst ákvörðuð af andlegum þroska hennar í jarðlífinu, en hinir lifandi eru þó ekki án leiða til að styðja hina látnu. Kenningar Bahá’í leggja mikla áherslu á mikilvægi **bæna sem hinir lifandi bera fram fyrir hina látnu**. Talið er að þessar bænir styðji mjög framgang hinnar látnu sálar í andlegu heimunum. Þær eru ekki ætlaðar til að breyta úrskurði Guðs eða draga sál út úr „helvítislegu“ ástandi, heldur virka þær sem hvati sem veitir andlega orku og ljós sem gerir sálinni kleift að halda áfram upp á við með meiri auðveldum og gleði. Slíkar bænir eru tjáning kærleika, minningar og áframhaldandi andlegs sambands. Bahá’u’lláh og ‘Abdu’l-Bahá, helstu persónur trúarinnar, opinberuðu sérstakar bænir fyrir hina látnu og lögðu áherslu á mátt þeirra og virkni. Þar að auki eru dyggðir og góðverk sem ræktuð eru í jarðlífinu talin andleg „verkfæri“ eða hæfileikar sem sálin tekur með sér í næsta heim. Þetta eru ekki einungis siðferðileg viðmið heldur innbyggðir andlegir eiginleikar (eins og kærleikur, viska, samúð, réttlæti og einlægni) sem skipta sköpum fyrir framgang sálarinnar og velgengni hennar í hreinum andlega heiminum. Þeir gera sálinni kleift að skilja andlegan veruleika, upplifa djúpa gleði og nálgast Guð sífellt meira. Á hinn bóginn geta andlegir annmarkar eða óunnin neikvæð einkenni úr jarðlífinu orðið hindranir sem gera ferð sálarinnar erfiðari þangað til þessir annmarkar eru yfirstignir með guðlegri náð og eigin viðleitni. Þess vegna er áhersla Bahá’í á réttláta breytni, óeigingjarna þjónustu og stöðugan andlegan vöxt í þessu lífi beintengd getu sálarinnar til að fara um og dafna í andlegu heimunum eftir dauðann, en ástrík bænahald hinna lifandi veitir henni auka stuðning.",
+      "keyTerms": [
+        "Bænir fyrir hina látnu",
+        "Andlegur framgangur",
+        "Bahá’u’lláh",
+        "‘Abdu’l-Bahá",
+        "Andleg verkfæri",
+        "Guðleg náð",
+        "Óeigingjörn þjónusta",
+        "Andlegur vöxtur"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q4-1",
+          "type": "multipleChoice",
+          "question": "Hver er þýðing bæna sem hinir lifandi bera fram fyrir hina látnu í Bahá’í-trúnni?",
+          "options": [
+            "Þær geta breytt úrskurði Guðs um sálina",
+            "Talið er að þær styðji mjög andlegan framgang sálarinnar",
+            "Þær eru eingöngu táknrænar og hafa engin raunveruleg áhrif",
+            "Þær ákvarða lokaáfangastað sálarinnar"
+          ],
+          "correctAnswer": "Talið er að þær styðji mjög andlegan framgang sálarinnar",
+          "explanation": "Talið er að bænir hinna lifandi styðji mjög framgang hinnar látnu sálar í andlegu heimunum með því að veita andlega orku og ljós."
+        },
+        {
+          "id": "bahai-q4-2",
+          "type": "trueFalse",
+          "question": "Andlegir annmarkar úr jarðlífinu hafa engin áhrif á ferð sálarinnar í lífinu eftir dauðann.",
+          "correctAnswer": "false",
+          "explanation": "Andlegir annmarkar eða óunnin neikvæð einkenni úr jarðlífinu geta orðið hindranir sem gera ferð sálarinnar erfiðari þangað til þeir eru yfirstignir."
+        },
+        {
+          "id": "bahai-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvað eru góðverk og dyggðir ræktaðar í þessu lífi fyrir sálina í næsta heimi?",
+          "options": [
+            "Tímabundnar truflanir",
+            "Líkamlegar eignir",
+            "Andleg „verkfæri“ eða hæfileikar til framfara",
+            "Minnisauki"
+          ],
+          "correctAnswer": "Andleg „verkfæri“ eða hæfileikar til framfara",
+          "explanation": "Dyggðir og góðverk sem ræktuð eru í jarðlífinu eru talin andleg „verkfæri“ eða hæfileikar sem sálin tekur með sér í næsta heim, nauðsynleg til framgangs hennar."
+        },
+        {
+          "id": "bahai-q4-4",
+          "type": "trueFalse",
+          "question": "Bænir fyrir hina látnu eiga að breyta úrskurði Guðs eða draga sál út úr helvíti.",
+          "correctAnswer": "false",
+          "explanation": "Bænirnar eru ekki ætlaðar til að breyta úrskurði Guðs eða draga sál út úr „helvítislegu“ ástandi, heldur virka þær sem hvati sem veitir andlega orku og ljós."
+        },
+        {
+          "id": "bahai-q4-5",
+          "type": "multipleChoice",
+          "question": "Hvaða andlegu eiginleikar eru nefndir sem nauðsynlegir fyrir framgang sálarinnar í lífinu eftir dauðann?",
+          "options": [
+            "Líkamlegur styrkur og fegurð",
+            "Kærleikur, viska, samúð, réttlæti og einlægni",
+            "Auður og félagsleg tengsl",
+            "Einungis vitsmunaleg þekking"
+          ],
+          "correctAnswer": "Kærleikur, viska, samúð, réttlæti og einlægni",
+          "explanation": "Þessir innbyggðu andlegu eiginleikar gera sálinni kleift að skilja andlegan veruleika, upplifa djúpa gleði og nálgast Guð sífellt meira."
+        },
+        {
+          "id": "bahai-q4-6",
+          "type": "trueFalse",
+          "question": "Bahá’u’lláh og ‘Abdu’l-Bahá opinberuðu sérstakar bænir fyrir hina látnu.",
+          "correctAnswer": "true",
+          "explanation": "Bahá’u’lláh og ‘Abdu’l-Bahá, helstu persónur trúarinnar, opinberuðu sérstakar bænir fyrir hina látnu og lögðu áherslu á mátt þeirra og virkni."
+        }
+      ]
+    },
+    {
+      "id": "bahai-interconnectedness",
+      "title": "Samtenging heimanna og birtingarmyndir Guðs",
+      "order": 5,
+      "content": "Bahá’í-trúin leggur áherslu á djúpa samtengingu allra heima: hins efnislega, hins mannlega og hins andlega. Þetta eru ekki aðskildir, einangraðir heimar heldur ólíkar víddir eins sameinaðs veruleika, sem allar eiga uppruna sinn í einni guðlegri uppsprettu. Andlegu heimarnir, þar sem sálin fer fram eftir dauðann, eru nátengdir jarðnesku tilveru okkar. Þetta samband viðheldur sér einkum með stöðugri opinberun vilja Guðs og eiginleika hans fyrir útvalda boðbera hans, sem kallast **birtingarmyndir Guðs**. Persónur eins og Bahá’u’lláh, Báb, Jesús Kristur, Móse, Múhameð, Zarathústra, Búdda, Krishna og fleiri eru taldar fullkomnir speglar sem endurkasta ljósi Guðs inn í mannheiminn. Kenningar þeirra og fordæmi veita andleg lögmál, meginreglur og leiðsögn sem sálir þurfa til að rækta þær dyggðir sem tryggja framgang þeirra bæði í þessu lífi og því næsta. Birtingarmyndir Guðs eru brúin milli mannlegs og guðlegs sviðs, og gera mannkyninu kleift að skilja tilgang Guðs og rækta þá andlegu hæfileika sem nauðsynlegir eru til framfara í lífinu eftir dauðann. Áhrif þeirra takmarkast ekki við efnisheiminn; andlegur veruleiki þeirra lifir dauðann af og heldur áfram að leiða og hvetja sálir í andlegu heimunum. Í gegnum kenningar sínar öðlast sálir í lífinu eftir dauðann dýpri skilning á leyndardómunum sem þær mæta og eru færar um að halda áfram ferð sinni til að nálgast Guð. Andlegur grunnur sem lagður er í þessum heimi með fylgni við kenningar birtingarmynda Guðs hefur þannig bein áhrif á getu sálarinnar til gleði og skilnings í andlegu heimunum. Sýn Bahá’í á lífið eftir dauðann er því ein af kraftmikilli, stöðugri gagnverkun innan víðfeðms, samtengds andlegs alheims, sem Guð leiðir og heldur uppi eilíflega af takmarkalausum kærleika og visku, og opinberar í gegnum guðlega kennara sína.",
+      "keyTerms": [
+        "Samtenging heima",
+        "Birtingarmyndir Guðs",
+        "Guðleg uppspretta",
+        "Bahá’u’lláh",
+        "Andleg lögmál",
+        "Andlegir eiginleikar",
+        "Guðlegir kennarar",
+        "Sameinaður veruleiki"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q5-1",
+          "type": "multipleChoice",
+          "question": "Hverjir eru „birtingarmyndir Guðs“ í Bahá’í-trúnni?",
+          "options": [
+            "Aðeins Bahá’u’lláh",
+            "Venjulegar manneskjur með andlega innsýn",
+            "Guðlegir boðberar sem endurspegla fullkomlega ljós Guðs og leiðbeina mannkyninu",
+            "Englar sem aðstoða sálir eftir dauðann"
+          ],
+          "correctAnswer": "Guðlegir boðberar sem endurspegla fullkomlega ljós Guðs og leiðbeina mannkyninu",
+          "explanation": "Birtingarmyndir Guðs eru guðlegir boðberar sem endurspegla fullkomlega ljós Guðs og leiðbeina mannkyninu, eins og Bahá’u’lláh, Báb, Jesús, Móse og fleiri."
+        },
+        {
+          "id": "bahai-q5-2",
+          "type": "trueFalse",
+          "question": "Andlegu heimarnir eru algerlega aðskildir og einangraðir frá efnisheiminum.",
+          "correctAnswer": "false",
+          "explanation": "Bahá’í-trúin leggur áherslu á djúpa samtengingu allra heima, hins efnislega, mannlega og andlega, sem ólíkra vídda eins sameinaðs veruleika."
+        },
+        {
+          "id": "bahai-q5-3",
+          "type": "multipleChoice",
+          "question": "Hvert er meginhlutverk birtingarmynda Guðs í tengslum við lífið eftir dauðann?",
+          "options": [
+            "Að dæma sálir eftir dauðann",
+            "Að veita andleg lögmál og leiðsögn svo sálir geti þroskast bæði í þessu lífi og því næsta",
+            "Að flytja sálir líkamlega til himna",
+            "Að skapa ný andleg heimkynni"
+          ],
+          "correctAnswer": "Að veita andleg lögmál og leiðsögn svo sálir geti þroskast bæði í þessu lífi og því næsta",
+          "explanation": "Kenningar þeirra og fordæmi veita andleg lögmál, meginreglur og leiðsögn sem sálir þurfa til að rækta þær dyggðir sem tryggja framgang þeirra bæði í þessu lífi og því næsta."
+        },
+        {
+          "id": "bahai-q5-4",
+          "type": "trueFalse",
+          "question": "Áhrif birtingarmynda Guðs takmarkast við efnisheiminn og enda með dauða þeirra.",
+          "correctAnswer": "false",
+          "explanation": "Áhrif þeirra takmarkast ekki við efnisheiminn; andlegur veruleiki þeirra lifir dauðann af og heldur áfram að leiða og hvetja sálir í andlegu heimunum."
+        },
+        {
+          "id": "bahai-q5-5",
+          "type": "multipleChoice",
+          "question": "Hvaða trúarlegar persónur eru nefndar sem dæmi um birtingarmyndir Guðs?",
+          "options": [
+            "Aðeins Bahá’u’lláh og Báb",
+            "Dýrlingar og dulspekingar úr ýmsum trúarhefðum",
+            "Bahá’u’lláh, Báb, Jesús, Móse, Múhameð, Zarathústra, Búdda og Krishna",
+            "Stjórnmála- og samfélagsumbótamenn"
+          ],
+          "correctAnswer": "Bahá’u’lláh, Báb, Jesús, Móse, Múhameð, Zarathústra, Búdda og Krishna",
+          "explanation": "Persónur eins og Bahá’u’lláh, Báb, Jesús Kristur, Móse, Múhameð, Zarathústra, Búdda, Krishna og fleiri eru taldar fullkomnir speglar sem endurkasta ljósi Guðs inn í mannheiminn."
+        },
+        {
+          "id": "bahai-q5-6",
+          "type": "trueFalse",
+          "question": "Sýn Bahá’í á lífið eftir dauðann felur í sér kyrrstæða, óbreytanlega andlega tilveru.",
+          "correctAnswer": "false",
+          "explanation": "Sýn Bahá’í á lífið eftir dauðann er ein af kraftmikilli, stöðugri gagnverkun innan víðfeðms, samtengds andlegs alheims, sem Guð leiðir og heldur uppi af takmarkalausum kærleika og visku."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "bahai-mastery",
+    "title": "Lokapróf í Bahá’í-trúnni",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "bahai-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvernig lítur Bahá’í-trúin fyrst og fremst á dauðann?",
+        "options": [
+          "Sem endi tilverunnar",
+          "Sem refsingu fyrir syndir",
+          "Sem fæðingu inn í meira tilverustig",
+          "Sem djúpan svefn"
+        ],
+        "correctAnswer": "Sem fæðingu inn í meira tilverustig",
+        "explanation": "Bahá’í-trúin lítur á dauðann sem fæðingu inn í meira og eilíft tilverustig, frelsun sálarinnar frá takmörkunum líkamans."
+      },
+      {
+        "id": "bahai-mt-q2",
+        "type": "trueFalse",
+        "question": "Jarðlífið er í Bahá’í-trúnni talið tímabil refsingar.",
+        "correctAnswer": "false",
+        "explanation": "Jarðlífinu er líkt við móðurkviðinn, sem nauðsynlegt tímabil undirbúnings og þroska sálarinnar áður en hún fer yfir í næsta heim."
+      },
+      {
+        "id": "bahai-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hvert er eðli ferðar sálarinnar í lífinu eftir dauðann samkvæmt kenningum Bahá’í?",
+        "options": [
+          "Kyrrstæður lokaáfangastaður",
+          "Endalaus framvinda gegnum andlega heima",
+          "Afturhvarf til tómleikans",
+          "Endurholdgun í annan efnislíkama"
+        ],
+        "correctAnswer": "Endalaus framvinda gegnum andlega heima",
+        "explanation": "Kenningar Bahá’í lýsa lífinu eftir dauðann sem endalausri framvindu gegnum ýmsa andlega heima, án efri takmarka á framförum sálarinnar."
+      },
+      {
+        "id": "bahai-mt-q4",
+        "type": "matching",
+        "question": "Paraðu hugtak Bahá’í-trúarinnar við lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Himnaríki",
+            "right": "Ástand nálægðar við Guð"
+          },
+          {
+            "left": "Helvíti",
+            "right": "Ástand fjarlægðar frá Guði"
+          },
+          {
+            "left": "Andlegir eiginleikar",
+            "right": "Verkfæri til framfara í næsta heimi"
+          },
+          {
+            "left": "Birtingarmyndir Guðs",
+            "right": "Guðlegir boðberar sem endurspegla ljós Guðs"
+          }
+        ],
+        "correctAnswer": [
+          "Himnaríki",
+          "Ástand nálægðar við Guð",
+          "Helvíti",
+          "Ástand fjarlægðar frá Guði",
+          "Andlegir eiginleikar",
+          "Verkfæri til framfara í næsta heimi",
+          "Birtingarmyndir Guðs",
+          "Guðlegir boðberar sem endurspegla ljós Guðs"
+        ],
+        "explanation": "Þetta eru meginhugtök í kenningum Bahá’í um lífið eftir dauðann."
+      },
+      {
+        "id": "bahai-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvernig eru himnaríki og helvíti skilin í Bahá’í-trúnni?",
+        "options": [
+          "Sem bókstaflegir efnislegir staðir umbunar eða refsingar",
+          "Sem draumástand",
+          "Sem andleg ástand eða tilvistarhættir gagnvart Guði",
+          "Sem tímabundnar blekkingar"
+        ],
+        "correctAnswer": "Sem andleg ástand eða tilvistarhættir gagnvart Guði",
+        "explanation": "Himnaríki og helvíti eru skilin sem andleg ástand eða tilvistarhættir sem lýsa sambandi sálarinnar við Guð, en ekki sem bókstaflegir efnislegir staðir."
+      },
+      {
+        "id": "bahai-mt-q6",
+        "type": "trueFalse",
+        "question": "„Refsing“ helvítis í trú Bahá’í er fyrst og fremst ytri kvöl sem Guð leggur á.",
+        "correctAnswer": "false",
+        "explanation": "„Refsing“ helvítis er ekki ytri kvöl sem reiður Guð leggur á, heldur innri þjáning sem sprettur af vanþroskuðu ástandi sálarinnar og getuleysi hennar til að skynja andlegan veruleika."
+      },
+      {
+        "id": "bahai-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hver er þýðing bæna sem hinir lifandi bera fram fyrir hina látnu í Bahá’í-trúnni?",
+        "options": [
+          "Þær geta breytt úrskurði Guðs um sálina",
+          "Talið er að þær styðji mjög andlegan framgang sálarinnar",
+          "Þær eru eingöngu táknrænar og hafa engin raunveruleg áhrif",
+          "Þær ákvarða lokaáfangastað sálarinnar"
+        ],
+        "correctAnswer": "Talið er að þær styðji mjög andlegan framgang sálarinnar",
+        "explanation": "Talið er að bænir hinna lifandi styðji mjög framgang hinnar látnu sálar í andlegu heimunum með því að veita andlega orku og ljós."
+      },
+      {
+        "id": "bahai-mt-q8",
+        "type": "multipleChoice",
+        "question": "Hverjir eru „birtingarmyndir Guðs“ í Bahá’í-trúnni?",
+        "options": [
+          "Aðeins Bahá’u’lláh",
+          "Venjulegar manneskjur með andlega innsýn",
+          "Guðlegir boðberar sem endurspegla fullkomlega ljós Guðs og leiðbeina mannkyninu",
+          "Englar sem aðstoða sálir eftir dauðann"
+        ],
+        "correctAnswer": "Guðlegir boðberar sem endurspegla fullkomlega ljós Guðs og leiðbeina mannkyninu",
+        "explanation": "Birtingarmyndir Guðs eru guðlegir boðberar sem endurspegla fullkomlega ljós Guðs og leiðbeina mannkyninu, eins og Bahá’u’lláh, Báb, Jesús, Móse og fleiri."
+      },
+      {
+        "id": "bahai-mt-q9",
+        "type": "trueFalse",
+        "question": "Andlegu heimarnir eru algerlega aðskildir og einangraðir frá efnisheiminum.",
+        "correctAnswer": "false",
+        "explanation": "Bahá’í-trúin leggur áherslu á djúpa samtengingu allra heima, hins efnislega, mannlega og andlega, sem ólíkra vídda eins sameinaðs veruleika."
+      },
+      {
+        "id": "bahai-mt-q10",
+        "type": "multipleChoice",
+        "question": "Hvert er meginhlutverk birtingarmynda Guðs í tengslum við lífið eftir dauðann?",
+        "options": [
+          "Að dæma sálir eftir dauðann",
+          "Að veita andleg lögmál og leiðsögn svo sálir geti þroskast bæði í þessu lífi og því næsta",
+          "Að flytja sálir líkamlega til himna",
+          "Að skapa ný andleg heimkynni"
+        ],
+        "correctAnswer": "Að veita andleg lögmál og leiðsögn svo sálir geti þroskast bæði í þessu lífi og því næsta",
+        "explanation": "Kenningar þeirra og fordæmi veita andleg lögmál, meginreglur og leiðsögn sem sálir þurfa til að rækta þær dyggðir sem tryggja framgang þeirra bæði í þessu lífi og því næsta."
+      }
+    ]
+  }
+}

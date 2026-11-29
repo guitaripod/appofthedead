@@ -1,0 +1,666 @@
+{
+  "id": "anthroposophy",
+  "name": "Antroposófía",
+  "description": "Kynnstu andlegri vísindarannsókn Rudolfs Steiner á dauðanum, kortlagðu meðvitaða þróun sálarinnar í gegnum plánetusvið, lífsyfirlit og karmíska vefnað í undirbúningi fyrir komandi holdgun.",
+  "icon": "flower_of_life",
+  "color": "#4682B4",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "anthroposophy-intro",
+      "title": "Antroposófía: Meðvituð þróun og mannleg uppbygging",
+      "order": 1,
+      "content": "Antroposófía Rudolfs Steiner býður upp á sérstæðan sýn á dauðann og tilveruna eftir dauðann, innan ramma andlegrar vísindarannsóknar hans. Hún gengur út frá því að maðurinn sé samsettur úr mörgum líkömum eða meginreglum sem skiljast að við dauðann. Þessi för er ekki endir heldur kerfisbundin umbreyting, sem leiðir sálina í gegnum ýmis andleg ríki og plánetusvið, og er hvert þeirra hannað til að þroska mismunandi þætti kosmískrar vitundar. Við líkamlegan dauða skilur eterlíkaminn, oft lýstur sem lífskrafturinn eða myndandi öflin, sig frá líkamanum. Þessi aðskilnaður tekur venjulega þrjá daga. Á þessum mikilvæga tíma upplifir einstaklingurinn djúpt „lífsyfirlit“ eða „minnismynd“. Þetta er ekki einungis upprifjun atburða heldur fullkomin og lifandi endurupplifun alls jarðlífsins, séð ekki frá hans eigin huglæga sjónarhorni, heldur frá sjónarhorni allra þeirra vera sem hann átti samskipti við. Þetta þýðir að finna þann sársauka sem hann olli og þá gleði sem hann deildi, sem leiðir til djúprar og oft ákafrar siðferðilegrar skilnings á fyrri gjörðum sínum og áhrifum þeirra á aðra. Þetta ferli er afgerandi til að mynda djúpan siðferðilegan skilning og leggja grunn að karmísku jafnvægi í framtíðinni. Eterlíkaminn sjálfur leysist að lokum upp aftur í hinn almenna eter, venjulega eftir þessa þrjá daga, og skilur „Ég-ið“ og stjörnulíkamann eftir til að halda áfram för sinni.",
+      "keyTerms": [
+        "Antroposófía",
+        "Rudolf Steiner",
+        "Eterlíkami",
+        "Lífsyfirlit",
+        "Kosmísk vitund",
+        "Andleg vísindi",
+        "Mannleg uppbygging"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "anthroposophy-q1-1",
+          "type": "multipleChoice",
+          "question": "Hver stofnaði antroposófíu?",
+          "options": [
+            "Carl Jung",
+            "Helena Blavatsky",
+            "Rudolf Steiner",
+            "Emanuel Swedenborg"
+          ],
+          "correctAnswer": "Rudolf Steiner",
+          "explanation": "Antroposófía Rudolfs Steiner rekur för dauðans með andlegri vísindarannsókn."
+        },
+        {
+          "id": "anthroposophy-q1-2",
+          "type": "trueFalse",
+          "question": "Lífsyfirlitið eftir dauðann er einungis upplifað frá eigin sjónarhorni.",
+          "correctAnswer": "false",
+          "explanation": "Lífsyfirlitið er upplifað frá sjónarhorni annarra."
+        },
+        {
+          "id": "anthroposophy-q1-3",
+          "type": "multipleChoice",
+          "question": "Hversu lengi helst eterlíkaminn yfirleitt tengdur eftir líkamlegan dauða?",
+          "options": [
+            "Sjö daga",
+            "Einn dag",
+            "Þrjá daga",
+            "Leysist strax upp"
+          ],
+          "correctAnswer": "Þrjá daga",
+          "explanation": "Eftir dauðann skilur eterlíkaminn (lífskrafturinn) sig frá líkamanum á þremur dögum, og á þeim tíma er heildstætt lífsyfirlit upplifað."
+        },
+        {
+          "id": "anthroposophy-q1-4",
+          "type": "trueFalse",
+          "question": "Dauðinn er í antroposófíu talinn endir frekar en umbreyting.",
+          "correctAnswer": "false",
+          "explanation": "Þessi för er ekki endir heldur kerfisbundin umbreyting, sem leiðir sálina í gegnum ýmis andleg ríki og plánetusvið."
+        },
+        {
+          "id": "anthroposophy-q1-5",
+          "type": "multipleChoice",
+          "question": "Hvað upplifir maður í lífsyfirlitinu?",
+          "options": [
+            "Aðeins ánægjulegar minningar",
+            "Þann sársauka sem hann olli og þá gleði sem hann deildi, séð frá sjónarhorni annarra",
+            "Tómarúm",
+            "Komandi holdgun"
+          ],
+          "correctAnswer": "Þann sársauka sem hann olli og þá gleði sem hann deildi, séð frá sjónarhorni annarra",
+          "explanation": "Þetta þýðir að finna þann sársauka sem maður olli og þá gleði sem hann deildi, sem leiðir til djúprar siðferðilegrar skilnings á fyrri gjörðum."
+        },
+        {
+          "id": "anthroposophy-q1-6",
+          "type": "trueFalse",
+          "question": "Eterlíkaminn leysist upp í hinn almenna eter eftir u.þ.b. þrjá daga.",
+          "correctAnswer": "true",
+          "explanation": "Eterlíkaminn leysist að lokum upp aftur í hinn almenna eter, venjulega eftir þessa þrjá daga."
+        }
+      ]
+    },
+    {
+      "id": "anthroposophy-astral-purification",
+      "title": "Stjörnulíkaminn og hreinsun Kamaloca",
+      "order": 2,
+      "content": "Eftir að eterlíkaminn hefur leyst upp heldur för einstaklingsins áfram með stjörnulíkamanum, sem talinn er bera langanir, tilfinningar, samúð og andúð. Þessi stjörnulíkami gengur í gegnum hreinsunartímabil í því sem Steiner nefndi „sálarheiminn“, oft kallaður „Kamaloca“, hugtak fengið að láni frá austrænni dulspeki. Á þessu mjög huglæga skeiði er sálin sögð upplifa brennslu lægri langana sinna og tengsla við jarðneska skynjun og ástríður. Þetta er ekki refsiferli heldur nauðsynleg hreinsun þar sem sálin mætir tilgangsleysi og tómleika þessara langana þegar þær eru ekki lengur studdar af líkama. Til dæmis gæti manneskja sem var mjög gráðug í lifanda lífi upplifað mikla þrá eftir veraldlegum eignum, en án þess að geta svalað henni, sem leiðir til djúprar skilnings á tómleika slíkra langana. Lengd þessa hreinsunarskeiðs fer eftir styrk jarðneskra tengsla og er almennt talin um það bil þriðjungur af lengd jarðlífsins sem lauk. Þetta skeið er afgerandi til að hreinsa sálina og undirbúa hana fyrir æðri andlega reynslu, svo hún geti losað sig við þéttari þætti tilveru sinnar og samræmst betur sínu sanna andlega eðli. Án þessarar hreinsunar væri sálin þungfær af jarðneskum tilhneigingum sínum, sem myndi hindra hana í að stíga upp til æðri ríkja.",
+      "keyTerms": [
+        "Stjörnulíkami",
+        "Sálarheimurinn",
+        "Kamaloca",
+        "Hreinsun",
+        "Lægri langanir",
+        "Jarðnesk tengsl"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "anthroposophy-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvers vegna er tímabil „Kamaloca“?",
+          "options": [
+            "Eilíf þjáning",
+            "Söfnun nýs karma",
+            "Hreinsun lægri langana",
+            "Líkamleg hvíld"
+          ],
+          "correctAnswer": "Hreinsun lægri langana",
+          "explanation": "Lægri langanir brenna burt þegar þær mæta tilgangsleysi sínu án líkama. Þetta tímabil í Kamaloca varir u.þ.b. þriðjung af lengd jarðlífsins."
+        },
+        {
+          "id": "anthroposophy-q2-2",
+          "type": "trueFalse",
+          "question": "Stjörnulíkaminn er sami og líkamlegi líkaminn.",
+          "correctAnswer": "false",
+          "explanation": "Stjörnulíkaminn tengist löngunum og tilfinningum."
+        },
+        {
+          "id": "anthroposophy-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvað gerist um lægri langanir sálarinnar í Kamaloca?",
+          "options": [
+            "Þær magnast endalaust",
+            "Þær gleymast alveg",
+            "Þær brenna burt þegar sálin upplifir tilgangsleysi þeirra",
+            "Þær færast yfir á aðra veru"
+          ],
+          "correctAnswer": "Þær brenna burt þegar sálin upplifir tilgangsleysi þeirra",
+          "explanation": "Á þessu tímabili, oft kallað „Kamaloca“, brenna lægri langanir burt þegar sálin upplifir tilgangsleysi þeirra án líkama."
+        },
+        {
+          "id": "anthroposophy-q2-4",
+          "type": "trueFalse",
+          "question": "Kamaloca-tímabilið er refsiferli fyrir jarðneskar syndir.",
+          "correctAnswer": "false",
+          "explanation": "Þetta er ekki refsiferli heldur nauðsynleg hreinsun þar sem sálin mætir tilgangsleysi og tómleika langana sinna."
+        },
+        {
+          "id": "anthroposophy-q2-5",
+          "type": "multipleChoice",
+          "question": "Hversu lengi varir Kamaloca-tímabilið yfirleitt?",
+          "options": [
+            "Sjö daga",
+            "Eitt ár",
+            "U.þ.b. þriðjung af lengd jarðlífsins",
+            "Að eilífu"
+          ],
+          "correctAnswer": "U.þ.b. þriðjung af lengd jarðlífsins",
+          "explanation": "Lengd þessa hreinsunarskeiðs fer eftir styrk jarðneskra tengsla og er almennt talin u.þ.b. þriðjungur af lengd jarðlífsins."
+        },
+        {
+          "id": "anthroposophy-q2-6",
+          "type": "trueFalse",
+          "question": "Stjörnulíkaminn ber langanir, tilfinningar, samúð og andúð.",
+          "correctAnswer": "true",
+          "explanation": "Stjörnulíkaminn er talinn bera langanir, tilfinningar, samúð og andúð."
+        }
+      ]
+    },
+    {
+      "id": "anthroposophy-planetary-spheres",
+      "title": "Uppstigning um plánetusvið og kosmískar ferðir",
+      "order": 3,
+      "content": "Þegar sálin hefur gengist undir hreinsun í Kamaloca leggur hún af stað í mikla uppstigningu gegnum röð plánetusviða, sem hvert um sig táknar ákveðið stig í þroska kosmískrar vitundar og tiltekið andlegt verkefni. Þessi svið eru ekki einungis efnislegar plánetur heldur andleg ríki tengd þeim frumgerðaöflum og eiginleikum sem þessar plánetur bera með sér. Ferðin hefst á Tunglsviðinu, þar sem sálin vinnur að því að losa sig að fullu við þær jarðnesku tengingar og áhrif sem eftir eru, einkum þær sem tengjast venjum og eðlisávísunum. Næst kemur Merkúríussviðið, þar sem sálin þróar siðferðilega færni og styrkir samviskuna og lærir að fella andlegan sannleika inn í hagnýtar og siðferðilegar athafnir. Venusarsviðið fylgir á eftir, og er helgað reynslu og ræktun kosmísks kærleika, fegurðar og samræmis, sem víkkar út getu sálarinnar til óeigingjarnrar ástúðar. Sólarsviðið er sérlega afgerandi stig, því þar er sálin sögð mæta Kristsverunni, miðlægri andlegri veru í Antroposófíu. Á þessu sviði gerir sálin djúpt yfirlit yfir andlega merkingu lífs síns og skilur æðri tilgang og þýðingu jarðnesku reynslunnar og þeirra karmísku þráða sem hún hefur ofið. Þessi fundur með Kristsverunni er umbreytandi, og miðlar andlegri visku og styrk. Ferðin heldur áfram til Mars-sviðsins, þar sem sálin þróar með sér andlegt hugrekki, viljastyrk og getu til sjálfsstaðhæfingar í þágu æðri hugsjóna. Júpíters-sviðið innrætir kosmíska visku, örlæti og skilning á alheimslögmálum og réttlæti. Loks nær sálin Satúrnussviðinu, sem markar mörkin milli hins næsta sólkerfis og hinna víðáttumiklu kosmísku ríkja dýrahringsins. Hér íhugar sálin örlög, tíma og heildarramma tilveru sinnar og býr sig undir lokaferð sína inn í hið stóra kosmos. Hvert svið stuðlar að fágun og útvíkkun sálarinnar og undirbýr hana fyrir hið mikilvæga verkefni að búa sig undir nýja holdgun.",
+      "keyTerms": [
+        "Plánetusvið",
+        "Tunglsviðið",
+        "Merkúríussviðið",
+        "Venusarsviðið",
+        "Sólarsviðið",
+        "Mars-sviðið",
+        "Júpíters-sviðið",
+        "Satúrnussviðið",
+        "Kristsveran",
+        "Kosmísk vitund"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "anthroposophy-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvaða plánetusvið tengist því að losa sig við jarðnesk tengsl?",
+          "options": [
+            "Sólarsviðið",
+            "Tunglsviðið",
+            "Mars-sviðið",
+            "Júpíters-sviðið"
+          ],
+          "correctAnswer": "Tunglsviðið",
+          "explanation": "Tunglsviðið: losun jarðneskra tengsla."
+        },
+        {
+          "id": "anthroposophy-q3-2",
+          "type": "trueFalse",
+          "question": "Sálin íhugar andlega þýðingu lífs síns á Mars-sviðinu.",
+          "correctAnswer": "false",
+          "explanation": "Sálin mætir Kristsverunni og íhugar andlega þýðingu lífs síns á Sólarsviðinu."
+        },
+        {
+          "id": "anthroposophy-q3-3",
+          "type": "multipleChoice",
+          "question": "Á hvaða sviði mætir sálin Kristsverunni?",
+          "options": [
+            "Tunglsviðinu",
+            "Venusarsviðinu",
+            "Sólarsviðinu",
+            "Satúrnussviðinu"
+          ],
+          "correctAnswer": "Sólarsviðinu",
+          "explanation": "Sólarsviðið er staðurinn þar sem sálin mætir Kristsverunni og endurskoðar andlega þýðingu lífs síns."
+        },
+        {
+          "id": "anthroposophy-q3-4",
+          "type": "trueFalse",
+          "question": "Plánetusvið í antroposófíu eru eingöngu efnislegar plánetur.",
+          "correctAnswer": "false",
+          "explanation": "Þessi svið eru ekki einungis efnislegar plánetur heldur andleg ríki tengd frumgerðaöflunum og eiginleikunum sem þessar plánetur bera með sér."
+        },
+        {
+          "id": "anthroposophy-q3-5",
+          "type": "multipleChoice",
+          "question": "Hvaða svið þróar siðferðilega færni og styrkir samviskuna?",
+          "options": [
+            "Tunglsviðið",
+            "Merkúríussviðið",
+            "Venusarsviðið",
+            "Mars-sviðið"
+          ],
+          "correctAnswer": "Merkúríussviðið",
+          "explanation": "Næst kemur Merkúríussviðið, þar sem sálin þróar siðferðilega færni og styrkir samviskuna."
+        },
+        {
+          "id": "anthroposophy-q3-6",
+          "type": "trueFalse",
+          "question": "Satúrnus markar mörkin milli sólkerfisins og dýrahringsins.",
+          "correctAnswer": "true",
+          "explanation": "Loks nær sálin Satúrnussviðinu, sem markar mörkin milli hins næsta sólkerfis og hinna víðáttumiklu kosmísku ríkja dýrahringsins."
+        }
+      ]
+    },
+    {
+      "id": "anthroposophy-zodiac-incarnation",
+      "title": "Ríki dýrahringsins, karmískur vefnaður og ný holdgun",
+      "order": 4,
+      "content": "Eftir að hafa farið um plánetusviðin og náð Satúrnusi, fer sálin yfir mörk sólkerfisins og gengur inn í víðáttu ríkja dýrahringsins. Þessi ríki eru ekki einungis stjörnumerki heldur kraftmikil kosmísk svæði, full af öflugum andlegum metorðum og myndandi öflum. Hér gengur sálin í djúpt samstarf við þessar metorðaverur (eins og Engla, Erkienglar og Archai) og tekur virkan þátt í undirbúningi næstu holdgunar sinnar. Þetta er afgerandi stig „karmísks vefnaðar“, þar sem sálin, í fullri meðvitaðri vitund, vinnur að því að jafna fyrri gjörðir og ásetning með þörfum framtíðarþróunar. Hún velur vandlega aðstæður næsta jarðlífs síns, þar á meðal framtíðarforeldra, fjölskyldu, félagslegt umhverfi, sögulegt tímabil og jafnvel mögulegar lífsáskoranir og tækifæri. Þetta flókna ferli tryggir að væntanleg holdgun veiti nákvæmlega þau skilyrði sem sálin þarf til að takast á við ógreidd karmísk skuld, þroska falda hæfileika og efla andlega þróun sína. „Miðnætti tilverunnar“ er mikilvægt hugtak í þessum kosmísku ríkjum. Það markar þann stað þar sem sálin er lengst frá jörðinni, djúpast sokkin í andlega stórheiminn og hátindur kosmískrar vitundar hennar. Þetta er augnablik djúprar andlegrar innsýnar og sameiningar við kosmíska visku, áður en óhjákvæmileg heimför hefst. Í kjölfar þessa hátindar hefur sálin smám saman niðurgöngu sína og rekur sporin til baka gegnum plánetusviðin. Á leiðinni niður safnar hún þeim sérstöku andlegu öflum og frumgerðaáhrifum sem tengjast hverju sviði, og þau eru nauðsynleg til að mynda og fylla nýjan líkama hennar. Þetta ferli nær hápunkti í getnaðinum og fæðingu, þar sem nýtt hringrás jarðlífs hefst og sálin getur birt afleiðingar karmísks vefnaðar síns og haldið áfram meðvituðum þroska sínum í hinum eðlisræna heimi. Þessi hringrás undirstrikar að í Antroposófíu er endurholdgun grundvallarregla mannlegrar þróunar og andlegrar framþróunar.",
+      "keyTerms": [
+        "Ríki dýrahringsins",
+        "Karmískur vefnaður",
+        "Næsta holdgun",
+        "Miðnætti tilverunnar",
+        "Metorðaverur",
+        "Endurholdgun",
+        "Kosmísk viska"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "anthroposophy-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvað gerir sálin í ríkjum dýrahringsins?",
+          "options": [
+            "Hvílist að eilífu",
+            "Velur næstu holdgun og vefur karma",
+            "Gengur í gegnum eilífar þjáningar",
+            "Berst við djöfla"
+          ],
+          "correctAnswer": "Velur næstu holdgun og vefur karma",
+          "explanation": "Handan Satúrnusar gengur sálin inn í ríki dýrahringsins, þar sem hún vinnur með metorðaverum að undirbúningi næstu holdgunar, og velur aðstæður sem jafna fyrri gjörðir og gera framtíðarþróun mögulega."
+        },
+        {
+          "id": "anthroposophy-q4-2",
+          "type": "trueFalse",
+          "question": "Ferð sálarinnar til baka til jarðar hefst eftir „miðnætti tilverunnar“.",
+          "correctAnswer": "true",
+          "explanation": "Miðnætti tilverunnar á sér stað í kosmískum ríkjum, þar sem sálin er lengst frá jörðinni áður en heimförin hefst."
+        },
+        {
+          "id": "anthroposophy-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvað er „miðnætti tilverunnar“?",
+          "options": [
+            "Augnablik dauðans",
+            "Lengsti punktur sálarinnar frá jörðinni í andlegu ríkjunum",
+            "Hvíldartími fyrir endurfæðingu",
+            "Stundin þegar karmað þurrkast út"
+          ],
+          "correctAnswer": "Lengsti punktur sálarinnar frá jörðinni í andlegu ríkjunum",
+          "explanation": "Miðnætti tilverunnar á sér stað í þessum kosmísku ríkjum og markar þann stað þar sem sálin er lengst frá jörðinni áður en heimförin hefst."
+        },
+        {
+          "id": "anthroposophy-q4-4",
+          "type": "trueFalse",
+          "question": "Sálin velur næstu holdgun sína af handahófi án meðvitaðs þáttar.",
+          "correctAnswer": "false",
+          "explanation": "Hér vefur sálin karma í samstarfi við aðrar verur og velur vandlega aðstæður sem jafna fyrri gjörðir og gera framtíðarþróun mögulega."
+        },
+        {
+          "id": "anthroposophy-q4-5",
+          "type": "multipleChoice",
+          "question": "Hvað gerist við „karmískan vefnað“?",
+          "options": [
+            "Sálin gleymir öllum fyrri lífum",
+            "Sálin jafnar fyrri gjörðir við þarfir framtíðarþróunar",
+            "Karmið þurrkast alveg út",
+            "Sálin er dæmd af æðri verum"
+          ],
+          "correctAnswer": "Sálin jafnar fyrri gjörðir við þarfir framtíðarþróunar",
+          "explanation": "Þetta er afgerandi stig „karmísks vefnaðar“, þar sem sálin, í fullri meðvitaðri vitund, vinnur að því að jafna fyrri gjörðir og ásetning með þörfum framtíðarþróunar."
+        },
+        {
+          "id": "anthroposophy-q4-6",
+          "type": "trueFalse",
+          "question": "Sálin velur framtíðarforeldra sína og aðstæður lífsins í ríkjum dýrahringsins.",
+          "correctAnswer": "true",
+          "explanation": "Hún velur vandlega aðstæður næsta jarðlífs síns, þar á meðal framtíðarforeldra, fjölskyldu, félagslegt umhverfi, sögulegt tímabil og lífsáskoranir."
+        }
+      ]
+    },
+    {
+      "id": "anthroposophy-karmic-development",
+      "title": "Karma, endurholdgun og þróun mannkyns",
+      "order": 5,
+      "content": "Hornsteinn skilnings Antroposófíu á lífinu eftir dauðann er hugtakið karma og endurholdgun. Ólíkt stífu kerfi verðlauna og refsinga leit Steiner á karma sem lögmál andlegs orsaka og afleiðinga, nauðsynlegt fyrir áframhaldandi þróun sálarinnar. Sérhver hugsun, tilfinning og gjörð í einu lífi skapar „karmískt fræ“ sem mun þroskast í síðari holdgunum. Reynsla síðari lífa, hvort sem hún er erfið eða til góðs, er talin tækifæri fyrir sálina til að jafna fyrri ójafnvægi, læra nauðsynlega lexíur og efla andlega getu sína frekar. Endurholdgun er því ekki endalaus hringrás þjáningar heldur stigvaxandi upplyfting, sem gerir einstaklingnum, sjálfinu eða „Ég-inu“, kleift að þróast meðvitað yfir gríðarlega langan tíma. Þetta felur í sér að þroska ný hæfileikasvið, fágun siðferðisvitundar og dýpkun andlegrar innsýnar. Einnig er lögð áhersla á samspil einstaklingsbundins karma og sameiginlegs karma mannkyns, sem bendir til þess að persónuleg þróun sé flókið tengd víðtækari þróun vitundarinnar á jörðinni. Dauðinn er einungis umskipti milli þessara holdgunarlota, gátt fyrir sálina til að taka í sig lexíur fyrra lífs og búa sig undir tækifæri hins næsta.",
+      "keyTerms": [
+        "Karma",
+        "Endurholdgun",
+        "Andlegt orsaka- og afleiðingarlögmál",
+        "Karmískt fræ",
+        "Sjálfið (Ég)",
+        "Þróun mannkyns"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "anthroposophy-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvernig lítur antroposófía á karma?",
+          "options": [
+            "Sem stíft refsikerfi",
+            "Sem lögmál andlegs orsaka og afleiðinga fyrir þróun",
+            "Sem tilviljunarkenndan atburðaferil",
+            "Sem form guðlegs dóms"
+          ],
+          "correctAnswer": "Sem lögmál andlegs orsaka og afleiðinga fyrir þróun",
+          "explanation": "Steiner leit á karma sem lögmál andlegs orsaka og afleiðinga, nauðsynlegt fyrir áframhaldandi þróun sálarinnar."
+        },
+        {
+          "id": "anthroposophy-q5-2",
+          "type": "trueFalse",
+          "question": "Endurholdgun í antroposófíu er talin endalaus hringrás þjáningar.",
+          "correctAnswer": "false",
+          "explanation": "Endurholdgun er ekki endalaus hringrás þjáningar heldur stigvaxandi upplyfting, sem gerir sjálfinu eða „Ég-inu“ kleift að þróast meðvitað yfir langan tíma."
+        },
+        {
+          "id": "anthroposophy-q5-3",
+          "type": "multipleChoice",
+          "question": "Hver er tilgangur endurholdgunar í antroposófíu?",
+          "options": [
+            "Að flýja hinn eðlisræna heim",
+            "Að þroska ný hæfileikasvið og fágun siðferðisvitundar",
+            "Að safna veraldlegum auði",
+            "Að forðast allar áskoranir"
+          ],
+          "correctAnswer": "Að þroska ný hæfileikasvið og fágun siðferðisvitundar",
+          "explanation": "Endurholdgun gerir sjálfinu eða „Ég-inu“ kleift að þróast meðvitað yfir langan tíma, þar á meðal með því að þroska ný hæfileikasvið, fágun siðferðisvitundar og dýpkun andlegrar innsýnar."
+        },
+        {
+          "id": "anthroposophy-q5-4",
+          "type": "trueFalse",
+          "question": "Sérhver hugsun, tilfinning og gjörð skapar „karmískt fræ“ fyrir komandi holdgun.",
+          "correctAnswer": "true",
+          "explanation": "Sérhver hugsun, tilfinning og gjörð í einu lífi skapar „karmískt fræ“ sem mun þroskast í síðari holdgunum."
+        },
+        {
+          "id": "anthroposophy-q5-5",
+          "type": "multipleChoice",
+          "question": "Hvernig tengist einstaklingsbundið karma sameiginlegu karma?",
+          "options": [
+            "Þau eru algjörlega aðskilin",
+            "Einstaklingsbundið karma yfirtekur sameiginlegt karma",
+            "Persónuleg þróun er tengd þróun mannkyns",
+            "Sameiginlegt karma er mikilvægara"
+          ],
+          "correctAnswer": "Persónuleg þróun er tengd þróun mannkyns",
+          "explanation": "Samspil einstaklingsbundins karma og sameiginlegs karma mannkyns er einnig lögð áhersla á, sem bendir til þess að persónuleg þróun sé tengd víðtækari þróun vitundarinnar á jörðinni."
+        },
+        {
+          "id": "anthroposophy-q5-6",
+          "type": "trueFalse",
+          "question": "Dauðinn er í antroposófíu einungis umskipti milli holdgunarlota.",
+          "correctAnswer": "true",
+          "explanation": "Dauðinn er einungis umskipti milli þessara holdgunarlota, gátt fyrir sálina til að taka í sig lexíur fyrra lífs og búa sig undir tækifæri hins næsta."
+        }
+      ]
+    },
+    {
+      "id": "anthroposophy-spiritual-beings",
+      "title": "Hlutverk andlegra vera í lífinu eftir dauðann",
+      "order": 6,
+      "content": "Handan einstaklingsbundinnar ferðar mannssálarinnar lýsir Antroposófía flóknu stigveldi andlegra vera sem gegna mikilvægu hlutverki í kosmísku reglunni og sérstaklega í för eftir dauðann og undirbúningi nýrra holdgana. Þessar verur eru langt frá því að vera einungis goðsögulegar persónur heldur virkir þátttakendur í þróun heimsins og mannkynsins. Þær eru meðal annars stigveldin sem lýst er í himneska stigveldinu eftir Díónýsíus Areópagíta: Englar, Erkienglar, Archai (Frumuppfæðingar), Exusiai (Völd), Dynamis (Máttur), Kyriotetes (Drottnanir), Hásæti, Kerúbar og Serafar. Talið er að Englar leiði einstaka manneskjur, einkum í lífinu og á fyrstu stigum eftir dauðann. Erkienglar leiða örlög þjóða og hópa, en Archai hafa áhrif á tímaskeið og menningarheima. Í ríkjum dýrahringsins vinnur sálin náið með þessum æðri stigveldisverum til að vefa karma sitt og velja bestu skilyrðin fyrir næstu holdgun. Þær eru ekki geðþóttafullir stjórnendur heldur verur visku og kærleika sem aðstoða við að opinbera guðlega áætlun. Sólarsviðið er til dæmis þar sem sálin mætir Kristsverunni, miðlægri andlegri veru sem fórn og nærvera gera mannkyninu kleift að þróast andlega. Þessar andlegu verur eru nauðsynlegar til að skilja flókna virkni kosmosins og ferð sálarinnar gegnum það, og veita leiðsögn, öfl og yfirgripsmikið samhengi fyrir mannlega tilveru og endurholdgun.",
+      "keyTerms": [
+        "Andlegar verur",
+        "Stigveldi",
+        "Englar",
+        "Erkienglar",
+        "Archai",
+        "Kristsveran",
+        "Kosmísk regla"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "anthroposophy-q6-1",
+          "type": "multipleChoice",
+          "question": "Hvaða andlegu verur eru sagðar leiða einstaka manneskjur?",
+          "options": [
+            "Erkienglar",
+            "Hásæti",
+            "Englar",
+            "Kerúbar"
+          ],
+          "correctAnswer": "Englar",
+          "explanation": "Talið er að Englar leiði einstaka manneskjur, einkum í lífinu og á fyrstu stigum eftir dauðann."
+        },
+        {
+          "id": "anthroposophy-q6-2",
+          "type": "trueFalse",
+          "question": "Andlegar verur í antroposófíu hafa ekkert hlutverk í för sálarinnar eftir dauðann.",
+          "correctAnswer": "false",
+          "explanation": "Antroposófía lýsir flóknu stigveldi andlegra vera sem gegna mikilvægu hlutverki í kosmísku reglunni og sérstaklega í för eftir dauðann og undirbúningi nýrra holdgana."
+        },
+        {
+          "id": "anthroposophy-q6-3",
+          "type": "multipleChoice",
+          "question": "Hvar vinnur sálin með æðri verum til að undirbúa næstu holdgun?",
+          "options": [
+            "Kamaloca",
+            "Tunglsviðinu",
+            "Ríkjum dýrahringsins",
+            "Sólarsviðinu"
+          ],
+          "correctAnswer": "Ríkjum dýrahringsins",
+          "explanation": "Í ríkjum dýrahringsins vinnur sálin náið með þessum æðri stigveldisverum til að vefa karma sitt og velja bestu skilyrðin fyrir næstu holdgun."
+        },
+        {
+          "id": "anthroposophy-q6-4",
+          "type": "trueFalse",
+          "question": "Erkienglar leiða einstaka manneskjur í antroposófíu.",
+          "correctAnswer": "false",
+          "explanation": "Erkienglar leiða örlög þjóða og hópa, en Englar leiða einstaka manneskjur."
+        },
+        {
+          "id": "anthroposophy-q6-5",
+          "type": "multipleChoice",
+          "question": "Hverju hafa Archai áhrif á samkvæmt antroposófíu?",
+          "options": [
+            "Lífi einstakra manna",
+            "Litlum fjölskylduhópum",
+            "Tímaskeiðum og menningarheimum",
+            "Daglegu veðurfari"
+          ],
+          "correctAnswer": "Tímaskeiðum og menningarheimum",
+          "explanation": "Archai hafa áhrif á tímaskeið og menningarheima."
+        },
+        {
+          "id": "anthroposophy-q6-6",
+          "type": "trueFalse",
+          "question": "Andleg stigveldi eru geðþóttafullir stjórnendur í antroposófíu.",
+          "correctAnswer": "false",
+          "explanation": "Þau eru ekki geðþóttafullir stjórnendur heldur verur visku og kærleika sem aðstoða við að opinbera guðlega áætlun."
+        }
+      ]
+    },
+    {
+      "id": "anthroposophy-return-to-earth",
+      "title": "Niðurgangan og undirbúningur jarðnesku holdgunarinnar",
+      "order": 7,
+      "content": "Eftir hin djúpstæðu reynslu í ríkjum dýrahringsins og „miðnætti tilverunnar“ hefur sálin ferð sína löngu og smám saman niður aftur til jarðar, til undirbúnings næstu líkamlegu holdgunar. Þessi niðurganga er ekki óvirkt fall heldur virkt ferli þar sem nauðsynlegir kosmískir kraftar eru safnaðir og ofnir saman til að mynda nýjan líkama. Þegar sálin fer aftur niður gegnum plánetusviðin tekur hún í sig tiltekna frumgerðaeiginleika og krafta sem tengjast hverju sviði. Til dæmis gæti Satúrnussviðið veitt henni þolinmæði og tilfinningu fyrir örlögum; Júpíter visku og víðfeðma sýn; Mars hugrekki og þrótt; Sólin lífgandi kraft og andlegan kjarna sjálfsins; Venus getu til kærleika og fagurfræði; Merkúríus vitsmunalega og siðferðilega getu; og Tunglið myndandi eterkrafta sem leiðbeina líkamlegum vexti og lögun. Hvert svið leggur til ákveðna þætti sem munu móta líkamlegt eðli einstaklingsins, skapgerð, hæfileika og jafnvel áskoranirnar sem hann mun takast á við í komandi lífi. Þetta ferli er mjög einstaklingsbundið og endurspeglar sérstakar karmískar þarfir og þroskamarkmið sálarinnar. Kraftarnir sem safnast verða að teikningunni fyrir nýja líkamlega og eterlega líkamann. Niðurgöngunni lýkur með augnablikinu getnaði, þegar andlega einstaklingseðlið sameinast líkamlegu og eterlegu þáttunum sem foreldrarnir leggja til, og myndun nýju lífverunnar hefst. Þessi flókna för sýnir djúp tengsl stórheimsins (kosmísku ríkjanna) og örheimsins (mannsins) og hvernig andlegir kraftar móta jarðneska tilveru samkvæmt lögmálum karma og áætlun mannlegrar þróunar.",
+      "keyTerms": [
+        "Niðurganga",
+        "Jarðnesk holdgun",
+        "Kosmískir kraftar",
+        "Nýr líkami",
+        "Plánetusvið (endurkoma)",
+        "Getnaður",
+        "Stórheimur",
+        "Örheimur"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "anthroposophy-q7-1",
+          "type": "multipleChoice",
+          "question": "Hvað gerist þegar sálin fer niður gegnum plánetusviðin?",
+          "options": [
+            "Hún missir allar minningar sínar",
+            "Hún tekur í sig tiltekna frumgerðaeiginleika og krafta",
+            "Hún er hreinsuð af öllu karma",
+            "Hún sameinast öðrum sálum"
+          ],
+          "correctAnswer": "Hún tekur í sig tiltekna frumgerðaeiginleika og krafta",
+          "explanation": "Smám saman niðurgöngu gegnum plánetusviðin safnar hún þeim öflum sem nauðsynleg eru fyrir næsta líkama og hefur þannig upphaf nýrrar hringrásar jarðlífs."
+        },
+        {
+          "id": "anthroposophy-q7-2",
+          "type": "trueFalse",
+          "question": "Niðurganga sálarinnar til jarðar er óvirkt ferli.",
+          "correctAnswer": "false",
+          "explanation": "Þessi niðurganga er ekki óvirkt fall heldur virkt ferli þar sem nauðsynlegir kosmískir kraftar eru safnaðir og ofnir saman til að mynda nýjan líkama."
+        },
+        {
+          "id": "anthroposophy-q7-3",
+          "type": "multipleChoice",
+          "question": "Hvenær sameinast andlega einstaklingseðlið líkamlegu og eterlegu þáttunum fyrir nýja holdgun?",
+          "options": [
+            "Á „miðnætti tilverunnar“",
+            "Við fæðingu",
+            "Við getnað",
+            "Á Kamaloca"
+          ],
+          "correctAnswer": "Við getnað",
+          "explanation": "Niðurgöngunni lýkur með augnablikinu getnaði, þegar andlega einstaklingseðlið sameinast líkamlegu og eterlegu þáttunum sem foreldrarnir leggja til."
+        },
+        {
+          "id": "anthroposophy-q7-4",
+          "type": "trueFalse",
+          "question": "Hvert plánetusvið leggur til þætti sem móta skapgerð og hæfileika.",
+          "correctAnswer": "true",
+          "explanation": "Hvert svið leggur til ákveðna þætti sem munu móta líkamlegt eðli einstaklingsins, skapgerð, hæfileika og jafnvel áskoranirnar sem hann mun takast á við."
+        },
+        {
+          "id": "anthroposophy-q7-5",
+          "type": "multipleChoice",
+          "question": "Hvað leggur Mars-sviðið til við niðurgönguna?",
+          "options": [
+            "Þolinmæði og tilfinningu fyrir örlögum",
+            "Kærleika og fagurfræði",
+            "Hugrekki og þrótt",
+            "Vitsmunalega getu"
+          ],
+          "correctAnswer": "Hugrekki og þrótt",
+          "explanation": "Mars veitir hugrekki og þrótt."
+        },
+        {
+          "id": "anthroposophy-q7-6",
+          "type": "trueFalse",
+          "question": "Niðurgöngu-ferlið er eins fyrir allar sálir.",
+          "correctAnswer": "false",
+          "explanation": "Þetta ferli er mjög einstaklingsbundið og endurspeglar sérstakar karmískar þarfir og þroskamarkmið sálarinnar."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "anthroposophy-mastery",
+    "title": "Lokapróf í antroposófíu",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "anthroposophy-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvað er „lífsyfirlitið“ sem upplifað er eftir dauðann í antroposófíu?",
+        "options": [
+          "Sýn af næstu lífum",
+          "Heildstæð endurskoðun fyrra lífs frá sjónarhorni annarra",
+          "Draumkennt vitundarástand",
+          "Andleg orrusta"
+        ],
+        "correctAnswer": "Heildstæð endurskoðun fyrra lífs frá sjónarhorni annarra",
+        "explanation": "Eterlíkaminn (lífskrafturinn) skilur sig frá líkamanum á þremur dögum og þá myndast lífsyfirlitið, heildstæð endurskoðun fyrra lífs frá sjónarhorni annarra."
+      },
+      {
+        "id": "anthroposophy-mt-q2",
+        "type": "trueFalse",
+        "question": "Kamaloca-tímabilið í antroposófíu er staður eilífrar þjáningar.",
+        "correctAnswer": "false",
+        "explanation": "Lægri langanir brenna burt þegar þær mæta tilgangsleysi sínu án líkama. Þetta tímabil í Kamaloca varir u.þ.b. þriðjung af lengd jarðlífsins."
+      },
+      {
+        "id": "anthroposophy-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hvaða plánetusvið tengist því að þróa kosmískan kærleika?",
+        "options": [
+          "Tunglsviðið",
+          "Merkúríussviðið",
+          "Venusarsviðið",
+          "Sólarsviðið"
+        ],
+        "correctAnswer": "Venusarsviðið",
+        "explanation": "Venusarsviðið: reynsla af kosmískum kærleika."
+      },
+      {
+        "id": "anthroposophy-mt-q4",
+        "type": "matching",
+        "question": "Paraðu hugtak úr antroposófíu við lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Eterlíkami",
+            "right": "Lífskraftur"
+          },
+          {
+            "left": "Stjörnulíkami",
+            "right": "Langanir og tilfinningar"
+          },
+          {
+            "left": "Kamaloca",
+            "right": "Hreinsunarskeið í sálarheiminum"
+          },
+          {
+            "left": "Ríki dýrahringsins",
+            "right": "Undirbúningur næstu holdgunar"
+          }
+        ],
+        "correctAnswer": [
+          "Eterlíkami",
+          "Lífskraftur",
+          "Stjörnulíkami",
+          "Langanir og tilfinningar",
+          "Kamaloca",
+          "Hreinsunarskeið í sálarheiminum",
+          "Ríki dýrahringsins",
+          "Undirbúningur næstu holdgunar"
+        ],
+        "explanation": "Þetta eru lykilhugtök í andlegri vísindahugmynd antroposófíu."
+      },
+      {
+        "id": "anthroposophy-mt-q5",
+        "type": "multipleChoice",
+        "question": "Samkvæmt antroposófíu, hvað er „miðnætti tilverunnar“?",
+        "options": [
+          "Augnablik líkamlegs dauða",
+          "Lengsti punktur sálarinnar frá jörðinni í andlegu ríkjunum",
+          "Upphaf Kamaloca",
+          "Stundin þegar karmið er alveg leyst"
+        ],
+        "correctAnswer": "Lengsti punktur sálarinnar frá jörðinni í andlegu ríkjunum",
+        "explanation": "Miðnætti tilverunnar á sér stað í þessum kosmísku ríkjum og markar þann stað þar sem sálin er lengst frá jörðinni áður en heimförin hefst."
+      },
+      {
+        "id": "anthroposophy-mt-q6",
+        "type": "trueFalse",
+        "question": "Sálin velur næstu holdgun sína og vefur karma með aðstoð æðri vera í ríkjum dýrahringsins.",
+        "correctAnswer": "true",
+        "explanation": "Handan Satúrnusar gengur sálin inn í ríki dýrahringsins, þar sem hún vinnur með metorðaverum að undirbúningi næstu holdgunar."
+      },
+      {
+        "id": "anthroposophy-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hver er meginmarkmið ferðar sálarinnar gegnum endurholdgun í antroposófíu?",
+        "options": [
+          "Að upplifa endalausa sælu",
+          "Að flýja alla þjáningu",
+          "Að þroskast meðvitað og þróa andlega getu",
+          "Að þjóna æðri verum sem þrælar"
+        ],
+        "correctAnswer": "Að þroskast meðvitað og þróa andlega getu",
+        "explanation": "Endurholdgun er ekki endalaus hringrás þjáningar heldur stigvaxandi upplyfting, sem gerir sjálfinu eða „Ég-inu“ kleift að þróast meðvitað yfir langan tíma, þar á meðal með þroska nýrra hæfileikasviða og dýpkun andlegrar innsýnar."
+      }
+    ]
+  }
+}

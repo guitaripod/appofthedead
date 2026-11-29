@@ -1,0 +1,451 @@
+{
+  "id": "shinto",
+  "name": "Shinto",
+  "description": "Utforska shintons syn på döden som orenhet och förvandling, från färden till Yomi-no-kuni till andens rening till en skyddande kami och den fortsatta förbindelsen med förfädernas andar.",
+  "icon": "torii_gate",
+  "color": "#8B0000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "shinto-intro",
+      "title": "Shinto: Kamins förvandling och kegare",
+      "order": 1,
+      "content": "Shinto ser döden som den yttersta orenheten (”kegare”) och erkänner samtidigt att den är en förvandling som gör den avlidne till en skyddande kami. Detta paradoxala förhållningssätt präglar det japanska sättet att förhålla sig till dödligheten. Vid döden skiljs ”tamashii” (själ/ande) från kroppen och börjar sin förvandling till en kami, en process som kräver tid och rätta ritualer. Begreppet kegare sträcker sig bortom döden och omfattar olika former av orenhet eller besmittelse, både fysisk och andlig. Dessa orenheter stör harmonin mellan människor och kami och måste renas genom ritualer för att återställa balansen och välbefinnandet. Därför kräver döden, som en källa till yttersta kegare, särskilda ritualer för att hantera dess störande inverkan.",
+      "keyTerms": [
+        "Kami",
+        "Kegare (orenhet)",
+        "Tamashii (själ/ande)",
+        "Onryō",
+        "Yomi-no-kuni",
+        "Reningsritualer"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q1-1",
+          "type": "multipleChoice",
+          "question": "Hur ser shinto främst på döden?",
+          "options": [
+            "Som ett glädjefullt återseende",
+            "Som den yttersta orenheten och en förvandling",
+            "Som ett straff för synder",
+            "Som ett fullständigt slut på tillvaron"
+          ],
+          "correctAnswer": "Som den yttersta orenheten och en förvandling",
+          "explanation": "Shinto uppfattar döden som den yttersta orenheten (kegare) och förvandlar samtidigt den avlidne till en skyddande kami."
+        },
+        {
+          "id": "shinto-q1-2",
+          "type": "trueFalse",
+          "question": "Tamashiins förvandling till en kami sker omedelbart vid döden.",
+          "correctAnswer": "false",
+          "explanation": "Vid dödsögonblicket skiljs tamashii helt från kroppen och börjar förvandlas till en kami, men processen tar tid och kräver rätta ritualer."
+        },
+        {
+          "id": "shinto-q1-3",
+          "type": "multipleChoice",
+          "question": "Vad är ”kegare” i shinto?",
+          "options": [
+            "En form av välsignelse",
+            "En typ av offergåva",
+            "Orenhet eller besmittelse",
+            "En gudomlig ande"
+          ],
+          "correctAnswer": "Orenhet eller besmittelse",
+          "explanation": "Begreppet kegare sträcker sig bortom döden och omfattar olika former av orenhet eller besmittelse, både fysisk och andlig."
+        },
+        {
+          "id": "shinto-q1-4",
+          "type": "trueFalse",
+          "question": "Reningsritualer är viktiga i shinto för att hantera kegare.",
+          "correctAnswer": "true",
+          "explanation": "Dessa orenheter stör harmonin mellan människor och kami och måste renas genom ritualer för att återställa balansen och välbefinnandet."
+        },
+        {
+          "id": "shinto-q1-5",
+          "type": "multipleChoice",
+          "question": "Vad är ”tamashii” i shinto?",
+          "options": [
+            "Den fysiska kroppen",
+            "Själen/anden",
+            "En typ av ritual",
+            "En ond varelse"
+          ],
+          "correctAnswer": "Själen/anden",
+          "explanation": "Vid döden skiljs tamashii (själ/ande) från kroppen och börjar sin förvandling till en kami."
+        },
+        {
+          "id": "shinto-q1-6",
+          "type": "trueFalse",
+          "question": "Döden räknas i shinto som en mindre form av kegare.",
+          "correctAnswer": "false",
+          "explanation": "Därför kräver döden, som en källa till yttersta kegare, särskilda ritualer för att hantera dess störande inverkan."
+        }
+      ]
+    },
+    {
+      "id": "shinto-souls-onryo",
+      "title": "Flera själar och onryō: Att hantera hämndlystna andar",
+      "order": 2,
+      "content": "Den traditionella shintotron menar att varje människa har flera själar: ”aramitama” (den grova anden) och ”nigimitama” (den milda anden). Utan rätt riter kan aramitama bli en hämndlysten ”onryō”, som härjar bland de levande och orsakar olyckor som naturkatastrofer, sjukdom eller sociala oroligheter. Detta betonar vikten av människors handlingar för hur den avlidnes ande mår. Rätta ceremonier, däribland utförliga begravningsriter, reningsritualer och fortsatta offer vid förfädernas altaren, är avgörande för att lugna aramitama, så att nigimitama kan framträda som en skyddande förfader. Skillnaden mellan dessa själsaspekter visar på ett dynamiskt förhållande mellan de levande och de döda, där gemenskapens välbefinnande beror på att de förfäderliga andarna hanteras med respekt. Om en onryō visar sig kan särskilda exorcismriter utföras av shintopräster för att blidka eller driva bort den.",
+      "keyTerms": [
+        "Aramitama (grov ande)",
+        "Nigimitama (mild ande)",
+        "Onryō (hämndlysten ande)",
+        "Skyddande förfader",
+        "Begravningsriter",
+        "Förfädernas altaren",
+        "Exorcismriter"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q2-1",
+          "type": "multipleChoice",
+          "question": "Vilken ande kan bli en hämndlysten ”onryō” utan rätt riter?",
+          "options": [
+            "Nigimitama",
+            "Tamashii",
+            "Aramitama",
+            "Kami"
+          ],
+          "correctAnswer": "Aramitama",
+          "explanation": "Utan rätt riter kan aramitama bli en hämndlysten onryō som härjar bland de levande."
+        },
+        {
+          "id": "shinto-q2-2",
+          "type": "trueFalse",
+          "question": "Nigimitama är den grova anden som måste blidkas.",
+          "correctAnswer": "false",
+          "explanation": "Aramitama är den grova anden som, utan rätt riter, kan bli en hämndlysten onryō. Nigimitama framträder som en skyddande förfader."
+        },
+        {
+          "id": "shinto-q2-3",
+          "type": "multipleChoice",
+          "question": "Vad blir följden av en oblidkad onryō?",
+          "options": [
+            "Den för med sig lycka",
+            "Den orsakar olyckor och härjar bland de levande",
+            "Den blir en väktarande ande",
+            "Den återfödes omedelbart"
+          ],
+          "correctAnswer": "Den orsakar olyckor och härjar bland de levande",
+          "explanation": "Utan rätt riter kan aramitama bli en hämndlysten onryō som härjar bland de levande och orsakar olyckor som naturkatastrofer, sjukdom eller sociala oroligheter."
+        },
+        {
+          "id": "shinto-q2-4",
+          "type": "trueFalse",
+          "question": "Shinto betonar att människors handlingar saknar inverkan på de avlidnas andars tillstånd.",
+          "correctAnswer": "false",
+          "explanation": "Detta betonar vikten av människors handlingar för hur den avlidnes ande mår."
+        },
+        {
+          "id": "shinto-q2-5",
+          "type": "multipleChoice",
+          "question": "Vad gör att nigimitama kan framträda som en skyddande förfader?",
+          "options": [
+            "Naturlig förfall med tiden",
+            "Andens egen vilja",
+            "Rätta ceremonier och fortsatta offer",
+            "Ett statligt beslut"
+          ],
+          "correctAnswer": "Rätta ceremonier och fortsatta offer",
+          "explanation": "Rätta ceremonier, däribland utförliga begravningsriter, reningsritualer och fortsatta offer vid förfädernas altaren, är avgörande för att lugna aramitama, så att nigimitama kan framträda som en skyddande förfader."
+        },
+        {
+          "id": "shinto-q2-6",
+          "type": "trueFalse",
+          "question": "Om en onryō visar sig går det inte att göra något åt den.",
+          "correctAnswer": "false",
+          "explanation": "Om en onryō visar sig kan särskilda exorcismriter utföras av shintopräster för att blidka eller driva bort den."
+        }
+      ]
+    },
+    {
+      "id": "shinto-yomi-no-kuni",
+      "title": "Yomi-no-kuni: Den skuggiga underjorden",
+      "order": 3,
+      "content": "Vid döden färdas den nyligen avlidne vanligtvis till ”Yomi-no-kuni”, en skuggig underjord eller dödsvärld. Yomi beskrivs i gamla japanska myter som Kojiki och är en öde, förorenad och förruttnande plats, ofta förknippad med mörker och orenhet. Det är inte en plats för straff i västerländsk mening, med evig plåga, utan snarare ett rike av rituell besmittelse varifrån man bör återvända renad. De levande varnas för att vistas i Yomi på grund av dess smittande natur, något som exemplifieras av myten om Izanagis försök att hämta Izanami från Yomi. Försöket slutade med att han genomgick en rituell rening när han återvände till de levandes värld. Färden till Yomi och vistelsen där är delar av den process genom vilken en ”tamashii” gradvis avlägsnar sina jordiska orenheter och förvandlas till en renad förfaderlig ande eller kami och så småningom tar sin plats bland de kollektiva förfäderliga andarna.",
+      "keyTerms": [
+        "Yomi-no-kuni (dödsvärlden)",
+        "Kojiki (forntida text)",
+        "Öde/förorenad",
+        "Rituell besmittelse",
+        "Izanagi",
+        "Izanami",
+        "Förfaderlig ande"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q3-1",
+          "type": "multipleChoice",
+          "question": "Vart färdas de nyligen döda enligt shintotron?",
+          "options": [
+            "Takamagahara",
+            "Tokoyo-no-kuni",
+            "Yomi-no-kuni",
+            "Ne-no-kuni"
+          ],
+          "correctAnswer": "Yomi-no-kuni",
+          "explanation": "De nyligen döda färdas till Yomi-no-kuni, den skuggiga dödsvärlden."
+        },
+        {
+          "id": "shinto-q3-2",
+          "type": "trueFalse",
+          "question": "Yomi-no-kuni beskrivs som en plats av livfull skönhet och glädje.",
+          "correctAnswer": "false",
+          "explanation": "Yomi är en öde, förorenad och förruttnande plats, ofta förknippad med mörker och orenhet."
+        },
+        {
+          "id": "shinto-q3-3",
+          "type": "multipleChoice",
+          "question": "Vad kännetecknar Yomi-no-kuni när det gäller dess inverkan på andarna?",
+          "options": [
+            "Det ger evig salighet",
+            "Det renar andarna omedelbart",
+            "Det är ett rike av rituell besmittelse",
+            "Det erbjuder återfödelse"
+          ],
+          "correctAnswer": "Det är ett rike av rituell besmittelse",
+          "explanation": "Det är inte en plats för straff i västerländsk mening, utan snarare ett rike av rituell besmittelse varifrån man bör återvända renad."
+        },
+        {
+          "id": "shinto-q3-4",
+          "type": "trueFalse",
+          "question": "Myten om Izanagi och Izanami visar på Yomi-no-kunis positiva och inbjudande karaktär.",
+          "correctAnswer": "false",
+          "explanation": "De levande varnas för att vistas i Yomi på grund av dess smittande natur, något som exemplifieras av myten om Izanagis försök att hämta Izanami från Yomi, vilket slutade med hans rituella rening när han återvände till de levandes värld."
+        },
+        {
+          "id": "shinto-q3-5",
+          "type": "multipleChoice",
+          "question": "I vilken forntida text beskrivs Yomi-no-kuni?",
+          "options": [
+            "Berättelsen om Genji",
+            "Kojiki",
+            "Endast Nihon shoki",
+            "Teboken"
+          ],
+          "correctAnswer": "Kojiki",
+          "explanation": "Yomi beskrivs i gamla japanska myter som Kojiki som en öde, förorenad och förruttnande plats."
+        },
+        {
+          "id": "shinto-q3-6",
+          "type": "trueFalse",
+          "question": "Färden till Yomi är en del av andens slutliga förvandling till en kami.",
+          "correctAnswer": "true",
+          "explanation": "Färden till Yomi och vistelsen där är delar av den process genom vilken en tamashii gradvis avlägsnar sina jordiska orenheter och förvandlas till en renad förfaderlig ande eller kami."
+        }
+      ]
+    },
+    {
+      "id": "shinto-ancestor-worship-obon",
+      "title": "Förfäder som kami och Obon-festivalen",
+      "order": 4,
+      "content": "I shinto minns man inte bara förfäderliga andar; de vördas aktivt och kan bli ”kami”, gudomliga andar som fortsätter att påverka sina efterkommandes liv. Familjeskrin (”kamidana”) är centrala i denna praktik och fungerar som fokuspunkter för dagliga offer och böner, vilket förstärker den oavbrutna förbindelsen mellan de levande och de döda. Att en avliden person förvandlas till en hedrad förfaderlig kami sker vanligtvis under flera generationer genom konsekventa begravningsriter och vördnad, vilket betecknar renhet och upphöjelse till en helig status. Denna fortlöpande relation säkerställer att förfäderna ger skydd, vägledning och välsignelser åt sina levande familjer. Den årliga Obon-festivalen (vanligtvis i augusti) är en betydelsefull händelse då japanska familjer välkomnar sina förfäders andar tillbaka till sina hem. Lyktor tänds för att vägleda andarna, särskilda rätter bereds och familjesammankomster stärker de gemensamma banden. Festivalen lyfter fram den glada sidan av förfäderdyrkan och tron på de avlidnas beständiga närvaro och välvilliga inflytande.",
+      "keyTerms": [
+        "Förfaderlig kami",
+        "Kamidana (familjeskrin)",
+        "Offer/böner",
+        "Obon-festivalen",
+        "Beständig närvaro",
+        "Välvilligt inflytande",
+        "Förvandling till kami"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q4-1",
+          "type": "multipleChoice",
+          "question": "Vad är ”kamidana” i shinto?",
+          "options": [
+            "Heliga berg",
+            "Familjeskrin för förfäderliga andar",
+            "Typer av reningsritualer",
+            "Hämndlystna andar"
+          ],
+          "correctAnswer": "Familjeskrin för förfäderliga andar",
+          "explanation": "Familjeskrin (”kamidana”) är centrala i denna praktik och fungerar som fokuspunkter för dagliga offer och böner."
+        },
+        {
+          "id": "shinto-q4-2",
+          "type": "trueFalse",
+          "question": "Förfäderliga andar i shinto tros sakna inflytande över de levande.",
+          "correctAnswer": "false",
+          "explanation": "Förfäderliga andar vördas aktivt och kan bli kami, gudomliga andar som fortsätter att påverka sina efterkommandes liv."
+        },
+        {
+          "id": "shinto-q4-3",
+          "type": "multipleChoice",
+          "question": "Vad är det främsta syftet med Obon-festivalen?",
+          "options": [
+            "Att fördriva onda andar",
+            "Att fira nya skördar",
+            "Att välkomna förfädernas andar tillbaka hem",
+            "Att utföra exorcismriter"
+          ],
+          "correctAnswer": "Att välkomna förfädernas andar tillbaka hem",
+          "explanation": "Den årliga Obon-festivalen är en betydelsefull händelse då japanska familjer välkomnar sina förfäders andar tillbaka till sina hem."
+        },
+        {
+          "id": "shinto-q4-4",
+          "type": "trueFalse",
+          "question": "Förvandlingen till en förfaderlig kami sker omedelbart efter döden.",
+          "correctAnswer": "false",
+          "explanation": "Att en avliden person förvandlas till en hedrad förfaderlig kami sker vanligtvis under flera generationer genom konsekventa begravningsriter och vördnad."
+        },
+        {
+          "id": "shinto-q4-5",
+          "type": "multipleChoice",
+          "question": "Vad används under Obon för att vägleda andarna?",
+          "options": [
+            "Klockor och trummor",
+            "Lyktor",
+            "Heliga texter",
+            "Blomblad"
+          ],
+          "correctAnswer": "Lyktor",
+          "explanation": "Lyktor tänds för att vägleda andarna, särskilda rätter bereds och familjesammankomster stärker de gemensamma banden."
+        },
+        {
+          "id": "shinto-q4-6",
+          "type": "trueFalse",
+          "question": "Förfaderliga kami ger skydd, vägledning och välsignelser åt sina levande familjer.",
+          "correctAnswer": "true",
+          "explanation": "Denna fortlöpande relation säkerställer att förfäderna ger skydd, vägledning och välsignelser åt sina levande familjer."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "shinto-mastery",
+    "title": "Prov i shintons syn på livet efter detta",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "shinto-mt-q1",
+        "type": "multipleChoice",
+        "question": "Vad är den yttersta orenheten i shinto?",
+        "options": [
+          "Att ljuga",
+          "Att stjäla",
+          "Döden (kegare)",
+          "Att vara respektlös mot äldre"
+        ],
+        "correctAnswer": "Döden (kegare)",
+        "explanation": "Shinto ser döden som den yttersta orenheten (”kegare”)."
+      },
+      {
+        "id": "shinto-mt-q2",
+        "type": "trueFalse",
+        "question": "Nigimitama är den grova anden som kan bli en onryō.",
+        "correctAnswer": "false",
+        "explanation": "Utan rätt riter kan aramitama (den grova anden) bli en hämndlysten onryō."
+      },
+      {
+        "id": "shinto-mt-q3",
+        "type": "multipleChoice",
+        "question": "Vad kännetecknar främst Yomi-no-kuni?",
+        "options": [
+          "Evig salighet",
+          "Livfulla landskap",
+          "Skuggig och förorenad öde",
+          "Återfödelsens kretslopp"
+        ],
+        "correctAnswer": "Skuggig och förorenad öde",
+        "explanation": "Yomi är en öde, förorenad och förruttnande plats, ofta förknippad med mörker och orenhet."
+      },
+      {
+        "id": "shinto-mt-q4",
+        "type": "matching",
+        "question": "Para ihop shintobegreppet med dess beskrivning:",
+        "pairs": [
+          {
+            "left": "Tamashii",
+            "right": "Själ/ande"
+          },
+          {
+            "left": "Onryō",
+            "right": "Hämndlysten ande"
+          },
+          {
+            "left": "Kamidana",
+            "right": "Familjeskrin"
+          },
+          {
+            "left": "Obon",
+            "right": "Festival för att välkomna förfäderna hem"
+          }
+        ],
+        "correctAnswer": [
+          "Tamashii",
+          "Själ/ande",
+          "Onryō",
+          "Hämndlysten ande",
+          "Kamidana",
+          "Familjeskrin",
+          "Obon",
+          "Festival för att välkomna förfäderna hem"
+        ],
+        "explanation": "Dessa är centrala begrepp i shintons tro och praktik."
+      },
+      {
+        "id": "shinto-mt-q5",
+        "type": "multipleChoice",
+        "question": "Vad händer med den avlidnes ande under flera generationers rätta vördnad?",
+        "options": [
+          "Den försvinner helt",
+          "Den blir en hedrad förfaderlig kami",
+          "Den blir en onryō",
+          "Den återfödes"
+        ],
+        "correctAnswer": "Den blir en hedrad förfaderlig kami",
+        "explanation": "Förvandlingen av en avliden person till en hedrad förfaderlig kami sker vanligtvis under flera generationer genom konsekventa begravningsriter och vördnad."
+      },
+      {
+        "id": "shinto-mt-q6",
+        "type": "trueFalse",
+        "question": "Yomi-no-kuni anses vara en plats för evigt straff för de onda.",
+        "correctAnswer": "false",
+        "explanation": "Det är inte en plats för straff i västerländsk mening, utan snarare ett rike av rituell besmittelse varifrån man bör återvända renad."
+      },
+      {
+        "id": "shinto-mt-q7",
+        "type": "multipleChoice",
+        "question": "Vad är förfaderliga kamis främsta roll för de levande?",
+        "options": [
+          "Att orsaka olycka",
+          "Att ge skydd, vägledning och välsignelser",
+          "Att kräva offer",
+          "Att förbli oberörda av jordiska angelägenheter"
+        ],
+        "correctAnswer": "Att ge skydd, vägledning och välsignelser",
+        "explanation": "Denna fortlöpande relation säkerställer att förfäderna ger skydd, vägledning och välsignelser åt sina levande familjer."
+      },
+      {
+        "id": "shinto-mt-q8",
+        "type": "matching",
+        "question": "Para ihop shintons själsaspekt med dess kännetecken:",
+        "pairs": [
+          {
+            "left": "Aramitama",
+            "right": "Grov ande, potentiellt hämndlysten"
+          },
+          {
+            "left": "Nigimitama",
+            "right": "Mild ande, skyddande förfader"
+          }
+        ],
+        "correctAnswer": [
+          "Aramitama",
+          "Grov ande, potentiellt hämndlysten",
+          "Nigimitama",
+          "Mild ande, skyddande förfader"
+        ],
+        "explanation": "Dessa är de två aspekterna av själen i den traditionella shintotron."
+      }
+    ]
+  }
+}

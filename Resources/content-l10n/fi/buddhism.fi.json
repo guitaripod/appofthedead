@@ -1,0 +1,645 @@
+{
+  "id": "buddhism",
+  "name": "Buddhalaisuus",
+  "description": "Selvitä kärsimyksen ja vapautumisen mekaniikkaa buddhalaisuudessa. Keskiössä ovat Samsaran kierto, alkuaineiden hajoaminen, kuusi olemisen tilaa, bardo ja lopullinen päämäärä, Nirvana.",
+  "icon": "dharma_wheel",
+  "color": "#FF8C00",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "buddhism-intro",
+      "title": "Buddhalaisuus: kärsimyksen rakenne ja alkuaineiden hajoaminen",
+      "order": 1,
+      "content": "Buddhalaisuus eroaa monista muista hengellisistä perinteistä, sillä sen opetus ei keskity kosmiseen luojaan eikä yhteen ainoaan tuomioon vaan kärsimyksen (dukkha) ja vapautumisen tien (Nirvana) monimutkaiseen mekaniikkaan. Tässä kehyksessä kuolema ei ole lopullinen päätepiste vaan yksi merkittävä siirtymä Samsaran alkamattomassa vaelluksessa, eli loputtomassa olemassaolon, jälleensyntymän ja uudelleen kuoleman kierrossa. Kiertoa ylläpitävät jano, vastenmielisyys ja tietämättömyys, jotka sitovat olennot erilaisiin olemassaolon maailmoihin. Buddha kuvasi kuoleman hetkeä huomattavan kliinisellä tarkkuudella ja kuvasi elävän olennon muodostavien alkuaineiden vaiheittaista hajoamista. Ensin 'maa'-alkuaine (kiinteys, ruumiin toiminnot) hajoaa 'veteen' (juoksevuus, kosteus), mikä tuo mukanaan vajoamisen tai murskautumisen tunteen. Sitten 'vesi'-alkuaine hajoaa 'tuleen' (lämpö, aineenvaihdunta), mikä johtaa ruumiinlämmön katoamiseen ja kyvyttömyyteen tuntea janoa tai nälkää. Seuraavaksi 'tuli'-alkuaine hajoaa 'ilmaan' (liike, hengitys), mikä päättää hengityksen ja tuo mukanaan voimakkaiden tuulten tai sisäisen myrskyn kokemuksen. Tämän jälkeen 'ilma'-alkuaine hajoaa 'tietoisuuteen' (aistien tajuamiseen), mikä saa ulkoiset ja sisäiset tuntemukset haalistumaan. Lopuksi itse 'tietoisuus' hajoaa 'tilaan', ja tuloksena on syvä, perinpohjainen kirkkaus. Jokainen vaihe tuo mukanaan tiettyjä sisäisiä ja ulkoisia näkyjä ja kokemuksia, jotka tarjoavat viimeisen mahdollisuuden oivallukseen ja vapautumiseen niille, jotka ovat valmistautuneet meditaation ja ymmärryksen kautta. Tämä kuoleman prosessin tarkka purkaminen osoittaa kaiken koostuneen ilmiön pysymättömyyden sekä olemassaolon jatkuvan, karmallisesti ohjautuvan luonteen Samsarassa.",
+      "keyTerms": [
+        "Samsara",
+        "Nirvana",
+        "Alkuaineiden hajoaminen",
+        "Dukkha",
+        "Pysymättömyys",
+        "Karma"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q1-1",
+          "type": "multipleChoice",
+          "question": "Mitä kuolema ensisijaisesti merkitsee buddhalaisuudessa?",
+          "options": [
+            "Olemassaolon loppua",
+            "Ikuisen autuuden alkua",
+            "Toista siirtymää Samsarassa",
+            "Suoraa tietä Nirvanaan"
+          ],
+          "correctAnswer": "Toista siirtymää Samsarassa",
+          "explanation": "Kuolema merkitsee vain toista siirtymää alkamattomassa vaelluksessa Samsarassa."
+        },
+        {
+          "id": "buddhism-q1-2",
+          "type": "trueFalse",
+          "question": "Buddha ei kuvannut kuoleman hetkeä yksityiskohtaisesti.",
+          "correctAnswer": "false",
+          "explanation": "Buddha kuvasi kuoleman hetkeä kliinisellä tarkkuudella ja kuvasi alkuaineiden hajoamisen."
+        },
+        {
+          "id": "buddhism-q1-3",
+          "type": "multipleChoice",
+          "question": "Mikä alkuaine hajoaa ensimmäisenä kuolinprosessissa buddhalaisten opetusten mukaan?",
+          "options": [
+            "Vesi",
+            "Tuli",
+            "Maa",
+            "Ilma"
+          ],
+          "correctAnswer": "Maa",
+          "explanation": "'Maa'-alkuaine (kiinteys, ruumiin toiminnot) hajoaa ensimmäisenä 'veteen'."
+        },
+        {
+          "id": "buddhism-q1-4",
+          "type": "trueFalse",
+          "question": "Samsara tarkoittaa loputonta olemassaolon, jälleensyntymän ja uudelleen kuoleman kiertoa.",
+          "correctAnswer": "true",
+          "explanation": "Kiertoa ylläpitävät jano, vastenmielisyys ja tietämättömyys, jotka sitovat olennot erilaisiin olemassaolon maailmoihin."
+        },
+        {
+          "id": "buddhism-q1-5",
+          "type": "multipleChoice",
+          "question": "Mikä ylläpitää Samsaran kiertoa buddhalaisuuden mukaan?",
+          "options": [
+            "Jumalallinen tahto",
+            "Sattuma",
+            "Jano, vastenmielisyys ja tietämättömyys",
+            "Pelkkä luonnonlaki"
+          ],
+          "correctAnswer": "Jano, vastenmielisyys ja tietämättömyys",
+          "explanation": "Kiertoa ylläpitävät jano, vastenmielisyys ja tietämättömyys, jotka sitovat olennot erilaisiin olemassaolon maailmoihin."
+        },
+        {
+          "id": "buddhism-q1-6",
+          "type": "trueFalse",
+          "question": "Tietoisuus hajoaa tilaksi kuolinprosessin viimeisenä vaiheena.",
+          "correctAnswer": "true",
+          "explanation": "Lopuksi itse 'tietoisuus' hajoaa 'tilaan', ja tuloksena on syvä, perinpohjainen kirkkaus."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-god-asura",
+      "title": "Jumalten ja asurojen maailmat: nautinto, kamppailu ja pysymättömyys",
+      "order": 2,
+      "content": "Olemassaolon kuusi maailmaa eli jälleensyntymän kuusi maailmaa kattavat kaikki mahdollisuudet Samsarassa. Ne eivät ole pelkästään kirjaimellisia määränpäitä vaan ne liittyvät syvästi tietoisuuden tiloihin ja karmallisiin jälkiin. Jumalten maailmat (Deva Loka) kimaltelevat käsittämätöntä nautintoa ja rajatonta mukavuutta. Täällä devoina tunnetut olennot elävät käsittämättömän pitkiä aikoja, joistakin jopa miljoonia vuosia. He asuvat hienojakoisissa, puhtaan valon ruumiissa, ja jokainen halu näyttää täyttyvän vaivatta. Heillä on valtava voima, ja he asuvat loistokkaissa taivaallisissa palatseissa kokien jatkuvaa iloa ja aistinautintoja. Tämä mukavuus on kuitenkin itsessään hengellinen este: hengellinen edistyminen, kuten Dharman harjoittaminen tai viisauden kehittäminen, on äärimmäisen vaikeaa, ellei mahdotonta, tilassa, josta puuttuu kärsimys ja kiireellisyys. Devat, jotka uppoutuvat nautintoihinsa, unohtavat usein olemassaolonsa pysymättömyyden. Kun heidän valtava kertynyt hyvä karmansa lopulta loppuu, he kokevat tuhoisan 'putoamisen' ja oivaltavat autuaan olemassaolonsa olevan lähestymässä loppuaan. Tämä johtaa usein suureen surun ja myöhempään jälleensyntymään alemmissa maailmoissa takertumisensa ja kiintymyksensä vuoksi. Asurojen maailmoissa elävät asurat, voimakkaat puolijumalat, joilla on lähes jumalallinen voima ja pitkä ikä ja jotka asuvat usein komeissa kaupungeissa. Silti heitä kuluttavat jatkuvasti valtava kateus, kateellisuus ja ylpeys. Heidän maailmalleen on tunnusomaista jatkuva kahakointi ja ikuinen sota devoja vastaan, joita he kadehtivat. Voimastaan huolimatta asurat tuhlaavat upeat voimavaransa loputtomaan taisteluun ja tyytymättömyyteen eivätkä koskaan löydä todellista rauhaa tai tyytyväisyyttä. Asuroiksi syntyminen on tyypillisesti seuraus menneistä teoista, joita ohjasivat voimakas kilpailuhenkisyys, kateus, ylimielisyys ja halu dominoida muita. Sekä jumalten että asurojen maailmat ovat näennäisestä suuruudestaan tai voimastaan huolimatta lopulta pysymättömiä määränpäitä Samsarassa, eivätkä ne tarjoa pysyvää vapautumista kärsimyksestä.",
+      "keyTerms": [
+        "Kuusi maailmaa",
+        "Jumalten maailmat (Deva Loka)",
+        "Devat",
+        "Asurat",
+        "Karmallinen ehtyminen",
+        "Pysymättömyys",
+        "Kateus",
+        "Ylpeys"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q2-1",
+          "type": "multipleChoice",
+          "question": "Miksi hengellinen edistyminen on vaikeaa jumalten maailmoissa?",
+          "options": [
+            "Liian paljon kärsimystä",
+            "Liian paljon mukavuutta",
+            "Halun puute",
+            "Tiedon puute"
+          ],
+          "correctAnswer": "Liian paljon mukavuutta",
+          "explanation": "Hengellinen edistyminen osoittautuu mahdottomaksi jumalten maailmojen mukavuuden keskellä."
+        },
+        {
+          "id": "buddhism-q2-2",
+          "type": "trueFalse",
+          "question": "Asurat tunnetaan rauhallisesta ja yhteistyökykyisestä luonteestaan.",
+          "correctAnswer": "false",
+          "explanation": "Asurat palavat kateudesta ja käyvät ikuista sotaa devoja vastaan."
+        },
+        {
+          "id": "buddhism-q2-3",
+          "type": "multipleChoice",
+          "question": "Mitä devoille tapahtuu, kun heidän myönteinen karmansa loppuu?",
+          "options": [
+            "He saavuttavat Nirvanan",
+            "Heistä tulee asuroja",
+            "He kokevat tuhoisan putoamisen ja syntyvät uudelleen alemmissa maailmoissa",
+            "He pysyvät ikuisesti jumalten maailmoissa"
+          ],
+          "correctAnswer": "He kokevat tuhoisan putoamisen ja syntyvät uudelleen alemmissa maailmoissa",
+          "explanation": "Kun heidän valtava kertynyt myönteinen karmansa lopulta loppuu, he kokevat tuhoisan 'putoamisen', mikä johtaa usein suureen surun ja myöhempään jälleensyntymään alemmissa maailmoissa."
+        },
+        {
+          "id": "buddhism-q2-4",
+          "type": "trueFalse",
+          "question": "Devat voivat elää miljoonia vuosia taivaallisissa palatseissa.",
+          "correctAnswer": "true",
+          "explanation": "Täällä devoina tunnetut olennot elävät käsittämättömän pitkiä aikoja, joistakin jopa miljoonia vuosia, hienojakoisissa puhtaan valon ruumiissa."
+        },
+        {
+          "id": "buddhism-q2-5",
+          "type": "multipleChoice",
+          "question": "Mikä on asurojen maailmalle ensisijaisesti ominaista?",
+          "options": [
+            "Täydellinen rauha ja tyytyväisyys",
+            "Jatkuva kahakointi ja ikuinen sota",
+            "Syvä meditaatio ja viisaus",
+            "Äärimmäinen köyhyys ja nälkä"
+          ],
+          "correctAnswer": "Jatkuva kahakointi ja ikuinen sota",
+          "explanation": "Heidän maailmalleen on tunnusomaista jatkuva kahakointi ja ikuinen sota devoja vastaan, joita he kadehtivat."
+        },
+        {
+          "id": "buddhism-q2-6",
+          "type": "trueFalse",
+          "question": "Sekä jumalten että asurojen maailmat tarjoavat pysyvän vapautumisen kärsimyksestä.",
+          "correctAnswer": "false",
+          "explanation": "Sekä jumalten että asurojen maailmat ovat näennäisestä suuruudestaan tai voimastaan huolimatta lopulta pysymättömiä määränpäitä Samsarassa, eivätkä ne tarjoa pysyvää vapautumista kärsimyksestä."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-human-animal",
+      "title": "Ihmisten ja eläinten maailmat: mahdollisuus ja este",
+      "order": 3,
+      "content": "Ihmisten maailma (Manusya Loka) pidetään ainutlaatuisen arvokkaana ja optimaalisesti hengelliseen kehitykseen sopivana Samsaran kierrossa. Se on ainoa maailma, jossa valaistuminen (bodhi) ja lopulta Nirvana ovat todella saavutettavissa. Tämä johtuu siitä, että ihmisen kokemus tarjoaa hienovaraisen ja ratkaisevan tasapainon kärsimyksen ja onnen välillä. Toisin kuin jumalten maailmojen äärimmäisyydet, joissa mukavuus tekee hengellisestä etsinnästä tarpeetonta, tai alemmat maailmat, joissa kärsimys on liian ylivoimaista keskittyneelle harjoittelulle, ihmisen olemassaolo tarjoaa juuri sopivasti kärsimystä motivoimaan vapautumisen etsimistä ja riittävästi vapautta ja älykkyyttä sen tavoitteluun. Siksi 'arvokasta ihmissyntymää' verrataan usein harvinaiseen jalokiveen, katoavaan mahdollisuuteen, jota ei pidä tuhlata. Se on ihanteellinen perusta Neljän jalon totuuden ymmärtämiselle ja Kahdeksanosaisen tien harjoittamiselle. Jälleensyntyminen ihmisten maailmaan on seurausta hyvän ja pahan karman tasapainosta yhdessä toiveiden kanssa tulevasta ihmisolemassaolosta. Eläinten maailma (Tiryak Yoni) on puolestaan tunnusomaista tietoisuudelle, joka on ylivoimaisesti hämärtynyt tietämättömyyden, vaiston ja kaiken kattavan kyvyttömyyden vuoksi ymmärtää tai harjoittaa Dharmaa. Eläimet kärsivät valtavasti saalistuksen, ihmisten hyväksikäytön ja jatkuvan pelon vuoksi. Niiden olemassaoloa ohjaavat suurelta osin alkukantaiset vaistot, kuten nälkä, selviytyminen ja lisääntyminen, eikä niille jää juuri mahdollisuuksia hengelliseen mietiskelyyn tai eettiseen erotteluun. Tiibetin buddhalaiset tekstit tarjoavat yksityiskohtaisia kuvauksia tietyistä karmallisista syistä, jotka voivat johtaa jälleensyntymiseen eläinten maailmaan. Esimerkiksi vakava seksuaalinen väärinkäytös, erityisesti avioliiton rikkominen tai hyväksikäyttö, kerrotaan johtavan jälleensyntymiseen matoina, hyönteisinä tai lintuina. Toisten omaisuuden varastaminen voi puolestaan johtaa syntymiseen kotieläimeksi, jota hyväksikäytetään jatkuvasti työhön tai kulutukseen. Tappaminen voi johtaa syntymiseen saalieläimeksi, jota metsästetään jatkuvasti. Nämä kuvaukset korostavat tekojen (karman) ja niitä seuraavien olemassaolon tilojen suoraa, syy-yhteydellistä suhdetta ja painottavat eettisen käytöksen kiireellisyyttä ihmisten maailmassa, jotta vältetään tällaiset epäsuotuisat jälleensyntymät.",
+      "keyTerms": [
+        "Ihmisten maailma",
+        "Valaistuminen (bodhi)",
+        "Arvokas ihmissyntymä",
+        "Eläinten maailma",
+        "Dharma",
+        "Neljä jaloa totuutta",
+        "Kahdeksanosainen tie",
+        "Karmalliset syyt"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q3-1",
+          "type": "multipleChoice",
+          "question": "Mikä maailma pidetään optimaalisena hengelliselle kehitykselle ja valaistumiselle buddhalaisuudessa?",
+          "options": [
+            "Jumalten maailma",
+            "Eläinten maailma",
+            "Ihmisten maailma",
+            "Helvetin maailma"
+          ],
+          "correctAnswer": "Ihmisten maailma",
+          "explanation": "Ihmisten maailma tasapainottaa kärsimyksen ja onnen optimaalisesti hengellistä kehitystä varten, mikä tekee valaistumisesta täällä mahdollista."
+        },
+        {
+          "id": "buddhism-q3-2",
+          "type": "trueFalse",
+          "question": "Eläimet eläinten maailmassa pystyvät ymmärtämään Dharmaa.",
+          "correctAnswer": "false",
+          "explanation": "Eläinten tietoisuus on hämärtynyt tietämättömyyden vuoksi, eivätkä ne kykene ymmärtämään Dharmaa."
+        },
+        {
+          "id": "buddhism-q3-3",
+          "type": "multipleChoice",
+          "question": "Miksi ihmissyntymää pidetään 'arvokkaana' buddhalaisuudessa?",
+          "options": [
+            "Ihmisillä on pisimmät elinajat",
+            "Ihmiset ovat voimakkaimpia olentoja",
+            "Se tarjoaa ihanteellisen tasapainon hengelliselle vapautumiselle",
+            "Ihmiset eivät koe kärsimystä"
+          ],
+          "correctAnswer": "Se tarjoaa ihanteellisen tasapainon hengelliselle vapautumiselle",
+          "explanation": "Ihmisen kokemus tarjoaa hienovaraisen ja ratkaisevan tasapainon kärsimyksen ja onnen välillä, mikä tekee siitä ainoan maailman, jossa valaistuminen on mahdollista."
+        },
+        {
+          "id": "buddhism-q3-4",
+          "type": "trueFalse",
+          "question": "'Arvokas ihmissyntymä' on yleinen ja helposti saavutettava.",
+          "correctAnswer": "false",
+          "explanation": "'Arvokasta ihmissyntymää' verrataan usein harvinaiseen jalokiveen, katoavaan mahdollisuuteen, jota ei pidä tuhlata."
+        },
+        {
+          "id": "buddhism-q3-5",
+          "type": "multipleChoice",
+          "question": "Mikä Tiibetin tekstien mukaan voi johtaa syntymiseen kotieläimeksi?",
+          "options": [
+            "Meditaatioharjoitus",
+            "Toisten omaisuuden varastaminen",
+            "Hyväntekeväisyys",
+            "Viisauden etsiminen"
+          ],
+          "correctAnswer": "Toisten omaisuuden varastaminen",
+          "explanation": "Toisten omaisuuden varastaminen voi johtaa syntymiseen kotieläimeksi, jota hyväksikäytetään jatkuvasti työhön tai kulutukseen."
+        },
+        {
+          "id": "buddhism-q3-6",
+          "type": "trueFalse",
+          "question": "Eläinten maailmalle on ominaista tietoisuus, jota ohjaavat ensisijaisesti vaisto ja alkukantaiset tarpeet.",
+          "correctAnswer": "true",
+          "explanation": "Niiden olemassaoloa ohjaavat suurelta osin alkukantaiset vaistot, kuten nälkä, selviytyminen ja lisääntyminen, eikä niille jää juuri mahdollisuuksia hengelliseen mietiskelyyn."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-hungry-ghosts",
+      "title": "Nälkäisten haamujen maailma: jatkuva jano ja puute",
+      "order": 4,
+      "content": "Nälkäisten haamujen maailma (Preta Loka) on erityisen koskettava ja ahdistava olemassaolon tila Samsarassa. Sitä leimaa tyydyttämätön jano ja jatkuva puute. Nälkäiset haamut (pretat) elävät hämärässä maailmassa, jonka kerrotaan usein kietoutuvan yhteen meidän ihmismaailmamme kanssa. He jäävät näkymättömiksi mutta ovat aina läsnä. Heidän tuntomerkkinsä ovat neulanohuet kurkut, usein yhtä kapeat kuin neulan silmä, ja vuoren kokoiset vatsat, jotka ovat jatkuvasti turvoksissa ja tyhjiä. Tämä fyysinen epämuodostuma kuvastaa täydellisesti heidän sisäistä tilaansa: sammumatonta nälkää ja janoa, jota ei voi koskaan tyydyttää, oli heidän kuluttama määrä mikä tahansa. He saattavat löytää ruokaa tai vettä, mutta se muuttuu usein tuleksi, märäksi tai muiksi inhottaviksi aineiksi juuri suuhun päästyään, tai se yksinkertaisesti kulkee ohi pienten kurkkujen läpi antamatta ravintoa. Pretojen kärsimys on voimakasta: heitä kalvaa jatkuva nälän kalvo, äärimmäinen jano, uupumus loputtomasta ravinnon etsimisestä sekä syvä turhautuminen ja epätoivo. Heitä voi myös piinata altistuminen kovalle säälle ja äärimmäisille lämpötiloille. Nälkäisten haamujen maailmaan syntyminen johtuu ensisijaisesti teoista, jotka juontavat juurensa äärimmäisestä ahneudesta, nuukuudesta, kitsaudesta ja kätkemisestä edellisissä elämissä. Ne, jotka takertuivat liikaa omaisuuteensa, kieltäytyivät jakamasta muiden kanssa tai hyväksikäyttivät muita aineellisen hyödyn vuoksi, päätyvät usein tähän maailmaan kokemaan juuri sitä puutetta, jonka he itse aiheuttivat tai pelkäsivät. Esimerkiksi hyväntekeväisyyden kieltäminen, voimavarojen kätkeminen tai muiden manipulointi henkilökohtaisen voiton saamiseksi ovat karmallisia syitä, jotka johtavat tähän tuskalliseen tilaan. Tämä maailma on elävä esimerkki buddhalaisesta periaatteesta, jonka mukaan epäterveet mielentilat ja teot ilmenevät suoraan vastaavina kärsimyksen tiloina tulevissa olemassaoloissa.",
+      "keyTerms": [
+        "Nälkäiset haamut (pretat)",
+        "Preta Loka",
+        "Sammumaton jano",
+        "Jatkuva puute",
+        "Ahneus",
+        "Nuukuus",
+        "Kätkeminen",
+        "Karmallinen syy"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q4-1",
+          "type": "multipleChoice",
+          "question": "Mikä on nälkäisen haamun ensisijainen ominaisuus?",
+          "options": [
+            "Täydellinen viisaus",
+            "Ikuinen ilo",
+            "Neulanohuet kurkut ja vuoren kokoiset vatsat",
+            "Poikkeuksellinen voima"
+          ],
+          "correctAnswer": "Neulanohuet kurkut ja vuoren kokoiset vatsat",
+          "explanation": "Nälkäiset haamut kuvataan neulanohuilla kurkuilla ja vuoren kokoisilla vatsoilla, jatkuvasti nälkäisinä."
+        },
+        {
+          "id": "buddhism-q4-2",
+          "type": "multipleChoice",
+          "question": "Mikä on nälkäisen haamun maailmaan johtavan karmallisen syyn ensisijainen lähde?",
+          "options": [
+            "Äärimmäinen anteliaisuus",
+            "Äärimmäinen ahneus ja nuukuus",
+            "Hyvien tekojen tekeminen",
+            "Hengellisen valaistumisen tavoittelu"
+          ],
+          "correctAnswer": "Äärimmäinen ahneus ja nuukuus",
+          "explanation": "Jälleensyntyminen nälkäisten haamujen maailmaan johtuu ensisijaisesti teoista, jotka juontavat juurensa äärimmäisestä ahneudesta, nuukuudesta, kitsaudesta ja kätkemisestä edellisissä elämissä."
+        },
+        {
+          "id": "buddhism-q4-3",
+          "type": "trueFalse",
+          "question": "Nälkäiset haamut löytävät helposti tyydytyksen nälkäänsä ja janoonsa.",
+          "correctAnswer": "false",
+          "explanation": "He saattavat löytää ruokaa tai vettä, mutta se muuttuu usein tuleksi, märäksi tai muiksi inhottaviksi aineiksi juuri suuhun päästyään, tai se kulkee ohi antamatta ravintoa."
+        },
+        {
+          "id": "buddhism-q4-4",
+          "type": "trueFalse",
+          "question": "Nälkäisten haamujen maailma on täysin erillinen ihmismaailmasta.",
+          "correctAnswer": "false",
+          "explanation": "Nälkäiset haamut (pretat) elävät hämärässä maailmassa, jonka kerrotaan usein kietoutuvan yhteen ihmismaailmamme kanssa, jäävät näkymättömiksi mutta ovat aina läsnä."
+        },
+        {
+          "id": "buddhism-q4-5",
+          "type": "multipleChoice",
+          "question": "Mihin ruoka voi muuttua, kun se saavuttaa nälkäisen haamun suun?",
+          "options": [
+            "Kultaan ja jalokiviin",
+            "Makeaan nektariin",
+            "Tuleen, märkään tai muihin inhottaviin aineisiin",
+            "Puhtaaseen veteen"
+          ],
+          "correctAnswer": "Tuleen, märkään tai muihin inhottaviin aineisiin",
+          "explanation": "Ruoka tai vesi muuttuu usein tuleksi, märäksi tai muiksi inhottaviksi aineiksi juuri suuhun päästyään."
+        },
+        {
+          "id": "buddhism-q4-6",
+          "type": "trueFalse",
+          "question": "Hyväntekeväisyyden kieltäminen edellisessä elämässä voi johtaa syntymiseen nälkäisenä haamuna.",
+          "correctAnswer": "true",
+          "explanation": "Hyväntekeväisyyden kieltäminen, voimavarojen kätkeminen ja muiden manipulointi henkilökohtaisen voiton saamiseksi ovat karmallisia syitä, jotka johtavat tähän tuskalliseen tilaan."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-hell",
+      "title": "Helvetin maailmat: kova kärsimys ja karmallinen puhdistuminen",
+      "order": 5,
+      "content": "Helvetin maailmat (Naraka Loka) edustavat olemassaolon alinta ja tuskallisinta tilaa Samsarassa, ja niitä leimaa voimakas ja pitkäkestoinen kärsimys. Nämä maailmat eivät ole ikuisen kadotuksen paikkoja abrahamilaisessa mielessä vaan tiloja, joissa olennot kokevat äärimmäisen kielteisen karman täyden kypsymisen siihen asti, kunnes karmallinen velka on maksettu. Kesto voi olla eoneja, mutta se on lopulta rajallinen. Buddhalainen kosmologia kuvaa yksityiskohtaisesti erilaisia helvettejä, jotka jakautuvat pääasiassa kahdeksaan kuumaan helvettiin ja kahdeksaan kylmään helvettiin sekä lukuisiin reunahelvetteihin. Kahdeksan kuumaa helvettiä aiheuttavat kärsimystä äärimmäisen kuumuuden ja tulen kautta: 1. **Sanjiva (Elvyttävä helvetti):** Olennot tapetaan jatkuvasti ja herätetään henkiin kokeakseen kidutuksen uudelleen. 2. **Kala Sutra (Mustan langan helvetti):** Ruumiit merkitään mustilla viivoilla ja sahataan niitä pitkin. 3. **Sanghata (Murskaava helvetti):** Olennot murskataan vuorten tai rautapuristimien väliin. 4. **Raurava (Huutava helvetti):** Asukkaat päästävät tuskallisia huutoja. 5. **Maha Raurava (Suuri huutava helvetti):** Vielä voimakkaampi huutaminen ja kärsimys. 6. **Tapana (Kuumentava helvetti):** Olentoja lävistetään kuumilla rautapaaluilla. 7. **Pratapana (Voimakkaasti kuumentava helvetti):** Vielä kuumempi lävistäminen. 8. **Avici (Keskeytymätön helvetti):** Kuumista helvetteistä kauhistuttavin, jossa kärsimys on jatkuvaa ja keskeytymätöntä käsittämättömän pitkiä aikoja. Kahdeksan kylmää helvettiä aiheuttavat kärsimystä äärimmäisen kylmyyden kautta: 1. **Arbuda (Rakkulahelvetti):** Ruumis on peitetty rakkuloilla. 2. **Nirarbuda (Puhkeava rakkulahelvetti):** Rakkulat puhkeavat auki. 3. **Atata (Vapiseva helvetti):** Jatkuva vapina, johon liittyy ääniä. 4. **Hahava (Valittava helvetti):** Kärsijät päästävät surkeita valituksia. 5. **Huhuva (Huokaileva helvetti):** Huokailua äärimmäisen kylmyyden vuoksi. 6. **Utpala (Sinisen lootuksen helvetti):** Ruumis muuttuu siniseksi ja halkeilee kuin sininen lootus. 7. **Padma (Lootuksen helvetti):** Ruumis muuttuu punaiseksi ja aukeaa kuin punainen lootus. 8. **Maha Padma (Suuri lootuksen helvetti):** Ruumis halkeaa lukemattomiin palasiin kuin suuri lootus. Nämä helvetit ovat suoraa seurausta teoista, joita ohjaavat voimakas viha, raivo, julmuus ja väkivalta. Esimerkiksi murha, vakava ruumiillinen vahingoittaminen tai pitkäkestoinen pahansuopa aikomus voivat johtaa jälleensyntymään näihin kauhistuttaviin maailmoihin. Pelottavasta luonteestaan huolimatta helvettien tarkoitus on puhdistua kärsimyksen kautta. Karmalliset jäljet pääsevät purkautumaan, ja lopulta, kun kielteinen karma on loppunut, seuraa jälleensyntyminen korkeammissa maailmoissa.",
+      "keyTerms": [
+        "Helvetin maailmat (Naraka Loka)",
+        "Kuumat helvetit",
+        "Kylmät helvetit",
+        "Sanjiva-helvetti",
+        "Avici-helvetti",
+        "Karmallinen velka",
+        "Rajallinen kärsimys",
+        "Viha",
+        "Julmuus"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q5-1",
+          "type": "multipleChoice",
+          "question": "Mikä seuraavista EI ole yksi kahdeksasta kuumasta helvetistä?",
+          "options": [
+            "Sanjiva",
+            "Avici",
+            "Kala Sutra",
+            "Arbuda"
+          ],
+          "correctAnswer": "Arbuda",
+          "explanation": "Arbuda on yksi kahdeksasta kylmästä helvetistä, ei kuumista helvetistä."
+        },
+        {
+          "id": "buddhism-q5-2",
+          "type": "trueFalse",
+          "question": "Buddhalaisia helvettejä pidetään ikuisena kadotuksena.",
+          "correctAnswer": "false",
+          "explanation": "Toisin kuin ikuinen kadotus, nämä tilat kestävät täsmälleen niin kauan kuin karma määrää, ehkä eoneja, mutta rajallisesti."
+        },
+        {
+          "id": "buddhism-q5-3",
+          "type": "multipleChoice",
+          "question": "Mikä on helvetin maailmoihin johtavan karmallisen syyn ensisijainen lähde?",
+          "options": [
+            "Äärimmäinen anteliaisuus",
+            "Voimakas viha, raivo ja julmuus",
+            "Valaistumisen tavoittelu",
+            "Älyllinen ylpeys"
+          ],
+          "correctAnswer": "Voimakas viha, raivo ja julmuus",
+          "explanation": "Nämä helvetit ovat suoraa seurausta teoista, joita ohjaavat voimakas viha, raivo, julmuus ja väkivalta."
+        },
+        {
+          "id": "buddhism-q5-4",
+          "type": "multipleChoice",
+          "question": "Missä kuumassa helvetissä olennot tapetaan jatkuvasti ja herätetään henkiin kokeakseen kidutuksen uudelleen?",
+          "options": [
+            "Avici",
+            "Sanghata",
+            "Sanjiva",
+            "Tapana"
+          ],
+          "correctAnswer": "Sanjiva",
+          "explanation": "Sanjiva (Elvyttävä helvetti) on paikka, jossa olennot tapetaan jatkuvasti ja herätetään henkiin kokeakseen kidutuksen uudelleen."
+        },
+        {
+          "id": "buddhism-q5-5",
+          "type": "trueFalse",
+          "question": "Avici-helvetille on tunnusomaista ajoittaiset helpotuksen jaksot kärsimyksestä.",
+          "correctAnswer": "false",
+          "explanation": "Avici (Keskeytymätön helvetti): Kuumista helvetteistä kauhistuttavin, jossa kärsimys on jatkuvaa ja keskeytymätöntä käsittämättömän pitkiä aikoja."
+        },
+        {
+          "id": "buddhism-q5-6",
+          "type": "multipleChoice",
+          "question": "Missä kylmässä helvetissä ruumis muuttuu siniseksi ja halkeilee kuin sininen lootus?",
+          "options": [
+            "Arbuda",
+            "Atata",
+            "Utpala",
+            "Padma"
+          ],
+          "correctAnswer": "Utpala",
+          "explanation": "Utpala (Sinisen lootuksen helvetti): Ruumis muuttuu siniseksi ja halkeilee kuin sininen lootus."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-bardo-nirvana",
+      "title": "Bardo ja Nirvana: siirtymä, vapautuminen ja ehdoton",
+      "order": 6,
+      "content": "Tiibetin buddhalaisessa perinteessä bardo eli kuoleman jälkeinen välitila on ratkaiseva ja syvällinen jakso, joka kestää enintään neljäkymmentäyhdeksän päivää. Se tarjoaa merkittäviä mahdollisuuksia vapautumiseen tai määrää seuraavan jälleensyntymän. Se jakautuu laajasti kolmeen pääjaksoon: 1. **Chikhai Bardo (Kuoleman hetken bardo):** Kuoleman tarkalleen hetkellä hienovaraisin tietoisuuden taso ilmenee 'todellisuuden kirkkaana valona', perustavanlaatuisena puhtaana tietoisuutena. Erittäin harjaantuneelle harjoittajalle tämän kirkkaan valon tunnistaminen johtaa välittömään vapautumiseen Nirvanaan. 2. **Chonyid Bardo (Dharmatan eli todellisuuden kokemisen bardo):** Kirkkaan valon jälkeen tietoisuus siirtyy eloisaan, usein ylivoimaiseen vaiheeseen, jossa se kohtaa loistavia näkyjä ja ääniä, mukaan lukien sekä rauhallisia että raivoisia jumaluuksia. Nämä jumaluudet eivät ole ulkoisia olentoja vaan yhden oman mielen dynaamisia, energisiä heijastuksia, jotka nousevat menneistä karmallisista jäljistä. Niiden tunnistaminen sellaisiksi eikä ulkoisiksi uhkiksi tai pelastajiksi on avain vapautumiseen. Niiden tunnistamatta jättäminen johtaa pelkoon ja hämmennykseen. 3. **Sidpa Bardo (Tulemisen eli jälleensyntymän bardo):** Jos vapautumista ei saavuteta edellisissä vaiheissa, tietoisuus siirtyy tähän viimeiseen bardo-vaiheeseen, jota ohjaavat 'karman tuulet'. Siellä kokee voimakkaita pyrkimyksiä ja näkyjä, jotka liittyvät tuleviin jälleensyntymiin, ja usein näkee vilahduksia mahdollisista vanhemmista tai uusista ympäristöistä. Mieli on erittäin muovautuva, joten se voi yhä vaikuttaa määränpäähänsä. Bardo-opetusten perimmäinen tavoite on ohjata tietoisuutta näiden vaiheiden läpi, vähentää pelkoa ja hämmennystä ja maksimoida mahdollisuus hyödylliseen jälleensyntymään tai mieluiten täydelliseen vapautumiseen. Kaikkien Samsaran maailmojen tuolla puolen, olemassaolon ja olemattomuuden tuolla puolen, on Nirvana. Buddhalaisuuden lopullinen päämäärä ei ole paikka, taivas eikä tavanomaisessa mielessä oleminen. Se on kärsimyksen (dukkhan), janon ja jälleensyntymän kierron täydellinen lakkaaminen. Buddha kieltäytyi kuuluisasti vastaamasta, ovatko valaistuneet olennot olemassa kuoleman jälkeen, ja hän vertasi asiaa 'sammuneeseen liekkiin': se yksinkertaisesti sammuu, eikä sitä voi mitata tai kuvata tavanomaisin sanoin. Jotkin buddhalaiset koulukunnat kuvaavat Nirvanaa syvänä lakkaamisena, ahneuden, vihan ja tietämättömyyden tulien 'puhaltamisena sammuksiin'. Toiset korostavat sitä ehdottomana, muotoutumattomana täydellisen autuuden, rauhan ja vapauden tilana, joka ylittää kaikki mentaaliset rakennelmat ja dualismit. Kaikki ovat kuitenkin yhtä mieltä siitä, että Nirvana merkitsee väsyttävän jälleensyntymän ja kärsimyksen kierron täydellistä ja peruuttamatonta päättymistä, Samsarasta täydellistä vapautumista.",
+      "keyTerms": [
+        "Bardo",
+        "Chikhai Bardo",
+        "Chonyid Bardo",
+        "Sidpa Bardo",
+        "Todellisuuden kirkas valo",
+        "Rauhalliset ja raivoisat jumaluudet",
+        "Karman tuulet",
+        "Nirvana",
+        "Kärsimyksen lakkaaminen",
+        "Ehdoton autuus",
+        "Samsara"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q6-1",
+          "type": "multipleChoice",
+          "question": "Kuinka kauan bardo-tila voi kestää?",
+          "options": [
+            "Seitsemän päivää",
+            "Kaksikymmentäyksi päivää",
+            "Neljäkymmentäyhdeksän päivää",
+            "Ikuisesti"
+          ],
+          "correctAnswer": "Neljäkymmentäyhdeksän päivää",
+          "explanation": "Bardo (tiibetiläinen perinne) on kuoleman välitila, joka kestää enintään neljäkymmentäyhdeksän päivää."
+        },
+        {
+          "id": "buddhism-q6-2",
+          "type": "trueFalse",
+          "question": "Nirvana on kirjaimellinen olemassaolon maailma, kuten paratiisi.",
+          "correctAnswer": "false",
+          "explanation": "Nirvana ylittää kaikki maailmat: se ei ole olemassaoloa eikä olemattomuutta, vaan kaikkien kategorioiden tuolla puolen."
+        },
+        {
+          "id": "buddhism-q6-3",
+          "type": "multipleChoice",
+          "question": "Mikä on bardon 'todellisuuden kirkas valo'?",
+          "options": [
+            "Harhanäky",
+            "Mahdollisuus välittömään vapautumiseen",
+            "Näky helvetistä",
+            "Merkki jälleensyntymästä"
+          ],
+          "correctAnswer": "Mahdollisuus välittömään vapautumiseen",
+          "explanation": "Kuoleman hetki tuo mukanaan todellisuuden kirkkaan valon, joka on mahdollisuus välittömään vapautumiseen, jos se tunnistetaan."
+        },
+        {
+          "id": "buddhism-q6-4",
+          "type": "multipleChoice",
+          "question": "Mikä bardon vaihe sisältää rauhallisten ja raivoisten jumaluuksien kohtaamisen?",
+          "options": [
+            "Kuoleman hetken bardo",
+            "Dharmatan bardo",
+            "Tulemisen bardo",
+            "Nirvanan bardo"
+          ],
+          "correctAnswer": "Dharmatan bardo",
+          "explanation": "Chonyid Bardon eli Dharmatan bardon aikana tietoisuus kohtaa loistavia näkyjä ja ääniä, mukaan lukien sekä rauhallisia että raivoisia jumaluuksia."
+        },
+        {
+          "id": "buddhism-q6-5",
+          "type": "trueFalse",
+          "question": "Rauhalliset ja raivoisat jumaluudet bardossa ovat ulkoisia olentoja, jotka on lähetetty tuomitsemaan sielun.",
+          "correctAnswer": "false",
+          "explanation": "Nämä jumaluudet eivät ole ulkoisia olentoja vaan yhden oman mielen dynaamisia, energisiä heijastuksia, jotka nousevat menneistä karmallisista jäljistä."
+        },
+        {
+          "id": "buddhism-q6-6",
+          "type": "multipleChoice",
+          "question": "Mikä ohjaa tietoisuutta Sidpa Bardossa?",
+          "options": [
+            "Jumalallinen ohjaus",
+            "Karman tuulet",
+            "Sattuma",
+            "Ulkoiset jumaluudet"
+          ],
+          "correctAnswer": "Karman tuulet",
+          "explanation": "Jos vapautumista ei saavuteta edellisissä vaiheissa, tietoisuus siirtyy tähän viimeiseen bardo-vaiheeseen, jota ohjaavat 'karman tuulet'."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "buddhism-mastery",
+    "title": "Buddhalaisuuden taitokoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "buddhism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Mikä seuraavista maailmoista pidetään optimaalisena hengelliselle kehitykselle buddhalaisuudessa?",
+        "options": [
+          "Jumalten maailma",
+          "Eläinten maailma",
+          "Ihmisten maailma",
+          "Nälkäisten haamujen maailma"
+        ],
+        "correctAnswer": "Ihmisten maailma",
+        "explanation": "Ihmisten maailma tasapainottaa kärsimyksen ja onnen optimaalisesti hengellistä kehitystä varten."
+      },
+      {
+        "id": "buddhism-mt-q2",
+        "type": "trueFalse",
+        "question": "Buddhalaiset helvetin maailmat ovat ikuisia.",
+        "correctAnswer": "false",
+        "explanation": "Buddhalaiset helvetin maailmat kestävät täsmälleen niin kauan kuin karma määrää, ehkä eoneja, mutta rajallisesti."
+      },
+      {
+        "id": "buddhism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Mikä on 'bardo' tiibetiläisessä buddhalaisuudessa?",
+        "options": [
+          "Ikuisen autuuden tila",
+          "Jälleensyntymän kierto",
+          "Kuoleman jälkeinen välitila",
+          "Eräs meditaatiomuoto"
+        ],
+        "correctAnswer": "Kuoleman jälkeinen välitila",
+        "explanation": "Bardo on kuoleman välitila, joka kestää enintään neljäkymmentäyhdeksän päivää."
+      },
+      {
+        "id": "buddhism-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä buddhalainen käsite sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Samsara",
+            "right": "Kuoleman ja jälleensyntymän kierto"
+          },
+          {
+            "left": "Nirvana",
+            "right": "Kaikkien maailmojen ylittäminen, jälleensyntymän päättyminen"
+          },
+          {
+            "left": "Devat",
+            "right": "Jumalten maailmojen olennot"
+          },
+          {
+            "left": "Pretat",
+            "right": "Nälkäiset haamut"
+          }
+        ],
+        "correctAnswer": [
+          "Samsara",
+          "Kuoleman ja jälleensyntymän kierto",
+          "Nirvana",
+          "Kaikkien maailmojen ylittäminen, jälleensyntymän päättyminen",
+          "Devat",
+          "Jumalten maailmojen olennot",
+          "Pretat",
+          "Nälkäiset haamut"
+        ],
+        "explanation": "Nämä ovat keskeisiä käsitteitä buddhalaisessa tuonpuoleisuususkomuksessa."
+      },
+      {
+        "id": "buddhism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Mikä alkuaine hajoaa ensimmäisenä kuolinprosessissa buddhalaisten opetusten mukaan?",
+        "options": [
+          "Vesi",
+          "Tuli",
+          "Maa",
+          "Ilma"
+        ],
+        "correctAnswer": "Maa",
+        "explanation": "'Maa'-alkuaine (kiinteys, ruumiin toiminnot) hajoaa ensimmäisenä 'veteen'."
+      },
+      {
+        "id": "buddhism-mt-q6",
+        "type": "multipleChoice",
+        "question": "Mitä devoille tapahtuu, kun heidän myönteinen karmansa loppuu?",
+        "options": [
+          "He saavuttavat Nirvanan",
+          "Heistä tulee asuroja",
+          "He kokevat tuhoisan putoamisen ja syntyvät uudelleen alemmissa maailmoissa",
+          "He pysyvät ikuisesti jumalten maailmoissa"
+        ],
+        "correctAnswer": "He kokevat tuhoisan putoamisen ja syntyvät uudelleen alemmissa maailmoissa",
+        "explanation": "Kun heidän valtava kertynyt myönteinen karmansa lopulta loppuu, he kokevat tuhoisan 'putoamisen', mikä johtaa usein suureen surun ja myöhempään jälleensyntymään alemmissa maailmoissa."
+      },
+      {
+        "id": "buddhism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Mikä on nälkäisen haamun maailmaan johtavan karmallisen syyn ensisijainen lähde?",
+        "options": [
+          "Äärimmäinen anteliaisuus",
+          "Äärimmäinen ahneus ja nuukuus",
+          "Hyvien tekojen tekeminen",
+          "Hengellisen valaistumisen tavoittelu"
+        ],
+        "correctAnswer": "Äärimmäinen ahneus ja nuukuus",
+        "explanation": "Jälleensyntyminen nälkäisten haamujen maailmaan johtuu ensisijaisesti äärimmäisestä ahneudesta, nuukuudesta, kitsaudesta ja kätkemisestä edellisissä elämissä."
+      },
+      {
+        "id": "buddhism-mt-q8",
+        "type": "multipleChoice",
+        "question": "Mikä kuuma helvetti on kuvattu olentojen jatkuvana tappamisena ja herättämisenä henkiin kidutusta varten?",
+        "options": [
+          "Avici",
+          "Sanghata",
+          "Sanjiva",
+          "Tapana"
+        ],
+        "correctAnswer": "Sanjiva",
+        "explanation": "Sanjiva (Elvyttävä helvetti) on paikka, jossa olennot tapetaan jatkuvasti ja herätetään henkiin kokeakseen kidutuksen uudelleen."
+      },
+      {
+        "id": "buddhism-mt-q9",
+        "type": "multipleChoice",
+        "question": "Mikä bardon vaihe sisältää rauhallisten ja raivoisten jumaluuksien kohtaamisen?",
+        "options": [
+          "Kuoleman hetken bardo",
+          "Dharmatan bardo",
+          "Tulemisen bardo",
+          "Nirvanan bardo"
+        ],
+        "correctAnswer": "Dharmatan bardo",
+        "explanation": "Chonyid Bardon eli Dharmatan bardon aikana tietoisuus kohtaa loistavia näkyjä ja ääniä, mukaan lukien sekä rauhallisia että raivoisia jumaluuksia."
+      },
+      {
+        "id": "buddhism-mt-q10",
+        "type": "trueFalse",
+        "question": "Ihmisten maailma pidetään sopimattomana hengelliselle kehitykselle liiallisen kärsimyksen vuoksi.",
+        "correctAnswer": "false",
+        "explanation": "Ihmisten maailma tasapainottaa ainutlaatuisesti kärsimyksen ja onnen, mikä tekee siitä optimaalisesti sopivan hengelliseen kehitykseen ja valaistumiseen."
+      }
+    ]
+  }
+}

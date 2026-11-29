@@ -53,20 +53,24 @@ final class LessonViewModel {
     lazy var cards: [String] = Self.cards(from: lesson.content)
 
     /// Groups whole sentences into cards of about `targetLength` characters; a sentence longer than that gets a card
-    /// of its own.
-    static func cards(from content: String, targetLength: Int = 280) -> [String] {
+    /// of its own. Without a length, a card holds about 280 characters of a spaced script and half that of Chinese or
+    /// Japanese, whose characters each carry a word or more, and those sentences join without a space.
+    static func cards(from content: String, targetLength: Int? = nil) -> [String] {
         var sentences: [String] = []
         content.enumerateSubstrings(in: content.startIndex..., options: .bySentences) { substring, _, _, _ in
             let sentence = (substring ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
             if !sentence.isEmpty { sentences.append(sentence) }
         }
+        let dense = isDenseScript(content)
+        let limit = targetLength ?? (dense ? 140 : 280)
+        let separator = dense ? "" : " "
         var cards: [String] = []
         var current = ""
         for sentence in sentences {
             if current.isEmpty {
                 current = sentence
-            } else if current.count + sentence.count + 1 <= targetLength {
-                current += " " + sentence
+            } else if current.count + sentence.count + separator.count <= limit {
+                current += separator + sentence
             } else {
                 cards.append(current)
                 current = sentence
@@ -75,7 +79,14 @@ final class LessonViewModel {
         if !current.isEmpty { cards.append(current) }
         return cards.isEmpty ? [content] : cards
     }
-    
+
+    /// Whether most of `content` is Chinese characters or Japanese kana.
+    private static func isDenseScript(_ content: String) -> Bool {
+        let letters = content.unicodeScalars.filter { $0.properties.isAlphabetic }
+        let dense = letters.filter { (0x3040...0x30FF).contains($0.value) || (0x3400...0x9FFF).contains($0.value) }
+        return !letters.isEmpty && dense.count * 2 > letters.count
+    }
+
     init(lesson: Lesson, beliefSystem: BeliefSystem, currentLessonIndex: Int, totalLessons: Int) {
         self.lesson = lesson
         self.beliefSystem = beliefSystem

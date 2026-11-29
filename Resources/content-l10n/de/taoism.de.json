@@ -1,0 +1,712 @@
+{
+  "id": "taoism",
+  "name": "Taoismus",
+  "description": "Entdecke die taoistische Sicht auf den Tod als natürliche Verwandlung im ewigen Tanz von Yin und Yang, die Zerstreuung mehrerer Seelen und das Streben nach Unsterblichkeit oder der Rückkehr zum Tao.",
+  "icon": "yin_yang",
+  "color": "#000000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "taoism-intro",
+      "title": "Taoismus: Die Rückkehr zur Quelle und die Zerstreuung der Seele",
+      "order": 1,
+      "content": "Der Taoismus betrachtet den Tod als natürliche Verwandlung im ewigen Tanz von Yin und Yang, als einen Prozess der Auflösung und Wiedereingliederung und nicht als abruptes Ende. Man glaubt, dass der menschliche Körper aus einem komplexen Zusammenspiel lebenswichtiger Energien besteht, vor allem aus dem „Qi“, das sich beim Tod zerstreut. Genauer gesagt enthält der Körper mehrere Seelen, die sich unterschiedlich zerstreuen. Die „Hun“-Seelen (drei ätherische, yang-hafte Aspekte) werden mit Bewusstsein, Intellekt und Persönlichkeit in Verbindung gebracht. Man glaubt, dass sie nach dem Tod zum Himmel aufsteigen und ihre Existenz in himmlischen Sphären fortsetzen. Die „Po“-Seelen (sieben körperliche, yin-hafte Aspekte) sind dagegen an den physischen Körper und seine Empfindungen gebunden. Sie sinken der Erde zu, beleben den Leichnam und können zu einer Plage werden, wenn sie nicht durch passende Totenrituale richtig behandelt werden. Dieses differenzierte Verständnis der Seelenzerstreuung liegt den aufwendigen taoistischen Bestattungspraktiken zugrunde. Sie sollen die friedliche Ruhe der Po-Seelen sichern, damit diese nicht zu unruhigen Geistern werden, und zugleich den Aufstieg der Hun-Seelen und ihren sicheren Weg zu den vorbestimmten himmlischen Wohnstätten unterstützen. Das Gleichgewicht von Yin und Yang ist auch im Tod entscheidend, denn es lenkt die richtige Auflösung und den Übergang dieser Seelenbestandteile.",
+      "keyTerms": [
+        "Yin und Yang",
+        "Hun-Seelen",
+        "Po-Seelen",
+        "Qi",
+        "Das Tao",
+        "Seelenzerstreuung",
+        "Totenrituale"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q1-1",
+          "type": "multipleChoice",
+          "question": "Wie betrachtet der Taoismus den Tod in erster Linie?",
+          "options": [
+            "Als Strafe",
+            "Als Ende der Existenz",
+            "Als natürliche Verwandlung innerhalb von Yin und Yang",
+            "Als moralisches Urteil"
+          ],
+          "correctAnswer": "Als natürliche Verwandlung innerhalb von Yin und Yang",
+          "explanation": "Der Taoismus betrachtet den Tod als natürliche Verwandlung im ewigen Tanz von Yin und Yang."
+        },
+        {
+          "id": "taoism-q1-2",
+          "type": "trueFalse",
+          "question": "Die „Hun“-Seelen gelten als körperliche Aspekte, die nach dem Tod der Erde zusinken.",
+          "correctAnswer": "false",
+          "explanation": "Die Hun-Seelen (drei ätherische Aspekte) steigen zum Himmel auf, während die Po-Seelen (sieben körperliche Aspekte) der Erde zusinken."
+        },
+        {
+          "id": "taoism-q1-3",
+          "type": "multipleChoice",
+          "question": "Welchen Zweck haben die aufwendigen Totenrituale im Taoismus in Bezug auf die Po-Seelen?",
+          "options": [
+            "Sie in einen höheren Himmel zu senden",
+            "Ihre friedliche Ruhe zu sichern und zu verhindern, dass sie zur Plage werden",
+            "Sie sofort wiederzugeboren",
+            "Sie mit den Hun-Seelen zu verschmelzen"
+          ],
+          "correctAnswer": "Ihre friedliche Ruhe zu sichern und zu verhindern, dass sie zur Plage werden",
+          "explanation": "Die Totenrituale sollen die Po-Seelen in Frieden halten und zugleich den Aufstieg der Hun-Seelen unterstützen."
+        },
+        {
+          "id": "taoism-q1-4",
+          "type": "trueFalse",
+          "question": "Nach taoistischem Glauben besitzt ein Mensch nur eine einzige Seele.",
+          "correctAnswer": "false",
+          "explanation": "Man glaubt, dass der Körper mehrere Seelen enthält, die sich unterschiedlich zerstreuen: die Hun-Seelen und die Po-Seelen."
+        },
+        {
+          "id": "taoism-q1-5",
+          "type": "multipleChoice",
+          "question": "Wie viele Hun- und Po-Seelen besitzt ein Mensch?",
+          "options": [
+            "Eine Hun- und eine Po-Seele",
+            "Drei Hun- und sieben Po-Seelen",
+            "Sieben Hun- und drei Po-Seelen",
+            "Je fünf"
+          ],
+          "correctAnswer": "Drei Hun- und sieben Po-Seelen",
+          "explanation": "Die Hun-Seelen (drei ätherische, yang-hafte Aspekte) und die Po-Seelen (sieben körperliche, yin-hafte Aspekte)."
+        },
+        {
+          "id": "taoism-q1-6",
+          "type": "trueFalse",
+          "question": "Die Hun-Seelen werden mit Bewusstsein, Intellekt und Persönlichkeit in Verbindung gebracht.",
+          "correctAnswer": "true",
+          "explanation": "Die Hun-Seelen werden mit Bewusstsein, Intellekt und Persönlichkeit in Verbindung gebracht; man glaubt, dass sie nach dem Tod zum Himmel aufsteigen."
+        }
+      ]
+    },
+    {
+      "id": "taoism-realms",
+      "title": "Die taoistische Geografie des Jenseits: Himmel, Kerker und Gerechtigkeit",
+      "order": 2,
+      "content": "Die taoistische Geografie des Jenseits ist reich und vielschichtig und umfasst zahlreiche Bestimmungsorte für die Seelen. Die himmlischen Reiche, die Sechsunddreißig Himmel, erheben sich in Schichten über der irdischen Ebene. Jede Ebene wird von verschiedenen himmlischen Gottheiten regiert, unter ihnen der Jadekaiser und die Drei Reinen. Diese Himmel sind keine bloß physischen Orte, sondern Zustände höheren geistigen Daseins. Die Seelen steigen dorthin auf, je nach ihrer Tugend, ihrer Kultivierung und den geistigen Verdiensten, die sie im irdischen Leben gesammelt haben. Die höchsten Himmel überschreiten die Form. Sie bestehen aus reinem „Qi“ (kosmischer Energie) und Licht und sind den vollendetsten Unsterblichen und erleuchteten Wesen vorbehalten. Im Gegensatz zu den aufsteigenden Himmeln liegen unter der Erde die Irdischen Kerker (oder die Unterwelt des Dizang Wang), die meist als achtzehn Ebenen beschrieben werden. Sie entsprechen nicht den westlichen Vorstellungen von ewiger Verdammnis, sondern dienen der Läuterung, der moralischen Wiederherstellung und der zeitlich begrenzten Strafe für Seelen, die mit negativem Karma belastet sind. Dort durchlaufen die Seelen verschiedene Prüfungen und Lektionen, um ihre Unreinheiten abzulegen, bevor sie wiedergeboren werden können. König Yama, eine prominente Gestalt, deren Ursprung in der buddhistischen Mythologie liegt, die aber vollständig in die taoistische Kosmologie integriert ist, leitet in diesen Kerkern das Gericht und überwacht die genaue Abrechnung von Verdiensten und Verfehlungen. Die Seelen werden nach ihren Taten beurteilt, und ihre Erfahrungen in diesen Reichen stehen in direktem Verhältnis zu ihrer karmischen Schuld. So entsteht ein umfassendes System göttlicher Gerechtigkeit und moralischer Rechenschaft, bevor die nächste Wiedergeburt erfolgt.",
+      "keyTerms": [
+        "Himmlische Reiche",
+        "Sechsunddreißig Himmel",
+        "Irdische Kerker",
+        "König Yama",
+        "Jadekaiser",
+        "Drei Reinen",
+        "Qi",
+        "Kultivierung",
+        "Läuterung",
+        "Karmische Schuld"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q2-1",
+          "type": "multipleChoice",
+          "question": "Wie viele Ebenen der himmlischen Reiche gibt es im Taoismus?",
+          "options": [
+            "Zwölf",
+            "Achtzehn",
+            "Sechsunddreißig",
+            "Zweiundsiebzig"
+          ],
+          "correctAnswer": "Sechsunddreißig",
+          "explanation": "Die himmlischen Reiche bestehen aus sechsunddreißig Himmeln, die sich über der Erde erheben."
+        },
+        {
+          "id": "taoism-q2-2",
+          "type": "trueFalse",
+          "question": "Die taoistischen „Irdischen Kerker“ sind Orte ewiger Verdammnis.",
+          "correctAnswer": "false",
+          "explanation": "Unter der Erde liegen achtzehn Ebenen irdischer Kerker (keine eigentlichen Höllen), in denen die Seelen vor der Wiedergeburt geläutert werden."
+        },
+        {
+          "id": "taoism-q2-3",
+          "type": "multipleChoice",
+          "question": "Wer leitet das Gericht in den taoistischen Irdischen Kerkern?",
+          "options": [
+            "Der Jadekaiser",
+            "König Yama",
+            "Die Drei Reinen",
+            "Penglai"
+          ],
+          "correctAnswer": "König Yama",
+          "explanation": "König Yama leitet das Gericht in diesen Kerkern."
+        },
+        {
+          "id": "taoism-q2-4",
+          "type": "trueFalse",
+          "question": "Die höchsten himmlischen Reiche sind physische Orte mit festen Bauwerken.",
+          "correctAnswer": "false",
+          "explanation": "Die höchsten Himmel überschreiten die Form und bestehen aus reinem „Qi“ (Energie)."
+        },
+        {
+          "id": "taoism-q2-5",
+          "type": "multipleChoice",
+          "question": "Wie viele Ebenen der Irdischen Kerker werden im Taoismus üblicherweise beschrieben?",
+          "options": [
+            "Neun",
+            "Zwölf",
+            "Achtzehn",
+            "Sechsunddreißig"
+          ],
+          "correctAnswer": "Achtzehn",
+          "explanation": "Unter der Erde liegen die Irdischen Kerker (oder die Unterwelt des Dizang Wang), die meist als achtzehn Ebenen beschrieben werden."
+        },
+        {
+          "id": "taoism-q2-6",
+          "type": "trueFalse",
+          "question": "Seelen steigen allein aufgrund ihres Reichtums im Leben zu höheren Himmeln auf.",
+          "correctAnswer": "false",
+          "explanation": "Seelen steigen je nach ihrer Tugend, ihrer Kultivierung und den geistigen Verdiensten auf, die sie im irdischen Leben gesammelt haben."
+        }
+      ]
+    },
+    {
+      "id": "taoism-immortal-realms",
+      "title": "Reiche der Unsterblichen, Alchemie und das Streben nach Langlebigkeit",
+      "order": 3,
+      "content": "Wer im Taoismus den seltenen Zustand der Unsterblichkeit erreicht, für den entfallen der übliche Kreislauf aus Wiedergeburt und Läuterung. Diese vollendeten Unsterblichen (Xian) sterben nicht einfach, sondern verwandeln sich und wohnen an bestimmten, oft mythischen Orten. Beispiele sind Penglai, eine legendäre schwimmende Insel im östlichen Meer, Kunlun, ein kosmischer Berg im Westen und Wohnsitz der Königinmutter des Westens, oder verborgene Grotten und Paradiese in heiligen Bergen. Manche erreichen sogar die höchste geistige Transzendenz und verschmelzen mit dem Tao selbst. Das Streben nach Unsterblichkeit ist ein zentrales Thema der taoistischen Praxis, vor allem durch die innere Alchemie (Neidan). Dabei wird der „goldene Elixier“ (Jindan) im Körper durch sorgfältige Meditation, Atemübungen (Qigong) und mitunter auch durch sexuelle Praktiken kultiviert. Ziel ist es, die lebenswichtige Essenz (Jing), die Lebensenergie (Qi) und den Geist (Shen) so zu läutern und zu verwandeln, dass ein geistiger Embryo entsteht, der zur körperlichen und geistigen Transzendenz führt. Historisch suchte die äußere Alchemie (Waidan) nach buchstäblichen Unsterblichkeitstränken oder Elixieren aus Mineralien wie Quecksilber und Zinnober. Ironischerweise führten diese gefährlichen Mischungen oft zum frühen Tod vieler Kaiser und Praktizierender, die an einer Quecksilbervergiftung starben. Das zeigt die Gefahren, wenn man geistige Ziele allein als körperliche versteht. Im Laufe der Zeit verlagerte sich der Schwerpunkt von der äußeren zur inneren Alchemie, denn man erkannte, dass wahre Unsterblichkeit ein geistiger Zustand der Harmonie mit dem Tao ist, der die Grenzen des sterblichen Körpers überschreitet.",
+      "keyTerms": [
+        "Reiche der Unsterblichen",
+        "Penglai",
+        "Kunlun",
+        "Innere Alchemie",
+        "Goldenes Elixier",
+        "Äußere Alchemie",
+        "Xian",
+        "Qi",
+        "Jing",
+        "Shen"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q3-1",
+          "type": "multipleChoice",
+          "question": "Was ist die „innere Alchemie“ im Taoismus?",
+          "options": [
+            "Blei in Gold verwandeln",
+            "Das „goldene Elixier“ im Inneren durch Meditation und Atemübungen kultivieren",
+            "Unsterblichkeitstränke aus Mineralien brauen",
+            "Alte Texte studieren, um Geheimnisse zu finden"
+          ],
+          "correctAnswer": "Das „goldene Elixier“ im Inneren durch Meditation und Atemübungen kultivieren",
+          "explanation": "Die innere Alchemie kultiviert das „goldene Elixier“ im Inneren durch Meditation, Atemübungen und mitunter sexuelle Praktiken."
+        },
+        {
+          "id": "taoism-q3-2",
+          "type": "trueFalse",
+          "question": "Die äußere Alchemie führte stets zu erfolgreicher körperlicher Unsterblichkeit.",
+          "correctAnswer": "false",
+          "explanation": "Die äußere Alchemie suchte nach buchstäblichen Unsterblichkeitstränken und tötete ironischerweise viele Kaiser durch Quecksilbervergiftung."
+        },
+        {
+          "id": "taoism-q3-3",
+          "type": "multipleChoice",
+          "question": "Welche dieser Stätten ist ein legendäres Reich der Unsterblichen im Taoismus?",
+          "options": [
+            "Der Mount Everest",
+            "Penglai",
+            "Hades",
+            "Atlantis"
+          ],
+          "correctAnswer": "Penglai",
+          "explanation": "Vollendete Unsterbliche überschreiten den gewöhnlichen Jenseitskreislauf und wohnen an bestimmten Orten wie Penglai, einer schwimmenden Insel im östlichen Meer."
+        },
+        {
+          "id": "taoism-q3-4",
+          "type": "multipleChoice",
+          "question": "Was ist das Hauptziel der inneren Alchemie im Taoismus?",
+          "options": [
+            "Reichtum anzuhäufen",
+            "Geistige Transzendenz und Harmonie mit dem Tao zu erreichen",
+            "Das Leben durch körperliche Mittel unbegrenzt zu verlängern",
+            "Das Wetter zu beherrschen"
+          ],
+          "correctAnswer": "Geistige Transzendenz und Harmonie mit dem Tao zu erreichen",
+          "explanation": "Der Schwerpunkt verlagerte sich im Laufe der Zeit von der äußeren zur inneren Alchemie, denn wahre Unsterblichkeit ist ein geistiger Zustand der Harmonie mit dem Tao, der die Grenzen des sterblichen Körpers überschreitet."
+        },
+        {
+          "id": "taoism-q3-5",
+          "type": "trueFalse",
+          "question": "Xian sind vollendete Unsterbliche im Taoismus.",
+          "correctAnswer": "true",
+          "explanation": "Diese vollendeten Unsterblichen (Xian) sterben nicht einfach, sondern verwandeln sich."
+        },
+        {
+          "id": "taoism-q3-6",
+          "type": "multipleChoice",
+          "question": "Welche drei Essenzen werden in der inneren Alchemie verwandelt?",
+          "options": [
+            "Körper, Geist und Seele",
+            "Jing (Essenz), Qi (Energie) und Shen (Geist)",
+            "Erde, Wasser und Feuer",
+            "Vergangenheit, Gegenwart und Zukunft"
+          ],
+          "correctAnswer": "Jing (Essenz), Qi (Energie) und Shen (Geist)",
+          "explanation": "Ziel ist es, die lebenswichtige Essenz (Jing), die Lebensenergie (Qi) und den Geist (Shen) zu läutern und zu verwandeln, bis ein geistiger Embryo entsteht."
+        }
+      ]
+    },
+    {
+      "id": "taoism-return-to-tao",
+      "title": "Das höchste Ideal: Rückkehr zum Tao und befreites Dasein",
+      "order": 4,
+      "content": "Das höchste Ideal des Taoismus bleibt die Rückkehr zum Tao, ein Zustand vollkommener Befreiung, der das bloße Überleben des Einzelnen oder eine individualistische Unsterblichkeit übersteigt. Dieser tiefgründige philosophische Gedanke besagt, dass das individuelle Dasein mit seinen vergänglichen Freuden und Leiden im Grunde stets illusorisch war, eine zeitweilige Erscheinung innerhalb des grenzenlosen und ewigen Tao. Wie eine Welle, die erkennt, dass sie immer ein untrennbarer Teil des Ozeans war, begegnet ein vollendeter Taoist dem Tod nicht als Ende, sondern als bewusste Rückkehr zu der ungeschiedenen Quelle, von der er sich nie wirklich getrennt hat. Dieser letzte Zustand bedeutet Befreiung vom Kreislauf des individuellen Daseins, vom Fluss des Karma und von der Notwendigkeit einer Wiedergeburt. Er ist ein vollständiges Aufgehen im universellen Fluss kosmischer Energie und Bewusstheit und das Einswerden mit dem Grundprinzip, das aller Wirklichkeit zugrunde liegt. Dieses Aufgehen bedeutet nicht den Verlust der Identität im westlichen Sinn, sondern eine Erweiterung des Bewusstseins, die die Gesamtheit des Tao umfasst. Es ist die vollständige Freiheit von Leid und Anhaftung, ein Zustand vollkommener Harmonie und Einheit mit den grundlegenden Mustern des Kosmos und der Höhepunkt geistiger Kultivierung.",
+      "keyTerms": [
+        "Rückkehr zum Tao",
+        "Illusorische Existenz",
+        "Universeller Fluss",
+        "Befreiung",
+        "Kosmisches Tao",
+        "Geistige Kultivierung",
+        "Aufgehen in der Quelle"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q4-1",
+          "type": "multipleChoice",
+          "question": "Was bedeutet „Rückkehr zum Tao“ in erster Linie?",
+          "options": [
+            "Das persönliche Überleben nach dem Tod",
+            "Die Wiedergeburt in einer höheren Form",
+            "Die Erkenntnis, dass das individuelle Dasein stets illusorisch war, und das Aufgehen in der Quelle",
+            "Das Erreichen eines bestimmten Himmels"
+          ],
+          "correctAnswer": "Die Erkenntnis, dass das individuelle Dasein stets illusorisch war, und das Aufgehen in der Quelle",
+          "explanation": "Das höchste Ideal bleibt die Rückkehr zum Tao: nicht persönliches Überleben, sondern die Erkenntnis, dass das individuelle Dasein stets illusorisch war."
+        },
+        {
+          "id": "taoism-q4-2",
+          "type": "trueFalse",
+          "question": "Das letzte Ziel des Taoismus ist persönliche Unsterblichkeit in einem himmlischen Reich, getrennt vom Tao.",
+          "correctAnswer": "false",
+          "explanation": "Das höchste Ideal bleibt die Rückkehr zum Tao, nicht persönliches Überleben oder individualistische Unsterblichkeit."
+        },
+        {
+          "id": "taoism-q4-3",
+          "type": "multipleChoice",
+          "question": "Wie wird das „Aufgehen im universellen Fluss“ im Taoismus verstanden?",
+          "options": [
+            "Als vollständiger Verlust jeglicher Identität",
+            "Als Erweiterung des Bewusstseins, die die Gesamtheit des Tao umfasst",
+            "Als vorübergehender Zustand vor der Wiedergeburt",
+            "Als Erlangung eines neuen physischen Körpers"
+          ],
+          "correctAnswer": "Als Erweiterung des Bewusstseins, die die Gesamtheit des Tao umfasst",
+          "explanation": "Dieses Aufgehen bedeutet nicht den Verlust der Identität im westlichen Sinn, sondern eine Erweiterung des Bewusstseins, die die Gesamtheit des Tao umfasst."
+        },
+        {
+          "id": "taoism-q4-4",
+          "type": "trueFalse",
+          "question": "Die Rückkehr zum Tao bedeutet die vollständige Auslöschung des Bewusstseins.",
+          "correctAnswer": "false",
+          "explanation": "Es ist ein vollständiges Aufgehen im universellen Fluss kosmischer Energie und Bewusstheit und das Einswerden mit dem Grundprinzip, das aller Wirklichkeit zugrunde liegt."
+        },
+        {
+          "id": "taoism-q4-5",
+          "type": "multipleChoice",
+          "question": "Was veranschaulicht die Metapher von Welle und Ozean im Taoismus?",
+          "options": [
+            "Die Gefahr des Ertrinkens",
+            "Die Vergänglichkeit des Wassers",
+            "Das individuelle Dasein als zeitweise vom ewigen Tao getrennt",
+            "Die Notwendigkeit von Booten im Jenseits"
+          ],
+          "correctAnswer": "Das individuelle Dasein als zeitweise vom ewigen Tao getrennt",
+          "explanation": "Wie eine Welle, die erkennt, dass sie immer ein untrennbarer Teil des Ozeans war, begegnet ein vollendeter Taoist dem Tod als bewusste Rückkehr zur ungeschiedenen Quelle."
+        },
+        {
+          "id": "taoism-q4-6",
+          "type": "trueFalse",
+          "question": "Die Rückkehr zum Tao bedeutet die Befreiung vom Kreislauf des individuellen Daseins.",
+          "correctAnswer": "true",
+          "explanation": "Dieser letzte Zustand bedeutet Befreiung vom Kreislauf des individuellen Daseins, vom Fluss des Karma und von der Notwendigkeit einer Wiedergeburt."
+        }
+      ]
+    },
+    {
+      "id": "taoism-ancestor-veneration",
+      "title": "Ahnenverehrung und Kindespflicht im Jenseits",
+      "order": 5,
+      "content": "Die Ahnenverehrung ist ein Eckpfeiler der taoistischen Praxis. Sie ist eng mit den Vorstellungen vom Jenseits und dem Wohl der Lebenden und der Toten verbunden. Sie ist Ausdruck der Kindespflicht (Xiao), einer grundlegenden Tugend der chinesischen Kultur. Man glaubt, dass die verstorbenen Ahnen in einem geistigen Reich weiterexistieren und das Schicksal ihrer lebenden Nachkommen beeinflussen können. Angemessene Totenriten, regelmäßige Opfergaben und ehrendes Gedenken sichern den Ahnen Behagen und Wohlergehen in der Geisterwelt. Im Gegenzug sollen die Ahnen Segen, Schutz und Wohlstand auf ihre lebenden Familienmitglieder herabsenden. Werden die Ahnen vernachlässigt oder ihre Geister gestört, etwa durch unsachgemäße Bestattung oder fehlende Opfergaben, können sie zu bösartigen Geistern werden und der Familie Unglück bringen. Dieses wechselseitige Verhältnis zeigt eine fortwährende, voneinander abhängige Verbindung zwischen Lebenden und Toten. Das Jenseits ist daher kein fernes, abgetrenntes Reich, sondern ein aktiver Teil der familiären und kosmischen Ordnung. Zu den Opfergaben gehören Speisen, Räucherwerk, Papiergeld und andere symbolische Gegenstände, die verbrannt werden, damit sie in das geistige Reich gelangen und den Bedürfnissen der Ahnen in ihrem gegenwärtigen Dasein dienen.",
+      "keyTerms": [
+        "Ahnenverehrung",
+        "Kindespflicht (Xiao)",
+        "Opfergaben",
+        "Wechselseitiges Verhältnis",
+        "Bösartige Geister",
+        "Geistiges Reich",
+        "Totenrituale"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q5-1",
+          "type": "multipleChoice",
+          "question": "Wodurch zeigt sich die Kindespflicht (Xiao) in den taoistischen Praktiken des Jenseits vor allem?",
+          "options": [
+            "Darin, die Ahnen nach dem Tod zu ignorieren",
+            "In Ahnenverehrung und angemessenen Totenriten",
+            "Darin, nur die eigene Unsterblichkeit anzustreben",
+            "Im Kampf gegen die Geister der Verstorbenen"
+          ],
+          "correctAnswer": "In Ahnenverehrung und angemessenen Totenriten",
+          "explanation": "Die Ahnenverehrung ist ein Eckpfeiler der taoistischen Praxis und Ausdruck der Kindespflicht (Xiao)."
+        },
+        {
+          "id": "taoism-q5-2",
+          "type": "trueFalse",
+          "question": "Im taoistischen Glauben können vernachlässigte Ahnen ihren Nachkommen Glück bringen.",
+          "correctAnswer": "false",
+          "explanation": "Werden die Ahnen vernachlässigt oder ihre Geister gestört, können sie zu bösartigen Geistern werden und der Familie Unglück bringen."
+        },
+        {
+          "id": "taoism-q5-3",
+          "type": "multipleChoice",
+          "question": "Welche Arten von Opfergaben werden den Ahnen im Taoismus üblicherweise dargebracht?",
+          "options": [
+            "Nur Gold und Juwelen",
+            "Speisen, Räucherwerk und Papiergeld",
+            "Lebende Tiere",
+            "Seltene Bücher"
+          ],
+          "correctAnswer": "Speisen, Räucherwerk und Papiergeld",
+          "explanation": "Zu den Opfergaben gehören Speisen, Räucherwerk, Papiergeld und andere symbolische Gegenstände, die verbrannt werden."
+        },
+        {
+          "id": "taoism-q5-4",
+          "type": "trueFalse",
+          "question": "Das Verhältnis zwischen Lebenden und Toten ist im Taoismus einseitig.",
+          "correctAnswer": "false",
+          "explanation": "Das wechselseitige Verhältnis zeigt eine fortwährende, voneinander abhängige Verbindung zwischen Lebenden und Toten."
+        },
+        {
+          "id": "taoism-q5-5",
+          "type": "multipleChoice",
+          "question": "Was geben die Ahnen als Gegenleistung für angemessene Verehrung?",
+          "options": [
+            "Nichts, sie sind völlig losgelöst",
+            "Flüche und Unglück",
+            "Segen, Schutz und Wohlstand",
+            "Sofortige Wiedergeburt"
+          ],
+          "correctAnswer": "Segen, Schutz und Wohlstand",
+          "explanation": "Im Gegenzug sollen die Ahnen Segen, Schutz und Wohlstand auf ihre lebenden Familienmitglieder herabsenden."
+        },
+        {
+          "id": "taoism-q5-6",
+          "type": "trueFalse",
+          "question": "Papieropfer werden verbrannt, damit sie in das geistige Reich gelangen.",
+          "correctAnswer": "true",
+          "explanation": "Zu den Opfergaben gehören Speisen, Räucherwerk, Papiergeld und andere symbolische Gegenstände, die verbrannt werden, damit sie in das geistige Reich gelangen."
+        }
+      ]
+    },
+    {
+      "id": "taoism-reincarnation-karma",
+      "title": "Wiedergeburt und Karmakreisläufe im taoistischen Denken",
+      "order": 6,
+      "content": "Obwohl der Gedanke der Wiedergeburt und der karmischen Vergeltung im Taoismus nicht so stark betont wird wie im Buddhismus, existiert er in verschiedenen taoistischen Schulen, besonders in jenen, die vom buddhistischen Denken beeinflusst sind. In diesen Traditionen führt der Weg der Seele nach dem Tod nicht immer direkt in den Himmel oder zum Aufgehen im Tao. Für viele umfasst er einen Kreislauf der Wiedergeburt (Samsara). Die Qualität der Handlungen, Gedanken und Taten im Leben, also das Karma, bestimmt die Art der nächsten Inkarnation. Positives Karma kann zu einer günstigeren Existenz führen, etwa in einer wohlhabenderen Familie, bei guter Gesundheit oder sogar in einem himmlischen Reich. Negatives Karma kann dagegen zu einer weniger erstrebenswerten Lebenslage führen oder auch dazu, dass die Seele zur Läuterung in einen der Irdischen Kerker muss, bevor ein neues Leben beginnt. Dieser Kreislauf gilt nicht unbedingt als strafendes System, sondern als natürliche Folge des universellen Gleichgewichts von Yin und Yang, in dem Handlungen zwangsläufig Reaktionen nach sich ziehen. Das letzte Ziel vieler Taoisten bleibt die Befreiung aus diesem Kreislauf, sei es durch das Erreichen der Unsterblichkeit oder durch die Rückkehr zum Tao. Für die meisten Menschen dient das Verständnis von karmischer Ursache und Wirkung und die Möglichkeit der Wiedergeburt jedoch als moralischer Rahmen. Es ermutigt zu tugendhaftem Verhalten und zum Ansammeln von Verdiensten, um eine günstige künftige Existenz und einen allmählichen geistigen Fortschritt zu sichern.",
+      "keyTerms": [
+        "Wiedergeburt",
+        "Karma",
+        "Samsara",
+        "Karmische Vergeltung",
+        "Kreislauf der Wiedergeburt",
+        "Irdische Kerker",
+        "Befreiung",
+        "Geistiger Fortschritt"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "taoism-q6-1",
+          "type": "multipleChoice",
+          "question": "Was bestimmt die Art der nächsten Inkarnation in taoistischen Vorstellungen, die das Karma einbeziehen?",
+          "options": [
+            "Zufall",
+            "Die Qualität der Handlungen, Gedanken und Taten im Leben",
+            "Allein göttliche Anordnung",
+            "Der im früheren Leben angesammelte Reichtum"
+          ],
+          "correctAnswer": "Die Qualität der Handlungen, Gedanken und Taten im Leben",
+          "explanation": "Die Qualität der Handlungen, Gedanken und Taten im Leben, also das Karma, bestimmt die Art der nächsten Inkarnation."
+        },
+        {
+          "id": "taoism-q6-2",
+          "type": "trueFalse",
+          "question": "Die Wiedergeburt ist eine zentrale und in allen taoistischen Schulen gleichermaßen anerkannte Lehre, ebenso wie im Buddhismus.",
+          "correctAnswer": "false",
+          "explanation": "Obwohl sie nicht so stark betont wird wie im Buddhismus, existiert der Gedanke der Wiedergeburt und der karmischen Vergeltung in verschiedenen taoistischen Schulen, besonders in buddhistisch beeinflussten."
+        },
+        {
+          "id": "taoism-q6-3",
+          "type": "multipleChoice",
+          "question": "Was ist für viele Taoisten das letzte Ziel in Bezug auf den Kreislauf der Wiedergeburt?",
+          "options": [
+            "Endlose Wiedergeburten zu erleben",
+            "Die höchste Stellung in den Irdischen Kerkern zu erreichen",
+            "Befreiung aus dem Kreislauf, durch Unsterblichkeit oder die Rückkehr zum Tao",
+            "So viel negatives Karma wie möglich anzuhäufen"
+          ],
+          "correctAnswer": "Befreiung aus dem Kreislauf, durch Unsterblichkeit oder die Rückkehr zum Tao",
+          "explanation": "Das letzte Ziel vieler Taoisten bleibt die Befreiung aus diesem Kreislauf, sei es durch das Erreichen der Unsterblichkeit oder durch die Rückkehr zum Tao."
+        },
+        {
+          "id": "taoism-q6-4",
+          "type": "trueFalse",
+          "question": "Negatives Karma führt immer zu ewiger Strafe.",
+          "correctAnswer": "false",
+          "explanation": "Negatives Karma kann zu einer weniger erstrebenswerten Lebenslage führen oder dazu, dass die Seele zur Läuterung in die Irdischen Kerker muss, bevor ein neues Leben beginnt."
+        },
+        {
+          "id": "taoism-q6-5",
+          "type": "multipleChoice",
+          "question": "Wie wird das karmische System im Taoismus verstanden?",
+          "options": [
+            "Als strafendes System, das Seelen quälen soll",
+            "Als natürliche Folge des universellen Gleichgewichts von Yin und Yang",
+            "Als völlig zufällig und ungerecht",
+            "Als von bösen Dämonen gesteuert"
+          ],
+          "correctAnswer": "Als natürliche Folge des universellen Gleichgewichts von Yin und Yang",
+          "explanation": "Dieser Kreislauf gilt nicht unbedingt als strafendes System, sondern als natürliche Folge des universellen Gleichgewichts von Yin und Yang."
+        },
+        {
+          "id": "taoism-q6-6",
+          "type": "trueFalse",
+          "question": "Das Verständnis von Karma dient im Taoismus als moralischer Rahmen.",
+          "correctAnswer": "true",
+          "explanation": "Das Verständnis von karmischer Ursache und Wirkung und die Möglichkeit der Wiedergeburt dient als moralischer Rahmen und ermutigt zu tugendhaftem Verhalten."
+        }
+      ]
+    },
+    {
+      "id": "taoism-funerary-practices",
+      "title": "Taoistische Totenriten und der Übergang ins Jenseits",
+      "order": 7,
+      "content": "Die taoistischen Bestattungspraktiken sind aufwendig und stark ritualisiert. Sie sollen den Übergang der Seele des Verstorbenen ins Jenseits erleichtern und die Harmonie zwischen Lebenden und Toten wahren. Diese Riten sind entscheidend für die Zerstreuung der Hun- und Po-Seelen. Bei den Hun-Seelen zielen die Rituale darauf ab, ihren Aufstieg zu den himmlischen Reichen zu unterstützen. Dazu gehören oft Gebete, Anrufungen und das Verbrennen von Räucherwerk, um sie auf dem Weg zu leiten und für den göttlichen Empfang zu reinigen. Bei den Po-Seelen, die dem irdischen Bereich und dem Leichnam näher bleiben, stehen die Rituale im Zeichen der Beruhigung. Dazu gehören eine angemessene Bestattung oder Einäscherung, die manchmal von besonderen Talismanen oder Amuletten begleitet wird, damit die Po-Seelen nicht zu unruhigen, rachsüchtigen Geistern (Gui) werden, die den Lebenden Unglück bringen könnten. Exorzismen oder besondere Zeremonien können durchgeführt werden, wenn ein Tod als unheilvoll gilt oder wenn ein Geist Probleme verursacht. Außerdem werden bei Beerdigungen und an späteren Gedenktagen Papieropfer verbrannt, etwa Papiergeld, Häuser, Autos und Diener. Man glaubt, dass diese Gaben den Verstorbenen im geistigen Reich erreichen und ihnen materielle Behaglichkeit und Stellung im Jenseits sichern. Darin zeigt sich eine Fortsetzung weltlicher Bedürfnisse in der Geisterwelt. Die genaue Einhaltung dieser Praktiken unterstreicht den taoistischen Glauben an die Verbundenheit der Sphären und den fortwährenden Einfluss der Toten auf die Lebenden.",
+      "keyTerms": [
+        "Totenriten",
+        "Hun-Seelen",
+        "Po-Seelen",
+        "Geister (Gui)",
+        "Papieropfer",
+        "Himmlische Reiche",
+        "Beruhigung",
+        "Exorzismen"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "taoism-q7-1",
+          "type": "multipleChoice",
+          "question": "Was ist der Hauptzweck der taoistischen Totenriten für die Hun-Seelen?",
+          "options": [
+            "Sie am Leichnam festzuhalten",
+            "Ihren Aufstieg zu den himmlischen Reichen zu unterstützen",
+            "Sie in Geister zu verwandeln",
+            "Sie sofort wiederzugeboren"
+          ],
+          "correctAnswer": "Ihren Aufstieg zu den himmlischen Reichen zu unterstützen",
+          "explanation": "Bei den Hun-Seelen zielen die Rituale darauf ab, ihren Aufstieg zu den himmlischen Reichen zu unterstützen."
+        },
+        {
+          "id": "taoism-q7-2",
+          "type": "trueFalse",
+          "question": "Papieropfer im Taoismus sind rein symbolisch und haben keine Wirkung auf die Verstorbenen im Jenseits.",
+          "correctAnswer": "false",
+          "explanation": "Man glaubt, dass die Papieropfer den Verstorbenen im geistigen Reich erreichen und ihnen materielle Behaglichkeit und Stellung im Jenseits sichern."
+        },
+        {
+          "id": "taoism-q7-3",
+          "type": "multipleChoice",
+          "question": "Was können Po-Seelen werden, wenn sie nach dem Tod nicht richtig behandelt werden?",
+          "options": [
+            "Himmlische Unsterbliche",
+            "Buddhas",
+            "Unruhige, rachsüchtige Geister (Gui)",
+            "Erleuchtete Wesen"
+          ],
+          "correctAnswer": "Unruhige, rachsüchtige Geister (Gui)",
+          "explanation": "Bei den Po-Seelen stehen die Rituale im Zeichen der Beruhigung, damit sie nicht zu unruhigen, rachsüchtigen Geistern (Gui) werden, die den Lebenden Unglück bringen könnten."
+        },
+        {
+          "id": "taoism-q7-4",
+          "type": "trueFalse",
+          "question": "Die taoistischen Bestattungspraktiken sind einfach und minimalistisch.",
+          "correctAnswer": "false",
+          "explanation": "Die taoistischen Bestattungspraktiken sind aufwendig und stark ritualisiert, damit der Übergang der Seele des Verstorbenen glatt verläuft."
+        },
+        {
+          "id": "taoism-q7-5",
+          "type": "multipleChoice",
+          "question": "Welche Arten von Papieropfern können bei taoistischen Beerdigungen verbrannt werden?",
+          "options": [
+            "Nur Papiergeld",
+            "Religiöse Texte und Schriften",
+            "Papiergeld, Häuser, Autos und Diener",
+            "Persönliche Briefe an die Verstorbenen"
+          ],
+          "correctAnswer": "Papiergeld, Häuser, Autos und Diener",
+          "explanation": "Papieropfer wie Papiergeld, Häuser, Autos und Diener werden bei Beerdigungen und an späteren Gedenktagen verbrannt."
+        },
+        {
+          "id": "taoism-q7-6",
+          "type": "trueFalse",
+          "question": "Exorzismen können durchgeführt werden, wenn ein Tod als unheilvoll gilt.",
+          "correctAnswer": "true",
+          "explanation": "Exorzismen oder besondere Zeremonien können durchgeführt werden, wenn ein Tod als unheilvoll gilt oder wenn ein Geist Probleme verursacht."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "taoism-mastery",
+    "title": "Taoismus-Abschlusstest",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "taoism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Welcher Teil der Seele sinkt nach taoistischem Glauben nach dem Tod der Erde zu?",
+        "options": [
+          "Hun-Seelen",
+          "Qi",
+          "Po-Seelen",
+          "Das Tao"
+        ],
+        "correctAnswer": "Po-Seelen",
+        "explanation": "Die Po-Seelen (sieben körperliche Aspekte) sinken der Erde zu."
+      },
+      {
+        "id": "taoism-mt-q2",
+        "type": "trueFalse",
+        "question": "Die taoistischen Irdischen Kerker sind Orte ewiger Verdammnis.",
+        "correctAnswer": "false",
+        "explanation": "Unter der Erde liegen achtzehn Ebenen irdischer Kerker (keine eigentlichen Höllen), in denen die Seelen vor der Wiedergeburt geläutert werden."
+      },
+      {
+        "id": "taoism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Was ist das höchste Ideal für einen vollendeten Taoisten?",
+        "options": [
+          "Das Erreichen äußerer Unsterblichkeit",
+          "Auf Penglai zu wohnen",
+          "Die Rückkehr zum Tao",
+          "König Yama zu werden"
+        ],
+        "correctAnswer": "Die Rückkehr zum Tao",
+        "explanation": "Das höchste Ideal bleibt die Rückkehr zum Tao."
+      },
+      {
+        "id": "taoism-mt-q4",
+        "type": "matching",
+        "question": "Ordne das taoistische Konzept seiner Beschreibung zu:",
+        "pairs": [
+          {
+            "left": "Hun-Seelen",
+            "right": "Ätherische Aspekte, die zum Himmel aufsteigen"
+          },
+          {
+            "left": "Po-Seelen",
+            "right": "Körperliche Aspekte, die der Erde zusinken"
+          },
+          {
+            "left": "Penglai",
+            "right": "Schwimmende Insel der Unsterblichen"
+          },
+          {
+            "left": "Innere Alchemie",
+            "right": "Kultivierung des „goldenen Elixiers“ im Inneren"
+          }
+        ],
+        "correctAnswer": [
+          "Hun-Seelen",
+          "Ätherische Aspekte, die zum Himmel aufsteigen",
+          "Po-Seelen",
+          "Körperliche Aspekte, die der Erde zusinken",
+          "Penglai",
+          "Schwimmende Insel der Unsterblichen",
+          "Innere Alchemie",
+          "Kultivierung des „goldenen Elixiers“ im Inneren"
+        ],
+        "explanation": "Dies sind zentrale Begriffe der taoistischen Vorstellungen vom Jenseits."
+      },
+      {
+        "id": "taoism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Wer leitet das Gericht in den taoistischen Irdischen Kerkern?",
+        "options": [
+          "Der Jadekaiser",
+          "König Yama",
+          "Die Drei Reinen",
+          "Die Unsterblichen von Penglai"
+        ],
+        "correctAnswer": "König Yama",
+        "explanation": "König Yama leitet das Gericht in diesen Kerkern."
+      },
+      {
+        "id": "taoism-mt-q6",
+        "type": "trueFalse",
+        "question": "Die Ahnenverehrung im Taoismus hat nach dem Glauben keinerlei Einfluss auf das Schicksal der lebenden Nachkommen.",
+        "correctAnswer": "false",
+        "explanation": "Werden die Ahnen vernachlässigt oder ihre Geister gestört, können sie zu bösartigen Geistern werden und der Familie Unglück bringen."
+      },
+      {
+        "id": "taoism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Was stellen die bei taoistischen Beerdigungen verbrannten Papieropfer dar?",
+        "options": [
+          "Rein symbolische Gesten",
+          "Materielle Gaben, die dem Verstorbenen im geistigen Reich übermittelt werden",
+          "Brennstoff für die Irdischen Kerker",
+          "Eine Form der äußeren Alchemie"
+        ],
+        "correctAnswer": "Materielle Gaben, die dem Verstorbenen im geistigen Reich übermittelt werden",
+        "explanation": "Man glaubt, dass Papieropfer den Verstorbenen im geistigen Reich erreichen und ihnen materielle Behaglichkeit und Stellung im Jenseits sichern."
+      },
+      {
+        "id": "taoism-mt-q8",
+        "type": "matching",
+        "question": "Ordne das taoistische Jenseitskonzept seiner Beschreibung zu:",
+        "pairs": [
+          {
+            "left": "Himmlische Reiche",
+            "right": "Sechsunddreißig Himmel über der Erde"
+          },
+          {
+            "left": "Karmische Vergeltung",
+            "right": "Handlungen, die die Art der nächsten Inkarnation bestimmen"
+          },
+          {
+            "left": "Gui",
+            "right": "Unruhige, rachsüchtige Geister"
+          },
+          {
+            "left": "Neidan",
+            "right": "Innere Alchemie zur geistigen Transzendenz"
+          }
+        ],
+        "correctAnswer": [
+          "Himmlische Reiche",
+          "Sechsunddreißig Himmel über der Erde",
+          "Karmische Vergeltung",
+          "Handlungen, die die Art der nächsten Inkarnation bestimmen",
+          "Gui",
+          "Unruhige, rachsüchtige Geister",
+          "Neidan",
+          "Innere Alchemie zur geistigen Transzendenz"
+        ],
+        "explanation": "Diese Konzepte beleuchten verschiedene Aspekte der taoistischen Vorstellungen und Praktiken rund um das Jenseits."
+      }
+    ]
+  }
+}

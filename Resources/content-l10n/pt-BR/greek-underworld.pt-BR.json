@@ -1,0 +1,730 @@
+{
+  "id": "greek-underworld",
+  "name": "Submundo grego",
+  "description": "Percorra o sombrio submundo grego, governado por Hades, atravesse o Estige, enfrente Cérbero e descubra os diversos reinos, dos Campos de Asfódelo ao Elísio e ao Tártaro.",
+  "icon": "owl",
+  "color": "#6A0DAD",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "greek-intro",
+      "title": "Submundo grego: a jornada inevitável ao reino de Hades",
+      "order": 1,
+      "content": "A mitologia grega retratava o pós-vida não como um lugar de julgamento no sentido abraâmico, mas como um reino sombrio e inevitável, onde todas as almas, independentemente de seus atos terrenos, se tornavam sombras pálidas e sem substância de quem haviam sido. A passagem da vida para a morte era iniciada por Tânatos, a personificação da morte, geralmente representado como um jovem gentil e alado, irmão de Hipnos (o Sono). Seu papel era romper o “cordão de prata” que prendia a alma ao corpo físico, um ato pacífico para a maioria. No entanto, para os guerreiros que encontravam mortes violentas no campo de batalha, esperava-os uma escolta mais brutal: as Queres. Eram espíritos sombrios e temíveis, representados com garras ensanguentadas e asas, que se deleitavam com a morte violenta e devoravam avidamente o sangue dos moribundos, arrastando agressivamente suas almas para o domínio de Hades. Uma vez separada do corpo, a alma, ou “psique”, era então guiada por Hermes Psicopompo, o “Guia das Almas”. Hermes, atuando como mensageiro divino, descia ao mundo mortal para conduzir os falecidos pelos caminhos sinuosos e pelas entradas ocultas que levavam às margens do rio Estige, que servia como a fronteira intransponível entre o mundo dos vivos e o vasto e soturno reino dos mortos. Essa fase inicial da jornada sublinhava a natureza universal da morte: nenhum mortal, herói ou plebeu, estava isento de entrar no domínio de Hades.",
+      "keyTerms": [
+        "Hades",
+        "Tânatos",
+        "Queres",
+        "Hermes Psicopompo",
+        "Rio Estige",
+        "Psique",
+        "Cordão de prata",
+        "Hipnos"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q1-1",
+          "type": "multipleChoice",
+          "question": "Qual era o papel de Tânatos?",
+          "options": [
+            "Guiar as almas",
+            "Romper o cordão de prata da alma",
+            "Atormentar os mortos",
+            "Guardar os portões de Hades"
+          ],
+          "correctAnswer": "Romper o cordão de prata da alma",
+          "explanation": "A morte começava com Tânatos, gentil irmão do Sono, rompendo o cordão de prata da alma."
+        },
+        {
+          "id": "greek-q1-2",
+          "type": "trueFalse",
+          "question": "O pós-vida grego era um reino vibrante e colorido.",
+          "correctAnswer": "false",
+          "explanation": "A mitologia grega pintava o pós-vida em tons de cinza, um reino sombrio onde heróis e covardes se tornavam sombras pálidas de quem haviam sido."
+        },
+        {
+          "id": "greek-q1-3",
+          "type": "multipleChoice",
+          "question": "Quem era responsável por guiar os mortos até o rio Estige?",
+          "options": [
+            "Tânatos",
+            "Caronte",
+            "Hermes Psicopompo",
+            "Cérbero"
+          ],
+          "correctAnswer": "Hermes Psicopompo",
+          "explanation": "Hermes Psicopompo então guiava os mortos até as margens do rio Estige, a fronteira entre o mundo dos vivos e o dos mortos."
+        },
+        {
+          "id": "greek-q1-4",
+          "type": "trueFalse",
+          "question": "As Queres eram espíritos gentis que conduziam todas as almas a Hades.",
+          "correctAnswer": "false",
+          "explanation": "Para os guerreiros, a morte violenta podia atrair as Queres, espíritos sombrios que se alimentavam de sangue e arrastavam as almas para Hades."
+        },
+        {
+          "id": "greek-q1-5",
+          "type": "multipleChoice",
+          "question": "Qual era a palavra grega para a alma?",
+          "options": [
+            "Eidolon",
+            "Psique",
+            "Pneuma",
+            "Soma"
+          ],
+          "correctAnswer": "Psique",
+          "explanation": "Uma vez separada do corpo, a alma, ou “psique”, era então guiada por Hermes Psicopompo."
+        },
+        {
+          "id": "greek-q1-6",
+          "type": "trueFalse",
+          "question": "Tânatos e Hipnos eram irmãos na mitologia grega.",
+          "correctAnswer": "true",
+          "explanation": "Tânatos, a personificação da morte, geralmente representado como um jovem gentil e alado, era irmão de Hipnos (o Sono)."
+        }
+      ]
+    },
+    {
+      "id": "greek-rivers-charon",
+      "title": "Os rios do submundo e o pedágio de Caronte",
+      "order": 2,
+      "content": "A geografia complexa do submundo era definida de forma intrincada por cinco rios místicos, cada um com propriedades e significados únicos. O mais célebre era o rio Estige, cujo nome significa literalmente “Ódio”, uma torrente escura e revolta que formava a principal fronteira do reino de Hades. Tão sagrado e inviolável era esse rio que até os deuses olímpicos juravam seus juramentos mais inquebrantáveis sobre suas águas, com consequências terríveis para quem ousasse quebrar tal voto. Do outro lado do Estige, ou, em algumas versões, de seu afluente Aqueronte (o “Rio da Aflição”), estava o domínio de Caronte, o sombrio e antigo barqueiro. Com sua barba longa e desgrenhada e seu manto esfarrapado, Caronte era o único navegador das almas. Seu serviço, no entanto, tinha um preço rígido: um “óbolo”, uma única moeda, colocada sobre os olhos ou na boca do falecido durante os ritos fúnebres. Esse costume funerário era crucial, pois as almas infelizes que chegavam às margens sem o pagamento exigido eram condenadas a vagar por suas praias desoladas durante cem anos angustiantes, ansiando para sempre pela travessia, um destino verdadeiramente atroz. Outros rios fundamentais incluíam o Lete, o “Rio do Esquecimento”, cujas águas, se bebidas, apagavam irremediavelmente todas as memórias da vida mortal, oferecendo uma paz melancólica a algumas sombras. O Flegetonte, o “Rio de Fogo”, brilhava com chamas incandescentes e corria diretamente para o abismo mais profundo do Tártaro, servindo de fronteira ígnea. Por fim, o Cocito, o “Rio dos Lamentos”, dizia-se formado pelas lágrimas incessantes e pelos gemidos das almas condenadas e aflitas que estavam presas às suas margens, acrescentando à melancolia generalizada do submundo.",
+      "keyTerms": [
+        "Estige",
+        "Aqueronte",
+        "Lete",
+        "Flegetonte",
+        "Cocito",
+        "Caronte",
+        "Óbolo",
+        "Juramento",
+        "Costume funerário"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q2-1",
+          "type": "multipleChoice",
+          "question": "Qual era a finalidade do rio Lete?",
+          "options": [
+            "Queimar as almas",
+            "Apagar as memórias mortais",
+            "Transportar as almas para a outra margem",
+            "Oferecer águas curativas"
+          ],
+          "correctAnswer": "Apagar as memórias mortais",
+          "explanation": "O Lete é o Rio do Esquecimento, que apaga as memórias mortais."
+        },
+        {
+          "id": "greek-q2-2",
+          "type": "trueFalse",
+          "question": "Caronte aceitava qualquer forma de pagamento pela travessia.",
+          "correctAnswer": "false",
+          "explanation": "Caronte exigia o seu óbolo, uma moeda para a travessia."
+        },
+        {
+          "id": "greek-q2-3",
+          "type": "multipleChoice",
+          "question": "Qual rio era usado pelos deuses para fazer juramentos inquebrantáveis?",
+          "options": [
+            "Aqueronte",
+            "Lete",
+            "Flegetonte",
+            "Estige"
+          ],
+          "correctAnswer": "Estige",
+          "explanation": "O Estige (ódio), sobre o qual os deuses juravam juramentos inquebrantáveis."
+        },
+        {
+          "id": "greek-q2-4",
+          "type": "trueFalse",
+          "question": "As almas sem óbolo recebiam passagem imediata após uma breve espera.",
+          "correctAnswer": "false",
+          "explanation": "Os que não tinham pagamento vagavam pelas margens durante cem anos, e por isso os gregos colocavam moedas sobre os olhos ou na boca de seus mortos."
+        },
+        {
+          "id": "greek-q2-5",
+          "type": "multipleChoice",
+          "question": "Qual rio era conhecido como o “Rio de Fogo”?",
+          "options": [
+            "Estige",
+            "Cocito",
+            "Flegetonte",
+            "Lete"
+          ],
+          "correctAnswer": "Flegetonte",
+          "explanation": "O Flegetonte, o “Rio de Fogo”, brilhava com chamas incandescentes e corria diretamente para o abismo mais profundo do Tártaro."
+        },
+        {
+          "id": "greek-q2-6",
+          "type": "trueFalse",
+          "question": "O rio Cocito foi formado pelas lágrimas dos condenados.",
+          "correctAnswer": "true",
+          "explanation": "Por fim, o Cocito, o “Rio dos Lamentos”, dizia-se formado pelas lágrimas incessantes e pelos gemidos das almas condenadas e aflitas que estavam presas às suas margens."
+        }
+      ]
+    },
+    {
+      "id": "greek-cerberus",
+      "title": "Cérbero: o guardião inflexível dos portões",
+      "order": 3,
+      "content": "Além dos rios e do pedágio do barqueiro, no próprio limiar do submundo, erguia-se o temível guardião: Cérbero. Esse cão monstruoso de três cabeças, descendente dos terríveis gigantes Tifão e Equidna (que também geraram a Hidra de Lerna e a Quimera), era o cão de guarda leal e aterrorizante de Hades. A função principal de Cérbero não era impedir a entrada de novas almas, pois a morte era uma jornada inevitável para todos os mortais. Sua tarefa monumental era garantir que nenhuma alma, uma vez admitida, jamais escapasse de volta à terra dos vivos e, inversamente, impedir que qualquer mortal vivo invadisse o domínio sagrado dos mortos sem permissão. Suas três cabeças não eram apenas uma aparência temível; cada uma possuía uma habilidade distinta, permitindo-lhe perceber passado, presente e futuro ao mesmo tempo. Essa vigilância onisciente tornava a enganação absolutamente impossível, pois nenhum truque ou disfarce escapava à sua percepção. Embora poucos ousassem sequer se aproximar de seu covil, um número ainda menor de heróis vivos conseguira burlá-lo. Figuras lendárias como Orfeu, cuja música encantadora podia acalmar até as feras mais selvagens, conseguiram enfeitiçar Cérbero e fazê-lo adormecer temporariamente. Héracles, em seu décimo segundo e último trabalho, enfrentou o cão diretamente, dominando-o com pura força bruta e arrastando-o por um tempo até a superfície como prova de seu feito heroico. Essas raras ocasiões apenas evidenciavam o poder esmagador de Cérbero e sua inabalável dedicação à sua guarda, consolidando sua reputação como o obstáculo supremo para qualquer tentativa de retorno das garras da morte.",
+      "keyTerms": [
+        "Cérbero",
+        "Cão de três cabeças",
+        "Orfeu",
+        "Héracles",
+        "Tifão",
+        "Equidna",
+        "Guardião",
+        "Prevenção de fugas"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q3-1",
+          "type": "multipleChoice",
+          "question": "Qual era a principal função de Cérbero?",
+          "options": [
+            "Guiar as almas até Hades",
+            "Impedir que as almas escapassem do submundo",
+            "Julgar os mortos",
+            "Transportar as almas pelo rio"
+          ],
+          "correctAnswer": "Impedir que as almas escapassem do submundo",
+          "explanation": "Cérbero, o cão de três cabeças, guardava os portões não para impedir a entrada das almas, mas para impedir sua fuga."
+        },
+        {
+          "id": "greek-q3-2",
+          "type": "trueFalse",
+          "question": "Cérbero era facilmente enganado pelos mortais.",
+          "correctAnswer": "false",
+          "explanation": "Cada cabeça enxergava passado, presente e futuro, tornando a enganação impossível para Cérbero."
+        },
+        {
+          "id": "greek-q3-3",
+          "type": "multipleChoice",
+          "question": "Quem eram os pais de Cérbero?",
+          "options": [
+            "Hades e Perséfone",
+            "Zeus e Hera",
+            "Tifão e Equidna",
+            "Cronos e Reia"
+          ],
+          "correctAnswer": "Tifão e Equidna",
+          "explanation": "Esse cão monstruoso de três cabeças era descendente dos terríveis gigantes Tifão e Equidna."
+        },
+        {
+          "id": "greek-q3-4",
+          "type": "trueFalse",
+          "question": "O papel principal de Cérbero era impedir a entrada de novas almas no submundo.",
+          "correctAnswer": "false",
+          "explanation": "A função principal de Cérbero não era impedir a entrada de novas almas... Sua tarefa monumental era garantir que nenhuma alma, uma vez admitida, jamais escapasse."
+        },
+        {
+          "id": "greek-q3-5",
+          "type": "multipleChoice",
+          "question": "Como Héracles dominou Cérbero em seu décimo segundo trabalho?",
+          "options": [
+            "Com música encantadora",
+            "Com uma poção mágica",
+            "Com pura força bruta",
+            "Com disfarces engenhosos"
+          ],
+          "correctAnswer": "Com pura força bruta",
+          "explanation": "Héracles, em seu décimo segundo e último trabalho, enfrentou o cão diretamente, dominando-o com pura força bruta."
+        },
+        {
+          "id": "greek-q3-6",
+          "type": "trueFalse",
+          "question": "As três cabeças de Cérbero podiam ver passado, presente e futuro ao mesmo tempo.",
+          "correctAnswer": "true",
+          "explanation": "Suas três cabeças não eram apenas uma aparência temível; cada uma possuía uma habilidade distinta, permitindo-lhe perceber passado, presente e futuro ao mesmo tempo."
+        }
+      ]
+    },
+    {
+      "id": "greek-erebus-asphodel",
+      "title": "Érebo e os sombrios Campos de Asfódelo",
+      "order": 4,
+      "content": "Ao passar com sucesso por Cérbero, as almas entravam na vasta e extensa região do Érebo, frequentemente considerada o átrio externo ou o vestíbulo do submundo. Esse reino escuro e sombrio era onde os recém-mortos aguardavam o julgamento dos três juízes infernais: Minos, Radamanto e Éaco, filhos de Zeus, que deliberavam sobre suas vidas terrenas. Além do julgamento, o Érebo também servia de morada melancólica para categorias específicas de almas que tiveram fins prematuros ou injustos, permanecendo para sempre em um crepúsculo desolador. Isso incluía bebês arrancados antes da hora, suicidas que tiraram a própria vida desafiando o destino e os injustamente executados, cujos destinos foram tragicamente interrompidos. A paisagem dominante para a maioria das almas era os extensos Campos de Asfódelo, uma planície inimaginavelmente vasta e sem traços, coberta de flores de asfódelo fantasmagóricas e pálidas. Ali, as almas comuns, nem excepcionalmente virtuosas nem hediondamente perversas, vagavam sem rumo. Existiam como ecos fracos e apáticos de quem haviam sido, desprovidos de emoção intensa ou de personalidade distinta, condenados a uma eternidade de monotonia cinzenta. Sua existência era um estado perpétuo de esquecimento e de desespero silencioso, em contraste gritante com a vida vibrante que haviam conhecido. O famoso herói Odisseu, durante sua viagem ao submundo na Odisseia de Homero, encontrou essas sombras lastimáveis. Para conversar com elas e obter profecias, precisou realizar um sacrifício ritual, permitindo que as sombras bebessem o sangue da oferenda. Esse ato restaurava brevemente suas memórias e lhes permitia falar com uma aparência de seu antigo eu, evidenciando a profunda perda de identidade e de vitalidade desse reino.",
+      "keyTerms": [
+        "Érebo",
+        "Campos de Asfódelo",
+        "Odisseu",
+        "Sombras",
+        "Minos",
+        "Radamanto",
+        "Éaco",
+        "Julgamento",
+        "Morte prematura",
+        "Monotonia"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q4-1",
+          "type": "multipleChoice",
+          "question": "Quem permanecia no Érebo?",
+          "options": [
+            "Somente heróis",
+            "Somente os perversos",
+            "Os que morreram antes da hora",
+            "Os deuses"
+          ],
+          "correctAnswer": "Os que morreram antes da hora",
+          "explanation": "Ali habitavam os que morreram antes da hora: bebês, suicidas e os executados injustamente."
+        },
+        {
+          "id": "greek-q4-2",
+          "type": "trueFalse",
+          "question": "Os Campos de Asfódelo eram um paraíso vibrante.",
+          "correctAnswer": "false",
+          "explanation": "As almas ali existiam como ecos fracos, passando a eternidade em uma monotonia cinzenta."
+        },
+        {
+          "id": "greek-q4-3",
+          "type": "multipleChoice",
+          "question": "O que as sombras dos Campos de Asfódelo precisavam beber para recordar as sensações da vida?",
+          "options": [
+            "Água do rio Lete",
+            "Néctar dos deuses",
+            "Sangue sacrificial",
+            "Vinho"
+          ],
+          "correctAnswer": "Sangue sacrificial",
+          "explanation": "Quando Odisseu as visitou, essas sombras bebiam avidamente o sangue sacrificial para recordar brevemente as sensações da vida."
+        },
+        {
+          "id": "greek-q4-4",
+          "type": "trueFalse",
+          "question": "O Érebo era considerado o destino final de todas as almas.",
+          "correctAnswer": "false",
+          "explanation": "O Érebo servia como o átrio de entrada, onde as almas aguardavam o julgamento."
+        },
+        {
+          "id": "greek-q4-5",
+          "type": "multipleChoice",
+          "question": "Quem eram os três juízes infernais dos mortos?",
+          "options": [
+            "Zeus, Posêidon e Hades",
+            "Minos, Radamanto e Éaco",
+            "Tânatos, Hipnos e Morfeu",
+            "Cloto, Láquesis e Átropos"
+          ],
+          "correctAnswer": "Minos, Radamanto e Éaco",
+          "explanation": "Esse reino escuro e sombrio era onde os recém-mortos aguardavam o julgamento dos três juízes infernais: Minos, Radamanto e Éaco, filhos de Zeus."
+        },
+        {
+          "id": "greek-q4-6",
+          "type": "trueFalse",
+          "question": "As sombras dos Campos de Asfódelo conservavam suas personalidades e emoções completas.",
+          "correctAnswer": "false",
+          "explanation": "Existiam como ecos fracos e apáticos de quem haviam sido, desprovidos de emoção intensa ou de personalidade distinta, condenados a uma eternidade de monotonia cinzenta."
+        }
+      ]
+    },
+    {
+      "id": "greek-elysium-tartarus",
+      "title": "Elísio e Tártaro: os reinos da recompensa e do castigo",
+      "order": 5,
+      "content": "Embora os Campos de Asfódelo abrigassem a grande maioria das almas, o submundo grego também continha reinos de recompensa e de castigo bem definidos. O Elísio, também conhecido como Campos Elísios, erguia-se como um paraíso bem-aventurado reservado a heróis, aos excepcionalmente virtuosos e aos favorecidos pelos deuses. Era um reino de primavera eterna, banhado por uma luz suave, onde as almas dos falecidos desfrutavam de deleites sem fim: banquetes, música, jogos atléticos e repouso tranquilo. Alguns mitos situavam o Elísio na extremidade ocidental da terra, um paraíso distante tocado pelo sol poente, enquanto outros o colocavam nas profundezas do próprio submundo, um contraste luminoso com a penumbra ao redor. Para os verdadeiramente abençoados e nascidos três vezes, aguardava um destino ainda mais elevado: as Ilhas dos Bem-Aventurados. Eram ilhas idílicas, afastadas do sofrimento mortal, onde essas almas excepcionais governavam seu próprio paraíso perfeito, desfrutando de uma existência de tranquilidade e alegria incomparáveis. Em oposição direta ao Elísio estava o Tártaro, o abismo mais profundo e mais sombrio do submundo, que se estendia ainda mais fundo sob a terra do que o próprio Hades. Esse abismo servia como uma prisão formidável, sobretudo para os Titãs derrotados, antigas divindades primordiais que haviam guerreado contra os olímpicos, e para as almas mais hediondas e ímpias dos mortais. Os castigos infligidos no Tártaro eram eternos e cuidadosamente adaptados aos crimes cometidos, refletindo um profundo senso de ironia cósmica. Entre os residentes infames estavam Tântalo, eternamente atormentado por uma fome e uma sede insaciáveis, com comida e água sempre fora de seu alcance. Sísifo foi condenado à tarefa interminável de empurrar eternamente uma pedra enorme morro acima, apenas para vê-la rolar de volta quando estava prestes a alcançar o cume. Íxion, que ousou desejar Hera, foi amarrado a uma roda de fogo que girava sem parar, queimando e rodopiando para sempre. Esses tormentos icônicos serviam como advertências duras contra a hybris e a impiedade, ilustrando as consequências severas e perpétuas de desafiar a ordem divina.",
+      "keyTerms": [
+        "Elísio",
+        "Ilhas dos Bem-Aventurados",
+        "Tártaro",
+        "Tântalo",
+        "Sísifo",
+        "Íxion",
+        "Virtuosos",
+        "Titãs",
+        "Ironia cósmica",
+        "Castigo eterno"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q5-1",
+          "type": "multipleChoice",
+          "question": "Quem era acolhido no Elísio?",
+          "options": [
+            "Somente os perversos",
+            "Almas comuns",
+            "Heróis e os virtuosos",
+            "Titãs"
+          ],
+          "correctAnswer": "Heróis e os virtuosos",
+          "explanation": "O Elísio (ou Campos Elísios) acolhia heróis e os virtuosos."
+        },
+        {
+          "id": "greek-q5-2",
+          "type": "trueFalse",
+          "question": "O Tártaro era um lugar de purificação temporária.",
+          "correctAnswer": "false",
+          "explanation": "O Tártaro era uma prisão para os Titãs e para as almas mais perversas, com tormentos eternos."
+        },
+        {
+          "id": "greek-q5-3",
+          "type": "multipleChoice",
+          "question": "Qual figura foi condenada a empurrar eternamente uma pedra morro acima no Tártaro?",
+          "options": [
+            "Tântalo",
+            "Íxion",
+            "Sísifo",
+            "Orfeu"
+          ],
+          "correctAnswer": "Sísifo",
+          "explanation": "Sísifo foi condenado a empurrar sua pedra eternamente."
+        },
+        {
+          "id": "greek-q5-4",
+          "type": "multipleChoice",
+          "question": "Qual era o ambiente característico do Elísio?",
+          "options": [
+            "Ardente e desolado",
+            "Escuridão e silêncio eternos",
+            "Primavera eterna com jogos e música",
+            "Um labirinto de corredores sem fim"
+          ],
+          "correctAnswer": "Primavera eterna com jogos e música",
+          "explanation": "O Elísio (ou Campos Elísios) acolhia heróis e os virtuosos, um lugar de primavera eterna com jogos, banquetes e música."
+        },
+        {
+          "id": "greek-q5-5",
+          "type": "trueFalse",
+          "question": "As Ilhas dos Bem-Aventurados eram uma recompensa menor que o Elísio.",
+          "correctAnswer": "false",
+          "explanation": "Os verdadeiramente abençoados podiam alcançar as Ilhas dos Bem-Aventurados, governando seus próprios paraísos insulares."
+        },
+        {
+          "id": "greek-q5-6",
+          "type": "trueFalse",
+          "question": "O castigo de Tântalo envolvia fome e sede eternas, com comida e água sempre fora de seu alcance.",
+          "correctAnswer": "true",
+          "explanation": "Entre os residentes infames estava Tântalo, eternamente atormentado por uma fome e uma sede insaciáveis, com comida e água sempre fora de seu alcance."
+        }
+      ]
+    },
+    {
+      "id": "greek-hades-persephone",
+      "title": "Hades e Perséfone: os governantes do submundo",
+      "order": 6,
+      "content": "O submundo grego estava firmemente sob o domínio de Hades, o solene e inflexível Rei dos Mortos, e de sua enigmática rainha, Perséfone. Hades, um dos três grandes irmãos olímpicos (ao lado de Zeus e Posêidon), tirou a sorte menos favorável na divisão do cosmos, recebendo o reino invisível como seu domínio. Era uma divindade severa e intransigente, raramente deixava seu reino sombrio e se preocupava mais em manter a ordem entre os mortos do que em interferir na vida dos vivos. Seu próprio nome tornou-se sinônimo de seu reino. Perséfone, a radiante filha de Deméter (deusa da colheita), foi raptada por Hades e acabou se tornando sua rainha. Seu retorno anual à superfície para se reunir com a mãe simbolizava o ciclo das estações e a renovação agrícola. Como rainha, Perséfone possuía grande autoridade no submundo; era frequentemente invocada pelos mortais ao lado de Hades e detinha poder sobre as sombras, às vezes até concedendo pedidos de retorno dos mortos, como se vê no mito de Orfeu. A relação deles, nascida de um rapto, consolidou-se por fim em uma parceria formidável que governava a vasta e complexa paisagem espiritual dos mortos. Seu domínio garantia que as leis imutáveis da morte fossem mantidas, um conceito central na cosmologia grega.",
+      "keyTerms": [
+        "Hades",
+        "Perséfone",
+        "Rei dos Mortos",
+        "Rainha do submundo",
+        "Deméter",
+        "Rapto",
+        "Divisão do cosmos",
+        "Imutabilidade da morte"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q6-1",
+          "type": "multipleChoice",
+          "question": "Quem era o Rei dos Mortos na mitologia grega?",
+          "options": [
+            "Zeus",
+            "Posêidon",
+            "Hades",
+            "Tânatos"
+          ],
+          "correctAnswer": "Hades",
+          "explanation": "O submundo grego estava firmemente sob o domínio de Hades, o solene e inflexível Rei dos Mortos."
+        },
+        {
+          "id": "greek-q6-2",
+          "type": "trueFalse",
+          "question": "Perséfone não tinha nenhuma autoridade no submundo.",
+          "correctAnswer": "false",
+          "explanation": "Como rainha, Perséfone possuía grande autoridade no submundo; era frequentemente invocada pelos mortais ao lado de Hades e detinha poder sobre as sombras, às vezes concedendo pedidos de retorno dos mortos."
+        },
+        {
+          "id": "greek-q6-3",
+          "type": "multipleChoice",
+          "question": "O que simbolizava o retorno anual de Perséfone à superfície?",
+          "options": [
+            "A chegada do inverno",
+            "O fim de toda a vida",
+            "O ciclo das estações e a renovação agrícola",
+            "O triunfo dos deuses sobre os Titãs"
+          ],
+          "correctAnswer": "O ciclo das estações e a renovação agrícola",
+          "explanation": "Seu retorno anual à superfície para se reunir com a mãe simbolizava o ciclo das estações e a renovação agrícola."
+        },
+        {
+          "id": "greek-q6-4",
+          "type": "trueFalse",
+          "question": "Hades deixava frequentemente o submundo para interferir na vida dos vivos.",
+          "correctAnswer": "false",
+          "explanation": "Era uma divindade severa e intransigente, raramente deixava seu reino sombrio e se preocupava mais em manter a ordem entre os mortos do que em interferir na vida dos vivos."
+        },
+        {
+          "id": "greek-q6-5",
+          "type": "multipleChoice",
+          "question": "Quem eram os irmãos de Hades na divisão do cosmos?",
+          "options": [
+            "Apolo e Ártemis",
+            "Zeus e Posêidon",
+            "Ares e Hefesto",
+            "Hermes e Dioniso"
+          ],
+          "correctAnswer": "Zeus e Posêidon",
+          "explanation": "Hades, um dos três grandes irmãos olímpicos (ao lado de Zeus e Posêidon), tirou a sorte menos favorável na divisão do cosmos."
+        },
+        {
+          "id": "greek-q6-6",
+          "type": "trueFalse",
+          "question": "Perséfone era filha de Deméter, deusa da colheita.",
+          "correctAnswer": "true",
+          "explanation": "Perséfone, a radiante filha de Deméter (deusa da colheita), foi raptada por Hades e acabou se tornando sua rainha."
+        }
+      ]
+    },
+    {
+      "id": "greek-return",
+      "title": "Retornos mortais: desafiando as leis da morte (por pouco tempo)",
+      "order": 7,
+      "content": "Apesar dos guardiões formidáveis e das leis imutáveis do submundo, a mitologia grega é rica em histórias de mortais audaciosos que, contra todas as probabilidades, conseguiram descer ao reino dos mortos e, notavelmente, até retornar. Essas jornadas, no entanto, estavam repletas de perigos e muitas vezes terminavam em um sucesso agridoce ou em um fracasso trágico, servindo como poderosos contos de advertência sobre a inviolabilidade do domínio da morte. Uma das histórias mais comoventes é a de Orfeu, o lendário músico. Devastado pela morte de sua amada esposa, Eurídice, picada por uma serpente, Orfeu partiu corajosamente rumo ao submundo. Sua lira, tocada com habilidade incomparável e com dor, encantou até os corações inflexíveis de Hades e Perséfone. Comovidos com sua música, concordaram em libertar Eurídice sob uma condição rigorosa: ao subir do submundo, Orfeu não deveria olhar para trás, para sua esposa, até que ambos alcançassem a luz do mundo superior. Em um momento de dúvida e medo angustiantes, bem quando alcançava o limiar do mundo dos vivos, Orfeu olhou para trás, e Eurídice foi instantaneamente arrebatada, condenada a permanecer para sempre entre as sombras. Esse desfecho trágico sublinhava poderosamente que as leis da morte, uma vez invocadas, não podiam ser plenamente desfeitas nem tratadas com leviandade sem graves consequências. Outro herói que desafiou brevemente a morte foi Héracles, que, em seu décimo segundo trabalho, recebeu a tarefa de levar Cérbero até a superfície. Ele teve êxito graças à pura força e ao favor divino, mas logo devolveu a fera. Essas narrativas, embora demonstrassem as capacidades extraordinárias dos heróis, reforçavam, em última análise, a finalidade profunda da morte na visão de mundo grega, ressaltando que até a intervenção divina muitas vezes vinha com um preço alto ou com condições estritas.",
+      "keyTerms": [
+        "Orfeu",
+        "Eurídice",
+        "Hades",
+        "Perséfone",
+        "Leis do submundo",
+        "Héracles",
+        "Conto de advertência",
+        "Finalidade da morte"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q7-1",
+          "type": "multipleChoice",
+          "question": "Qual era a condição para a libertação de Eurídice do submundo?",
+          "options": [
+            "Orfeu nunca mais poderia falar",
+            "Orfeu não podia olhar para trás durante a subida",
+            "Orfeu precisava sacrificar um deus",
+            "Orfeu precisava derrotar Hades em combate"
+          ],
+          "correctAnswer": "Orfeu não podia olhar para trás durante a subida",
+          "explanation": "Concordaram em libertá-la sob uma única condição: ele não poderia olhar para trás durante a subida."
+        },
+        {
+          "id": "greek-q7-2",
+          "type": "trueFalse",
+          "question": "Orfeu trouxe Eurídice de volta do submundo com sucesso.",
+          "correctAnswer": "false",
+          "explanation": "Sua dúvida no limiar condenou a esposa a permanecer para sempre entre as sombras."
+        },
+        {
+          "id": "greek-q7-3",
+          "type": "multipleChoice",
+          "question": "Qual herói foi incumbido de levar Cérbero até a superfície?",
+          "options": [
+            "Odisseu",
+            "Perseu",
+            "Héracles",
+            "Jasão"
+          ],
+          "correctAnswer": "Héracles",
+          "explanation": "Outro herói que desafiou brevemente a morte foi Héracles, que, em seu décimo segundo trabalho, recebeu a tarefa de levar Cérbero até a superfície."
+        },
+        {
+          "id": "greek-q7-4",
+          "type": "trueFalse",
+          "question": "As histórias de mortais que retornaram do submundo indicam que as leis da morte eram facilmente contornadas.",
+          "correctAnswer": "false",
+          "explanation": "Essas jornadas estavam repletas de perigos e muitas vezes terminavam em sucesso agridoce ou fracasso trágico, servindo como contos de advertência sobre a inviolabilidade do domínio da morte."
+        },
+        {
+          "id": "greek-q7-5",
+          "type": "multipleChoice",
+          "question": "O que encantou Hades e Perséfone a libertar Eurídice?",
+          "options": [
+            "A força física de Orfeu",
+            "Uma ordem divina de Zeus",
+            "A música e a dor de Orfeu",
+            "Uma poção mágica"
+          ],
+          "correctAnswer": "A música e a dor de Orfeu",
+          "explanation": "Sua lira, tocada com habilidade incomparável e com dor, encantou até os corações inflexíveis de Hades e Perséfone."
+        },
+        {
+          "id": "greek-q7-6",
+          "type": "trueFalse",
+          "question": "Héracles manteve Cérbero na superfície depois de capturá-lo.",
+          "correctAnswer": "false",
+          "explanation": "Ele teve êxito graças à pura força e ao favor divino, mas logo devolveu a fera."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "greek-mastery",
+    "title": "Teste de domínio do submundo grego",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "greek-mt-q1",
+        "type": "multipleChoice",
+        "question": "Qual rio do submundo grego estava associado ao esquecimento?",
+        "options": [
+          "Estige",
+          "Aqueronte",
+          "Lete",
+          "Flegetonte"
+        ],
+        "correctAnswer": "Lete",
+        "explanation": "O Lete é o Rio do Esquecimento, que apaga as memórias mortais."
+      },
+      {
+        "id": "greek-mt-q2",
+        "type": "trueFalse",
+        "question": "Cérbero guardava os portões do submundo para impedir a entrada das almas.",
+        "correctAnswer": "false",
+        "explanation": "Cérbero guardava os portões não para impedir a entrada, mas para impedir a fuga."
+      },
+      {
+        "id": "greek-mt-q3",
+        "type": "multipleChoice",
+        "question": "Onde as almas comuns vagavam na monotonia sem fim?",
+        "options": [
+          "Elísio",
+          "Tártaro",
+          "Campos de Asfódelo",
+          "Ilhas dos Bem-Aventurados"
+        ],
+        "correctAnswer": "Campos de Asfódelo",
+        "explanation": "Os Campos de Asfódelo se estendiam sem fim... onde vagavam as almas comuns."
+      },
+      {
+        "id": "greek-mt-q4",
+        "type": "matching",
+        "question": "Associe a figura ou o lugar do submundo grego à sua descrição:",
+        "pairs": [
+          {
+            "left": "Caronte",
+            "right": "Barqueiro dos mortos"
+          },
+          {
+            "left": "Elísio",
+            "right": "Paraíso para heróis e virtuosos"
+          },
+          {
+            "left": "Tártaro",
+            "right": "Prisão para os Titãs e as almas mais perversas"
+          },
+          {
+            "left": "Tânatos",
+            "right": "Deus da morte, irmão do Sono"
+          }
+        ],
+        "correctAnswer": [
+          "Caronte",
+          "Barqueiro dos mortos",
+          "Elísio",
+          "Paraíso para heróis e virtuosos",
+          "Tártaro",
+          "Prisão para os Titãs e as almas mais perversas",
+          "Tânatos",
+          "Deus da morte, irmão do Sono"
+        ],
+        "explanation": "Essas são as principais figuras e os principais lugares do submundo grego."
+      },
+      {
+        "id": "greek-mt-q5",
+        "type": "multipleChoice",
+        "question": "Quem eram as Queres?",
+        "options": [
+          "Espíritos gentis do sono",
+          "Espíritos sombrios que se alimentavam de sangue e arrastavam as almas para Hades",
+          "Mensageiros divinos dos deuses",
+          "Guardiãs do rio Estige"
+        ],
+        "correctAnswer": "Espíritos sombrios que se alimentavam de sangue e arrastavam as almas para Hades",
+        "explanation": "Para os guerreiros, a morte violenta podia atrair as Queres, espíritos sombrios que se alimentavam de sangue e arrastavam as almas para Hades."
+      },
+      {
+        "id": "greek-mt-q6",
+        "type": "trueFalse",
+        "question": "Todas as almas no pós-vida grego conservavam suas memórias e personalidades completas.",
+        "correctAnswer": "false",
+        "explanation": "A mitologia grega retratava o pós-vida como um reino sombrio onde todas as almas, heróis e plebeus, se tornavam sombras pálidas de quem haviam sido."
+      },
+      {
+        "id": "greek-mt-q7",
+        "type": "multipleChoice",
+        "question": "Qual era o pagamento exigido pelo serviço de travessia de Caronte?",
+        "options": [
+          "Uma joia",
+          "Um sacrifício",
+          "Um óbolo",
+          "Uma mecha de cabelo"
+        ],
+        "correctAnswer": "Um óbolo",
+        "explanation": "Caronte, o sombrio barqueiro, exigia um “óbolo”, uma moeda para a travessia."
+      },
+      {
+        "id": "greek-mt-q8",
+        "type": "matching",
+        "question": "Associe o rio do submundo à sua característica:",
+        "pairs": [
+          {
+            "left": "Aqueronte",
+            "right": "Aflição"
+          },
+          {
+            "left": "Flegetonte",
+            "right": "Fogo"
+          },
+          {
+            "left": "Cocito",
+            "right": "Lamento"
+          },
+          {
+            "left": "Estige",
+            "right": "Ódio; pelo qual os deuses juravam"
+          }
+        ],
+        "correctAnswer": [
+          "Aqueronte",
+          "Aflição",
+          "Flegetonte",
+          "Fogo",
+          "Cocito",
+          "Lamento",
+          "Estige",
+          "Ódio; pelo qual os deuses juravam"
+        ],
+        "explanation": "Esses são os cinco rios do submundo e seus significados associados."
+      },
+      {
+        "id": "greek-mt-q9",
+        "type": "multipleChoice",
+        "question": "Quem era a rainha do submundo, raptada por Hades?",
+        "options": [
+          "Hera",
+          "Deméter",
+          "Perséfone",
+          "Afrodite"
+        ],
+        "correctAnswer": "Perséfone",
+        "explanation": "Perséfone, a radiante filha de Deméter (deusa da colheita), foi raptada por Hades e acabou se tornando sua rainha."
+      },
+      {
+        "id": "greek-mt-q10",
+        "type": "trueFalse",
+        "question": "Orfeu conseguiu trazer Eurídice de volta do submundo de forma permanente.",
+        "correctAnswer": "false",
+        "explanation": "Sua dúvida no limiar condenou a esposa a permanecer para sempre entre as sombras."
+      }
+    ]
+  }
+}

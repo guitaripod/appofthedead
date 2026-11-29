@@ -1,0 +1,699 @@
+{
+  "id": "wicca",
+  "name": "Wicca",
+  "description": "Entdecke die sanftere Sicht auf den Tod im zeitgenössischen Paganismus, in der der Tod als weitere Wende des Rades des Jahres gilt, die in den Sommerland führt, wo die Seele ruht, nachdenkt und sich auf neue Inkarnationen vorbereitet.",
+  "icon": "triple_goddess",
+  "color": "#800080",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "wicca-intro",
+      "title": "Wicca: Das Sommerland, eine zyklische Reise jenseits des Todes",
+      "order": 1,
+      "content": "Der zeitgenössische Paganismus, zu dem auch Wicca gehört, bietet sanftere und zyklischere Vorstellungen vom Tod. Er betont natürliche Prozesse und Kontinuität statt starrer Urteile. Wiccans verstehen den Tod nicht als jähes Ende oder endgültiges Gericht, sondern schlicht als eine weitere Wende des „Rades des Jahres“, des natürlichen Kreislaufs von Geburt, Leben, Tod und Wiedergeburt, den man in der Natur beobachtet. Die Reise der Seele nach dem körperlichen Tod führt ins „Sommerland“. Dieser Ort wird weniger als festes, buchstäbliches Reich beschrieben, sondern eher als seliger, ätherischer Seinszustand oder als eine Dimension zwischen den Inkarnationen. Hier finden die Seelen tiefe Ruhe, Heilung und Gelegenheit zur Besinnung, ohne die Last irdischen Urteils, Strafe oder Vergeltung. Es ist eine Zeit der Erholung und des Verarbeitens der Erfahrungen des vergangenen Lebens, ein stiller „ewiger Sommerzwielicht“, bevor sich die Seele auf ihre Rückkehr in die physische Welt vorbereitet. Diese Auffassung nimmt dem Tod die Furcht, die so oft mit ihm verbunden wird, und deutet ihn als notwendigen und harmonischen Teil einer fortwährenden geistigen Entwicklung.",
+      "keyTerms": [
+        "Sommerland",
+        "Rad des Jahres",
+        "Wiedergeburt",
+        "Besinnung",
+        "Natürliche Kreisläufe",
+        "Geistige Entwicklung"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q1-1",
+          "type": "multipleChoice",
+          "question": "Wie betrachten Wiccans den Tod in erster Linie?",
+          "options": [
+            "Als Strafe",
+            "Als ewige Verdammnis",
+            "Als eine weitere Wende des Rades des Jahres",
+            "Als endgültiges Ende der Existenz"
+          ],
+          "correctAnswer": "Als eine weitere Wende des Rades des Jahres",
+          "explanation": "Wiccans sehen den Tod schlicht als eine weitere Wende des Rades des Jahres."
+        },
+        {
+          "id": "wicca-q1-2",
+          "type": "trueFalse",
+          "question": "Das Sommerland ist ein Ort ewigen Gerichts.",
+          "correctAnswer": "false",
+          "explanation": "Im Sommerland ruhen und besinnen sich die Seelen ohne Urteil oder Strafe."
+        },
+        {
+          "id": "wicca-q1-3",
+          "type": "multipleChoice",
+          "question": "Wie wird das Sommerland im wiccanischen Glauben beschrieben?",
+          "options": [
+            "Als buchstäbliche Unterwelt",
+            "Als feuriges Reich der Läuterung",
+            "Als Seinszustand oder Dimension zwischen den Inkarnationen",
+            "Als Ort endlosen Streits"
+          ],
+          "correctAnswer": "Als Seinszustand oder Dimension zwischen den Inkarnationen",
+          "explanation": "Die Seele reist ins Sommerland, das kein buchstäblicher Ort ist, sondern ein Seinszustand zwischen den Inkarnationen."
+        },
+        {
+          "id": "wicca-q1-4",
+          "type": "trueFalse",
+          "question": "Die wiccanischen Vorstellungen vom Tod betonen Furcht, Strafe und Vergeltung.",
+          "correctAnswer": "false",
+          "explanation": "Diese Auffassung nimmt dem Tod die Furcht, die so oft mit ihm verbunden wird, denn die Seelen finden Ruhe ohne die Last irdischen Urteils, Strafe oder Vergeltung."
+        },
+        {
+          "id": "wicca-q1-5",
+          "type": "multipleChoice",
+          "question": "Was geschieht im Sommerland nach wiccanischem Glauben?",
+          "options": [
+            "Die Seelen werden vor Gericht gestellt",
+            "Die Seelen finden Ruhe, Heilung und Gelegenheit zur Besinnung",
+            "Die Seelen werden sofort wiedergeboren",
+            "Die Seelen hören auf zu existieren"
+          ],
+          "correctAnswer": "Die Seelen finden Ruhe, Heilung und Gelegenheit zur Besinnung",
+          "explanation": "Hier finden die Seelen tiefe Ruhe, Heilung und Gelegenheit zur Besinnung, ohne die Last irdischen Urteils."
+        },
+        {
+          "id": "wicca-q1-6",
+          "type": "trueFalse",
+          "question": "Das Sommerland wird oft als „ewiger Sommerzwielicht“ beschrieben, bevor sich die Seelen auf ihre Rückkehr vorbereiten.",
+          "correctAnswer": "true",
+          "explanation": "Es ist ein stiller „ewiger Sommerzwielicht“, bevor sich die Seele auf ihre Rückkehr in die physische Welt vorbereitet."
+        }
+      ]
+    },
+    {
+      "id": "wicca-summerland-experience",
+      "title": "Das Sommerland erleben: Heilung, Besinnung und Lebensrückschau",
+      "order": 2,
+      "content": "Das Sommerland wird oft als Reich idyllischer, idealisierter Natur dargestellt: üppige alte Wälder, klare Wiesenbäche, sonnengesprenkelte Lichtungen und mächtige Steinkreise, die heilige Orte markieren. Es wird als tröstliche und schöne Landschaft gedacht, die der Seele Frieden schenkt. In diesem sanften Reich treffen die Seelen ihre geliebten Tiergefährten, Freunde und Familienmitglieder aus vielen Leben wieder, was ein tiefes Gefühl von Zusammengehörigkeit und Verbundenheit schafft. Entscheidend ist, dass das Sommerland ein Ort tiefer Heilung ist. Traumatische Erinnerungen, seelische Wunden und die Belastungen des vergangenen Lebens verblassen allmählich, sodass aus den Erfahrungen Klarheit und Weisheit entstehen können. Die Zeit verläuft hier anders: Sie ist fließend und subjektiv, sodass ein Tag sich wie ein Jahrhundert auf der Erde anfühlen kann oder umgekehrt. Das bietet reichlich Raum für Ruhe und Verarbeitung. Ein zentraler Bestandteil der Erfahrung im Sommerland ist die „Lebensrückschau“. Die Seelen betrachten ihr vergangenes Leben nüchtern wie einen Film und gewinnen dabei ein tiefes Verständnis ihrer Handlungen, der Folgen dieser Handlungen für sie selbst und andere, ihrer Beziehungen und der Lektionen, die sie lernen sollten. Diese Rückschau ist nicht wertend, sie dient allein der Einsicht und dem Wachstum und ist eine wichtige Vorbereitung auf die nächste Inkarnation.",
+      "keyTerms": [
+        "Idealisierte Natur",
+        "Heilung",
+        "Zeitfluss",
+        "Lebensrückschau",
+        "Karmisches Verständnis",
+        "Wiedersehen der Seelen"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q2-1",
+          "type": "multipleChoice",
+          "question": "Was geschieht mit traumatischen Erinnerungen im Sommerland?",
+          "options": [
+            "Sie werden verstärkt",
+            "Sie werden ewig wiedererlebt",
+            "Sie verblassen, und Weisheit entsteht",
+            "Sie werden vollständig vergessen"
+          ],
+          "correctAnswer": "Sie verblassen, und Weisheit entsteht",
+          "explanation": "Es ist ein Ort der Heilung, an dem traumatische Erinnerungen verblassen und Weisheit entsteht."
+        },
+        {
+          "id": "wicca-q2-2",
+          "type": "trueFalse",
+          "question": "Die Zeit im Sommerland verläuft im gleichen Tempo wie auf der Erde.",
+          "correctAnswer": "false",
+          "explanation": "Die Zeit verläuft anders: Ein Tag kann sich wie ein Jahrhundert anfühlen, oder umgekehrt."
+        },
+        {
+          "id": "wicca-q2-3",
+          "type": "multipleChoice",
+          "question": "Was ist das Wesen der „Lebensrückschau“ im Sommerland?",
+          "options": [
+            "Ein Gericht unter Leitung von Gottheiten",
+            "Eine nüchterne Betrachtung zur Einsicht und zum Wachstum",
+            "Eine schmerzhafte Wiedererfahrung früherer Fehler",
+            "Ein Vorgang, bei dem alle Erinnerungen gelöscht werden"
+          ],
+          "correctAnswer": "Eine nüchterne Betrachtung zur Einsicht und zum Wachstum",
+          "explanation": "Die Seelen betrachten ihr vergangenes Leben nüchtern wie einen Film. Die Rückschau ist nicht wertend, sie dient allein der Einsicht und dem Wachstum."
+        },
+        {
+          "id": "wicca-q2-4",
+          "type": "trueFalse",
+          "question": "Im Sommerland treffen Seelen ihre geliebten Gefährten aus vielen Leben wieder.",
+          "correctAnswer": "true",
+          "explanation": "In diesem sanften Reich treffen die Seelen ihre geliebten Tiergefährten, Freunde und Familienmitglieder aus vielen Leben wieder."
+        },
+        {
+          "id": "wicca-q2-5",
+          "type": "multipleChoice",
+          "question": "Wie wird die Umgebung des Sommerlands üblicherweise dargestellt?",
+          "options": [
+            "Als karge Einöde",
+            "Als moderne Stadt",
+            "Als idyllische, idealisierte Natur mit Wäldern und Wiesen",
+            "Als leere Leere"
+          ],
+          "correctAnswer": "Als idyllische, idealisierte Natur mit Wäldern und Wiesen",
+          "explanation": "Das Sommerland wird oft als Reich idyllischer, idealisierter Natur dargestellt: üppige alte Wälder, klare Wiesenbäche, sonnengesprenkelte Lichtungen."
+        },
+        {
+          "id": "wicca-q2-6",
+          "type": "trueFalse",
+          "question": "Die Lebensrückschau im Sommerland dient als Vorbereitung auf die nächste Inkarnation.",
+          "correctAnswer": "true",
+          "explanation": "Diese Rückschau ist nicht wertend, sie dient allein der Einsicht und dem Wachstum und ist eine wichtige Vorbereitung auf die nächste Inkarnation."
+        }
+      ]
+    },
+    {
+      "id": "wicca-next-life-samhain",
+      "title": "Die Wahl des nächsten Lebens und die Bedeutung von Samhain",
+      "order": 3,
+      "content": "Wenn sich eine Seele im Sommerland genügend erholt, geheilt und die Lektionen ihrer Lebensrückschau verarbeitet hat, bereitet sie sich auf ihre nächste Inkarnation vor. In den wiccanischen Traditionen glaubt man allgemein, dass die Seelen in diesem Prozess Handlungsfreiheit besitzen und ihr nächstes Leben aktiv wählen, anstatt es zufällig zugeteilt zu bekommen. Manche Schilderungen sprechen von einer heiligen Zeremonie, in der die Seelen die besonderen Herausforderungen, Beziehungen und Lektionen auswählen, die sie in ihrer kommenden Inkarnation erfahren möchten, um ihr geistiges Wachstum voranzubringen und karmische Muster aufzulösen. Sehr fortgeschrittene Seelen melden sich vielleicht sogar freiwillig für besonders schwere oder herausfordernde Leben, in der Erkenntnis, dass solche Erfahrungen bedeutende karmische Schulden rasch „abtragen“ oder einem größeren Zweck dienen können, indem sie die gemeinsame Entwicklung der Menschheit unterstützen. Zwischen den Leben, oder auch während sie im Sommerland ruhen, können Seelen als wohlwollende Geistführer wirken. Sie schenken Künstlern Inspiration, spenden Trost oder wachen über ihre Liebsten, die noch auf der irdischen Ebene sind. Eine besonders bedeutsame Zeit der Verbindung zwischen Lebenden und Toten ist Samhain (ausgesprochen „Sow-in“), das wiccanische Neujahr, das meist um den 31. Oktober begangen wird. Während Samhain soll der Schleier zwischen den Welten dünner werden, was eine leichtere Kommunikation und Begegnung zwischen der physischen und der geistigen Sphäre ermöglicht. Diese Verbindung wird nicht als furchterregendes Heimsuchen verstanden, sondern als liebevolle, respektvolle Bindung über die Grenze des Todes hinweg, die den ewigen Kreislauf von Leben, Tod und Wiedergeburt feiert.",
+      "keyTerms": [
+        "Nächste Inkarnation",
+        "Wahl des Lebens",
+        "Abtragen von Karma",
+        "Geistführer",
+        "Samhain",
+        "Dünner werdender Schleier",
+        "Geistige Entwicklung"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q3-1",
+          "type": "multipleChoice",
+          "question": "Was geschieht mit Seelen im Sommerland, wenn sie für ihre nächste Inkarnation bereit sind?",
+          "options": [
+            "Ihnen wird zufällig ein neues Leben zugeteilt",
+            "Sie wählen ihr nächstes Leben und dessen Herausforderungen",
+            "Sie werden zu einem schweren Leben gezwungen",
+            "Die Lebenden vergessen sie"
+          ],
+          "correctAnswer": "Sie wählen ihr nächstes Leben und dessen Herausforderungen",
+          "explanation": "Wenn sie bereit sind, wählen die Seelen ihr nächstes Leben. Manche Traditionen beschreiben eine Zeremonie, in der die Seelen ihre Herausforderungen, Beziehungen und Lektionen auswählen."
+        },
+        {
+          "id": "wicca-q3-2",
+          "type": "trueFalse",
+          "question": "Der Schleier zwischen den Welten ist immer dicht und verhindert jede Kommunikation zwischen Lebenden und Toten.",
+          "correctAnswer": "false",
+          "explanation": "Der Schleier zwischen den Welten wird zu Samhain dünner, was eine leichtere Kommunikation ermöglicht."
+        },
+        {
+          "id": "wicca-q3-3",
+          "type": "multipleChoice",
+          "question": "Was ist Samhain im wiccanischen Glauben in Bezug auf das Jenseits?",
+          "options": [
+            "Eine Zeit des letzten Gerichts",
+            "Eine Zeit strikter Trennung zwischen den Welten",
+            "Eine Zeit, in der der Schleier zwischen den Welten dünner wird und Kommunikation möglich ist",
+            "Ein Tag der Trauer ohne jede Begegnung"
+          ],
+          "correctAnswer": "Eine Zeit, in der der Schleier zwischen den Welten dünner wird und Kommunikation möglich ist",
+          "explanation": "Während Samhain wird der Schleier zwischen den Welten dünner, was eine leichtere Kommunikation und Begegnung zwischen der physischen und der geistigen Sphäre ermöglicht."
+        },
+        {
+          "id": "wicca-q3-4",
+          "type": "trueFalse",
+          "question": "Sehr fortgeschrittene Seelen melden sich womöglich freiwillig für schwere Leben, um karmische Muster rasch aufzulösen.",
+          "correctAnswer": "true",
+          "explanation": "Sehr fortgeschrittene Seelen melden sich vielleicht freiwillig für besonders schwere Leben, da solche Erfahrungen bedeutende karmische Schulden rasch abtragen können."
+        },
+        {
+          "id": "wicca-q3-5",
+          "type": "multipleChoice",
+          "question": "Welche Rolle können Seelen zwischen den Inkarnationen nach wiccanischem Glauben spielen?",
+          "options": [
+            "Sie werden zu Dämonen",
+            "Sie wirken als wohlwollende Geistführer",
+            "Sie sind im Zwischenreich gefangen",
+            "Sie haben keinen Einfluss auf die Lebenden"
+          ],
+          "correctAnswer": "Sie wirken als wohlwollende Geistführer",
+          "explanation": "Zwischen den Leben, oder auch während sie im Sommerland ruhen, können Seelen als wohlwollende Geistführer wirken und Künstlern Inspiration oder anderen Trost spenden."
+        },
+        {
+          "id": "wicca-q3-6",
+          "type": "trueFalse",
+          "question": "Die Kommunikation mit den Toten während Samhain gilt im wiccanischen Glauben als furchterregendes Heimsuchen.",
+          "correctAnswer": "false",
+          "explanation": "Diese Verbindung wird nicht als furchterregendes Heimsuchen verstanden, sondern als liebevolle, respektvolle Bindung über die Grenze des Todes hinweg."
+        }
+      ]
+    },
+    {
+      "id": "wicca-divine-roles",
+      "title": "Die Rollen der Göttin und des Gottes im Jenseits",
+      "order": 4,
+      "content": "In der wiccanischen Theologie spielen das Göttlich-Weibliche (die Göttin) und das Göttlich-Männliche (der Gott) wesentliche Rollen im Kreislauf von Leben, Tod und Wiedergeburt. Die Göttin, die in ihren Aspekten als Jungfrau, Mutter und Greisin verehrt wird, ist besonders mit Tod und Wiedergeburt verbunden. Als Greisin ist sie die weise alte Frau, die die Seelen durch den Übergang des Todes führt und ihnen beim Eintritt ins Sommerland Trost und Fürsorge schenkt. Sie ist die fruchtbare Erde, in die die Körper zurückkehren und aus der neues Leben entspringt. Der Gott, der oft als Gehörnter Gott oder als Herr des Todes und der Wiedergeburt erscheint, ist ebenfalls ein Geleiter, sei es in der Unterwelt oder im Sommerland. Er begleitet die Seelen zu ihrer Ruhe und überwacht die Vorbereitungszeit vor der Wiedergeburt. Er steht für die wilden, ungezähmten Seiten der Natur und die fortwährende Erneuerung des Lebens. Gemeinsam verkörpern die Göttin und der Gott das heilige Gleichgewicht von Schöpfung und Zerstörung, von Leben und Tod und damit die zyklische Natur des Daseins. Sie gelten nicht als Richter, sondern als liebevolle, fürsorgliche Gottheiten, die die Reise der Seele durch die verschiedenen Phasen ihres ewigen Daseins erleichtern und dafür sorgen, dass die Lektionen gelernt werden und das Wachstum weitergeht.",
+      "keyTerms": [
+        "Göttin",
+        "Gott",
+        "Aspekt der Greisin",
+        "Gehörnter Gott",
+        "Göttlich-Weibliches",
+        "Göttlich-Männliches",
+        "Kreislauf der Wiedergeburt",
+        "Heiliges Gleichgewicht"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q4-1",
+          "type": "multipleChoice",
+          "question": "Welcher Aspekt der Göttin ist besonders damit verbunden, Seelen durch Tod und Wiedergeburt zu führen?",
+          "options": [
+            "Jungfrau",
+            "Mutter",
+            "Greisin",
+            "Kriegerin"
+          ],
+          "correctAnswer": "Greisin",
+          "explanation": "Als Aspekt der Greisin ist sie die weise alte Frau, die die Seelen durch den Übergang des Todes führt und ihnen im Sommerland Trost und Fürsorge schenkt."
+        },
+        {
+          "id": "wicca-q4-2",
+          "type": "trueFalse",
+          "question": "Der wiccanische Gott und die Göttin werden vor allem als richtende Gestalten im Jenseits gesehen.",
+          "correctAnswer": "false",
+          "explanation": "Sie gelten nicht als Richter, sondern als liebevolle, fürsorgliche Gottheiten, die die Reise der Seele erleichtern."
+        },
+        {
+          "id": "wicca-q4-3",
+          "type": "multipleChoice",
+          "question": "Wofür steht der Gehörnte Gott im Hinblick auf das Jenseits?",
+          "options": [
+            "Ewige Strafe",
+            "Einen Vernichter der Seelen",
+            "Einen Geleiter im Sommerland und Überwacher der Wiedergeburt",
+            "Einen Torwächter zur Hölle"
+          ],
+          "correctAnswer": "Einen Geleiter im Sommerland und Überwacher der Wiedergeburt",
+          "explanation": "Der Gott, der oft als Gehörnter Gott oder als Herr des Todes und der Wiedergeburt erscheint, ist ein Geleiter in der Unterwelt oder im Sommerland und überwacht die Vorbereitungszeit vor der Wiedergeburt."
+        },
+        {
+          "id": "wicca-q4-4",
+          "type": "trueFalse",
+          "question": "Die Göttin ist mit der fruchtbaren Erde verbunden, in die Körper zurückkehren und aus der neues Leben entspringt.",
+          "correctAnswer": "true",
+          "explanation": "Sie ist die fruchtbare Erde, in die die Körper zurückkehren und aus der neues Leben entspringt."
+        },
+        {
+          "id": "wicca-q4-5",
+          "type": "multipleChoice",
+          "question": "Was stellen die Göttin und der Gott gemeinsam im wiccanischen Glauben dar?",
+          "options": [
+            "Den ewigen Kampf zwischen Gut und Böse",
+            "Das heilige Gleichgewicht von Schöpfung und Zerstörung, von Leben und Tod",
+            "Strafe und Belohnung",
+            "Getrennte, unverbundene Reiche"
+          ],
+          "correctAnswer": "Das heilige Gleichgewicht von Schöpfung und Zerstörung, von Leben und Tod",
+          "explanation": "Gemeinsam verkörpern die Göttin und der Gott das heilige Gleichgewicht von Schöpfung und Zerstörung, von Leben und Tod, und damit die zyklische Natur des Daseins."
+        },
+        {
+          "id": "wicca-q4-6",
+          "type": "trueFalse",
+          "question": "Der Gott steht im wiccanischen Glauben für die wilden, ungezähmten Seiten der Natur und die fortwährende Erneuerung des Lebens.",
+          "correctAnswer": "true",
+          "explanation": "Er steht für die wilden, ungezähmten Seiten der Natur und die fortwährende Erneuerung des Lebens."
+        }
+      ]
+    },
+    {
+      "id": "wicca-ancestors-spirits",
+      "title": "Verbindung zu den Ahnen und zur Geisterwelt",
+      "order": 5,
+      "content": "Über die jährliche Feier von Samhain hinaus pflegen Wiccans oft das ganze Jahr hindurch eine fortdauernde, respektvolle Beziehung zu ihren Ahnen und zur weiteren Geisterwelt. Diese Verbindung gründet nicht auf Furcht, sondern auf Ehrfurcht vor denen, die vor uns gelebt haben, und auf dem Verständnis eines beständigen Energieflusses zwischen den Sphären. Viele Wiccans richten in ihrem Zuhause Ahnenaltäre ein, eigens dafür bestimmte Orte, an denen sie ihrer Linie gedenken können. Diese Altäre können Fotos verstorbener Angehöriger, Erbstücke und Gegenstände enthalten, die an die Vorfahren erinnern. Auf den Altären werden häufig Speisen (etwa Brot oder Obst), Getränke (Wasser, Wein oder Saft), Blumen, Kerzen und Räucherwerk als Zeichen von Liebe und Erinnerung dargebracht. Man glaubt, damit die Geister zu nähren und die Verbindung zu stärken. Die Kommunikation mit Ahnen oder wohlwollenden Geistern kann auf vielerlei Weise geschehen, etwa durch Meditation, Gebet, Weissagung (zum Beispiel Tarot oder Skrying) oder Ritual. Ziel ist meist, Führung, Weisheit oder Trost zu suchen oder schlicht ihre Gegenwart anzuerkennen und Dankbarkeit auszudrücken. Diese fortlaufende Beziehung bestärkt den wiccanischen Glauben, dass der Tod ein Übergang und kein Ende ist und dass die geistige Verbindung zu den Verstorbenen für die Lebenden wertvoll und stützend bleibt.",
+      "keyTerms": [
+        "Ahnenaltäre",
+        "Opfergaben",
+        "Geisterwelt",
+        "Ehrfurcht",
+        "Weissagung",
+        "Geistige Verbindung"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q5-1",
+          "type": "multipleChoice",
+          "question": "Was ist der Hauptzweck von Ahnenaltären im Wicca?",
+          "options": [
+            "Geister einzufangen",
+            "Die Linie zu ehren und die Verbindung zu den Verstorbenen zu halten",
+            "Materiellen Reichtum zu erlangen",
+            "Schädliche Magie auszuüben"
+          ],
+          "correctAnswer": "Die Linie zu ehren und die Verbindung zu den Verstorbenen zu halten",
+          "explanation": "Viele Wiccans richten in ihrem Zuhause Ahnenaltäre ein, eigens bestimmte Orte, an denen sie ihrer Linie gedenken können."
+        },
+        {
+          "id": "wicca-q5-2",
+          "type": "trueFalse",
+          "question": "Die wiccanische Beziehung zu den Ahnen wird vor allem von der Furcht vor bösartigen Geistern bestimmt.",
+          "correctAnswer": "false",
+          "explanation": "Diese Verbindung gründet nicht auf Furcht, sondern auf Ehrfurcht vor denen, die vor uns gelebt haben."
+        },
+        {
+          "id": "wicca-q5-3",
+          "type": "multipleChoice",
+          "question": "Welche Gaben werden üblicherweise auf wiccanischen Ahnenaltären dargebracht?",
+          "options": [
+            "Blutopfer und Edelsteine",
+            "Speisen, Getränke, Blumen, Kerzen und Räucherwerk",
+            "Nur Geld und Goldmünzen",
+            "Moderne Elektronik und Gadgets"
+          ],
+          "correctAnswer": "Speisen, Getränke, Blumen, Kerzen und Räucherwerk",
+          "explanation": "Auf den Altären werden häufig Speisen (etwa Brot oder Obst), Getränke (Wasser, Wein oder Saft), Blumen, Kerzen und Räucherwerk dargebracht."
+        },
+        {
+          "id": "wicca-q5-4",
+          "type": "trueFalse",
+          "question": "Wiccans pflegen Kontakt zu ihren Ahnen nur an Samhain und ignorieren sie den Rest des Jahres.",
+          "correctAnswer": "false",
+          "explanation": "Über die jährliche Feier von Samhain hinaus pflegen Wiccans oft das ganze Jahr hindurch eine fortdauernde, respektvolle Beziehung zu ihren Ahnen und zur weiteren Geisterwelt."
+        },
+        {
+          "id": "wicca-q5-5",
+          "type": "multipleChoice",
+          "question": "In welchen Formen kann die Kommunikation mit den Ahnen in der wiccanischen Praxis stattfinden?",
+          "options": [
+            "Nur über professionelle Medien",
+            "Ausschließlich in Träumen",
+            "Durch Meditation, Gebet, Weissagung oder Ritual",
+            "Nur über elektronische Geräte"
+          ],
+          "correctAnswer": "Durch Meditation, Gebet, Weissagung oder Ritual",
+          "explanation": "Die Kommunikation mit Ahnen oder wohlwollenden Geistern kann vielfältig sein, etwa durch Meditation, Gebet, Weissagung (zum Beispiel Tarot oder Skrying) oder Ritual."
+        },
+        {
+          "id": "wicca-q5-6",
+          "type": "trueFalse",
+          "question": "Gaben auf Ahnenaltären sollen die Geister nähren und die Verbindung zu den Lebenden stärken.",
+          "correctAnswer": "true",
+          "explanation": "Die Gaben werden als Zeichen von Liebe und Erinnerung dargebracht, die die Geister nähren und die Verbindung stärken sollen."
+        }
+      ]
+    },
+    {
+      "id": "wicca-karma-threefold",
+      "title": "Karma und das Gesetz der dreifachen Wiederkehr",
+      "order": 6,
+      "content": "Der Gedanke des Karmas, also der kosmischen Folgen des Handelns, findet sich auch im wiccanischen Glauben, wird dort aber oft als „Gesetz der dreifachen Wiederkehr“ (oder „Dreifaches Gesetz“) ausgedrückt. Dieses Prinzip besagt, dass jede Energie, die ein Mensch in die Welt aussendet, ob positiv oder negativ, dreifach zu ihm zurückkehrt. Das gilt nicht nur für Handlungen, sondern auch für Gedanken und Absichten. Die Wirkungen können sich im gegenwärtigen Leben zeigen oder in künftigen Inkarnationen. Anders als in manchen östlichen Philosophien, in denen Karma ein strenges Schuldensystem ist, wird es im Wicca eher als Lehrmeister und als natürliches energetisches Echo verstanden. Das Gesetz der dreifachen Wiederkehr dient als starke ethische Richtschnur, die die Wiccans dazu anhält, verantwortungsvoll, mitfühlend und achtsam zu handeln, denn ihre Taten werden unweigerlich zu ihnen zurückhallen. Bei der Wiedergeburt beeinflusst das Gesetz der dreifachen Wiederkehr die Bedingungen und Herausforderungen, die eine Seele für ihr nächstes Leben wählt. Schwierige Erfahrungen im gegenwärtigen Leben können als unmittelbare Rückkehr negativer Energie verstanden werden, die in einem früheren Leben ausgesendet wurde. Sie können aber auch als gewählte Herausforderung gelten, mit der sich angesammelte karmische Schuld rasch „abtragen“ und das geistige Wachstum beschleunigen lässt. Umgekehrt können positive Handlungen und ein tugendhaftes Leben in einem Leben günstigere Umstände und Wachstumschancen in künftigen Inkarnationen bringen. So wird der zyklische Charakter des Lernens und der geistigen Entwicklung innerhalb des Rades des Jahres bestärkt.",
+      "keyTerms": [
+        "Karma",
+        "Gesetz der dreifachen Wiederkehr",
+        "Dreifaches Gesetz",
+        "Kosmische Folge",
+        "Geistige Lektionen",
+        "Ethische Richtschnur",
+        "Karmische Schuld",
+        "Geistiges Wachstum"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "wicca-q6-1",
+          "type": "multipleChoice",
+          "question": "Was besagt das „Gesetz der dreifachen Wiederkehr“?",
+          "options": [
+            "Jede Energie, die man aussendet, kehrt einmal zurück",
+            "Jede Energie, die man aussendet, kehrt zehnfach zurück",
+            "Jede Energie, die man aussendet, kehrt dreifach zurück",
+            "Karma ist kein wiccanischer Begriff"
+          ],
+          "correctAnswer": "Jede Energie, die man aussendet, kehrt dreifach zurück",
+          "explanation": "Dieses Prinzip besagt, dass jede Energie, die ein Mensch in die Welt aussendet, ob positiv oder negativ, dreifach zu ihm zurückkehrt."
+        },
+        {
+          "id": "wicca-q6-2",
+          "type": "trueFalse",
+          "question": "Die Wirkungen des Gesetzes der dreifachen Wiederkehr treten immer sofort ein und beschränken sich auf das gegenwärtige Leben.",
+          "correctAnswer": "false",
+          "explanation": "Die Wirkungen können sich im gegenwärtigen Leben zeigen oder in künftigen Inkarnationen."
+        },
+        {
+          "id": "wicca-q6-3",
+          "type": "multipleChoice",
+          "question": "Wie wird Karma im Wicca vor allem verstanden?",
+          "options": [
+            "Als strenges, strafendes Schuldensystem",
+            "Als zufälliges Geschehen",
+            "Als Lehrmeister und natürliches energetisches Echo",
+            "Als unwichtiges Konzept"
+          ],
+          "correctAnswer": "Als Lehrmeister und natürliches energetisches Echo",
+          "explanation": "Anders als in manchen östlichen Philosophien, in denen Karma ein strenges Schuldensystem ist, wird es im Wicca eher als Lehrmeister und als natürliches energetisches Echo verstanden."
+        },
+        {
+          "id": "wicca-q6-4",
+          "type": "trueFalse",
+          "question": "Das Gesetz der dreifachen Wiederkehr gilt nur für Handlungen, nicht für Gedanken oder Absichten.",
+          "correctAnswer": "false",
+          "explanation": "Das gilt nicht nur für Handlungen, sondern auch für Gedanken und Absichten."
+        },
+        {
+          "id": "wicca-q6-5",
+          "type": "multipleChoice",
+          "question": "Wie können schwierige Erfahrungen im gegenwärtigen Leben nach dem Gesetz der dreifachen Wiederkehr verstanden werden?",
+          "options": [
+            "Als zufälliges Pech",
+            "Als göttliche Strafe",
+            "Als Rückkehr negativer Energie oder als gewählte Herausforderung für geistiges Wachstum",
+            "Als Beweis, dass es kein Karma gibt"
+          ],
+          "correctAnswer": "Als Rückkehr negativer Energie oder als gewählte Herausforderung für geistiges Wachstum",
+          "explanation": "Schwierige Erfahrungen können als unmittelbare Rückkehr negativer Energie aus einem früheren Leben verstanden werden oder als gewählte Herausforderung, mit der sich angesammelte karmische Schuld rasch abtragen lässt."
+        },
+        {
+          "id": "wicca-q6-6",
+          "type": "trueFalse",
+          "question": "Positive Handlungen in einem Leben können zu günstigeren Umständen in künftigen Inkarnationen führen.",
+          "correctAnswer": "true",
+          "explanation": "Positive Handlungen und ein tugendhaftes Leben in einem Leben können günstigere Umstände und Wachstumschancen in künftigen Inkarnationen bringen."
+        }
+      ]
+    },
+    {
+      "id": "wicca-funerary-memorials",
+      "title": "Wiccanische Bestattungsriten und Gedenkpraktiken",
+      "order": 7,
+      "content": "Wiccanische Bestattungsriten und Gedenkpraktiken sind oft persönlich gestaltet und spiegeln den geistigen Weg des Einzelnen wider. Sie haben jedoch allgemein gemeinsame Themen: das Ehren der Verstorbenen, das Feiern ihres Lebens und das Erleichtern ihres friedlichen Übergangs ins Sommerland und zur späteren Wiedergeburt. Anders als Traditionen, die sich auf das Gericht konzentrieren, betonen wiccanische Zeremonien Liebe, Annahme und den natürlichen Kreislauf von Tod und Erneuerung. Die Feiern finden manchmal im Freien in der Natur oder an einem heiligen Ort statt, oft bei Sonnenuntergang oder in der Dämmerung, um den Übergang zu symbolisieren. Zu den wichtigsten Elementen gehören: \n\n* **Totenwache:** Eine Zeit, in der sich Angehörige versammeln, Erinnerungen teilen und Trost spenden, oft beim Leichnam oder bei einem symbolischen Stellvertreter. \n* **Zeremonie der Loslösung:** Rituale, die der Seele helfen, sich sanft vom physischen Körper und von ihren Bindungen an die irdische Welt zu lösen, damit sie sich frei dem Sommerland zuwenden kann. \n* **Opfergaben:** Symbolische Gaben aus Blumen, Kräutern, Speisen oder persönlichen Gegenständen können dem Verstorbenen gebracht oder auf einem Altar niedergelegt werden, um seine Reise zu ehren. \n* **Anrufung der Elemente:** Oft werden die vier klassischen Elemente (Erde, Luft, Feuer, Wasser) angerufen, um die Auflösung des Körpers und den bleibenden Geist zu symbolisieren, und zwar mit jeweils eigenen Ritualen. \n* **Baumpflanzung/Gedenkgarten:** Beliebt ist es, zum Andenken an den Verstorbenen einen Baum zu pflanzen oder einen Gedenkgarten anzulegen. Das stärkt die Verbindung zur Natur und zum Kreislauf des Lebens. \n* **Feier des Lebens:** Viele wiccanische Beerdigungen gleichen eher einer „Feier des Lebens“. Sie stellen die Freude in den Mittelpunkt, die der Mensch anderen geschenkt hat, seinen einzigartigen Geist und den Trost, dass er nur „zwischen den Inkarnationen“ ist und nicht wirklich fort. \n\nEinäscherung ist eine übliche Wahl, da sie die Rückkehr zu den Elementen symbolisiert, doch auch die natürliche Bestattung wird geschätzt. Diese Riten schenken den Hinterbliebenen Trost, denn sie bestärken den Glauben an die Fortdauer des Lebens und die Hoffnung auf ein künftiges Wiedersehen im Rad des Jahres.",
+      "keyTerms": [
+        "Bestattungsriten",
+        "Gedenkpraktiken",
+        "Feier des Lebens",
+        "Zeremonie der Loslösung",
+        "Opfergaben",
+        "Elemente",
+        "Einäscherung",
+        "Natürliche Bestattung",
+        "Rad des Jahres"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "wicca-q7-1",
+          "type": "multipleChoice",
+          "question": "Was ist ein gemeinsames Thema wiccanischer Bestattungsriten?",
+          "options": [
+            "Strenge Verurteilung des Verstorbenen",
+            "Betonung ewiger Verdammnis",
+            "Das Ehren der Verstorbenen und das Feiern ihres Lebens in einem Kreislauf der Erneuerung",
+            "Der Ausschluss natürlicher Elemente"
+          ],
+          "correctAnswer": "Das Ehren der Verstorbenen und das Feiern ihres Lebens in einem Kreislauf der Erneuerung",
+          "explanation": "Wiccanische Zeremonien betonen Liebe, Annahme und den natürlichen Kreislauf von Tod und Erneuerung. Viele wiccanische Beerdigungen gleichen einer „Feier des Lebens“."
+        },
+        {
+          "id": "wicca-q7-2",
+          "type": "trueFalse",
+          "question": "Wiccanische Trauerfeiern finden in der Regel drinnen statt und meiden natürliche Umgebungen strikt.",
+          "correctAnswer": "false",
+          "explanation": "Die Feiern können im Freien in der Natur oder an einem heiligen Ort stattfinden."
+        },
+        {
+          "id": "wicca-q7-3",
+          "type": "multipleChoice",
+          "question": "Welchen Zweck hat eine „Zeremonie der Loslösung“ bei wiccanischen Beerdigungen?",
+          "options": [
+            "Die Seele in der irdischen Welt festzuhalten",
+            "Zum Spuk anzuregen",
+            "Der Seele zu helfen, sich vom physischen Körper und den Bindungen zu lösen",
+            "Den Verstorbenen zu bestrafen"
+          ],
+          "correctAnswer": "Der Seele zu helfen, sich vom physischen Körper und den Bindungen zu lösen",
+          "explanation": "Rituale, die der Seele helfen, sich sanft vom physischen Körper und von ihren Bindungen an die irdische Welt zu lösen, damit sie sich frei dem Sommerland zuwenden kann."
+        },
+        {
+          "id": "wicca-q7-4",
+          "type": "trueFalse",
+          "question": "Einäscherung und natürliche Bestattung sind in wiccanischen Bestattungspraktiken übliche Wahlen.",
+          "correctAnswer": "true",
+          "explanation": "Einäscherung ist eine übliche Wahl, da sie die Rückkehr zu den Elementen symbolisiert, doch auch die natürliche Bestattung wird geschätzt."
+        },
+        {
+          "id": "wicca-q7-5",
+          "type": "multipleChoice",
+          "question": "Welche symbolische Praxis stärkt in wiccanischen Gedenkfeiern die Verbindung zur Natur und zum Kreislauf des Lebens?",
+          "options": [
+            "Das Errichten von Betonmonumenten",
+            "Das Pflanzen eines Baumes oder das Anlegen eines Gedenkgartens",
+            "Das Aufstellen von Metallstatuen",
+            "Nur digitale Gedenkstätten anzulegen"
+          ],
+          "correctAnswer": "Das Pflanzen eines Baumes oder das Anlegen eines Gedenkgartens",
+          "explanation": "Beliebt ist es, zum Andenken an den Verstorbenen einen Baum zu pflanzen oder einen Gedenkgarten anzulegen, was die Verbindung zur Natur und zum Kreislauf des Lebens stärkt."
+        },
+        {
+          "id": "wicca-q7-6",
+          "type": "trueFalse",
+          "question": "Die vier klassischen Elemente werden bei wiccanischen Beerdigungen oft angerufen, um die Auflösung des Körpers und den bleibenden Geist zu symbolisieren.",
+          "correctAnswer": "true",
+          "explanation": "Oft werden die vier klassischen Elemente (Erde, Luft, Feuer, Wasser) angerufen, um die Auflösung des Körpers und den bleibenden Geist zu symbolisieren."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "wicca-mastery",
+    "title": "Wicca-Test zur Meisterschaft",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "wicca-mt-q1",
+        "type": "multipleChoice",
+        "question": "Was ist das Sommerland im wiccanischen Glauben?",
+        "options": [
+          "Ein Ort ewiger Strafe",
+          "Ein körperlicher Ort des Paradieses",
+          "Ein Seinszustand zwischen den Inkarnationen",
+          "Ein Reich der Finsternis"
+        ],
+        "correctAnswer": "Ein Seinszustand zwischen den Inkarnationen",
+        "explanation": "Die Seele reist ins Sommerland, das kein Ort ist, sondern ein Seinszustand zwischen den Inkarnationen."
+      },
+      {
+        "id": "wicca-mt-q2",
+        "type": "trueFalse",
+        "question": "Wicca betont Urteil und Strafe im Jenseits.",
+        "correctAnswer": "false",
+        "explanation": "Wiccans sehen den Tod schlicht als eine weitere Wende des Rades des Jahres, ohne Urteil oder Strafe."
+      },
+      {
+        "id": "wicca-mt-q3",
+        "type": "multipleChoice",
+        "question": "Wann wird der Schleier zwischen den Welten dünner, sodass Kommunikation leichter möglich ist?",
+        "options": [
+          "Zu Yule",
+          "Zu Beltane",
+          "Zu Samhain",
+          "Zu Litha"
+        ],
+        "correctAnswer": "Zu Samhain",
+        "explanation": "Der Schleier zwischen den Welten wird zu Samhain dünner, was eine leichtere Kommunikation ermöglicht."
+      },
+      {
+        "id": "wicca-mt-q4",
+        "type": "matching",
+        "question": "Ordne jedem wiccanischen Begriff seine Beschreibung zu:",
+        "pairs": [
+          {
+            "left": "Sommerland",
+            "right": "Ruhe und Besinnung zwischen den Inkarnationen"
+          },
+          {
+            "left": "Rad des Jahres",
+            "right": "Natürliche Kreisläufe von Leben, Tod und Wiedergeburt"
+          },
+          {
+            "left": "Lebensrückschau",
+            "right": "Verständnis vergangener Handlungen und ihrer Folgen"
+          },
+          {
+            "left": "Samhain",
+            "right": "Zeit, in der der Schleier zwischen den Welten dünner wird"
+          }
+        ],
+        "correctAnswer": [
+          "Sommerland",
+          "Ruhe und Besinnung zwischen den Inkarnationen",
+          "Rad des Jahres",
+          "Natürliche Kreisläufe von Leben, Tod und Wiedergeburt",
+          "Lebensrückschau",
+          "Verständnis vergangener Handlungen und ihrer Folgen",
+          "Samhain",
+          "Zeit, in der der Schleier zwischen den Welten dünner wird"
+        ],
+        "explanation": "Dies sind zentrale Elemente des wiccanischen Glaubens vom Leben nach dem Tod."
+      },
+      {
+        "id": "wicca-mt-q5",
+        "type": "multipleChoice",
+        "question": "Welcher Aspekt der Göttin wird oft mit der Führung der Seelen durch Tod und Wiedergeburt verbunden?",
+        "options": [
+          "Jungfrau",
+          "Mutter",
+          "Greisin",
+          "Kriegerin"
+        ],
+        "correctAnswer": "Greisin",
+        "explanation": "Als Aspekt der Greisin ist sie die weise alte Frau, die die Seelen durch den Übergang des Todes führt."
+      },
+      {
+        "id": "wicca-mt-q6",
+        "type": "trueFalse",
+        "question": "Das Gesetz der dreifachen Wiederkehr besagt, dass negative Energie nur einmal zu ihrem Absender zurückkehrt.",
+        "correctAnswer": "false",
+        "explanation": "Jede Energie, die ein Mensch in die Welt aussendet, ob positiv oder negativ, kehrt ihm dreifach zurück."
+      },
+      {
+        "id": "wicca-mt-q7",
+        "type": "multipleChoice",
+        "question": "Was ist das Hauptziel der „Lebensrückschau“ im Sommerland?",
+        "options": [
+          "Ein Urteil zu fällen",
+          "Vergangene Verfehlungen zu bestrafen",
+          "Einsicht und Wachstum für künftige Inkarnationen zu gewinnen",
+          "Traumatische Erlebnisse noch einmal zu durchleben"
+        ],
+        "correctAnswer": "Einsicht und Wachstum für künftige Inkarnationen zu gewinnen",
+        "explanation": "Die Lebensrückschau dient allein der Einsicht und dem Wachstum und ist eine wichtige Vorbereitung auf die nächste Inkarnation."
+      },
+      {
+        "id": "wicca-mt-q8",
+        "type": "matching",
+        "question": "Ordne jeder wiccanischen Bestattungspraxis bzw. jedem Begriff seinen Zweck zu:",
+        "pairs": [
+          {
+            "left": "Ahnenaltäre",
+            "right": "Die Linie ehren und die Verbindung zu den Verstorbenen halten"
+          },
+          {
+            "left": "Zeremonie der Loslösung",
+            "right": "Der Seele helfen, sich vom physischen Körper zu lösen"
+          },
+          {
+            "left": "Papieropfer",
+            "right": "Materielle Gaben, die der Seele in der geistigen Welt übermittelt werden"
+          },
+          {
+            "left": "Dreifaches Gesetz",
+            "right": "Ethische Richtschnur für die kosmische Folge"
+          }
+        ],
+        "correctAnswer": [
+          "Ahnenaltäre",
+          "Die Linie ehren und die Verbindung zu den Verstorbenen halten",
+          "Zeremonie der Loslösung",
+          "Der Seele helfen, sich vom physischen Körper zu lösen",
+          "Papieropfer",
+          "Materielle Gaben, die der Seele in der geistigen Welt übermittelt werden",
+          "Dreifaches Gesetz",
+          "Ethische Richtschnur für die kosmische Folge"
+        ],
+        "explanation": "Diese Begriffe gehören zu den wiccanischen Praktiken und Vorstellungen über Tod und Jenseits."
+      }
+    ]
+  }
+}

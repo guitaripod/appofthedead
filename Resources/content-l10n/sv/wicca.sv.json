@@ -1,0 +1,699 @@
+{
+  "id": "wicca",
+  "name": "Wicca",
+  "description": "Utforska den mildare synen på döden inom modern hedendom, där döden ses som ett nytt varv på årshjulet som leder till Sommarlandet för vila, eftertanke och förberedelse inför nya inkarnationer.",
+  "icon": "triple_goddess",
+  "color": "#800080",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "wicca-intro",
+      "title": "Wicca: Sommarlandet, en cyklisk resa bortom döden",
+      "order": 1,
+      "content": "Modern hedendom, inklusive Wicca, erbjuder mildare och mer cykliska syner på döden, som betonar naturliga processer och kontinuitet snarare än strikt dom. Wiccan ser inte döden som ett plötsligt slut eller en slutgiltig dom, utan helt enkelt som ett nytt varv på \"årshjulet\", den naturliga cykeln av födelse, liv, död och återfödelse som kan iakttas i naturen. Själens resa efter den fysiska döden går till \"Sommarlandet\", ett rike som ofta beskrivs mindre som en bokstavlig, fast plats och mer som ett salighetsfyllt, eterisk tillstånd eller en dimension mellan inkarnationerna. Här finner själar djup vila, läkedom och möjlighet till eftertanke, utan bördan av jordisk dom, straff eller vedergällning. Det är en period av återhämtning och bearbetning av det förflutna livets erfarenheter, en lugn \"evig sommarskymning\" innan själen förbereder sin återkomst till den fysiska världen. Denna förståelse tar bort den rädsla som ofta förknippas med döden och ser den i stället som en nödvändig och harmonisk del av en pågående andlig utveckling.",
+      "keyTerms": [
+        "Sommarlandet",
+        "Årshjulet",
+        "Återfödelse",
+        "Eftertanke",
+        "Naturliga cykler",
+        "Andlig utveckling"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q1-1",
+          "type": "multipleChoice",
+          "question": "Hur ser wiccan främst på döden?",
+          "options": [
+            "Som ett straff",
+            "Som evig fördömelse",
+            "Som ett nytt varv på årshjulet",
+            "Som ett slutgiltigt slut på tillvaron"
+          ],
+          "correctAnswer": "Som ett nytt varv på årshjulet",
+          "explanation": "Wiccan ser döden som helt enkelt ett nytt varv på årshjulet."
+        },
+        {
+          "id": "wicca-q1-2",
+          "type": "trueFalse",
+          "question": "Sommarlandet är en plats för evig dom.",
+          "correctAnswer": "false",
+          "explanation": "I Sommarlandet vilar och eftertänker själar utan dom eller straff."
+        },
+        {
+          "id": "wicca-q1-3",
+          "type": "multipleChoice",
+          "question": "Hur beskrivs Sommarlandet i wiccansk tro?",
+          "options": [
+            "Som en bokstavlig underjord",
+            "Som ett eldigt rike för rening",
+            "Som ett tillstånd eller en dimension mellan inkarnationerna",
+            "Som en plats med ändlös strid"
+          ],
+          "correctAnswer": "Som ett tillstånd eller en dimension mellan inkarnationerna",
+          "explanation": "Själen färdas till Sommarlandet, som inte är en bokstavlig plats utan ett tillstånd mellan inkarnationerna."
+        },
+        {
+          "id": "wicca-q1-4",
+          "type": "trueFalse",
+          "question": "Wiccas syn på döden betonar rädsla, straff och vedergällning.",
+          "correctAnswer": "false",
+          "explanation": "Denna förståelse tar bort den rädsla som ofta förknippas med döden, eftersom själar finner vila utan bördan av jordisk dom, straff eller vedergällning."
+        },
+        {
+          "id": "wicca-q1-5",
+          "type": "multipleChoice",
+          "question": "Vad händer i Sommarlandet enligt wiccansk tro?",
+          "options": [
+            "Själar ställs inför rättegång och dom",
+            "Själar finner vila, läkedom och möjlighet till eftertanke",
+            "Själar återfödas omedelbart",
+            "Själar upphör att existera"
+          ],
+          "correctAnswer": "Själar finner vila, läkedom och möjlighet till eftertanke",
+          "explanation": "Här finner själar djup vila, läkedom och möjlighet till eftertanke, utan bördan av jordisk dom."
+        },
+        {
+          "id": "wicca-q1-6",
+          "type": "trueFalse",
+          "question": "Sommarlandet beskrivs ofta som en \"evig sommarskymning\" innan själar förbereder sin återkomst.",
+          "correctAnswer": "true",
+          "explanation": "Det är en lugn \"evig sommarskymning\" innan själen förbereder sin återkomst till den fysiska världen."
+        }
+      ]
+    },
+    {
+      "id": "wicca-summerland-experience",
+      "title": "Att uppleva Sommarlandet: Läkedom, eftertanke och livsgranskning",
+      "order": 2,
+      "content": "Sommarlandet framställs ofta som ett rike av idyllisk, idealiserad natur: täta urskogar, klara ängsbäckar, solfläckade glänta och kraftfulla stenar som markerar heliga platser. Det föreställs som ett tröstande och vackert landskap som ger själen frid. I detta milda rike återförenas själar med älskade djurkamrater, vänner och släktingar från tidigare liv, vilket skapar en djup känsla av kontinuitet och gemenskap. Framför allt är Sommarlandet en plats för djup läkedom, där traumatiska minnen, känslomässiga sår och påfrestningarna från det förflutna livet gradvis bleknar, så att klarhet och vishet kan kristallisera sig ur erfarenheterna. Tiden flyter annorlunda här. Den är föränderlig och subjektiv, vilket innebär att en dag kan kännas som ett århundrade på jorden, eller tvärtom, och det ger gott om utrymme för vila och bearbetning. En central del av upplevelsen i Sommarlandet är \"livsgranskningen\", då själar opartiskt betraktar sitt tidigare liv som en film och får en djup förståelse för sina handlingar, för följderna av dessa handlingar för dem själva och andra, för sina relationer och för de lektioner de var avsedda att lära sig. Granskningen är icke dömande och sker enbart för insikt och utveckling, och den fungerar som viktig förberedelse inför nästa inkarnation.",
+      "keyTerms": [
+        "Idealiserad natur",
+        "Läkedom",
+        "Tidens flöde",
+        "Livsgranskning",
+        "Karmisk förståelse",
+        "Återförening av själar"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q2-1",
+          "type": "multipleChoice",
+          "question": "Vad händer med traumatiska minnen i Sommarlandet?",
+          "options": [
+            "De förstärks",
+            "De upplevs om och om igen för evigt",
+            "De bleknar och vishet kristalliserar sig",
+            "De glöms helt bort"
+          ],
+          "correctAnswer": "De bleknar och vishet kristalliserar sig",
+          "explanation": "Det är en plats för läkedom där traumatiska minnen bleknar och vishet kristalliserar sig."
+        },
+        {
+          "id": "wicca-q2-2",
+          "type": "trueFalse",
+          "question": "Tiden flyter i Sommarlandet i samma takt som på jorden.",
+          "correctAnswer": "false",
+          "explanation": "Tiden flyter annorlunda: en dag kan kännas som ett århundrade på jorden, eller tvärtom."
+        },
+        {
+          "id": "wicca-q2-3",
+          "type": "multipleChoice",
+          "question": "Hur ska \"livsgranskningen\" i Sommarlandet förstås?",
+          "options": [
+            "Som en dom som fälls av gudar",
+            "Som en opartisk betraktelse för insikt och utveckling",
+            "Som en plågsam återupplevelse av tidigare misstag",
+            "Som en process där alla minnen raderas"
+          ],
+          "correctAnswer": "Som en opartisk betraktelse för insikt och utveckling",
+          "explanation": "Själar granskar sitt tidigare liv som en film och får förståelse för följderna av sina handlingar. Granskningen är icke dömande och sker enbart för insikt och utveckling."
+        },
+        {
+          "id": "wicca-q2-4",
+          "type": "trueFalse",
+          "question": "I Sommarlandet återförenas själar med älskade följeslagare från tidigare liv.",
+          "correctAnswer": "true",
+          "explanation": "Det milda riket är där själar återförenas med älskade djurkamrater, vänner och släktingar från tidigare liv."
+        },
+        {
+          "id": "wicca-q2-5",
+          "type": "multipleChoice",
+          "question": "Hur framställs Sommarlandets miljö vanligtvis?",
+          "options": [
+            "Som en karg ödemark",
+            "Som en modern stad",
+            "Som idyllisk, idealiserad natur med skogar och ängar",
+            "Som ett tomt tomrum"
+          ],
+          "correctAnswer": "Som idyllisk, idealiserad natur med skogar och ängar",
+          "explanation": "Sommarlandet framställs ofta som ett rike av idyllisk, idealiserad natur: täta urskogar, klara ängsbäckar och solfläckade glänta."
+        },
+        {
+          "id": "wicca-q2-6",
+          "type": "trueFalse",
+          "question": "Livsgranskningen i Sommarlandet fungerar som förberedelse inför nästa inkarnation.",
+          "correctAnswer": "true",
+          "explanation": "Granskningen är icke dömande och sker enbart för insikt och utveckling, och den fungerar som viktig förberedelse inför nästa inkarnation."
+        }
+      ]
+    },
+    {
+      "id": "wicca-next-life-samhain",
+      "title": "Att välja nästa liv och Samhains betydelse",
+      "order": 3,
+      "content": "När en själ har vilat, läkt sig och tagit till sig lärdomarna från sin livsgranskning i Sommarlandet, förbereder den sig för sin nästa inkarnation. I wiccanska traditioner antas själar i allmänhet ha handlingskraft i den här processen och välja sitt nästa liv aktivt i stället för att slumpvis tilldelas ett. Vissa beskrivningar innehåller en helig ceremoni där själar väljer de specifika utmaningar, relationer och lärdomar de vill uppleva i sin kommande inkarnation för att främja den andliga utvecklingen och lösa karmiska mönster. Särskilt avancerade själar kan till och med frivilligt ta sig an särskilt svåra eller utmanande liv, i insikt om att sådana erfarenheter snabbt kan \"bränna bort\" betydande karma eller tjäna ett större syfte genom att bistå mänsklighetens kollektiva utveckling. Mellan liven, eller även medan själen vilar i Sommarlandet, kan den fungera som välvilliga andevägledare, ge inspiration till konstnärer, erbjuda tröst eller hålla ett vakande öga över sina älskade som ännu finns kvar i den jordiska världen. En särskilt betydelsefull tid för kontakt mellan levande och döda är Samhain (uttalas \"Sow-in\"), wiccans nyårsfest, som vanligtvis firas runt den 31 oktober. Under Samhain antas slöjan mellan världarna bli tunnare, vilket gör kommunikation och samspel mellan den fysiska och den andliga världen lättare. Denna kontakt ses inte som skrämmande hemsökelse utan som ett kärleksfullt och respektfullt band över dödens gräns, och den firar den ständiga cykeln av liv, död och återfödelse.",
+      "keyTerms": [
+        "Nästa inkarnation",
+        "Livsval",
+        "Att bränna bort karma",
+        "Andevägledare",
+        "Samhain",
+        "Tunnare slöja",
+        "Andlig utveckling"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q3-1",
+          "type": "multipleChoice",
+          "question": "Vad händer med själar i Sommarlandet när de är redo för nästa inkarnation?",
+          "options": [
+            "De tilldelas ett nytt liv slumpmässigt",
+            "De väljer sitt nästa liv och dess utmaningar",
+            "De tvingas in i ett svårt liv",
+            "De glöms bort av de levande"
+          ],
+          "correctAnswer": "De väljer sitt nästa liv och dess utmaningar",
+          "explanation": "När de är redo väljer själar sitt nästa liv. Vissa traditioner beskriver en ceremoni där själar väljer sina utmaningar, relationer och lärdomar."
+        },
+        {
+          "id": "wicca-q3-2",
+          "type": "trueFalse",
+          "question": "Slöjan mellan världarna är alltid tjock och hindrar kommunikation mellan levande och döda.",
+          "correctAnswer": "false",
+          "explanation": "Slöjan mellan världarna blir tunnare under Samhain, vilket gör kommunikation lättare."
+        },
+        {
+          "id": "wicca-q3-3",
+          "type": "multipleChoice",
+          "question": "Vad är Samhain i wiccansk tro när det gäller livet efter detta?",
+          "options": [
+            "En tid för slutgiltig dom",
+            "En period av strikt åtskillnad mellan världarna",
+            "En tid när slöjan mellan världarna blir tunnare och kommunikation möjliggörs",
+            "En dag för sorg utan någon kontakt"
+          ],
+          "correctAnswer": "En tid när slöjan mellan världarna blir tunnare och kommunikation möjliggörs",
+          "explanation": "Slöjan mellan världarna blir tunnare under Samhain, vilket gör kommunikation och samspel mellan den fysiska och den andliga världen lättare."
+        },
+        {
+          "id": "wicca-q3-4",
+          "type": "trueFalse",
+          "question": "Särskilt avancerade själar kan frivilligt ta sig an svåra liv för att snabbt lösa karmiska mönster.",
+          "correctAnswer": "true",
+          "explanation": "Särskilt avancerade själar kan frivilligt ta sig an särskilt svåra eller utmanande liv, eftersom sådana erfarenheter snabbt kan \"bränna bort\" betydande karma."
+        },
+        {
+          "id": "wicca-q3-5",
+          "type": "multipleChoice",
+          "question": "Vilken roll kan själar spela mellan inkarnationerna enligt wiccansk tro?",
+          "options": [
+            "De blir demoner",
+            "De fungerar som välvilliga andevägledare",
+            "De fastnar i ett limbo",
+            "De har ingen inverkan på de levande"
+          ],
+          "correctAnswer": "De fungerar som välvilliga andevägledare",
+          "explanation": "Mellan liven, eller även medan själen vilar i Sommarlandet, kan den fungera som välvilliga andevägledare och ge inspiration eller tröst."
+        },
+        {
+          "id": "wicca-q3-6",
+          "type": "trueFalse",
+          "question": "Kontakt med de döda under Samhain ses i wiccansk tro som skrämmande hemsökelse.",
+          "correctAnswer": "false",
+          "explanation": "Kontakten ses inte som skrämmande hemsökelse utan som ett kärleksfullt och respektfullt band över dödens gräns."
+        }
+      ]
+    },
+    {
+      "id": "wicca-divine-roles",
+      "title": "Gudinnans och gudens roller i livet efter detta",
+      "order": 4,
+      "content": "I wiccansk teologi spelar det gudomligt feminina (Gudinnan) och det gudomligt maskulina (Guden) betydelsefulla roller i cykeln av liv, död och återfödelse. Gudinnan, som ofta vördas i sina aspekter som Jungfrun, Modern och Den vise gamla, är särskilt knuten till död och återfödelse. Som Den vise gamla är hon den visa åldringen som leder själar genom övergången i döden och erbjuder tröst och omvårdnad när de träder in i Sommarlandet. Hon är den bördiga jord dit kropparna återvänder och ur vilken nytt liv uppstår. Guden, som ofta ses som den Hornade guden eller Död- och återfödelsens herre, är också en vägledare i underjorden eller i Sommarlandet. Han följer själar till deras vila och övervakar förberedelsetiden före återfödelsen. Han representerar naturens vilda, otämjda sidor och livets ständiga förnyelse. Tillsammans representerar Gudinnan och Guden den heliga balansen i skapelsen och förstörelsen, livet och döden, och förkroppsligar tillvarons cykliska natur. De ses inte som domare utan som kärleksfulla, omvårdande gudomligheter som underlättar själens resa genom de olika faserna av dess eviga tillvaro, och ser till att lärdomarna tas tillvara och att utvecklingen fortsätter.",
+      "keyTerms": [
+        "Gudinnan",
+        "Guden",
+        "Den vise gamla (aspekten)",
+        "Den hornade guden",
+        "Det gudomligt feminina",
+        "Det gudomligt maskulina",
+        "Återfödelsens cykel",
+        "Helig balans"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q4-1",
+          "type": "multipleChoice",
+          "question": "Vilken aspekt av Gudinnan är särskilt knuten till att leda själar genom död och återfödelse?",
+          "options": [
+            "Jungfrun",
+            "Modern",
+            "Den vise gamla",
+            "Krigarinnan"
+          ],
+          "correctAnswer": "Den vise gamla",
+          "explanation": "Som Den vise gamla är hon den visa åldringen som leder själar genom övergången i döden och erbjuder tröst och omvårdnad när de träder in i Sommarlandet."
+        },
+        {
+          "id": "wicca-q4-2",
+          "type": "trueFalse",
+          "question": "Wiccans Gud och Gudinna ses främst som dömande gestalter i livet efter detta.",
+          "correctAnswer": "false",
+          "explanation": "De ses inte som domare utan som kärleksfulla, omvårdande gudomligheter som underlättar själens resa."
+        },
+        {
+          "id": "wicca-q4-3",
+          "type": "multipleChoice",
+          "question": "Vad representerar den hornade guden i förhållande till livet efter detta?",
+          "options": [
+            "Evigt straff",
+            "En förintare av själar",
+            "En vägledare i Sommarlandet och övervakare av återfödelsen",
+            "En portvakt till helvetet"
+          ],
+          "correctAnswer": "En vägledare i Sommarlandet och övervakare av återfödelsen",
+          "explanation": "Guden, som ofta ses som den Hornade guden eller Död- och återfödelsens herre, är också en vägledare i underjorden eller i Sommarlandet och övervakar förberedelsetiden före återfödelsen."
+        },
+        {
+          "id": "wicca-q4-4",
+          "type": "trueFalse",
+          "question": "Gudinnan är förknippad med den bördiga jord dit kropparna återvänder och ur vilken nytt liv uppstår.",
+          "correctAnswer": "true",
+          "explanation": "Hon är den bördiga jord dit kropparna återvänder, och ur vilken nytt liv uppstår."
+        },
+        {
+          "id": "wicca-q4-5",
+          "type": "multipleChoice",
+          "question": "Vad representerar Gudinnan och Guden tillsammans i wiccansk tro?",
+          "options": [
+            "En evig konflikt mellan gott och ont",
+            "Den heliga balansen mellan skapelse och förstörelse, liv och död",
+            "Straff och belöning",
+            "Separata, oförbundna riken"
+          ],
+          "correctAnswer": "Den heliga balansen mellan skapelse och förstörelse, liv och död",
+          "explanation": "Tillsammans representerar Gudinnan och Guden den heliga balansen i skapelsen och förstörelsen, livet och döden, och förkroppsligar tillvarons cykliska natur."
+        },
+        {
+          "id": "wicca-q4-6",
+          "type": "trueFalse",
+          "question": "Guden i wiccansk tro representerar naturens vilda, otämjda sidor och livets ständiga förnyelse.",
+          "correctAnswer": "true",
+          "explanation": "Han representerar naturens vilda, otämjda sidor och livets ständiga förnyelse."
+        }
+      ]
+    },
+    {
+      "id": "wicca-ancestors-spirits",
+      "title": "Kontakt med förfäder och andevärlden",
+      "order": 5,
+      "content": "Utöver den årliga firandet av Samhain upprätthåller wiccaner ofta en pågående, respektfull relation till sina förfäder och till den bredare andevärlden under hela året. Denna kontakt bygger inte på rädsla utan på vördnad för dem som gick före och på insikten om det ständiga energiflödet mellan världarna. Många wiccaner inrättar förfaderaltare i sina hem, avsedda utrymmen där de kan hedra sin släktlinje. Sådana altare kan innehålla fotografier av bortgångna älskade, släktklenoder och föremål som påminner om förfäderna. Offergåvor av mat (som bröd eller frukt), dryck (vatten, vin eller juice), blommor, ljus och rökelse placeras vanligtvis på dessa altare som uttryck för kärlek och minne, och de tros ge näring åt andarna och stärka bandet. Kommunikation med förfäder eller välvilliga andar kan ta många former, bland annat meditation, bön, spådom (till exempel tarot eller spegelskådning) eller ritual. Syftet är ofta att söka vägledning, visdom och tröst, eller helt enkelt att erkänna deras närvaro och uttrycka tacksamhet. Denna fortlöpande växelverkan stärker den wiccanska tron att döden är en övergång och inte ett slut, och att den andliga förbindelsen med de avlidna förblir viktig och stödjande för de levande.",
+      "keyTerms": [
+        "Förfaderaltare",
+        "Offergåvor",
+        "Andevärlden",
+        "Vördnad",
+        "Spådom",
+        "Andlig förbindelse"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q5-1",
+          "type": "multipleChoice",
+          "question": "Vad är det främsta syftet med förfaderaltare inom wicca?",
+          "options": [
+            "Att fånga andar",
+            "Att hedra släktlinjen och upprätthålla kontakten med de avlidna",
+            "Att skaffa materiell rikedom",
+            "Att utöva skadlig magi"
+          ],
+          "correctAnswer": "Att hedra släktlinjen och upprätthålla kontakten med de avlidna",
+          "explanation": "Många wiccaner inrättar förfaderaltare i sina hem, avsedda utrymmen där de kan hedra sin släktlinje."
+        },
+        {
+          "id": "wicca-q5-2",
+          "type": "trueFalse",
+          "question": "Wiccans kontakt med förfäder drivs främst av rädsla för illasinnade andar.",
+          "correctAnswer": "false",
+          "explanation": "Kontakten bygger inte på rädsla utan på vördnad för dem som gick före."
+        },
+        {
+          "id": "wicca-q5-3",
+          "type": "multipleChoice",
+          "question": "Vilka av dessa är vanliga offergåvor på wiccanska förfaderaltare?",
+          "options": [
+            "Blodsoffer och ädelstenar",
+            "Mat, dryck, blommor, ljus och rökelse",
+            "Enbart pengar och guldmynt",
+            "Moderna elektronikprylar"
+          ],
+          "correctAnswer": "Mat, dryck, blommor, ljus och rökelse",
+          "explanation": "Offergåvor av mat (som bröd eller frukt), dryck (vatten, vin eller juice), blommor, ljus och rökelse placeras vanligtvis på dessa altare."
+        },
+        {
+          "id": "wicca-q5-4",
+          "type": "trueFalse",
+          "question": "Wiccaner kontaktar bara förfäder under Samhain och bryr sig inte om dem resten av året.",
+          "correctAnswer": "false",
+          "explanation": "Utöver den årliga firandet av Samhain upprätthåller wiccaner ofta en pågående, respektfull relation till sina förfäder under hela året."
+        },
+        {
+          "id": "wicca-q5-5",
+          "type": "multipleChoice",
+          "question": "Vilka former kan kommunikation med förfäder ta i wiccansk praktik?",
+          "options": [
+            "Endast genom professionella medier",
+            "Uteslutande genom drömmar",
+            "Meditation, bön, spådom eller ritual",
+            "Enbart genom elektroniska apparater"
+          ],
+          "correctAnswer": "Meditation, bön, spådom eller ritual",
+          "explanation": "Kommunikation med förfäder eller välvilliga andar kan ta många former, bland annat meditation, bön, spådom (till exempel tarot eller spegelskådning) eller ritual."
+        },
+        {
+          "id": "wicca-q5-6",
+          "type": "trueFalse",
+          "question": "Offergåvor på förfaderaltare tros ge näring åt andarna och stärka bandet till de levande.",
+          "correctAnswer": "true",
+          "explanation": "Offergåvor placeras på dessa altare som uttryck för kärlek och minne, och de tros ge näring åt andarna och stärka bandet."
+        }
+      ]
+    },
+    {
+      "id": "wicca-karma-threefold",
+      "title": "Karma och lagen om trefaldig återgång",
+      "order": 6,
+      "content": "Begreppet karma, eller kosmisk följd, finns i wiccansk tro, men det uttrycks ofta särskilt genom \"lagen om trefaldig återgång\" (eller \"trefaldighetslagen\"). Denna princip säger att all energi en människa sänder ut i världen, vare sig den är positiv eller negativ, återvänder till henne trefaldigt. Detta gäller inte bara handlingar utan även tankar och avsikter, och dess verkan kan visa sig i det nuvarande livet eller i framtida inkarnationer. Till skillnad från vissa östliga filosofier, där karma är ett strikt skuldsystem, förstås den inom wicca oftare som en källa till andliga lärdomar och ett naturligt energiskt eko. Lagen om trefaldig återgång fungerar som en stark etisk vägledning som uppmuntrar wiccaner att handla med ansvar, medkänsla och uppmärksamhet, eftersom deras gärningar ofrånkomligen kommer att ekas tillbaka till dem. När man tänker på återfödelse påverkar lagen om trefaldig återgång de villkor och utmaningar som en själ väljer för sitt nästa liv. Svåra erfarenheter i ett nuvarande liv kan förstås som en direkt återgång av negativ energi som sänts ut i ett tidigare liv, eller som en vald utmaning för att snabbt \"bränna bort\" ackumulerad karmisk skuld och påskynda den andliga utvecklingen. Omvänt kan positiva handlingar och ett dygdigt liv i ett liv leda till gynnsammare omständigheter och möjligheter till utveckling i framtida inkarnationer, vilket förstärker det cykliska sättet att lära och utvecklas inom årshjulet.",
+      "keyTerms": [
+        "Karma",
+        "Lagen om trefaldig återgång",
+        "Trefaldighetslagen",
+        "Kosmisk följd",
+        "Andliga lärdomar",
+        "Etisk vägledning",
+        "Karmisk skuld",
+        "Andlig utveckling"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "wicca-q6-1",
+          "type": "multipleChoice",
+          "question": "Vad säger \"lagen om trefaldig återgång\"?",
+          "options": [
+            "Att energi som en person sänder ut återvänder en gång",
+            "Att energi som en person sänder ut återvänder tiofalt",
+            "Att energi som en person sänder ut återvänder trefaldigt",
+            "Att karma inte är ett wiccanskt begrepp"
+          ],
+          "correctAnswer": "Att energi som en person sänder ut återvänder trefaldigt",
+          "explanation": "Principen säger att all energi en person sänder ut i världen, vare sig den är positiv eller negativ, återvänder till henne trefaldigt."
+        },
+        {
+          "id": "wicca-q6-2",
+          "type": "trueFalse",
+          "question": "Verkan av lagen om trefaldig återgång är alltid omedelbar och begränsad till det nuvarande livet.",
+          "correctAnswer": "false",
+          "explanation": "Dess verkan kan visa sig i det nuvarande livet eller i framtida inkarnationer."
+        },
+        {
+          "id": "wicca-q6-3",
+          "type": "multipleChoice",
+          "question": "Hur förstås karma främst inom wicca?",
+          "options": [
+            "Som ett strikt straffande skuldsystem",
+            "Som en slumpmässig händelse",
+            "Som en källa till andliga lärdomar och ett naturligt energiskt eko",
+            "Som ett irrelevant begrepp"
+          ],
+          "correctAnswer": "Som en källa till andliga lärdomar och ett naturligt energiskt eko",
+          "explanation": "Till skillnad från vissa östliga filosofier, där karma är ett strikt skuldsystem, förstås den inom wicca oftare som en källa till andliga lärdomar och ett naturligt energiskt eko."
+        },
+        {
+          "id": "wicca-q6-4",
+          "type": "trueFalse",
+          "question": "Lagen om trefaldig återgång gäller bara handlingar, inte tankar eller avsikter.",
+          "correctAnswer": "false",
+          "explanation": "Lagen gäller inte bara handlingar utan även tankar och avsikter."
+        },
+        {
+          "id": "wicca-q6-5",
+          "type": "multipleChoice",
+          "question": "Hur kan svåra erfarenheter i ett nuvarande liv förstås genom lagen om trefaldig återgång?",
+          "options": [
+            "Som slumpmässig otur",
+            "Som gudomligt straff",
+            "Som återgång av negativ energi eller valda utmaningar för andlig utveckling",
+            "Som bevis för att karma inte finns"
+          ],
+          "correctAnswer": "Som återgång av negativ energi eller valda utmaningar för andlig utveckling",
+          "explanation": "Svåra erfarenheter kan förstås som en direkt återgång av negativ energi som sänts ut i ett tidigare liv, eller som en vald utmaning för att snabbt \"bränna bort\" ackumulerad karmisk skuld."
+        },
+        {
+          "id": "wicca-q6-6",
+          "type": "trueFalse",
+          "question": "Positiva handlingar i ett liv kan leda till gynnsammare omständigheter i framtida inkarnationer.",
+          "correctAnswer": "true",
+          "explanation": "Positiva handlingar och ett dygdigt liv i ett liv kan leda till gynnsammare omständigheter och möjligheter till utveckling i framtida inkarnationer."
+        }
+      ]
+    },
+    {
+      "id": "wicca-funerary-memorials",
+      "title": "Wiccanska begravningsriter och minnesseder",
+      "order": 7,
+      "content": "Wiccanska begravningsriter och minnesseder är ofta personliga och speglar den enskildes andliga väg, men de delar i allmänhet gemensamma teman: att hedra den avlidne, fira hans eller hennes liv och underlätta en fridfull övergång till Sommarlandet och till slut återfödelse. Till skillnad från traditioner som fokuserar på dom präglas wiccanska ceremonier av kärlek, acceptans och den naturliga cykeln av död och förnyelse. Tjänsterna kan hållas utomhus i naturen eller i ett heligt rum, ofta vid solnedgång eller i skymningen för att symbolisera övergången. Viktiga inslag kan vara: \n\n* **Vakan/Väckelse:** En tid för nära anhöriga att samlas, dela minnen och ge tröst, ofta runt kroppen eller en symbolisk representation. \n* **Frigörelseritual:** Riter som är avsedda att varsamt underlätta själens skiljande från den fysiska kroppen och dess band till den jordiska världen, så att den kan röra sig fritt mot Sommarlandet. \n* **Offergåvor:** Symboliska offergåvor av blommor, örter, mat eller personliga föremål kan göras till den avlidne eller placeras på ett altare för att hedra hans eller hennes färd. \n* **Att hedra elementen:** Ofta anropas de fyra klassiska elementen (jord, luft, eld, vatten) för att symbolisera kroppens upplösning och andens bestånd, med särskilda riter för vart och ett. \n* **Trädplantering/minnesträdgård:** Det är vanligt att plantera ett träd eller skapa en minnesträdgård till den avlidnes ära, vilket stärker förbindelsen till naturen och livets cykel. \n* **Firande av livet:** Många wiccanska begravningar liknar mer \"firanden av livet\", med fokus på glädjen den avlidne gav, hans eller hennes unika själ och trösten i att hon eller han bara är \"mellan inkarnationerna\" och inte verkligen borta. \n\nKremering är ett vanligt val, som symboliserar återgången till elementen, men naturlig begravning föredras också. Dessa riter ger den sörjande tröst genom att förstärka tron på kontinuitet och på ett framtida återseende inom årshjulet.",
+      "keyTerms": [
+        "Begravningsriter",
+        "Minnesseder",
+        "Firande av livet",
+        "Frigörelseritual",
+        "Offergåvor",
+        "Elementen",
+        "Kremering",
+        "Naturlig begravning",
+        "Årshjulet"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "wicca-q7-1",
+          "type": "multipleChoice",
+          "question": "Vilket tema är vanligt i wiccanska begravningsriter?",
+          "options": [
+            "Strikt dom över den avlidne",
+            "Betoning av evig fördömelse",
+            "Att hedra den avlidne och fira livet inom en cykel av förnyelse",
+            "Uteslutning av naturliga element"
+          ],
+          "correctAnswer": "Att hedra den avlidne och fira livet inom en cykel av förnyelse",
+          "explanation": "Wiccanska ceremonier betonar kärlek, acceptans och den naturliga cykeln av död och förnyelse. Många wiccanska begravningar liknar \"firanden av livet\"."
+        },
+        {
+          "id": "wicca-q7-2",
+          "type": "trueFalse",
+          "question": "Wiccanska begravningstjänster hålls vanligtvis inomhus och undviker naturliga miljöer helt.",
+          "correctAnswer": "false",
+          "explanation": "Tjänsterna kan hållas utomhus i naturen eller i ett heligt rum."
+        },
+        {
+          "id": "wicca-q7-3",
+          "type": "multipleChoice",
+          "question": "Vad är syftet med en \"frigörelseritual\" i wiccanska begravningar?",
+          "options": [
+            "Att fånga själen i den fysiska världen",
+            "Att uppmuntra till hemsökelse",
+            "Att underlätta själens skiljande från den fysiska kroppen och dess band",
+            "Att utdela straff till den avlidne"
+          ],
+          "correctAnswer": "Att underlätta själens skiljande från den fysiska kroppen och dess band",
+          "explanation": "Riter som är avsedda att varsamt underlätta själens skiljande från den fysiska kroppen och dess band till den jordiska världen, så att den kan röra sig fritt mot Sommarlandet."
+        },
+        {
+          "id": "wicca-q7-4",
+          "type": "trueFalse",
+          "question": "Kremering och naturlig begravning är vanliga val i wiccanska begravningsriter.",
+          "correctAnswer": "true",
+          "explanation": "Kremering är ett vanligt val, som symboliserar återgången till elementen, men naturlig begravning föredras också."
+        },
+        {
+          "id": "wicca-q7-5",
+          "type": "multipleChoice",
+          "question": "Vilken symbolisk handling stärker förbindelsen till naturen och livets cykel i wiccanska minnesseder?",
+          "options": [
+            "Att resa betongmonument",
+            "Att plantera ett träd eller skapa en minnesträdgård",
+            "Att resa metallstatyer",
+            "Att enbart skapa digitala minnesmärken"
+          ],
+          "correctAnswer": "Att plantera ett träd eller skapa en minnesträdgård",
+          "explanation": "Det är vanligt att plantera ett träd eller skapa en minnesträdgård till den avlidnes ära, vilket stärker förbindelsen till naturen och livets cykel."
+        },
+        {
+          "id": "wicca-q7-6",
+          "type": "trueFalse",
+          "question": "De fyra klassiska elementen anropas ofta i wiccanska begravningar för att symbolisera kroppens upplösning och andens bestånd.",
+          "correctAnswer": "true",
+          "explanation": "Ofta anropas de fyra klassiska elementen (jord, luft, eld, vatten) för att symbolisera kroppens upplösning och andens bestånd."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "wicca-mastery",
+    "title": "Wicca: Mästarprov",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "wicca-mt-q1",
+        "type": "multipleChoice",
+        "question": "Vad är Sommarlandet i wiccansk tro?",
+        "options": [
+          "En plats för evigt straff",
+          "En fysisk paradisplats",
+          "Ett tillstånd mellan inkarnationerna",
+          "Ett mörkt rike"
+        ],
+        "correctAnswer": "Ett tillstånd mellan inkarnationerna",
+        "explanation": "Själen färdas till Sommarlandet, som inte är en plats utan ett tillstånd mellan inkarnationerna."
+      },
+      {
+        "id": "wicca-mt-q2",
+        "type": "trueFalse",
+        "question": "Wicca betonar dom och straff i livet efter detta.",
+        "correctAnswer": "false",
+        "explanation": "Wiccaner ser döden som ett nytt varv på årshjulet, utan dom eller straff."
+      },
+      {
+        "id": "wicca-mt-q3",
+        "type": "multipleChoice",
+        "question": "När blir slöjan mellan världarna tunnare, så att kommunikation underlättas?",
+        "options": [
+          "Vid Yule",
+          "Vid Beltane",
+          "Vid Samhain",
+          "Vid Litha"
+        ],
+        "correctAnswer": "Vid Samhain",
+        "explanation": "Slöjan mellan världarna blir tunnare vid Samhain, vilket gör kommunikation lättare."
+      },
+      {
+        "id": "wicca-mt-q4",
+        "type": "matching",
+        "question": "Para ihop det wiccanska begreppet med dess beskrivning:",
+        "pairs": [
+          {
+            "left": "Sommarlandet",
+            "right": "Vila och eftertanke mellan inkarnationerna"
+          },
+          {
+            "left": "Årshjulet",
+            "right": "Livets, dödens och återfödelsens naturliga cykler"
+          },
+          {
+            "left": "Livsgranskning",
+            "right": "Förståelse av tidigare handlingar och följder"
+          },
+          {
+            "left": "Samhain",
+            "right": "Tid då slöjan mellan världarna blir tunnare"
+          }
+        ],
+        "correctAnswer": [
+          "Sommarlandet",
+          "Vila och eftertanke mellan inkarnationerna",
+          "Årshjulet",
+          "Livets, dödens och återfödelsens naturliga cykler",
+          "Livsgranskning",
+          "Förståelse av tidigare handlingar och följder",
+          "Samhain",
+          "Tid då slöjan mellan världarna blir tunnare"
+        ],
+        "explanation": "Dessa är centrala begrepp i wiccansk tro om livet efter detta."
+      },
+      {
+        "id": "wicca-mt-q5",
+        "type": "multipleChoice",
+        "question": "Vilken aspekt av Gudinnan förknippas ofta med att leda själar genom död och återfödelse?",
+        "options": [
+          "Jungfrun",
+          "Modern",
+          "Den vise gamla",
+          "Krigarinnan"
+        ],
+        "correctAnswer": "Den vise gamla",
+        "explanation": "Som Den vise gamla är hon den visa åldringen som leder själar genom övergången i döden."
+      },
+      {
+        "id": "wicca-mt-q6",
+        "type": "trueFalse",
+        "question": "Lagen om trefaldig återgång säger att negativ energi bara återvänder en gång till avsändaren.",
+        "correctAnswer": "false",
+        "explanation": "All energi en person sänder ut i världen, vare sig den är positiv eller negativ, återvänder till henne trefaldigt."
+      },
+      {
+        "id": "wicca-mt-q7",
+        "type": "multipleChoice",
+        "question": "Vilket är det främsta syftet med \"livsgranskningen\" i Sommarlandet?",
+        "options": [
+          "Att fälla dom",
+          "Att straffa tidigare missgärningar",
+          "Att få insikt och utveckling inför kommande inkarnationer",
+          "Att återuppleva traumatiska upplevelser"
+        ],
+        "correctAnswer": "Att få insikt och utveckling inför kommande inkarnationer",
+        "explanation": "Livsgranskningen är enbart för insikt och utveckling och fungerar som viktig förberedelse inför nästa inkarnation."
+      },
+      {
+        "id": "wicca-mt-q8",
+        "type": "matching",
+        "question": "Para ihop den wiccanska begravningsseden eller begreppet med dess syfte:",
+        "pairs": [
+          {
+            "left": "Förfaderaltare",
+            "right": "Hedra släktlinjen och upprätthålla kontakten med de avlidna"
+          },
+          {
+            "left": "Frigörelseritual",
+            "right": "Underlätta själens skiljande från den fysiska kroppen"
+          },
+          {
+            "left": "Pappersoffer",
+            "right": "Materiella föremål som överförs till den avlidne i andevärlden"
+          },
+          {
+            "left": "Trefaldighetslagen",
+            "right": "Etisk vägledning om karmisk följd"
+          }
+        ],
+        "correctAnswer": [
+          "Förfaderaltare",
+          "Hedra släktlinjen och upprätthålla kontakten med de avlidna",
+          "Frigörelseritual",
+          "Underlätta själens skiljande från den fysiska kroppen",
+          "Pappersoffer",
+          "Materiella föremål som överförs till den avlidne i andevärlden",
+          "Trefaldighetslagen",
+          "Etisk vägledning om karmisk följd"
+        ],
+        "explanation": "Dessa begrepp hör till wiccanska praktiker och föreställningar kring död och livet efter detta."
+      }
+    ]
+  }
+}

@@ -1,0 +1,745 @@
+{
+  "id": "hinduism",
+  "name": "Hinduisme",
+  "description": "Utforsk den evige gjenkomsten i hinduismen, forstå syklusen av samsara, karmas rolle, reisen gjennom ulike riker og den endelige befrielsen moksha.",
+  "icon": "om",
+  "color": "#FF9933",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "hinduism-intro",
+      "title": "Hinduisme: Den evige gjenkomsten og den kosmiske dansen",
+      "order": 1,
+      "content": "Den hinduistiske kosmologien ser tilværelsen som et uendelig, grenseløst hav av bevissthet (Brahman), som individuelle sjeler (Atman) springer ut av som midlertidige, særegne bølger, bestemt til å til slutt flyte tilbake i det store havet. Døden er i denne sammenhengen ikke en utslettelse, men en grunnleggende overgang, en avkasting av det fysiske legemet, som gjør det mulig for sjelen å fortsette reisen. Veien gjennom denne reisen formes nøye av tre avgjørende faktorer: den akkumulerte karmaen fra utallige tidligere liv, bevissthetens tilstand i det nøyaktige øyeblikket døden inntreffer, og virkningen av de ulike rituelle handlingene som utføres av de etterlatte familiemedlemmene. Garuda Purana, et grunnleggende skrift i hinduistisk eskatologi, beskriver en tretten dager lang overgangsperiode etter døden. I denne kritiske tiden bygger den legemløse sjelen, ofte kalt en «preta» eller spøkelse, aktivt opp et nytt subtilt legeme (linga sharira) av ofrene, som pindas (risballer) og vann, de etterlatte har gitt. Disse ofrene skal gi næring til den avgåtte sjelen og legge til rette for reisen gjennom de eteriske rikene, slik at den kan gå mot en ny inkarnasjon. Oppriktigheten og kvaliteten i disse ritene etter døden regnes som avgjørende for at den døde skal få en jevnere og gunstigere overgang. Dette intrikate systemet understreker den dype sammenhengen mellom de levende og de døde, og den store betydningen handlinger og intensjoner har, både i livet og etter det, for sjelens fortsatte reise.",
+      "keyTerms": [
+        "Samsara",
+        "Karma",
+        "Moksha",
+        "Garuda Purana",
+        "Subtilt legeme",
+        "Atman",
+        "Brahman",
+        "Preta",
+        "Linga sharira",
+        "Pindas"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q1-1",
+          "type": "multipleChoice",
+          "question": "Hva avgjør først og fremst sjelens reise etter døden i hinduismen?",
+          "options": [
+            "Bare karma",
+            "Bare rituelle handlinger utført av de etterlatte",
+            "Karma, bevissthet i døden og rituelle handlinger utført av de etterlatte",
+            "Rikdommen samlet i løpet av livet"
+          ],
+          "correctAnswer": "Karma, bevissthet i døden og rituelle handlinger utført av de etterlatte",
+          "explanation": "Ved døden avhenger sjelens reise av flere faktorer: karmaen som er samlet over mange liv, bevissthetens tilstand i dødsøyeblikket og rituelle handlinger utført av de etterlatte."
+        },
+        {
+          "id": "hinduism-q1-2",
+          "type": "trueFalse",
+          "question": "I hindu kosmologi er individuelle sjeler evige, uforanderlige enheter som er adskilt fra Brahman.",
+          "correctAnswer": "false",
+          "explanation": "Hindu kosmologi fremstiller individuelle sjeler som bølger som oppstår midlertidig før de flyter tilbake i helheten, noe som viser deres ikke-permanente og gjensidig forbundne natur med Brahman."
+        },
+        {
+          "id": "hinduism-q1-3",
+          "type": "multipleChoice",
+          "question": "Hva er ifølge Garuda Purana hensikten med den tretten dager lange overgangsperioden etter døden?",
+          "options": [
+            "At sjelen skal oppnå øyeblikkelig moksha",
+            "At sjelen skal bygge et subtilt legeme av ofrene",
+            "At sjelen skal dømmes med én gang av Yama",
+            "At sjelen skal gå inn i et evig paradis"
+          ],
+          "correctAnswer": "At sjelen skal bygge et subtilt legeme av ofrene",
+          "explanation": "Garuda Purana beskriver en tretten dager lang overgang der sjelen bygger et subtilt legeme av ofrene fra de etterlatte, noe som legger til rette for reisen."
+        },
+        {
+          "id": "hinduism-q1-4",
+          "type": "trueFalse",
+          "question": "Døden i hinduismen sees på som en fullstendig utslettelse av sjelen.",
+          "correctAnswer": "false",
+          "explanation": "Døden er i denne sammenhengen ikke en utslettelse, men en grunnleggende overgang, en avkasting av det fysiske legemet, som gjør det mulig for sjelen å fortsette reisen."
+        },
+        {
+          "id": "hinduism-q1-5",
+          "type": "multipleChoice",
+          "question": "Hva er «pindas» i hinduistiske dødsritualer?",
+          "options": [
+            "Hellige mantraer",
+            "Risballer som ofres til den døde",
+            "Likbål",
+            "Hellig vann"
+          ],
+          "correctAnswer": "Risballer som ofres til den døde",
+          "explanation": "I denne kritiske tiden bygger den legemløse sjelen, ofte kalt en «preta» eller spøkelse, aktivt opp et nytt subtilt legeme (linga sharira) av ofrene, som pindas (risballer) og vann."
+        },
+        {
+          "id": "hinduism-q1-6",
+          "type": "trueFalse",
+          "question": "Sjelen (Atman) sees på som en midlertidig bølge som springer ut av bevissthetens hav (Brahman).",
+          "correctAnswer": "true",
+          "explanation": "Den hinduistiske kosmologien ser tilværelsen som et uendelig, grenseløst hav av bevissthet (Brahman), som individuelle sjeler (Atman) springer ut av som midlertidige, særegne bølger."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-yamas-court",
+      "title": "Yamas domstol og den kosmiske granskingen av dharma",
+      "order": 2,
+      "content": "Yama, kjent som Vaivasvata, sønn av Surya (solguden), har den fremragende og skremmende tittelen som det første dødelige vesenet som gikk veien til etterlivet. Denne enestående reisen ga ham en dyp kunnskap om død og gjenfødelse, og gjorde ham til den rette herskeren over de døde. I sin strenge domstol i Yamaloka, de dødes bolig, får Yama hjelp av sin nøye regnskapsfører, Chitragupta. Chitragupta har det enorme ansvaret for å føre fullkomne kosmiske protokoller, kjent som «de akasiske protokollene» eller «Chitraguptas hovedbok», der hver eneste handling, tanke og hvert ord (karma) fra alle levende vesener gjennom hele deres eksistens er nøye registrert. Ved døden begir sjelen seg ut på en farefull reise til Yamaloka, som ofte skildres som full av utfordringer. En av de mest kjente hindringene er Vaitarani-elven, en fryktinngytende og forferdelig elv av blod, puss og skitt, som vrimler av rovdyr. Dydige sjeler, hvis karmiske hovedbok er ren, sies å krysse denne elven med bemerkelsesverdig letthet, ofte hjulpet av guddommelige veiledere eller til og med forvandlet til fugler som flyr over. De syndige derimot sliter enormt, drukner ofte eller blir plaget av elvens innbyggere, og reisen deres er en direkte speiling av de syndene de har begått. Når sjelen er kommet inn i Yamas domstol, blir den stilt for en upartisk dom. Her får den se «Sannhetens speil» (Dharma-darshana), en mystisk gjenstand som feilfritt speiler hele sjelens tidligere liv, som avdekker hver tanke, hver hemmelig lyst og hver handling og river bort all selvbedrag. Denne kosmiske granskingen foregår med absolutt rettferdighet, uten fordommer eller følelser. Basert på denne fullstendige og uforanderlige protokollen, og på selverkjennelsen som speilet fremkaller, blir sjelens videre skjebne i det intrikate vevet av samsara nøye bestemt. Denne skjebnen kan være alt fra et midlertidig opphold i Svarga (de himmelske rikene) eller Naraka (helvetesrikene) til en umiddelbar gjenfødelse i en ny jordisk skikkelse, alt avgjort av den nøyaktige balansen mellom karmisk fortjeneste og skyld.",
+      "keyTerms": [
+        "Yama",
+        "Chitragupta",
+        "Yamaloka",
+        "Vaitarani-elven",
+        "Sannhetens speil (Dharma-darshana)",
+        "De akasiske protokollene",
+        "Karma",
+        "Dharma"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvem er den nøye regnskapsføreren som fører fullkomne kosmiske protokoller i Yamas domstol?",
+          "options": [
+            "Yama selv",
+            "Chitragupta",
+            "Indra",
+            "Brahma"
+          ],
+          "correctAnswer": "Chitragupta",
+          "explanation": "Yama står for de dødes dom sammen med regnskapsføreren Chitragupta, som fører fullkomne protokoller i den kosmiske hovedboken."
+        },
+        {
+          "id": "hinduism-q2-2",
+          "type": "trueFalse",
+          "question": "Vaitarani-elven er lett å krysse for alle sjeler, uansett hva de har gjort tidligere.",
+          "correctAnswer": "false",
+          "explanation": "Sjeler krysser Vaitarani-elven lett hvis de er dydige, men sliter seg gjennom blod og puss hvis de er syndige, noe som viser den direkte karmiske konsekvensen."
+        },
+        {
+          "id": "hinduism-q2-3",
+          "type": "multipleChoice",
+          "question": "Hva brukes «Sannhetens speil» (Dharma-darshana) til i Yamas domstol?",
+          "options": [
+            "Til å speile fremtidige liv",
+            "Til å vise sjelen dens tidligere liv med hver tanke og hemmelige lyst",
+            "Til å oppfylle den dødes ønsker",
+            "Til å avgjøre hvem som er verdig et evig liv"
+          ],
+          "correctAnswer": "Til å vise sjelen dens tidligere liv med hver tanke og hemmelige lyst",
+          "explanation": "I Yamas domstol ser sjelen hele sitt liv i sannhetens speil, der hver tanke og hemmelig lyst blir avslørt."
+        },
+        {
+          "id": "hinduism-q2-4",
+          "type": "trueFalse",
+          "question": "Yama var det første dødelige vesenet som gikk veien til etterlivet.",
+          "correctAnswer": "true",
+          "explanation": "Yama, kjent som Vaivasvata, sønn av Surya (solguden), har den fremragende tittelen som det første dødelige vesenet som gikk veien til etterlivet."
+        },
+        {
+          "id": "hinduism-q2-5",
+          "type": "multipleChoice",
+          "question": "Hva skjer med dydige sjeler når de krysser Vaitarani-elven?",
+          "options": [
+            "De sliter enormt",
+            "De drukner i elven",
+            "De krysser med letthet, ofte hjulpet eller forvandlet til fugler",
+            "De må vente på dommen"
+          ],
+          "correctAnswer": "De krysser med letthet, ofte hjulpet eller forvandlet til fugler",
+          "explanation": "Dydige sjeler, hvis karmiske hovedbok er ren, sies å krysse denne elven med bemerkelsesverdig letthet, ofte hjulpet av guddommelige veiledere eller til og med forvandlet til fugler som flyr over."
+        },
+        {
+          "id": "hinduism-q2-6",
+          "type": "trueFalse",
+          "question": "Chitraguptas protokoller kan endres eller justeres etter at de er skrevet.",
+          "correctAnswer": "false",
+          "explanation": "Basert på denne fullstendige og uforanderlige protokollen, og på selverkjennelsen som speilet fremkaller, blir sjelens videre skjebne i samsara nøye bestemt."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-svarga-naraka",
+      "title": "Svarga og Naraka: midlertidige riker for karmisk gjengjeldelse",
+      "order": 3,
+      "content": "I hinduismen er Svarga (de himmelske rikene) og Naraka (helvetesrikene) ikke evige bestemmelsessteder, men midlertidige boliger, på samme måte som kosmiske ventesaler eller renselsessentre, der sjelene opplever virkningene av sin gode eller onde karma i samsvar med det de har gjort. Svarga omfatter flere nivåer av paradis, der hvert og et gir stadig mer raffinerte og sublime opplevelser, i samsvar med den akkumulerte åndelige fortjenesten. Det mest kjente er Indras himmel (Indraloka eller Svargaloka), et rike med grenseløse sanselige gleder, guddommelig musikk, himmelske nymfer (apsaraser) og rikelig med herligheter, som nytes av dem som gjorde gode gjerninger, ga almisser og fulgte dharma. De høyere rikene, som Mahar-loka, Jana-loka, Tapo-loka og til slutt Brahmaloka (Brahmas bolig), gir stadig subtilere og mer intellektuelle gleder, og kulminerer i muligheten til å bo nær skaperen og oppleve stor fred og kunnskap. Et avgjørende trekk ved hindu-eskatologien er likevel at selv disse salige tilstandene er forgjengelige. Sjelene blir i Svarga bare så lenge deres opparbeidede positive fortjeneste (punya) ikke er brukt opp. Når den karmiske balansen slår over, faller de ned igjen, ofte for å bli gjenfødt på jorden eller til og med i lavere riker, noe som gjenspeiler tilværelsens syklisk natur. Naraka omfatter derimot tjueåtte forskjellige helveter, der hvert enkelt er nøye tilpasset bestemte synder, slik at hver overtredelse får en presis og rettferdig konsekvens. Kumbhipaka er for eksempel et fryktet helvete forbeholdt dem som har begått ekstrem grusomhet, som å koke dyr levende, der sjelene selv blir kokt i olje. Andre Naraka er Raurava for løgnere, Maharaurava for egoistiske mennesker, Tamisra for dem som har stjålet andres rikdom, og Andhatamisra for falske mennesker. Disse helvetene er ikke steder for evig fordømmelse slik man kjenner det fra abrahamittiske religioner, men heller korreksjonsanstalter der sjelene gjennomgår intenst lidelse for å rense seg for negative karmiske gjeldsforpliktelser. Varigheten og intensiteten av lidelsen i hvert Naraka står i direkte forhold til alvoret i de forbrytelsene som er begått. Når den negative karmaen (papa) er sonet, blir sjelen løslatt fra Naraka og blir som regel gjenfødt til et nytt jordisk liv, ofte under dårligere forhold, for å fortsette sin karmiske reise. Både Svarga og Naraka tjener som kraftige avskrekkingsmidler mot urettferdig oppførsel og som motiv for en dydig livsførsel, og de understreker karmaens ubønnhørlige lov.",
+      "keyTerms": [
+        "Svarga",
+        "Naraka",
+        "Indras himmel (Indraloka)",
+        "Brahmaloka",
+        "Kumbhipaka",
+        "Midlertidige helveter",
+        "Karmisk gjeld",
+        "Punya",
+        "Papa",
+        "Apsaraser",
+        "Mahar-loka",
+        "Jana-loka",
+        "Tapo-loka",
+        "Raurava",
+        "Maharaurava",
+        "Tamisra",
+        "Andhatamisra"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q3-1",
+          "type": "multipleChoice",
+          "question": "Er paradisene i Svarga evige bestemmelsessteder i hinduismen?",
+          "options": [
+            "Ja, alltid",
+            "Nei, de tar slutt når den opparbeidede fortjenesten er brukt opp",
+            "Bare for de mest dydige sjelene",
+            "Bare i Brahmaloka"
+          ],
+          "correctAnswer": "Nei, de tar slutt når den opparbeidede fortjenesten er brukt opp",
+          "explanation": "Selv disse salige tilstandene (Svarga) tar slutt når fortjenesten er brukt opp, noe som understreker at de er midlertidige."
+        },
+        {
+          "id": "hinduism-q3-2",
+          "type": "trueFalse",
+          "question": "De hinduistiske helvetene (Naraka) er evige fordømmelsessteder der sjelene blir værende for alltid.",
+          "correctAnswer": "false",
+          "explanation": "Naraka-helvetene er midlertidige og varer bare til karmisk gjeld er betalt. De fungerer som renselsessentre og ikke som evig fordømmelse."
+        },
+        {
+          "id": "hinduism-q3-3",
+          "type": "multipleChoice",
+          "question": "For hvilken spesifikk synd er Naraka som kalles Kumbhipaka forbeholdt?",
+          "options": [
+            "Å lyve",
+            "Å stjele",
+            "Å koke dyr levende",
+            "Å være egoistisk"
+          ],
+          "correctAnswer": "Å koke dyr levende",
+          "explanation": "Naraka omfatter tjueåtte helveter, nøye tilpasset bestemte synder, som Kumbhipaka for dem som kokte dyr levende."
+        },
+        {
+          "id": "hinduism-q3-4",
+          "type": "multipleChoice",
+          "question": "Hva skjer med en sjel når dens negative karma er sonet i Naraka?",
+          "options": [
+            "Den oppnår moksha umiddelbart",
+            "Den blir gjenfødt til et nytt jordisk liv",
+            "Den blir i Naraka for alltid",
+            "Den blir en gud"
+          ],
+          "correctAnswer": "Den blir gjenfødt til et nytt jordisk liv",
+          "explanation": "Når den negative karmaen (papa) er sonet, blir sjelen løslatt fra Naraka og blir som regel gjenfødt til et nytt jordisk liv."
+        },
+        {
+          "id": "hinduism-q3-5",
+          "type": "trueFalse",
+          "question": "Indras himmel (Indraloka) er det høyeste riket i Svarga.",
+          "correctAnswer": "false",
+          "explanation": "De høyere rikene, som Mahar-loka, Jana-loka, Tapo-loka og til slutt Brahmaloka (Brahmas bolig), gir stadig subtilere og mer intellektuelle gleder."
+        },
+        {
+          "id": "hinduism-q3-6",
+          "type": "multipleChoice",
+          "question": "Hvor mange forskjellige helveter beskrives i Naraka?",
+          "options": [
+            "Syv",
+            "Fjorten",
+            "Tjueåtte",
+            "Førtini"
+          ],
+          "correctAnswer": "Tjueåtte",
+          "explanation": "Naraka omfatter tjueåtte forskjellige helveter, der hvert enkelt er nøye tilpasset bestemte synder."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-reincarnation",
+      "title": "Reinkarnasjon og pretaer: fødselshjulet og de sultne spøkelsene",
+      "order": 4,
+      "content": "De fleste sjelene i hinduismen blir ikke værende lenge i mellomliggende riker, men reinkarneres nesten umiddelbart. Dette styres av karmaens dype innflytelse og, avgjørende, av bevissthetens tilstand i det aller øyeblikket døden inntreffer. Slik Bhagavad Gita (kapittel 8, vers 6) formulerer det, er den avgjørende faktoren for ens neste fødsel tilstanden eller tankene man husker idet man forlater kroppen: «Den tilstand man husker når man forlater sin kropp, den tilstanden vil man uten tvil oppnå.» Det betyr at dypt innprentede begjær, bindinger og det dominerende mentale sinnelaget ved livets slutt direkte former betingelsene for den neste inkarnasjonen. Hvis den døende for eksempel har tankene sine opptatt av Gud eller åndelig befrielse, vil han sannsynligvis nå guddommelige riker eller en fødsel som er mer åndelig gunstig. Omvendt kan sterke jordiske bindinger, uoppfylte begjær eller negative følelser føre til gjenfødelse under lignende, ofte utfordrende, forhold. Gjenfødelsens syklus omfatter en nesten ufattelig mangfold av former, ofte oppgitt til 8,4 millioner arter (yoni), fra livløse gjenstander og planter til dyr, mennesker og ulike guddommelige vesener. Innenfor dette enorme hierarkiet regnes den menneskelige fødselen som eksepsjonelt sjelden og overordentlig dyrebar. Årsaken er at bare en menneskekropp har den unike evnen til selvbevissthet, etisk skjelnen (viveka) og de intellektuelle og åndelige evnene som trengs for å forstå dharma (rettskaffen oppførsel), utøve åndelig praksis (sadhana) og til slutt oppnå moksha (befrielse). Å kaste bort en menneskefødsel på rent materialistiske eller lave formål regnes som en dyp tragedie. Sjeler kan stige til guddommelig status gjennom vedvarende dyd, uselviske handlinger og åndelig hengivenhet, eller de kan dessverre synke ned til lavere inkarnasjoner, som dyr eller til og med planter, på grunn av ekstrem uvitenhet (avidya), sløvhet eller gjentatte handlinger av adharma (urettferdighet). En særlig sårbar og utfordrende tilstand for gjenfødelse er den til pretaene, eller de sultne spøkelsene. Disse vesenene holder til i et halvmørkt rike, stadig plaget av pinefull sult og tørst. De skildres ofte med groteske kropper: halsen er nål-tynn og gjør det umulig å svelge, og magen er enorm og oppsvulmet og kan aldri fylles, noe som symboliserer deres umettelige begjær og endeløse frustrasjon. De karmiske årsakene til gjenfødelse som preta skyldes vanligvis ekstrem grådighet, gnieraktighet, knipskap og unnlatelse av å utføre riktige begravelsesriter eller tilby næring til den døde. Lidelsen deres er en skarp påminnelse om følgene av overdreven tilknytning og egoisme. Lidelsen til pretaene kan imidlertid noen ganger lindres gjennom bestemte ritualer utført av de levende, for eksempel ved å tilby vann, mat eller veldedige gjerninger, som kan overføre fortjeneste og hjelpe disse nødstedte sjelene til å finne frigjøring fra sin pine.",
+      "keyTerms": [
+        "Reinkarnasjon",
+        "Bhagavad Gita",
+        "Menneskelig fødsel",
+        "Pretaer",
+        "Karma",
+        "Moksha",
+        "Yoni",
+        "Viveka",
+        "Dharma",
+        "Adharma",
+        "Avidya",
+        "Sadhana",
+        "Subtilt legeme"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q4-1",
+          "type": "multipleChoice",
+          "question": "Hva er ifølge Bhagavad Gita den viktigste faktoren som avgjør en døende persons gjenfødelse?",
+          "options": [
+            "Rikdommen",
+            "Den sosiale statusen",
+            "Tilstanden man husker når man forlater kroppen",
+            "Den fysiske styrken"
+          ],
+          "correctAnswer": "Tilstanden man husker når man forlater kroppen",
+          "explanation": "Bhagavad Gita beskriver hvordan bevissthet i døden avgjør gjenfødelsen: «Den tilstand man husker når man forlater sin kropp, den tilstanden vil man uten tvil oppnå.»"
+        },
+        {
+          "id": "hinduism-q4-2",
+          "type": "trueFalse",
+          "question": "Menneskefødselen regnes ikke som særlig verdifull i hinduismen, siden befrielse er mulig i hvilken som helst skikkelse.",
+          "correctAnswer": "false",
+          "explanation": "Menneskefødselen er verdifull. Det er bare i menneskeskikkelse at man kan oppnå befrielse, på grunn av den unike evnen til åndelig forståelse."
+        },
+        {
+          "id": "hinduism-q4-3",
+          "type": "multipleChoice",
+          "question": "Hva er en vanlig karmisk årsak til at en sjel blir en «preta» eller sultent spøkelse?",
+          "options": [
+            "Ekstrem raushet og uselvhet",
+            "Ekstrem grådighet, gnieraktighet eller uriktige riter utført av slektninger",
+            "Å gjøre gode gjerninger og vise hengivenhet",
+            "Å oppnå et høyt nivå av åndelig opplysning"
+          ],
+          "correctAnswer": "Ekstrem grådighet, gnieraktighet eller uriktige riter utført av slektninger",
+          "explanation": "Pretaer oppstår av ekstrem grådighet, falsk tale eller at slektninger unnlater å utføre riktige riter, noe som fører til evig sult og tørst."
+        },
+        {
+          "id": "hinduism-q4-4",
+          "type": "trueFalse",
+          "question": "Pretaenes lidelse er evig og kan ikke lindres på noen måte.",
+          "correctAnswer": "false",
+          "explanation": "Lidelsen til pretaene kan noen ganger lindres gjennom bestemte ritualer utført av de levende, for eksempel ved å tilby vann, mat eller veldedige gjerninger."
+        },
+        {
+          "id": "hinduism-q4-5",
+          "type": "multipleChoice",
+          "question": "Hvor mange arter (yoni) kan sjeler potensielt gjenfødes som?",
+          "options": [
+            "108 tusen",
+            "1,2 millioner",
+            "8,4 millioner",
+            "84 millioner"
+          ],
+          "correctAnswer": "8,4 millioner",
+          "explanation": "Gjenfødelsens syklus omfatter en nesten ufattelig mangfold av former, ofte oppgitt til 8,4 millioner arter (yoni)."
+        },
+        {
+          "id": "hinduism-q4-6",
+          "type": "trueFalse",
+          "question": "Bare mennesker kan oppnå åndelig forståelse og befrielse (viveka).",
+          "correctAnswer": "true",
+          "explanation": "Bare en menneskekropp har den unike evnen til selvbevissthet, etisk skjelnen (viveka) og de intellektuelle og åndelige evnene som trengs for å forstå dharma."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-moksha",
+      "title": "Moksha: den endelige befrielsen og veiene til enhet",
+      "order": 5,
+      "content": "Utenfor de uopphørlige syklusene av fødsel, død og gjenfødelse, samsaras ubarmhjertige hjul, venter moksha, den endelige befrielsen i hinduismen. Moksha er ikke bare et opphør av lidelse eller en midlertidig flukt fra de lavere rikene. Det er en dyp og fullstendig frihet fra selve mekanismen for reinkarnasjon, og betyr sjelens varige frigjøring fra den materielle verden. I sin kjerne betyr moksha at den enkelte sjelen (Atman) fullt ut erkjenner sin sanne, evige natur som identisk med Brahman, den universelle bevissthet eller den endelige virkelighet. Denne erkjennelsen formuleres ofte vakkert gjennom metaforer: Det er ikke utslettelsen av den individuelle «dråpen» av bevissthet, men snarere dens utvidelse og gjenoppdagelse av at den i sitt vesen alltid var det uendelige «havet» av Brahman. Det er avleggelsen av alle illusjoner (maya) og overskridelsen av alle dualiteter. Ulike åndelige disipliner og filosofiske skoler innen hinduismen tilbyr forskjellige, men innbyrdes forbundne veier (yogaer) til denne høyeste tilstanden av befrielse. De fire hovedveiene er: \n\n1.  **Jnana-yoga (kunnskapens vei):** Denne veien legger vekt på intellektuell skjelning og grundig studium av hellige tekster (Vedaene, Upanishadene) for å tilegne seg åndelig visdom (jnana) og erkjenne virkelighetens ikke-duale natur. Den innebærer dyp selvransakelse, meditasjon og filosofisk undring for å skille det evige (Atman/Brahman) fra det forgjengelige (maya).\n2.  **Bhakti-yoga (hengivenhetens vei):** For dem som har tilbøyelighet til emosjonelt og hengivent uttrykk, innebærer Bhakti-yoga å dyrke intens kjærlighet, overgivelse og urokkelig hengivenhet til en personlig gud (Ishta-Devata) i en hvilken som helst av dens former (for eksempel Vishnu, Shiva, Devi). Gjennom uselvisk tjeneste, sang (kirtan), bønn og ritualer søker den hengivne å gå opp i det guddommelige av ren kjærlighet.\n3.  **Karma-yoga (handlingens vei):** Denne veien retter seg mot å utføre sine plikter (dharma) og handlinger (karma) i verden uten tilknytning til frukten eller resultatet. Den lærer uselvisk tjeneste, å handle med hengivenhet og dyktighet, og å ofre alle handlinger til det guddommelige, og renser dermed egoet og bryter syklusen av karmisk opphopning.\n4.  **Raja-yoga (meditasjonens kongelige vei):** Raja-yoga, som ofte forbindes med Patanjalis Yoga-sutraer, er en systematisk tilnærming til å kontrollere sinn og sanser gjennom Ashtanga-yoga (åtte ledd). Dette inkluderer etiske restriksjoner (yamaene), plikter (niyamaene), stillinger (asanaene), pustekontroll (pranayama), tilbaketrekning av sansene (pratyahara), konsentrasjon (dharana), meditasjon (dhyana) og til slutt oppslukelse i høyere bevissthet (samadhi). \n\nNår man har oppnådd moksha, sies sjelen å eksistere i en tilstand av evig salighet, bevissthet og sannhet, ofte beskrevet som *sat-chit-ananda* (vær-bevissthet-salighet). Denne ubetingede tilstanden kjennetegnes av fullkommen fred, frihet fra all lidelse og en dyp følelse av enhet med det Absolutte. Den betyr det endelige opphøret av den tunge reisen gjennom samsara og en tilbakevending til sjelens iboende guddommelige natur.",
+      "keyTerms": [
+        "Moksha",
+        "Brahman",
+        "Atman",
+        "Jnana-yoga",
+        "Bhakti-yoga",
+        "Karma-yoga",
+        "Raja-yoga",
+        "Sat-chit-ananda",
+        "Samsara",
+        "Maya",
+        "Vedaene",
+        "Upanishadene",
+        "Ishta-Devata",
+        "Dharma",
+        "Patanjalis Yoga-sutraer",
+        "Ashtanga-yoga",
+        "Samadhi"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "hinduism-q5-1",
+          "type": "multipleChoice",
+          "question": "Hva er moksha i hinduismen?",
+          "options": [
+            "Evig lidelse",
+            "Befrielse fra gjenfødelse og erkjennelse av enhet med Brahman",
+            "Midlertidig paradis for gode gjerninger",
+            "Reinkarnasjon i en høyere dyreform"
+          ],
+          "correctAnswer": "Befrielse fra gjenfødelse og erkjennelse av enhet med Brahman",
+          "explanation": "Utenfor alle sykluser venter moksha, selve befrielsen, der den enkelte sjelen erkjenner sin sanne natur som identisk med Brahman."
+        },
+        {
+          "id": "hinduism-q5-2",
+          "type": "trueFalse",
+          "question": "Moksha regnes som utslettelsen av den enkelte sjelen.",
+          "correctAnswer": "false",
+          "explanation": "Moksha er ikke utslettelse, men utvidelse. Dråpen oppdager at den alltid var havet."
+        },
+        {
+          "id": "hinduism-q5-3",
+          "type": "multipleChoice",
+          "question": "Hvilken av disse er IKKE en av hovedveiene (yogaene) til moksha?",
+          "options": [
+            "Jnana-yoga (kunnskapens vei)",
+            "Bhakti-yoga (hengivenhetens vei)",
+            "Loka-yoga (materiell opphopningens vei)",
+            "Karma-yoga (handlingens vei)"
+          ],
+          "correctAnswer": "Loka-yoga (materiell opphopningens vei)",
+          "explanation": "Ulike veier fører til moksha: kunnskap (jnana), hengivenhet (bhakti), handling (karma) eller meditasjon (raja)."
+        },
+        {
+          "id": "hinduism-q5-4",
+          "type": "multipleChoice",
+          "question": "Hvilken tilstand oppnås ved moksha, beskrevet som «vær-bevissthet-salighet»?",
+          "options": [
+            "Dukkha",
+            "Samsara",
+            "Sat-chit-ananda",
+            "Nirvana"
+          ],
+          "correctAnswer": "Sat-chit-ananda",
+          "explanation": "Når den er oppnådd, slipper sjelen gjenfødelse for alltid og eksisterer i sat-chit-ananda: være, bevissthet, salighet."
+        },
+        {
+          "id": "hinduism-q5-5",
+          "type": "trueFalse",
+          "question": "Karma-yoga innebærer å utføre handlinger med tilknytning til resultatene.",
+          "correctAnswer": "false",
+          "explanation": "Karma-yoga (handlingens vei): Denne veien retter seg mot å utføre sine plikter (dharma) og handlinger (karma) i verden uten tilknytning til frukten eller resultatet."
+        },
+        {
+          "id": "hinduism-q5-6",
+          "type": "multipleChoice",
+          "question": "Hvilken yogavei legger vekt på intellektuell skjelning og studium av hellige tekster?",
+          "options": [
+            "Bhakti-yoga",
+            "Karma-yoga",
+            "Jnana-yoga",
+            "Raja-yoga"
+          ],
+          "correctAnswer": "Jnana-yoga",
+          "explanation": "Jnana-yoga (kunnskapens vei): Denne veien legger vekt på intellektuell skjelning og grundig studium av hellige tekster (Vedaene, Upanishadene) for å tilegne seg åndelig visdom."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-death-rituals",
+      "title": "Hinduistiske dødsritualer: å lede sjelens overgang",
+      "order": 6,
+      "content": "Hinduistiske dødsritualer (antyesti) er omfattende og dypt betydningsfulle seremonier som skal hjelpe den avdøde sjelen i overgangen fra den jordiske tilværelsen til sin neste bestemmelse, og som skal gi trøst og avslutning for de sørgende familiemedlemmene. Disse ritene har røtter i gamle skrifter som Vedaene og Puranaene, med regionale variasjoner over hele India. Det viktigste ritualet er kremering (agnisanskara), fordi ild regnes som et renselsesmiddel og et budskapsbærer til gudene. Liket legges på et likbål, vanligvis nær en elv, og den eldste sønnen tenner som regel bålet. Under kremeringen gjøres ofre som ghee (klaret smør), sandeltre og andre aromatiske stoffer. Troen er at kremering frigjør sjelen fra de fysiske båndene, hindrer den i å bli værende som et spøkelse (preta) og legger til rette for reisen. Etter kremeringen samles asken inn og senkes ofte i hellige elver, særlig Ganges, som regnes for å rense for synder og sikre et gunstig etterliv. Et avgjørende trekk ved riktene etter kremeringen er utførelsen av shraddha-seremoniene. Dette er riter som utføres med jevne mellomrom (for eksempel på den tiende og tretten dagen, månedlig og årlig) av gjenlevende familiemedlemmer, særlig mannlige etterkommere. Under shraddha ofres pindas (risballer blandet med sesamfrø og andre ingredienser) til forfedrene (pitrene). Ofrene skal gi næring til den avdødes subtile legeme under overgangen gjennom preta-tilstanden, og hjelpe den med å nå en høyere og mer utviklet tilstand som forfar i Pitru-loka (forfedrenes rike) eller legge til rette for en ny fødsel. Det er avgjørende at disse ritualene utføres riktig, fordi fravær eller feilaktig utførelse kan føre til at sjelen blir en rastløs preta, som ikke klarer å gå videre. Ritualene oppfyller ikke bare familiens plikter, men speiler også den hinduistiske forståelsen av at alt liv henger sammen, og av årsak og virkning som fortsetter også etter døden.",
+      "keyTerms": [
+        "Antyesti",
+        "Agnisanskara",
+        "Kremering",
+        "Shraddha",
+        "Pindas",
+        "Pitrene",
+        "Pitru-loka",
+        "Preta",
+        "Ganges",
+        "Vedaene",
+        "Puranaene"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "hinduism-q6-1",
+          "type": "multipleChoice",
+          "question": "Hva er den viktigste metoden for å behandle liket i hinduistiske dødsritualer?",
+          "options": [
+            "Begravelse",
+            "Balsamering",
+            "Kremering",
+            "Mumifisering"
+          ],
+          "correctAnswer": "Kremering",
+          "explanation": "Det viktigste ritualet er kremering (agnisanskara), fordi ild regnes som et renselsesmiddel og et budskapsbærer til gudene."
+        },
+        {
+          "id": "hinduism-q6-2",
+          "type": "trueFalse",
+          "question": "Hinduistiske dødsritualer er bare til for å sørge over den avdøde og har ingen innvirkning på sjelens reise.",
+          "correctAnswer": "false",
+          "explanation": "Hinduistiske dødsritualer (antyesti) er omfattende og dypt betydningsfulle seremonier som skal hjelpe den avdøde sjelen i overgangen til sin neste bestemmelse."
+        },
+        {
+          "id": "hinduism-q6-3",
+          "type": "multipleChoice",
+          "question": "Hva er «pindas» som ofres under shraddha-seremoniene?",
+          "options": [
+            "En slags blomst",
+            "Risballer blandet med sesamfrø og andre ingredienser",
+            "En form for hellig musikk",
+            "Klær til den døde"
+          ],
+          "correctAnswer": "Risballer blandet med sesamfrø og andre ingredienser",
+          "explanation": "Under shraddha ofres pindas (risballer blandet med sesamfrø og andre ingredienser) til forfedrene (pitrene)."
+        },
+        {
+          "id": "hinduism-q6-4",
+          "type": "trueFalse",
+          "question": "Kremering antas å hindre sjelen i å bli værende som et spøkelse (preta).",
+          "correctAnswer": "true",
+          "explanation": "Troen er at kremering frigjør sjelen fra de fysiske båndene, hindrer den i å bli værende som et spøkelse (preta) og legger til rette for reisen."
+        },
+        {
+          "id": "hinduism-q6-5",
+          "type": "multipleChoice",
+          "question": "Hvor senkes kremeringsasken vanligvis ifølge hinduistisk tradisjon?",
+          "options": [
+            "I havet",
+            "I hellige elver, særlig Ganges",
+            "I fjellsjøer",
+            "Den oppbevares hjemme"
+          ],
+          "correctAnswer": "I hellige elver, særlig Ganges",
+          "explanation": "Etter kremeringen samles asken inn og senkes ofte i hellige elver, særlig Ganges, som regnes for å rense for synder og sikre et gunstig etterliv."
+        },
+        {
+          "id": "hinduism-q6-6",
+          "type": "trueFalse",
+          "question": "Feilaktig utførelse av dødsritualer har ingen virkning på sjelens reise.",
+          "correctAnswer": "false",
+          "explanation": "Det er avgjørende at disse ritualene utføres riktig, fordi fravær eller feilaktig utførelse kan føre til at sjelen blir en rastløs preta, som ikke klarer å gå videre."
+        }
+      ]
+    },
+    {
+      "id": "hinduism-ancestors-pitru-loka",
+      "title": "Forfedrene og Pitru-loka: de avdødes rike",
+      "order": 7,
+      "content": "I hinduismen er forholdet til forfedrene, kjent som pitrene, høyt æret og utgjør en integrert del av kosmologien om etterlivet. Pitrene er ikke bare avdøde slektninger, men regnes som guddommeliggjorte vesener som bor i Pitru-loka, forfedrenes rike. Dette riket skiller seg fra Svarga (himmelen) og Naraka (helvete) og er et mellomliggende opphold for sjeler som har fullført sin jordiske tilværelse, men som ennå ikke har oppnådd moksha eller blitt gjenfødt med en gang. Sjeler går vanligvis inn i Pitru-loka etter at antyesti (begravelsesritene) og de første shraddha-seremoniene er fullført, og disse hjelper dem å komme forbi preta-tilstanden (de sultne spøkelsene). I Pitru-loka antas forfedrene å fortsette å eksistere, ofte i subtile legemer, mens de nyter frukten av sine gode gjerninger på jorden og venter på neste fødsel. De regnes som velvillige vesener som kan gi velsignelser til sine levende etterkommere. Omvendt kan det å forsømme riktig ærbødighet og utførelse av shraddha-ritualene føre til uro hos forfedrene, og dermed til ulykke for de levende i familien. Å utføre tarpan (å tilby vann med sesamfrø) og ulike shraddha-seremonier på bestemte tidspunkter (for eksempel under Pitru Paksha, en halvmåned viet forfedrene) er avgjørende. Disse ritualene antas å gi næring, fred og åndelig løft til pitrene, og å fremme deres velferd i Pitru-loka og hjelpe dem videre mot en høyere tilstand eller til slutt befrielse. Dette gjensidige forholdet mellom de levende og de døde understreker den dype troen på familiens kontinuitet utover den fysiske døden og den vedvarende innflytelsen fra tidligere generasjoner på nåtiden.",
+      "keyTerms": [
+        "Pitrene",
+        "Pitru-loka",
+        "Forfedre",
+        "Shraddha",
+        "Antyesti",
+        "Preta",
+        "Tarpan",
+        "Pitru Paksha",
+        "Subtilt legeme"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "hinduism-q7-1",
+          "type": "multipleChoice",
+          "question": "Hva er «pitrene» i hinduismen?",
+          "options": [
+            "Demoniske vesener",
+            "Guddommeliggjorte forfedre som bor i et forfedrerike",
+            "Nyfødte sjeler",
+            "Hinduistiske guder"
+          ],
+          "correctAnswer": "Guddommeliggjorte forfedre som bor i et forfedrerike",
+          "explanation": "Pitrene er ikke bare avdøde slektninger, men regnes som guddommeliggjorte vesener som bor i Pitru-loka, forfedrenes rike."
+        },
+        {
+          "id": "hinduism-q7-2",
+          "type": "trueFalse",
+          "question": "Pitru-loka regnes som det endelige bestemmelsesstedet for alle sjeler i hinduismen.",
+          "correctAnswer": "false",
+          "explanation": "Pitru-loka er et mellomliggende opphold for sjeler som har fullført sin jordiske tilværelse, men som ennå ikke har oppnådd moksha eller blitt gjenfødt med en gang."
+        },
+        {
+          "id": "hinduism-q7-3",
+          "type": "multipleChoice",
+          "question": "Hva er betydningen av å utføre shraddha-seremonier for forfedrene?",
+          "options": [
+            "Å straffe dem for synder de har begått",
+            "Å gi næring og åndelig løft, og hjelpe dem videre",
+            "Å vekke dem til live igjen",
+            "Å glemme dem helt"
+          ],
+          "correctAnswer": "Å gi næring og åndelig løft, og hjelpe dem videre",
+          "explanation": "Å utføre tarpan (å tilby vann med sesamfrø) og ulike shraddha-seremonier på bestemte tidspunkter (for eksempel under Pitru Paksha, en halvmåned viet forfedrene) er avgjørende. Disse ritualene antas å gi næring, fred og åndelig løft til pitrene, og å fremme deres velferd i Pitru-loka og hjelpe dem videre mot en høyere tilstand eller til slutt befrielse."
+        },
+        {
+          "id": "hinduism-q7-4",
+          "type": "trueFalse",
+          "question": "Å forsømme forfedrene kan føre til ulykke for familiemedlemmene som lever.",
+          "correctAnswer": "true",
+          "explanation": "Omvendt kan det å forsømme riktig ærbødighet og utførelse av shraddha-ritualene føre til uro hos forfedrene, og dermed til ulykke for de levende i familien."
+        },
+        {
+          "id": "hinduism-q7-5",
+          "type": "multipleChoice",
+          "question": "Hva er «Pitru Paksha» i hinduistisk tradisjon?",
+          "options": [
+            "En fest for barn",
+            "En halvmåned viet forfedrene",
+            "En høstfeiring",
+            "En nyttårsfeiring"
+          ],
+          "correctAnswer": "En halvmåned viet forfedrene",
+          "explanation": "Å utføre tarpan (å tilby vann med sesamfrø) og ulike shraddha-seremonier på bestemte tidspunkter (for eksempel under Pitru Paksha, en halvmåned viet forfedrene) er avgjørende."
+        },
+        {
+          "id": "hinduism-q7-6",
+          "type": "trueFalse",
+          "question": "Pitrene antas å ha fullført reisen sin og oppnådd endelig befrielse.",
+          "correctAnswer": "false",
+          "explanation": "Dette riket skiller seg fra Svarga (himmelen) og Naraka (helvete) og er et mellomliggende opphold for sjeler som ennå ikke har oppnådd moksha eller blitt gjenfødt med en gang."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "hinduism-mastery",
+    "title": "Hinduisme: mestringsprøve",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "hinduism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvem står for dommen over de døde sammen med regnskapsføreren Chitragupta i hinduismen?",
+        "options": [
+          "Indra",
+          "Brahma",
+          "Yama",
+          "Vishnu"
+        ],
+        "correctAnswer": "Yama",
+        "explanation": "Yama, det første dødelige vesenet som fant veien til etterlivet, står for de dødes dom sammen med regnskapsføreren Chitragupta."
+      },
+      {
+        "id": "hinduism-mt-q2",
+        "type": "trueFalse",
+        "question": "De hinduistiske helvetene (Naraka) er evige og uten slutt.",
+        "correctAnswer": "false",
+        "explanation": "De hinduistiske helvetene er midlertidige og varer bare til karmisk gjeld er betalt."
+      },
+      {
+        "id": "hinduism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hva er ifølge Bhagavad Gita den viktigste faktoren som avgjør gjenfødelse i hinduismen?",
+        "options": [
+          "Fysisk skjønnhet",
+          "Sosial status",
+          "Bevissthet i dødsøyeblikket",
+          "Mengden rikdom man har samlet"
+        ],
+        "correctAnswer": "Bevissthet i dødsøyeblikket",
+        "explanation": "Bhagavad Gita beskriver hvordan bevissthet i døden avgjør gjenfødelsen."
+      },
+      {
+        "id": "hinduism-mt-q4",
+        "type": "matching",
+        "question": "Koble det hinduistiske begrepet med beskrivelsen:",
+        "pairs": [
+          {
+            "left": "Samsara",
+            "right": "Syklusen av død og gjenfødelse"
+          },
+          {
+            "left": "Moksha",
+            "right": "Befrielse fra gjenfødelse"
+          },
+          {
+            "left": "Svarga",
+            "right": "Midlertidig paradis"
+          },
+          {
+            "left": "Naraka",
+            "right": "Midlertidige helveter"
+          }
+        ],
+        "correctAnswer": [
+          "Samsara",
+          "Syklusen av død og gjenfødelse",
+          "Moksha",
+          "Befrielse fra gjenfødelse",
+          "Svarga",
+          "Midlertidig paradis",
+          "Naraka",
+          "Midlertidige helveter"
+        ],
+        "explanation": "Dette er kjernebegreper i den hinduistiske troen på etterlivet."
+      },
+      {
+        "id": "hinduism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hva er hensikten med den tretten dager lange overgangsperioden som beskrives i Garuda Purana?",
+        "options": [
+          "At sjelen skal oppnå øyeblikkelig moksha",
+          "At sjelen skal bygge et subtilt legeme av ofrene",
+          "At sjelen skal dømmes med én gang av Yama",
+          "At sjelen skal gå inn i et evig paradis"
+        ],
+        "correctAnswer": "At sjelen skal bygge et subtilt legeme av ofrene",
+        "explanation": "Garuda Purana beskriver en tretten dager lang overgang der sjelen bygger et subtilt legeme av ofrene fra de etterlatte."
+      },
+      {
+        "id": "hinduism-mt-q6",
+        "type": "trueFalse",
+        "question": "Vaitarani-elven er lett å krysse for alle sjeler i Yamas domstol.",
+        "correctAnswer": "false",
+        "explanation": "Sjeler krysser Vaitarani-elven lett hvis de er dydige, men sliter seg gjennom blod og puss hvis de er syndige."
+      },
+      {
+        "id": "hinduism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hvilken av disse er IKKE en av hovedveiene (yogaene) til moksha?",
+        "options": [
+          "Jnana-yoga",
+          "Bhakti-yoga",
+          "Raja-yoga",
+          "Roga-yoga"
+        ],
+        "correctAnswer": "Roga-yoga",
+        "explanation": "De fire hovedveiene til moksha er Jnana-, Bhakti-, Karma- og Raja-yoga."
+      },
+      {
+        "id": "hinduism-mt-q8",
+        "type": "multipleChoice",
+        "question": "Hvilken tilstand beskrives som «vær-bevissthet-salighet» ved oppnåelse av moksha?",
+        "options": [
+          "Dukkha",
+          "Samsara",
+          "Sat-chit-ananda",
+          "Nirvana"
+        ],
+        "correctAnswer": "Sat-chit-ananda",
+        "explanation": "Når moksha er oppnådd, slipper sjelen gjenfødelse for alltid og eksisterer i sat-chit-ananda: være, bevissthet, salighet."
+      },
+      {
+        "id": "hinduism-mt-q9",
+        "type": "trueFalse",
+        "question": "Pretaenes (de sultne spøkelsenes) lidelse kan ikke lindres av noen ritualer utført av de levende.",
+        "correctAnswer": "false",
+        "explanation": "Lidelsen til pretaene kan noen ganger lindres gjennom bestemte ritualer utført av de levende, for eksempel ved å tilby vann, mat eller veldedige gjerninger."
+      },
+      {
+        "id": "hinduism-mt-q10",
+        "type": "multipleChoice",
+        "question": "Hva ofres vanligvis som pindas under shraddha-seremoniene?",
+        "options": [
+          "Blomster",
+          "Risballer",
+          "Røkelsespinner",
+          "Lys"
+        ],
+        "correctAnswer": "Risballer",
+        "explanation": "Under shraddha ofres pindas (risballer blandet med sesamfrø og andre ingredienser) til forfedrene (pitrene)."
+      }
+    ]
+  }
+}

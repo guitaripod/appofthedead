@@ -1,0 +1,730 @@
+{
+  "id": "greek-underworld",
+  "name": "Enfers grecs",
+  "description": "Parcourez les ombres des Enfers grecs, gouvernés par Hadès, traversez le Styx, affrontez Cerbère et découvrez les différents royaumes, des prairies d'Asphodèle à l'Élysion et au Tartare.",
+  "icon": "owl",
+  "color": "#6A0DAD",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "greek-intro",
+      "title": "Enfers grecs : le voyage inévitable vers le royaume d'Hadès",
+      "order": 1,
+      "content": "La mythologie grecque présentait l'au-delà non comme un lieu de jugement au sens abrahamique, mais comme un royaume d'ombres inévitable, où toutes les âmes, quelles que soient leurs actions terrestres, devenaient des ombres pâles et sans consistance de ce qu'elles avaient été. La transition de la vie à la mort était amorcée par Thanatos, personnification de la mort, souvent représentée comme un jeune homme ailé et doux, frère d'Hypnos (le Sommeil). Son rôle était de trancher le « cordon d'argent » qui attachait l'âme au corps physique, un acte paisible pour la plupart. Cependant, pour les guerriers tombés de mort violente sur le champ de bataille, une escorte bien plus brutale les attendait : les Kères. Il s'agissait d'esprits redoutables et sombres, représentés avec des serres et des ailes ensanglantées, qui se délectaient de la mort violente et se repaissaient avidement du sang des mourants, entraînant avec brutalité leurs âmes vers le domaine d'Hadès. Une fois séparée du corps, l'âme, ou « psyché », était ensuite guidée par Hermès Psychopompe, le « guide des âmes ». En messager divin, Hermès descendait dans le monde mortel pour conduire le défunt par les sentiers sinueux et les entrées cachées menant aux rives du fleuve Styx, frontière infranchissable entre le monde des vivants et le vaste royaume sombre et silencieux des morts. Cette première étape du voyage soulignait le caractère universel de la mort : nul mortel, héros ou gens du commun, n'échappait à l'entrée dans le domaine d'Hadès.",
+      "keyTerms": [
+        "Hadès",
+        "Thanatos",
+        "Kères",
+        "Hermès Psychopompe",
+        "Fleuve Styx",
+        "Psyché",
+        "Cordon d'argent",
+        "Hypnos"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q1-1",
+          "type": "multipleChoice",
+          "question": "Quel était le rôle de Thanatos ?",
+          "options": [
+            "Guider les âmes",
+            "Trancher le cordon d'argent de l'âme",
+            "Tourmenter les morts",
+            "Garder les portes d'Hadès"
+          ],
+          "correctAnswer": "Trancher le cordon d'argent de l'âme",
+          "explanation": "La mort commençait avec Thanatos, frère doux du Sommeil, qui tranchait le cordon d'argent de l'âme."
+        },
+        {
+          "id": "greek-q1-2",
+          "type": "trueFalse",
+          "question": "L'au-delà grec était un royaume vivant et coloré.",
+          "correctAnswer": "false",
+          "explanation": "La mythologie grecque peignait l'au-delà dans des teintes grises, un royaume d'ombres où héros et lâches devenaient des ombres pâles de ce qu'ils avaient été."
+        },
+        {
+          "id": "greek-q1-3",
+          "type": "multipleChoice",
+          "question": "Qui était chargé de conduire les défunts jusqu'au fleuve Styx ?",
+          "options": [
+            "Thanatos",
+            "Charon",
+            "Hermès Psychopompe",
+            "Cerbère"
+          ],
+          "correctAnswer": "Hermès Psychopompe",
+          "explanation": "Hermès Psychopompe conduisait ensuite le défunt jusqu'aux rives du fleuve Styx, la frontière entre le monde des vivants et celui des morts."
+        },
+        {
+          "id": "greek-q1-4",
+          "type": "trueFalse",
+          "question": "Les Kères étaient des esprits doux qui guidaient toutes les âmes vers Hadès.",
+          "correctAnswer": "false",
+          "explanation": "Pour les guerriers, la mort violente pouvait attirer les Kères, des esprits sombres qui se nourrissaient de sang et entraînaient les âmes vers Hadès."
+        },
+        {
+          "id": "greek-q1-5",
+          "type": "multipleChoice",
+          "question": "Quel était le mot grec désignant l'âme ?",
+          "options": [
+            "Eidôlon",
+            "Psyché",
+            "Pneuma",
+            "Sôma"
+          ],
+          "correctAnswer": "Psyché",
+          "explanation": "Une fois séparée du corps, l'âme, ou « psyché », était ensuite guidée par Hermès Psychopompe."
+        },
+        {
+          "id": "greek-q1-6",
+          "type": "trueFalse",
+          "question": "Thanatos et Hypnos étaient frères dans la mythologie grecque.",
+          "correctAnswer": "true",
+          "explanation": "Thanatos, personnification de la mort, souvent représenté comme un jeune homme ailé et doux, était le frère d'Hypnos (le Sommeil)."
+        }
+      ]
+    },
+    {
+      "id": "greek-rivers-charon",
+      "title": "Les fleuves des Enfers et l'obole de Charon",
+      "order": 2,
+      "content": "La géographie complexe des Enfers était structurée par cinq fleuves mystiques, chacun doté de propriétés et d'une signification propres. Le plus célèbre était le fleuve Styx, dont le nom signifie littéralement « haine », un torrent sombre et tourbillonnant qui formait la principale frontière du royaume d'Hadès. Si sacré et inviolable était ce fleuve que les dieux olympiens eux-mêmes prêtaient leurs serments les plus indéfectibles sur ses eaux, et qu'un parjure entraînait des conséquences redoutables. De l'autre côté du Styx, ou dans certains récits, de son affluent l'Achéron (le « fleuve de la douleur »), se trouvait le domaine de Charon, le sinistre et antique passeur. Avec sa longue barbe hirsute et sa cape en lambeaux, Charon était l'unique pilote des âmes. Son service avait toutefois un prix strict : une « obole », une simple pièce, placée sur les yeux ou dans la bouche du défunt lors des rites funéraires. Cette coutume funéraire était cruciale, car les âmes malheureuses qui arrivaient sur les rives sans le paiement requis étaient condamnées à errer sur ces berges désolées pendant cent années éprouvantes, aspirant sans fin à la traversée, un sort véritablement atroce. D'autres fleuves essentiels existaient : le Léthé, le « fleuve de l'oubli », dont les eaux, si on les buvait, effaçaient à jamais tous les souvenirs de la vie mortelle, offrant une paix mélancolique à certaines ombres. Le Phlégéthon, le « fleuve de feu », brillait de flammes en fusion et se jetait directement dans l'abîme le plus profond du Tartare, formant une frontière ardente. Enfin, le Cocyte, le « fleuve des lamentations », était dit formé des larmes et des gémissements incessants des damnés et des âmes affligées condamnées à ses rives, ajoutant à la morosité qui régnait partout aux Enfers.",
+      "keyTerms": [
+        "Styx",
+        "Achéron",
+        "Léthé",
+        "Phlégéthon",
+        "Cocyte",
+        "Charon",
+        "Obole",
+        "Serment",
+        "Rite funéraire"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q2-1",
+          "type": "multipleChoice",
+          "question": "À quoi servait le fleuve Léthé ?",
+          "options": [
+            "À brûler les âmes",
+            "À effacer les souvenirs mortels",
+            "À transporter les âmes d'une rive à l'autre",
+            "À offrir des eaux guérisseuses"
+          ],
+          "correctAnswer": "À effacer les souvenirs mortels",
+          "explanation": "Le Léthé est le fleuve de l'oubli, qui efface les souvenirs mortels."
+        },
+        {
+          "id": "greek-q2-2",
+          "type": "trueFalse",
+          "question": "Charon acceptait n'importe quelle forme de paiement pour la traversée.",
+          "correctAnswer": "false",
+          "explanation": "Charon exigeait son obole, une pièce pour la traversée."
+        },
+        {
+          "id": "greek-q2-3",
+          "type": "multipleChoice",
+          "question": "Quel fleuve les dieux utilisaient-ils pour prêter des serments indéfectibles ?",
+          "options": [
+            "L'Achéron",
+            "Le Léthé",
+            "Le Phlégéthon",
+            "Le Styx"
+          ],
+          "correctAnswer": "Le Styx",
+          "explanation": "Le Styx (la haine), sur lequel les dieux prêtaient des serments indéfectibles."
+        },
+        {
+          "id": "greek-q2-4",
+          "type": "trueFalse",
+          "question": "Les âmes sans obole obtenaient le passage immédiatement après une courte attente.",
+          "correctAnswer": "false",
+          "explanation": "Ceux qui n'avaient pas payé erraient sur les rives pendant cent ans, ce qui explique pourquoi les Grecs plaçaient des pièces sur les yeux ou dans la bouche de leurs morts."
+        },
+        {
+          "id": "greek-q2-5",
+          "type": "multipleChoice",
+          "question": "Quel fleuve était appelé le « fleuve de feu » ?",
+          "options": [
+            "Le Styx",
+            "Le Cocyte",
+            "Le Phlégéthon",
+            "Le Léthé"
+          ],
+          "correctAnswer": "Le Phlégéthon",
+          "explanation": "Le Phlégéthon, le « fleuve de feu », brillait de flammes en fusion et se jetait directement dans l'abîme le plus profond du Tartare."
+        },
+        {
+          "id": "greek-q2-6",
+          "type": "trueFalse",
+          "question": "Le fleuve Cocyte était formé par les larmes des damnés.",
+          "correctAnswer": "true",
+          "explanation": "Enfin, le Cocyte, le « fleuve des lamentations », était dit formé des larmes et des gémissements incessants des damnés et des âmes affligées condamnées à ses rives."
+        }
+      ]
+    },
+    {
+      "id": "greek-cerberus",
+      "title": "Cerbère : le gardien inflexible des portes",
+      "order": 3,
+      "content": "Au-delà des fleuves et du péage du passeur, sur le seuil même des Enfers, se tenait le redoutable gardien : Cerbère. Ce chien monstrueux à trois têtes, fils des terrifiants géants Typhon et Échidna (qui engendrèrent aussi l'Hydre de Lerne et la Chimère), était le fidèle et effroyable chien de garde d'Hadès. La fonction première de Cerbère n'était pas d'empêcher l'entrée des âmes nouvelles, car la mort était un voyage inévitable pour tous les mortels. Sa tâche immense consistait plutôt à faire en sorte qu'aucune âme, une fois admise, ne s'échappe jamais vers la terre des vivants, et, inversement, à empêcher tout mortel vivant de pénétrer sans permission dans le domaine sacré des morts. Ses trois têtes n'étaient pas un simple attribut effrayant : chacune possédait une capacité distincte, lui permettant de percevoir simultanément le passé, le présent et l'avenir. Cette vigilance omnisciente rendait toute tromperie absolument impossible, car aucune ruse ni aucun déguisement ne pouvait échapper à sa perception. Si peu osaient même approcher de son antre, un nombre encore plus réduit de héros vivants parvint à le contourner. Des figures légendaires comme Orphée, dont la musique enchanteresse pouvait apaiser les bêtes les plus sauvages, réussirent à charmer Cerbère et à le plonger dans un sommeil passager. Héraclès, lors de son douzième et dernier labeur, affronta directement le chien, le maîtrisa par pure force brute et le traîna un temps jusqu'à la surface comme preuve de son exploit héroïque. Ces rares exceptions ne firent que souligner la puissance écrasante de Cerbère et son inébranlable détermination à remplir sa garde, consolidant sa réputation d'obstacle ultime à toute tentative de revenir des bras de la mort.",
+      "keyTerms": [
+        "Cerbère",
+        "Chien à trois têtes",
+        "Orphée",
+        "Héraclès",
+        "Typhon",
+        "Échidna",
+        "Gardien",
+        "Prévention des évasions"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q3-1",
+          "type": "multipleChoice",
+          "question": "Quelle était la fonction principale de Cerbère ?",
+          "options": [
+            "Guider les âmes vers Hadès",
+            "Empêcher les âmes de s'échapper des Enfers",
+            "Juger les morts",
+            "Transporter les âmes à travers le fleuve"
+          ],
+          "correctAnswer": "Empêcher les âmes de s'échapper des Enfers",
+          "explanation": "Cerbère, le chien à trois têtes, gardait les portes, non pour empêcher les âmes d'entrer, mais pour empêcher leur évasion."
+        },
+        {
+          "id": "greek-q3-2",
+          "type": "trueFalse",
+          "question": "Cerbère était facilement trompé par les mortels.",
+          "correctAnswer": "false",
+          "explanation": "Chaque tête voyait le passé, le présent et l'avenir, ce qui rendait toute tromperie impossible pour Cerbère."
+        },
+        {
+          "id": "greek-q3-3",
+          "type": "multipleChoice",
+          "question": "Qui étaient les parents de Cerbère ?",
+          "options": [
+            "Hadès et Perséphone",
+            "Zeus et Héra",
+            "Typhon et Échidna",
+            "Cronos et Rhéa"
+          ],
+          "correctAnswer": "Typhon et Échidna",
+          "explanation": "Ce chien monstrueux à trois têtes était le fils des terrifiants géants Typhon et Échidna."
+        },
+        {
+          "id": "greek-q3-4",
+          "type": "trueFalse",
+          "question": "Le rôle principal de Cerbère était d'empêcher les nouvelles âmes d'entrer aux Enfers.",
+          "correctAnswer": "false",
+          "explanation": "La fonction première de Cerbère n'était pas d'empêcher l'entrée des âmes nouvelles… Sa tâche immense consistait plutôt à faire en sorte qu'aucune âme, une fois admise, ne s'échappe jamais."
+        },
+        {
+          "id": "greek-q3-5",
+          "type": "multipleChoice",
+          "question": "Comment Héraclès est-il venu à bout de Cerbère lors de son douzième labeur ?",
+          "options": [
+            "Avec une musique enchanteresse",
+            "Avec une potion magique",
+            "Par pure force brute",
+            "Grâce à de habiles déguisements"
+          ],
+          "correctAnswer": "Par pure force brute",
+          "explanation": "Héraclès, lors de son douzième et dernier labeur, affronta le chien directement et le maîtrisa par pure force brute."
+        },
+        {
+          "id": "greek-q3-6",
+          "type": "trueFalse",
+          "question": "Les trois têtes de Cerbère pouvaient voir le passé, le présent et l'avenir simultanément.",
+          "correctAnswer": "true",
+          "explanation": "Ses trois têtes n'étaient pas un simple attribut effrayant : chacune possédait une capacité distincte, lui permettant de percevoir simultanément le passé, le présent et l'avenir."
+        }
+      ]
+    },
+    {
+      "id": "greek-erebus-asphodel",
+      "title": "L'Érèbe et les ternes prairies d'Asphodèle",
+      "order": 4,
+      "content": "Une fois Cerbère franchi, les âmes entraient dans la vaste région de l'Érèbe, souvent considérée comme l'antichambre ou le vestibule des Enfers. Ce royaume sombre et faiblement éclairé était celui où les morts nouvellement arrivés attendaient le jugement des trois juges infernaux : Minos, Rhadamanthe et Éaque, fils de Zeus, qui délibéraient sur leur vie terrestre. Au-delà du jugement, l'Érèbe servait aussi de demeure mélancolique à certaines catégories d'âmes ayant connu une fin prématurée ou injuste, errant pour toujours dans un crépuscule morne. On y trouvait les nourrissons arrachés avant leur heure, les suicidés qui avaient mis fin à leurs jours par défi, et les personnes exécutées injustement, dont le destin avait été tragiquement interrompu. Le paysage dominant pour la majorité des âmes était l'immense prairie d'Asphodèle, une plaine démesurément vaste et sans relief, couverte de fleurs d'asphodèle, pâles et spectrales. Là, les âmes ordinaires, ni exceptionnellement vertueuses ni odieusement mauvaises, erraient sans but. Elles existaient comme des échos faibles et apathiques de ce qu'elles avaient été, dépourvues d'émotion forte et de personnalité distincte, condamnées à une éternité de monotonie grise. Leur existence était un oubli perpétuel et une tristesse silencieuse, en contraste frappant avec la vie vibrante qu'elles avaient connue. Le héros Ulysse, lors de son voyage aux Enfers dans l'Odyssée d'Homère, rencontra ces pitoyables ombres. Pour leur parler et obtenir des prophéties, il dut accomplir un sacrifice rituel, permettant aux ombres de boire le sang de l'offrande. Cet acte rendit brièvement leurs souvenirs aux ombres et leur permit de parler avec un semblant de ce qu'elles avaient été, soulignant la profonde perte d'identité et de vitalité qui régnait en ce lieu.",
+      "keyTerms": [
+        "Érèbe",
+        "Prairies d'Asphodèle",
+        "Ulysse",
+        "Ombres",
+        "Minos",
+        "Rhadamanthe",
+        "Éaque",
+        "Jugement",
+        "Mort prématurée",
+        "Monotonie"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q4-1",
+          "type": "multipleChoice",
+          "question": "Qui demeurait dans l'Érèbe ?",
+          "options": [
+            "Seulement les héros",
+            "Seulement les méchants",
+            "Ceux qui sont morts avant leur heure",
+            "Les dieux"
+          ],
+          "correctAnswer": "Ceux qui sont morts avant leur heure",
+          "explanation": "Y demeuraient ceux qui étaient morts avant leur heure : nourrissons, suicidés, personnes exécutées injustement."
+        },
+        {
+          "id": "greek-q4-2",
+          "type": "trueFalse",
+          "question": "Les prairies d'Asphodèle étaient un paradis resplendissant.",
+          "correctAnswer": "false",
+          "explanation": "Les âmes y existaient comme des échos affaiblis, passant l'éternité dans une monotonie grise."
+        },
+        {
+          "id": "greek-q4-3",
+          "type": "multipleChoice",
+          "question": "Que devaient boire les ombres des prairies d'Asphodèle pour retrouver les sensations de la vie ?",
+          "options": [
+            "De l'eau du fleuve Léthé",
+            "Le nectar des dieux",
+            "Du sang de sacrifice",
+            "Du vin"
+          ],
+          "correctAnswer": "Du sang de sacrifice",
+          "explanation": "Lorsque Ulysse vint leur rendre visite, ces ombres burent avidement du sang de sacrifice pour retrouver brièvement les sensations de la vie."
+        },
+        {
+          "id": "greek-q4-4",
+          "type": "trueFalse",
+          "question": "L'Érèbe était considéré comme la destination finale de toutes les âmes.",
+          "correctAnswer": "false",
+          "explanation": "L'Érèbe servait de vestibule où les âmes attendaient le jugement."
+        },
+        {
+          "id": "greek-q4-5",
+          "type": "multipleChoice",
+          "question": "Qui étaient les trois juges infernaux des morts ?",
+          "options": [
+            "Zeus, Poséidon et Hadès",
+            "Minos, Rhadamanthe et Éaque",
+            "Thanatos, Hypnos et Morphée",
+            "Clotho, Lachésis et Atropos"
+          ],
+          "correctAnswer": "Minos, Rhadamanthe et Éaque",
+          "explanation": "Ce royaume sombre était celui où les morts attendaient le jugement des trois juges infernaux : Minos, Rhadamanthe et Éaque, fils de Zeus."
+        },
+        {
+          "id": "greek-q4-6",
+          "type": "trueFalse",
+          "question": "Les ombres des prairies d'Asphodèle conservaient toute leur personnalité et leurs émotions.",
+          "correctAnswer": "false",
+          "explanation": "Elles existaient comme des échos faibles et apathiques de ce qu'elles avaient été, dépourvues d'émotion forte et de personnalité distincte, condamnées à une éternité de monotonie grise."
+        }
+      ]
+    },
+    {
+      "id": "greek-elysium-tartarus",
+      "title": "Élysion et Tartare : les royaumes de la récompense et du châtiment",
+      "order": 5,
+      "content": "Si les prairies d'Asphodèle accueillaient la grande majorité des âmes, les Enfers grecs comprenaient aussi des royaumes de récompense et de châtiment bien distincts. L'Élysion, aussi appelé les Champs Élysées, était un paradis bienheureux réservé aux héros, aux êtres exceptionnellement vertueux et à ceux que favorisaient les dieux. C'était un royaume de printemps éternel, baigné d'une lumière douce, où les âmes goûtaient des plaisirs sans fin : festins, musique, jeux athlétiques et repos paisible. Certains mythes plaçaient l'Élysion à l'extrême ouest de la terre, paradis lointain effleuré par le soleil couchant, tandis que d'autres le situaient au plus profond des Enfers, lumineux contraste avec l'obscurité environnante. Pour les bienheureux et ceux qui étaient nés trois fois, un destin plus exalté encore les attendait : les îles des Bienheureux. C'étaient des îles idylliques, loin des souffrances des mortels, où ces âmes d'exception régnaient sur leur propre paradis parfait, dans une existence d'une tranquillité et d'une joie sans égales. À l'opposé de l'Élysion se trouvait le Tartare, l'abîme le plus profond et le plus sombre des Enfers, qui plongeait bien plus bas sous la terre qu'Hadès lui-même. Ce gouffre servait de prison redoutable, principalement pour les Titans vaincus, ces divinités primordiales qui avaient combattu les Olympiens, et pour les âmes mortelles les plus abominables et les plus impies. Les châtiments infligés au Tartare étaient éternels et adaptés précisément aux crimes commis, reflétant un profond sens de l'ironie cosmique. Parmi les habitants les plus tristement célèbres, Tantale, à jamais tourmenté par une faim et une soif inextinguibles, la nourriture et l'eau restant sans cesse hors de sa portée. Sisyphe fut condamné à la tâche sans fin de pousser un immense rocher vers le sommet d'une colline, pour le voir retomber juste avant d'atteindre le faîte. Ixion, qui avait osé convoiter Héra, fut lié à une roue de feu tournant perpétuellement, brûlant et tournoyant sans fin. Ces tourments emblématiques servaient d'avertissements sévères contre la démesure et l'impiété, illustrant les conséquences graves et éternelles de la défiance envers l'ordre divin.",
+      "keyTerms": [
+        "Élysion",
+        "Îles des Bienheureux",
+        "Tartare",
+        "Tantale",
+        "Sisyphe",
+        "Ixion",
+        "Vertueux",
+        "Titans",
+        "Ironie cosmique",
+        "Châtiment éternel"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "greek-q5-1",
+          "type": "multipleChoice",
+          "question": "Qui était accueilli à l'Élysion ?",
+          "options": [
+            "Seulement les méchants",
+            "Les âmes ordinaires",
+            "Les héros et les vertueux",
+            "Les Titans"
+          ],
+          "correctAnswer": "Les héros et les vertueux",
+          "explanation": "L'Élysion, ou les Champs Élysées, accueillait les héros et les vertueux."
+        },
+        {
+          "id": "greek-q5-2",
+          "type": "trueFalse",
+          "question": "Le Tartare était un lieu de purification temporaire.",
+          "correctAnswer": "false",
+          "explanation": "Le Tartare était une prison pour les Titans et les âmes les plus mauvaises, où les tourments étaient éternels."
+        },
+        {
+          "id": "greek-q5-3",
+          "type": "multipleChoice",
+          "question": "Quel personnage était condamné à pousser éternellement un rocher vers le sommet dans le Tartare ?",
+          "options": [
+            "Tantale",
+            "Ixion",
+            "Sisyphe",
+            "Orphée"
+          ],
+          "correctAnswer": "Sisyphe",
+          "explanation": "Sisyphe fut condamné à pousser son rocher éternellement."
+        },
+        {
+          "id": "greek-q5-4",
+          "type": "multipleChoice",
+          "question": "Quel était l'environnement caractéristique de l'Élysion ?",
+          "options": [
+            "Brûlant et désolé",
+            "Obscurité et silence éternels",
+            "Printemps éternel avec jeux et musique",
+            "Un labyrinthe de couloirs sans fin"
+          ],
+          "correctAnswer": "Printemps éternel avec jeux et musique",
+          "explanation": "L'Élysion, ou les Champs Élysées, accueillait les héros et les vertueux, dans un printemps éternel avec jeux, festins et musique."
+        },
+        {
+          "id": "greek-q5-5",
+          "type": "trueFalse",
+          "question": "Les îles des Bienheureux étaient une récompense moindre que l'Élysion.",
+          "correctAnswer": "false",
+          "explanation": "Les plus bienheureux pouvaient atteindre les îles des Bienheureux, où ils régnaient sur leur propre paradis insulaire."
+        },
+        {
+          "id": "greek-q5-6",
+          "type": "trueFalse",
+          "question": "Le châtiment de Tantale consistait en une faim et une soif éternelles, avec la nourriture et l'eau juste hors de sa portée.",
+          "correctAnswer": "true",
+          "explanation": "Parmi les habitants les plus tristement célèbres, Tantale, à jamais tourmenté par une faim et une soif inextinguibles, la nourriture et l'eau restant hors de sa portée."
+        }
+      ]
+    },
+    {
+      "id": "greek-hades-persephone",
+      "title": "Hadès et Perséphone : les souverains des Enfers",
+      "order": 6,
+      "content": "Les Enfers grecs étaient fermement placés sous la domination d'Hadès, le roi des morts, solennel et inflexible, et de son énigmatique reine, Perséphone. Hadès, l'un des trois grands frères olympiens (avec Zeus et Poséidon), tira la paille la plus courte lors du partage du cosmos et reçut en partage le royaume invisible. C'était une divinité austère et intransigeante, qui quittait rarement son sombre royaume et se souciait davantage de maintenir l'ordre parmi les morts que d'intervenir dans la vie des vivants. Son nom même devint synonyme de son royaume. Perséphone, fille radieuse de Déméter (déesse des moissons), fut enlevée par Hadès et devint finalement sa reine. Son retour annuel à la surface, pour retrouver sa mère, symbolisait le cycle des saisons et le renouveau agricole. En tant que reine, Perséphone détenait une autorité considérable dans les Enfers ; les mortels l'invoquaient souvent aux côtés d'Hadès et exerçait son pouvoir sur les ombres, accueillant parfois des requêtes pour le retour des morts, comme le montre le mythe d'Orphée. Leur union, née d'un enlèvement, s'affermit finalement en un puissant partenariat gouvernant le paysage spirituel complexe et vaste des morts. Leur règne garantissait le respect des lois immuables de la mort, un principe central de la cosmologie grecque.",
+      "keyTerms": [
+        "Hadès",
+        "Perséphone",
+        "Roi des morts",
+        "Reine des Enfers",
+        "Déméter",
+        "Enlèvement",
+        "Partage du cosmos",
+        "Immuabilité de la mort"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q6-1",
+          "type": "multipleChoice",
+          "question": "Qui était le roi des morts dans la mythologie grecque ?",
+          "options": [
+            "Zeus",
+            "Poséidon",
+            "Hadès",
+            "Thanatos"
+          ],
+          "correctAnswer": "Hadès",
+          "explanation": "Les Enfers grecs étaient fermement placés sous la domination d'Hadès, le roi des morts, solennel et inflexible."
+        },
+        {
+          "id": "greek-q6-2",
+          "type": "trueFalse",
+          "question": "Perséphone n'avait aucune autorité dans les Enfers.",
+          "correctAnswer": "false",
+          "explanation": "En tant que reine, Perséphone détenait une autorité considérable dans les Enfers ; elle était souvent invoquée aux côtés d'Hadès et exerçait son pouvoir sur les ombres, accueillant parfois des requêtes pour le retour des morts."
+        },
+        {
+          "id": "greek-q6-3",
+          "type": "multipleChoice",
+          "question": "Que symbolisait le retour annuel de Perséphone à la surface ?",
+          "options": [
+            "L'arrivée de l'hiver",
+            "La fin de toute vie",
+            "Le cycle des saisons et le renouveau agricole",
+            "La victoire des dieux sur les Titans"
+          ],
+          "correctAnswer": "Le cycle des saisons et le renouveau agricole",
+          "explanation": "Son retour annuel à la surface, pour retrouver sa mère, symbolisait le cycle des saisons et le renouveau agricole."
+        },
+        {
+          "id": "greek-q6-4",
+          "type": "trueFalse",
+          "question": "Hadès quittait fréquemment les Enfers pour intervenir dans la vie des vivants.",
+          "correctAnswer": "false",
+          "explanation": "C'était une divinité austère, qui quittait rarement son sombre royaume et se souciait davantage de maintenir l'ordre parmi les morts que d'intervenir dans la vie des vivants."
+        },
+        {
+          "id": "greek-q6-5",
+          "type": "multipleChoice",
+          "question": "Quels étaient les frères d'Hadès lors du partage du cosmos ?",
+          "options": [
+            "Apollon et Artémis",
+            "Zeus et Poséidon",
+            "Arès et Héphaïstos",
+            "Hermès et Dionysos"
+          ],
+          "correctAnswer": "Zeus et Poséidon",
+          "explanation": "Hadès, l'un des trois grands frères olympiens (avec Zeus et Poséidon), tira la paille la plus courte lors du partage du cosmos."
+        },
+        {
+          "id": "greek-q6-6",
+          "type": "trueFalse",
+          "question": "Perséphone était la fille de Déméter, déesse des moissons.",
+          "correctAnswer": "true",
+          "explanation": "Perséphone, fille radieuse de Déméter (déesse des moissons), fut enlevée par Hadès et devint finalement sa reine."
+        }
+      ]
+    },
+    {
+      "id": "greek-return",
+      "title": "Retours de mortels : défier les lois de la mort (brièvement)",
+      "order": 7,
+      "content": "Malgré les redoutables gardiens des Enfers et leurs lois immuables, la mythologie grecque regorge de récits de mortels audacieux qui, contre toute attente, parvinrent à descendre dans le royaume des morts et, fait remarquable, à en revenir. Ces voyages étaient toutefois semés d'embûches et se soldaient souvent par une réussite douce-amère ou un échec tragique, servant d'avertissements puissants sur l'inviolabilité du domaine de la mort. L'un des récits les plus poignants est celui d'Orphée, le musicien légendaire. Dévasté par la mort de son épouse bien-aimée, Eurydice, mordue par un serpent, Orphée entreprit courageusement le voyage vers les Enfers. Sa lyre, jouée avec une habileté et une tristesse sans égales, toucha même les cœurs inflexibles d'Hadès et de Perséphone. Ému par sa musique, le couple accepta de libérer Eurydice à une condition stricte : en remontant des Enfers, Orphée ne devait pas se retourner vers son épouse avant qu'ils aient tous deux atteint la lumière du monde d'en haut. Dans un moment de doute et de peur angoissante, alors qu'il atteignait déjà le seuil du monde des vivants, Orphée se retourna, et Eurydice fut aussitôt arrachée à lui, condamnée à demeurer à jamais parmi les ombres. Cette issue tragique souligna avec force que les lois de la mort, une fois invoquées, ne pouvaient être pleinement défaites ni bafouées sans de graves conséquences. Un autre héros défia brièvement la mort : Héraclès, qui, lors de son douzième labeur, devait ramener Cerbère à la surface du monde. Il réussit grâce à sa force brute et à la faveur divine, mais il rendit promptement la bête. Ces récits, tout en démontrant les capacités extraordinaires des héros, renforçaient en définitive la finalité profonde de la mort dans la vision grecque du monde, en soulignant que même l'intervention divine s'accompagnait souvent d'un prix lourd ou de conditions strictes.",
+      "keyTerms": [
+        "Orphée",
+        "Eurydice",
+        "Hadès",
+        "Perséphone",
+        "Lois des Enfers",
+        "Héraclès",
+        "Récit d'avertissement",
+        "Finalité de la mort"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "greek-q7-1",
+          "type": "multipleChoice",
+          "question": "Quelle était la condition de la libération d'Eurydice des Enfers ?",
+          "options": [
+            "Orphée ne devait plus jamais parler",
+            "Orphée ne devait pas se retourner en remontant",
+            "Orphée devait sacrifier un dieu",
+            "Orphée devait vaincre Hadès en combat"
+          ],
+          "correctAnswer": "Orphée ne devait pas se retourner en remontant",
+          "explanation": "Ils acceptèrent de la libérer à une seule condition : il ne devait pas se retourner en remontant."
+        },
+        {
+          "id": "greek-q7-2",
+          "type": "trueFalse",
+          "question": "Orphée parvint à ramener Eurydice des Enfers.",
+          "correctAnswer": "false",
+          "explanation": "Son doute au seuil condamna son épouse à demeurer à jamais parmi les ombres."
+        },
+        {
+          "id": "greek-q7-3",
+          "type": "multipleChoice",
+          "question": "Quel héros fut chargé de ramener Cerbère à la surface ?",
+          "options": [
+            "Ulysse",
+            "Persée",
+            "Héraclès",
+            "Jason"
+          ],
+          "correctAnswer": "Héraclès",
+          "explanation": "Un autre héros défia brièvement la mort : Héraclès, qui, lors de son douzième labeur, devait ramener Cerbère à la surface du monde."
+        },
+        {
+          "id": "greek-q7-4",
+          "type": "trueFalse",
+          "question": "Les récits de mortels revenus des Enfers montrent que les lois de la mort pouvaient facilement être contournées.",
+          "correctAnswer": "false",
+          "explanation": "Ces voyages étaient semés d'embûches et se soldaient souvent par une réussite douce-amère ou un échec tragique, servant d'avertissements sur l'inviolabilité du domaine de la mort."
+        },
+        {
+          "id": "greek-q7-5",
+          "type": "multipleChoice",
+          "question": "Qu'est-ce qui charma Hadès et Perséphone au point de libérer Eurydice ?",
+          "options": [
+            "La force physique d'Orphée",
+            "Un ordre divin de Zeus",
+            "La musique et la tristesse d'Orphée",
+            "Une potion magique"
+          ],
+          "correctAnswer": "La musique et la tristesse d'Orphée",
+          "explanation": "Sa lyre, jouée avec une habileté et une tristesse sans égales, toucha même les cœurs inflexibles d'Hadès et de Perséphone."
+        },
+        {
+          "id": "greek-q7-6",
+          "type": "trueFalse",
+          "question": "Héraclès garda Cerbère à la surface après l'avoir capturé.",
+          "correctAnswer": "false",
+          "explanation": "Il réussit grâce à sa force brute et à la faveur divine, mais il rendit promptement la bête."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "greek-mastery",
+    "title": "Test de maîtrise des Enfers grecs",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "greek-mt-q1",
+        "type": "multipleChoice",
+        "question": "Quel fleuve des Enfers était associé à l'oubli ?",
+        "options": [
+          "Le Styx",
+          "L'Achéron",
+          "Le Léthé",
+          "Le Phlégéthon"
+        ],
+        "correctAnswer": "Le Léthé",
+        "explanation": "Le Léthé est le fleuve de l'oubli, qui efface les souvenirs mortels."
+      },
+      {
+        "id": "greek-mt-q2",
+        "type": "trueFalse",
+        "question": "Cerbère gardait les portes des Enfers pour empêcher les âmes d'y entrer.",
+        "correctAnswer": "false",
+        "explanation": "Cerbère gardait les portes, non pour empêcher les âmes d'entrer, mais pour empêcher leur évasion."
+      },
+      {
+        "id": "greek-mt-q3",
+        "type": "multipleChoice",
+        "question": "Où les âmes ordinaires erraient-elles dans une monotonie sans fin ?",
+        "options": [
+          "L'Élysion",
+          "Le Tartare",
+          "Les prairies d'Asphodèle",
+          "Les îles des Bienheureux"
+        ],
+        "correctAnswer": "Les prairies d'Asphodèle",
+        "explanation": "Les prairies d'Asphodèle s'étendaient à perte de vue… où erraient les âmes ordinaires."
+      },
+      {
+        "id": "greek-mt-q4",
+        "type": "matching",
+        "question": "Associez le personnage ou le lieu des Enfers grecs à sa description :",
+        "pairs": [
+          {
+            "left": "Charon",
+            "right": "Passeur des morts"
+          },
+          {
+            "left": "Élysion",
+            "right": "Paradis des héros et des vertueux"
+          },
+          {
+            "left": "Tartare",
+            "right": "Prison des Titans et des âmes les plus mauvaises"
+          },
+          {
+            "left": "Thanatos",
+            "right": "Dieu de la mort, frère du Sommeil"
+          }
+        ],
+        "correctAnswer": [
+          "Charon",
+          "Passeur des morts",
+          "Élysion",
+          "Paradis des héros et des vertueux",
+          "Tartare",
+          "Prison des Titans et des âmes les plus mauvaises",
+          "Thanatos",
+          "Dieu de la mort, frère du Sommeil"
+        ],
+        "explanation": "Ce sont des figures et des lieux clés des Enfers grecs."
+      },
+      {
+        "id": "greek-mt-q5",
+        "type": "multipleChoice",
+        "question": "Qui étaient les Kères ?",
+        "options": [
+          "Des esprits doux du sommeil",
+          "Des esprits sombres qui se nourrissaient de sang et entraînaient les âmes vers Hadès",
+          "Des messagers divins des dieux",
+          "Les gardiens du fleuve Styx"
+        ],
+        "correctAnswer": "Des esprits sombres qui se nourrissaient de sang et entraînaient les âmes vers Hadès",
+        "explanation": "Pour les guerriers, la mort violente pouvait attirer les Kères, des esprits sombres qui se nourrissaient de sang et entraînaient les âmes vers Hadès."
+      },
+      {
+        "id": "greek-mt-q6",
+        "type": "trueFalse",
+        "question": "Toutes les âmes de l'au-delà grec conservaient leurs souvenirs et leur personnalité complets.",
+        "correctAnswer": "false",
+        "explanation": "La mythologie grecque décrivait l'au-delà comme un royaume d'ombres où toutes les âmes, héros comme gens du commun, devenaient des ombres pâles de ce qu'elles avaient été."
+      },
+      {
+        "id": "greek-mt-q7",
+        "type": "multipleChoice",
+        "question": "Quel était le paiement exigé pour le passage de Charon ?",
+        "options": [
+          "Une pierre précieuse",
+          "Un sacrifice",
+          "Une obole",
+          "Une mèche de cheveux"
+        ],
+        "correctAnswer": "Une obole",
+        "explanation": "Charon, le sinistre passeur, exigeait une « obole », une pièce pour la traversée."
+      },
+      {
+        "id": "greek-mt-q8",
+        "type": "matching",
+        "question": "Associez le fleuve des Enfers à sa signification :",
+        "pairs": [
+          {
+            "left": "Achéron",
+            "right": "Douleur"
+          },
+          {
+            "left": "Phlégéthon",
+            "right": "Feu"
+          },
+          {
+            "left": "Cocyte",
+            "right": "Lamentation"
+          },
+          {
+            "left": "Styx",
+            "right": "Haine ; sur lequel les dieux prêtaient serment"
+          }
+        ],
+        "correctAnswer": [
+          "Achéron",
+          "Douleur",
+          "Phlégéthon",
+          "Feu",
+          "Cocyte",
+          "Lamentation",
+          "Styx",
+          "Haine ; sur lequel les dieux prêtaient serment"
+        ],
+        "explanation": "Ce sont les cinq fleuves des Enfers et leurs significations associées."
+      },
+      {
+        "id": "greek-mt-q9",
+        "type": "multipleChoice",
+        "question": "Qui était la reine des Enfers, enlevée par Hadès ?",
+        "options": [
+          "Héra",
+          "Déméter",
+          "Perséphone",
+          "Aphrodite"
+        ],
+        "correctAnswer": "Perséphone",
+        "explanation": "Perséphone, fille radieuse de Déméter (déesse des moissons), fut enlevée par Hadès et devint finalement sa reine."
+      },
+      {
+        "id": "greek-mt-q10",
+        "type": "trueFalse",
+        "question": "Orphée parvint à ramener Eurydice définitivement des Enfers.",
+        "correctAnswer": "false",
+        "explanation": "Son doute au seuil condamna son épouse à demeurer à jamais parmi les ombres."
+      }
+    ]
+  }
+}

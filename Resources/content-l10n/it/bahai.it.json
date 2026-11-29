@@ -1,0 +1,544 @@
+{
+  "id": "bahai",
+  "name": "Baháʼí",
+  "description": "Scopri la visione della Fede Baháʼí sulla morte come nascita in un'esistenza più grande, la progressione infinita attraverso i mondi spirituali e l'esistenza di Paradiso e Inferno come stati di vicinanza o distanza da Dio.",
+  "icon": "nine_pointed_star",
+  "color": "#FFC0CB",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "bahai-intro",
+      "title": "Baháʼí: la morte come messaggera di gioia e nascita spirituale",
+      "order": 1,
+      "content": "La Fede Baháʼí presenta una comprensione unica e profonda della morte, che non viene considerata una fine, ma una nascita in un'esistenza più grande ed eterna. La vita terrena viene paragonata a un grembo, un periodo necessario di preparazione e di sviluppo per l'anima prima del suo passaggio al mondo successivo. Come il feto sviluppa nel grembo organi e capacità indispensabili per la vita nel mondo fisico, così l'anima umana, in questa esistenza terrena, è chiamata a coltivare e affinare le qualità spirituali. Queste virtù, quali amore, giustizia, compassione, onestà, veridicità, affidabilità e distacco dalle cose materiali, non sono semplici linee guida etiche, ma sono considerate strumenti o capacità spirituali essenziali. Esse costituiscono la vera «ricchezza» dell'anima e incidono direttamente sulla sua capacità di prosperare e progredire nei regni puramente spirituali dopo la morte. La morte è vista come una liberazione dell'anima dai limiti e dalle costrizioni del corpo fisico, un passaggio dal mondo della forma al mondo dello spirito. Baháʼuʼlláh, il Profeta-Fondatore della Fede Baháʼí, ha espresso con efficacia questa prospettiva, affermando: «Ho fatto della morte un messaggero di gioia per te. Perché dunque ti affliggi?». Ciò sottolinea che, sebbene il dolore naturale per la perdita di chi ci ha lasciato sia riconosciuto, esso dovrebbe essere temperato dalla consapevolezza della loro liberazione spirituale e dell'inizio di un viaggio magnifico e infinito. Dal momento del concepimento, l'anima viene creata e inizia il proprio cammino, usando la vita terrena per coltivare e affinare questi attributi spirituali, che sono cruciali per il suo progresso e la sua fioritura nel regno successivo, puramente spirituale. Il corpo fisico è semplicemente lo strumento attraverso cui l'anima si esprime in questo mondo, e la sua cessazione permette all'anima di proseguire il proprio viaggio senza impedimenti.",
+      "keyTerms": [
+        "Nascita spirituale",
+        "Analogia del grembo",
+        "Qualità spirituali",
+        "Liberazione dell'anima",
+        "Baháʼuʼlláh",
+        "Messaggera di gioia",
+        "Strumenti spirituali"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q1-1",
+          "type": "multipleChoice",
+          "question": "Come considera principalmente la morte la Fede Baháʼí?",
+          "options": [
+            "Come una fine dell'esistenza",
+            "Come una punizione per i peccati",
+            "Come una nascita in un'esistenza più grande",
+            "Come un sonno profondo"
+          ],
+          "correctAnswer": "Come una nascita in un'esistenza più grande",
+          "explanation": "La Fede Baháʼí considera la morte una nascita in un'esistenza più grande ed eterna, una liberazione dell'anima dai limiti del corpo fisico."
+        },
+        {
+          "id": "bahai-q1-2",
+          "type": "trueFalse",
+          "question": "Nella Fede Baháʼí la vita terrena è vista come un periodo di punizione.",
+          "correctAnswer": "false",
+          "explanation": "La vita terrena è paragonata a un grembo, un periodo necessario di preparazione e di sviluppo per l'anima prima del suo passaggio al mondo successivo."
+        },
+        {
+          "id": "bahai-q1-3",
+          "type": "multipleChoice",
+          "question": "Che cosa è considerato la «vera ricchezza» dell'anima per il suo viaggio nel mondo successivo?",
+          "options": [
+            "I beni materiali",
+            "Le qualità spirituali coltivate in questa vita",
+            "La bellezza fisica",
+            "Lo status sociale"
+          ],
+          "correctAnswer": "Le qualità spirituali coltivate in questa vita",
+          "explanation": "Qualità spirituali come amore, giustizia, compassione, onestà e veridicità sono considerate strumenti o capacità spirituali essenziali, cioè la vera «ricchezza» dell'anima."
+        },
+        {
+          "id": "bahai-q1-4",
+          "type": "trueFalse",
+          "question": "Baháʼuʼlláh ha descritto la morte come una «messaggera di gioia» negli scritti baháʼí.",
+          "correctAnswer": "true",
+          "explanation": "Baháʼuʼlláh, il Profeta-Fondatore della Fede Baháʼí, ha affermato: «Ho fatto della morte un messaggero di gioia per te. Perché dunque ti affliggi?»."
+        },
+        {
+          "id": "bahai-q1-5",
+          "type": "multipleChoice",
+          "question": "Secondo la Fede Baháʼí, quando inizia il viaggio dell'anima?",
+          "options": [
+            "Alla nascita",
+            "Al momento del concepimento",
+            "All'età della maturità spirituale (15 anni)",
+            "Quando si dichiara la propria fede"
+          ],
+          "correctAnswer": "Al momento del concepimento",
+          "explanation": "Dal momento del concepimento l'anima viene creata e inizia il proprio viaggio, usando la vita terrena per coltivare e affinare gli attributi spirituali."
+        },
+        {
+          "id": "bahai-q1-6",
+          "type": "trueFalse",
+          "question": "Negli insegnamenti baháʼí il corpo fisico è considerato più importante dell'anima.",
+          "correctAnswer": "false",
+          "explanation": "Il corpo fisico è semplicemente lo strumento attraverso cui l'anima si esprime in questo mondo, e la sua cessazione permette all'anima di proseguire il proprio viaggio senza impedimenti."
+        }
+      ]
+    },
+    {
+      "id": "bahai-spiritual-worlds",
+      "title": "I mondi spirituali: progresso infinito e misteri svelati",
+      "order": 2,
+      "content": "Gli insegnamenti baháʼí descrivono l'aldilà come una progressione infinita attraverso vari mondi spirituali, piuttosto che come una destinazione unica e statica. Questo viaggio è fatto di crescita continua e di una vicinanza sempre maggiore a Dio. Non esiste un limite ultimo al progresso dell'anima: essa continua a dispiegare le proprie capacità spirituali latenti e ad approfondire la comprensione dei misteri divini per tutta l'eternità. Dopo la morte, l'anima si libera dei limiti di spazio e tempo, che caratterizzano il mondo materiale. Entra in un regno in cui la comprensione non dipende più dalla percezione sensoriale, ma dall'intuizione e dall'illuminazione spirituale. I mondi spirituali non sono luoghi fisici nel senso in cui li intendiamo nell'universo materiale; sono piuttosto regni di coscienza, di conoscenza e di attributi divini. La condizione dell'anima nel mondo successivo è determinata dallo sviluppo spirituale raggiunto durante la vita terrena. Quante più virtù si sono coltivate e quanto più si è vissuti in accordo con la volontà di Dio, tanto maggiore è la capacità di progresso e di gioia nei regni spirituali. Al contrario, un'anima che non ha sviluppato queste capacità sulla Terra non riuscirà a comprendere e a partecipare pienamente alle realtà spirituali del mondo successivo, vivendo uno stato di privazione rispetto alle proprie potenzialità. Sebbene il viaggio sia infinito, ogni anima progredisce al proprio ritmo e secondo la propria preparazione spirituale. Gli scritti baháʼí sottolineano che i mondi spirituali sono al di là della comprensione umana nel loro stato attuale, ma sono regni di bellezza, luce e gioia inimmaginabili per le anime preparate a entrarvi. Sono regni di puro spirito, in cui l'anima trova la vera libertà e possibilità illimitate di conoscenza e di comunione spirituale.",
+      "keyTerms": [
+        "Progressione infinita",
+        "Mondi spirituali",
+        "Vicinanza a Dio",
+        "Capacità spirituali latenti",
+        "Superamento dei limiti di spazio e tempo",
+        "Regni di coscienza",
+        "Attributi divini"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q2-1",
+          "type": "multipleChoice",
+          "question": "Qual è la natura del viaggio dell'anima nell'aldilà secondo gli insegnamenti baháʼí?",
+          "options": [
+            "Una destinazione statica",
+            "Una progressione infinita attraverso mondi spirituali",
+            "Un ritorno al nulla",
+            "Una reincarnazione in un altro corpo fisico"
+          ],
+          "correctAnswer": "Una progressione infinita attraverso mondi spirituali",
+          "explanation": "Gli insegnamenti baháʼí descrivono l'aldilà come una progressione infinita attraverso vari mondi spirituali, senza un limite ultimo al progresso dell'anima."
+        },
+        {
+          "id": "bahai-q2-2",
+          "type": "trueFalse",
+          "question": "I mondi spirituali sono luoghi fisici che si possono individuare nello spazio.",
+          "correctAnswer": "false",
+          "explanation": "I mondi spirituali non sono luoghi fisici, ma regni di coscienza, di conoscenza e di attributi divini, in cui la comprensione si basa sull'intuizione spirituale."
+        },
+        {
+          "id": "bahai-q2-3",
+          "type": "multipleChoice",
+          "question": "Che cosa determina la condizione dell'anima nel mondo successivo?",
+          "options": [
+            "La ricchezza accumulata sulla Terra",
+            "La bellezza fisica",
+            "Lo sviluppo spirituale raggiunto durante la vita terrena",
+            "Lo status sociale"
+          ],
+          "correctAnswer": "Lo sviluppo spirituale raggiunto durante la vita terrena",
+          "explanation": "La condizione dell'anima nel mondo successivo è determinata dallo sviluppo spirituale che ha raggiunto durante la vita terrena."
+        },
+        {
+          "id": "bahai-q2-4",
+          "type": "trueFalse",
+          "question": "Nella Fede Baháʼí esiste un limite ultimo al progresso dell'anima nell'aldilà.",
+          "correctAnswer": "false",
+          "explanation": "Non esiste un limite ultimo al progresso dell'anima: essa continua a dispiegare le proprie capacità spirituali latenti per tutta l'eternità."
+        },
+        {
+          "id": "bahai-q2-5",
+          "type": "multipleChoice",
+          "question": "Dopo la morte, che cosa accade al rapporto dell'anima con lo spazio e il tempo?",
+          "options": [
+            "Si congela nel tempo",
+            "Si libera dei limiti di spazio e tempo",
+            "Percepisce il tempo più lentamente",
+            "Si muove a ritroso nel tempo"
+          ],
+          "correctAnswer": "Si libera dei limiti di spazio e tempo",
+          "explanation": "Dopo la morte l'anima si libera dei limiti di spazio e tempo, che caratterizzano il mondo materiale."
+        },
+        {
+          "id": "bahai-q2-6",
+          "type": "trueFalse",
+          "question": "Tutte le anime progrediscono allo stesso ritmo nei mondi spirituali.",
+          "correctAnswer": "false",
+          "explanation": "Sebbene il viaggio sia infinito, ogni anima progredisce al proprio ritmo e secondo la propria preparazione spirituale."
+        }
+      ]
+    },
+    {
+      "id": "bahai-heaven-hell",
+      "title": "Paradiso e Inferno: stati di vicinanza o distanza da Dio",
+      "order": 3,
+      "content": "Nella Fede Baháʼí, Paradiso e Inferno non vengono intesi come luoghi fisici letterali di premio o di punizione, ma come condizioni spirituali o stati dell'essere, che rappresentano il rapporto dell'anima con Dio. Il **Paradiso** è uno stato di vicinanza a Dio, caratterizzato da gioia, comprensione spirituale, illuminazione e fioritura. Questo stato è vissuto dalle anime che hanno coltivato le virtù divine durante la vita terrena, sforzandosi di vivere in conformità alla volontà di Dio e manifestando i suoi attributi. Le «ricompense» del Paradiso sono quindi spirituali: una consapevolezza sempre più profonda dell'amore, della bellezza e della saggezza di Dio, e il dispiegarsi continuo delle perfezioni insite nell'anima. È uno stato di appagamento spirituale e di progresso, in cui l'anima si rallegra della propria vicinanza al suo Creatore. Al contrario, l'**Inferno** (Jahannam) è uno stato di distanza spirituale da Dio, caratterizzato da privazione spirituale, dolore, ignoranza e lontananza dagli attributi divini. Questo stato è vissuto dalle anime che, nella vita terrena, hanno trascurato di sviluppare le qualità spirituali, concentrandosi invece su interessi materiali e desideri egoistici, allontanandosi così da Dio. La «punizione» dell'Inferno non è un tormento esterno inflitto da un Dio adirato, ma la sofferenza intrinseca che nasce dallo stato non sviluppato dell'anima e dalla sua incapacità di percepire e di partecipare alle realtà spirituali che costituiscono la vera felicità. È uno stato di rimpianto per le occasioni perdute e la conseguenza naturale delle carenze spirituali. Paradiso e Inferno sono quindi stati interiori che hanno origine in questo mondo e si manifestano più pienamente nel mondo successivo. L'obiettivo della vita baháʼí è avvicinarsi progressivamente a Dio attraverso la preghiera, la meditazione, il servizio all'umanità e l'osservanza delle leggi spirituali, entrando così in uno stato di «Paradiso» già sulla Terra e proseguendo quel progresso in modo infinito nei mondi spirituali.",
+      "keyTerms": [
+        "Paradiso",
+        "Inferno (Jahannam)",
+        "Stati dell'essere",
+        "Vicinanza a Dio",
+        "Distanza da Dio",
+        "Privazione spirituale",
+        "Virtù divine",
+        "Appagamento spirituale"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q3-1",
+          "type": "multipleChoice",
+          "question": "Come vengono intesi Paradiso e Inferno nella Fede Baháʼí?",
+          "options": [
+            "Come luoghi fisici letterali di premio o di punizione",
+            "Come stati di sogno",
+            "Come condizioni spirituali o stati dell'essere in rapporto a Dio",
+            "Come illusioni temporanee"
+          ],
+          "correctAnswer": "Come condizioni spirituali o stati dell'essere in rapporto a Dio",
+          "explanation": "Paradiso e Inferno sono intesi come condizioni spirituali o stati dell'essere, che rappresentano il rapporto dell'anima con Dio, e non come luoghi fisici."
+        },
+        {
+          "id": "bahai-q3-2",
+          "type": "trueFalse",
+          "question": "La «punizione» dell'Inferno nella credenza baháʼí consiste principalmente in un tormento esterno inflitto da Dio.",
+          "correctAnswer": "false",
+          "explanation": "La «punizione» dell'Inferno non è un tormento esterno inflitto da un Dio adirato, ma la sofferenza intrinseca che nasce dallo stato non sviluppato dell'anima e dalla sua incapacità di percepire le realtà spirituali."
+        },
+        {
+          "id": "bahai-q3-3",
+          "type": "multipleChoice",
+          "question": "Che cosa definisce il «Paradiso» nella credenza baháʼí?",
+          "options": [
+            "Trovarsi in un bel luogo fisico",
+            "Uno stato di riposo completo e inattività",
+            "Uno stato di vicinanza a Dio, caratterizzato da gioia e comprensione spirituale",
+            "L'accumulo di ricchezze materiali"
+          ],
+          "correctAnswer": "Uno stato di vicinanza a Dio, caratterizzato da gioia e comprensione spirituale",
+          "explanation": "Il Paradiso è uno stato di vicinanza a Dio, caratterizzato da gioia, comprensione spirituale, illuminazione e fioritura."
+        },
+        {
+          "id": "bahai-q3-4",
+          "type": "trueFalse",
+          "question": "Sia il Paradiso sia l'Inferno sono stati interiori che hanno origine in questo mondo.",
+          "correctAnswer": "true",
+          "explanation": "Paradiso e Inferno sono stati interiori che hanno origine in questo mondo e si manifestano più pienamente nel mondo successivo."
+        },
+        {
+          "id": "bahai-q3-5",
+          "type": "multipleChoice",
+          "question": "Che cosa caratterizza lo stato dell'Inferno (Jahannam) negli insegnamenti baháʼí?",
+          "options": [
+            "Tortura fisica e fuoco",
+            "L'annientamento completo dell'anima",
+            "La distanza spirituale da Dio e l'incapacità di percepire le realtà spirituali",
+            "Un sonno eterno"
+          ],
+          "correctAnswer": "La distanza spirituale da Dio e l'incapacità di percepire le realtà spirituali",
+          "explanation": "L'Inferno è uno stato di distanza spirituale da Dio, caratterizzato da privazione spirituale e dall'incapacità dell'anima di percepire e partecipare alle realtà spirituali che costituiscono la vera felicità."
+        },
+        {
+          "id": "bahai-q3-6",
+          "type": "trueFalse",
+          "question": "Le «ricompense» del Paradiso nella credenza baháʼí sono principalmente piaceri materiali.",
+          "correctAnswer": "false",
+          "explanation": "Le «ricompense» del Paradiso sono spirituali: una consapevolezza sempre più profonda dell'amore, della bellezza e della saggezza di Dio, e il dispiegarsi continuo delle perfezioni dell'anima."
+        }
+      ]
+    },
+    {
+      "id": "bahai-prayers-deeds",
+      "title": "Il ruolo delle preghiere e delle azioni per i defunti",
+      "order": 4,
+      "content": "Nella Fede Baháʼí, sebbene la condizione dell'anima nell'aldilà dipenda principalmente dallo sviluppo spirituale raggiunto durante la vita terrena, i viventi non sono privi di mezzi per sostenere i defunti. Gli insegnamenti baháʼí sottolineano il profondo significato delle **preghiere offerte dai viventi per i defunti**. Si ritiene che queste preghiere aiutino molto il progresso dell'anima nei mondi spirituali. Non servono a cambiare il decreto di Dio né a far uscire un'anima da una condizione «infernale», ma fungono da catalizzatore, offrendo energia e luce spirituali che consentono all'anima di proseguire la sua ascesa con maggiore facilità e gioia. Tali preghiere sono un'espressione di amore, di ricordo e di connessione spirituale continua. Baháʼuʼlláh e ʻAbdu'l-Bahá, le figure centrali della Fede, hanno rivelato preghiere specifiche per i defunti, sottolineandone la forza e l'efficacia. Inoltre, le virtù e le buone azioni coltivate durante la vita terrena sono considerate «strumenti» o capacità spirituali che l'anima porta con sé nel mondo successivo. Non si tratta semplicemente di linee guida etiche, ma di attributi spirituali intrinseci (come amore, saggezza, compassione, giustizia e sincerità), essenziali per il progresso e la fioritura dell'anima nel regno puramente spirituale. Essi consentono all'anima di comprendere le realtà spirituali, di provare una gioia profonda e di avvicinarsi sempre più a Dio. Al contrario, le carenze spirituali o i tratti negativi non superati nella vita terrena possono fungere da ostacoli, rendendo più difficile il viaggio dell'anima finché tali carenze non vengono superate con la grazia divina e con i suoi stessi sforzi. Perciò, l'enfasi baháʼí sulla condotta retta, sul servizio disinteressato e sulla crescita spirituale continua in questa vita è direttamente legata alla capacità dell'anima di orientarsi e prosperare nei mondi spirituali dopo la morte, mentre le preghiere amorevoli dei viventi offrono un sostegno ulteriore.",
+      "keyTerms": [
+        "Preghiere per i defunti",
+        "Progresso spirituale",
+        "Baháʼuʼlláh",
+        "ʻAbdu'l-Bahá",
+        "Strumenti spirituali",
+        "Grazia divina",
+        "Servizio disinteressato",
+        "Crescita spirituale"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q4-1",
+          "type": "multipleChoice",
+          "question": "Qual è il significato delle preghiere offerte dai viventi per i defunti nella Fede Baháʼí?",
+          "options": [
+            "Possono cambiare il decreto di Dio per l'anima",
+            "Si ritiene che aiutino molto il progresso spirituale dell'anima",
+            "Sono puramente simboliche e non hanno effetti reali",
+            "Determinano la destinazione finale dell'anima"
+          ],
+          "correctAnswer": "Si ritiene che aiutino molto il progresso spirituale dell'anima",
+          "explanation": "Si ritiene che le preghiere dei viventi aiutino molto il progresso dell'anima nei mondi spirituali, offrendo energia e luce spirituali."
+        },
+        {
+          "id": "bahai-q4-2",
+          "type": "trueFalse",
+          "question": "Le carenze spirituali della vita terrena non hanno alcun effetto sul viaggio dell'anima nell'aldilà.",
+          "correctAnswer": "false",
+          "explanation": "Le carenze spirituali o i tratti negativi non superati possono fungere da ostacoli, rendendo più difficile il viaggio dell'anima finché non vengono superati."
+        },
+        {
+          "id": "bahai-q4-3",
+          "type": "multipleChoice",
+          "question": "Che cosa rappresentano per l'anima, nel mondo successivo, le virtù e le buone azioni coltivate in questa vita?",
+          "options": [
+            "Distrazioni temporanee",
+            "Beni materiali",
+            "«Strumenti» o capacità spirituali per il progresso",
+            "Strumenti per rafforzare la memoria"
+          ],
+          "correctAnswer": "«Strumenti» o capacità spirituali per il progresso",
+          "explanation": "Le virtù e le buone azioni coltivate durante la vita terrena sono considerate «strumenti» o capacità spirituali che l'anima porta con sé nel mondo successivo, essenziali per il suo progresso."
+        },
+        {
+          "id": "bahai-q4-4",
+          "type": "trueFalse",
+          "question": "Le preghiere per i defunti servono a cambiare il decreto di Dio o a far uscire un'anima dall'Inferno.",
+          "correctAnswer": "false",
+          "explanation": "Le preghiere non servono a cambiare il decreto di Dio né a far uscire un'anima da una condizione «infernale», ma fungono da catalizzatore che sostiene la sua ascesa."
+        },
+        {
+          "id": "bahai-q4-5",
+          "type": "multipleChoice",
+          "question": "Quali attributi spirituali sono indicati come cruciali per il progresso dell'anima nell'aldilà?",
+          "options": [
+            "Forza fisica e bellezza",
+            "Amore, saggezza, compassione, giustizia e sincerità",
+            "Ricchezza e connessioni sociali",
+            "Solo conoscenza intellettuale"
+          ],
+          "correctAnswer": "Amore, saggezza, compassione, giustizia e sincerità",
+          "explanation": "Questi attributi spirituali intrinseci consentono all'anima di comprendere le realtà spirituali, provare una gioia profonda e avvicinarsi sempre più a Dio."
+        },
+        {
+          "id": "bahai-q4-6",
+          "type": "trueFalse",
+          "question": "Baháʼuʼlláh e ʻAbdu'l-Bahá hanno rivelato preghiere specifiche per i defunti.",
+          "correctAnswer": "true",
+          "explanation": "Baháʼuʼlláh e ʻAbdu'l-Bahá, le figure centrali della Fede, hanno rivelato preghiere specifiche per i defunti, sottolineandone la forza e l'efficacia."
+        }
+      ]
+    },
+    {
+      "id": "bahai-interconnectedness",
+      "title": "L'interconnessione dei mondi e le Manifestazioni di Dio",
+      "order": 5,
+      "content": "La Fede Baháʼí sottolinea una profonda interconnessione tra tutti i mondi: quello materiale, quello umano e quello spirituale. Non sono regni separati e isolati, ma dimensioni diverse di un'unica realtà, tutte emanate dall'unica Fonte Divina. I mondi spirituali, in cui l'anima progredisce dopo la morte, sono intimamente legati alla nostra esistenza terrena. Questo legame è mantenuto soprattutto attraverso la rivelazione continua della Volontà e degli Attributi di Dio da parte dei Suoi Messaggeri prescelti, noti come le **Manifestazioni di Dio**. Figure come Baháʼuʼlláh, il Báb, Gesù Cristo, Mosè, Maometto, Zoroastro, Buddha, Krishna e altri sono considerate specchi perfetti che riflettono la luce di Dio nel mondo umano. I loro insegnamenti e i loro esempi forniscono le leggi spirituali, i principi e la guida necessari affinché le anime sviluppino le virtù che assicurano il loro progresso in questa vita e nella successiva. Le Manifestazioni di Dio sono il ponte tra il regno umano e quello divino, e permettono all'umanità di comprendere lo scopo di Dio e di coltivare le capacità spirituali indispensabili per il progresso nell'aldilà. La loro influenza non si limita al piano fisico: la loro realtà spirituale trascende la morte e continua a guidare e ispirare le anime nei mondi spirituali. Attraverso i loro insegnamenti, le anime nell'aldilà acquisiscono una comprensione più profonda dei misteri che incontrano e sono rese capaci di proseguire il loro cammino di avvicinamento a Dio. Così, il fondamento spirituale che l'anima costruisce in questo mondo, aderendo agli insegnamenti delle Manifestazioni di Dio, incide direttamente sulla sua capacità di gioia e di comprensione nei mondi spirituali. La visione baháʼí dell'aldilà è quindi quella di un'interazione dinamica e continua all'interno di un vasto cosmo spirituale interconnesso, guidato e sostenuto eternamente dall'amore e dalla saggezza illimitati di Dio, rivelati attraverso i Suoi educatori divini.",
+      "keyTerms": [
+        "Interconnessione dei mondi",
+        "Manifestazioni di Dio",
+        "Fonte Divina",
+        "Baháʼuʼlláh",
+        "Leggi spirituali",
+        "Capacità spirituali",
+        "Educatori divini",
+        "Realtà unitaria"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q5-1",
+          "type": "multipleChoice",
+          "question": "Chi sono le «Manifestazioni di Dio» nella Fede Baháʼí?",
+          "options": [
+            "Solo Baháʼuʼlláh",
+            "Esseri umani comuni dotati di intuizioni spirituali",
+            "Messaggeri divini che riflettono perfettamente la luce di Dio e guidano l'umanità",
+            "Angeli che assistono le anime dopo la morte"
+          ],
+          "correctAnswer": "Messaggeri divini che riflettono perfettamente la luce di Dio e guidano l'umanità",
+          "explanation": "Le Manifestazioni di Dio sono messaggeri divini che riflettono perfettamente la luce di Dio e guidano l'umanità, come Baháʼuʼlláh, il Báb, Gesù, Mosè e altri."
+        },
+        {
+          "id": "bahai-q5-2",
+          "type": "trueFalse",
+          "question": "I mondi spirituali sono completamente separati e isolati dal mondo materiale.",
+          "correctAnswer": "false",
+          "explanation": "La Fede Baháʼí sottolinea una profonda interconnessione tra tutti i mondi (materiale, umano e spirituale), dimensioni diverse di un'unica realtà."
+        },
+        {
+          "id": "bahai-q5-3",
+          "type": "multipleChoice",
+          "question": "Qual è il ruolo principale delle Manifestazioni di Dio in rapporto all'aldilà?",
+          "options": [
+            "Giudicare le anime dopo la morte",
+            "Fornire leggi spirituali e guida affinché le anime progrediscano in questa vita e nella successiva",
+            "Trasportare fisicamente le anime in paradiso",
+            "Creare nuovi mondi spirituali"
+          ],
+          "correctAnswer": "Fornire leggi spirituali e guida affinché le anime progrediscano in questa vita e nella successiva",
+          "explanation": "I loro insegnamenti e i loro esempi forniscono le leggi spirituali, i principi e la guida necessari affinché le anime sviluppino le virtù che assicurano il progresso in questa vita e nella successiva."
+        },
+        {
+          "id": "bahai-q5-4",
+          "type": "trueFalse",
+          "question": "L'influenza delle Manifestazioni di Dio è limitata al piano fisico e termina con la loro morte.",
+          "correctAnswer": "false",
+          "explanation": "La loro influenza non si limita al piano fisico: la loro realtà spirituale trascende la morte e continua a guidare e ispirare le anime nei mondi spirituali."
+        },
+        {
+          "id": "bahai-q5-5",
+          "type": "multipleChoice",
+          "question": "Quali figure religiose sono citate come esempi di Manifestazioni di Dio?",
+          "options": [
+            "Solo Baháʼuʼlláh e il Báb",
+            "Santi e mistici di varie tradizioni",
+            "Baháʼuʼlláh, il Báb, Gesù, Mosè, Maometto, Zoroastro, Buddha e Krishna",
+            "Riformatori politici e sociali"
+          ],
+          "correctAnswer": "Baháʼuʼlláh, il Báb, Gesù, Mosè, Maometto, Zoroastro, Buddha e Krishna",
+          "explanation": "Figure come Baháʼuʼlláh, il Báb, Gesù Cristo, Mosè, Maometto, Zoroastro, Buddha, Krishna e altri sono considerate specchi perfetti che riflettono la luce di Dio nel mondo umano."
+        },
+        {
+          "id": "bahai-q5-6",
+          "type": "trueFalse",
+          "question": "La visione baháʼí dell'aldilà prevede un'esistenza spirituale statica e immutabile.",
+          "correctAnswer": "false",
+          "explanation": "La visione baháʼí dell'aldilà è quella di un'interazione dinamica e continua all'interno di un vasto cosmo spirituale interconnesso."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "bahai-mastery",
+    "title": "Test di padronanza della Fede Baháʼí",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "bahai-mt-q1",
+        "type": "multipleChoice",
+        "question": "Come considera principalmente la morte la Fede Baháʼí?",
+        "options": [
+          "Come una fine dell'esistenza",
+          "Come una punizione per i peccati",
+          "Come una nascita in un'esistenza più grande",
+          "Come un sonno profondo"
+        ],
+        "correctAnswer": "Come una nascita in un'esistenza più grande",
+        "explanation": "La Fede Baháʼí considera la morte una nascita in un'esistenza più grande ed eterna, una liberazione dell'anima dai limiti del corpo fisico."
+      },
+      {
+        "id": "bahai-mt-q2",
+        "type": "trueFalse",
+        "question": "Nella Fede Baháʼí la vita terrena è vista come un periodo di punizione.",
+        "correctAnswer": "false",
+        "explanation": "La vita terrena è paragonata a un grembo, un periodo necessario di preparazione e di sviluppo per l'anima prima del suo passaggio al mondo successivo."
+      },
+      {
+        "id": "bahai-mt-q3",
+        "type": "multipleChoice",
+        "question": "Qual è la natura del viaggio dell'anima nell'aldilà secondo gli insegnamenti baháʼí?",
+        "options": [
+          "Una destinazione statica",
+          "Una progressione infinita attraverso mondi spirituali",
+          "Un ritorno al nulla",
+          "Una reincarnazione in un altro corpo fisico"
+        ],
+        "correctAnswer": "Una progressione infinita attraverso mondi spirituali",
+        "explanation": "Gli insegnamenti baháʼí descrivono l'aldilà come una progressione infinita attraverso vari mondi spirituali, senza un limite ultimo al progresso dell'anima."
+      },
+      {
+        "id": "bahai-mt-q4",
+        "type": "matching",
+        "question": "Abbina il concetto baháʼí alla sua descrizione:",
+        "pairs": [
+          {
+            "left": "Paradiso",
+            "right": "Stato di vicinanza a Dio"
+          },
+          {
+            "left": "Inferno",
+            "right": "Stato di distanza da Dio"
+          },
+          {
+            "left": "Qualità spirituali",
+            "right": "Strumenti per il progresso nel mondo successivo"
+          },
+          {
+            "left": "Manifestazioni di Dio",
+            "right": "Messaggeri divini che riflettono la luce di Dio"
+          }
+        ],
+        "correctAnswer": [
+          "Paradiso",
+          "Stato di vicinanza a Dio",
+          "Inferno",
+          "Stato di distanza da Dio",
+          "Qualità spirituali",
+          "Strumenti per il progresso nel mondo successivo",
+          "Manifestazioni di Dio",
+          "Messaggeri divini che riflettono la luce di Dio"
+        ],
+        "explanation": "Questi sono concetti fondamentali delle credenze baháʼí sull'aldilà."
+      },
+      {
+        "id": "bahai-mt-q5",
+        "type": "multipleChoice",
+        "question": "Come vengono intesi Paradiso e Inferno nella Fede Baháʼí?",
+        "options": [
+          "Come luoghi fisici letterali di premio o di punizione",
+          "Come stati di sogno",
+          "Come condizioni spirituali o stati dell'essere in rapporto a Dio",
+          "Come illusioni temporanee"
+        ],
+        "correctAnswer": "Come condizioni spirituali o stati dell'essere in rapporto a Dio",
+        "explanation": "Paradiso e Inferno sono intesi come condizioni spirituali o stati dell'essere, che rappresentano il rapporto dell'anima con Dio, non luoghi fisici."
+      },
+      {
+        "id": "bahai-mt-q6",
+        "type": "trueFalse",
+        "question": "La «punizione» dell'Inferno nella credenza baháʼí consiste principalmente in un tormento esterno inflitto da Dio.",
+        "correctAnswer": "false",
+        "explanation": "La «punizione» dell'Inferno non è un tormento esterno inflitto da un Dio adirato, ma la sofferenza intrinseca che nasce dallo stato non sviluppato dell'anima e dalla sua incapacità di percepire le realtà spirituali."
+      },
+      {
+        "id": "bahai-mt-q7",
+        "type": "multipleChoice",
+        "question": "Qual è il significato delle preghiere offerte dai viventi per i defunti nella Fede Baháʼí?",
+        "options": [
+          "Possono cambiare il decreto di Dio per l'anima",
+          "Si ritiene che aiutino molto il progresso spirituale dell'anima",
+          "Sono puramente simboliche e non hanno effetti reali",
+          "Determinano la destinazione finale dell'anima"
+        ],
+        "correctAnswer": "Si ritiene che aiutino molto il progresso spirituale dell'anima",
+        "explanation": "Si ritiene che le preghiere dei viventi aiutino molto il progresso dell'anima nei mondi spirituali, offrendo energia e luce spirituali."
+      },
+      {
+        "id": "bahai-mt-q8",
+        "type": "multipleChoice",
+        "question": "Chi sono le «Manifestazioni di Dio» nella Fede Baháʼí?",
+        "options": [
+          "Solo Baháʼuʼlláh",
+          "Esseri umani comuni dotati di intuizioni spirituali",
+          "Messaggeri divini che riflettono perfettamente la luce di Dio e guidano l'umanità",
+          "Angeli che assistono le anime dopo la morte"
+        ],
+        "correctAnswer": "Messaggeri divini che riflettono perfettamente la luce di Dio e guidano l'umanità",
+        "explanation": "Le Manifestazioni di Dio sono messaggeri divini che riflettono perfettamente la luce di Dio e guidano l'umanità, come Baháʼuʼlláh, il Báb, Gesù, Mosè e altri."
+      },
+      {
+        "id": "bahai-mt-q9",
+        "type": "trueFalse",
+        "question": "I mondi spirituali sono completamente separati e isolati dal mondo materiale.",
+        "correctAnswer": "false",
+        "explanation": "La Fede Baháʼí sottolinea una profonda interconnessione tra tutti i mondi (materiale, umano e spirituale), dimensioni diverse di un'unica realtà."
+      },
+      {
+        "id": "bahai-mt-q10",
+        "type": "multipleChoice",
+        "question": "Qual è il ruolo principale delle Manifestazioni di Dio in rapporto all'aldilà?",
+        "options": [
+          "Giudicare le anime dopo la morte",
+          "Fornire leggi spirituali e guida affinché le anime progrediscano in questa vita e nella successiva",
+          "Trasportare fisicamente le anime in paradiso",
+          "Creare nuovi mondi spirituali"
+        ],
+        "correctAnswer": "Fornire leggi spirituali e guida affinché le anime progrediscano in questa vita e nella successiva",
+        "explanation": "I loro insegnamenti e i loro esempi forniscono le leggi spirituali, i principi e la guida necessari affinché le anime sviluppino le virtù che assicurano il progresso in questa vita e nella successiva."
+      }
+    ]
+  }
+}

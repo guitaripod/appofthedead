@@ -1,0 +1,469 @@
+{
+  "id": "native-american-visions",
+  "name": "Wizje rdzennych Amerykanów",
+  "description": "Poznaj zróżnicowane wyobrażenia o życiu pozagrobowym w tradycjach rdzennych Amerykanów, wspólne motywy wędrówki i przemiany oraz trwały związek między żywymi a zmarłymi.",
+  "icon": "dreamcatcher",
+  "color": "#8B4513",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "native-american-intro",
+      "title": "Wizje rdzennych Amerykanów: wędrówka i przemiana w różnorodnych tradycjach",
+      "order": 1,
+      "content": "Duchowe tradycje rdzennych Amerykanów, rozległe i różnorodne w obrębie setek odrębnych plemion, łączy zaskakująca wspólna cecha w podejściu do śmierci i życia pozagrobowego: niemal powszechnie nie postrzega się ich jako zakończenia, lecz jako głęboką wędrówkę i przemianę. Ta holistyczna perspektywa włącza zmarłych w nieustanny cykl istnienia, podkreślając ciągłość zamiast ustania. W wielu plemionach Równin wędrówka duszy po śmierci jest obrazowo przedstawiana jako przejście Szlakiem Duchów, często utożsamianym z migoczącą niebiańską ścieżką Drogi Mlecznej. Ten święty szlak prowadzi do „Krainy Wielu Domów” lub „Szczęśliwych Łowisk”, sfery pokoju, obfitości i ponownego spotkania z przodkami. Samą wędrówkę opisuje się często jako trwającą określony czas, zwykle cztery dni, co odzwierciedla znaczenie liczby cztery w wielu rdzennych kulturach, oznaczającej dopełnienie lub strony świata. Podczas tej drogi dusza może napotykać próby lub przeszkody, nie jako karę, lecz jako sprawdzian godności i czystości duchowej. Pomyślne przejście gwarantuje harmonijne wejście do ziem przodków, podczas gdy ci, którzy zawiodą, mogą błąkać się zagubieni lub opóźnić swój postęp. Ta koncepcja podkreśla wagę dobrze przeżytego życia, przestrzegania plemiennych zwyczajów i rozwijania wewnętrznej siły. Wiara w obecność przodków i ich trwały wpływ ze świata duchów stanowi filar, budując głęboki szacunek dla starszych i poczucie przynależności, które wykracza poza życie fizyczne. Akcent pada na współzależność: żywi, zmarli i świat przyrody są częścią jednej, tętniącej życiem tkaniny istnienia.",
+      "keyTerms": [
+        "Szlak Duchów (Droga Mleczna)",
+        "Kraina Wielu Domów",
+        "Szczęśliwe Łowiska",
+        "Przemiana",
+        "Współzależność",
+        "Obecność przodków",
+        "Czterodniowa wędrówka",
+        "Czystość duchowa"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "native-american-q1-1",
+          "type": "multipleChoice",
+          "question": "Z czym często utożsamiany jest Szlak Duchów?",
+          "options": [
+            "Z rzeką",
+            "Z górską ścieżką",
+            "Z Drogą Mleczną",
+            "Z ukrytą jaskinią"
+          ],
+          "correctAnswer": "Z Drogą Mleczną",
+          "explanation": "Wiele plemion Równin opisuje Szlak Duchów (Drogę Mleczną) prowadzący do Krainy Wielu Domów, gdzie przodkowie mieszkają w obfitości."
+        },
+        {
+          "id": "native-american-q1-2",
+          "type": "trueFalse",
+          "question": "Wszystkie plemiona rdzennych Amerykanów mają identyczne wierzenia o życiu pozagrobowym.",
+          "correctAnswer": "false",
+          "explanation": "Tradycje rdzennych Amerykanów przedstawiają zróżnicowane koncepcje życia pozagrobowego, choć wiele z nich ma wspólne motywy."
+        },
+        {
+          "id": "native-american-q1-3",
+          "type": "multipleChoice",
+          "question": "Ile zwykle trwa wędrówka Szlakiem Duchów?",
+          "options": [
+            "Jeden dzień",
+            "Cztery dni",
+            "Rok",
+            "Bez określonego czasu"
+          ],
+          "correctAnswer": "Cztery dni",
+          "explanation": "Ta wędrówka może trwać cztery dni i obejmuje próby sprawdzające godność duszy."
+        },
+        {
+          "id": "native-american-q1-4",
+          "type": "trueFalse",
+          "question": "Próby, jakim dusza stawia czoła na Szlaku Duchów, mają przede wszystkim charakter kary.",
+          "correctAnswer": "false",
+          "explanation": "Podczas tej drogi dusza może napotykać próby lub przeszkody, nie jako karę, lecz jako sprawdzian godności i czystości duchowej."
+        },
+        {
+          "id": "native-american-q1-5",
+          "type": "multipleChoice",
+          "question": "Jakie znaczenie ma liczba cztery w wielu wierzeniach rdzennych Amerykanów o życiu pozagrobowym?",
+          "options": [
+            "Symbolizuje zło",
+            "Symbolizuje dopełnienie lub strony świata",
+            "Nie ma szczególnego znaczenia",
+            "Oznacza liczbę bogów"
+          ],
+          "correctAnswer": "Symbolizuje dopełnienie lub strony świata",
+          "explanation": "Wędrówkę opisuje się często jako trwającą cztery dni, co odzwierciedla znaczenie liczby cztery w wielu rdzennych kulturach, oznaczającej dopełnienie lub strony świata."
+        },
+        {
+          "id": "native-american-q1-6",
+          "type": "trueFalse",
+          "question": "Wierzenia rdzennych Amerykanów o życiu pozagrobowym podkreślają współzależność żywych, zmarłych i świata przyrody.",
+          "correctAnswer": "true",
+          "explanation": "Akcent pada na współzależność: żywi, zmarli i świat przyrody są częścią jednej, tętniącej życiem tkaniny istnienia."
+        }
+      ]
+    },
+    {
+      "id": "native-american-pueblo-northwest",
+      "title": "Różne miejsca przeznaczenia: perspektywy Pueblo i Północno-zachodniego Wybrzeża",
+      "order": 2,
+      "content": "Oprócz szerszych motywów poszczególne kultury rdzennych Amerykanów oferują bogato opisane wizje życia pozagrobowego, głęboko zakorzenione w ich unikalnych kosmologiach i uwarunkowaniach geograficznych. Dla ludów Pueblo z amerykańskiego Południowego Zachodu życie pozagrobowe często wiąże się z powrotem do świętego Sipapuni, symbolicznego miejsca wyjścia, z którego ludzkość po raz pierwszy weszła na ten świat. Oznacza to głębokie cykliczne rozumienie życia, śmierci i duchowego odrodzenia, w którym zmarli łączą się ponownie ze źródłem wszelkiego życia. Istotnym aspektem wierzeń Pueblo jest przemiana duchów w kaczyny. Nie są to jedynie duchy zmarłych, lecz potężne, życzliwe istoty chmur, które wracają do świata żywych, by sprowadzać niezbędny deszcz, zapewniać udane zbiory i obdarzać wspólnotę błogosławieństwami. Ta nieustanna, czynna rola przodków w dobrobycie żywych podkreśla niezerwalną więź i wzajemną zależność między światami życia i śmierci, wzmacniając harmonię wspólnoty i duchową żywotność. Z kolei różnorodne ludy Północno-zachodniego Wybrzeża, których życie było ściśle związane z oceanem, często wyobrażają sobie miejsca przeznaczenia po śmierci odzwierciedlające ich morską egzystencję. Dusze mogą podróżować do „wiosek pod morzem”, wodnego raju pełnego duchowego pożywienia i kontynuacji struktur klanowych znanych z ziemskiego życia. Niektóre tradycje mówią też o podróżach „za zachód słońca”, na odległe wyspy lub do krain dostępnych tylko łodzią, gdzie duchy przodków mieszkają w blasku. Dla tych społeczności najwyższe znaczenie miało prawidłowe prowadzenie potlaczy, wystawnych ceremonialnych uczt i obdarowywania. Te uroczystości, odprawiane ku czci zmarłego, miały zapewnić, że pozycja i prestiż jednostki w życiu pozagrobowym będą bezpośrednio odpowiadać jej ziemskiej randze i hojności, utrzymując porządek społeczny i duchową równowagę nawet po śmierci.",
+      "keyTerms": [
+        "Sipapuni",
+        "Kaczyny",
+        "Potlacze",
+        "Wioski pod morzem",
+        "Za zachodem słońca",
+        "Cykliczne rozumienie",
+        "Wzajemna zależność",
+        "Status w życiu pozagrobowym"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "native-american-q2-1",
+          "type": "multipleChoice",
+          "question": "Kim stają się duchy dla ludów Pueblo?",
+          "options": [
+            "Zwierzętami",
+            "Upiorami",
+            "Kaczynami (istotami chmur)",
+            "Gwiazdami"
+          ],
+          "correctAnswer": "Kaczynami (istotami chmur)",
+          "explanation": "Duchy stają się kaczynami, istotami chmur, które przynoszą deszcz i błogosławieństwa żywym."
+        },
+        {
+          "id": "native-american-q2-2",
+          "type": "trueFalse",
+          "question": "Potlacze wyprawia się wyłącznie po to, by świętować życie, a nie by zapewnić status po śmierci.",
+          "correctAnswer": "false",
+          "explanation": "Prawidłowo prowadzone potlacze zapewniają, że status zmarłego w życiu pozagrobowym odpowiada jego ziemskiej randze."
+        },
+        {
+          "id": "native-american-q2-3",
+          "type": "multipleChoice",
+          "question": "Czym jest Sipapuni dla ludów Pueblo?",
+          "options": [
+            "Łowiskiem",
+            "Miejscem wiecznej kary",
+            "Miejscem wyjścia, z którego ludzkość po raz pierwszy weszła na ten świat",
+            "Szczytem góry"
+          ],
+          "correctAnswer": "Miejscem wyjścia, z którego ludzkość po raz pierwszy weszła na ten świat",
+          "explanation": "Ludy Pueblo mówią o powrocie do Sipapuni, miejsca wyjścia, z którego ludzkość po raz pierwszy weszła na ten świat."
+        },
+        {
+          "id": "native-american-q2-4",
+          "type": "trueFalse",
+          "question": "Wizje życia pozagrobowego ludów Północno-zachodniego Wybrzeża często obejmują pustynie i suche krainy.",
+          "correctAnswer": "false",
+          "explanation": "Niektóre ludy Północno-zachodniego Wybrzeża opisują podróże dusz do wiosek pod morzem lub za zachód słońca, odzwierciedlając swoją morską egzystencję."
+        },
+        {
+          "id": "native-american-q2-5",
+          "type": "multipleChoice",
+          "question": "Jaką rolę pełnią przodkowie jako kaczyny w społecznościach Pueblo?",
+          "options": [
+            "Karzą winnych",
+            "Sprowadzają deszcz, zapewniają zbiory i obdarzają błogosławieństwami",
+            "Strzegą podziemi",
+            "Uniemożliwiają kontakt z żywymi"
+          ],
+          "correctAnswer": "Sprowadzają deszcz, zapewniają zbiory i obdarzają błogosławieństwami",
+          "explanation": "Nie są to jedynie duchy zmarłych, lecz potężne, życzliwe istoty chmur, które wracają do świata żywych, by sprowadzać niezbędny deszcz, zapewniać udane zbiory i obdarzać wspólnotę błogosławieństwami."
+        },
+        {
+          "id": "native-american-q2-6",
+          "type": "trueFalse",
+          "question": "Cykliczne rozumienie życia, śmierci i duchowego odrodzenia jest kluczowe dla wierzeń Pueblo o życiu pozagrobowym.",
+          "correctAnswer": "true",
+          "explanation": "Dla ludów Pueblo życie pozagrobowe często wiąże się z powrotem do świętego Sipapuni... Oznacza to głębokie cykliczne rozumienie życia, śmierci i duchowego odrodzenia."
+        }
+      ]
+    },
+    {
+      "id": "native-american-cherokee-themes",
+      "title": "Czirokezi: życie pozagrobowe i współzależność światów",
+      "order": 3,
+      "content": "Czirokezi, lud mówiący językiem irokeskim z południowo-wschodnich terenów leśnych, mają odrębne pojęcie życia pozagrobowego, w którym odeszłe dusze wędrują do „Krainy Nocy”. Ta sfera jest pojmowana jako cieniste istnienie, miejsce, w którym dusze przebywają w postaci cienia, oczekując na ostateczny powrót. Ów „powrót” może przybierać różne formy: niektóre dusze mogą odrodzić się w nowych ludzkich ciałach, kontynuując cykl życia we wspólnocie, inne zaś mogą się przemienić i połączyć z siłami natury przenikającymi kosmos Czirokezów, stając się częścią wiatru, gwiazd, rzek lub samych gór. Ujawnia to głęboki związek ekologiczny i duchowy, w którym istota bytu nigdy nie zostaje naprawdę utracona, lecz przekształcona w inne formy istnienia, wzbogacając świat przyrody. Ta koncepcja metamorfozy podkreśla płynność między postaciami życia i ciągłość ducha. Wspólne dla tych różnorodnych tradycji rdzennych Amerykanów są również pewne nadrzędne przekonania, malujące holistyczny i głęboko powiązany obraz istnienia. Po pierwsze, istnieje trwałe przekonanie, że zmarli pozostają głęboko związani z żywymi. Ta więź nie jest jedynie sentymentalna, lecz czynna, umożliwiając stały kontakt, wskazówki i duchowe wsparcie ze strony przodków. Sny, wizje i praktyki ceremonialne często służą jako kanały tej interakcji między światami. Po drugie, śmierć jest konsekwentnie przedstawiana jako przemiana, a nie koniec. To przejście w inny stan istnienia, nowy rozdział wiecznej wędrówki duszy, a nie unicestwienie. Takie spojrzenie usuwa lęk przed ostatecznym zapomnieniem i zastępuje go zrozumieniem nieustannej zmiany i ewolucji. Wreszcie nie sposób przecenić wagi właściwych ceremonii i rytuałów. Te działania, od obrzędów pogrzebowych po festiwale sezonowe, uważa się za niezbędne do zapewnienia korzystnych i harmonijnych relacji między światem żywych a światami duchów. Ułatwiają bezpieczne przejście zmarłym, utrzymują równowagę w kosmosie i zapewniają trwałe błogosławieństwa oraz wskazówki przodków, wzmacniając przekonanie, że wspólnota sięga poza zasłonę fizycznego życia.",
+      "keyTerms": [
+        "Kraina Nocy",
+        "Postać cienia",
+        "Odrodzenie",
+        "Siły natury (gwiazdy, wiatr, rzeki)",
+        "Przemiana",
+        "Połączenie",
+        "Ceremonie i rytuały",
+        "Metamorfoza",
+        "Interakcja między światami"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "native-american-q3-1",
+          "type": "multipleChoice",
+          "question": "Czym jest „Kraina Nocy” dla Czirokezów?",
+          "options": [
+            "Miejscem wiecznych ciemności",
+            "Miejscem, w którym dusze istnieją w postaci cienia, aż powrócą w nowych ciałach",
+            "Krainą ognia",
+            "Miejscem wyłącznie dla wojowników"
+          ],
+          "correctAnswer": "Miejscem, w którym dusze istnieją w postaci cienia, aż powrócą w nowych ciałach",
+          "explanation": "Czirokezi znają Krainę Nocy, gdzie dusze istnieją w postaci cienia, aż powrócą w nowych ciałach."
+        },
+        {
+          "id": "native-american-q3-2",
+          "type": "trueFalse",
+          "question": "W tradycjach rdzennych Amerykanów zmarli są zawsze całkowicie odłączeni od żywych.",
+          "correctAnswer": "false",
+          "explanation": "Wspólnym motywem jest to, że zmarli pozostają związani z żywymi."
+        },
+        {
+          "id": "native-american-q3-3",
+          "type": "multipleChoice",
+          "question": "Jak według wierzeń Czirokezów dusze mogą powrócić z Krainy Nocy?",
+          "options": [
+            "Jako mściwe duchy",
+            "Tylko jako zwierzęta",
+            "Odradzając się w nowych ciałach lub łącząc się z siłami natury",
+            "Nigdy nie wracają"
+          ],
+          "correctAnswer": "Odradzając się w nowych ciałach lub łącząc się z siłami natury",
+          "explanation": "Niektóre dusze stają się gwiazdami, inne łączą się z siłami natury. Ten „powrót” może przybierać różne formy: niektóre dusze mogą odrodzić się w nowych ludzkich ciałach... inne zaś mogą się przemienić i połączyć z siłami natury."
+        },
+        {
+          "id": "native-american-q3-4",
+          "type": "trueFalse",
+          "question": "Znaczenie właściwych ceremonii maleje po śmierci w wierzeniach rdzennych Amerykanów.",
+          "correctAnswer": "false",
+          "explanation": "Właściwe ceremonie zapewniają korzystne relacje między światami. Te działania są uważane za niezbędne do zapewnienia korzystnych i harmonijnych relacji między światem żywych a światami duchów."
+        },
+        {
+          "id": "native-american-q3-5",
+          "type": "multipleChoice",
+          "question": "Jakie formy komunikacji służą do kontaktu z przodkami w tradycjach rdzennych Amerykanów?",
+          "options": [
+            "Wyłącznie pisemne teksty",
+            "Sny, wizje i praktyki ceremonialne",
+            "Telegraf i radio",
+            "Wyłącznie ciche medytacje"
+          ],
+          "correctAnswer": "Sny, wizje i praktyki ceremonialne",
+          "explanation": "Sny, wizje i praktyki ceremonialne często służą jako kanały tej interakcji między światami."
+        },
+        {
+          "id": "native-american-q3-6",
+          "type": "trueFalse",
+          "question": "Według wierzeń Czirokezów istota bytu może zostać utracona, gdy dusze przemieniają się w siły natury.",
+          "correctAnswer": "false",
+          "explanation": "Ujawnia to głęboki związek ekologiczny i duchowy, w którym istota bytu nigdy nie zostaje naprawdę utracona, lecz przekształcona w inne formy istnienia, wzbogacając świat przyrody."
+        }
+      ]
+    },
+    {
+      "id": "native-american-spirit-animals",
+      "title": "Zwierzęta duchy, przewodnicy i zasłona między światami",
+      "order": 4,
+      "content": "Istotnym aspektem wielu wierzeń rdzennych Amerykanów o życiu pozagrobowym jest pojęcie zwierząt-duchów i duchowych przewodników, którzy wspierają dusze w ich wędrówce. Te życzliwe istoty, często przybierające postać zwierząt świętych dla danego plemienia, mają spotykać odchodzącą duszę i udzielać jej pomocy, ochrony i wskazówek w trakcie przemierzania świata duchów. Na przykład w niektórych tradycjach niedźwiedź może symbolizować siłę i introspekcję, prowadząc duszę przez trudności, a orzeł może oznaczać duchową wizję i przenosić wiadomości między światami. Wierzenie to wzmacnia głęboki szacunek dla świata przyrody i przekonanie, że wszystkie istoty, żywe i zmarłe, są ze sobą powiązane w stworzeniu Wielkiego Ducha. „Zasłona” między światem żywych a światem duchów bywa postrzegana jako cienka, przepuszczalna i możliwa do przekroczenia, szczególnie w określonych porach lub dzięki konkretnym praktykom. Szamani, uzdrowiciele i duchowi przywódcy często pełnią rolę pośredników, posiadając niezwykłą zdolność świadomego przekraczania tej zasłony, by porozmawiać z przodkami, szukać wskazówek lub odzyskać zagubione dusze. Ich podróże do świata duchów wspierane są często bębnieniem, śpiewem i wizjami szukania, co pozwala im przynosić mądrość i uzdrowienie dla wspólnot. Zmarłych nie tylko się wspomina; są oni aktywnie przywoływani i czczeni, utrzymując dynamiczną, wzajemną relację z żywymi. Ta nieustanna komunikacja i interakcja podkreślają przekonanie rdzennych Amerykanów, że śmierć nie zrywa więzi, lecz je przekształca, umożliwiając ciągłą wymianę mądrości, miłości i wsparcia między wszystkimi członkami kosmicznej rodziny.",
+      "keyTerms": [
+        "Zwierzęta-duchy",
+        "Duchowi przewodnicy",
+        "Pośrednicy (szamani)",
+        "Przepuszczalna zasłona",
+        "Wizje szukania",
+        "Wzajemna relacja",
+        "Wielki Duch",
+        "Uzdrowienie i mądrość"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "native-american-q4-1",
+          "type": "multipleChoice",
+          "question": "Jaką rolę pełnią zwierzęta-duchy w niektórych wierzeniach rdzennych Amerykanów o życiu pozagrobowym?",
+          "options": [
+            "Strzeżenie podziemi i uniemożliwianie wejścia",
+            "Udzielanie duszom pomocy, ochrony i wskazówek",
+            "Karanie występnych dusz",
+            "Wyzywanie żyjących wojowników"
+          ],
+          "correctAnswer": "Udzielanie duszom pomocy, ochrony i wskazówek",
+          "explanation": "Te życzliwe istoty mają spotykać odchodzącą duszę i udzielać jej pomocy, ochrony i wskazówek w trakcie przemierzania świata duchów."
+        },
+        {
+          "id": "native-american-q4-2",
+          "type": "trueFalse",
+          "question": "Zasłona między światem żywych a światem duchów uważana jest w tradycjach rdzennych Amerykanów za nieprzeniknioną.",
+          "correctAnswer": "false",
+          "explanation": "Zasłona między światem żywych a światem duchów bywa postrzegana jako cienka, przepuszczalna i możliwa do przekroczenia."
+        },
+        {
+          "id": "native-american-q4-3",
+          "type": "multipleChoice",
+          "question": "Kto najczęściej pełni rolę pośredników między światem żywych a światem duchów?",
+          "options": [
+            "Wojownicy",
+            "Dzieci",
+            "Szamani, uzdrowiciele i duchowi przywódcy",
+            "Myśliwi"
+          ],
+          "correctAnswer": "Szamani, uzdrowiciele i duchowi przywódcy",
+          "explanation": "Szamani, uzdrowiciele i duchowi przywódcy często pełnią rolę pośredników, posiadając niezwykłą zdolność świadomego przekraczania tej zasłony."
+        },
+        {
+          "id": "native-american-q4-4",
+          "type": "trueFalse",
+          "question": "Komunikacja ze zmarłymi jest w wierzeniach rdzennych Amerykanów na ogół odradzana.",
+          "correctAnswer": "false",
+          "explanation": "Zmarłych nie tylko się wspomina; są oni aktywnie przywoływani i czczeni, utrzymując dynamiczną, wzajemną relację z żywymi."
+        },
+        {
+          "id": "native-american-q4-5",
+          "type": "multipleChoice",
+          "question": "Jakich metod używają szamani i uzdrowiciele, by przekroczyć do świata duchów?",
+          "options": [
+            "Wyłącznie medytacji",
+            "Bębnienia, śpiewu i wizji szukania",
+            "Czytania świętych tekstów",
+            "Fizycznej podróży do odległych krain"
+          ],
+          "correctAnswer": "Bębnienia, śpiewu i wizji szukania",
+          "explanation": "Ich podróże do świata duchów wspierane są często bębnieniem, śpiewem i wizjami szukania, co pozwala im przynosić mądrość i uzdrowienie dla wspólnot."
+        },
+        {
+          "id": "native-american-q4-6",
+          "type": "trueFalse",
+          "question": "Wierzenia rdzennych Amerykanów sugerują, że śmierć przekształca więzi między żywymi a zmarłymi, zamiast je zrywać.",
+          "correctAnswer": "true",
+          "explanation": "Ta nieustanna komunikacja i interakcja podkreślają przekonanie rdzennych Amerykanów, że śmierć nie zrywa więzi, lecz je przekształca, umożliwiając ciągłą wymianę mądrości, miłości i wsparcia."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "native-american-mastery",
+    "title": "Test mistrzowski: wizje rdzennych Amerykanów",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "native-american-mt-q1",
+        "type": "multipleChoice",
+        "question": "Który z poniższych motywów jest wspólny dla wierzeń rdzennych Amerykanów o życiu pozagrobowym?",
+        "options": [
+          "Ścisła hierarchia nieba i piekła",
+          "Całkowite unicestwienie duszy",
+          "Śmierć jako przemiana i trwały związek z żywymi",
+          "Natychmiastowy powrót duszy do ciała fizycznego"
+        ],
+        "correctAnswer": "Śmierć jako przemiana i trwały związek z żywymi",
+        "explanation": "Wspólnym motywem jest to, że zmarli pozostają związani z żywymi, a śmierć jest przemianą, a nie końcem."
+      },
+      {
+        "id": "native-american-mt-q2",
+        "type": "trueFalse",
+        "question": "Szlak Duchów dla plemion Równin prowadzi do miejsca kary.",
+        "correctAnswer": "false",
+        "explanation": "Wiele plemion Równin opisuje Szlak Duchów (Drogę Mleczną) prowadzący do Krainy Wielu Domów, gdzie przodkowie mieszkają w obfitości."
+      },
+      {
+        "id": "native-american-mt-q3",
+        "type": "multipleChoice",
+        "question": "Czym są kaczyny dla ludów Pueblo?",
+        "options": [
+          "Mściwymi duchami",
+          "Demonicznymi istotami",
+          "Istotami chmur, które przynoszą deszcz i błogosławieństwa",
+          "Totemami zwierzęcymi"
+        ],
+        "correctAnswer": "Istotami chmur, które przynoszą deszcz i błogosławieństwa",
+        "explanation": "Duchy stają się kaczynami, istotami chmur, które przynoszą deszcz i błogosławieństwa żywym."
+      },
+      {
+        "id": "native-american-mt-q4",
+        "type": "matching",
+        "question": "Dopasuj pojęcie rdzennych Amerykanów do jego plemienia:",
+        "pairs": [
+          {
+            "left": "Szlak Duchów (Droga Mleczna)",
+            "right": "Plemiona Równin"
+          },
+          {
+            "left": "Sipapuni",
+            "right": "Ludy Pueblo"
+          },
+          {
+            "left": "Kraina Nocy",
+            "right": "Czirokezi"
+          },
+          {
+            "left": "Potlacze",
+            "right": "Ludy Północno-zachodniego Wybrzeża"
+          }
+        ],
+        "correctAnswer": [
+          "Szlak Duchów (Droga Mleczna)",
+          "Plemiona Równin",
+          "Sipapuni",
+          "Ludy Pueblo",
+          "Kraina Nocy",
+          "Czirokezi",
+          "Potlacze",
+          "Ludy Północno-zachodniego Wybrzeża"
+        ],
+        "explanation": "Te pojęcia są związane z konkretnymi tradycjami poszczególnych plemion rdzennych Amerykanów."
+      },
+      {
+        "id": "native-american-mt-q5",
+        "type": "multipleChoice",
+        "question": "Jaka jest główna rola zwierząt-duchów w pomocy duszom po śmierci?",
+        "options": [
+          "Stanowią przeszkody na drodze",
+          "Udzielają pomocy, ochrony i wskazówek",
+          "Wyzywają żyjących duchowych przywódców",
+          "Pochłaniają dusze niegodnych"
+        ],
+        "correctAnswer": "Udzielają pomocy, ochrony i wskazówek",
+        "explanation": "Zwierzęta-duchy... mają spotykać odchodzącą duszę i udzielać jej pomocy, ochrony i wskazówek w trakcie przemierzania świata duchów."
+      },
+      {
+        "id": "native-american-mt-q6",
+        "type": "trueFalse",
+        "question": "Zasłona między światem żywych a światem duchów jest zawsze całkowicie zamknięta.",
+        "correctAnswer": "false",
+        "explanation": "Zasłona między światem żywych a światem duchów bywa postrzegana jako cienka, przepuszczalna i możliwa do przekroczenia."
+      },
+      {
+        "id": "native-american-mt-q7",
+        "type": "multipleChoice",
+        "question": "Jak według wierzeń Czirokezów dusze mogą powrócić z Krainy Nocy?",
+        "options": [
+          "Tylko jako zwierzęta",
+          "Odradzając się w nowych ciałach lub łącząc się z siłami natury",
+          "Nigdy nie wracają",
+          "Jako mściwe upiory"
+        ],
+        "correctAnswer": "Odradzając się w nowych ciałach lub łącząc się z siłami natury",
+        "explanation": "Niektóre dusze stają się gwiazdami, inne łączą się z siłami natury. Ten „powrót” może przybierać różne formy: niektóre dusze mogą odrodzić się w nowych ludzkich ciałach... inne zaś mogą się przemienić i połączyć z siłami natury."
+      },
+      {
+        "id": "native-american-mt-q8",
+        "type": "matching",
+        "question": "Dopasuj pojęcie rdzennych Amerykanów do jego znaczenia:",
+        "pairs": [
+          {
+            "left": "Przemiana",
+            "right": "Śmierć jako przejście, a nie koniec"
+          },
+          {
+            "left": "Pośrednicy",
+            "right": "Szamani łączący światy"
+          },
+          {
+            "left": "Potlacze",
+            "right": "Zapewnienie statusu w życiu pozagrobowym dla ludów Północno-zachodniego Wybrzeża"
+          },
+          {
+            "left": "Sipapuni",
+            "right": "Miejsce wyjścia ludów Pueblo"
+          }
+        ],
+        "correctAnswer": [
+          "Przemiana",
+          "Śmierć jako przejście, a nie koniec",
+          "Pośrednicy",
+          "Szamani łączący światy",
+          "Potlacze",
+          "Zapewnienie statusu w życiu pozagrobowym dla ludów Północno-zachodniego Wybrzeża",
+          "Sipapuni",
+          "Miejsce wyjścia ludów Pueblo"
+        ],
+        "explanation": "Te pojęcia podkreślają kluczowe aspekty wierzeń rdzennych Amerykanów o życiu pozagrobowym."
+      }
+    ]
+  }
+}

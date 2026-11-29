@@ -1,0 +1,451 @@
+{
+  "id": "shinto",
+  "name": "Shinto",
+  "description": "Poznaj postrzeganie śmierci w shinto jako skalania i przemiany: od podróży do Yomi-no-kuni, przez oczyszczenie ducha w opiekuńcze kami, po trwały związek z duchami przodków.",
+  "icon": "torii_gate",
+  "color": "#8B0000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "shinto-intro",
+      "title": "Shinto: przemiana w kami i kegare",
+      "order": 1,
+      "content": "Shinto postrzega śmierć jako najwyższe skalanie („kegare”), a jednocześnie uznaje ją za przemianę, która zmarłego zamienia w opiekuńcze kami. Ten paradoks określa japońskie podejście do śmiertelności. W chwili śmierci „tamashii” (dusza, duch) oddziela się od ciała i rozpoczyna przemianę w kami, proces, który wymaga czasu i właściwych rytuałów. Pojęcie „kegare” wykracza poza śmierć i obejmuje różne formy nieczystości lub zmazy, zarówno fizycznej, jak i duchowej. Te nieczystości zakłócają harmonię między ludźmi a kami i muszą zostać oczyszczone rytuałami, by przywrócić równowagę i dobrostan. Dlatego śmierć jako źródło skrajnego kegare wymaga specyficznych rytuałów, które kontrolują jej destrukcyjny wpływ.",
+      "keyTerms": [
+        "Kami",
+        "Kegare (skalanie)",
+        "Tamashii (dusza, duch)",
+        "Onryō",
+        "Yomi-no-kuni",
+        "Rytuały oczyszczenia"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q1-1",
+          "type": "multipleChoice",
+          "question": "Jak shinto postrzega przede wszystkim śmierć?",
+          "options": [
+            "Jako radosne spotkanie",
+            "Jako najwyższe skalanie i przemianę",
+            "Jako karę za grzechy",
+            "Jako całkowity koniec istnienia"
+          ],
+          "correctAnswer": "Jako najwyższe skalanie i przemianę",
+          "explanation": "Shinto postrzega śmierć jako najwyższe skalanie (kegare), a jednocześnie jako przemianę zmarłego w opiekuńcze kami."
+        },
+        {
+          "id": "shinto-q1-2",
+          "type": "trueFalse",
+          "question": "Przemiana tamashii w kami dokonuje się natychmiast po śmierci.",
+          "correctAnswer": "false",
+          "explanation": "W chwili śmierci dusza w pełni się oddziela i rozpoczyna przemianę w kami, lecz proces ten wymaga czasu i właściwych rytuałów."
+        },
+        {
+          "id": "shinto-q1-3",
+          "type": "multipleChoice",
+          "question": "Czym jest „kegare” w shinto?",
+          "options": [
+            "Formą błogosławieństwa",
+            "Rodzajem ofiary",
+            "Skalaniem lub zmazą",
+            "Boskim duchem"
+          ],
+          "correctAnswer": "Skalaniem lub zmazą",
+          "explanation": "Pojęcie „kegare” wykracza poza śmierć i obejmuje różne formy nieczystości lub zmazy, zarówno fizycznej, jak i duchowej."
+        },
+        {
+          "id": "shinto-q1-4",
+          "type": "trueFalse",
+          "question": "Rytuały oczyszczenia mają znaczenie w shinto, ponieważ usuwają kegare.",
+          "correctAnswer": "true",
+          "explanation": "Te nieczystości zakłócają harmonię między ludźmi a kami i muszą zostać oczyszczone rytuałami, by przywrócić równowagę i dobrostan."
+        },
+        {
+          "id": "shinto-q1-5",
+          "type": "multipleChoice",
+          "question": "Czym jest „tamashii” w shinto?",
+          "options": [
+            "Ciałem fizycznym",
+            "Duszą, duchem",
+            "Rodzajem rytuału",
+            "Złą istotą"
+          ],
+          "correctAnswer": "Duszą, duchem",
+          "explanation": "W chwili śmierci „tamashii” (dusza, duch) oddziela się od ciała i rozpoczyna przemianę w kami."
+        },
+        {
+          "id": "shinto-q1-6",
+          "type": "trueFalse",
+          "question": "Śmierć uważana jest w shinto za niewielką formę kegare.",
+          "correctAnswer": "false",
+          "explanation": "Dlatego śmierć jako źródło skrajnego kegare wymaga specyficznych rytuałów, które kontrolują jej destrukcyjny wpływ."
+        }
+      ]
+    },
+    {
+      "id": "shinto-souls-onryo",
+      "title": "Wiele dusz i onryō: opanowywanie mściwych duchów",
+      "order": 2,
+      "content": "Tradycyjne wierzenia shinto zakładają, że człowiek posiada wiele dusz: „aramitama” (dziki duch) i „nigimitama” (łagodny duch). Bez właściwych obrzędów aramitama może stać się mściwym „onryō”, nawiedzającym żywych i sprowadzającym kataklizmy, takie jak klęski żywiołowe, choroby czy niepokoje społeczne. To podkreśla wagę ludzkich działań w kształtowaniu stanu zmarłego ducha. Właściwe ceremonie, w tym kunsztowne obrzędy pogrzebowe, rytuały oczyszczenia oraz stałe ofiary przy ołtarzach przodków, mają kluczowe znaczenie dla uspokojenia aramitama, pozwalając nigimitama wyłonić się jako opiekuńczy przodek. Rozróżnienie tych aspektów duszy ukazuje dynamiczną relację między żywymi a umarłymi, w której dobrostan wspólnoty zależy od szacunkowego traktowania duchów przodków. Jeśli pojawi się onryō, kapłani shinto mogą odprawić specyficzne rytuały egzorcyzmu, by go udobruchać lub przepędzić.",
+      "keyTerms": [
+        "Aramitama (dziki duch)",
+        "Nigimitama (łagodny duch)",
+        "Onryō (mściwy duch)",
+        "Opiekuńczy przodek",
+        "Obrzędy pogrzebowe",
+        "Ołtarze przodków",
+        "Rytuały egzorcyzmu"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q2-1",
+          "type": "multipleChoice",
+          "question": "Który duch może bez właściwych obrzędów stać się mściwym onryō?",
+          "options": [
+            "Nigimitama",
+            "Tamashii",
+            "Aramitama",
+            "Kami"
+          ],
+          "correctAnswer": "Aramitama",
+          "explanation": "Bez właściwych obrzędów aramitama może stać się mściwym onryō, nawiedzającym żywych."
+        },
+        {
+          "id": "shinto-q2-2",
+          "type": "trueFalse",
+          "question": "Nigimitama to dziki duch, który trzeba uspokoić.",
+          "correctAnswer": "false",
+          "explanation": "Aramitama to dziki duch, który bez właściwych obrzędów może stać się mściwym onryō. Nigimitama wyłania się jako opiekuńczy przodek."
+        },
+        {
+          "id": "shinto-q2-3",
+          "type": "multipleChoice",
+          "question": "Jakie są skutki nieudobruchanego onryō?",
+          "options": [
+            "Przynosi szczęście",
+            "Sprowadza kataklizmy i nawiedza żywych",
+            "Staje się duchem opiekuńczym",
+            "Natychmiast się reinkarnuje"
+          ],
+          "correctAnswer": "Sprowadza kataklizmy i nawiedza żywych",
+          "explanation": "Bez właściwych obrzędów aramitama może stać się mściwym „onryō”, nawiedzającym żywych i sprowadzającym kataklizmy, takie jak klęski żywiołowe, choroby czy niepokoje społeczne."
+        },
+        {
+          "id": "shinto-q2-4",
+          "type": "trueFalse",
+          "question": "Shinto podkreśla, że ludzkie działania nie mają wpływu na stan zmarłych duchów.",
+          "correctAnswer": "false",
+          "explanation": "To podkreśla wagę ludzkich działań w kształtowaniu stanu zmarłego ducha."
+        },
+        {
+          "id": "shinto-q2-5",
+          "type": "multipleChoice",
+          "question": "Co pozwala nigimitama wyłonić się jako opiekuńczy przodek?",
+          "options": [
+            "Naturalny rozpad z upływem czasu",
+            "Własna wola ducha",
+            "Właściwe ceremonie i stałe ofiary",
+            "Dekret władz"
+          ],
+          "correctAnswer": "Właściwe ceremonie i stałe ofiary",
+          "explanation": "Właściwe ceremonie, w tym kunsztowne obrzędy pogrzebowe, rytuały oczyszczenia oraz stałe ofiary przy ołtarzach przodków, mają kluczowe znaczenie dla uspokojenia aramitama, pozwalając nigimitama wyłonić się jako opiekuńczy przodek."
+        },
+        {
+          "id": "shinto-q2-6",
+          "type": "trueFalse",
+          "question": "Jeśli pojawi się onryō, nie ma nic, co można by zrobić, by temu zaradzić.",
+          "correctAnswer": "false",
+          "explanation": "Jeśli pojawi się onryō, kapłani shinto mogą odprawić specyficzne rytuały egzorcyzmu, by go udobruchać lub przepędzić."
+        }
+      ]
+    },
+    {
+      "id": "shinto-yomi-no-kuni",
+      "title": "Yomi-no-kuni: mroczny świat podziemi",
+      "order": 3,
+      "content": "Po śmierci nowo zmarły zwykle udaje się do „Yomi-no-kuni”, mrocznego świata podziemi. Yomi, opisywany w starożytnych japońskich mitach takich jak Kojiki, jest pustynnym, skalanym i rozkładającym się miejscem, często kojarzonym z ciemnością i nieczystością. Nie jest to miejsce kary w zachodnim sensie wiecznej męki, lecz kraina rytualnego skalania, z której należy powrócić oczyszczonym. Żywi są przestrzegani przed zapuszczaniem się do Yomi ze względu na jego kalającą naturę, czego przykładem jest mit o próbie Izanagiego, by odzyskać Izanami z Yomi, która zakończyła się jego rytualnym oczyszczeniem po powrocie do świata żywych. Podróż do Yomi i pobyt tam są częścią procesu, w którym „tamashii” stopniowo zrzuca ziemskie nieczystości i przemienia się w oczyszczonego ducha przodka lub kami, zajmując ostatecznie miejsce wśród zbiorowych duchów przodków.",
+      "keyTerms": [
+        "Yomi-no-kuni (podziemie)",
+        "Kojiki (starożytny tekst)",
+        "Pustynne/skalane",
+        "Rytualne skalanie",
+        "Izanagi",
+        "Izanami",
+        "Duch przodka"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q3-1",
+          "type": "multipleChoice",
+          "question": "Dokąd według wierzeń shinto zwykle udają się nowo zmarli?",
+          "options": [
+            "Takamagahara",
+            "Tokoyo-no-kuni",
+            "Yomi-no-kuni",
+            "Ne-no-kuni"
+          ],
+          "correctAnswer": "Yomi-no-kuni",
+          "explanation": "Nowo zmarli udają się do Yomi-no-kuni, mrocznego świata podziemi."
+        },
+        {
+          "id": "shinto-q3-2",
+          "type": "trueFalse",
+          "question": "Yomi-no-kuni opisywane jest jako miejsce tętniącego pięknem i radości.",
+          "correctAnswer": "false",
+          "explanation": "Yomi jest pustynnym, skalanym i rozkładającym się miejscem, często kojarzonym z ciemnością i nieczystością."
+        },
+        {
+          "id": "shinto-q3-3",
+          "type": "multipleChoice",
+          "question": "Jaka jest główna cecha Yomi-no-kuni pod względem jego wpływu na duchy?",
+          "options": [
+            "Zapewnia wieczną błogość",
+            "Natychmiast oczyszcza duchy",
+            "Jest krainą rytualnego skalania",
+            "Oferuje reinkarnację"
+          ],
+          "correctAnswer": "Jest krainą rytualnego skalania",
+          "explanation": "Nie jest to miejsce kary w zachodnim sensie wiecznej męki, lecz kraina rytualnego skalania, z której należy powrócić oczyszczonym."
+        },
+        {
+          "id": "shinto-q3-4",
+          "type": "trueFalse",
+          "question": "Mit o Izanagim i Izanami ilustruje pozytywny, zachęcający charakter Yomi-no-kuni.",
+          "correctAnswer": "false",
+          "explanation": "Żywi są przestrzegani przed zapuszczaniem się do Yomi ze względu na jego kalającą naturę, czego przykładem jest mit o próbie Izanagiego, by odzyskać Izanami z Yomi, która zakończyła się jego rytualnym oczyszczeniem po powrocie do świata żywych."
+        },
+        {
+          "id": "shinto-q3-5",
+          "type": "multipleChoice",
+          "question": "W którym starożytnym tekście opisane jest Yomi-no-kuni?",
+          "options": [
+            "Opowieść o Genjim",
+            "Kojiki",
+            "Wyłącznie w Nihon Shoki",
+            "Księga herbaty"
+          ],
+          "correctAnswer": "Kojiki",
+          "explanation": "Yomi, opisywany w starożytnych japońskich mitach takich jak Kojiki, jest pustynnym, skalanym i rozkładającym się miejscem."
+        },
+        {
+          "id": "shinto-q3-6",
+          "type": "trueFalse",
+          "question": "Podróż do Yomi jest częścią ostatecznej przemiany ducha w kami.",
+          "correctAnswer": "true",
+          "explanation": "Podróż do Yomi i pobyt tam są częścią procesu, w którym „tamashii” stopniowo zrzuca ziemskie nieczystości i przemienia się w oczyszczonego ducha przodka lub kami."
+        }
+      ]
+    },
+    {
+      "id": "shinto-ancestor-worship-obon",
+      "title": "Przodkowie jako kami i święto Obon",
+      "order": 4,
+      "content": "W shinto duchy przodków nie są jedynie wspominane; są aktywnie czczone i mogą stać się „kami”, boskimi duchami, które nadal wpływają na życie swoich potomków. Centralne miejsce w tej praktyce zajmują domowe ołtarze („kamidana”), będące punktami codziennych ofiar i modlitw, które wzmacniają ciągły związek między żywymi a zmarłymi. Przemiana zmarłego w czczone kami przodka dokonuje się zazwyczaj na przestrzeni kilku pokoleń, poprzez konsekwentne obrzędy pogrzebowe i kult, co oznacza jego oczyszczenie i wyniesienie do sakralnego statusu. Ta trwająca relacja zapewnia, że przodkowie udzielają ochrony, wskazówek i błogosławieństw swoim żyjącym rodzinom. Coroczne święto Obon (zwykle w sierpniu) jest ważnym wydarzeniem, podczas którego japońskie rodziny witają duchy swoich przodków w domach. Zapala się lampiony, by prowadzić duchy, przygotowuje się specjalne potrawy, a rodzinne spotkania umacniają więzi wspólnoty. To święto podkreśla radosny aspekt czci przodków oraz wiarę w trwałą obecność i życzliwy wpływ zmarłych.",
+      "keyTerms": [
+        "Kami przodków",
+        "Kamidana (domowe ołtarze)",
+        "Ofiary/modlitwy",
+        "Święto Obon",
+        "Trwała obecność",
+        "Życzliwy wpływ",
+        "Przemiana w kami"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q4-1",
+          "type": "multipleChoice",
+          "question": "Czym są „kamidana” w shinto?",
+          "options": [
+            "Świętymi górami",
+            "Domowymi ołtarzami dla duchów przodków",
+            "Rodzajami rytuałów oczyszczenia",
+            "Mściwymi duchami"
+          ],
+          "correctAnswer": "Domowymi ołtarzami dla duchów przodków",
+          "explanation": "Domowe ołtarze („kamidana”) są centralne dla tej praktyki, będąc punktami codziennych ofiar i modlitw."
+        },
+        {
+          "id": "shinto-q4-2",
+          "type": "trueFalse",
+          "question": "Duchy przodków w shinto uważane są za nieposiadające żadnego wpływu na żywych.",
+          "correctAnswer": "false",
+          "explanation": "Duchy przodków są aktywnie czczone i mogą stać się „kami”, boskimi duchami, które nadal wpływają na życie swoich potomków."
+        },
+        {
+          "id": "shinto-q4-3",
+          "type": "multipleChoice",
+          "question": "Jaki jest główny cel święta Obon?",
+          "options": [
+            "Przepędzenie złych duchów",
+            "Świętowanie nowych zbiorów",
+            "Powitanie duchów przodków w domach",
+            "Odprawianie rytuałów egzorcyzmu"
+          ],
+          "correctAnswer": "Powitanie duchów przodków w domach",
+          "explanation": "Coroczne święto Obon to ważne wydarzenie, podczas którego japońskie rodziny witają duchy swoich przodków w domach."
+        },
+        {
+          "id": "shinto-q4-4",
+          "type": "trueFalse",
+          "question": "Przemiana zmarłego w przodka-kami dokonuje się natychmiast po śmierci.",
+          "correctAnswer": "false",
+          "explanation": "Przemiana zmarłego w czczone kami przodka dokonuje się zazwyczaj na przestrzeni kilku pokoleń, poprzez konsekwentne obrzędy pogrzebowe i kult."
+        },
+        {
+          "id": "shinto-q4-5",
+          "type": "multipleChoice",
+          "question": "Czym prowadzi się duchy podczas Obon?",
+          "options": [
+            "Dzwonami i bębnami",
+            "Lampionami",
+            "Świętymi tekstami",
+            "Płatkami kwiatów"
+          ],
+          "correctAnswer": "Lampionami",
+          "explanation": "Zapala się lampiony, by prowadzić duchy, przygotowuje się specjalne potrawy, a rodzinne spotkania umacniają więzi wspólnoty."
+        },
+        {
+          "id": "shinto-q4-6",
+          "type": "trueFalse",
+          "question": "Kami przodków udzielają ochrony, wskazówek i błogosławieństw swoim żyjącym rodzinom.",
+          "correctAnswer": "true",
+          "explanation": "Ta trwająca relacja zapewnia, że przodkowie udzielają ochrony, wskazówek i błogosławieństw swoim żyjącym rodzinom."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "shinto-mastery",
+    "title": "Test mistrzowski: życie pozagrobowe w shinto",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "shinto-mt-q1",
+        "type": "multipleChoice",
+        "question": "Co jest najwyższym skalaniem w shinto?",
+        "options": [
+          "Kłamstwo",
+          "Kradzież",
+          "Śmierć (kegare)",
+          "Brak szacunku dla starszych"
+        ],
+        "correctAnswer": "Śmierć (kegare)",
+        "explanation": "Shinto postrzega śmierć jako najwyższe skalanie („kegare”)."
+      },
+      {
+        "id": "shinto-mt-q2",
+        "type": "trueFalse",
+        "question": "„Nigimitama” to dziki duch, który może stać się „onryō”.",
+        "correctAnswer": "false",
+        "explanation": "Bez właściwych obrzędów „aramitama” (dziki duch) może stać się mściwym „onryō”."
+      },
+      {
+        "id": "shinto-mt-q3",
+        "type": "multipleChoice",
+        "question": "Czym charakteryzuje się przede wszystkim Yomi-no-kuni?",
+        "options": [
+          "Wieczną błogością",
+          "Tętniącymi życiem krajobrazami",
+          "Mrocznym, skalanym pustkowiem",
+          "Cyklami reinkarnacji"
+        ],
+        "correctAnswer": "Mrocznym, skalanym pustkowiem",
+        "explanation": "Yomi jest pustynnym, skalanym i rozkładającym się miejscem, często kojarzonym z ciemnością i nieczystością."
+      },
+      {
+        "id": "shinto-mt-q4",
+        "type": "matching",
+        "question": "Dopasuj pojęcie shinto do jego opisu:",
+        "pairs": [
+          {
+            "left": "Tamashii",
+            "right": "Dusza, duch"
+          },
+          {
+            "left": "Onryō",
+            "right": "Mściwy duch"
+          },
+          {
+            "left": "Kamidana",
+            "right": "Domowe ołtarze"
+          },
+          {
+            "left": "Obon",
+            "right": "Święto powitania przodków w domach"
+          }
+        ],
+        "correctAnswer": [
+          "Tamashii",
+          "Dusza, duch",
+          "Onryō",
+          "Mściwy duch",
+          "Kamidana",
+          "Domowe ołtarze",
+          "Obon",
+          "Święto powitania przodków w domach"
+        ],
+        "explanation": "To kluczowe pojęcia wierzeń i praktyk shinto."
+      },
+      {
+        "id": "shinto-mt-q5",
+        "type": "multipleChoice",
+        "question": "Co dzieje się z duchem zmarłego po kilku pokoleniach właściwej czci?",
+        "options": [
+          "Całkowicie znika",
+          "Staje się czczonym kami przodkiem",
+          "Staje się onryō",
+          "Zostaje reinkarnowany"
+        ],
+        "correctAnswer": "Staje się czczonym kami przodkiem",
+        "explanation": "Przemiana zmarłego w czczone kami przodka dokonuje się zazwyczaj na przestrzeni kilku pokoleń, poprzez konsekwentne obrzędy pogrzebowe i kult."
+      },
+      {
+        "id": "shinto-mt-q6",
+        "type": "trueFalse",
+        "question": "Yomi-no-kuni uważane jest za miejsce wiecznej kary dla występnych.",
+        "correctAnswer": "false",
+        "explanation": "Nie jest to miejsce kary w zachodnim sensie wiecznej męki, lecz kraina rytualnego skalania, z której należy powrócić oczyszczonym."
+      },
+      {
+        "id": "shinto-mt-q7",
+        "type": "multipleChoice",
+        "question": "Jaka jest główna rola kami przodków wobec żyjących?",
+        "options": [
+          "Sprowadzanie nieszczęścia",
+          "Udzielanie ochrony, wskazówek i błogosławieństw",
+          "Domaganie się ofiar",
+          "Pozostawanie oderwanym od ziemskich spraw"
+        ],
+        "correctAnswer": "Udzielanie ochrony, wskazówek i błogosławieństw",
+        "explanation": "Ta trwająca relacja zapewnia, że przodkowie udzielają ochrony, wskazówek i błogosławieństw swoim żyjącym rodzinom."
+      },
+      {
+        "id": "shinto-mt-q8",
+        "type": "matching",
+        "question": "Dopasuj aspekt duszy w shinto do jego cechy:",
+        "pairs": [
+          {
+            "left": "Aramitama",
+            "right": "Dziki duch, potencjalnie mściwy"
+          },
+          {
+            "left": "Nigimitama",
+            "right": "Łagodny duch, opiekuńczy przodek"
+          }
+        ],
+        "correctAnswer": [
+          "Aramitama",
+          "Dziki duch, potencjalnie mściwy",
+          "Nigimitama",
+          "Łagodny duch, opiekuńczy przodek"
+        ],
+        "explanation": "To dwa aspekty duszy w tradycyjnych wierzeniach shinto."
+      }
+    ]
+  }
+}

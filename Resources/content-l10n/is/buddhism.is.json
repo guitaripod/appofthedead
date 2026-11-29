@@ -1,0 +1,645 @@
+{
+  "id": "buddhism",
+  "name": "Búddismi",
+  "description": "Kannaðu gangverk þjáningar og frelsunar í búddisma, með áherslu á hringrás Samsara, upplausn frumefnanna, sex tilverusviðin, Bardo og lokatakmarkið, Nirvana.",
+  "icon": "dharma_wheel",
+  "color": "#FF8C00",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "buddhism-intro",
+      "title": "Búddismi: Uppbygging þjáningarinnar og upplausn frumefnanna",
+      "order": 1,
+      "content": "Búddismi er ólíkur mörgum öðrum andlegum hefðum því kenningar hans snúast ekki um kosmískan skapara eða einn alsherjardóm, heldur um flókið gangverk þjáningar (dukkha) og leiðina til frelsunar (Nirvana). Dauðinn er í þessu samhengi ekki endanlegur endir heldur enn ein djúpstæð umskipti í upphafslausu flakki gegnum Samsara, endalausa hringrás tilverunnar, endurfæðingar og endurdauða. Þessi hringrás knýr áfram þrá, andúð og fáfræði, sem binda verur við ýmis tilverusvið. Búddha lýsti augnablik dauðans af einstakri nákvæmni, líkt og læknir myndi gera, og greindi frá stigvaxandi upplausn þeirra frumefna sem mynda lifandi veru. Fyrst leysist frumefnið „jörð“ (festa, líkamsstarfsemi) upp í „vatn“ (vökva, raka), sem veldur tilfinningu um að sökkva eða kremjast. Síðan leysist „vatn“ upp í „eld“ (hita, efnaskipti), sem leiðir til þess að líkamshitinn hverfur og ekki er lengur hægt að finna fyrir þorsta eða hungri. Næst leysist „eldur“ upp í „loft“ (hreyfingu, öndun), sem veldur því að öndunin stöðvast og menn upplifa sterka vinda eða innri ókyrrð. Í kjölfarið leysist „loft“ upp í „meðvitund“ (skynjun), og ytri og innri skynjun dofnar. Að lokum leysist meðvitundin sjálf upp í „rúm“, sem endar í djúpri og dýpri birtu. Hvert stig færir með sér sérstakar innri og ytri sýnir og upplifanir, og gefur þeim sem hafa undirbúið sig með hugleiðslu og skilningi lokatækifæri til innsæis og frelsunar. Þessi nákvæma sundurgreining dauðaferlisins undirstrikar óvarandi eðli allra samsettra fyrirbæra og stöðugt, karmískt knúna eðli tilverunnar í Samsara.",
+      "keyTerms": [
+        "Samsara",
+        "Nirvana",
+        "Upplausn frumefna",
+        "Dukkha",
+        "Óvarandi eðli",
+        "Karma"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvað markar dauðinn fyrst og fremst í búddisma?",
+          "options": [
+            "Endi tilverunnar",
+            "Upphaf eilífrar sælu",
+            "Enn ein umskipti í Samsara",
+            "Beina leið til Nirvana"
+          ],
+          "correctAnswer": "Enn ein umskipti í Samsara",
+          "explanation": "Dauðinn markar einungis enn ein umskipti í upphafslausu flakki gegnum Samsara."
+        },
+        {
+          "id": "buddhism-q1-2",
+          "type": "trueFalse",
+          "question": "Búddha lýsti ekki augnablik dauðans í smáatriðum.",
+          "correctAnswer": "false",
+          "explanation": "Búddha lýsti augnabliki dauðans af klínískri nákvæmni og rakti upplausn frumefnanna."
+        },
+        {
+          "id": "buddhism-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvaða frumefni leysist fyrst upp í dauðaferlinu samkvæmt búddískum kenningum?",
+          "options": [
+            "Vatn",
+            "Eldur",
+            "Jörð",
+            "Loft"
+          ],
+          "correctAnswer": "Jörð",
+          "explanation": "Frumefnið „jörð“ (festa, líkamsstarfsemi) leysist fyrst upp í „vatn“."
+        },
+        {
+          "id": "buddhism-q1-4",
+          "type": "trueFalse",
+          "question": "Samsara vísar til endalausrar hringrásar tilverunnar, endurfæðingar og endurdauða.",
+          "correctAnswer": "true",
+          "explanation": "Þessi hringrás knýr áfram þrá, andúð og fáfræði, sem binda verur við ýmis tilverusvið."
+        },
+        {
+          "id": "buddhism-q1-5",
+          "type": "multipleChoice",
+          "question": "Hvað knýr hringrás Samsara áfram samkvæmt búddisma?",
+          "options": [
+            "Guðlegur vilji",
+            "Tilviljun",
+            "Þrá, andúð og fáfræði",
+            "Náttúrulögmál ein og sér"
+          ],
+          "correctAnswer": "Þrá, andúð og fáfræði",
+          "explanation": "Þessi hringrás knýr áfram þrá, andúð og fáfræði, sem binda verur við ýmis tilverusvið."
+        },
+        {
+          "id": "buddhism-q1-6",
+          "type": "trueFalse",
+          "question": "Meðvitundin leysist upp í rúm sem síðasta stig dauðaferlisins.",
+          "correctAnswer": "true",
+          "explanation": "Að lokum leysist meðvitundin sjálf upp í „rúm“, sem endar í djúpri og dýpri birtu."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-god-asura",
+      "title": "Guða- og Asura-tilverusviðin: Unaður, átök og óvarandi eðli",
+      "order": 2,
+      "content": "Sex tilverusvið tilverunnar (eða endurfæðingar), sem spanna alla möguleika innan Samsara, eru ekki einungis bókstaflegir áfangastaðir heldur einnig djúpstæðlega tengd meðvitundarástöndum og karmískum ummerkjum. Guðasviðin (Deva Loka) glitra af óhugsandi unaði og takmarkalausum þægindum. Þar lifa verur sem nefnast Devas í ógnarlega langan tíma, sumar í milljónir ára, í fínum líkömum úr hreinu ljósi, og allar langanir virðast uppfyllast án fyrirhafnar. Þær búa yfir gífurlegu afli, dvelja í stórkostlegum himneskum höllum og njóta stöðugrar gleði og skynjunarnautna. Þessi þægindi skapa þó sjálf alvarlega andlega hindrun: andlegur þroski, eins og að iðka Dharma eða rækta visku, er afar erfiður, ef ekki ógerlegur, í ástandi þar sem hvorki er þjáning né knýjandi þörf. Devas, uppteknir af unaði sínum, gleyma oft óvarandi eðli tilveru sinnar. Þegar hinn mikli uppsafnaði jákvæði karma-forði þeirra loks þrýtur, upplifa þær skelfilegt „fall“ þar sem þær átta sig á því að sæluríkri tilveru þeirra er að ljúka, sem oft leiðir til mikillar sorgar og síðan endurfæðingar á lægri tilverusviðum vegna viðloðunar þeirra og tengsla. Asura-sviðin eru byggð Asuras, öflugum hálfguðum sem búa yfir nær guðdómlegum styrk og langlífi og búa oft í gnægðarborgum. Engu að síður eru þeir stöðugt uppteknir af gífurlegri öfund, afbrýði og hroka. Svið þeirra einkennist af stöðugum deilum og eilífum stríðsrekstri gegn Devas, sem þeir öfunda. Þrátt fyrir mátt sinn sóa Asuras stórkostlegri orku sinni í látlausum átökum og óánægju og finna aldrei sanna ró né sátt. Endurfæðing á Asura-sviðinu er yfirleitt afleiðing fyrri gjörða sem drifnar voru áfram af mikilli samkeppnisfýsn, öfund, hroka og löngun til að drottna yfir öðrum. Bæði guða- og Asura-sviðin eru, þrátt fyrir augljósa dýrð sína eða mátt, að lokum forgengilegir áfangastaðir innan Samsara og veita enga varanlega lausn undan þjáningu.",
+      "keyTerms": [
+        "Sex tilverusvið",
+        "Guðasvið (Deva Loka)",
+        "Devas",
+        "Asuras",
+        "Þrotning karma",
+        "Óvarandi eðli",
+        "Afbrýði",
+        "Hroki"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvers vegna er andlegur þroski erfiður á guðasviðunum?",
+          "options": [
+            "Of mikil þjáning",
+            "Of mikil þægindi",
+            "Skortur á þrá",
+            "Skortur á þekkingu"
+          ],
+          "correctAnswer": "Of mikil þægindi",
+          "explanation": "Andlegur þroski reynist ógerlegur innan um slík þægindi á guðasviðunum."
+        },
+        {
+          "id": "buddhism-q2-2",
+          "type": "trueFalse",
+          "question": "Asuras eru þekktir fyrir friðsamt og samvinnuþýtt eðli.",
+          "correctAnswer": "false",
+          "explanation": "Asuras brenna af afbrýði og heyja eilíft stríð gegn guðunum."
+        },
+        {
+          "id": "buddhism-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvað gerist um Devas þegar jákvæður karma-forði þeirra þrýtur?",
+          "options": [
+            "Þær öðlast Nirvana",
+            "Þær verða að Asuras",
+            "Þær upplifa skelfilegt fall og endurfæðast á lægri sviðum",
+            "Þær dvelja að eilífu á guðasviðunum"
+          ],
+          "correctAnswer": "Þær upplifa skelfilegt fall og endurfæðast á lægri sviðum",
+          "explanation": "Þegar hinn mikli uppsafnaði jákvæði karma-forði þeirra loks þrýtur upplifa þær skelfilegt „fall“, sem oft leiðir til mikillar sorgar og síðan endurfæðingar á lægri sviðum vegna viðloðunar þeirra og tengsla."
+        },
+        {
+          "id": "buddhism-q2-4",
+          "type": "trueFalse",
+          "question": "Devas geta lifað í milljónir ára í himneskum höllum.",
+          "correctAnswer": "true",
+          "explanation": "Þar lifa verur sem nefnast Devas í ógnarlega langan tíma, sumar í milljónir ára, í fínum líkömum úr hreinu ljósi."
+        },
+        {
+          "id": "buddhism-q2-5",
+          "type": "multipleChoice",
+          "question": "Hvað einkennir Asura-sviðið fyrst og fremst?",
+          "options": [
+            "Fullkomin ró og sátt",
+            "Stöðugar deilur og eilíft stríð",
+            "Djúp hugleiðsla og viska",
+            "Öfgafull fátækt og hungur"
+          ],
+          "correctAnswer": "Stöðugar deilur og eilíft stríð",
+          "explanation": "Svið þeirra einkennist af stöðugum deilum og eilífum stríðsrekstri gegn Devas, sem þeir öfunda."
+        },
+        {
+          "id": "buddhism-q2-6",
+          "type": "trueFalse",
+          "question": "Bæði guða- og Asura-sviðin veita varanlega lausn undan þjáningu.",
+          "correctAnswer": "false",
+          "explanation": "Bæði guða- og Asura-sviðin eru, þrátt fyrir augljósa dýrð sína eða mátt, að lokum forgengilegir áfangastaðir innan Samsara og veita enga varanlega lausn undan þjáningu."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-human-animal",
+      "title": "Mannheimurinn og dýraheimurinn: Tækifæri og hindranir",
+      "order": 3,
+      "content": "Mannheimurinn (Manusya Loka) er talinn einstaklega dýrmætur og best til þess fallinn að þroska andlegt líf innan hringrásar Samsara. Hann er eina tilverusviðið þar sem uppljómun (bodhi) og að lokum Nirvana eru raunverulega möguleg. Ástæðan er sú að mannleg tilvera býður upp á viðkvæmt og mikilvægt jafnvægi þjáningar og hamingju. Ólíkt öfgum guðasviðanna, þar sem þægindin gera andlega leit óþarfa, eða neðri sviðanna, þar sem þjáningin er of yfirþyrmandi til einbeittrar iðkunar, veitir mannleg tilvera nægilega þjáningu til að knýja fram leitina að frelsun og nægilegt frelsi og greind til að stunda hana. Þess vegna er „dýrmæt mannsfæðing“ oft líkt við sjaldgæfan gimstein, tækifæri sem hverfur fljótt og á ekki að fara til spillis. Mannheimurinn er kjörinn jarðvegur til að skilja fjórar göfugu sannindin og iðka hinn áttfalda veg. Endurfæðing í mannheiminum er afleiðing af jafnvægi góðs og ills karma, ásamt þrám eftir framtíðartilveru sem manneskja. Dýraheimurinn (Tiryak Yoni) einkennist af vitund sem er yfirgnæfandi hulin fáfræði, eðlishvöt og meðfæddri getuleysi til að skilja eða iðka Dharma. Dýr þjást gríðarlega af rándýrum, misnotkun manna og stöðugum ótta. Tilvera þeirra stjórnast að mestu af frumstæðum hvötum eins og hungri, lífsbaráttu og æxlun, og lítið rúm er fyrir andlega íhugun eða siðferðilegan greinarmun. Tíbeskir búddískir textar lýsa nákvæmlega ákveðnum karmískum orsökum sem geta leitt til endurfæðingar á dýrasviðinu. Til dæmis er sagt að alvarleg kynferðisleg misbeiting, sérstaklega fram hjá maka eða nýting annarra, leiði til endurfæðingar sem ormar, skordýr eða fuglar. Þjófnaður getur haft í för með sér endurfæðingu sem húsdýr sem stöðugt er nýtt til vinnu eða neyslu. Manndráp getur leitt til endurfæðingar sem bráðardýr sem stöðugt er veitt. Þessar lýsingar draga fram beint orsakasamband gjörða (karma) og síðari tilverustöðu og undirstrika brýna þörf á siðferðilegu athæfi í mannheiminum til að forðast slíkar óheppilegar endurfæðingar.",
+      "keyTerms": [
+        "Mannheimurinn",
+        "Uppljómun (Bodhi)",
+        "Dýrmæt mannsfæðing",
+        "Dýraheimurinn",
+        "Dharma",
+        "Fjórar göfugu sannindin",
+        "Áttfaldi vegurinn",
+        "Karmískar orsakir"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvaða tilverusvið er talið best til andlegs þroska og uppljómunar í búddisma?",
+          "options": [
+            "Guðasviðið",
+            "Dýraheimurinn",
+            "Mannheimurinn",
+            "Helvítissviðið"
+          ],
+          "correctAnswer": "Mannheimurinn",
+          "explanation": "Mannheimurinn jafnar þjáningu og hamingju best til andlegs þroska, og því er uppljómun möguleg þar."
+        },
+        {
+          "id": "buddhism-q3-2",
+          "type": "trueFalse",
+          "question": "Dýr í dýraheiminum eru fær um að skilja dharma.",
+          "correctAnswer": "false",
+          "explanation": "Dýr upplifa vitund sem er hulin fáfræði og geta ekki skilið dharma."
+        },
+        {
+          "id": "buddhism-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvers vegna er mannsfæðing talin „dýrmæt“ í búddisma?",
+          "options": [
+            "Menn lifa lengst",
+            "Menn eru öflugustu verurnar",
+            "Hún býður upp á hið fullkomna jafnvægi fyrir andlega frelsun",
+            "Menn þjást ekki"
+          ],
+          "correctAnswer": "Hún býður upp á hið fullkomna jafnvægi fyrir andlega frelsun",
+          "explanation": "Mannleg tilvera býður upp á viðkvæmt og mikilvægt jafnvægi þjáningar og hamingju og er því eina tilverusviðið þar sem uppljómun er möguleg."
+        },
+        {
+          "id": "buddhism-q3-4",
+          "type": "trueFalse",
+          "question": "„Dýrmæt mannsfæðing“ er algeng og auðfengin.",
+          "correctAnswer": "false",
+          "explanation": "„Dýrmæt mannsfæðing“ er oft líkt við sjaldgæfan gimstein, tækifæri sem hverfur fljótt og á ekki að fara til spillis."
+        },
+        {
+          "id": "buddhism-q3-5",
+          "type": "multipleChoice",
+          "question": "Hvað getur samkvæmt tíbeskum textum leitt til endurfæðingar sem húsdýr?",
+          "options": [
+            "Hugleiðsluiðkun",
+            "Þjófnaður",
+            "Góðgerðarverk",
+            "Leit að visku"
+          ],
+          "correctAnswer": "Þjófnaður",
+          "explanation": "Þjófnaður getur haft í för með sér endurfæðingu sem húsdýr sem stöðugt er nýtt til vinnu eða neyslu."
+        },
+        {
+          "id": "buddhism-q3-6",
+          "type": "trueFalse",
+          "question": "Dýraheimurinn einkennist af vitund sem stjórnast fyrst og fremst af eðlishvöt og frumstæðum hvötum.",
+          "correctAnswer": "true",
+          "explanation": "Tilvera þeirra stjórnast að mestu af frumstæðum hvötum eins og hungri, lífsbaráttu og æxlun, og lítið rúm er fyrir andlega íhugun eða siðferðilegan greinarmun."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-hungry-ghosts",
+      "title": "Svöngu draugarnir: Stöðug þrá og skortur",
+      "order": 4,
+      "content": "Svöngu draugarnir (Preta Loka) eru sérstaklega átakanlegt og harmrænt ástand innan Samsara, einkennt af óseðjandi þrá og stöðugum skorti. Svangir draugar (Pretas) búa í tvíræðu ríki sem sagt er skarast við mannheiminn, þeir eru ósýnilegir en ávallt nálægir. Áberandi líkamleg einkenni þeirra eru nálmjóar kverkar, oft jafn þröngar og nálarauga, og fjallsstórir kviðir sem eru stöðugt þandir og tómir. Þessi líkamlega afmyndun speglar innra ástand þeirra fullkomlega: óseðjandi hungur og þorsta sem aldrei er hægt að slökkva, sama hversu mikið þeir innbyrða. Þeir kunna að finna mat eða vatn, en það breytist oft í eld, gröft eða önnur ógeðsleg efni þegar það kemur að munni þeirra, eða það einfaldlega fer í gegnum þröngar kverkar þeirra án þess að næra þá. Þjáning Pretas er mikil: þeir eru kvaldir af linnulausu nagandi hungri, miklum þorsta, þreytu af endalausri leit að næringu og djúpum vonbrigðum og örvæntingu. Þeir kunna einnig að þjást af útsetningu fyrir hörðum náttúruöflum og miklum hita og kulda. Endurfæðing í draugaheiminum stafar fyrst og fremst af gjörðum sem eiga rætur í öfgafullri ágirnd, nísku, smámunasemi og söfnunaráráttu í fyrri lífum. Þeir sem héldu fast í eigur sínar, neituðu að deila með öðrum eða nýttu aðra í eigin þágu enduðu oft í þessu ástandi, og upplifðu þann skort sem þeir höfðu sjálfir valdið eða óttast. Sem dæmi má nefna að neita að gefa ölmusu, safna auðlindum eða hagræða öðrum fyrir eigin hag eru karmískar orsakir sem leiða til þessa kvalafulla ástands. Þetta ástand er skýrt dæmi um búddíska kennisetninguna að óheilbrigð hugarástand og gjörðir birtist beint sem samsvarandi þjáning í síðari tilverum.",
+      "keyTerms": [
+        "Svangir draugar (Pretas)",
+        "Preta Loka",
+        "Óseðjandi þrá",
+        "Stöðugur skortur",
+        "Ágirnd",
+        "Nísk",
+        "Söfnunaráráttu",
+        "Karmísk orsök"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvert er helsta einkenni svangs draugs?",
+          "options": [
+            "Fullkomin viska",
+            "Eilífur fögnuður",
+            "Nálmjóar kverkar og fjallsstórir kviðir",
+            "Einstakur styrkur"
+          ],
+          "correctAnswer": "Nálmjóar kverkar og fjallsstórir kviðir",
+          "explanation": "Svangir draugar eru lýstir með nálmjóum kverkum og fjallsstórum kviðum og eru stöðugt sveltandi."
+        },
+        {
+          "id": "buddhism-q4-2",
+          "type": "multipleChoice",
+          "question": "Hver er helsta karmíska orsök endurfæðingar í draugaheiminum?",
+          "options": [
+            "Öfgafull gjafmildi",
+            "Öfgafull ágirnd og nísk",
+            "Að vinna góð verk",
+            "Að sækjast eftir uppljómun"
+          ],
+          "correctAnswer": "Öfgafull ágirnd og nísk",
+          "explanation": "Endurfæðing í draugaheiminum stafar fyrst og fremst af gjörðum sem eiga rætur í öfgafullri ágirnd, nísku, smámunasemi og söfnunaráráttu í fyrri lífum."
+        },
+        {
+          "id": "buddhism-q4-3",
+          "type": "trueFalse",
+          "question": "Svangir draugar geta auðveldlega fundið fullnægju fyrir hungur sitt og þorsta.",
+          "correctAnswer": "false",
+          "explanation": "Þeir kunna að finna mat eða vatn, en það breytist oft í eld, gröft eða önnur ógeðsleg efni þegar það kemur að munni þeirra, eða fer í gegnum þröngar kverkar þeirra án þess að næra þá."
+        },
+        {
+          "id": "buddhism-q4-4",
+          "type": "trueFalse",
+          "question": "Draugaheimurinn er algjörlega aðskilinn frá mannheiminum.",
+          "correctAnswer": "false",
+          "explanation": "Svangir draugar (Pretas) búa í tvíræðu ríki sem sagt er skarast við mannheiminn, þeir eru ósýnilegir en ávallt nálægir."
+        },
+        {
+          "id": "buddhism-q4-5",
+          "type": "multipleChoice",
+          "question": "Hvað getur matur breyst í þegar hann kemur að munni svangs draugs?",
+          "options": [
+            "Gull og gimsteina",
+            "Ljúfan nektar",
+            "Eld, gröft eða ógeðsleg efni",
+            "Hreint vatn"
+          ],
+          "correctAnswer": "Eld, gröft eða ógeðsleg efni",
+          "explanation": "Þeir kunna að finna mat eða vatn, en það breytist oft í eld, gröft eða önnur ógeðsleg efni þegar það kemur að munni þeirra."
+        },
+        {
+          "id": "buddhism-q4-6",
+          "type": "trueFalse",
+          "question": "Að neita að gefa ölmusu í fyrra lífi getur leitt til endurfæðingar sem svangur draugur.",
+          "correctAnswer": "true",
+          "explanation": "Að neita að gefa ölmusu, safna auðlindum eða hagræða öðrum fyrir eigin hag eru karmískar orsakir sem leiða til þessa kvalafulla ástands."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-hell",
+      "title": "Helvítin: Mikil þjáning og karmísk hreinsun",
+      "order": 5,
+      "content": "Helvítin (Naraka Loka) eru neðsta og kvalafyllsta ástand innan Samsara, einkennd af mikilli og langvarandi þjáningu. Þessi tilverusvið eru ekki staðir eilífrar fordæmingar í skilningi Abrahamstrúarbragða, heldur ástand þar sem verur upplifa til fulls þroska mjög neikvæðs karma þar til þeirri karmísku skuld er lokið. Þótt tímalengdin geti numið eónum er hún að lokum takmörkuð. Búddísk heimsfræði lýsir ýmsum gerðum helvíta í smáatriðum, aðallega átta heitum helvítum og átta köldum helvítum, auk fjölmargra jaðarhelvíta. Heitu helvítin átta valda þjáningu með öfgafullum hita og eldi: 1. **Sanjiva (Endurlífgunarhelvíti):** Verur eru stöðugt drepnar og endurlífgaðar til þess að þjást á ný. 2. **Kala Sutra (Svarta þráðarhelvíti):** Líkamar eru merktir svörtum línum og sagaðir eftir þeim. 3. **Sanghata (Mölunarhelvíti):** Verur eru muldar á milli fjalla eða járnpressa. 4. **Raurava (Öskrahelvíti):** Íbúarnir gefa frá sér kvalafull öskur. 5. **Maha Raurava (Mikla öskrahelvíti):** Enn meiri öskur og þjáning. 6. **Tapana (Hitahelvíti):** Verur eru stungnar í gegn með heitum járnstöfum. 7. **Pratapana (Afar heitt helvíti):** Enn heitari stungur. 8. **Avici (Óslitna helvítið):** Það versta af heitu helvítunum, þar sem þjáningin er stöðug og óslitin í óhugsandi langan tíma. Köldu helvítin átta valda þjáningu með öfgafullum kulda: 1. **Arbuda (Blöðruhelvíti):** Líkaminn þakinn blöðrum. 2. **Nirarbuda (Springandi blöðruhelvíti):** Blöðrurnar springa upp. 3. **Atata (Skjálfandi helvíti):** Stöðugur skjálfti með hljóðum. 4. **Hahava (Harmakvein-helvíti):** Þjáðir gefa frá sér sorgartóna. 5. **Huhuva (Stynjandi helvíti):** Stunur vegna mikils kulda. 6. **Utpala (Helvíti bláa lótussins):** Líkaminn verður blár og springur eins og blátt lótusblóm. 7. **Padma (Lótushelvíti):** Líkaminn verður rauður og springur upp eins og rautt lótusblóm. 8. **Maha Padma (Mikla lótushelvíti):** Líkaminn springur í ótal búta eins og stórt lótusblóm. Þessi helvíti eru bein afleiðing gjörða sem knúnar eru áfram af mikilli heift, reiði, grimmd og ofbeldi. Til dæmis getur morð, alvarlegt líkamlegt ofbeldi eða langvarandi illur ásetningur leitt til endurfæðingar í þessum skelfilegu tilverusviðum. Þrátt fyrir skelfilegt eðli þeirra er tilgangur helvítanna hreinsun með þjáningu, þannig að karmísku ummerkin eru unnin út og að lokum leiðir það til endurfæðingar á æðri sviðum þegar neikvæða karmað hefur þrotið.",
+      "keyTerms": [
+        "Helvítin (Naraka Loka)",
+        "Heit helvíti",
+        "Köld helvíti",
+        "Sanjiva-helvítið",
+        "Avici-helvítið",
+        "Karmísk skuld",
+        "Takmörkuð þjáning",
+        "Heift",
+        "Grimmd"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvert af eftirfarandi er EKKI eitt af átta heitu helvítunum?",
+          "options": [
+            "Sanjiva",
+            "Avici",
+            "Kala Sutra",
+            "Arbuda"
+          ],
+          "correctAnswer": "Arbuda",
+          "explanation": "Arbuda er eitt af átta köldu helvítunum, ekki þeim heitu."
+        },
+        {
+          "id": "buddhism-q5-2",
+          "type": "trueFalse",
+          "question": "Búddísk helvíti eru talin vera eilíf fordæming.",
+          "correctAnswer": "false",
+          "explanation": "Ólíkt eilífri fordæmingu vara þessi ástand nákvæmlega eins lengi og karmað ákveður, eónum kannski, en þó takmarkaða stund."
+        },
+        {
+          "id": "buddhism-q5-3",
+          "type": "multipleChoice",
+          "question": "Hver er helsta karmíska orsök endurfæðingar í helvítunum?",
+          "options": [
+            "Öfgafull gjafmildi",
+            "Mikil heift, reiði og grimmd",
+            "Að sækjast eftir uppljómun",
+            "Hroki í vitsmunum"
+          ],
+          "correctAnswer": "Mikil heift, reiði og grimmd",
+          "explanation": "Þessi helvíti eru bein afleiðing gjörða sem knúnar eru áfram af mikilli heift, reiði, grimmd og ofbeldi."
+        },
+        {
+          "id": "buddhism-q5-4",
+          "type": "multipleChoice",
+          "question": "Í hvaða heitu helvíti eru verur stöðugt drepnar og endurlífgaðar til þess að þjást á ný?",
+          "options": [
+            "Avici",
+            "Sanghata",
+            "Sanjiva",
+            "Tapana"
+          ],
+          "correctAnswer": "Sanjiva",
+          "explanation": "Sanjiva (Endurlífgunarhelvíti) er staðurinn þar sem verur eru stöðugt drepnar og endurlífgaðar til þess að þjást á ný."
+        },
+        {
+          "id": "buddhism-q5-5",
+          "type": "trueFalse",
+          "question": "Avici-helvítið er þekkt fyrir tímabundið hlé frá þjáningu.",
+          "correctAnswer": "false",
+          "explanation": "Avici (Óslitna helvítið): Það versta af heitu helvítunum, þar sem þjáningin er stöðug og óslitin í óhugsandi langan tíma."
+        },
+        {
+          "id": "buddhism-q5-6",
+          "type": "multipleChoice",
+          "question": "Í hvaða köldu helvíti verður líkaminn blár og springur eins og blátt lótusblóm?",
+          "options": [
+            "Arbuda",
+            "Atata",
+            "Utpala",
+            "Padma"
+          ],
+          "correctAnswer": "Utpala",
+          "explanation": "Utpala (Helvíti bláa lótussins): Líkaminn verður blár og springur eins og blátt lótusblóm."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-bardo-nirvana",
+      "title": "Bardo og Nirvana: Umskipti, frelsun og hið óskilyrta",
+      "order": 6,
+      "content": "Í tíbeskri búddahefð er Bardo, millistig eftir dauðann, afgerandi og djúpstæður tími sem varir í allt að fjörutíu og níu daga og býður upp á mikilvæg tækifæri til frelsunar eða ræður næstu endurfæðingu. Það skiptist í meginatriðum í þrjá fasa: 1. **Chikhai Bardo (Bardo dauðastundarinnar):** Á þeirri nákvæmu stund sem dauðinn á sér stað birtist fíngerðasta stig meðvitundar sem „skær ljómi veruleikans“, hin grundvallandi hreina vitund. Fyrir einstaklega þroskaðan iðkanda leiðir það að þekkja þennan skæra ljóma til tafarlausrar frelsunar inn í Nirvana. 2. **Chonyid Bardo (Bardo Dharmata/reynslu veruleikans):** Í kjölfar skæra ljómans fer meðvitundin inn í lifandi og oft yfirþyrmandi fasa þar sem hún mætir ljómandi sýnum og hljóðum, þar á meðal friðsömum og reiðum guðum. Þessir guðir eru ekki utanaðkomandi verur heldur kraftmiklar og orkurík birtingarmyndir eigin huga, sem spretta af fyrri karmísku ummerkjum. Að þekkja þá sem slíka, en ekki sem utanaðkomandi ógn eða frelsara, er lykillinn að frelsun. Ef þeir eru ekki þekktir leiðir það til ótta og ruglings. 3. **Sidpa Bardo (Bardo verðandi/endurfæðingar):** Ef frelsun næst ekki á fyrri stigunum fer meðvitundin inn í þetta síðasta Bardo-stig, knúin áfram af „karmavindum“. Hér upplifir maður sterkar hvatir og sýnir sem tengjast komandi endurfæðingum, og sér oft glefsur af hugsanlegum foreldrum eða nýju umhverfi. Hugurinn, sem er afar mótanlegur, getur enn haft áhrif á áfangastað sinn. Lokatakmark Bardo-kennslunnar er að leiða meðvitundina í gegnum þessi stig, lágmarka ótta og rugling og hámarka líkur á hagstæðri endurfæðingu eða, helst, algjörri frelsun. Handan allra tilverusviða Samsara, handan tilveru og ekki-tilveru, liggur Nirvana. Þetta lokatakmark búddisma er ekki staður, himnaríki eða ástand í hefðbundnum skilningi. Það er algjör niðurlæging þjáningar (dukkha), þrár og hringrásar endurfæðingar. Búddinn neitaði frægt að svara því hvort uppljómaðar verur séu til eftir dauðann og líkti því við „slokknaðan loga“: hann einfaldlega slokknar, óteljanlegur og handan hefðbundinnar lýsingar. Sumir búddískir skólar lýsa Nirvana sem djúpri niðurlægingu, „útblæstri“ eldanna sem brenna af ágirnd, hatri og fáfræði. Aðrir leggja áherslu á það sem óskilyrt, ósamsett ástand æðstu sælu, kyrrðar og frelsis sem fer yfir allar hugmyndir og andstæður. Allir eru þó sammála um að Nirvana feli í sér algjöran og óafturkræfan endi á þreytandi hringrás endurfæðingar og þjáningar, æðstu frelsun frá Samsara.",
+      "keyTerms": [
+        "Bardo",
+        "Chikhai Bardo",
+        "Chonyid Bardo",
+        "Sidpa Bardo",
+        "Skær ljómi veruleikans",
+        "Friðsamir og reiðir guðir",
+        "Karmavindar",
+        "Nirvana",
+        "Lok þjáningar",
+        "Óskilyrt sæla",
+        "Samsara"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q6-1",
+          "type": "multipleChoice",
+          "question": "Hversu lengi getur Bardo-ástandið varað?",
+          "options": [
+            "Sjö daga",
+            "Tuttugu og einn dag",
+            "Fjörutíu og níu daga",
+            "Að eilífu"
+          ],
+          "correctAnswer": "Fjörutíu og níu daga",
+          "explanation": "Bardo (tíbesk hefð) er millistig dauðans sem varir í allt að fjörutíu og níu daga."
+        },
+        {
+          "id": "buddhism-q6-2",
+          "type": "trueFalse",
+          "question": "Nirvana er talið vera bókstaflegt tilverusvið, eins og paradís.",
+          "correctAnswer": "false",
+          "explanation": "Nirvana fer yfir öll tilverusvið, hvorki tilvera né ekki-tilvera, og liggur handan allra flokka."
+        },
+        {
+          "id": "buddhism-q6-3",
+          "type": "multipleChoice",
+          "question": "Hvað er „skær ljómi veruleikans“ í Bardo?",
+          "options": [
+            "Ofskynjun",
+            "Tækifæri til tafarlausrar frelsunar",
+            "Sýn af helvíti",
+            "Merki um endurfæðingu"
+          ],
+          "correctAnswer": "Tækifæri til tafarlausrar frelsunar",
+          "explanation": "Dauðastundin færir skæran ljóma veruleikans, sem er tækifæri til tafarlausrar frelsunar ef hann er þekktur."
+        },
+        {
+          "id": "buddhism-q6-4",
+          "type": "multipleChoice",
+          "question": "Hvaða Bardo-fasi felur í sér að mæta friðsömum og reiðum guðum?",
+          "options": [
+            "Chikhai Bardo",
+            "Chonyid Bardo",
+            "Sidpa Bardo",
+            "Nirvana Bardo"
+          ],
+          "correctAnswer": "Chonyid Bardo",
+          "explanation": "Í Chonyid Bardo mætir meðvitundin ljómandi sýnum og hljóðum, þar á meðal friðsömum og reiðum guðum."
+        },
+        {
+          "id": "buddhism-q6-5",
+          "type": "trueFalse",
+          "question": "Friðsamir og reiðir guðir í Bardo eru utanaðkomandi verur sem sendar eru til að dæma sálina.",
+          "correctAnswer": "false",
+          "explanation": "Þessir guðir eru ekki utanaðkomandi verur heldur kraftmiklar og orkurík birtingarmyndir eigin huga, sem spretta af fyrri karmískum ummerkjum."
+        },
+        {
+          "id": "buddhism-q6-6",
+          "type": "multipleChoice",
+          "question": "Hvað knýr meðvitundina áfram í Sidpa Bardo?",
+          "options": [
+            "Guðleg leiðsögn",
+            "Karmavindar",
+            "Tilviljun",
+            "Utanaðkomandi guðir"
+          ],
+          "correctAnswer": "Karmavindar",
+          "explanation": "Ef frelsun næst ekki á fyrri stigunum fer meðvitundin inn í þetta síðasta Bardo-stig, knúin áfram af „karmavindum“."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "buddhism-mastery",
+    "title": "Lokapróf í búddisma",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "buddhism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvaða tilverusvið er talið best til andlegs þroska í búddisma?",
+        "options": [
+          "Guðasviðið",
+          "Dýraheimurinn",
+          "Mannheimurinn",
+          "Svöngu draugarnir"
+        ],
+        "correctAnswer": "Mannheimurinn",
+        "explanation": "Mannheimurinn jafnar þjáningu og hamingju best til andlegs þroska."
+      },
+      {
+        "id": "buddhism-mt-q2",
+        "type": "trueFalse",
+        "question": "Helvítin í búddisma eru eilíf.",
+        "correctAnswer": "false",
+        "explanation": "Helvítin í búddisma vara nákvæmlega eins lengi og karmað ákveður, eónum kannski, en þó takmarkaða stund."
+      },
+      {
+        "id": "buddhism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hvað er „Bardo“ í tíbeskum búddisma?",
+        "options": [
+          "Ástand eilífrar sælu",
+          "Hringrás endurfæðingar",
+          "Millistig eftir dauðann",
+          "Tegund hugleiðslu"
+        ],
+        "correctAnswer": "Millistig eftir dauðann",
+        "explanation": "Bardo er millistig dauðans sem varir í allt að fjörutíu og níu daga."
+      },
+      {
+        "id": "buddhism-mt-q4",
+        "type": "matching",
+        "question": "Paraðu búddískt hugtak við lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Samsara",
+            "right": "Hringrás dauða og endurfæðingar"
+          },
+          {
+            "left": "Nirvana",
+            "right": "Yfirferð allra tilverusviða, endir endurfæðingar"
+          },
+          {
+            "left": "Devas",
+            "right": "Verur á guðasviðunum"
+          },
+          {
+            "left": "Pretas",
+            "right": "Svangir draugar"
+          }
+        ],
+        "correctAnswer": [
+          "Samsara",
+          "Hringrás dauða og endurfæðingar",
+          "Nirvana",
+          "Yfirferð allra tilverusviða, endir endurfæðingar",
+          "Devas",
+          "Verur á guðasviðunum",
+          "Pretas",
+          "Svangir draugar"
+        ],
+        "explanation": "Þetta eru lykilhugtök í búddískri trú um líf eftir dauðann."
+      },
+      {
+        "id": "buddhism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvaða frumefni leysist fyrst upp í dauðaferlinu samkvæmt búddískum kenningum?",
+        "options": [
+          "Vatn",
+          "Eldur",
+          "Jörð",
+          "Loft"
+        ],
+        "correctAnswer": "Jörð",
+        "explanation": "Frumefnið „jörð“ (festa, líkamsstarfsemi) leysist fyrst upp í „vatn“."
+      },
+      {
+        "id": "buddhism-mt-q6",
+        "type": "multipleChoice",
+        "question": "Hvað gerist um Devas þegar jákvæður karma-forði þeirra þrýtur?",
+        "options": [
+          "Þær öðlast Nirvana",
+          "Þær verða að Asuras",
+          "Þær upplifa skelfilegt fall og endurfæðast á lægri sviðum",
+          "Þær dvelja að eilífu á guðasviðunum"
+        ],
+        "correctAnswer": "Þær upplifa skelfilegt fall og endurfæðast á lægri sviðum",
+        "explanation": "Þegar uppsafnaður jákvæður karma-forði þeirra þrýtur upplifa þær skelfilegt „fall“, sem oft leiðir til endurfæðingar á lægri sviðum vegna viðloðunar þeirra og tengsla."
+      },
+      {
+        "id": "buddhism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hver er helsta karmíska orsök endurfæðingar í draugaheiminum?",
+        "options": [
+          "Öfgafull gjafmildi",
+          "Öfgafull ágirnd og nísk",
+          "Að vinna góð verk",
+          "Að sækjast eftir uppljómun"
+        ],
+        "correctAnswer": "Öfgafull ágirnd og nísk",
+        "explanation": "Endurfæðing í draugaheiminum stafar fyrst og fremst af öfgafullri ágirnd, nísku, smámunasemi og söfnunaráráttu í fyrri lífum."
+      },
+      {
+        "id": "buddhism-mt-q8",
+        "type": "multipleChoice",
+        "question": "Hvaða heita helvíti einkennist af því að verur eru stöðugt drepnar og endurlífgaðar til pyndinga?",
+        "options": [
+          "Avici",
+          "Sanghata",
+          "Sanjiva",
+          "Tapana"
+        ],
+        "correctAnswer": "Sanjiva",
+        "explanation": "Sanjiva (Endurlífgunarhelvíti) er staðurinn þar sem verur eru stöðugt drepnar og endurlífgaðar til þess að þjást á ný."
+      },
+      {
+        "id": "buddhism-mt-q9",
+        "type": "multipleChoice",
+        "question": "Hvaða Bardo-fasi felur í sér að mæta friðsömum og reiðum guðum?",
+        "options": [
+          "Chikhai Bardo",
+          "Chonyid Bardo",
+          "Sidpa Bardo",
+          "Nirvana Bardo"
+        ],
+        "correctAnswer": "Chonyid Bardo",
+        "explanation": "Í Chonyid Bardo mætir meðvitundin ljómandi sýnum og hljóðum, þar á meðal friðsömum og reiðum guðum."
+      },
+      {
+        "id": "buddhism-mt-q10",
+        "type": "trueFalse",
+        "question": "Mannheimurinn er talinn óhentugur til andlegs þroska vegna of mikillar þjáningar.",
+        "correctAnswer": "false",
+        "explanation": "Mannheimurinn jafnar þjáningu og hamingju einstaklega vel og er því best til andlegs þroska og uppljómunar fallinn."
+      }
+    ]
+  }
+}

@@ -1,0 +1,633 @@
+{
+  "id": "judaism",
+  "name": "Juutalaisuus",
+  "description": "Tutustu juutalaisen perinteen syvällisiin mutta verhottuihin näkemyksiin kuolemasta ja kuolemanjälkeisestä elämästä: varjoisasta Seolista loistavaan Gan Edeniin ja lopulliseen Olam Ha-Baan asti.",
+  "icon": "star_of_david",
+  "color": "#003F7F",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "judaism-intro",
+      "title": "Juutalaisuus: tämän elämän pyhyys",
+      "order": 1,
+      "content": "Juutalaisuuden perustekstit, erityisesti Tora, keskittyvät ensisijaisesti *Olam Ha-Zehiin* eli ”tähän maailmaan”. Perinteen keskeinen painopiste on elää vanhurskasta, eettistä ja pyhää elämää tässä ja nyt, *mitzvojen* (käskyjen) mukaisesti. Tämä maallisen elämän korostaminen tarkoittaa, että kuolemanjälkeiset kuvaukset ovat usein vähemmän yksityiskohtaisia ja monimuotoisempia kuin muissa uskonnoissa. Tämä ei kuitenkaan merkitse, että uskoa ei olisi. Pikemminkin se heijastaa näkemystä, jossa jumalallinen ohjeistus koskee ensisijaisesti toimintaa tässä maailmassa. Silti sielun matkasta kuoleman jälkeen on kehittynyt syvällisiä ja monimutkaisia ajatuksia juutalaisen historian kuluessa, varhaisesta raamatullisesta kaudesta rabbiinisen kirjallisuuden, keskiaikaisen filosofian ja kabbalistisen mystiikan kautta. Keskeinen usko on, ettei elämä pääty viimeiseen hengenvetoon. Sielu, joka on Jumalasta peräisin oleva jumalallinen kipinä, säilyy ja jatkaa merkittävää matkaa kohti *Olam Ha-Baa* (tulevaa maailmaa).",
+      "keyTerms": [
+        "Olam Ha-Zeh",
+        "Mitzvot",
+        "Elämän pyhyys",
+        "Olam Ha-Ba",
+        "Tora"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "judaism-q1-1",
+          "type": "multipleChoice",
+          "question": "Mihin Toran keskittyminen ihmisen olemassaolon suhteen pääasiallisesti kohdistuu?",
+          "options": [
+            "Yksityiskohtaisiin karttoihin kuolemanjälkeisestä elämästä",
+            "Vanhurskaan ja pyhän elämän elämiseen tässä maailmassa",
+            "Enkelien luonteeseen",
+            "Hyvän ja pahan välisiin kosmisiin taisteluihin"
+          ],
+          "correctAnswer": "Vanhurskaan ja pyhän elämän elämiseen tässä maailmassa",
+          "explanation": "Juutalaisuuden perustekstit, kuten Tora, painottavat *Olam Ha-Zehiä*, ”tätä maailmaa”, ja korostavat pyhän elämän elämisen ja käskyjen noudattamisen tärkeyttä."
+        },
+        {
+          "id": "judaism-q1-2",
+          "type": "multipleChoice",
+          "question": "Mitä ”Olam Ha-Zeh” tarkoittaa juutalaisessa ajattelussa?",
+          "options": [
+            "Kuolemanjälkeistä elämää",
+            "Tätä maailmaa",
+            "Tulevaa maailmaa",
+            "Eedenin puutarhaa"
+          ],
+          "correctAnswer": "Tätä maailmaa",
+          "explanation": "”Olam Ha-Zeh” tarkoittaa kirjaimellisesti ”tätä maailmaa” ja kuvaa juutalaista painotusta mielekkään elämän elämiseen nykyhetkessä sen sijaan, että keskityttäisiin ensisijaisesti kuolemanjälkeiseen elämään."
+        },
+        {
+          "id": "judaism-q1-3",
+          "type": "multipleChoice",
+          "question": "Mitä mitzvot ovat juutalaisessa perinteessä?",
+          "options": [
+            "Sieluja ohjaavia enkeleitä",
+            "Paikkoja kuolemanjälkeisessä elämässä",
+            "Tässä elämässä noudatettavia käskyjä",
+            "Kuolleiden puolesta rukouksia"
+          ],
+          "correctAnswer": "Tässä elämässä noudatettavia käskyjä",
+          "explanation": "Mitzvot ovat Jumalan antamia käskyjä, jotka ohjaavat juutalaista eettistä ja riitillistä elämää ja korostavat vanhurskasta toimintaa tässä maailmassa."
+        },
+        {
+          "id": "judaism-q1-4",
+          "type": "trueFalse",
+          "question": "Juutalaisuudella on yksi, kaikkien hyväksymä kuvaus kuolemanjälkeisestä elämästä.",
+          "correctAnswer": "false",
+          "explanation": "Juutalaisessa perinteessä on monenlaisia ja kehittyneitä näkemyksiä kuolemanjälkeisestä elämästä. Ne ovat syntyneet eri historiallisina aikakausina ja eri koulukunnissa, rabbiinisesta kirjallisuudesta kabbalaan."
+        },
+        {
+          "id": "judaism-q1-5",
+          "type": "trueFalse",
+          "question": "Tora antaa laajoja ja yksityiskohtaisia kuvauksia kuolemanjälkeisestä elämästä.",
+          "correctAnswer": "false",
+          "explanation": "Tora on tunnetusti niukka kuolemanjälkeisten yksityiskohtien suhteen. Se keskittyy sen sijaan siihen, miten elää vanhurskaasti tässä maailmassa Jumalan käskyjen mukaan."
+        },
+        {
+          "id": "judaism-q1-6",
+          "type": "trueFalse",
+          "question": "Juutalainen perinne opettaa, että sielu jatkaa olemassaoloaan fyysisen kuoleman jälkeen.",
+          "correctAnswer": "true",
+          "explanation": "Vaihtelevista näkemyksistä huolimatta juutalainen perinne pitää sielua Jumalasta peräisin olevana jumalallisena kipinänä, joka kestää kuoleman yli ja jatkaa hengellistä matkaansa."
+        }
+      ]
+    },
+    {
+      "id": "judaism-soul-anatomy",
+      "title": "Sielun anatomia",
+      "order": 2,
+      "content": "Juutalainen mystiikka, erityisesti kabbala, opettaa, ettei sielu ole yksi yksinkertainen olento. Se on monitasoinen ja monimutkainen tietoisuus. Kolme useimmin käsiteltyä tasoa ovat *nefesh*, *ruach* ja *neshamah*. *Nefesh* on alin taso, elinvoima tai eläinsielu, joka on yhteydessä fyysiseen ruumiiseen ja sen vaistoihin. Kuoleman jälkeen se viipyy jonkin aikaa ruumiin lähellä. *Ruach* (”henki”) on korkeampi taso, joka liittyy tunteisiin ja moraaliin. Se on osa, joka punnitsee hyveitä ja paheita. Näistä kolmesta korkein on *neshamah* (”henkäys”), jumalallinen kipinä älykkyydestä ja puhtaasta hengellisestä olemuksesta, joka yhdistyy suoraan Jumalaan. Sitä pidetään turmeltumattomana ja puhtaana. Joissakin perinteissä kuvataan vielä korkeampia tasoja, *chayah* (elävä olemus) ja *yechidah* (ainutlaatuinen olemus), jotka edustavat lähes täydellistä yhteyttä jumalalliseen. Tämän hengellisen anatomian ymmärtäminen on avain sielun matkan ymmärtämiseen, sillä eri osat kokevat kuolemanjälkeisen elämän eri tavoin.",
+      "keyTerms": [
+        "Nefesh",
+        "Ruach",
+        "Neshamah",
+        "Kabbala",
+        "Chayah",
+        "Yechidah"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "judaism-q2-1",
+          "type": "multipleChoice",
+          "question": "Mikä sielun osa liittyy läheisimmin fyysiseen ruumiiseen ja vaistoihin?",
+          "options": [
+            "Ruach",
+            "Neshamah",
+            "Nefesh",
+            "Yechidah"
+          ],
+          "correctAnswer": "Nefesh",
+          "explanation": "*Nefesh* on elinvoima tai eläinsielu, joka on yhteydessä fyysiseen ruumiiseen ja sen haluihin. Se on sielun ensimmäinen ja perustavin taso."
+        },
+        {
+          "id": "judaism-q2-2",
+          "type": "multipleChoice",
+          "question": "Mihin ihmiskokemuksen alueeseen ruach liittyy?",
+          "options": [
+            "Fyysisiin vaistoihin ja haluihin",
+            "Tunteisiin ja moraaliin",
+            "Puhtaaseen jumalalliseen älykkyyteen",
+            "Yhteyteen Jumalan kanssa"
+          ],
+          "correctAnswer": "Tunteisiin ja moraaliin",
+          "explanation": "*Ruach* (”henki”) on sielun keskimmäinen taso, joka liittyy tunteisiin, eettisiin valintoihin ja ihmiskokemuksen moraaliseen ulottuvuuteen."
+        },
+        {
+          "id": "judaism-q2-3",
+          "type": "multipleChoice",
+          "question": "Kabbalan mukaan montako pääasiallista tasoa sielulla on?",
+          "options": [
+            "Yksi yhtenäinen sielu",
+            "Kaksi tasoa",
+            "Kolmesta viiteen tasoa",
+            "Seitsemän tasoa"
+          ],
+          "correctAnswer": "Kolmesta viiteen tasoa",
+          "explanation": "Kabbala opettaa kolme pääasiallista tasoa (nefesh, ruach ja neshamah) sekä kaksi lisätasoa (chayah ja yechidah) niille, jotka saavuttavat suuremman hengellisen korkeuden."
+        },
+        {
+          "id": "judaism-q2-4",
+          "type": "trueFalse",
+          "question": "*Neshamah* on sielun osa, joka liittyy syntiin ja turmeltuneisuuteen.",
+          "correctAnswer": "false",
+          "explanation": "*Neshamah* on korkein kolmesta pääasiallisesta sielun tasosta, puhdas ja turmeltumaton jumalallinen kipinä älykkyydestä, joka yhdistää ihmiskunnan Jumalaan."
+        },
+        {
+          "id": "judaism-q2-5",
+          "type": "trueFalse",
+          "question": "Kuoleman jälkeen nefesh nousee heti taivaaseen muiden sielun osien mukana.",
+          "correctAnswer": "false",
+          "explanation": "Nefeshin, joka on yhteydessä fyysiseen ruumiiseen, sanotaan viipyvän ruumiin lähellä jonkin aikaa kuoleman jälkeen ja haihtuvan sitten vähitellen."
+        },
+        {
+          "id": "judaism-q2-6",
+          "type": "trueFalse",
+          "question": "Chayah ja yechidah ovat korkeimmat sielun tasot, jotka saavuttavat lähes täydellisen yhteyden jumalalliseen.",
+          "correctAnswer": "true",
+          "explanation": "Nämä kaksi korkeinta sielun tasoa edustavat syvän hengellisen saavutuksen tiloja, joissa sielu kokee syvän yhteyden Jumalan olemukseen."
+        }
+      ]
+    },
+    {
+      "id": "judaism-sheol",
+      "title": "Seol: varjoisa alamaailma",
+      "order": 3,
+      "content": "Varhaiset raamatulliset tekstit, kuten Tanakh, kuvaavat kuolemanjälkeistä kohdetta nimeltä *Seol*. Se ei ole palkinnon tai rangaistuksen paikka teoista riippuen, vaan neutraali alamaailma, ”synkkyyden ja syvän varjon maa”. Kaikkien sielujen uskottiin laskeutuvan Seoliin, vanhurskaiden ja jumalattomien yhtä lailla, ja siellä ne elivät *refaimina* (varjoina) vähentyneen tietoisuuden ja hiljaisuuden tilassa, erillään sekä maallisesta maailmasta että Jumalasta. Se on laaja, pimeä ja pölyinen kuoppa, jossa muisti ja identiteetti haalistuvat. Tämä varhainen käsitys heijastaa aikakautta, jolloin ensisijainen painopiste oli elämässä ja kuolemanjälkeinen elämä nähtiin synkkänä, väistämättömänä ja kaikkia koskevana kohtalona. Myöhemmät rabbiiniset ja mystiset perinteet korvasivat tämän ajatuksen suurelta osin monimutkaisemmilla kohteilla, kuten Gan Edenillä ja Gehinnomilla, mutta muinainen Seol-käsitys säilyy juutalaisen eskatologian perustavana kerroksena.",
+      "keyTerms": [
+        "Seol",
+        "Tanakh",
+        "Refaim",
+        "Vähentynyt tietoisuus",
+        "Alamaailma"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "judaism-q3-1",
+          "type": "multipleChoice",
+          "question": "Kuka menee Seoliin varhaisissa raamatullisissa teksteissä?",
+          "options": [
+            "Vain vanhurskaat",
+            "Vain jumalattomat",
+            "Kaikki sielut moraalista riippumatta",
+            "Vain ei-juutalaiset"
+          ],
+          "correctAnswer": "Kaikki sielut moraalista riippumatta",
+          "explanation": "Seol nähtiin kaikkien yhteisenä kohteena, neutraalina paikkana, johon kaikki laskeutuivat kuoleman jälkeen kuninkaista tavallisiin ihmisiin."
+        },
+        {
+          "id": "judaism-q3-2",
+          "type": "multipleChoice",
+          "question": "Miten sielut kuvataan Seolissa Tanakhin mukaan?",
+          "options": [
+            "Enkeleinä, jotka ylistävät Jumalaa",
+            "Refaimina (varjoina), joilla on vähentynyt tietoisuus",
+            "Tuskaisina henkinä liekeissä",
+            "Täysin tietoisina olentoina, joilla on kaikki muistot tallella"
+          ],
+          "correctAnswer": "Refaimina (varjoina), joilla on vähentynyt tietoisuus",
+          "explanation": "Seolissa sielut ovat refaimeja eli varjoja, varjomaisia jäänteitä, joiden tietoisuus, muisti ja identiteetti ovat haalistuneet."
+        },
+        {
+          "id": "judaism-q3-3",
+          "type": "multipleChoice",
+          "question": "Mikä vertaus on yleisesti käytetty Seolin kuvaamiseen raamatullisissa teksteissä?",
+          "options": [
+            "Ilon puutarha",
+            "Tulijärvi",
+            "Laaja, pimeä kuoppa tai hauta",
+            "Kultainen kaupunki"
+          ],
+          "correctAnswer": "Laaja, pimeä kuoppa tai hauta",
+          "explanation": "Seolia kuvataan usein kuoppana, hautana tai maanalaisena pölyn ja varjojen valtakuntana, mikä korostaa sen luonnetta pimeyden ja erillisyyden paikkana."
+        },
+        {
+          "id": "judaism-q3-4",
+          "type": "trueFalse",
+          "question": "Tanakh kuvaa Seolia aktiivisen, tulisen kidutuksen paikkana synneistä.",
+          "correctAnswer": "false",
+          "explanation": "Seol kuvataan varjojen, tomun ja vähentyneen tietoisuuden paikkana, ei tuomion tai rangaistuksen paikkana, kuten myöhemmät helvetin käsitteet."
+        },
+        {
+          "id": "judaism-q3-5",
+          "type": "trueFalse",
+          "question": "Seolissa sielut säilyttävät yhteytensä Jumalaan ja jatkavat palvomista.",
+          "correctAnswer": "false",
+          "explanation": "Yksi varhaisen juutalaisen ajattelun huolestuttavimmista piirteistä Seolissa oli erillisyys Jumalasta. Siellä olevat sielut eivät voineet ylistää tai olla yhteydessä jumalalliseen."
+        },
+        {
+          "id": "judaism-q3-6",
+          "type": "trueFalse",
+          "question": "Myöhemmät juutalaiset perinteet korvasivat Seolin käsitteen suurelta osin monimutkaisemmilla ajatuksilla, kuten Gan Edenillä ja Gehinnomilla.",
+          "correctAnswer": "true",
+          "explanation": "Juutalaisen teologian kehittyessä yksinkertainen ja neutraali alamaailma Seol täydentyi ja korvautui suurelta osin tuomion, puhdistumisen ja palkinnon käsitteillä."
+        }
+      ]
+    },
+    {
+      "id": "judaism-gehinnom",
+      "title": "Gehinnom: hengellinen pesula",
+      "order": 4,
+      "content": "Juutalaisen ajattelun kehittyessä yhtenäinen kuolemanjälkeinen elämä Seolissa väistyi uskon tieltä tuomioon. *Gehinnom* (nimetty Hinnomin laaksosta Jerusalemin lähellä) syntyi puhdistumisen paikkana. Sitä pidetään harvoin ikuisen tuomion paikkana. Sen sijaan juutalaiset mystikot kuvaavat sitä ”hengellisenä pesulana”, jossa sielu puhdistetaan syntien ja rikkomusten tahroista, joita se keräsi maallisen elämänsä aikana. Tätä prosessia pidetään tuskallisena: sielu näkee suoraan tekojensa aiheuttaman hengellisen vahingon ja kokee syvää häpeää ja katumusta. Kärsimys on kuitenkin tarkoituksellista ja parantavaa. Useimpien sielujen kohdalla tämä puhdistumisjakso on väliaikainen, ja perinteisesti se kestää enintään kaksitoista kuukautta. Puhdistuttuaan sielu on riittävän puhdas kohoamaan todelliseen kotiinsa Gan Edeniin. Vain kaikkein parantumattomimpien jumalattomien, jotka eivät halua katua, sanotaan kohtaavan täydellisen hengellisen tuhoutumisen (*karet*) tai jäävän Gehinnomiin ajattomiksi ajoiksi.",
+      "keyTerms": [
+        "Gehinnom",
+        "Puhdistuminen",
+        "Tuomio",
+        "Kaksitoista kuukautta",
+        "Karet"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "judaism-q4-1",
+          "type": "multipleChoice",
+          "question": "Mikä on Gehinnomin pääasiallinen tarkoitus valtavirran juutalaisessa ajattelussa?",
+          "options": [
+            "Ikuinen rangaistus kaikille syntisille",
+            "Odotushuone ennen jälleensyntymää",
+            "Sielun syntien puhdistaminen ja pesu",
+            "Sielun lopullinen tuhoaminen"
+          ],
+          "correctAnswer": "Sielun syntien puhdistaminen ja pesu",
+          "explanation": "Gehinnomia ymmärretään ensisijaisesti ei ikuisena helvettinä, vaan tilapäisenä puhdistumisen paikkana, jossa sielu puhdistetaan ennen kuin se voi astua Gan Edeniin."
+        },
+        {
+          "id": "judaism-q4-2",
+          "type": "multipleChoice",
+          "question": "Kuinka kauan puhdistumisprosessi Gehinnomissa yleensä kestää?",
+          "options": [
+            "Seitsemän päivää",
+            "Neljäkymmentä päivää",
+            "Enintään kaksitoista kuukautta",
+            "Ikuisuuden"
+          ],
+          "correctAnswer": "Enintään kaksitoista kuukautta",
+          "explanation": "Juutalainen perinne opettaa, että useimpien sielujen puhdistuminen Gehinnomissa kestää enintään kaksitoista kuukautta."
+        },
+        {
+          "id": "judaism-q4-3",
+          "type": "multipleChoice",
+          "question": "Mitä kaikkein parantumattomimmille jumalattomille sieluille tapahtuu juutalaisen mystiikan mukaan?",
+          "options": [
+            "Heidät annetaan anteeksi heti",
+            "Heitä odottaa karet (hengellinen tuhoutuminen) tai ajaton oleskelu Gehinnomissa",
+            "Heidät jälleensyntyy eläimiksi",
+            "Heistä tulee demoneita"
+          ],
+          "correctAnswer": "Heitä odottaa karet (hengellinen tuhoutuminen) tai ajaton oleskelu Gehinnomissa",
+          "explanation": "Vain kaikkein jumalattomimmat sielut, jotka kieltäytyvät kaikesta katumuksesta, kohtaavat joko täydellisen hengellisen tuhoutumisen (karet) tai ajattoman puhdistuksen."
+        },
+        {
+          "id": "judaism-q4-4",
+          "type": "trueFalse",
+          "question": "Perinteen mukaan puhdistumisprosessi Gehinnomissa kestää yleensä ikuisesti.",
+          "correctAnswer": "false",
+          "explanation": "Valtaosalle sieluista puhdistuminen Gehinnomissa on tilapäinen prosessi, jonka sanotaan kestävän enintään kaksitoista kuukautta."
+        },
+        {
+          "id": "judaism-q4-5",
+          "type": "trueFalse",
+          "question": "Kärsimystä Gehinnomissa kuvataan tarkoituksellisena ja parantavana eikä kostonhimoisena.",
+          "correctAnswer": "true",
+          "explanation": "Juutalaiset mystikot kuvaavat Gehinnomia ”hengellisenä pesulana”, jossa kärsimys puhdistaa sielun synneistä eikä rankaise kostonhimoisesti."
+        },
+        {
+          "id": "judaism-q4-6",
+          "type": "trueFalse",
+          "question": "Gehinnom on saanut nimensä laaksosta Jerusalemin lähellä.",
+          "correctAnswer": "true",
+          "explanation": "Gehinnom on nimetty Hinnomin laaksosta (Gei Hinnom) Jerusalemin lähellä, jolla oli raamatullisina aikoina kielteisiä mielleyhtymiä."
+        }
+      ]
+    },
+    {
+      "id": "judaism-gan-eden",
+      "title": "Gan Eden: sielujen puutarha",
+      "order": 5,
+      "content": "*Gan Eden* (”Eedenin puutarha”) on juutalainen paratiisin käsite, vanhurskaiden sielujen lopullinen kohde. Se ei ole pelkästään passiivisen palkinnon paikka, vaan intensiivisen hengellisen ja älyllisen toiminnan maailma. Perinne kuvaa usein kahta tasoa: alempi Gan Eden on maallinen paratiisi, jossa sielut nauttivat konkreettisemmasta, joskin yhä hengellisestä autuudesta, ja ylempi Gan Eden on puhtaasti hengellinen, taivaallinen valtakunta. Ylemmässä Gan Edenissä sielut eivät ”lepää” vaan tutkivat aktiivisesti Toran syvimpiä salaisuuksia ja Jumalan luonnetta. Suurin ilo ei ole fyysinen nautinto vaan kokemus *Ziv HaShekhinasta*, Jumalallisen läsnäolon säteilyssä lepäämisestä. Sielujen sanotaan istuvan taivaallisessa akatemiassa (*yeshiva shel ma'alah*), jatkaen hengellistä kasvuaan ja lähentyen Jumalaa loputtomassa autuuden ja ymmärryksen tilassa.",
+      "keyTerms": [
+        "Gan Eden",
+        "Paratiisi",
+        "Ziv HaShekhinah",
+        "Jumalallinen läsnäolo",
+        "Yeshiva shel ma'alah"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "judaism-q5-1",
+          "type": "multipleChoice",
+          "question": "Mikä on sielulle suurin ilo Gan Edenissä?",
+          "options": [
+            "Kadonneiden sukulaisten kohtaaminen",
+            "Elämän rasituksista lepääminen",
+            "Toran opiskelu ja Jumalallisen läsnäolon säteilyssä lepääminen",
+            "Loputon fyysinen nautinto"
+          ],
+          "correctAnswer": "Toran opiskelu ja Jumalallisen läsnäolon säteilyssä lepääminen",
+          "explanation": "Gan Edenin korkein palkinto on hengellinen ja älyllinen: lepääminen *Ziv HaShekhinan* (Jumalallisen läsnäolon säteilyn) äärellä ja Toran äärettömän viisauden tutkiminen."
+        },
+        {
+          "id": "judaism-q5-2",
+          "type": "multipleChoice",
+          "question": "Mikä on ”yeshiva shel ma'alah” Gan Edenissä?",
+          "options": [
+            "Fyysisen levon paikka",
+            "Taivaallinen akatemia jatkuvaa Toran opiskelua varten",
+            "Tuomioistuin",
+            "Perheiden jälleennäkemissali"
+          ],
+          "correctAnswer": "Taivaallinen akatemia jatkuvaa Toran opiskelua varten",
+          "explanation": "*Yeshiva shel ma'alah* on ”taivaallinen akatemia”, jossa sielut jatkavat hengellistä ja älyllistä kasvuaan Toran opiskelun kautta."
+        },
+        {
+          "id": "judaism-q5-3",
+          "type": "multipleChoice",
+          "question": "Kuinka monta tasoa Gan Edenillä perinteisesti kuvataan olevan?",
+          "options": [
+            "Yksi yhtenäinen paratiisi",
+            "Kaksi tasoa: alempi ja ylempi",
+            "Seitsemän taivasta",
+            "Lukemattomia tasoja"
+          ],
+          "correctAnswer": "Kaksi tasoa: alempi ja ylempi",
+          "explanation": "Perinne kuvaa alemman Gan Edenin (konkreettisempi hengellinen autuus) ja ylemmän Gan Edenin (puhtaasti hengellinen, taivaallinen valtakunta)."
+        },
+        {
+          "id": "judaism-q5-4",
+          "type": "trueFalse",
+          "question": "Gan Edenin ajatellaan olevan vain yksi, puhtaasti hengellinen olemassaolon taso.",
+          "correctAnswer": "false",
+          "explanation": "Juutalainen perinne puhuu usein kahdesta paratiisin todellisuudesta: alemmasta, maallisesta Gan Edenistä ja ylemmästä, puhtaasti taivaallisesta Gan Edenistä."
+        },
+        {
+          "id": "judaism-q5-5",
+          "type": "trueFalse",
+          "question": "Gan Edenissä sielujen uskotaan ”lepäävän” passiivisessa toimettomuudessa.",
+          "correctAnswer": "false",
+          "explanation": "Gan Edenin sielut tutkivat aktiivisesti Toran salaisuuksia ja Jumalan luonnetta. Se on intensiivisen hengellisen ja älyllisen toiminnan paikka."
+        },
+        {
+          "id": "judaism-q5-6",
+          "type": "trueFalse",
+          "question": "Ziv HaShekhinah -kokemus tarkoittaa Jumalallisen läsnäolon säteilyssä lepäämistä.",
+          "correctAnswer": "true",
+          "explanation": "Ziv HaShekhinah, Jumalan läsnäolon säteilyn kokeminen, kuvataan Gan Edenin korkeimpana hengellisenä autuutena."
+        }
+      ]
+    },
+    {
+      "id": "judaism-gilgul",
+      "title": "Gilgul neshamot: sielujen kiertokulku",
+      "order": 6,
+      "content": "Vaikka jälleensyntymää, jota kutsutaan *gilgul neshamotiksi* (”sielujen kiertokulku”), ei hyväksytä kaikissa juutalaisissa liikkeissä, se on keskeinen oppi juutalaisessa mystiikassa, erityisesti Isaac Luriaan (Ari) liittyvässä kabbalassa. Tämän opetuksen mukaan sielut voivat syntyä uudelleen uusiin fyysisiin ruumiisiin kerran tai useammin tiettyjen tehtävien täyttämiseksi. Sitä ei nähdä rangaistuksena vaan mahdollisuutena. Sielu voi syntyä uudelleen täyttääkseen *mitsvan*, jota se ei suorittanut edellisessä elämässä, täydentääkseen luonteenpiirrettään tai auttaakseen toista sielua sen matkalla. Joskus vanhurskas sielu voi syntyä uudelleen yksinkertaisesti ohjatakseen sukupolvea. Toinen siihen liittyvä käsite on *ibbur* (”raskaaksi tuleminen”), jossa toinen, edistyneempi sielu liittyy tilapäisesti ihmiseen auttaakseen tätä voittamaan suuren haasteen tai suorittamaan merkittävän teon. *Gilgul* lisää sielun matkaan uuden kerroksen monimutkaisuutta ja viittaa siihen, että elämä ja kuolemanjälkeinen elämä ovat osa paljon laajempaa kosmista prosessia, *tikkun olamia* (maailman korjaamista).",
+      "keyTerms": [
+        "Gilgul neshamot",
+        "Jälleensyntymä",
+        "Kabbala",
+        "Isaac Luria",
+        "Ibbur",
+        "Tikkun olam"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "judaism-q6-1",
+          "type": "multipleChoice",
+          "question": "Mikä on kabbalistisen ajattelun mukaan *gilgul neshamotin* (jälleensyntymän) pääasiallinen tarkoitus?",
+          "options": [
+            "Jumalattomien ikuinen rangaistus",
+            "Mahdollisuus sielulle täyttää mitzvot tai kehittyä",
+            "Kokea jokainen mahdollinen elämänmuoto",
+            "Merkityksetön ja satunnainen kierto"
+          ],
+          "correctAnswer": "Mahdollisuus sielulle täyttää mitzvot tai kehittyä",
+          "explanation": "*Gilgul* ei ole rangaistus vaan mahdollisuus sielulle jatkaa hengellistä työtään, täyttää jääneet käskyt tai jalostaa luonteenpiirteitään useiden elämien aikana."
+        },
+        {
+          "id": "judaism-q6-2",
+          "type": "multipleChoice",
+          "question": "Mihin tunnettuun kabbalistiin jälleensyntymän käsitteen kehittäminen liittyy eniten?",
+          "options": [
+            "Moses Maimonides",
+            "Rashi",
+            "Isaac Luria (Ari)",
+            "Baal Shem Tov"
+          ],
+          "correctAnswer": "Isaac Luria (Ari)",
+          "explanation": "Isaac Luria, joka tunnettiin nimellä Ari, oli 1500-luvun kabbalisti, joka kehitti jälleensyntymän opin juutalaisessa mystiikassa täydellisimmin."
+        },
+        {
+          "id": "judaism-q6-3",
+          "type": "multipleChoice",
+          "question": "Mitä ”ibbur” tarkoittaa juutalaisessa mystiikassa?",
+          "options": [
+            "Sielun täydellinen tuhoutuminen",
+            "Kun edistyneempi sielu liittyy tilapäisesti auttamaan jotakuta",
+            "Kuoleman ensimmäinen vaihe",
+            "Eräs enkelityyppi"
+          ],
+          "correctAnswer": "Kun edistyneempi sielu liittyy tilapäisesti auttamaan jotakuta",
+          "explanation": "*Ibbur* (”raskaaksi tuleminen”) tapahtuu, kun vanhurskas sielu liittyy tilapäisesti elävään ihmiseen auttaakseen tätä voittamaan haasteita tai suorittamaan merkittäviä tekoja."
+        },
+        {
+          "id": "judaism-q6-4",
+          "type": "trueFalse",
+          "question": "Jälleensyntymä on perustava usko kaikissa juutalaisuuden suuntauksissa.",
+          "correctAnswer": "false",
+          "explanation": "Vaikka se on keskeinen ajatus juutalaisessa mystiikassa (kabbalassa), kaikki juutalaiset eivät usko jälleensyntymään, erityisesti rationalistisemmissa perinteissä."
+        },
+        {
+          "id": "judaism-q6-5",
+          "type": "trueFalse",
+          "question": "Kabbalan mukaan sielu voi syntyä uudelleen yksinkertaisesti auttaakseen sukupolvea ohjaamaan.",
+          "correctAnswer": "true",
+          "explanation": "Joskus vanhurskaat sielut syntyvät uudelleen eivät omaa täydellistymistään varten, vaan palvellakseen hengellisinä ohjaajina ja johtajina omassa sukupolvessaan."
+        },
+        {
+          "id": "judaism-q6-6",
+          "type": "trueFalse",
+          "question": "Gilgul neshamot liittyy käsitteeseen tikkun olam (maailman korjaaminen).",
+          "correctAnswer": "true",
+          "explanation": "Jälleensyntymä nähdään osana laajempaa kosmista tikkun olam -prosessia, jossa sielut työskentelevät useiden elämien ajan maailman korjaamiseksi ja täydellistämiseksi."
+        }
+      ]
+    },
+    {
+      "id": "judaism-resurrection-rituals",
+      "title": "Riitit ja tuleva maailma",
+      "order": 7,
+      "content": "Juutalaiset surun riitit liittyvät vahvasti uskomuksiin sielun matkasta. Seitsemän päivän intensiivinen surujakso, *shiva*, auttaa sielua siirtymään maallisista siteistään. Surevan *kaddiš*-rukouksen lausuminen ei ole rukous vainajan puolesta, vaan Jumalan suuruuden vahvistus, jonka uskotaan kohottavan vainajan sielua hengellisissä todellisuuksissa. Monien juutalaisten perinteiden lopullinen kohtalo on *Olam Ha-Ba* (tuleva maailma), käsite, joka usein yhdistää messiaanisen aikakauden ja kuolleiden ylösnousemuksen, *techiat hameitimin*. Tässä tulevassa aikakaudessa fyysinen ja hengellinen sulautuvat täydelliseksi olemassaoloksi maan päällä, jossa kuolemalla ei ole enää valtaa. Uskomus tulevaan fyysiseen ylösnousemukseen on syy siihen, miksi perinteinen juutalaisuus kieltää polttohautauksen: ruumis on säilytettävä, jotta se voidaan yhdistää sieluun tulevassa maailmassa. Tämä viimeinen, yhteinen lunastus on historian lopullinen tavoite.",
+      "keyTerms": [
+        "Olam Ha-Ba",
+        "Techiat hameitim",
+        "Ylösnousemus",
+        "Shiva",
+        "Kaddiš",
+        "Messiaanen aikakausi"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "judaism-q7-1",
+          "type": "multipleChoice",
+          "question": "Mikä on surevan kaddiš-rukouksen lausumisen pääasiallinen tehtävä?",
+          "options": [
+            "Pyytää vainajan syntien anteeksiantoa",
+            "Ylistää Jumalaa ja siten kohottaa vainajan sielua",
+            "Kommunikoida suoraan vainajan kanssa",
+            "Nopeuttaa messiaan saapumista"
+          ],
+          "correctAnswer": "Ylistää Jumalaa ja siten kohottaa vainajan sielua",
+          "explanation": "Kaddiš on doksologia (Jumalan ylistys), joka vahvistaa Jumalan suuruuden ja jonka uskotaan antavan ansiota ja hengellistä kohoamista kuolleen sielulle."
+        },
+        {
+          "id": "judaism-q7-2",
+          "type": "multipleChoice",
+          "question": "Kuinka pitkä perinteinen shiva-surujakso on?",
+          "options": [
+            "Kolme päivää",
+            "Seitsemän päivää",
+            "Kolmekymmentä päivää",
+            "Yksi vuosi"
+          ],
+          "correctAnswer": "Seitsemän päivää",
+          "explanation": "Shiva on intensiivinen seitsemän päivän surujakso, joka auttaa sielua siirtymään maallisista siteistään ja tukee samalla surevia."
+        },
+        {
+          "id": "judaism-q7-3",
+          "type": "multipleChoice",
+          "question": "Mihin *Olam Ha-Ba* kuuluu juutalaisessa eskatologiassa?",
+          "options": [
+            "Vain nykyiseen maailmaan",
+            "Vain vanhurskaiden sielujen paratiisiin",
+            "Messiaaniseen aikakauteen ja kuolleiden ylösnousemukseen",
+            "Vain puhdistumisen aikaan"
+          ],
+          "correctAnswer": "Messiaaniseen aikakauteen ja kuolleiden ylösnousemukseen",
+          "explanation": "*Olam Ha-Ba* (tuleva maailma) viittaa lopulliseen kohtaloon, johon kuuluvat sekä messiaaninen aikakausi että kuolleiden ylösnousemus (*techiat hameitim*)."
+        },
+        {
+          "id": "judaism-q7-4",
+          "type": "trueFalse",
+          "question": "Uskomus *techiat hameitimiin* (kuolleiden ylösnousemukseen) on syy siihen, että perinteinen juutalaisuus kannustaa polttohautaukseen.",
+          "correctAnswer": "false",
+          "explanation": "Päinvastoin, uskomus tulevaan fyysiseen ylösnousemukseen on pääasiallinen syy siihen, että perinteinen juutalaisuus kieltää polttohautauksen, koska ruumiin tulee olla ehjä, jotta se voidaan herättää."
+        },
+        {
+          "id": "judaism-q7-5",
+          "type": "trueFalse",
+          "question": "Surevan kaddišissa on nimenomaisia rukouksia vainajan sielun puolesta.",
+          "correctAnswer": "false",
+          "explanation": "Yllättäen kaddišissa ei mainita kuolemaa eikä vainajaa. Se on puhtaasti Jumalan ylistys, joka hyödyttää sielua surevan ansion kautta."
+        },
+        {
+          "id": "judaism-q7-6",
+          "type": "trueFalse",
+          "question": "Juutalainen perinne opettaa, että tulevassa maailmassa fyysinen ja hengellinen sulautuvat täydelliseksi olemassaoloksi.",
+          "correctAnswer": "true",
+          "explanation": "Olam Ha-Ban lopullinen näkemys sisältää täydellistyneen tilan, jossa ruumis ja sielu yhdistyvät maailmassa, jossa kuolemaa ei enää ole."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "judaism-mastery",
+    "title": "Juutalaisuuden hallintakoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "judaism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Mikä seuraavista edustaa sielun perustavinta tasoa, joka on yhteydessä fyysiseen ruumiiseen?",
+        "options": [
+          "Neshamah",
+          "Ruach",
+          "Nefesh",
+          "Yechidah"
+        ],
+        "correctAnswer": "Nefesh",
+        "explanation": "*Nefesh* on ”eläinsielu” tai elinvoima, joka elävöittää fyysisen ruumiin."
+      },
+      {
+        "id": "judaism-mt-q2",
+        "type": "trueFalse",
+        "question": "Valtavirran juutalaisessa mystiikassa Gehinnom on tyypillisesti ikuisen tuomion tila.",
+        "correctAnswer": "false",
+        "explanation": "Gehinnomia ymmärretään ensisijaisesti tilapäisenä puhdistumisen paikkana, ”hengellisenä pesulana”, joka kestää yleensä enintään 12 kuukautta."
+      },
+      {
+        "id": "judaism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Kabbalistista jälleensyntymän käsitettä kutsutaan nimellä...",
+        "options": [
+          "Techiat hameitim",
+          "Olam Ha-Ba",
+          "Gilgul neshamot",
+          "Shekhinah"
+        ],
+        "correctAnswer": "Gilgul neshamot",
+        "explanation": "*Gilgul neshamot* tarkoittaa kirjaimellisesti ”sielujen kiertokulkua” ja on juutalainen mystinen opetus jälleensyntymästä."
+      },
+      {
+        "id": "judaism-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä juutalainen käsite sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Olam Ha-Zeh",
+            "right": "Tämä maailma; nykyinen fyysinen elämämme."
+          },
+          {
+            "left": "Seol",
+            "right": "Varhainen raamatullinen käsite varjoisasta alamaailmasta kaikille sieluille."
+          },
+          {
+            "left": "Gan Eden",
+            "right": "Vanhurskaiden paratiisimainen ”Eedenin puutarha”."
+          },
+          {
+            "left": "Techiat hameitim",
+            "right": "Kuolleiden ylösnousemus messiaanisella aikakaudella."
+          }
+        ],
+        "correctAnswer": [
+          "Olam Ha-Zeh",
+          "Tämä maailma; nykyinen fyysinen elämämme.",
+          "Seol",
+          "Varhainen raamatullinen käsite varjoisasta alamaailmasta kaikille sieluille.",
+          "Gan Eden",
+          "Vanhurskaiden paratiisimainen ”Eedenin puutarha”.",
+          "Techiat hameitim",
+          "Kuolleiden ylösnousemus messiaanisella aikakaudella."
+        ],
+        "explanation": "Nämä käsitteet edustavat eri vaiheita ja paikkoja juutalaisessa eskatologiassa nykyisestä elämästä lopulliseen lunastukseen."
+      },
+      {
+        "id": "judaism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Lopullista kohtaloa, johon kuuluvat täydellistynyt maailma ja kuolleiden ylösnousemus, kutsutaan nimellä:",
+        "options": [
+          "Gehinnom",
+          "Seol",
+          "Olam Ha-Ba",
+          "Karet"
+        ],
+        "correctAnswer": "Olam Ha-Ba",
+        "explanation": "*Olam Ha-Ba*, ”tuleva maailma”, viittaa lopullisen lunastuksen aikakauteen, johon kuuluvat kuolleiden ylösnousemus ja täydellistynyt olemassaolon tila."
+      }
+    ]
+  }
+}

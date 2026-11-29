@@ -40,7 +40,7 @@ nonisolated final class BookContentGenerator: Sendable {
         let book = Book(
             id: "book_\(beliefSystem.id)",
             beliefSystemId: beliefSystem.id,
-            title: "\(beliefSystem.name): A Complete Guide to the Afterlife",
+            title: String(localized: "\(beliefSystem.name): A Complete Guide to the Afterlife"),
             author: "App of the Dead",
             coverImageName: nil,
             chapters: chapters,
@@ -53,13 +53,19 @@ nonisolated final class BookContentGenerator: Sendable {
         return book
     }
     
-    func generateAndSaveAllBooks() {
+    func generateAndSaveAllBooks(defaults: UserDefaults = .standard) {
         let beliefSystems = contentLoader.loadBeliefSystems()
         var generatedCount = 0
-        
+        let language = ContentLoader.contentLanguage ?? "en"
+        let rewrite = defaults.string(forKey: Self.bookLanguageKey) != language
+
         for beliefSystem in beliefSystems {
             do {
-                
+                if rewrite {
+                    try databaseManager.replaceBook(try generateBook(for: beliefSystem))
+                    generatedCount += 1
+                    continue
+                }
                 if try databaseManager.getBook(by: "book_\(beliefSystem.id)") != nil {
                     MidgarLog.info("Book already exists, skipping", metadata: [
                         "beliefSystemId": beliefSystem.id
@@ -82,6 +88,7 @@ nonisolated final class BookContentGenerator: Sendable {
             }
         }
         
+        defaults.set(language, forKey: Self.bookLanguageKey)
         MidgarLog.info("Book generation complete", metadata: [
             "totalBeliefSystems": beliefSystems.count,
             "booksGenerated": generatedCount
@@ -91,6 +98,9 @@ nonisolated final class BookContentGenerator: Sendable {
     
     
     private func createChapters(from beliefSystem: BeliefSystem) -> [Chapter] {
+        if ContentLoader.contentLanguage != nil {
+            return translatedChapters(from: beliefSystem)
+        }
         var chapters: [Chapter] = []
         var chapterNumber = 1
         
@@ -357,6 +367,30 @@ nonisolated final class BookContentGenerator: Sendable {
         )
     }
     
+    /// The language the stored books were last written in; a launch in another content language rewrites them.
+    static let bookLanguageKey = "aotd.books.contentLanguage"
+
+    /// A translated tradition's book: one chapter per lesson, its story followed by what each of its questions
+    /// teaches, in the content's own language. The English framing chapters have no translation, so they are left out.
+    private func translatedChapters(from beliefSystem: BeliefSystem) -> [Chapter] {
+        beliefSystem.lessons.enumerated().map { index, lesson in
+            var content = lesson.content
+            let points = lesson.questions.map(\.explanation).filter { !$0.isEmpty }
+            if !points.isEmpty {
+                content += "\n\n" + String(localized: "Key Points to Remember") + "\n\n"
+                content += points.enumerated().map { "\($0.offset + 1). \($0.element)" }.joined(separator: "\n\n")
+            }
+            return Chapter(
+                id: lesson.id,
+                bookId: "book_\(beliefSystem.id)",
+                chapterNumber: index + 1,
+                title: lesson.title,
+                content: content,
+                wordCount: content.split(whereSeparator: \.isWhitespace).count
+            )
+        }
+    }
+
     private func generateExplanationFromQuestion(_ question: Question) -> String? {
         switch question.type {
         case .multipleChoice:

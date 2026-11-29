@@ -1,0 +1,560 @@
+{
+  "id": "mandaeism",
+  "name": "Mandæisme",
+  "description": "Udforsk mandæismens særegne gnostiske syn, og følg sjælens farefulde rejse gennem det kosmiske mørke og vagthusene tilbage til Lysets Verden, samt udfordringerne fra de dæmoniske arkoner.",
+  "icon": "living_water",
+  "color": "#4B0082",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "mandaeism-intro",
+      "title": "Den gnostiske sjæl: Lys fanget i mørket",
+      "order": 1,
+      "content": "Mandæismen er en dybt dualistisk gnostisk religion, der opstiller en skarp deling mellem 'Alma d-Nhura' (Lysets Verden) og 'Bit Tumia' (Mørkets Verden). Den øverste gud, kendt som 'Hayyi Rabbi' (Det Store Liv), hersker over lyset, mens underverdenen styres af mørkets konge ('Ur'). Menneskehedens dilemma udspringer af denne kosmiske kamp. Hvert menneske bærer i sig en guddommelig lysgnist, sjælen eller 'nishimta', som er blevet fanget og fængslet i den materielle verden. Denne verden og den fysiske krop ('pagra') ses som skabninger af en underlegen, fejlbehæftet gud ved navn Ptahil, der arbejdede sammen med mørkets magter, Ruha og de syv planeter. Livet på jorden er derfor et eksil, og døden er det afgørende første skridt i 'nishimtaens' mulige befrielse og tilbagevenden til sit lysende udspring. Denne hjemrejse er det centrale drama i mandæisk eskatologi.",
+      "keyTerms": [
+        "Mandæisme",
+        "Gnosticisme",
+        "Nishimta",
+        "Alma d-Nhura",
+        "Bit Tumia",
+        "Hayyi Rabbi",
+        "Pagra",
+        "Ptahil"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvad er 'nishimta' i den mandæiske tro?",
+          "options": [
+            "Den fysiske krop",
+            "Den materielle verden",
+            "En guddommelig lysgnist, sjælen",
+            "En dæmonisk væsen"
+          ],
+          "correctAnswer": "En guddommelig lysgnist, sjælen",
+          "explanation": "'Nishimta' er den guddommelige sjæl, en lysgnist fra Lysets Verden, som er fanget i den materielle verden."
+        },
+        {
+          "id": "mandaeism-q1-2",
+          "type": "multipleChoice",
+          "question": "Hvem er den højeste gud i Lysets Verden i mandæismen?",
+          "options": [
+            "Ptahil",
+            "Ur",
+            "Hayyi Rabbi (Det Store Liv)",
+            "Ruha"
+          ],
+          "correctAnswer": "Hayyi Rabbi (Det Store Liv)",
+          "explanation": "Hayyi Rabbi, der betyder 'Det Store Liv', er den højeste gud, som hersker over Lysets Verden i den mandæiske kosmologi."
+        },
+        {
+          "id": "mandaeism-q1-3",
+          "type": "multipleChoice",
+          "question": "Ifølge mandæismen, hvem skabte den materielle verden og den fysiske krop?",
+          "options": [
+            "Hayyi Rabbi direkte",
+            "Uthraerne",
+            "Ptahil, der arbejdede sammen med mørkets magter",
+            "Hibil Ziwa"
+          ],
+          "correctAnswer": "Ptahil, der arbejdede sammen med mørkets magter",
+          "explanation": "Den materielle verden og den fysiske krop ses som skabninger af Ptahil, en underlegen og fejlbehæftet gud, som arbejdede sammen med mørkets magter, Ruha og de syv planeter."
+        },
+        {
+          "id": "mandaeism-q1-4",
+          "type": "trueFalse",
+          "question": "Mandæismen ser den materielle verden som en fuldkommen skabning og sjælens endelige hjem.",
+          "correctAnswer": "false",
+          "explanation": "Den materielle verden ses som en fejlbehæftet skabning og et fængsel for den guddommelige sjæl, som søger at undslippe og vende tilbage til Lysets Verden."
+        },
+        {
+          "id": "mandaeism-q1-5",
+          "type": "trueFalse",
+          "question": "I den mandæiske tro betragtes døden som det første skridt mod sjælens befrielse.",
+          "correctAnswer": "true",
+          "explanation": "Døden ses som det afgørende første skridt i 'nishimtaens' mulige befrielse og tilbagevenden til sit lysende udspring i Lysets Verden."
+        },
+        {
+          "id": "mandaeism-q1-6",
+          "type": "trueFalse",
+          "question": "Den fysiske krop ('pagra') betragtes som hellig og guddommelig i mandæismen.",
+          "correctAnswer": "false",
+          "explanation": "Den fysiske krop ('pagra') ses som en del af det materielle fængsel, skabt af den fejlbehæftede gud Ptahil, og ikke som noget helligt eller guddommeligt."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-messengers",
+      "title": "De guddommelige budbringere: Vejledere til lyset",
+      "order": 2,
+      "content": "Den fangne sjæl er ikke overladt til håbløshed eller uden hjælp. Lysets Verden sender velvillige væsener, kendt som 'uthraer' (lysvæsener eller engle), for at vejlede og hjælpe menneskeheden. Den vigtigste af dem er Hibil Ziwa, en messiansk skikkelse og forløser. Ifølge den mandæiske hellige skrift steg Hibil Ziwa ned i Mørkets Verden, underlagde sig dens herskere og skabte en vej for sjælene at følge på deres egen opstigning. Han er den arketypiske vejleder, som besidder den hemmelige viden ('gnosis'), der er nødvendig for at undgå rejsens farer. Andre vigtige 'uthraer' er Anush Uthra og Sam Ziwa, som også fungerer som hjælpere og åbenbarere af guddommelig viden. Disse skikkelser står i skarp kontrast til skaberen Ptahil, som ofte ses som en arrogant og uvidende demiurg, hvis fejlbehæftede skabning oprindeligt fangede 'nishimtaen'.",
+      "keyTerms": [
+        "Uthra",
+        "Hibil Ziwa",
+        "Anush Uthra",
+        "Gnosis",
+        "Forløser"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvem er den primære forløser og vejledende skikkelse i mandæismen, som baner vejen for sjælene?",
+          "options": [
+            "Ptahil",
+            "Ur",
+            "Hibil Ziwa",
+            "Abatur"
+          ],
+          "correctAnswer": "Hibil Ziwa",
+          "explanation": "Hibil Ziwa er den centrale forløser, som steg ned i Mørkets Verden for at skabe en opstigningsvej for sjælene."
+        },
+        {
+          "id": "mandaeism-q2-2",
+          "type": "multipleChoice",
+          "question": "Hvad er 'uthraer' i den mandæiske kosmologi?",
+          "options": [
+            "Onde arkoner, der vogter mataraterne",
+            "Menneskers fysiske kroppe",
+            "Velvillige lysvæsener eller engle fra Lysets Verden",
+            "De syv planeter"
+          ],
+          "correctAnswer": "Velvillige lysvæsener eller engle fra Lysets Verden",
+          "explanation": "Uthraer er velvillige væsener, som er sendt fra Lysets Verden for at vejlede og hjælpe menneskeheden på dens åndelige rejse."
+        },
+        {
+          "id": "mandaeism-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvilken afgørende viden besidder Hibil Ziwa, som hjælper sjælene på deres rejse?",
+          "options": [
+            "Materiel rigdom",
+            "Fysisk styrke",
+            "Hemmelig viden ('gnosis') til at undgå farerne",
+            "Politisk magt"
+          ],
+          "correctAnswer": "Hemmelig viden ('gnosis') til at undgå farerne",
+          "explanation": "Hibil Ziwa besidder den hemmelige viden (gnosis), der er nødvendig for at undgå farerne på rejsen gennem de kosmiske riger."
+        },
+        {
+          "id": "mandaeism-q2-4",
+          "type": "trueFalse",
+          "question": "'Uthraerne' er dæmoniske væsener, som forsøger at fange sjælen.",
+          "correctAnswer": "false",
+          "explanation": "'Uthraer' er velvillige lysvæsener fra Lysets Verden, sendt for at hjælpe og vejlede sjælen på dens rejse."
+        },
+        {
+          "id": "mandaeism-q2-5",
+          "type": "trueFalse",
+          "question": "Ptahil ses i mandæismen som en velvillig skabergud.",
+          "correctAnswer": "false",
+          "explanation": "Ptahil ses som en arrogant og uvidende demiurg, hvis fejlbehæftede skabning fangede 'nishimtaen' i den materielle verden."
+        },
+        {
+          "id": "mandaeism-q2-6",
+          "type": "trueFalse",
+          "question": "Hibil Ziwa steg ned i Mørkets Verden og underlagde sig dens herskere.",
+          "correctAnswer": "true",
+          "explanation": "Ifølge den mandæiske hellige skrift steg Hibil Ziwa ned i Mørkets Verden, underlagde sig dens herskere og skabte en vej for sjælene at følge."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-dangers",
+      "title": "Opstigningen og dens vogtere: At navigere mataraterne",
+      "order": 3,
+      "content": "Efter døden er sjælens opstigning farefuld. Den skal navigere gennem en række 'mataratas', vagthuse eller bomstationer, der bevogter vejen til Lysets Verden. Der er typisk syv 'mataratas', og hver svarer til en af de syv planeter, som ses som dæmoniske magter. De styres af onde arkoner, der tjener deres moder Ruha, som personificerer den lavere, materielle ånd. Ud over de syv planeter skal sjælen også komme forbi de tolv dæmoniske kræfter i stjernebillederne i dyrekredsen. Ved hver 'matarta' udfordres sjælen af vogterarkonen. For at komme igennem skal sjælen være rituelt ren og fremvise de rette adgangsord, tegn og bønner, der blev lært i livet. Fejler den, bliver den tilbageholdt, pint eller endda kastet tilbage til den materielle verden for endnu en reinkarnation.",
+      "keyTerms": [
+        "Mataratas",
+        "Arkoner",
+        "De syv planeter",
+        "Ruha",
+        "De tolv stjernebilleder",
+        "Adgangsord"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvad kræves for, at en sjæl kan komme succesfuldt igennem en 'matarta'?",
+          "options": [
+            "Fysisk styrke",
+            "Rigdom og ofringer",
+            "Rituel renhed og hemmelig viden (adgangsord og bønner)",
+            "En bøn om nåde"
+          ],
+          "correctAnswer": "Rituel renhed og hemmelig viden (adgangsord og bønner)",
+          "explanation": "Succes ved hvert vagthus afhænger af sjælens rituelle renhed og evne til at sige de rette hemmelige adgangsord og bønner."
+        },
+        {
+          "id": "mandaeism-q3-2",
+          "type": "multipleChoice",
+          "question": "Hvor mange mataratas (vagthuse) skal sjælen typisk igennem?",
+          "options": [
+            "Tre",
+            "Fem",
+            "Syv",
+            "Tolv"
+          ],
+          "correctAnswer": "Syv",
+          "explanation": "Der er typisk syv mataratas, og hver svarer til en af de syv planeter, som ses som dæmoniske magter."
+        },
+        {
+          "id": "mandaeism-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvem er moderen til arkonerne, som vogter mataraterne?",
+          "options": [
+            "Det Store Liv",
+            "Ruha",
+            "En velvillig uthra",
+            "Sjælen selv"
+          ],
+          "correctAnswer": "Ruha",
+          "explanation": "Ruha er personificeringen af den lavere, materielle ånd og moder til de onde arkoner, der fungerer som vogtere."
+        },
+        {
+          "id": "mandaeism-q3-4",
+          "type": "trueFalse",
+          "question": "De syv planeter og de tolv stjernebilleder ses i mandæismen som velvillige vejledere.",
+          "correctAnswer": "false",
+          "explanation": "De syv planeter og de tolv stjernebilleder betragtes som dæmoniske magter, der udgør en alvorlig trussel mod den opstigende sjæl i 'mataraterne'."
+        },
+        {
+          "id": "mandaeism-q3-5",
+          "type": "trueFalse",
+          "question": "En sjæl, der fejler ved en matarta, kan blive kastet tilbage til den materielle verden for reinkarnation.",
+          "correctAnswer": "true",
+          "explanation": "Fejl ved en matarta kan betyde, at sjælen bliver tilbageholdt, pint eller kastet tilbage til den materielle verden for endnu en reinkarnation."
+        },
+        {
+          "id": "mandaeism-q3-6",
+          "type": "trueFalse",
+          "question": "Adgangsordene og bønnerne, der kræves for mataraterne, lærer man at kende i sit jordiske liv.",
+          "correctAnswer": "true",
+          "explanation": "Sjælen skal fremvise de rette adgangsord, tegn og bønner, der blev lært i livet, for at komme igennem hver matarta."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-judgment",
+      "title": "Abaturs vægt: Dommen i skærsilden",
+      "order": 4,
+      "content": "Efter at have navigeret de nedre 'mataratas' med held når sjælen et afgørende skærsildssted, som ledes af 'uthraen' Abatur. Dette rige forestilles ofte som liggende ved Lysets Verdens yderste grænse. Abatur er kendt som 'sjælenes vejer'. Han sidder med en vægt, og han afvejer sjælens renhed og gode gerninger mod dens synder og bånd til den materielle verden. Abaturs prøvelse er ubarmhjertig og upartisk. Sjæle, der findes værdige, får lov at fortsætte til Lysets Verden. Dem, der findes for lette, og hvis synder tynger dem ned, vurderes som uegnede til at komme ind. De kan blive sendt til et sted for renselse eller, hvilket er mere almindeligt, kastet tilbage ned i den materielle verden for at blive reinkarneret i en ny krop og igen tvinges gennem livets og dødens kredsløb for at forsøge igen.",
+      "keyTerms": [
+        "Abatur",
+        "Vejningen af sjælen",
+        "Skærsild",
+        "Vægt",
+        "Reinkarnation"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvad er den primære rolle for 'uthraen' Abatur?",
+          "options": [
+            "At vejlede sjælen gennem alle mataraterne",
+            "At veje sjælen på en vægt for at vurdere dens renhed",
+            "At herske over Mørkets Verden",
+            "At udføre den endelige dåb"
+          ],
+          "correctAnswer": "At veje sjælen på en vægt for at vurdere dens renhed",
+          "explanation": "Abatur er 'sjælenes vejer', som afgør, om en sjæl er ren nok til at komme ind i Lysets Verden, eller om den må sendes tilbage."
+        },
+        {
+          "id": "mandaeism-q4-2",
+          "type": "multipleChoice",
+          "question": "Hvor ligger Abaturs skærsildssted?",
+          "options": [
+            "I den dybeste del af Mørkets Verden",
+            "På jorden",
+            "Ved Lysets Verdens yderste grænse",
+            "Inde i den første matarta"
+          ],
+          "correctAnswer": "Ved Lysets Verdens yderste grænse",
+          "explanation": "Abaturs rige forestilles ofte som liggende ved Lysets Verdens yderste grænse, og det er et afgørende skærsildssted."
+        },
+        {
+          "id": "mandaeism-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvad afvejer Abatur på sin vægt?",
+          "options": [
+            "Sjælens rigdom",
+            "Sjælens fysiske styrke",
+            "Sjælens renhed og gode gerninger mod dens synder",
+            "Sjælens kendskab til de hellige skrifter"
+          ],
+          "correctAnswer": "Sjælens renhed og gode gerninger mod dens synder",
+          "explanation": "Abatur afvejer sjælens renhed og gode gerninger mod dens synder og bånd til den materielle verden."
+        },
+        {
+          "id": "mandaeism-q4-4",
+          "type": "trueFalse",
+          "question": "At nå Abaturs rige garanterer adgang til Lysets Verden.",
+          "correctAnswer": "false",
+          "explanation": "Selv efter at have passeret de nedre 'mataratas' kan en sjæl blive dømt uværdig af Abatur og sendt tilbage til reinkarnation."
+        },
+        {
+          "id": "mandaeism-q4-5",
+          "type": "trueFalse",
+          "question": "Abaturs prøvelse af sjælene beskrives som ubarmhjertig og upartisk.",
+          "correctAnswer": "true",
+          "explanation": "Abaturs prøvelse er ubarmhjertig og upartisk, og han vejer sjælene uden favorisering eller nåde."
+        },
+        {
+          "id": "mandaeism-q4-6",
+          "type": "trueFalse",
+          "question": "Sjæle, som Abatur vurderer som uværdige, bliver straks tilintetgjort.",
+          "correctAnswer": "false",
+          "explanation": "Sjæle, der findes for lette, bliver typisk sendt til et sted for renselse eller kastet tilbage til den materielle verden for reinkarnation, ikke tilintetgjort."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-rituals",
+      "title": "Rituelle pas: Masbuta og masiqta",
+      "order": 5,
+      "content": "En mandæer står ikke uforberedt over for dødslivet. Livslang deltagelse i ritualer er afgørende for sjælens rejse. Det vigtigste af dem er 'masbuta', en hyppig dåb i rindende, levende vand ('yardna'). Det er ikke en engangsbegivenhed, men et regelmæssigt renselsesritual, der renser sjælen for verdslig urenhed og styrker lyset i den. Ved døden udføres en endnu mere afgørende og kompleks række ceremonier: 'masiqta'. 'Masiqta' er en rituel opstigning, en ceremoni for 'vejanlæggelse', som præsterne udfører på den afdødes vegne. Den omfatter bestemte bønner, måltider for de døde ('lofani') og salvningsritualer, der fungerer som en direkte vejledning for den afdøde sjæl, så den kan navigere mataraterne, besvare arkonerne og nå Abaturs vægt. Uden en korrekt udført 'masiqta' vurderes sjælens chancer for en vellykket rejse som yderst små.",
+      "keyTerms": [
+        "Masbuta",
+        "Masiqta",
+        "Yardna",
+        "Lofani",
+        "Rituel opstigning",
+        "Renselse"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvad er 'masiqta'?",
+          "options": [
+            "En ugentlig dåb for de levende",
+            "En tekst med hemmelige adgangsord",
+            "Et komplekst ritual efter døden, udført af præster for at vejlede sjælen",
+            "En særlig dragt, som de døde bærer"
+          ],
+          "correctAnswer": "Et komplekst ritual efter døden, udført af præster for at vejlede sjælen",
+          "explanation": "'Masiqta' er en afgørende række dødsritualer, der fungerer som et rituelt kort og en vejledning for sjælens opstigning gennem 'mataraterne'."
+        },
+        {
+          "id": "mandaeism-q5-2",
+          "type": "multipleChoice",
+          "question": "Hvad kræves der til dåbsritualet 'masbuta'?",
+          "options": [
+            "Salt havvand",
+            "Hellig olie",
+            "Rindende, levende vand ('yardna')",
+            "Vand velsignet af præster"
+          ],
+          "correctAnswer": "Rindende, levende vand ('yardna')",
+          "explanation": "'Masbuta' skal udføres i rindende, levende vand, kaldet 'yardna', som har renselseskraft."
+        },
+        {
+          "id": "mandaeism-q5-3",
+          "type": "multipleChoice",
+          "question": "Hvilke elementer indgår i dødsritualet 'masiqta'?",
+          "options": [
+            "Kun stille meditation",
+            "Bestemte bønner, måltider for de døde ('lofani') og salvningsritualer",
+            "Dyreofring",
+            "Kremering af liget"
+          ],
+          "correctAnswer": "Bestemte bønner, måltider for de døde ('lofani') og salvningsritualer",
+          "explanation": "'Masiqta' omfatter bestemte bønner, rituelle måltider for de døde, kaldet 'lofani', og salvningsritualer for at vejlede sjælen."
+        },
+        {
+          "id": "mandaeism-q5-4",
+          "type": "trueFalse",
+          "question": "'Masbuta' (dåben) er et ritual, der kun udføres én gang i en mandæers liv.",
+          "correctAnswer": "false",
+          "explanation": "'Masbuta' er et hyppigt renselsesritual, som udføres gennem hele en mandæers liv for at forberede sjælen på den endelige rejse."
+        },
+        {
+          "id": "mandaeism-q5-5",
+          "type": "trueFalse",
+          "question": "Uden en korrekt udført masiqta anses sjælens rejse for at være langt sværere.",
+          "correctAnswer": "true",
+          "explanation": "Uden en korrekt udført masiqta vurderes sjælens chancer for en vellykket rejse som yderst små."
+        },
+        {
+          "id": "mandaeism-q5-6",
+          "type": "trueFalse",
+          "question": "Masbuta-dåben styrker lyset i sjælen.",
+          "correctAnswer": "true",
+          "explanation": "Masbuta renser sjælen for verdslig urenhed og styrker lyset i den, og forbereder den på rejsen efter døden."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-destination",
+      "title": "Den endelige bestemmelse: Lys eller mørke",
+      "order": 6,
+      "content": "For den sjæl, der har levet et rent liv, modtaget de rette ritualer og bestået alle prøvelser, er den endelige bestemmelse 'Alma d-Nhura', Lysets Verden. Det er ikke et paradis i menneskelig forstand, men en tilbagevenden til udspringet. Sjælen modtages med glæde af 'uthraerne', bader i lyset fra de kosmiske 'yardnaer' (lysfloder), er iklædt en stråleklædt dragt og forenes til sidst med Det Store Liv, 'Hayyi Rabbi'. I denne tilstand opløses det individuelle jeg i det grænseløse lys og finder den endelige fred og det endelige væren. For dem, der fejler, og som er fastlåst i mørke og synd, er skæbnen dyster. De sendes til 'Bit Tumia', Mørkets Hus, et pinselsrige, der styres af den store drage 'Ur'. Her straffes de, indtil en endelig kosmisk forløsning finder sted ved verdens ende, hvor Hibil Ziwa ifølge profetien skal redde alle lysgnisterne ud af mørket.",
+      "keyTerms": [
+        "Alma d-Nhura",
+        "Bit Tumia",
+        "Hayyi Rabbi",
+        "Ur",
+        "Lysets dragt",
+        "Kosmisk forløsning"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q6-1",
+          "type": "multipleChoice",
+          "question": "Hvad sker der med sjælen, når den succesfuldt kommer ind i 'Alma d-Nhura' (Lysets Verden)?",
+          "options": [
+            "Den får en ny krop og et kongerige at herske over",
+            "Den fester og fejrer i evighed",
+            "Den opløser sin individuelle identitet og forenes med Det Store Liv",
+            "Den sendes tilbage for at hjælpe andre sjæle"
+          ],
+          "correctAnswer": "Den opløser sin individuelle identitet og forenes med Det Store Liv",
+          "explanation": "Det ultimative mål og belønning er at vende tilbage til kilden, 'Hayyi Rabbi', hvor den individuelle sjæl smelter sammen med det kosmiske Lysets Verden."
+        },
+        {
+          "id": "mandaeism-q6-2",
+          "type": "multipleChoice",
+          "question": "Hvad modtager sjælen, når den kommer ind i Lysets Verden?",
+          "options": [
+            "Materielle ejendele",
+            "En stråleklædt dragt",
+            "En ny fysisk krop",
+            "Jordiske magter"
+          ],
+          "correctAnswer": "En stråleklædt dragt",
+          "explanation": "Sjælen iklædes en stråleklædt dragt, når den bliver budt velkommen i Lysets Verden."
+        },
+        {
+          "id": "mandaeism-q6-3",
+          "type": "multipleChoice",
+          "question": "Hvem hersker over 'Bit Tumia' (Mørkets Hus)?",
+          "options": [
+            "Ptahil",
+            "Abatur",
+            "Den store drage Ur",
+            "Ruha"
+          ],
+          "correctAnswer": "Den store drage Ur",
+          "explanation": "Bit Tumia, Mørkets Hus, er et pinselsrige, der styres af den store drage Ur."
+        },
+        {
+          "id": "mandaeism-q6-4",
+          "type": "trueFalse",
+          "question": "I den mandæiske tro er sjæle, der sendes til Mørkets Verden, fanget der i al evighed uden nogen form for håb om flugt.",
+          "correctAnswer": "false",
+          "explanation": "Mandæismen rummer troen på en endelig kosmisk forløsning, hvor selv sjælene i 'Bit Tumia' til sidst vil blive reddet og bragt til lyset."
+        },
+        {
+          "id": "mandaeism-q6-5",
+          "type": "trueFalse",
+          "question": "Lysets Verden beskrives som et paradis med jordiske glæder.",
+          "correctAnswer": "false",
+          "explanation": "Lysets Verden er ikke et paradis i menneskelig forstand, men en tilbagevenden til udspringet, hvor sjælen forenes med det guddommelige lys."
+        },
+        {
+          "id": "mandaeism-q6-6",
+          "type": "trueFalse",
+          "question": "Hibil Ziwa er ifølge profetien bestemt til at redde alle lysgnisterne fra mørket.",
+          "correctAnswer": "true",
+          "explanation": "Ved verdens ende er Hibil Ziwa ifølge profetien bestemt til at redde alle lysgnisterne fra mørket i en endelig kosmisk forløsning."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "mandaeism-mastery",
+    "title": "Mandæisme: Mestringsprøve",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "mandaeism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvad er 'mataraterne' i den mandæiske tro?",
+        "options": [
+          "Rituelle renselsesbade",
+          "Velvillige engleagtige vejledere",
+          "Vagthuse, der bevogtes af dæmoniske arkoner mellem jorden og Lysets Verden",
+          "Hemmelige adgangsord til livet efter døden"
+        ],
+        "correctAnswer": "Vagthuse, der bevogtes af dæmoniske arkoner mellem jorden og Lysets Verden",
+        "explanation": "'Mataraterne' er en række farefulde vagthuse eller bomstationer, som sjælen skal navigere igennem på sin rejse tilbage til Lysets Verden."
+      },
+      {
+        "id": "mandaeism-mt-q2",
+        "type": "trueFalse",
+        "question": "'Masiqta' er et ritual, der udføres for at vejlede en afdød persons sjæl.",
+        "correctAnswer": "true",
+        "explanation": "'Masiqta' er en afgørende og kompleks række dødsritualer, udført af præster, som fungerer som en vejledning for sjælens opstigning."
+      },
+      {
+        "id": "mandaeism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hvad er den endelige bestemmelse for en succesfuld sjæl i mandæismen?",
+        "options": [
+          "Abaturs rige",
+          "En gunstig reinkarnation",
+          "Alma d-Nhura (Lysets Verden)",
+          "Ptahils domstol"
+        ],
+        "correctAnswer": "Alma d-Nhura (Lysets Verden)",
+        "explanation": "Det endelige mål for en renset sjæl er at bestå al dom og forenes med Det Store Liv i Alma d-Nhura."
+      },
+      {
+        "id": "mandaeism-mt-q4",
+        "type": "matching",
+        "question": "Par den mandæiske skikkelse med dens rolle:",
+        "pairs": [
+          {
+            "left": "Hibil Ziwa",
+            "right": "Den primære forløser og vejleder for sjælene"
+          },
+          {
+            "left": "Abatur",
+            "right": "Sjælenes vejer ved en skærsildsstation"
+          },
+          {
+            "left": "Ptahil",
+            "right": "Den fejlbehæftede skaber af den materielle verden"
+          },
+          {
+            "left": "Ruha",
+            "right": "Moderen til de dæmoniske planetherskere"
+          }
+        ],
+        "correctAnswer": [
+          "Hibil Ziwa",
+          "Den primære forløser og vejleder for sjælene",
+          "Abatur",
+          "Sjælenes vejer ved en skærsildsstation",
+          "Ptahil",
+          "Den fejlbehæftede skaber af den materielle verden",
+          "Ruha",
+          "Moderen til de dæmoniske planetherskere"
+        ],
+        "explanation": "Disse skikkelser spiller centrale roller i det mandæiske kosmiske drama om sjælens skabelse, fangenskab og rejse mod befrielse."
+      },
+      {
+        "id": "mandaeism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvad er den mest sandsynlige skæbne for en sjæl, der dumper ved Abaturs vægt?",
+        "options": [
+          "Øjeblikkelig tilintetgørelse",
+          "Indgang til et lavere niveau af himlen",
+          "At blive sendt til Mørkets Verden for evigt",
+          "Reinkarnation i den materielle verden"
+        ],
+        "correctAnswer": "Reinkarnation i den materielle verden",
+        "explanation": "Sjæle, Abatur finder for lette, bliver typisk kastet tilbage til den materielle verden for endnu et liv, for at gennemgå cyklussen igen."
+      }
+    ]
+  }
+}

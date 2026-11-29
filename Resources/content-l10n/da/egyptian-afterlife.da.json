@@ -1,0 +1,446 @@
+{
+  "id": "egyptian-afterlife",
+  "name": "Det egyptiske hinsidesliv",
+  "description": "Dyk ned i det gamle Egyptens udførlige åndelige teknologi for hinsidesverdenen, fra den farefulde rejse gennem Duat til Sandhedernes hal og den endelige Sivmark.",
+  "icon": "ankh",
+  "color": "#C19A6B",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "egyptian-intro",
+      "title": "Det gamle Egypten: Rejsen gennem Duat",
+      "order": 1,
+      "content": "Det gamle Egypten var berømt for sin detaljerede besættelse af død og hinsidesliv, og over tre tusind år udviklede det en udførlig åndelig teknologi. Denne „åndelige teknologi“ omfattede alt fra gravbygning og mumificeringsritualer til de indviklede tekster og besværgelser, der skulle vejlede den døde gennem den farefulde rejse til det evige liv. For de gamle egyptere var døden ikke en ende, men en forvandlende passage, en afgørende fase i en uafbrudt kredsgang af eksistens, der afspejlede solens daglige rejse. Døden indledte en farefuld rejse gennem Duat, det skjulte rige under jorden, hvor Ras solbåd sejlede hver nat og kæmpede mod kaosets kræfter for at blive født på ny ved hver daggry. Den døde, udstyret med vigtig viden og besværgelser fra De dødes bog (oprindeligt kendt som „Bogen om at komme frem om dagen“), gennemrejste tolv timers mørke svarende til nattens timer. Hver time bød på særlige udfordringer, monstrøse vogtere og guddommelige møder, hvilket understreger, hvor ritualiseret og forberedt det egyptiske hinsidesliv var.",
+      "keyTerms": [
+        "Duat",
+        "De dødes bog",
+        "Mumificering",
+        "Ras solbåd",
+        "Evigt liv",
+        "Bogen om at komme frem om dagen",
+        "Kaos (Isfet)"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvad var formålet med den „åndelige teknologi“ i det gamle Egypten?",
+          "options": [
+            "At bygge pyramider hurtigere",
+            "At vejlede den døde til det evige liv",
+            "At forudsige fremtiden",
+            "At kommunikere med levende dyr"
+          ],
+          "correctAnswer": "At vejlede den døde til det evige liv",
+          "explanation": "Denne „åndelige teknologi“ omfattede alt fra gravbygning og mumificeringsritualer til de indviklede tekster og besværgelser, der skulle vejlede den døde gennem den farefulde rejse til det evige liv."
+        },
+        {
+          "id": "egyptian-q1-2",
+          "type": "trueFalse",
+          "question": "Døden i det gamle Egypten blev betragtet som den endelige ende på tilværelsen.",
+          "correctAnswer": "false",
+          "explanation": "For de gamle egyptere var døden ikke en ende, men en forvandlende passage, en afgørende fase i en uafbrudt kredsgang af eksistens."
+        },
+        {
+          "id": "egyptian-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvad var De dødes bogs oprindelige navn?",
+          "options": [
+            "Bogen om det evige liv",
+            "Bogen om at komme frem om dagen",
+            "Bogen om underverdenen",
+            "Osiris' bog"
+          ],
+          "correctAnswer": "Bogen om at komme frem om dagen",
+          "explanation": "De dødes bog var oprindeligt kendt som „Bogen om at komme frem om dagen“."
+        },
+        {
+          "id": "egyptian-q1-4",
+          "type": "trueFalse",
+          "question": "Rejsen gennem Duat blev betragtet som let og uden udfordringer.",
+          "correctAnswer": "false",
+          "explanation": "Døden indledte en farefuld rejse gennem Duat... Hver time bød på særlige udfordringer, monstrøse vogtere og guddommelige møder."
+        },
+        {
+          "id": "egyptian-q1-5",
+          "type": "multipleChoice",
+          "question": "Hvor mange timers mørke gennemrejste den døde i Duat?",
+          "options": [
+            "Seks timer",
+            "Otte timer",
+            "Tolv timer",
+            "Fireogtyve timer"
+          ],
+          "correctAnswer": "Tolv timer",
+          "explanation": "Den døde gennemrejste tolv timers mørke svarende til nattens timer."
+        },
+        {
+          "id": "egyptian-q1-6",
+          "type": "trueFalse",
+          "question": "Solens daglige rejse var afspejlet i det egyptiske begreb om død og genfødsel.",
+          "correctAnswer": "true",
+          "explanation": "Døden var en afgørende fase i en uafbrudt kredsgang af eksistens, der afspejlede solens daglige rejse, hvor Ras solbåd sejlede hver nat og kæmpede mod kaosets kræfter for at blive født på ny ved hver daggry."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-souls",
+      "title": "Sjælens bestanddele: Ka, Ba og Akh",
+      "order": 2,
+      "content": "De gamle egyptere mente, at mennesket var sammensat af flere åndelige bestanddele, og at hver af dem spillede en afgørende rolle i livet og i livet efter døden. „Ka“ var livskraften eller den åndelige dobbeltgænger. Den blev født sammen med det enkelte menneske og blev i graven efter døden, hvor den krævede næring i form af ofre (mad, drikke og røgelse) fra de levende for at overleve. „Ba“ repræsenterede den dødes personlighed, individualitet og bevægelighed. Den blev ofte afbildet som en fugl med menneskehoved, der kunne rejse mellem det jordiske rige og underverdenen for at besøge de levende og tage sig af Kas behov. „Akh“ var den forherligede ånd, der opnåede evigt liv ved at forene Ka og Ba efter en vellykket passage gennem dommen i Sandhedernes hal og farerne i Duat. Andre mindre kendte bestanddele var „Ib“ (hjertet, tankens og følelsernes sæde), „Ren“ (det sande navn, afgørende for eksistensen) og „Shut“ (skyggen, en åndelig dobbeltgænger). Alle disse elementer skulle bevares og aktiveres rituelt, før den døde kunne opnå et velsignet hinsidesliv. Mumificering var af største betydning, fordi den sikrede, at Ka havde et fysisk anker, hvis den skulle vende tilbage til kroppen.",
+      "keyTerms": [
+        "Ka (livskraft)",
+        "Ba (personlighed)",
+        "Akh (forherliget ånd)",
+        "Ib (hjertet)",
+        "Ren (navn)",
+        "Shut (skygge)",
+        "Mumificering",
+        "Ofre"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvilken del af sjælen repræsenterede livskraften og blev i graven?",
+          "options": [
+            "Ba",
+            "Akh",
+            "Skyggen",
+            "Ka"
+          ],
+          "correctAnswer": "Ka",
+          "explanation": "Ka, der repræsenterede livskraften eller den åndelige dobbeltgænger, blev født sammen med det enkelte menneske og blev i graven, hvor den krævede næring i form af ofre."
+        },
+        {
+          "id": "egyptian-q2-2",
+          "type": "trueFalse",
+          "question": "Ba havde ansvaret for kroppens fysiske bevarelse.",
+          "correctAnswer": "false",
+          "explanation": "Ba repræsenterede den dødes personlighed, individualitet og bevægelighed, og den kunne rejse mellem det jordiske rige og underverdenen."
+        },
+        {
+          "id": "egyptian-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvad repræsenterede „Akh“?",
+          "options": [
+            "Den fysiske krop",
+            "Hjertet",
+            "Den forherligede ånd, der opnåede evigt liv",
+            "Skyggen"
+          ],
+          "correctAnswer": "Den forherligede ånd, der opnåede evigt liv",
+          "explanation": "„Akh“ var den forherligede ånd, der opnåede evigt liv ved at forene Ka og Ba efter en vellykket passage gennem dommen."
+        },
+        {
+          "id": "egyptian-q2-4",
+          "type": "trueFalse",
+          "question": "Mumificering var uden betydning for Kas overlevelse.",
+          "correctAnswer": "false",
+          "explanation": "Mumificering var af største betydning, fordi den sikrede, at Ka havde et fysisk anker, hvis den skulle vende tilbage til kroppen."
+        },
+        {
+          "id": "egyptian-q2-5",
+          "type": "multipleChoice",
+          "question": "Hvordan blev Ba typisk afbildet i egyptisk kunst?",
+          "options": [
+            "Som en skarabæbille",
+            "Som en fugl med menneskehoved",
+            "Som en sjakal",
+            "Som en gylden ankh"
+          ],
+          "correctAnswer": "Som en fugl med menneskehoved",
+          "explanation": "„Ba“ repræsenterede den dødes personlighed, individualitet og bevægelighed, og den blev ofte afbildet som en fugl med menneskehoved."
+        },
+        {
+          "id": "egyptian-q2-6",
+          "type": "trueFalse",
+          "question": "Ib var det egyptiske navn for hjertet, som blev betragtet som tankens og følelsernes sæde.",
+          "correctAnswer": "true",
+          "explanation": "Andre mindre kendte bestanddele var „Ib“ (hjertet, tankens og følelsernes sæde)."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-judgment",
+      "title": "Sandhedernes hal: Vejningen af hjertet",
+      "order": 3,
+      "content": "Det egyptiske hinsidesliv kulminerede i „Sandhedernes hal“, som blev ledet af Osiris, underverdenens herre. Her gennemgik den døde den afgørende ceremoni „Vejningen af hjertet“. Den dødes hjerte (Ib), som blev anset for at være intellektets, følelsernes og samvittighedens sæde, blev lagt på den ene side af „Ma'ats vægt“ (gudinden for sandhed, retfærdighed og kosmisk orden). På den anden side lå Ma'ats sandhedsfjer. Et vellykket udfald betød, at hjertet balancerede perfekt med fjeren, hvilket viste et liv levet i overensstemmelse med Ma'ats principper, altså sandhed, retfærdighed og orden. Under processen rakte den døde „Den negative bekendelse“ eller „Uskyldserklæringen“, hvor den opregnede 42 synder, den formodentlig ikke havde begået, for 42 guddommelige dommere. Var hjertet tungt af forseelser, blev det fortæret af det monstrøse „Ammit“ (et hybriddyr af krokodille, løve og flodhest), hvilket førte til „den anden død“, en skræmmende tilintetgørelse af sjælen, der forhindrede adgang til den evige salighed. En vellykket vejning gav dog den døde adgang til den salige „Sivmark“, det egyptiske paradis. Thoth, visdoms- og skrivekunstens gud, nedskrev udfaldet af denne hellige dom.",
+      "keyTerms": [
+        "Sandhedernes hal",
+        "Osiris",
+        "Vejningen af hjertet",
+        "Ma'at (fjeren)",
+        "Den negative bekendelse",
+        "Ammit (Fortæreren)",
+        "Den anden død (tilintetgørelse)",
+        "Sivmarken",
+        "Thoth"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvem ledede Sandhedernes hal?",
+          "options": [
+            "Ra",
+            "Isis",
+            "Osiris",
+            "Horus"
+          ],
+          "correctAnswer": "Osiris",
+          "explanation": "Sandhedernes hal blev ledet af Osiris, underverdenens herre."
+        },
+        {
+          "id": "egyptian-q3-2",
+          "type": "trueFalse",
+          "question": "Hjertet blev vejet mod en gylden statue af Osiris.",
+          "correctAnswer": "false",
+          "explanation": "Den dødes hjerte blev lagt på den ene side af „Ma'ats vægt“ (gudinden for sandhed, retfærdighed og kosmisk orden). På den anden side lå Ma'ats sandhedsfjer."
+        },
+        {
+          "id": "egyptian-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvilket væsen fortærede hjertet, hvis det ikke bestod vejningen?",
+          "options": [
+            "Anubis",
+            "Sfinxen",
+            "Sobek",
+            "Ammit"
+          ],
+          "correctAnswer": "Ammit",
+          "explanation": "Var hjertet tungt af forseelser, blev det fortæret af det monstrøse „Ammit“."
+        },
+        {
+          "id": "egyptian-q3-4",
+          "type": "trueFalse",
+          "question": "Den negative bekendelse gik ud på at bekende alle de synder, man havde begået i livet.",
+          "correctAnswer": "false",
+          "explanation": "Den døde rakte „Den negative bekendelse“ eller „Uskyldserklæringen“, hvor den opregnede 42 synder, den formodentlig ikke havde begået, for 42 guddommelige dommere."
+        },
+        {
+          "id": "egyptian-q3-5",
+          "type": "multipleChoice",
+          "question": "Hvilken gud nedskrev udfaldet af vejningen af hjertet?",
+          "options": [
+            "Anubis",
+            "Horus",
+            "Thoth",
+            "Set"
+          ],
+          "correctAnswer": "Thoth",
+          "explanation": "Thoth, visdoms- og skrivekunstens gud, nedskrev udfaldet af denne hellige dom."
+        },
+        {
+          "id": "egyptian-q3-6",
+          "type": "trueFalse",
+          "question": "En vellykket vejning betød, at hjertet var lettere end Ma'ats fjer.",
+          "correctAnswer": "false",
+          "explanation": "Et vellykket udfald betød, at hjertet balancerede perfekt med fjeren, hvilket viste et liv i overensstemmelse med Ma'ats principper, altså sandhed, retfærdighed og orden."
+        }
+      ]
+    },
+    {
+      "id": "egyptian-paradise-special-fates",
+      "title": "Sivmarken og særlige skæbner for faraoer",
+      "order": 4,
+      "content": "En vellykket vejning af hjertet gav adgang til „Sivmarken“ (Aaru), det egyptiske paradis. Det blev forestillet som en idealiseret udgave af jordisk liv, et frugtbart og rigt land, hvor den døde nød evig fred, dyrkede rige afgrøder og genforenedes med sine kære. Det var et rige uden nød, sygdom og sorg, et perfekt billede af Nildalen, hvor de retfærdige kunne leve evigt i harmoni med guderne. Forventningerne til hinsidesliv for faraoer og eliten var dog ofte anderledes. Mens almindelige mennesker stræbte efter Sivmarken, forventede faraoerne større skæbner og søgte ofte at slutte sig til Ras solbåd for evigt at sejle over himlen og deltage i solens daglige kredsløb af kosmisk fornyelse. Nogle faraoer stræbte også efter at forvandle sig til „de uforgængelige“ (stjerner) på den nordlige himmel, hvor de skulle vare i evighed. Begrebet „ushabtier“ (gravfigurer) var afgørende for alle. Disse små statuer blev magisk animeret til at udføre arbejde for den døde i hinsidesverdenen, så den døde kunne hvile evigt uden slid. For den almindelige borger betød ushabtier, at man undgik håndarbejde i Sivmarken. For faraoerne kunne de indebære at udføre pligter for guderne eller at hjælpe med Ras kosmiske rejse.",
+      "keyTerms": [
+        "Sivmarken (Aaru)",
+        "Idealiseret jordisk liv",
+        "Evig fred",
+        "Ras solbåd",
+        "De uforgængelige (stjerner)",
+        "Ushabtier (gravfigurer)",
+        "Faraoens hinsidesliv"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "egyptian-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvordan blev „Sivmarken“ forestillet?",
+          "options": [
+            "Som en værdiløs ørken",
+            "Som en brændende underverden",
+            "Som en idealiseret udgave af jordisk liv",
+            "Som et mørkt, skyggefuldt rige"
+          ],
+          "correctAnswer": "Som en idealiseret udgave af jordisk liv",
+          "explanation": "Sivmarken (Aaru) blev forestillet som en idealiseret udgave af jordisk liv, et frugtbart og rigt land, hvor den døde nød evig fred."
+        },
+        {
+          "id": "egyptian-q4-2",
+          "type": "trueFalse",
+          "question": "Faraoer stræbte typisk efter det samme hinsidesliv som almindelige mennesker, nemlig Sivmarken.",
+          "correctAnswer": "false",
+          "explanation": "Mens almindelige mennesker stræbte efter Sivmarken, forventede faraoerne større skæbner. De søgte ofte at slutte sig til Ras solbåd eller forvandle sig til „de uforgængelige“ (stjerner)."
+        },
+        {
+          "id": "egyptian-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvad blev ushabtier brugt til?",
+          "options": [
+            "At vogte gravene",
+            "At give næring til Ka",
+            "At udføre arbejde for den døde i hinsidesverdenen",
+            "At nedskrive den dødes livshistorie"
+          ],
+          "correctAnswer": "At udføre arbejde for den døde i hinsidesverdenen",
+          "explanation": "Ushabtier (gravfigurer) blev magisk animeret til at udføre arbejde for den døde i hinsidesverdenen, så den døde kunne hvile evigt uden slid."
+        },
+        {
+          "id": "egyptian-q4-4",
+          "type": "trueFalse",
+          "question": "Sivmarken var et sted for slid og lidelse.",
+          "correctAnswer": "false",
+          "explanation": "Det var et rige uden nød, sygdom og sorg, et perfekt billede af Nildalen, hvor de retfærdige kunne leve evigt i harmoni med guderne."
+        },
+        {
+          "id": "egyptian-q4-5",
+          "type": "multipleChoice",
+          "question": "Hvilken forvandling stræbte nogle faraoer efter i hinsidesverdenen?",
+          "options": [
+            "At blive krokodiller i Nilen",
+            "At forvandle sig til „de uforgængelige“ (stjerner)",
+            "At smelte sammen med ørkensandet",
+            "At blive jordiske ånder"
+          ],
+          "correctAnswer": "At forvandle sig til „de uforgængelige“ (stjerner)",
+          "explanation": "Nogle faraoer stræbte også efter at forvandle sig til „de uforgængelige“ (stjerner) på den nordlige himmel, hvor de skulle vare i evighed."
+        },
+        {
+          "id": "egyptian-q4-6",
+          "type": "trueFalse",
+          "question": "Sivmarken blev beskrevet som et perfekt billede af Nildalen.",
+          "correctAnswer": "true",
+          "explanation": "Det var et rige uden nød, sygdom og sorg, et perfekt billede af Nildalen, hvor de retfærdige kunne leve evigt i harmoni med guderne."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "egyptian-mastery",
+    "title": "Egyptisk hinsidesliv: Afsluttende test",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "egyptian-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvad var „Duat“ i den gamle egyptiske tro?",
+        "options": [
+          "De levendes land",
+          "Det skjulte rige under jorden",
+          "Det himmelske paradis",
+          "Stedet hvor mumificeringen fandt sted"
+        ],
+        "correctAnswer": "Det skjulte rige under jorden",
+        "explanation": "Døden indledte en farefuld rejse gennem Duat, det skjulte rige under jorden."
+      },
+      {
+        "id": "egyptian-mt-q2",
+        "type": "trueFalse",
+        "question": "„Ba“ var den livskraft, der blev i graven.",
+        "correctAnswer": "false",
+        "explanation": "„Ka“ var livskraften eller den åndelige dobbeltgænger, født sammen med det enkelte menneske, og den blev i graven. „Ba“ repræsenterede den dødes personlighed, individualitet og bevægelighed."
+      },
+      {
+        "id": "egyptian-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hvem ledede ceremonien „Vejningen af hjertet“?",
+        "options": [
+          "Ra",
+          "Anubis",
+          "Isis",
+          "Osiris"
+        ],
+        "correctAnswer": "Osiris",
+        "explanation": "Sandhedernes hal blev ledet af Osiris, underverdenens herre, hvor ceremonien „Vejningen af hjertet“ fandt sted."
+      },
+      {
+        "id": "egyptian-mt-q4",
+        "type": "matching",
+        "question": "Par hver sjælens bestanddel med dens beskrivelse:",
+        "pairs": [
+          {
+            "left": "Ka",
+            "right": "Livskraft/åndelig dobbeltgænger"
+          },
+          {
+            "left": "Ba",
+            "right": "Personlighed/bevægelighed"
+          },
+          {
+            "left": "Akh",
+            "right": "Forherliget ånd"
+          },
+          {
+            "left": "Ib",
+            "right": "Hjertet, tankens og følelsernes sæde"
+          }
+        ],
+        "correctAnswer": [
+          "Ka",
+          "Livskraft/åndelig dobbeltgænger",
+          "Ba",
+          "Personlighed/bevægelighed",
+          "Akh",
+          "Forherliget ånd",
+          "Ib",
+          "Hjertet, tankens og følelsernes sæde"
+        ],
+        "explanation": "Dette er de centrale åndelige bestanddele, som man mente udgjorde et menneske i det gamle Egypten."
+      },
+      {
+        "id": "egyptian-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvad ville ske, hvis hjertet var tungere end Ma'ats fjer?",
+        "options": [
+          "Sjælen ville straks komme til Sivmarken",
+          "Hjertet ville blive fortæret af Ammit, hvilket førte til den anden død",
+          "Sjælen ville blive genfødt",
+          "Sjælen ville slutte sig til Ras solbåd"
+        ],
+        "correctAnswer": "Hjertet ville blive fortæret af Ammit, hvilket førte til den anden død",
+        "explanation": "Var hjertet tungt af forseelser, blev det fortæret af det monstrøse „Ammit“, hvilket førte til „den anden død“, en skræmmende tilintetgørelse af sjælen."
+      },
+      {
+        "id": "egyptian-mt-q6",
+        "type": "trueFalse",
+        "question": "Faraoer var altid bestemt til Sivmarken ligesom almindelige mennesker.",
+        "correctAnswer": "false",
+        "explanation": "Faraoerne forventede større skæbner, hvor de søgte at slutte sig til Ras solbåd eller forvandle sig til „de uforgængelige“ (stjerner) på den nordlige himmel."
+      },
+      {
+        "id": "egyptian-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hvad var De dødes bogs oprindelige navn?",
+        "options": [
+          "Bogen om det evige liv",
+          "Bogen om at komme frem om dagen",
+          "Bogen om underverdenen",
+          "Osiris' bog"
+        ],
+        "correctAnswer": "Bogen om at komme frem om dagen",
+        "explanation": "Den døde, udstyret med vigtig viden og besværgelser fra De dødes bog (oprindeligt kendt som „Bogen om at komme frem om dagen“), gennemrejste tolv timers mørke."
+      },
+      {
+        "id": "egyptian-mt-q8",
+        "type": "multipleChoice",
+        "question": "Hvilken del af sjælen repræsenterede livskraften og blev i graven?",
+        "options": [
+          "Ba",
+          "Akh",
+          "Skyggen",
+          "Ka"
+        ],
+        "correctAnswer": "Ka",
+        "explanation": "Ka, der repræsenterede livskraften eller den åndelige dobbeltgænger, blev født sammen med det enkelte menneske og blev i graven, hvor den krævede næring i form af ofre."
+      }
+    ]
+  }
+}

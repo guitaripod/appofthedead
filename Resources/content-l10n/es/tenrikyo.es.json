@@ -1,0 +1,543 @@
+{
+  "id": "tenrikyo",
+  "name": "Tenrikyo",
+  "description": "Explora la visión singular de Tenrikyo sobre la muerte como la devolución de un cuerpo prestado a Dios Progenitor, que conduce a un nuevo renacimiento para intentar de nuevo la «Vida alegre», y su énfasis en la evolución espiritual colectiva.",
+  "icon": "sacred_fan",
+  "color": "#DC143C",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "tenrikyo-intro",
+      "title": "Tenrikyo: el retorno gozoso y el cuerpo prestado",
+      "order": 1,
+      "content": "Tenrikyo propone una comprensión profunda y distintiva de la existencia humana, centrada en el concepto del «cuerpo prestado». Desde la perspectiva de Dios Progenitor, fuente última y sustentadora de toda vida, nuestras formas físicas no son realmente nuestras, sino que se nos prestan con generosidad durante un período limitado, exactamente 115 años según las enseñanzas de Tenrikyo, aunque se trata de un ideal y no de un límite estricto. Este «cuerpo prestado» es un instrumento precioso para vivir la intención divina de Dios. La muerte, por tanto, no es un final que deba temerse, sino un acto natural y necesario de devolver esa vasija prestada a Dios Progenitor. Es un «fallecer para renacer», que significa un ciclo continuo de renovación y progreso espiritual. Un factor clave que influye en la duración y la calidad de la vida es la acumulación de «polvo en la mente». Este «polvo» se refiere a pensamientos, actitudes y conductas negativas, como la codicia, la arrogancia, el odio, el amor propio, la tacañería, el rencor y la avidez. Estas impurezas mentales ocultan nuestra naturaleza divina innata y obstaculizan el funcionamiento armonioso de nuestros cuerpos prestados. Cuando se acumula una cantidad significativa de polvo, puede provocar enfermedades, desgracias e incluso una muerte prematura. Por el contrario, barrer activamente ese polvo mediante la introspección sincera, el arrepentimiento y la práctica de buenas acciones (como dar, ayudar a los demás y mostrar gratitud) nos permite vivir de acuerdo con la voluntad de Dios, lo que garantiza una vida más sana y gozosa y una transición más serena de regreso a Dios Progenitor. Este concepto subraya la responsabilidad humana por su bienestar espiritual y la oportunidad continua de mejorar dentro del ciclo de la existencia.",
+      "keyTerms": [
+        "Dios Progenitor",
+        "Cuerpo prestado",
+        "Polvo de la mente",
+        "Vida alegre",
+        "Fallecer para renacer",
+        "Intención divina",
+        "Impurezas mentales"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q1-1",
+          "type": "multipleChoice",
+          "question": "¿Cómo concibe Tenrikyo principalmente la muerte?",
+          "options": [
+            "Como un juicio final",
+            "Como la devolución de un cuerpo prestado a Dios Progenitor",
+            "Como un castigo por los pecados",
+            "Como el fin de la existencia"
+          ],
+          "correctAnswer": "Como la devolución de un cuerpo prestado a Dios Progenitor",
+          "explanation": "Tenrikyo ve la muerte como la devolución de un «cuerpo prestado» a Dios Progenitor, un retorno temporal y una preparación para un nuevo comienzo."
+        },
+        {
+          "id": "tenrikyo-q1-2",
+          "type": "multipleChoice",
+          "question": "¿A qué se refiere el «polvo de la mente» en Tenrikyo?",
+          "options": [
+            "A la suciedad física",
+            "A pensamientos y actitudes negativos",
+            "A la falta de conocimiento",
+            "A tener demasiada riqueza"
+          ],
+          "correctAnswer": "A pensamientos y actitudes negativos",
+          "explanation": "El «polvo de la mente» se refiere a pensamientos, actitudes y conductas negativas, como la codicia, la arrogancia, el odio y el amor propio."
+        },
+        {
+          "id": "tenrikyo-q1-3",
+          "type": "multipleChoice",
+          "question": "Según Tenrikyo, ¿cuál es la duración ideal de vida que se menciona para el cuerpo prestado?",
+          "options": [
+            "70 años",
+            "100 años",
+            "115 años",
+            "Sin límite"
+          ],
+          "correctAnswer": "115 años",
+          "explanation": "Las enseñanzas de Tenrikyo mencionan 115 años como la duración ideal de vida del cuerpo prestado, aunque se trata de un ideal y no de un límite estricto."
+        },
+        {
+          "id": "tenrikyo-q1-4",
+          "type": "trueFalse",
+          "question": "En Tenrikyo, la muerte prematura se atribuye al azar.",
+          "correctAnswer": "false",
+          "explanation": "La muerte prematura resulta de la acumulación de «polvo» en la mente: pensamientos y actitudes negativos que corrompen el don divino."
+        },
+        {
+          "id": "tenrikyo-q1-5",
+          "type": "trueFalse",
+          "question": "En Tenrikyo, nuestros cuerpos físicos se consideran posesiones realmente nuestras.",
+          "correctAnswer": "false",
+          "explanation": "Desde la perspectiva de Dios Progenitor, nuestras formas físicas no son realmente nuestras, sino que se nos prestan con generosidad: son «cuerpos prestados»."
+        },
+        {
+          "id": "tenrikyo-q1-6",
+          "type": "trueFalse",
+          "question": "Barrer el «polvo de la mente» mediante buenas acciones puede llevar a una vida más sana y gozosa en Tenrikyo.",
+          "correctAnswer": "true",
+          "explanation": "Barrer activamente el polvo mental mediante la introspección sincera, el arrepentimiento y la práctica de buenas acciones nos permite vivir de acuerdo con la voluntad de Dios, con una vida más sana y gozosa."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-transition",
+      "title": "La transición: fallecer para renacer y la continuidad espiritual",
+      "order": 2,
+      "content": "Para Tenrikyo, el momento de la muerte, o «fallecimiento», es una transición fluida y natural, y no una ruptura brusca. Se describe como el desprendimiento del alma (o «tama») del cuerpo físico, que luego se devuelve a Dios Progenitor. Este desprendimiento no es una aniquilación, sino una liberación serena, parecida a una hoja que cae de un árbol o a un niño que vuelve a casa con un padre amoroso. El período inmediatamente posterior a la muerte física se caracteriza a menudo por un estado de continuidad espiritual, en el que el alma difunta permanece bajo el cuidado y la guía directos y benevolentes de Dios Progenitor. No existe el concepto de juicio ni un destino fijo en el más allá, como el cielo o el infierno en el sentido tradicional. En cambio, el alma es acogida y preparada para su próxima encarnación. Dios Progenitor, con un amor y una sabiduría paternales infinitos, dispone las condiciones para el próximo renacimiento del alma y asegura que reciba un cuerpo y unas circunstancias que favorezcan al máximo su crecimiento espiritual y el cumplimiento de la intención divina para la humanidad. Así, cada persona recibe oportunidades continuas para barrer su «polvo» acumulado y acercarse al ideal de la «Vida alegre». La meta última no es escapar del ciclo de renacimientos, sino purificar y perfeccionar el espíritu a lo largo de vidas sucesivas, contribuyendo finalmente a la evolución espiritual colectiva de la humanidad. Esta perspectiva transforma la muerte de un final temido en un momento esperanzado de renovación, un paso vital en un viaje continuo de aprendizaje y refinamiento espiritual, siempre bajo el abrazo de Dios Progenitor.",
+      "keyTerms": [
+        "Tama (alma)",
+        "Continuidad espiritual",
+        "Renacimiento",
+        "Guía divina",
+        "Crecimiento espiritual",
+        "Ni cielo ni infierno (en sentido tradicional)",
+        "Viaje continuo"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q2-1",
+          "type": "multipleChoice",
+          "question": "¿Qué le ocurre al alma inmediatamente después de la muerte en Tenrikyo?",
+          "options": [
+            "Va a un cielo o un infierno concretos",
+            "Se aniquila",
+            "Permanece bajo el cuidado y la guía directos de Dios Progenitor",
+            "Vaga sin rumbo"
+          ],
+          "correctAnswer": "Permanece bajo el cuidado y la guía directos de Dios Progenitor",
+          "explanation": "El alma difunta permanece bajo el cuidado y la guía directos y benevolentes de Dios Progenitor."
+        },
+        {
+          "id": "tenrikyo-q2-2",
+          "type": "multipleChoice",
+          "question": "¿Cuál es la meta última de los renacimientos sucesivos en Tenrikyo?",
+          "options": [
+            "Escapar del ciclo por completo",
+            "Acumular más riqueza",
+            "Purificar y perfeccionar el espíritu y contribuir a la evolución espiritual colectiva",
+            "Obtener más poder"
+          ],
+          "correctAnswer": "Purificar y perfeccionar el espíritu y contribuir a la evolución espiritual colectiva",
+          "explanation": "La meta última no es escapar del ciclo de renacimientos, sino purificar y perfeccionar el espíritu a lo largo de vidas sucesivas, contribuyendo finalmente a la evolución espiritual colectiva de la humanidad."
+        },
+        {
+          "id": "tenrikyo-q2-3",
+          "type": "multipleChoice",
+          "question": "¿Cómo se describe el momento de la muerte en Tenrikyo?",
+          "options": [
+            "Como una ruptura violenta",
+            "Como un castigo",
+            "Como una transición fluida y natural, como una hoja que cae de un árbol",
+            "Como una aniquilación completa"
+          ],
+          "correctAnswer": "Como una transición fluida y natural, como una hoja que cae de un árbol",
+          "explanation": "La muerte se describe como una transición fluida y natural, parecida a una hoja que cae de un árbol o a un niño que vuelve a casa con un padre amoroso."
+        },
+        {
+          "id": "tenrikyo-q2-4",
+          "type": "trueFalse",
+          "question": "Tenrikyo cree en un cielo o un infierno fijos para las almas tras la muerte.",
+          "correctAnswer": "false",
+          "explanation": "No existe el concepto de juicio ni un destino fijo en el más allá, como el cielo o el infierno en el sentido tradicional."
+        },
+        {
+          "id": "tenrikyo-q2-5",
+          "type": "trueFalse",
+          "question": "Dios Progenitor dispone las condiciones del renacimiento de cada alma para favorecer su crecimiento espiritual.",
+          "correctAnswer": "true",
+          "explanation": "Dios Progenitor, con un amor y una sabiduría paternales infinitos, dispone las condiciones para el próximo renacimiento del alma, asegurando un cuerpo y unas circunstancias que favorezcan al máximo su crecimiento espiritual."
+        },
+        {
+          "id": "tenrikyo-q2-6",
+          "type": "trueFalse",
+          "question": "El alma o «tama» se destruye al desprenderse del cuerpo físico en la muerte.",
+          "correctAnswer": "false",
+          "explanation": "El desprendimiento no es una aniquilación, sino una liberación serena. El alma continúa bajo el cuidado de Dios y se prepara para su próxima encarnación."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-joyous-life",
+      "title": "La meta: la Vida alegre en este mundo",
+      "order": 3,
+      "content": "A diferencia de muchas religiones que se centran en la salvación o en una vida bienaventurada en un reino lejano, Tenrikyo pone el énfasis principal en hacer realidad la «Vida alegre» (Yoki Gurashi) aquí y ahora, en este mismo mundo. La «Vida alegre» no es simplemente un estado de felicidad personal, sino una existencia colectiva y comunitaria, caracterizada por la ayuda mutua, la honestidad, la sinceridad y el amor universal (hinokishin). Es un mundo en el que toda la humanidad vive en perfecta armonía, reconociendo su origen común como hijos de Dios Progenitor. Por tanto, la muerte está íntimamente ligada a esta aspiración terrenal. Los ciclos repetidos de renacimiento no pretenden prolongar el sufrimiento, sino ofrecer oportunidades infinitas para que las personas refinen su carácter, superen su «polvo» y aprendan a vivir de acuerdo con la intención de Dios. Cada vida es una ocasión para acercarse al ideal de la Vida alegre. La acumulación de buenas acciones, los actos de servicio desinteresado (hinokishin) y el esfuerzo sincero por purificar la mente contribuyen directamente a crear las condiciones para la Vida alegre, no solo para uno mismo, sino para toda la humanidad. Incluso cuando las personas sufren o mueren jóvenes, esto se interpreta como una forma de guía divina o de enseñanza paternal, que las invita a reflexionar sobre su «polvo» y a hacer ajustes espirituales. El sufrimiento en sí no es un castigo, sino un impulso benévolo hacia la autorreflexión y el crecimiento, orientado en última instancia a guiar a toda la humanidad hacia la realización de este mundo perfecto y armonioso en la Tierra. Por tanto, el «más allá» en Tenrikyo es un ciclo continuo de regreso a la vida hasta que se logra esa transformación colectiva.",
+      "keyTerms": [
+        "Vida alegre (Yoki Gurashi)",
+        "Hinokishin",
+        "Ayuda mutua",
+        "Amor universal",
+        "Este mundo",
+        "Transformación colectiva",
+        "Guía divina",
+        "Autopurificación"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q3-1",
+          "type": "multipleChoice",
+          "question": "¿Cuál es el enfoque principal de Tenrikyo respecto al propósito de la vida?",
+          "options": [
+            "Alcanzar un más allá celestial",
+            "Hacer realidad la «Vida alegre» en este mundo",
+            "Escapar del ciclo de renacimientos",
+            "Obtener poder personal"
+          ],
+          "correctAnswer": "Hacer realidad la «Vida alegre» en este mundo",
+          "explanation": "Tenrikyo pone el énfasis principal en hacer realidad la «Vida alegre» aquí y ahora, en este mismo mundo."
+        },
+        {
+          "id": "tenrikyo-q3-2",
+          "type": "multipleChoice",
+          "question": "¿A qué se refiere el «hinokishin» en Tenrikyo?",
+          "options": [
+            "A un tipo de meditación",
+            "A un texto sagrado",
+            "A actos de servicio desinteresado y amor universal",
+            "A una oración ritual"
+          ],
+          "correctAnswer": "A actos de servicio desinteresado y amor universal",
+          "explanation": "El hinokishin se refiere a actos de servicio desinteresado y amor universal, que contribuyen a la Vida alegre."
+        },
+        {
+          "id": "tenrikyo-q3-3",
+          "type": "multipleChoice",
+          "question": "¿Qué caracteriza a la «Vida alegre» (Yoki Gurashi) en Tenrikyo?",
+          "options": [
+            "La riqueza y el éxito individuales",
+            "La huida de las preocupaciones mundanas",
+            "La ayuda mutua, la honestidad, la sinceridad y el amor universal",
+            "La meditación en soledad"
+          ],
+          "correctAnswer": "La ayuda mutua, la honestidad, la sinceridad y el amor universal",
+          "explanation": "La Vida alegre es una existencia colectiva y comunitaria, caracterizada por la ayuda mutua, la honestidad, la sinceridad y el amor universal."
+        },
+        {
+          "id": "tenrikyo-q3-4",
+          "type": "trueFalse",
+          "question": "En Tenrikyo, el sufrimiento y la muerte prematura se consideran castigos.",
+          "correctAnswer": "false",
+          "explanation": "Incluso cuando las personas sufren o mueren jóvenes, esto se interpreta como una forma de guía divina o de enseñanza paternal, que las invita a reflexionar sobre su «polvo» y a hacer ajustes espirituales."
+        },
+        {
+          "id": "tenrikyo-q3-5",
+          "type": "trueFalse",
+          "question": "Los ciclos repetidos de renacimiento en Tenrikyo tienen por objeto prolongar el sufrimiento.",
+          "correctAnswer": "false",
+          "explanation": "Los ciclos repetidos de renacimiento no pretenden prolongar el sufrimiento, sino ofrecer oportunidades infinitas para refinar el carácter, superar el «polvo» y vivir de acuerdo con la intención de Dios."
+        },
+        {
+          "id": "tenrikyo-q3-6",
+          "type": "trueFalse",
+          "question": "La Vida alegre se trata principalmente de alcanzar la felicidad personal.",
+          "correctAnswer": "false",
+          "explanation": "La Vida alegre no es simplemente un estado de felicidad personal, sino una existencia colectiva en la que toda la humanidad vive en perfecta armonía."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-spiritual-evolution",
+      "title": "La evolución espiritual y el reino divino",
+      "order": 4,
+      "content": "El concepto de «evolución espiritual colectiva» es central en la escatología de Tenrikyo. No se trata solo de la iluminación o la salvación individuales, sino de que toda la raza humana progrese espiritualmente en conjunto para transformar el mundo en un «reino divino», el mundo del «Kanrodai» (Sweet Dew Stand). Este mundo ideal, descrito como la manifestación última de la Vida alegre, es un lugar donde todas las personas viven en perfecta armonía, libres de enfermedad, sufrimiento y conflicto, y reconocen a Dios Progenitor como origen común. Cada vida individual, incluido cada renacimiento, es un paso indispensable en este plan grandioso y en desarrollo de Dios Progenitor. Los renacimientos sucesivos se consideran oportunidades repetidas para que el alma se purifique aún más, se desprenda del «polvo» acumulado y cultive virtudes como la sinceridad, la honestidad y la ayuda mutua. Cada acción positiva y cada esfuerzo por barrer las impurezas mentales contribuyen no solo al refinamiento espiritual personal, sino también, y de manera crucial, a la madurez espiritual colectiva de la humanidad. La intención divina es que la humanidad alcance un estado en el que pueda comprender plenamente y responder a la voluntad de Dios, creando un mundo en el que la providencia divina fluya sin obstáculos. La muerte, en este contexto, es simplemente una pausa momentánea, un regreso al abrazo de Dios, antes de que el alma sea reenviada con un nuevo cuerpo y nuevas circunstancias, óptimamente adecuados para continuar el viaje espiritual personal y colectivo. Así pues, el más allá es un ciclo continuo y con propósito de participación en la creación permanente de Dios y en la realización de un mundo perfecto en la Tierra, y no una huida hacia un reino trascendente.",
+      "keyTerms": [
+        "Evolución espiritual colectiva",
+        "Reino divino",
+        "Kanrodai (Sweet Dew Stand)",
+        "Madurez espiritual",
+        "Renacimientos sucesivos",
+        "Providencia divina",
+        "Creación permanente de Dios"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q4-1",
+          "type": "multipleChoice",
+          "question": "¿Cuál es la meta última de la «evolución espiritual colectiva» en Tenrikyo?",
+          "options": [
+            "La salvación individual en el cielo",
+            "Escapar de todo sufrimiento",
+            "Transformar el mundo en un «reino divino»",
+            "Alcanzar la riqueza personal"
+          ],
+          "correctAnswer": "Transformar el mundo en un «reino divino»",
+          "explanation": "La meta última es transformar el mundo en un «reino divino», el mundo del Kanrodai (Sweet Dew Stand), donde todas las personas viven en perfecta armonía."
+        },
+        {
+          "id": "tenrikyo-q4-2",
+          "type": "multipleChoice",
+          "question": "¿Qué es el «Kanrodai»?",
+          "options": [
+            "Un ritual sagrado",
+            "Un tipo de ofrenda",
+            "El nombre del reino divino en la Tierra",
+            "Un texto sagrado concreto"
+          ],
+          "correctAnswer": "El nombre del reino divino en la Tierra",
+          "explanation": "El mundo del Kanrodai (Sweet Dew Stand) es el mundo ideal, la manifestación última de la Vida alegre, donde todas las personas viven en perfecta armonía."
+        },
+        {
+          "id": "tenrikyo-q4-3",
+          "type": "multipleChoice",
+          "question": "¿Cómo considera Tenrikyo la finalidad de los renacimientos sucesivos?",
+          "options": [
+            "Como castigo por pecados pasados",
+            "Como sucesos aleatorios",
+            "Como oportunidades repetidas de purificación y crecimiento espiritual",
+            "Como una forma de acumular riqueza material"
+          ],
+          "correctAnswer": "Como oportunidades repetidas de purificación y crecimiento espiritual",
+          "explanation": "Los renacimientos sucesivos se consideran oportunidades repetidas para que el alma se purifique, se desprenda del «polvo» acumulado y cultive virtudes como la sinceridad, la honestidad y la ayuda mutua."
+        },
+        {
+          "id": "tenrikyo-q4-4",
+          "type": "trueFalse",
+          "question": "Cada vida individual es irrelevante para la evolución espiritual colectiva en Tenrikyo.",
+          "correctAnswer": "false",
+          "explanation": "Cada vida individual, incluido cada renacimiento, es un paso indispensable en el plan de Dios Progenitor y contribuye a la madurez espiritual colectiva."
+        },
+        {
+          "id": "tenrikyo-q4-5",
+          "type": "trueFalse",
+          "question": "El reino divino de Tenrikyo estará libre de enfermedad, sufrimiento y conflicto.",
+          "correctAnswer": "true",
+          "explanation": "Este mundo ideal es un lugar donde todas las personas viven en perfecta armonía, libres de enfermedad, sufrimiento y conflicto, y reconocen a Dios Progenitor como origen común."
+        },
+        {
+          "id": "tenrikyo-q4-6",
+          "type": "trueFalse",
+          "question": "En Tenrikyo, la muerte se considera una huida hacia un reino trascendente.",
+          "correctAnswer": "false",
+          "explanation": "La muerte es simplemente una pausa momentánea antes de que el alma sea reenviada para seguir participando en la creación de Dios y en la realización de un mundo perfecto en la Tierra, y no una huida hacia un reino trascendente."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-unseen-guidance",
+      "title": "La guía invisible: milagros y providencia divina",
+      "order": 5,
+      "content": "En Tenrikyo, el camino hacia la Vida alegre y la evolución espiritual colectiva más amplia no se deja solo en manos del esfuerzo humano. Está profundamente moldeado por la intervención constante y benévola de Dios Progenitor, que se entiende como «providencia divina» o «guía invisible». Esta guía divina está presente en todos los aspectos de la existencia y se manifiesta de forma sutil y a la vez evidente. Cada acontecimiento, sea aparentemente bueno o malo, se interpreta como una manifestación del amor paternal de Dios, que sirve de lección o de impulso para orientar a la humanidad hacia la purificación espiritual. Los milagros, aunque no se buscan por sí mismos, se consideran signos claros de la actividad y la benevolencia de Dios, que demuestran el poder divino para sanar, proteger y guiar. No son interrupciones sobrenaturales de las leyes naturales, sino obras naturales de la providencia de Dios, que a menudo se perciben como extraordinarias por las limitaciones humanas para comprender los designios divinos. Por ejemplo, una recuperación repentina de una enfermedad tras una oración sincera y una introspección, o una solución inesperada a un problema difícil, pueden considerarse expresiones directas de la guía de Dios. Incluso el sufrimiento, la enfermedad o los reveses, incluida la propia experiencia de la muerte, se consideran fundamentalmente una «guía paternal» o «advertencias» (oshie) de Dios Progenitor, destinadas a provocar la autorreflexión y el «barrido» del «polvo de la mente». No son castigos, sino lecciones compasivas que ayudan a las personas a corregir sus actitudes y conductas, acercándolas al camino de la Vida alegre y contribuyendo a la purificación del mundo. Esta comprensión inspira un profundo sentimiento de gratitud y de confianza en Dios Progenitor, convierte los desafíos en oportunidades de crecimiento espiritual y reafirma la relación continua y amorosa entre la humanidad y su fuente divina, incluso a través de los ciclos de renacimiento.",
+      "keyTerms": [
+        "Providencia divina",
+        "Guía invisible",
+        "Milagros",
+        "Guía paternal (oshie)",
+        "Refinamiento espiritual",
+        "Autorreflexión",
+        "Gratitud",
+        "Actividad activa de Dios"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q5-1",
+          "type": "multipleChoice",
+          "question": "¿Cómo se consideran los milagros en Tenrikyo?",
+          "options": [
+            "Como interrupciones sobrenaturales de las leyes naturales",
+            "Como signos del poder humano",
+            "Como signos claros de la actividad y la benevolencia de Dios",
+            "Como sucesos aleatorios"
+          ],
+          "correctAnswer": "Como signos claros de la actividad y la benevolencia de Dios",
+          "explanation": "Los milagros se consideran signos claros de la actividad y la benevolencia de Dios, que demuestran el poder divino para sanar, proteger y guiar."
+        },
+        {
+          "id": "tenrikyo-q5-2",
+          "type": "multipleChoice",
+          "question": "¿Qué es la «providencia divina» en Tenrikyo?",
+          "options": [
+            "Un conjunto de reglas estrictas que seguir",
+            "Sucesos aleatorios de la vida",
+            "La intervención constante y benévola de Dios Progenitor en todos los aspectos de la existencia",
+            "Una forma de destino humano"
+          ],
+          "correctAnswer": "La intervención constante y benévola de Dios Progenitor en todos los aspectos de la existencia",
+          "explanation": "La providencia divina es la intervención constante y benévola de Dios Progenitor, presente en todos los aspectos de la existencia, que orienta a la humanidad hacia la purificación espiritual."
+        },
+        {
+          "id": "tenrikyo-q5-3",
+          "type": "multipleChoice",
+          "question": "¿Cómo se llaman el sufrimiento y los reveses cuando se consideran guía divina en Tenrikyo?",
+          "options": [
+            "Karma",
+            "Pecado",
+            "Oshie (guía paternal o advertencias)",
+            "Mala suerte"
+          ],
+          "correctAnswer": "Oshie (guía paternal o advertencias)",
+          "explanation": "El sufrimiento, la enfermedad o los reveses se consideran fundamentalmente una «guía paternal» o «advertencias» (oshie) de Dios Progenitor."
+        },
+        {
+          "id": "tenrikyo-q5-4",
+          "type": "trueFalse",
+          "question": "En Tenrikyo, el sufrimiento y la enfermedad se consideran castigos de Dios Progenitor.",
+          "correctAnswer": "false",
+          "explanation": "Incluso el sufrimiento, la enfermedad o los reveses, incluida la propia experiencia de la muerte, se consideran guía paternal o advertencias (oshie) de Dios Progenitor, destinadas a provocar la autorreflexión y el barrido del «polvo de la mente». No son castigos, sino lecciones compasivas."
+        },
+        {
+          "id": "tenrikyo-q5-5",
+          "type": "trueFalse",
+          "question": "En Tenrikyo, los milagros se buscan por sí mismos.",
+          "correctAnswer": "false",
+          "explanation": "Los milagros, aunque no se buscan por sí mismos, se consideran signos claros de la actividad y la benevolencia de Dios."
+        },
+        {
+          "id": "tenrikyo-q5-6",
+          "type": "trueFalse",
+          "question": "Cada acontecimiento de la vida, sea bueno o malo, se interpreta en Tenrikyo como una manifestación del amor paternal de Dios.",
+          "correctAnswer": "true",
+          "explanation": "Cada acontecimiento, sea aparentemente bueno o malo, se interpreta como una manifestación del amor paternal de Dios, que sirve de lección o de impulso para orientar a la humanidad hacia la purificación espiritual."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "tenrikyo-mastery",
+    "title": "Prueba de maestría de Tenrikyo",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "tenrikyo-mt-q1",
+        "type": "multipleChoice",
+        "question": "¿Cómo concibe Tenrikyo la muerte?",
+        "options": [
+          "Como un juicio final",
+          "Como la devolución de un cuerpo prestado a Dios Progenitor",
+          "Como un castigo por los pecados",
+          "Como el fin de la existencia"
+        ],
+        "correctAnswer": "Como la devolución de un cuerpo prestado a Dios Progenitor",
+        "explanation": "Tenrikyo ve la muerte como la devolución de un «cuerpo prestado» a Dios Progenitor, un retorno temporal y una preparación para un nuevo comienzo."
+      },
+      {
+        "id": "tenrikyo-mt-q2",
+        "type": "trueFalse",
+        "question": "La muerte prematura en Tenrikyo se atribuye al azar.",
+        "correctAnswer": "false",
+        "explanation": "La muerte prematura resulta de la acumulación de «polvo» en la mente: pensamientos y actitudes negativos que corrompen el don divino."
+      },
+      {
+        "id": "tenrikyo-mt-q3",
+        "type": "multipleChoice",
+        "question": "¿Cuál es el enfoque principal de Tenrikyo respecto al propósito de la vida?",
+        "options": [
+          "Alcanzar un más allá celestial",
+          "Hacer realidad la «Vida alegre» en este mundo",
+          "Escapar del ciclo de renacimientos",
+          "Obtener poder personal"
+        ],
+        "correctAnswer": "Hacer realidad la «Vida alegre» en este mundo",
+        "explanation": "Tenrikyo pone el énfasis principal en hacer realidad la «Vida alegre» aquí y ahora, en este mismo mundo."
+      },
+      {
+        "id": "tenrikyo-mt-q4",
+        "type": "matching",
+        "question": "Relaciona el concepto de Tenrikyo con su descripción:",
+        "pairs": [
+          {
+            "left": "Cuerpo prestado",
+            "right": "Forma humana prestada por Dios Progenitor"
+          },
+          {
+            "left": "Polvo de la mente",
+            "right": "Pensamientos negativos que causan la muerte prematura"
+          },
+          {
+            "left": "Vida alegre",
+            "right": "La humanidad viviendo en armonía como Dios pretende"
+          },
+          {
+            "left": "Fallecer para renacer",
+            "right": "El alma que regresa al abrazo de Dios para recibir un nuevo cuerpo"
+          }
+        ],
+        "correctAnswer": [
+          "Cuerpo prestado",
+          "Forma humana prestada por Dios Progenitor",
+          "Polvo de la mente",
+          "Pensamientos negativos que causan la muerte prematura",
+          "Vida alegre",
+          "La humanidad viviendo en armonía como Dios pretende",
+          "Fallecer para renacer",
+          "El alma que regresa al abrazo de Dios para recibir un nuevo cuerpo"
+        ],
+        "explanation": "Estos son términos clave en la comprensión de la vida y la muerte según Tenrikyo."
+      },
+      {
+        "id": "tenrikyo-mt-q5",
+        "type": "multipleChoice",
+        "question": "¿Qué le ocurre al alma inmediatamente después de la muerte en Tenrikyo?",
+        "options": [
+          "Va a un cielo o un infierno concretos",
+          "Se aniquila",
+          "Permanece bajo el cuidado y la guía directos de Dios Progenitor",
+          "Vaga sin rumbo"
+        ],
+        "correctAnswer": "Permanece bajo el cuidado y la guía directos de Dios Progenitor",
+        "explanation": "El alma difunta permanece bajo el cuidado y la guía directos y benevolentes de Dios Progenitor."
+      },
+      {
+        "id": "tenrikyo-mt-q6",
+        "type": "trueFalse",
+        "question": "Tenrikyo cree en un cielo o un infierno fijos para las almas tras la muerte.",
+        "correctAnswer": "false",
+        "explanation": "No existe el concepto de juicio ni un destino fijo en el más allá, como el cielo o el infierno en el sentido tradicional."
+      },
+      {
+        "id": "tenrikyo-mt-q7",
+        "type": "multipleChoice",
+        "question": "¿Cuál es la meta última de la «evolución espiritual colectiva» en Tenrikyo?",
+        "options": [
+          "La salvación individual en el cielo",
+          "Escapar de todo sufrimiento",
+          "Transformar el mundo en un «reino divino»",
+          "Alcanzar la riqueza personal"
+        ],
+        "correctAnswer": "Transformar el mundo en un «reino divino»",
+        "explanation": "La meta última es transformar el mundo en un «reino divino», el mundo del Kanrodai (Sweet Dew Stand), donde todas las personas viven en perfecta armonía."
+      },
+      {
+        "id": "tenrikyo-mt-q8",
+        "type": "trueFalse",
+        "question": "El sufrimiento y la enfermedad se consideran castigos de Dios Progenitor en Tenrikyo.",
+        "correctAnswer": "false",
+        "explanation": "El sufrimiento, la enfermedad y los reveses se consideran guía paternal o advertencias (oshie) de Dios Progenitor, destinadas a provocar la autorreflexión. No son castigos, sino lecciones compasivas."
+      },
+      {
+        "id": "tenrikyo-mt-q9",
+        "type": "multipleChoice",
+        "question": "¿Cómo se consideran los milagros en Tenrikyo?",
+        "options": [
+          "Como interrupciones sobrenaturales de las leyes naturales",
+          "Como signos del poder humano",
+          "Como signos claros de la actividad y la benevolencia de Dios",
+          "Como sucesos aleatorios"
+        ],
+        "correctAnswer": "Como signos claros de la actividad y la benevolencia de Dios",
+        "explanation": "Los milagros se consideran signos claros de la actividad y la benevolencia de Dios, que demuestran el poder divino para sanar, proteger y guiar."
+      },
+      {
+        "id": "tenrikyo-mt-q10",
+        "type": "multipleChoice",
+        "question": "¿Qué es la «providencia divina» en Tenrikyo?",
+        "options": [
+          "Un conjunto de reglas estrictas que seguir",
+          "Sucesos aleatorios de la vida",
+          "La intervención constante y benévola de Dios Progenitor en todos los aspectos de la existencia",
+          "Una forma de destino humano"
+        ],
+        "correctAnswer": "La intervención constante y benévola de Dios Progenitor en todos los aspectos de la existencia",
+        "explanation": "La providencia divina es la intervención constante y benévola de Dios Progenitor, presente en todos los aspectos de la existencia, que orienta a la humanidad hacia la purificación espiritual."
+      }
+    ]
+  }
+}

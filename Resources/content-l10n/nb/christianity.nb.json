@@ -1,0 +1,848 @@
+{
+  "id": "christianity",
+  "name": "Kristendom",
+  "description": "Utforsk de ulike kristne forestillingene om frelse og fortapelse, fra katolske lærdommer om himmelen, skjærsilden og helvete til protestantiske variasjoner og østkirkelig mystikk.",
+  "icon": "cross",
+  "color": "#FFD700",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "christianity-intro",
+      "title": "Kristendom: Evighetens doble dommer",
+      "order": 1,
+      "content": "Kristendommen utvidet i stor grad de jødiske forestillingene om etterlivet og etablerte et omfattende og dypt kosmisk drama med evige konsekvenser. I det øyeblikket døden inntreffer, gjennomgår sjelen det som kalles den personlige dommen. Dette er en individuell vurdering der hver gjerning, hvert ord og hver tanke fra det jordiske livet veies for Kristi ansikt. Denne umiddelbare og personlige dommen avgjør sjelens første bestemmelsessted: himmelen, skjærsilden (i katolsk tradisjon) eller helvete. Utover denne umiddelbare dommen forventer kristen teologi også den generelle dommen, eller den siste dom, som skal skje ved tidens slutt, sammen med Kristi gjenkomst og de dødes oppstandelse. Denne universelle dommen skal avsløre hele omfanget av Guds rettferdighet og nåde, bekrefte de personlige dommene og føre til den fullstendige gjenopprettelsen av skapningen i «de nye himlene og den nye jorden». Mens den personlige dommen gjelder de enkelte sjelene, angår den generelle dommen menneskehetens felles skjebne og Guds plans endelige seier.",
+      "keyTerms": [
+        "Den personlige dommen",
+        "Den generelle dommen",
+        "Frelse",
+        "Fortapelse",
+        "Kristi gjenkomst",
+        "De nye himlene og den nye jorden"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q1-1",
+          "type": "multipleChoice",
+          "question": "Hva skjer umiddelbart etter døden i katolsk lære?",
+          "options": [
+            "Den generelle dommen",
+            "Reinkarnasjon",
+            "Den personlige dommen",
+            "Utslettelse"
+          ],
+          "correctAnswer": "Den personlige dommen",
+          "explanation": "I katolsk lære møter sjelen ved døden den umiddelbare personlige dommen."
+        },
+        {
+          "id": "christianity-q1-2",
+          "type": "multipleChoice",
+          "question": "Når forventes den generelle dommen å finne sted?",
+          "options": [
+            "Umiddelbart etter døden",
+            "Det øyeblikket unnfangelsen skjer",
+            "Ved tidens slutt, sammen med Kristi gjenkomst",
+            "Bare for bestemte individer"
+          ],
+          "correctAnswer": "Ved tidens slutt, sammen med Kristi gjenkomst",
+          "explanation": "Den generelle dommen skal skje ved tidens slutt, sammen med Kristi gjenkomst og de dødes oppstandelse."
+        },
+        {
+          "id": "christianity-q1-3",
+          "type": "multipleChoice",
+          "question": "Hva vurderer den personlige dommen?",
+          "options": [
+            "Bare alvorlige synder",
+            "Bare tanker, ikke handlinger",
+            "Hver gjerning, hvert ord og hver tanke fra det jordiske livet",
+            "Bare de siste øyeblikkene før døden"
+          ],
+          "correctAnswer": "Hver gjerning, hvert ord og hver tanke fra det jordiske livet",
+          "explanation": "Den personlige dommen er en individuell vurdering der hver gjerning, hvert ord og hver tanke fra det jordiske livet veies for Kristi ansikt."
+        },
+        {
+          "id": "christianity-q1-4",
+          "type": "trueFalse",
+          "question": "Kristendommen begrenser sin forestilling om etterlivet til bare jødiske begreper.",
+          "correctAnswer": "false",
+          "explanation": "Kristendommen utvidet den jødiske forestillingen til et vidt kosmisk drama om frelse og fortapelse."
+        },
+        {
+          "id": "christianity-q1-5",
+          "type": "trueFalse",
+          "question": "Den generelle dommen skal avsløre hele omfanget av Guds rettferdighet og nåde.",
+          "correctAnswer": "true",
+          "explanation": "Den generelle dommen skal avsløre hele omfanget av Guds rettferdighet og nåde, bekrefte de personlige dommene og føre til gjenopprettelsen av skapningen."
+        },
+        {
+          "id": "christianity-q1-6",
+          "type": "trueFalse",
+          "question": "Den personlige dommen og den generelle dommen har samme formål.",
+          "correctAnswer": "false",
+          "explanation": "Mens den personlige dommen gjelder de enkelte sjelene umiddelbart etter døden, angår den generelle dommen menneskehetens felles skjebne og Guds plans endelige seier."
+        }
+      ]
+    },
+    {
+      "id": "christianity-catholic-heaven",
+      "title": "Katolske mysterier: Himmelen og den salige skuelse",
+      "order": 2,
+      "content": "Himmelen er i katolsk lære ikke bare et sted, men en tilstand av fullkommen fellesskap og evig glede med Gud, Jomfru Maria, englene og alle de hellige. Den beskrives som en utfoldelse i hierarkier av herlighet, der hver sjel opplever det guddommelige i samsvar med sin evne og sine fortjenester. Høydepunktet i denne opplevelsen er den salige skuelse, et direkte, umiddelbart åndelig og intellektuelt møte med Guds vesen. Denne skuelsen er menneskelivets endelige fullbyrdelse, den stiller alle lengsler og fører til evig lykke, utover det dødelige menneskets fatteevne. De salige i himmelen er forent med Kristus, og ved den allmenne oppstandelsen skal sjelene forenes med sine fullkomnede og herliggjorte oppstandne legemer. Disse legemene er udødelige, fri for lidelse og gjennomstrømmet av overnaturlige egenskaper, og de gjør en fullstendig og harmonisk tilværelse mulig. De helliges fellesskap i himmelen skaper en fullkommen åndelig solidaritet, der kjærlighet, glede og forståelse deles blant alle som er frelst, og der de lever i evig tilbedelse av den hellige treenighet.",
+      "keyTerms": [
+        "Himmelen",
+        "Den salige skuelse",
+        "De helliges fellesskap",
+        "Herliggjorte legemer",
+        "Oppstandelse"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q2-1",
+          "type": "multipleChoice",
+          "question": "Hva er den endelige fullbyrdelsen i den katolske himmelen?",
+          "options": [
+            "Sanselige nytelser",
+            "Direkte fellesskap med Gud",
+            "Reinkarnasjon",
+            "Evig søvn"
+          ],
+          "correctAnswer": "Direkte fellesskap med Gud",
+          "explanation": "Den salige skuelse, direkte fellesskap med Gud, er den endelige fullbyrdelsen av menneskelivet i den katolske himmelen."
+        },
+        {
+          "id": "christianity-q2-2",
+          "type": "multipleChoice",
+          "question": "Hvilken beskrivelse passer best til de oppstandne legemene i den katolske himmelen?",
+          "options": [
+            "Dødelige og utsatt for lidelse",
+            "Flyktige og usynlige",
+            "Fullkomnede, herliggjorte og udødelige",
+            "Ikke-eksisterende, fordi sjelene forblir uten legeme"
+          ],
+          "correctAnswer": "Fullkomnede, herliggjorte og udødelige",
+          "explanation": "Ved den allmenne oppstandelsen skal sjelene forenes med fullkomnede og herliggjorte oppstandne legemer, som er udødelige og fri for lidelse."
+        },
+        {
+          "id": "christianity-q2-3",
+          "type": "multipleChoice",
+          "question": "Hva er himmelens natur ifølge katolsk lære?",
+          "options": [
+            "Bare et fysisk sted",
+            "Et midlertidig hvilested",
+            "En tilstand av fullkommen fellesskap med Gud",
+            "Et sted for fortsatte prøvelser"
+          ],
+          "correctAnswer": "En tilstand av fullkommen fellesskap med Gud",
+          "explanation": "Himmelen er i katolsk lære ikke bare et sted, men en tilstand av fullkommen fellesskap og evig glede med Gud, Jomfru Maria, englene og alle de hellige."
+        },
+        {
+          "id": "christianity-q2-4",
+          "type": "trueFalse",
+          "question": "I katolsk tro har sjelene i himmelen ufullkomne fysiske legemer.",
+          "correctAnswer": "false",
+          "explanation": "De salige har oppstandne legemer, fullkomnede og herliggjorte, i himmelen."
+        },
+        {
+          "id": "christianity-q2-5",
+          "type": "trueFalse",
+          "question": "De helliges fellesskap i himmelen omfatter en fullkommen åndelig solidaritet.",
+          "correctAnswer": "true",
+          "explanation": "De helliges fellesskap i himmelen skaper en fullkommen åndelig solidaritet, der kjærlighet, glede og forståelse deles blant alle som er frelst."
+        },
+        {
+          "id": "christianity-q2-6",
+          "type": "trueFalse",
+          "question": "Alle i himmelen opplever Guds herlighet på nøyaktig samme måte.",
+          "correctAnswer": "false",
+          "explanation": "Himmelen beskrives som en utfoldelse i hierarkier av herlighet, der hver sjel opplever det guddommelige i samsvar med sin evne og sine fortjenester."
+        }
+      ]
+    },
+    {
+      "id": "christianity-catholic-purgatory",
+      "title": "Katolske mysterier: Skjærsilden og den guddommelige kjærlighetens ild",
+      "order": 3,
+      "content": "Skjærsilden, en særegen lære i katolisismen, forstås ikke som et tredje bestemmelsessted, men som en mellomliggende tilstand av renselse for sjeler som er bestemt for himmelen, men som fortsatt trenger å bli renset for lette synder eller for timelig straff etter ikke-angrede dødssynder. Det er en tilstand av aktivt lidelse, men det er en lidelse født av kjærlighet og håp, ikke av fortvilelse. «Ilden» i skjærsilden beskrives ofte metaforisk som den guddommelige kjærlighetens forvandlende flamme, en ild som er intenst smertefull fordi den avdekker sjelens ufullkommenheter og dens avstand fra Gud, men som til slutt leger og renser. Sjelene i skjærsilden lengter etter himmelen med en intensitet som renser dem, og de lider av sine egne ufullkommenheter når de blir synlige. Denne atskillelsen fra det guddommelige nærværet er både pine og et nødvendig skritt mot saligheten. Læren om skjærsilden framhever fellesskapet mellom den stridende kirke (på jorden), den lidende kirke (i skjærsilden) og den seirende kirke (i himmelen). De troende på jorden kan gjennom bønner, messer, almisser og avlat hjelpe og fremskynde sjelenes reise i skjærsilden, en åndelig økonomi som bygger på Kristi og de helliges overflod av fortjenester. Skjærsildens varighet bestemmes av Guds nåde og rettferdighet, ut fra den timelige straffen som er skyldig for synder, og den opphører ved den generelle dommen for alle sjeler. Den er et vitnesbyrd om Guds ønske om fullkommen hellighet hos dem som kommer inn i hans nærvær.",
+      "keyTerms": [
+        "Skjærsilden",
+        "Guddommelig kjærlighet",
+        "Renselse",
+        "Den stridende kirke",
+        "Den lidende kirke",
+        "Avlat",
+        "Timelig straff"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q3-1",
+          "type": "multipleChoice",
+          "question": "Hva slags ild er det i skjærsilden?",
+          "options": [
+            "Fysiske flammer",
+            "Kosmiske stråler",
+            "Den guddommelige kjærlighetens forvandlende flamme",
+            "Vulkansk varme"
+          ],
+          "correctAnswer": "Den guddommelige kjærlighetens forvandlende flamme",
+          "explanation": "Skjærsilden brenner ikke med fysisk ild, men med den guddommelige kjærlighetens forvandlende flamme."
+        },
+        {
+          "id": "christianity-q3-2",
+          "type": "multipleChoice",
+          "question": "Hvordan kan den stridende kirke på jorden hjelpe sjelene i skjærsilden?",
+          "options": [
+            "Ved å sende dem penger",
+            "Gjennom bønner, messer og avlat",
+            "Ved å hente dem fysisk",
+            "Ved å ignorere dem"
+          ],
+          "correctAnswer": "Gjennom bønner, messer og avlat",
+          "explanation": "Den stridende kirke på jorden fremskynder sjelenes reise gjennom bønner, messer og avlat."
+        },
+        {
+          "id": "christianity-q3-3",
+          "type": "multipleChoice",
+          "question": "Hva bestemmer hvor lenge en sjel oppholder seg i skjærsilden?",
+          "options": [
+            "Tilfeldighet",
+            "Sjelens sosiale stilling på jorden",
+            "Guds nåde og rettferdighet, ut fra den timelige straffen som er skyldig",
+            "En fast periode på 100 år"
+          ],
+          "correctAnswer": "Guds nåde og rettferdighet, ut fra den timelige straffen som er skyldig",
+          "explanation": "Skjærsildens varighet bestemmes av Guds nåde og rettferdighet, ut fra den timelige straffen som er skyldig for synder."
+        },
+        {
+          "id": "christianity-q3-4",
+          "type": "trueFalse",
+          "question": "Sjelene i skjærsilden lider under Guds vrede.",
+          "correctAnswer": "false",
+          "explanation": "Sjelene i skjærsilden lider ikke under Guds vrede, men under sine egne ufullkommenheter, som blir synlige."
+        },
+        {
+          "id": "christianity-q3-5",
+          "type": "trueFalse",
+          "question": "Skjærsilden regnes som et tredje evig bestemmelsessted ved siden av himmelen og helvete.",
+          "correctAnswer": "false",
+          "explanation": "Skjærsilden forstås ikke som et tredje bestemmelsessted, men som en mellomliggende tilstand av renselse for sjeler som er bestemt for himmelen."
+        },
+        {
+          "id": "christianity-q3-6",
+          "type": "trueFalse",
+          "question": "Lidelsen i skjærsilden er født av kjærlighet og håp, ikke av fortvilelse.",
+          "correctAnswer": "true",
+          "explanation": "Det er en tilstand av aktivt lidelse, men det er en lidelse født av kjærlighet og håp, ikke av fortvilelse."
+        }
+      ]
+    },
+    {
+      "id": "christianity-catholic-hell",
+      "title": "Katolske mysterier: Helvete og evig atskillelse",
+      "order": 4,
+      "content": "Helvete representerer i katolsk teologi den endelige selvutelukkelsen fra fellesskapet med Gud, den ytterste følgen av en fritt valgt og ikke-angret dødssynd. Det beskrives som det absolutte fraværet av Gud, kilden til alt godt, all kjærlighet og all lykke. Lidelsen i helvete er todelt: «tapets pine» (poena damni), som er den grunnleggende smerten ved å være evig atskilt fra Gud, og «sansenes pine» (poena sensus), som viser til positiv pine, ofte framstilt som ild. Selv om de spesifikke bildene av helvete, som Dantes ni kretser, i stor grad er symbolske, består kjernen: evig, irreversibel atskillelse fra alt godes kilde. Denne atskillelsen er ikke en straff pålagt av en vilkårlig Gud, men det naturlige og rettferdige resultatet av et skapnings endelige avvisning av Guds kjærlighet og nåde. Kirken lærer at helvete er virkelig og evig, en tilstand som er fritt valgt av dem som holder fast ved dødssynden inntil døden. Eksistensen av helvete understreker hvor alvorlig menneskelig frihet er, og den uendelige verdien i Guds tilbud om frelse. Teologiske diskusjoner om helvetes natur fortsetter, men kjernelæren bekrefter at det er en tilstand av evig lidelse for dem som dør uten anger i dødssynd, og at det skiller seg fra skjærsildens midlertidige renselse.",
+      "keyTerms": [
+        "Helvete",
+        "Fraværet av Gud",
+        "Tapets pine",
+        "Sansenes pine",
+        "Evig atskillelse",
+        "Dødssynd"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q4-1",
+          "type": "multipleChoice",
+          "question": "Hva er kjernen i helvete i katolsk teologi?",
+          "options": [
+            "Midlertidig lidelse",
+            "Reinkarnasjon",
+            "Det absolutte fraværet av Gud",
+            "Et sted for gjensyn"
+          ],
+          "correctAnswer": "Det absolutte fraværet av Gud",
+          "explanation": "Helvete åpenbarer seg som det absolutte fraværet av Gud."
+        },
+        {
+          "id": "christianity-q4-2",
+          "type": "multipleChoice",
+          "question": "Hva er de to hovedtypene lidelse i det katolske helvete?",
+          "options": [
+            "Fysisk og følelsesmessig",
+            "Mental og åndelig",
+            "Tapets pine og sansenes pine",
+            "Fortid og framtid"
+          ],
+          "correctAnswer": "Tapets pine og sansenes pine",
+          "explanation": "Katolske teologer beskriver en todelt lidelse: tapets pine (atskillelsen fra Gud) og sansenes pine (positiv pine)."
+        },
+        {
+          "id": "christianity-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvordan havner sjeler i helvete ifølge katolsk teologi?",
+          "options": [
+            "Ved Guds vilkårlige avgjørelse",
+            "Gjennom uflaks",
+            "Ved å fritt velge ikke-angret dødssynd",
+            "På grunn av mindre feil"
+          ],
+          "correctAnswer": "Ved å fritt velge ikke-angret dødssynd",
+          "explanation": "Helvete representerer den endelige selvutelukkelsen fra fellesskapet med Gud, den ytterste følgen av en fritt valgt og ikke-angret dødssynd."
+        },
+        {
+          "id": "christianity-q4-4",
+          "type": "trueFalse",
+          "question": "I katolsk tro er lidelsen i helvete alltid reversibel.",
+          "correctAnswer": "false",
+          "explanation": "Kjernen i helvete består: evig, irreversibel atskillelse fra alt godes kilde."
+        },
+        {
+          "id": "christianity-q4-5",
+          "type": "trueFalse",
+          "question": "Kirken lærer at helvete bare er symbolsk og ikke virkelig.",
+          "correctAnswer": "false",
+          "explanation": "Kirken lærer at helvete er virkelig og evig, en tilstand som er fritt valgt av dem som holder fast ved dødssynden inntil døden."
+        },
+        {
+          "id": "christianity-q4-6",
+          "type": "trueFalse",
+          "question": "Helvete er en straff pålagt av Gud, snarere enn en naturlig følge av å avvise ham.",
+          "correctAnswer": "false",
+          "explanation": "Atskillelsen er ikke en straff pålagt av en vilkårlig Gud, men det naturlige og rettferdige resultatet av et skapnings endelige avvisning av Guds kjærlighet og nåde."
+        }
+      ]
+    },
+    {
+      "id": "christianity-protestant",
+      "title": "Protestantiske variasjoner om etterlivet",
+      "order": 5,
+      "content": "Protestantiske tradisjoner skiller seg betydelig fra katolisismen, først og fremst ved at de i alminnelighet har fjernet forestillingen om skjærsilden. Dette skjerper det binære valget mellom himmel og helvete ved døden. Innen protestantismen finnes det et bredt spekter av syn på predestinasjon og frelsens natur. Den reformerte teologien, særlig kalvinismen, legger vekt på læresetninger som «dobbel predestinasjon», der Gud fra evighet har utvalgt noen til frelse (de utvalgte) og andre til fortapelse, ofte før tidens begynnelse, på grunnlag av sin suverene vilje alene og ikke av forutsett fortjeneste. Dette står i kontrast til arminianismen, som understreker menneskets frie vilje og evnen til å akseptere eller forkaste Guds nåde, og som gjør frelsen avhengig av personlig tro og valg. Evangelikale legger vanligvis vekt på en personlig beslutning om å ta imot Kristus som Herre og Frelser som det avgjørende øyeblikket for den evige skjebnen, og døden fører umiddelbart til overgangen til ens evige hjem. Noen protestantiske syn, om enn mindre vanlige, inkluderer «sjelesøvn», der sjelen forblir bevisstløs fra døden til oppstandelsen, eller «utslettelseslæren», der de ugudelige til slutt tilintetgjøres i stedet for å lide evig bevisst pine. Til tross for disse variasjonene er en felles tråd overbevisningen om at døden markerer en irreversibel overgang, og at ens evige skjebne er beseglet etter forholdet til Gud i det jordiske livet, uten en mellomliggende tilstand av renselse.",
+      "keyTerms": [
+        "Protestantisme",
+        "Dobbel predestinasjon",
+        "Personlig frelse",
+        "Sjelesøvn",
+        "Utslettelseslæren",
+        "Kalvinisme",
+        "Arminianisme"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvilket begrep mangler i hovedsak i protestantiske forestillinger om etterlivet, sammenlignet med katolisismen?",
+          "options": [
+            "Himmelen",
+            "Helvete",
+            "Den personlige dommen",
+            "Skjærsilden"
+          ],
+          "correctAnswer": "Skjærsilden",
+          "explanation": "Protestantiske tradisjoner har fjernet skjærsilden."
+        },
+        {
+          "id": "christianity-q5-2",
+          "type": "multipleChoice",
+          "question": "Hva er «sjelesøvn» i noen protestantiske syn?",
+          "options": [
+            "Evig bevisstløshet etter døden",
+            "En midlertidig hviletilstand for alle sjeler",
+            "At sjelen forblir bevisstløs til oppstandelsen",
+            "En metafor for åndelig likegyldighet"
+          ],
+          "correctAnswer": "At sjelen forblir bevisstløs til oppstandelsen",
+          "explanation": "Noen protestantiske syn inkluderer «sjelesøvn», der sjelen forblir bevisstløs fra døden til oppstandelsen."
+        },
+        {
+          "id": "christianity-q5-3",
+          "type": "multipleChoice",
+          "question": "Hva understreker arminianismen når det gjelder frelse?",
+          "options": [
+            "Predestinasjon før tidens begynnelse",
+            "Menneskets frie vilje og evnen til å akseptere eller forkaste nåden",
+            "Frelse bare gjennom gjerninger",
+            "Automatisk frelse for alle"
+          ],
+          "correctAnswer": "Menneskets frie vilje og evnen til å akseptere eller forkaste nåden",
+          "explanation": "Arminianismen understreker menneskets frie vilje og evnen til å akseptere eller forkaste Guds nåde, og gjør frelsen avhengig av personlig tro og valg."
+        },
+        {
+          "id": "christianity-q5-4",
+          "type": "trueFalse",
+          "question": "Den reformerte teologien legger vekt på individuelt valg i dødsøyeblikket for den evige skjebnen.",
+          "correctAnswer": "false",
+          "explanation": "Den reformerte teologien snakker om dobbel predestinasjon, som betyr at sjeler er merket for herlighet eller fortapelse før tidens begynnelse."
+        },
+        {
+          "id": "christianity-q5-5",
+          "type": "trueFalse",
+          "question": "Evangelikale legger vanligvis vekt på en personlig beslutning om å ta imot Kristus som det avgjørende for den evige skjebnen.",
+          "correctAnswer": "true",
+          "explanation": "Evangelikale legger vanligvis vekt på en personlig beslutning om å ta imot Kristus som Herre og Frelser som det avgjørende øyeblikket for den evige skjebnen."
+        },
+        {
+          "id": "christianity-q5-6",
+          "type": "trueFalse",
+          "question": "Alle protestantiske kirkesamfunn tror på evig bevisst pine for de ugudelige.",
+          "correctAnswer": "false",
+          "explanation": "Noen protestantiske syn inkluderer utslettelseslæren, der de ugudelige til slutt tilintetgjøres i stedet for å lide evig bevisst pine."
+        }
+      ]
+    },
+    {
+      "id": "christianity-orthodox",
+      "title": "Østkirkelig mystikk: Theosis og tollhusene",
+      "order": 6,
+      "content": "Den østkirkelige, ortodokse kristendommen gir et eget perspektiv, med vekt på begrepet «theosis», eller «guddommeliggjørelse». Dette er prosessen der mennesket, gjennom samvirke med Guds nåde, deltar i hans guddommelige energier samtidig som det beholder sin personlige identitet. Mennesket blir mer likt Gud, men smelter aldri sammen med hans vesen. Himmelen forstås derfor som en tilstand av stadig økende deltakelse i Guds uskapte energier, og ikke som et geografisk sted. Et særegent og ofte misforstått trekk ved ortodoks eskatologi er forestillingen om «tollhusene», eller «luftens tollhus». Etter døden skal sjelens reise mot Gud gå gjennom ulike luftrom som styres av onde ånder. Disse demonene anklager den nyavdøde sjelen for bestemte synder og opptrer som «tollere» eller «anklagere». Engler er imidlertid til stede for å forsvare sjelen og legge fram dens gode gjerninger og bønner. Denne åndelige prøvelsen avgjør sjelens bane mot sin midlertidige tilstand inntil den siste dom. Den er ikke et sted for renselse slik skjærsilden er, men et åndelig løp der sjelens tilknytning til synd blir avdekket og konfrontert av demoniske krefter, og der englenes forbønn og bønnene fra de levende er avgjørende for en trygg passasje. Utfallet av tollhusene påvirker sjelens opplevelse fram til den generelle dommen og legemets oppstandelse, da den endelige og avgjørende bestemmelsen åpenbares.",
+      "keyTerms": [
+        "Østkirken",
+        "Theosis",
+        "Guddommeliggjørelse",
+        "Tollhusene",
+        "Luftens tollhus",
+        "Guds guddommelige energier",
+        "Den siste dom"
+      ],
+      "xpReward": 67,
+      "questions": [
+        {
+          "id": "christianity-q6-1",
+          "type": "multipleChoice",
+          "question": "Hva er «Theosis» i den ortodokse østkirken?",
+          "options": [
+            "Utslettelse",
+            "Guddommeliggjørelse",
+            "Reinkarnasjon",
+            "Evig lidelse"
+          ],
+          "correctAnswer": "Guddommeliggjørelse",
+          "explanation": "Ortodokse ser theosis, guddommeliggjørelsen, som menneskehetens endelige bestemmelse."
+        },
+        {
+          "id": "christianity-q6-2",
+          "type": "multipleChoice",
+          "question": "Hva er tollhusenes viktigste rolle i den ortodokse kirken?",
+          "options": [
+            "Et sted for renselse slik skjærsilden er",
+            "En åndelig prøvelse der demoner anklager sjelen og engler forsvarer den",
+            "Et venterom før himmelen",
+            "Et sted der sjelene velger sin neste inkarnasjon"
+          ],
+          "correctAnswer": "En åndelig prøvelse der demoner anklager sjelen og engler forsvarer den",
+          "explanation": "Tollhusene er en åndelig prøvelse der demoner anklager den nyavdøde sjelen for bestemte synder, mens engler forsvarer den, og prøvelsen avgjør sjelens bane fram til den siste dom."
+        },
+        {
+          "id": "christianity-q6-3",
+          "type": "multipleChoice",
+          "question": "Hva skjer med menneskets forhold til Gud i theosis?",
+          "options": [
+            "Mennesker smelter helt sammen med Guds vesen",
+            "Mennesker blir tilintetgjort",
+            "Mennesker deltar i Guds guddommelige energier og beholder sin personlige identitet",
+            "Mennesker blir til adskilte guder"
+          ],
+          "correctAnswer": "Mennesker deltar i Guds guddommelige energier og beholder sin personlige identitet",
+          "explanation": "Gjennom samvirke med Guds nåde deltar mennesket i hans guddommelige energier og beholder sin personlige identitet. Det blir mer likt Gud, men smelter aldri sammen med hans vesen."
+        },
+        {
+          "id": "christianity-q6-4",
+          "type": "trueFalse",
+          "question": "I den ortodokse tradisjonen anklager engler den nyavdøde i tollhusene.",
+          "correctAnswer": "false",
+          "explanation": "I tollhusene anklager demoner den nyavdøde for synder, mens englene forsvarer den."
+        },
+        {
+          "id": "christianity-q6-5",
+          "type": "trueFalse",
+          "question": "Tollhusene avgjør sjelens endelige og definitive skjebne.",
+          "correctAnswer": "false",
+          "explanation": "Utfallet av tollhusene påvirker sjelens opplevelse fram til den generelle dommen og legemets oppstandelse, da den endelige og definitive skjebnen åpenbares."
+        },
+        {
+          "id": "christianity-q6-6",
+          "type": "trueFalse",
+          "question": "Den ortodokse himmelen forstås som stadig økende deltakelse i Guds uskapte energier.",
+          "correctAnswer": "true",
+          "explanation": "Himmelen forstås som en tilstand av stadig økende deltakelse i Guds uskapte energier, og ikke som et geografisk sted."
+        }
+      ]
+    },
+    {
+      "id": "christianity-resurrection-judgment",
+      "title": "Den generelle oppstandelsen og den siste dom",
+      "order": 7,
+      "content": "En grunnleggende tro i nesten alle kristne kirkesamfunn er den generelle oppstandelsen av de døde, som skal skje ved tidens slutt, før den endelige (eller generelle) dommen. Denne læren hevder at alle mennesker som noen gang har levd, både de rettferdige og de urettferdige, ved Kristi gjenkomst skal reises fra de døde med sine fysiske legemer, forent med sine sjeler. De oppstandne legemene skal forvandles og herliggjøres for de rettferdige, gjøres uforgjengelige og egnet for det evige livet i de nye himlene og den nye jorden. For de urettferdige vil de oppstandne legemene også være evige, men bestemt for evig straff. Etter oppstandelsen finner den siste dom sted. Dette er en offentlig og universell dom, der hvert menneskes liv, med alle skjulte tanker og gjerninger, skal avdekkes åpent for Gud og hele menneskeheten. Den skal bekrefte de personlige dommene, avsløre rettferdigheten i Guds veier og fullføre frelseshistorien. De som dømmes rettferdige, skal gå inn i evig liv i Guds nærvær, mens de som dømmes urettferdige, står overfor evig fordømmelse. Denne dommen fører til at «de nye himlene og den nye jorden» tar til, et fornyet kosmos der rettferdigheten bor, og der Guds nærvær fullt ut åpenbarer seg blant hans folk, og den markerer kulminasjonen av Guds forsoningsplan.",
+      "keyTerms": [
+        "Den generelle oppstandelsen",
+        "Den siste dom",
+        "Kristi gjenkomst",
+        "De nye himlene og den nye jorden",
+        "Herliggjorte legemer",
+        "Uforgjengelighet"
+      ],
+      "xpReward": 66,
+      "questions": [
+        {
+          "id": "christianity-q7-1",
+          "type": "multipleChoice",
+          "question": "Når forventes den generelle oppstandelsen å finne sted?",
+          "options": [
+            "Umiddelbart etter at en person dør",
+            "Det øyeblikket unnfangelsen skjer",
+            "Ved tidens slutt, før den siste dom",
+            "Aldri, det er et symbolsk begrep"
+          ],
+          "correctAnswer": "Ved tidens slutt, før den siste dom",
+          "explanation": "Den generelle oppstandelsen av de døde skal skje ved tidens slutt, før den endelige (eller generelle) dommen."
+        },
+        {
+          "id": "christianity-q7-2",
+          "type": "multipleChoice",
+          "question": "Hva er utfallet av den siste dom for de rettferdige?",
+          "options": [
+            "Evig fordømmelse",
+            "Reinkarnasjon",
+            "Inntreden i evig liv i Guds nærvær",
+            "Utslettelse"
+          ],
+          "correctAnswer": "Inntreden i evig liv i Guds nærvær",
+          "explanation": "De som dømmes rettferdige, skal gå inn i evig liv i Guds nærvær, mens de som dømmes urettferdige, står overfor evig fordømmelse."
+        },
+        {
+          "id": "christianity-q7-3",
+          "type": "multipleChoice",
+          "question": "Hva er den siste dommens natur?",
+          "options": [
+            "En privat vurdering av hver sjel",
+            "En offentlig og universell dom som avdekker alle skjulte tanker og gjerninger",
+            "En dom bare for dem som ikke tror",
+            "En symbolsk seremoni uten reelle konsekvenser"
+          ],
+          "correctAnswer": "En offentlig og universell dom som avdekker alle skjulte tanker og gjerninger",
+          "explanation": "Dette er en offentlig og universell dom, der hvert menneskes liv, med alle skjulte tanker og gjerninger, skal avdekkes åpent for Gud og hele menneskeheten."
+        },
+        {
+          "id": "christianity-q7-4",
+          "type": "trueFalse",
+          "question": "Bare de rettferdige skal oppstå med sine fysiske legemer.",
+          "correctAnswer": "false",
+          "explanation": "Alle mennesker som noen gang har levd, både de rettferdige og de urettferdige, skal reises fra de døde med sine fysiske legemer, forent med sine sjeler."
+        },
+        {
+          "id": "christianity-q7-5",
+          "type": "trueFalse",
+          "question": "De oppstandne legemene til de rettferdige skal forvandles og herliggjøres.",
+          "correctAnswer": "true",
+          "explanation": "De oppstandne legemene skal forvandles og herliggjøres for de rettferdige, gjøres uforgjengelige og egnet for det evige livet i de nye himlene og den nye jorden."
+        },
+        {
+          "id": "christianity-q7-6",
+          "type": "trueFalse",
+          "question": "Den siste dom skal motsi de personlige dommene.",
+          "correctAnswer": "false",
+          "explanation": "Den siste dom skal bekrefte de personlige dommene, avsløre rettferdigheten i Guds veier og fullføre frelseshistorien."
+        }
+      ]
+    },
+    {
+      "id": "christianity-heaven-hell-interpretations",
+      "title": "Ulike tolkninger av himmelen og helvete",
+      "order": 8,
+      "content": "Selv om kjernebegrepene himmel og helvete er felles for kristendommen, varierer de konkrete tolkningene og bildene betydelig mellom kirkesamfunn og teologiske retninger. Himmelen framstilles ofte som en himmelsk by, som en gjenopprettet Edens hage eller ganske enkelt som Guds umiddelbare nærvær. Noen understreker fellesskapets sider, mens andre fokuserer på individuell åndelig fullbyrdelse. «Himmelens gleder» forstås allment som noe som overgår jordiske nytelser og fokuserer på åndelig fullkommenhet, tilbedelse og evig fellesskap. Når det gjelder helvete, spenner tolkningene fra bokstavelig brennende pine til en metaforisk tilstand av absolutt atskillelse fra Gud. Utslettelseslæren, et mindretallssyn, hevder at de ugudelige blir fullstendig tilintetgjort etter dommen, i stedet for å lide evig bevisst pine. Dette står i kontrast til den tradisjonelle læren om evig bevisst pine, som bekrefter vedvarende lidelse. Universalismen, et annet mindretallssyn, hevder at alle til slutt skal bli frelst, selv om dette ofte innebærer en renselse eller korrigerende periode etter døden. Disse ulike tolkningene gjenspeiler teologiske debatter om guddommelig rettferdighet, menneskelig frihet og Guds kjærlighets natur. Men det grunnleggende formålet med disse læresetningene består: å understreke betydningen av det jordiske livet, av moralske valg og av tro for å avgjøre ens evige skjebne, og å motivere de troende til et rettskaffent liv og til å ta imot Guds nåde.",
+      "keyTerms": [
+        "Tolkninger av himmelen",
+        "Tolkninger av helvete",
+        "Utslettelseslæren",
+        "Universalisme",
+        "Evig bevisst pine",
+        "Teologiske debatter"
+      ],
+      "xpReward": 66,
+      "questions": [
+        {
+          "id": "christianity-q8-1",
+          "type": "multipleChoice",
+          "question": "Hvilken tolkning av helvete hevder at de ugudelige blir fullstendig tilintetgjort etter dommen?",
+          "options": [
+            "Evig bevisst pine",
+            "Universalisme",
+            "Utslettelseslæren",
+            "Skjærsilden"
+          ],
+          "correctAnswer": "Utslettelseslæren",
+          "explanation": "Utslettelseslæren, et mindretallssyn, hevder at de ugudelige blir fullstendig tilintetgjort etter dommen, i stedet for å lide evig bevisst pine."
+        },
+        {
+          "id": "christianity-q8-2",
+          "type": "multipleChoice",
+          "question": "Hva hevder universalismen generelt om frelse?",
+          "options": [
+            "Bare noen få utvalgte blir frelst",
+            "Alle skal til slutt bli frelst",
+            "Frelse avhenger utelukkende av gode gjerninger",
+            "Frelse oppnås gjennom reinkarnasjon"
+          ],
+          "correctAnswer": "Alle skal til slutt bli frelst",
+          "explanation": "Universalismen, et annet mindretallssyn, hevder at alle til slutt skal bli frelst, selv om dette ofte innebærer en renselse eller korrigerende periode etter døden."
+        },
+        {
+          "id": "christianity-q8-3",
+          "type": "multipleChoice",
+          "question": "Hvordan framstilles himmelen ofte i kristen tradisjon?",
+          "options": [
+            "Bare som et fysisk sted med gater av gull",
+            "I flere former, som en himmelsk by, en gjenopprettet Eden eller Guds umiddelbare nærvær",
+            "Utelukkende som skyer og harper",
+            "Som en fortsettelse av det jordiske livet"
+          ],
+          "correctAnswer": "I flere former, som en himmelsk by, en gjenopprettet Eden eller Guds umiddelbare nærvær",
+          "explanation": "Himmelen framstilles ofte som en himmelsk by, som en gjenopprettet Edens hage, eller ganske enkelt som Guds umiddelbare nærvær."
+        },
+        {
+          "id": "christianity-q8-4",
+          "type": "trueFalse",
+          "question": "Alle kristne kirkesamfunn er enige om en bokstavelig brennende pine for helvete.",
+          "correctAnswer": "false",
+          "explanation": "Tolkningene varierer fra bokstavelig brennende pine til en metaforisk tilstand av absolutt atskillelse fra Gud."
+        },
+        {
+          "id": "christianity-q8-5",
+          "type": "trueFalse",
+          "question": "Himmelens gleder forstås først og fremst som fysiske nytelser.",
+          "correctAnswer": "false",
+          "explanation": "Himmelens gleder forstås allment som noe som overgår jordiske nytelser og fokuserer på åndelig fullkommenhet, tilbedelse og evig fellesskap."
+        },
+        {
+          "id": "christianity-q8-6",
+          "type": "trueFalse",
+          "question": "Disse ulike tolkningene motiverer fortsatt de troende til et rettskaffent liv.",
+          "correctAnswer": "true",
+          "explanation": "Det grunnleggende formålet med læresetningene består: å understreke betydningen av det jordiske livet, av moralske valg og av tro, og å motivere de troende til et rettskaffent liv."
+        }
+      ]
+    },
+    {
+      "id": "christianity-intercession-saints",
+      "title": "Forbønn, relikvier og etterlivet",
+      "order": 9,
+      "content": "I mange kristne tradisjoner, særlig i katolisismen og den østkirkelige ortodoksien, spiller forbønn en betydelig rolle i etterlivet. Troen er at helgener i himmelen, som står i fullkommen fellesskap med Gud, kan be for dem som fortsatt er på jorden eller i skjærsilden. Dette henger ofte sammen med helgenvenerasjonen og bruken av relikvier. Relikvier, som fysiske levninger eller personlige eiendeler etter helgener, antas å bevare en åndelig forbindelse til den hellige personen, og de kan være kanaler for Guds nåde eller legge til rette for mirakler. Selv om det ikke er en direkte vei til frelse, regnes hengivenhet til helgener og relikvievenerasjonen som midler til å komme nærmere Gud gjennom dem som allerede har nådd hellighet. I protestantiske tradisjoner vektlegges direkte bønn til Gud gjennom Kristus, og forbønn fra helgener (utover Kristus) og relikvievenerasjon praktiseres i alminnelighet ikke. Denne ulikheten viser ulike syn på «de helliges fellesskap» og på mekanismene i guddommelig nåde. Men den felles troen i alle kristne tradisjoner er at døden ikke bryter båndet av kjærlighet og bønn mellom troende, enten de lever eller er døde, selv om den konkrete praksisen med forbønn varierer.",
+      "keyTerms": [
+        "Forbønn fra helgener",
+        "Relikvier",
+        "Helgenvenerasjon",
+        "Katolisisme",
+        "Østkirken",
+        "Protestantisme",
+        "De helliges fellesskap"
+      ],
+      "xpReward": 66,
+      "questions": [
+        {
+          "id": "christianity-q9-1",
+          "type": "multipleChoice",
+          "question": "Hvilke kristne tradisjoner praktiserer vanligvis forbønn fra helgener og relikvievenerasjon?",
+          "options": [
+            "Bare protestantismen",
+            "Bare evangelikalismen",
+            "Katolisismen og den ortodokse østkirken",
+            "Alle kristne kirkesamfunn i like stor grad"
+          ],
+          "correctAnswer": "Katolisismen og den ortodokse østkirken",
+          "explanation": "I mange kristne tradisjoner, særlig katolisismen og den østkirkelige ortodoksien, spiller forbønn en betydelig rolle, ofte knyttet til helgenvenerasjon og bruk av relikvier."
+        },
+        {
+          "id": "christianity-q9-2",
+          "type": "multipleChoice",
+          "question": "Hva vektlegger protestantiske tradisjoner når det gjelder bønn?",
+          "options": [
+            "Bønn bare gjennom helgener",
+            "Direkte bønn til Gud gjennom Kristus",
+            "Relikvievenerasjon som bønn",
+            "Bønn er ikke nødvendig etter døden"
+          ],
+          "correctAnswer": "Direkte bønn til Gud gjennom Kristus",
+          "explanation": "I protestantiske tradisjoner vektlegges direkte bønn til Gud gjennom Kristus, og forbønn fra helgener (utover Kristus) og relikvievenerasjon praktiseres i alminnelighet ikke."
+        },
+        {
+          "id": "christianity-q9-3",
+          "type": "multipleChoice",
+          "question": "Hva antas relikvier å være i katolske og ortodokse tradisjoner?",
+          "options": [
+            "Magiske amuletter som garanterer frelse",
+            "Kanaler for Guds nåde som kan legge til rette for mirakler",
+            "Rent symbolske gjenstander uten åndelig kraft",
+            "Gjenstander som erstatter behovet for tro"
+          ],
+          "correctAnswer": "Kanaler for Guds nåde som kan legge til rette for mirakler",
+          "explanation": "Relikvier antas å bevare en åndelig forbindelse til den hellige personen, og de kan være kanaler for Guds nåde eller legge til rette for mirakler."
+        },
+        {
+          "id": "christianity-q9-4",
+          "type": "trueFalse",
+          "question": "Relikvier antas å være direkte veier til frelse i katolisismen.",
+          "correctAnswer": "false",
+          "explanation": "Selv om det ikke er en direkte vei til frelse, regnes hengivenhet til helgener og relikvievenerasjon som midler til å komme nærmere Gud."
+        },
+        {
+          "id": "christianity-q9-5",
+          "type": "trueFalse",
+          "question": "Helgener i himmelen kan be for dem som er på jorden eller i skjærsilden.",
+          "correctAnswer": "true",
+          "explanation": "Troen er at helgener i himmelen, som står i fullkommen fellesskap med Gud, kan be for dem som fortsatt er på jorden eller i skjærsilden."
+        },
+        {
+          "id": "christianity-q9-6",
+          "type": "trueFalse",
+          "question": "Døden bryter båndet av kjærlighet og bønn mellom troende i alle kristne tradisjoner.",
+          "correctAnswer": "false",
+          "explanation": "Den felles troen i alle kristne tradisjoner er at døden ikke bryter båndet av kjærlighet og bønn mellom troende, selv om den konkrete praksisen med forbønn varierer."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "christianity-mastery",
+    "title": "Mestringsprøve: Kristendom",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "christianity-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvilken kristen tradisjon legger vekt på «Theosis» som menneskehetens endelige bestemmelse?",
+        "options": [
+          "Katolisismen",
+          "Protestantismen",
+          "Den ortodokse østkirken",
+          "Evangelikalismen"
+        ],
+        "correctAnswer": "Den ortodokse østkirken",
+        "explanation": "Ortodokse ser theosis, guddommeliggjørelsen, som menneskehetens endelige bestemmelse."
+      },
+      {
+        "id": "christianity-mt-q2",
+        "type": "trueFalse",
+        "question": "I katolsk lære lider sjelene i skjærsilden under Guds vrede.",
+        "correctAnswer": "false",
+        "explanation": "Sjelene lider ikke under Guds vrede, men under sine egne ufullkommenheter som blir synlige."
+      },
+      {
+        "id": "christianity-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hva er «den salige skuelse» i katolsk tro?",
+        "options": [
+          "Et syn av helvete",
+          "Direkte fellesskap med Gud",
+          "Å se tidligere liv",
+          "En drømmeaktig tilstand"
+        ],
+        "correctAnswer": "Direkte fellesskap med Gud",
+        "explanation": "Den salige skuelse, direkte fellesskap med Gud, er den endelige fullbyrdelsen av menneskelivet."
+      },
+      {
+        "id": "christianity-mt-q4",
+        "type": "matching",
+        "question": "Koble hvert kristent begrep til beskrivelsen:",
+        "pairs": [
+          {
+            "left": "Den personlige dommen",
+            "right": "Umiddelbar dom etter døden"
+          },
+          {
+            "left": "Skjærsilden",
+            "right": "Renselse gjennom guddommelig kjærlighet"
+          },
+          {
+            "left": "Dobbel predestinasjon",
+            "right": "Sjeler merket for herlighet eller fortapelse før tiden"
+          },
+          {
+            "left": "Theosis",
+            "right": "Guddommeliggjørelse, deltakelse i Guds guddommelige energier"
+          }
+        ],
+        "correctAnswer": [
+          "Den personlige dommen",
+          "Umiddelbar dom etter døden",
+          "Skjærsilden",
+          "Renselse gjennom guddommelig kjærlighet",
+          "Dobbel predestinasjon",
+          "Sjeler merket for herlighet eller fortapelse før tiden",
+          "Theosis",
+          "Guddommeliggjørelse, deltakelse i Guds guddommelige energier"
+        ],
+        "explanation": "Disse begrepene viser de ulike retningene i kristen forestilling om etterlivet."
+      },
+      {
+        "id": "christianity-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvilket protestantisk begrep beskriver at sjelen forblir bevisstløs til oppstandelsen?",
+        "options": [
+          "Utslettelseslæren",
+          "Universalisme",
+          "Sjelesøvn",
+          "Predestinasjon"
+        ],
+        "correctAnswer": "Sjelesøvn",
+        "explanation": "Noen protestantiske syn inkluderer «sjelesøvn», der sjelen forblir bevisstløs fra døden til oppstandelsen."
+      },
+      {
+        "id": "christianity-mt-q6",
+        "type": "trueFalse",
+        "question": "Den generelle dommen er en privat vurdering av en enkelt sjel etter døden.",
+        "correctAnswer": "false",
+        "explanation": "Den generelle dommen er en offentlig og universell dom som skal finne sted ved tidens slutt."
+      },
+      {
+        "id": "christianity-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hva er formålet med «tollhusene» i den ortodokse østkirken?",
+        "options": [
+          "Et sted for å tjene fortjenester",
+          "En åndelig prøvelse der demoner anklager sjelen",
+          "Et midlertidig paradis",
+          "Et stadium for reinkarnasjon"
+        ],
+        "correctAnswer": "En åndelig prøvelse der demoner anklager sjelen",
+        "explanation": "Tollhusene er en åndelig prøvelse der demoner anklager den nyavdøde sjelen for bestemte synder, mens engler forsvarer den, og prøvelsen avgjør sjelens bane fram til den siste dom."
+      },
+      {
+        "id": "christianity-mt-q8",
+        "type": "matching",
+        "question": "Koble hvert kristent begrep om etterlivet til beskrivelsen:",
+        "pairs": [
+          {
+            "left": "Tapets pine",
+            "right": "Evig atskillelse fra Gud"
+          },
+          {
+            "left": "De nye himlene og den nye jorden",
+            "right": "Et fornyet kosmos der rettferdigheten bor"
+          },
+          {
+            "left": "Forbønn fra helgener",
+            "right": "Helgener i himmelen som ber for de levende"
+          },
+          {
+            "left": "Utslettelseslæren",
+            "right": "De ugudelige blir fullstendig tilintetgjort etter dommen"
+          }
+        ],
+        "correctAnswer": [
+          "Tapets pine",
+          "Evig atskillelse fra Gud",
+          "De nye himlene og den nye jorden",
+          "Et fornyet kosmos der rettferdigheten bor",
+          "Forbønn fra helgener",
+          "Helgener i himmelen som ber for de levende",
+          "Utslettelseslæren",
+          "De ugudelige blir fullstendig tilintetgjort etter dommen"
+        ],
+        "explanation": "Disse begrepene belyser ulike sider ved kristne forestillinger om etterlivet, fra pinen i helvete til fornyelsen av hele skapningen og de åndelige praksisene."
+      }
+    ]
+  }
+}

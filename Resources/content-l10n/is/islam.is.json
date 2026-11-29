@@ -1,0 +1,623 @@
+{
+  "id": "islam",
+  "name": "Íslam",
+  "description": "Kynntu þér nákvæma kortlagningu á ferð dauðans í íslam, frá Dauðaenglinum til grafarinnar, Hinnar síðustu stundar og yfirferðar As-Sirat til Jannah eða Jahannam.",
+  "icon": "star_and_crescent",
+  "color": "#009000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "islam-intro",
+      "title": "Íslam: Nákvæm kortlagning hins ósýnilega og Dauðaengillinn",
+      "order": 1,
+      "content": "Heimsslitafræði íslams, fræðin um hinstu tíma og eftirlífið, býður upp á afar flókið og nákvæmlega útfært kort af ferðalaginu eftir dauðann. Sérhvert stig, frá því augnabliki sem sálin skilur við líkamann til hins eilífa bústaðar, er vandlega lýst og skýrt í grunntextum íslams: Kóraninum, sem er beint orð Allah, og hadíþ, orðum og hefðum spámannsins Múhameðs (friður sé með honum). Þegar síðustu stundir jarðlífsins nálgast fær hinn deyjandi innsýn í örlög sín sem eru í nánd. Á þessari örlagastundu birtist Asrael, hinn ógurlegi Dauðaengill (einnig kallaður Malak al-Mawt). Ásýnd Asraels endurspeglar andlegt ástand hins deyjandi: Réttlátum birtist hann í fallegri, kyrrlátri og huggandi mynd, en illgjörnum birtist hann í skelfilegri og ógeðfelldri ásjónu. Við réttláta trúaða sinnir Asrael skyldu sinni af mestu mildi og dregur sálina út án fyrirhafnar, líkt og vatnsdropa sem rennur úr vatnsskinnspoka eða hár sem dregið er úr deigi. Þessi sársaukalausa brottför merkir guðlega miskunn og viðurkenningu. Hjá illgjörnum er útdrátturinn hins vegar sagður harkalegur og kvalafullur, líkt og þyrnigrein sé dregin í gegnum blautt ull, sem táknar djúpan mótþróa sálarinnar og afleiðingar lífs sem varið var í uppreisn gegn guðlegum boðum. Þetta fyrsta kynni setur tóninn fyrir reynslu sálarinnar í eftirlífinu og sýnir hversu mikil og tafarlaus áhrif verk manns og trú hafa á örlögin.",
+      "keyTerms": [
+        "Asrael (Malak al-Mawt)",
+        "Kóraninn",
+        "Hadíþ",
+        "Heimsslitafræði",
+        "Sálarútdráttur",
+        "Réttlátir",
+        "Illgjarnir"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvert er hlutverk Asraels í trú íslams?",
+          "options": [
+            "Sköpunarengill",
+            "Dauðaengill",
+            "Miskunnarengill",
+            "Dómsengill"
+          ],
+          "correctAnswer": "Dauðaengill",
+          "explanation": "Asrael er þekktur sem Dauðaengillinn í íslamskri hefð."
+        },
+        {
+          "id": "islam-q1-2",
+          "type": "multipleChoice",
+          "question": "Hvernig birtist Asrael hinum deyjandi réttláta?",
+          "options": [
+            "Skelfilegur og ógeðfelldur",
+            "Fallegur og kyrrlátur",
+            "Sem blindandi ljós",
+            "Ósýnilegur"
+          ],
+          "correctAnswer": "Fallegur og kyrrlátur",
+          "explanation": "Réttlátum birtist Asrael í fallegri, kyrrlátri og huggandi mynd."
+        },
+        {
+          "id": "islam-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvernig er sálarútdrættinum lýst hjá illgjörnum?",
+          "options": [
+            "Eins og vatn úr vatnsskinnspoka",
+            "Eins og hár úr deigi",
+            "Eins og þyrnigrein dregin í gegnum blautt ull",
+            "Eins og blíður andvari"
+          ],
+          "correctAnswer": "Eins og þyrnigrein dregin í gegnum blautt ull",
+          "explanation": "Hjá illgjörnum er útdrátturinn sagður harkalegur og kvalafullur, líkt og þyrnigrein sé dregin í gegnum blautt ull."
+        },
+        {
+          "id": "islam-q1-4",
+          "type": "trueFalse",
+          "question": "Heimsslitafræði íslams skortir nákvæmar lýsingar á eftirlífinu.",
+          "correctAnswer": "false",
+          "explanation": "Heimsslitafræði íslams býður líklega upp á nákvæmasta kortið af ferðalagi dauðans, sem lýst er af nákvæmni í Kóraninum og hadíþ."
+        },
+        {
+          "id": "islam-q1-5",
+          "type": "trueFalse",
+          "question": "Hinum deyjandi er veitt innsýn í örlög sín sem eru í nánd.",
+          "correctAnswer": "true",
+          "explanation": "Þegar síðustu stundir jarðlífsins nálgast fær hinn deyjandi djúpa innsýn í örlög sín sem eru í nánd."
+        },
+        {
+          "id": "islam-q1-6",
+          "type": "trueFalse",
+          "question": "Ásýnd Asraels er sú sama fyrir alla deyjandi.",
+          "correctAnswer": "false",
+          "explanation": "Ásýnd Asraels endurspeglar andlegt ástand hins deyjandi: fögur réttlátum, skelfileg illgjörnum."
+        }
+      ]
+    },
+    {
+      "id": "islam-ascension",
+      "title": "Uppstigning og raun grafarinnar (Barzakh)",
+      "order": 2,
+      "content": "Strax eftir að sálin er dregin út leggur hún upp í himneska för og stígur upp í gegnum lögin sjö himnanna, en hver þeirra er sérstakt svið guðlegrar sköpunar. Fyrir sálir réttlátra, sem prýddar eru hreinleika og góðum verkum, opnast hlið hverrar himnaríkis fyrirhafnarlaust, og englar taka á móti þeim með kveðjum og bænum. Ferð þeirra er skjót og friðsæl og endar í tímabundinni hvíld á æðstu himnum, eða þær eru stundum fluttar aftur í gröf sína fram að dómsdegi, en í ástandi þæginda. Sálir illgjörnra mæta hins vegar tafarlausri og muldrandi höfnun: hlið himnanna lokast og þeim er kastað aftur niður til jarðar, án þess að þeim sé hleypt inn í himneska heima. Þegar aftur er komið til jarðar hefst nýr áfangi eftirlífsins í gröfinni, sem nefnist Barzakh. Þetta tímabil, sem oft er þýtt sem 'skil' eða 'millibilsástand', er umskiptaheimur milli dauða og endanlegrar upprisu. Hinn látni, þótt líkami hans sé grafinn, heldur eins konar meðvitund og getur heyrt fótatak syrgjendanna þegar þeir ganga burt. Skömmu síðar koma tveir ógurlegir og skelfilegir englar, Munkar og Nakír, með hryllilegt yfirbragð og raddir sem eru eins og þruma. Þeir leggja fram þrjár grundvallarspurningar, og svörin við þeim ákvarða þegar örlög sálarinnar í Barzakh: 'Hver er Drottinn þinn?', 'Hver er trú þín?' og 'Hver er spámaður þinn?' Hinn réttláti trúaði, styrktur af trú sinni og verkum, svarar af öryggi: 'Allah er Drottinn minn, íslam er trú mín og Múhameð er spámaður minn.' Þá þenst gröf hans undursamlega út, verður rúmgóð og fyllist guðlegu ljósi, angan af himneskum andvara leggur yfir hana og hún verður kyrrlátur garður þar til upprisan kemur. Fyrir illgjarnan, sem getur ekki gefið rétt svör vegna trúleysis eða hræsni, þrengist gröfin hins vegar harkalega að honum, pressar rifin hans saman og fyllist kæfandi myrkri og brennandi hita, og verður þannig kvalafullur forleikur að þeirri meiri pínu sem Helvítiseldurinn býður. Þessi raun grafarinnar undirstrikar hversu tafarlaus ábyrgðin er og hversu mikilvægar kjarnaskoðanir manns og verk eru í íslam.",
+      "keyTerms": [
+        "Sjö himnar",
+        "Barzakh",
+        "Munkar og Nakír",
+        "Pína grafarinnar",
+        "Huggun grafarinnar",
+        "Qiyamah (upprisan)"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvað er 'Barzakh' í trú íslams?",
+          "options": [
+            "Brú yfir Helvíti",
+            "Dauðaengillinn",
+            "Millibilsástandið milli dauða og upprisu",
+            "Paradís fyrir sálir"
+          ],
+          "correctAnswer": "Millibilsástandið milli dauða og upprisu",
+          "explanation": "Í gröfinni hefst Barzakh, millibilsástandið milli dauða og upprisu."
+        },
+        {
+          "id": "islam-q2-2",
+          "type": "multipleChoice",
+          "question": "Hvað gerist við gröf illgjarns manns eftir yfirheyrslu Munkars og Nakírs?",
+          "options": [
+            "Hún þenst út og fyllist ljósi",
+            "Hún verður fallegur garður",
+            "Hún þrengist harkalega og fyllist myrkri og hita",
+            "Hún helst óbreytt"
+          ],
+          "correctAnswer": "Hún þrengist harkalega og fyllist myrkri og hita",
+          "explanation": "Fyrir illgjarnan þrengist gröfin harkalega að honum og fyllist kæfandi myrkri og brennandi hita, sem verður forleikur að þeirri meiri pínu sem Helvítiseldurinn býður."
+        },
+        {
+          "id": "islam-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvað gerist við sálir réttlátra á himnesku ferðalagi þeirra?",
+          "options": [
+            "Þeim er hafnað við hverja himnaríki",
+            "Hlið hverrar himnaríkis opnast fyrirhafnarlaust með kveðjum engla",
+            "Þær verða eftir á jörðinni",
+            "Þær fara samstundis í Helvíti"
+          ],
+          "correctAnswer": "Hlið hverrar himnaríkis opnast fyrirhafnarlaust með kveðjum engla",
+          "explanation": "Fyrir sálir réttlátra, sem prýddar eru hreinleika og góðum verkum, opnast hlið hverrar himnaríkis fyrirhafnarlaust og englar taka á móti þeim með kveðjum og bænum."
+        },
+        {
+          "id": "islam-q2-4",
+          "type": "trueFalse",
+          "question": "Munkar og Nakír eru englar sem verja hina réttlátu í gröfinni.",
+          "correctAnswer": "false",
+          "explanation": "Munkar og Nakír eru ógurlegir englar sem spyrja þriggja spurninga til að ákvarða örlögin þegar í stað."
+        },
+        {
+          "id": "islam-q2-5",
+          "type": "trueFalse",
+          "question": "Hinn látni getur heyrt fótatak syrgjenda sinna þegar þeir ganga burt.",
+          "correctAnswer": "true",
+          "explanation": "Hinn látni, þótt líkami hans sé grafinn, heldur eins konar meðvitund og getur heyrt fótatak syrgjendanna þegar þeir ganga burt."
+        },
+        {
+          "id": "islam-q2-6",
+          "type": "trueFalse",
+          "question": "Sálir illgjarnra eru boðnar velkomnar til himnanna við uppstigninguna.",
+          "correctAnswer": "false",
+          "explanation": "Sálir illgjarnra mæta tafarlausri og muldrandi höfnun: hlið himnanna lokast og þeim er kastað aftur til jarðar."
+        }
+      ]
+    },
+    {
+      "id": "islam-final-hour",
+      "title": "Hin síðasta stund: heimsumbrot og upprisan",
+      "order": 3,
+      "content": "Koma Hinnar síðustu stundar (Yawm al-Qiyamah), upprisudagsins, er boðuð með röð fordæmalausra og heimsumbrotandi tákna, eins og spáð er í íslömskum spádómum. Meðal þessara tákna eru stórkostlegir atburðir á borð við það að sólin rís í vestri, birting Dajjal (andkrists), koma Jesú (Isa) aftur, upphaf Gog og Magóg (Ya'juj og Ma'juj) og koma Imam Mahdi. Endanlegur kveikja Hinnar síðustu stundar er þegar hinn mikli engill Ísrafíl, einn af fjórum erkienglum, þeytir lúðurinn (Sur). Ísrafíl mun blása í lúðurinn tvisvar. Fyrri hljómurinn, skelfilegur og heyrnardeyfandi, veldur því að sérhver lifandi vera, frá mönnum til dýra og engla, deyr samstundis, og þannig lýkur allri sköpuninni. Eftir óþekktan tíma blæs Ísrafíl í lúðurinn í annað sinn, og þá hefst undursamleg upprisan. Á þessari stundu rís mannkynið úr gröfum sínum, nakið og óumskorið, nákvæmlega eins og það var við fæðingu, knúið óstöðvandi löngun til að hraða sér í átt að Sléttu safnaðarins (Yawm al-Hashr). Þetta víðáttumikla, flata svæði, þar sem hvorki er skjól né hæli, verður vettvangur fyrstu samkomu allra sála frá Adam til hins síðasta manns. Sólin, sem áður reis í vestri, sígur niður í aðeins einnar mílu fjarlægð yfir höfðum fólks og hitinn magnast upp í óhugsandi mæli. Fólk verður kaf í eigin svita, og dýpt hans fer eftir uppsafnaðri synd hvers og eins. Réttlátir trúaðir finna hins vegar undursamlegan skugga undir veldishásæti Allah, varðir gegn brennandi hitanum. Biðin á þessari sléttu getur staðið óútreiknanlega lengi, og í sumum frásögnum er hún talin allt að 50.000 ár. Á þeim tíma þjáist mannkynið af ógurlegri angist og kvíða og þráir að uppgjörið hefjist og að spámaðurinn Múhameð (friður sé með honum) beri fram fyrirbæn sína.",
+      "keyTerms": [
+        "Hin síðasta stund (Yawm al-Qiyamah)",
+        "Ísrafíl",
+        "Lúðurinn (Sur)",
+        "Slétta safnaðarins (Yawm al-Hashr)",
+        "Veldishásæti Allah",
+        "Dajjal",
+        "Imam Mahdi",
+        "Gog og Magóg",
+        "Fyrirbæn"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvaða himintákn fer á undan Hinni síðustu stund í íslam?",
+          "options": [
+            "Tunglið verður blátt",
+            "Sólin rís í vestri",
+            "Ný stjarna birtist",
+            "Halastjarna lendir á jörðinni"
+          ],
+          "correctAnswer": "Sólin rís í vestri",
+          "explanation": "Hinni síðustu stund fer á undan táknum á himni, þar á meðal því að sólin rís í vestri."
+        },
+        {
+          "id": "islam-q3-2",
+          "type": "multipleChoice",
+          "question": "Hver þeytir lúðurinn til að hefja Hina síðustu stund og upprisuna?",
+          "options": [
+            "Jíbríl",
+            "Míkaíl",
+            "Asrael",
+            "Ísrafíl"
+          ],
+          "correctAnswer": "Ísrafíl",
+          "explanation": "Ísrafíl þeytir lúðurinn, sem veldur því að öll sköpunin deyr og lifnar síðan aftur."
+        },
+        {
+          "id": "islam-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvernig rísa menn úr gröfum sínum við upprisuna?",
+          "options": [
+            "Fullklæddir í líkklæðum sínum",
+            "Sem andar án líkama",
+            "Naktir og óumskornir, eins og við fæðingu",
+            "Í dýrðlegum líkömum"
+          ],
+          "correctAnswer": "Naktir og óumskornir, eins og við fæðingu",
+          "explanation": "Mannkynið rís úr gröfum sínum, nakið og óumskorið, nákvæmlega eins og það var við fæðingu."
+        },
+        {
+          "id": "islam-q3-4",
+          "type": "trueFalse",
+          "question": "Biðin á Sléttu safnaðarins er stutt fyrir alla.",
+          "correctAnswer": "false",
+          "explanation": "Biðin á Sléttu safnaðarins er löng, en sumar frásagnir hadíþ tala um allt að 50.000 ár."
+        },
+        {
+          "id": "islam-q3-5",
+          "type": "trueFalse",
+          "question": "Réttlátir trúaðir finna skugga undir veldishásæti Allah á Sléttu safnaðarins.",
+          "correctAnswer": "true",
+          "explanation": "Réttlátir trúaðir finna undursamlegan skugga undir veldishásæti Allah, varðir gegn brennandi hitanum."
+        },
+        {
+          "id": "islam-q3-6",
+          "type": "trueFalse",
+          "question": "Dýpt svitans á Sléttu safnaðarins er sú sama hjá öllum.",
+          "correctAnswer": "false",
+          "explanation": "Fólk verður kaf í eigin svita og dýpt hans fer eftir uppsafnaðri synd hvers og eins."
+        }
+      ]
+    },
+    {
+      "id": "islam-judgment",
+      "title": "Dómsdagurinn: uppgjörið og fyrirbænin",
+      "order": 4,
+      "content": "Eftir erfiða biðina á Sléttu safnaðarins hefst Dómsdagurinn (Yawm al-Hisab), dagur nákvæms uppgjörs þar sem sérhver sál er gerð ábyrg fyrir verkum sínum. Ferlið hefst með framlagningu Verkabókarinnar, heildstæðrar skráningar á hverri hugsun, orði og athöfn í jarðlífinu. Réttlátir fá bók sína í hægri hönd, sem er merki um velgengni þeirra og viðurkenningu Allah, en illgjarnir fá hana í vinstri hönd eða bak við bakið, sem táknar fordæmingu þeirra og iðrun. Því næst eru verkin vegin á hinni voldugu Vog (Mizan), guðlegu tæki sem mælir nákvæmlega þyngd góðra og illra verka. Jafnvel þyngd minnsta atóms af góðu eða illu verður tekin til greina. Jafnvægi þessarar vogar ræður endanlegum áfangastað sálarinnar. Í miðju þessa ferlis er hugtakið fyrirbæn (Shafa'ah). Þótt Allah sé æðsti dómarinn mun spámaðurinn Múhameð (friður sé með honum) fá 'mikla fyrirbæn' (Shafa'ah al-Kubra) þennan dag, og hann mun biðja fyrir umma sinni (samfélagi trúaðra) til að flýta fyrir dómnum og biðja um fyrirgefningu synda þeirra. Aðrir spámenn, píslarvottar og réttlátir einstaklingar mega einnig fá leyfi til að biðja fyrir þeim sem þeir þekkja, en aðeins með skýru leyfi Allah. Þessi fyrirbæn er vitnisburður um miskunn Allah og hina háu stöðu spámannsins Múhameðs. Dómsdagurinn er dagur djúps sannleika og réttlætis, þar sem enginn verður órétti beittur og sérhvert verk fær réttláta umbun, áður en för lýkur annaðhvort til eilífrar sælu eða eilífrar pínu.",
+      "keyTerms": [
+        "Dómsdagurinn (Yawm al-Hisab)",
+        "Verkabókin",
+        "Vogin (Mizan)",
+        "Fyrirbæn (Shafa'ah)",
+        "Mikla fyrirbænin (Shafa'ah al-Kubra)",
+        "Umma",
+        "Uppgjörið"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvað er 'Mizan' í trú íslams?",
+          "options": [
+            "Tegund matar í Jannah",
+            "Vogin sem verkin eru vegin á",
+            "Ein af hæðum Helvítis",
+            "Engill"
+          ],
+          "correctAnswer": "Vogin sem verkin eru vegin á",
+          "explanation": "Verkin verða vegin á hinni voldugu Vog (Mizan), guðlegu tæki sem mælir nákvæmlega þyngd góðra og illra verka."
+        },
+        {
+          "id": "islam-q4-2",
+          "type": "multipleChoice",
+          "question": "Hvernig fá réttlátir Verkabók sína á Dómsdegi?",
+          "options": [
+            "Í vinstri hönd",
+            "Bak við bakið",
+            "Í hægri hönd",
+            "Þeir fá enga bók"
+          ],
+          "correctAnswer": "Í hægri hönd",
+          "explanation": "Réttlátir fá bók sína í hægri hönd, sem er merki um velgengni þeirra og viðurkenningu Allah."
+        },
+        {
+          "id": "islam-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvað er 'mikla fyrirbænin' (Shafa'ah al-Kubra)?",
+          "options": [
+            "Tegund bæna",
+            "Fyrirbæn spámannsins Múhameðs fyrir samfélag sitt",
+            "Dómsathöfn",
+            "Himnesk umbun"
+          ],
+          "correctAnswer": "Fyrirbæn spámannsins Múhameðs fyrir samfélag sitt",
+          "explanation": "Spámaðurinn Múhameð (friður sé með honum) fær 'mikla fyrirbæn' til að biðja fyrir umma sinni og flýta fyrir dómnum."
+        },
+        {
+          "id": "islam-q4-4",
+          "type": "trueFalse",
+          "question": "Fyrirbæn er ekki möguleg á Dómsdegi.",
+          "correctAnswer": "false",
+          "explanation": "Spámaðurinn Múhameð fær 'mikla fyrirbæn' (Shafa'ah al-Kubra) þennan dag og biður fyrir umma sinni."
+        },
+        {
+          "id": "islam-q4-5",
+          "type": "trueFalse",
+          "question": "Jafnvel þyngd minnsta atóms af góðu eða illu verður tekin til greina.",
+          "correctAnswer": "true",
+          "explanation": "Jafnvel þyngd minnsta atóms af góðu eða illu verður tekin til greina á Vogini (Mizan)."
+        },
+        {
+          "id": "islam-q4-6",
+          "type": "trueFalse",
+          "question": "Aðeins spámaðurinn Múhameð getur beðið fyrir á Dómsdegi.",
+          "correctAnswer": "false",
+          "explanation": "Aðrir spámenn, píslarvottar og réttlátir einstaklingar mega einnig fá leyfi til að biðja fyrir þeim sem þeir þekkja, en aðeins með skýru leyfi Allah."
+        }
+      ]
+    },
+    {
+      "id": "islam-as-sirat",
+      "title": "As-Sirat: brúin yfir Helvíti og lokayfirferðin",
+      "order": 5,
+      "content": "Eftir dóminn og uppgjörið verða allar sálir, bæði réttlátar og illgjarnar, að takast á við lokaprófið og það hættulegasta: yfirferðina yfir As-Sirat, brú sem spennt er yfir ofninn í Helvíti (Jahannam). Brúin er sögð þynnri en hárþráður og beittari en eggjar sverðs, ógnvekjandi og óskiljanleg leið sem verður að fara til að ná Paradís (Jannah). Það hvernig yfirferðin fer endurspeglar hreinleika trúarinnar og þunga góðra verka. Fyrir réttláta víkkar As-Sirat út fyrir náð og ljós Allah og verður auðveld yfirferðar. Þeir fara yfir með ótrúlegum hraða, sumir eins og eldingar, aðrir eins og sterkir vindar, eins og hraðfara hestar eða jafnvel eins og fugl á flugi. Góðu verk þeirra lýsa leið þeirra og leiða þá örugglega yfir hið ógnvekjandi svæði. Fyrir illgjarna og trúleysingja þrengist brúin hins vegar niður í ómögulega mjótt egg, hún verður svikul og óstöðug. Hræðilegir krókar og klær, sem nefnast Kalaleeb, koma upp að neðan og draga syndara niður í hyldýpi Helvítis. Jafnvel sumir trúaðir, hlaðnir smásyndum, geta hrasað eða fallið og gengið í gegnum tímabil hreinsunar í Helvíti áður en þeir eru loks frelsaðir með miskunn Allah eða fyrirbæn spámannsins Múhameðs. Í gegnum þessa skelfilegu raun stendur spámaðurinn Múhameð (friður sé með honum) við hinn enda brúarinnar í innilegri bæn og kallar: 'Umma mín! Umma mín!' (samfélag mitt! samfélag mitt!), og vakir yfir fylgjendum sínum þegar þeir reyna yfirferðina. Það er vitnisburður um djúpa umhyggju hans og samúð með fylgjendum sínum. Þessi yfirferð er lokasían sem tryggir að aðeins þeir sem eru sannarlega ætlaðir eilífri sælu komist að hliðum Jannah.",
+      "keyTerms": [
+        "As-Sirat",
+        "Brúin yfir Helvíti",
+        "Spámaðurinn Múhameð",
+        "Umma",
+        "Kalaleeb",
+        "Jannah",
+        "Jahannam"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvað gerist við brú As-Sirat fyrir illgjarna?",
+          "options": [
+            "Hún víkkar út",
+            "Hún hverfur",
+            "Hún þrengist niður í egg sverðs",
+            "Hún verður mjúk leið"
+          ],
+          "correctAnswer": "Hún þrengist niður í egg sverðs",
+          "explanation": "Fyrir illgjarna þrengist brú As-Sirat niður í egg sverðs."
+        },
+        {
+          "id": "islam-q5-2",
+          "type": "multipleChoice",
+          "question": "Hvernig fara réttlátir yfir As-Sirat?",
+          "options": [
+            "Hægt og með miklum erfiðismunum",
+            "Þeir eru bornir yfir af englum",
+            "Með ótrúlegum hraða, eins og eldingar eða vindur",
+            "Þeir fara ekki yfir hana"
+          ],
+          "correctAnswer": "Með ótrúlegum hraða, eins og eldingar eða vindur",
+          "explanation": "Fyrir réttláta víkkar As-Sirat út og þeir fara yfir með ótrúlegum hraða, sumir eins og eldingar, aðrir eins og sterkir vindar."
+        },
+        {
+          "id": "islam-q5-3",
+          "type": "multipleChoice",
+          "question": "Hvað eru 'Kalaleeb' á As-Sirat?",
+          "options": [
+            "Leiðarljós",
+            "Verndarenglar",
+            "Hræðilegir krókar sem draga syndara niður í Helvíti",
+            "Þrep til að klífa"
+          ],
+          "correctAnswer": "Hræðilegir krókar sem draga syndara niður í Helvíti",
+          "explanation": "Hræðilegir krókar og klær, sem nefnast Kalaleeb, koma upp að neðan og draga syndara niður í hyldýpi Helvítis."
+        },
+        {
+          "id": "islam-q5-4",
+          "type": "trueFalse",
+          "question": "Spámaðurinn Múhameð hrópar fyrir hina illgjörnu þegar þeir fara yfir As-Sirat.",
+          "correctAnswer": "false",
+          "explanation": "Spámaðurinn Múhameð stendur við brúna, hrópar 'Umma mín! Umma mín!' og vakir yfir fylgjendum sínum (trúuðum) þegar þeir reyna yfirferðina."
+        },
+        {
+          "id": "islam-q5-5",
+          "type": "trueFalse",
+          "question": "As-Sirat er sögð þynnri en hárþráður og beittari en sverð.",
+          "correctAnswer": "true",
+          "explanation": "Brúin er sögð þynnri en hárþráður og beittari en egg sverðs, ógnvekjandi og óskiljanleg leið."
+        },
+        {
+          "id": "islam-q5-6",
+          "type": "trueFalse",
+          "question": "Allar sálir verða að fara yfir As-Sirat, bæði réttlátar og illgjarnar.",
+          "correctAnswer": "true",
+          "explanation": "Eftir dóminn og uppgjörið verða allar sálir, bæði réttlátar og illgjarnar, að takast á við yfirferðina yfir As-Sirat."
+        }
+      ]
+    },
+    {
+      "id": "islam-jannah-jahannam",
+      "title": "Jannah og Jahannam: eilífir bústaðir umbunar og refsingar",
+      "order": 6,
+      "content": "Þegar sálin hefur komist yfir As-Sirat gengur hún inn í eilífa bústaði sína: annaðhvort Jannah (Paradís) fyrir réttláta eða Jahannam (Helvíti) fyrir illgjarna. Jannah, hin æðsta umbun trúaðra, er heimur ólýsanlegrar sælu og takmarkalausrar fegurðar sem opnast í átta dýrðlegum stigum, og hvert þeirra er stórfenglegra og víðfeðmara en það síðasta. Æðsta stigið er Firdaws, sem er ætlað þeim guðræknustu. Í Jannah renna ár af hreinu vatni, ljúffeng mjólk, víni sem veldur ekki ölvun og hreinu hunangi, og þau renna undir íburðarmiklum höllum úr gulli, silfri, perlum og dýrmætum steinum. Trúaðir fá ómetanlegar umbunir, þar á meðal eilífa æsku, klæði úr silki og brókaði og óteljandi blessanir. Þeim þjóna húrí, fagrir félagar sem skapaðir eru sérstaklega fyrir Paradís, og ghilman (ungir þjónar). Æðsta umbunin í Jannah er þó hafin yfir allar líkamlegar nautnir: það er sælusýnin, óviðjafnanleg gleði þess að horfa beint á dýrðlegt andlit Allah, laus við hvers kyns slæðu eða hindrun. Þessi sýn er sögð svo upphafin að allar aðrar unaðssemdir Paradísar blikna í samanburði. Jahannam, eilífi bústaður refsingarinnar, er aftur á móti ógnvekjandi heimur mikillar þjáningar, sem liggur niður í gegnum sjö aðskilin hlið eða stig, og hvert þeirra er ætlað ákveðnum flokkum synda. Eldar hennar brenna sjötíu sinnum heitari en nokkur jarðneskur eldur, eins konar brennandi ofn sem er ætlaður til hreinsunar eða refsingar. Hinir fordæmdu klæðast fötum úr fljótandi tjöru eða bráðnu kopar sem loða við húð þeirra. Húð þeirra brennur stöðugt af en endurnýjast undursamlega samstundis, og þannig heldur þjáningin endalaust áfram. Þeim er gert að éta af Zaqqúm-trénu, þyrnóttu og beisku tré sem ber ávexti eins og bráðinn messing og sýður í kviði þeirra líkt og olía. Drykkur þeirra er sjóðandi heitt vatn (Hamím) og gröftur (Gasaq), sem rífur innyfli þeirra. Þrátt fyrir kvalir sínar fá þeir ekki lausn dauðans; beiðnir þeirra um tortímingu eru svaraðar með hinni kuldalegu guðlegu yfirlýsingu: 'Þú munt hvorki deyja né lifa.' Þessi eilífa pína er bein afleiðing af vantrú þeirra, uppreisn og óiðrandi syndum í jarðlífinu, og hún þjónar bæði sem öflug fæling og birtingarmynd guðlegs réttlætis.",
+      "keyTerms": [
+        "Jannah",
+        "Jahannam",
+        "Sælusýnin",
+        "Húrí",
+        "Zaqqúm",
+        "Firdaws",
+        "Hamím",
+        "Gasaq",
+        "Eilíf umbun",
+        "Eilíf refsing"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "islam-q6-1",
+          "type": "multipleChoice",
+          "question": "Hvað er talið mesta umbunin í Jannah?",
+          "options": [
+            "Hallir úr gulli og silfri",
+            "Ár af mjólk og hunangi",
+            "Sjötíu og tvær húrí",
+            "Að horfa á andlit Allah"
+          ],
+          "correctAnswer": "Að horfa á andlit Allah",
+          "explanation": "Mesta umbunin er enn sælusýnin, það að horfa á andlit Allah."
+        },
+        {
+          "id": "islam-q6-2",
+          "type": "multipleChoice",
+          "question": "Í hve mörgum stigum opnast Jannah?",
+          "options": [
+            "Fimm",
+            "Sjö",
+            "Átta",
+            "Tíu"
+          ],
+          "correctAnswer": "Átta",
+          "explanation": "Jannah opnast í átta stigum."
+        },
+        {
+          "id": "islam-q6-3",
+          "type": "multipleChoice",
+          "question": "Hvað er Zaqqúm-tréð sem finnst í Jahannam?",
+          "options": [
+            "Tré með sætum ávöxtum",
+            "Þyrnótt og beiskt tré sem ber ávexti eins og bráðinn messing",
+            "Tré sem veitir skugga",
+            "Tré sem uppfyllir óskir"
+          ],
+          "correctAnswer": "Þyrnótt og beiskt tré sem ber ávexti eins og bráðinn messing",
+          "explanation": "Þeim er gert að éta af Zaqqúm-trénu, þyrnóttu og beisku tré sem ber ávexti eins og bráðinn messing og sýður í kviði þeirra líkt og olía."
+        },
+        {
+          "id": "islam-q6-4",
+          "type": "trueFalse",
+          "question": "Í Jahannam endurnýjast húð hinna fordæmdu ekki, þannig að þjáningin lýkur fljótt.",
+          "correctAnswer": "false",
+          "explanation": "Í Jahannam endurnýjast húð hinna fordæmdu eftir brunann, og þannig verður þjáningin eilíf."
+        },
+        {
+          "id": "islam-q6-5",
+          "type": "trueFalse",
+          "question": "Æðsta stig Jannah nefnist Firdaws.",
+          "correctAnswer": "true",
+          "explanation": "Æðsta stigið er Firdaws, sem er ætlað þeim guðræknustu."
+        },
+        {
+          "id": "islam-q6-6",
+          "type": "trueFalse",
+          "question": "Hinum fordæmdu í Jahannam er veitt lausn dauðans.",
+          "correctAnswer": "false",
+          "explanation": "Þrátt fyrir kvalir sínar fá þeir ekki lausn dauðans; beiðnir þeirra um tortímingu eru svaraðar með yfirlýsingunni: 'Þú munt hvorki deyja né lifa.'"
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "islam-mastery",
+    "title": "Íslam: lokapróf",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "islam-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hverjir eru Munkar og Nakír?",
+        "options": [
+          "Englar sem leiða sálir til Jannah",
+          "Englar sem spyrja hinn látna í gröfinni",
+          "Englar sem gæta hliða Helvítis",
+          "Englar sem afhenda umbunir í Paradís"
+        ],
+        "correctAnswer": "Englar sem spyrja hinn látna í gröfinni",
+        "explanation": "Munkar og Nakír eru ógurlegir englar sem koma í gröfina til að spyrja hinn látna."
+      },
+      {
+        "id": "islam-mt-q2",
+        "type": "trueFalse",
+        "question": "Yfirferðin yfir As-Sirat er auðveld fyrir alla.",
+        "correctAnswer": "false",
+        "explanation": "Fyrir illgjarna þrengist brúin niður í egg sverðs og krókar draga syndara niður í hyldýpið."
+      },
+      {
+        "id": "islam-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hvað heitir Dauðaengill íslams?",
+        "options": [
+          "Ísrafíl",
+          "Jíbríl",
+          "Asrael",
+          "Míkaíl"
+        ],
+        "correctAnswer": "Asrael",
+        "explanation": "Asrael er Dauðaengillinn í íslamskri hefð."
+      },
+      {
+        "id": "islam-mt-q4",
+        "type": "matching",
+        "question": "Paraðu saman hugtak úr íslam og lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Barzakh",
+            "right": "Skil milli dauða og upprisu"
+          },
+          {
+            "left": "As-Sirat",
+            "right": "Brúin yfir Helvíti"
+          },
+          {
+            "left": "Jannah",
+            "right": "Paradís"
+          },
+          {
+            "left": "Jahannam",
+            "right": "Helvíti"
+          }
+        ],
+        "correctAnswer": [
+          "Barzakh",
+          "Skil milli dauða og upprisu",
+          "As-Sirat",
+          "Brúin yfir Helvíti",
+          "Jannah",
+          "Paradís",
+          "Jahannam",
+          "Helvíti"
+        ],
+        "explanation": "Þetta eru lykilhugtök í heimsslitafræði íslams."
+      },
+      {
+        "id": "islam-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hver þeytir lúðurinn til að hefja Hina síðustu stund og upprisuna?",
+        "options": [
+          "Jíbríl",
+          "Míkaíl",
+          "Asrael",
+          "Ísrafíl"
+        ],
+        "correctAnswer": "Ísrafíl",
+        "explanation": "Ísrafíl þeytir lúðurinn, sem veldur því að öll sköpunin deyr og lifnar síðan aftur."
+      },
+      {
+        "id": "islam-mt-q6",
+        "type": "trueFalse",
+        "question": "Sólin sem rís í vestri er eitt af helstu táknum Hinnar síðustu stundar í íslam.",
+        "correctAnswer": "true",
+        "explanation": "Hinni síðustu stundu fer á undan táknum á himni, þar á meðal því að sólin rís í vestri."
+      },
+      {
+        "id": "islam-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hvað er talið mesta umbunin í Jannah?",
+        "options": [
+          "Hallir úr gulli og silfri",
+          "Ár af mjólk og hunangi",
+          "Sjötíu og tvær húrí",
+          "Að horfa á andlit Allah"
+        ],
+        "correctAnswer": "Að horfa á andlit Allah",
+        "explanation": "Mesta umbunin er enn sælusýnin, það að horfa á andlit Allah."
+      },
+      {
+        "id": "islam-mt-q8",
+        "type": "trueFalse",
+        "question": "Í Jahannam endurnýjast húð hinna fordæmdu ekki, sem veitir skjótan endi á þjáningunni.",
+        "correctAnswer": "false",
+        "explanation": "Í Jahannam endurnýjast húð hinna fordæmdu eftir brunann, og þannig verður þjáningin eilíf."
+      },
+      {
+        "id": "islam-mt-q9",
+        "type": "multipleChoice",
+        "question": "Hvernig fá réttlátir Verkabók sína á Dómsdegi?",
+        "options": [
+          "Í vinstri hönd",
+          "Bak við bakið",
+          "Í hægri hönd",
+          "Þeir fá enga bók"
+        ],
+        "correctAnswer": "Í hægri hönd",
+        "explanation": "Réttlátir fá bók sína í hægri hönd, sem er merki um velgengni þeirra og viðurkenningu Allah."
+      },
+      {
+        "id": "islam-mt-q10",
+        "type": "multipleChoice",
+        "question": "Hvað heitir þyrnótta og beiska tréð sem hinir fordæmdu í Jahannam éta ávexti af?",
+        "options": [
+          "Sidr",
+          "Zaqqúm",
+          "Túba",
+          "Lótustré"
+        ],
+        "correctAnswer": "Zaqqúm",
+        "explanation": "Þeim er gert að éta af Zaqqúm-trénu, þyrnóttu og beisku tré sem ber ávexti eins og bráðinn messing og sýður í kviði þeirra líkt og olía."
+      }
+    ]
+  }
+}

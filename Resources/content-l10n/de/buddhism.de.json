@@ -1,0 +1,645 @@
+{
+  "id": "buddhism",
+  "name": "Buddhismus",
+  "description": "Entdecke die Mechanik von Leid und Befreiung im Buddhismus, mit Schwerpunkt auf dem Kreislauf des Samsara, der Auflösung der Elemente, den Sechs Daseinsbereichen, dem Bardo und dem letzten Ziel, dem Nirwana.",
+  "icon": "dharma_wheel",
+  "color": "#FF8C00",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "buddhism-intro",
+      "title": "Buddhismus: Die Architektur des Leidens und die Auflösung der Elemente",
+      "order": 1,
+      "content": "Der Buddhismus stellt im Unterschied zu vielen anderen spirituellen Traditionen nicht einen kosmischen Schöpfer oder ein einziges Gericht in den Mittelpunkt, sondern die verzweigte Mechanik des Leidens (Dukkha) und den Weg zur Befreiung (Nirwana). Der Tod ist in diesem Rahmen kein letztes Ende, sondern nur ein weiterer tiefgreifender Übergang im anfangslosen Umherirren durch das Samsara, den unaufhörlichen Kreislauf von Dasein, Wiedergeburt und erneutem Sterben. Angetrieben wird dieser Kreislauf von Begierde, Abneigung und Unwissenheit, die die Wesen an verschiedene Daseinsbereiche binden. Der Buddha beschrieb den Augenblick des Sterbens mit bemerkenswerter klinischer Präzision und schilderte die gestufte Auflösung der Elemente, aus denen ein lebendes Wesen besteht. Zuerst löst sich das Element 'Erde' (Festigkeit, körperliche Funktionen) in 'Wasser' (Flüssigkeit, Feuchtigkeit) auf, was Empfindungen des Sinkens oder Zerdrücktwerdens hervorruft. Dann löst sich das 'Wasser' in 'Feuer' (Wärme, Stoffwechsel) auf, was zum Verlust der Körperwärme führt und dazu, dass Durst und Hunger nicht mehr wahrgenommen werden. Danach löst sich das 'Feuer' in 'Luft' (Bewegung, Atem) auf, was zum Aussetzen des Atems und zu starken Winden oder innerer Unruhe führt. Anschließend löst sich die 'Luft' im 'Bewusstsein' (sinnliche Wahrnehmung) auf, wodurch äußere und innere Empfindungen verblassen. Zuletzt löst sich das 'Bewusstsein' selbst im 'Raum' auf und mündet in ein tiefes, unermessliches Leuchten. Jede Stufe bringt bestimmte innere und äußere Visionen und Erfahrungen mit sich und bietet denen, die sich durch Meditation und Verständnis vorbereitet haben, eine letzte Gelegenheit zu Einsicht und Befreiung. Diese genaue Zerlegung des Sterbeprozesses unterstreicht die Vergänglichkeit aller zusammengesetzten Erscheinungen und die fortlaufende, karmisch getriebene Natur des Daseins im Samsara.",
+      "keyTerms": [
+        "Samsara",
+        "Nirwana",
+        "Auflösung der Elemente",
+        "Dukkha",
+        "Vergänglichkeit",
+        "Karma"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q1-1",
+          "type": "multipleChoice",
+          "question": "Was markiert der Tod im Buddhismus vor allem?",
+          "options": [
+            "Das Ende der Existenz",
+            "Den Beginn ewiger Seligkeit",
+            "Einen weiteren Übergang im Samsara",
+            "Einen direkten Weg zum Nirwana"
+          ],
+          "correctAnswer": "Einen weiteren Übergang im Samsara",
+          "explanation": "Der Tod markiert lediglich einen weiteren Übergang im anfangslosen Umherirren durch das Samsara."
+        },
+        {
+          "id": "buddhism-q1-2",
+          "type": "trueFalse",
+          "question": "Der Buddha hat den Augenblick des Sterbens nicht im Detail beschrieben.",
+          "correctAnswer": "false",
+          "explanation": "Der Buddha beschrieb den Augenblick des Sterbens mit klinischer Präzision und schilderte die Auflösung der Elemente."
+        },
+        {
+          "id": "buddhism-q1-3",
+          "type": "multipleChoice",
+          "question": "Welches Element löst sich im Sterbeprozess nach buddhistischer Lehre zuerst auf?",
+          "options": [
+            "Wasser",
+            "Feuer",
+            "Erde",
+            "Luft"
+          ],
+          "correctAnswer": "Erde",
+          "explanation": "Das Element 'Erde' (Festigkeit, körperliche Funktionen) löst sich zuerst in 'Wasser' auf."
+        },
+        {
+          "id": "buddhism-q1-4",
+          "type": "trueFalse",
+          "question": "Samsara bezeichnet den unaufhörlichen Kreislauf von Dasein, Wiedergeburt und erneutem Sterben.",
+          "correctAnswer": "true",
+          "explanation": "Dieser Kreislauf wird von Begierde, Abneigung und Unwissenheit angetrieben, die die Wesen an verschiedene Daseinsbereiche binden."
+        },
+        {
+          "id": "buddhism-q1-5",
+          "type": "multipleChoice",
+          "question": "Was treibt den Kreislauf des Samsara nach dem Buddhismus an?",
+          "options": [
+            "Göttlicher Wille",
+            "Zufall",
+            "Begierde, Abneigung und Unwissenheit",
+            "Das Naturgesetz allein"
+          ],
+          "correctAnswer": "Begierde, Abneigung und Unwissenheit",
+          "explanation": "Dieser Kreislauf wird von Begierde, Abneigung und Unwissenheit angetrieben, die die Wesen an verschiedene Daseinsbereiche binden."
+        },
+        {
+          "id": "buddhism-q1-6",
+          "type": "trueFalse",
+          "question": "Das Bewusstsein löst sich als letzte Stufe des Sterbeprozesses im Raum auf.",
+          "correctAnswer": "true",
+          "explanation": "Zuletzt löst sich das 'Bewusstsein' selbst im 'Raum' auf und mündet in ein tiefes, unermessliches Leuchten."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-god-asura",
+      "title": "Die Götter- und Asura-Welten: Vergnügen, Konflikt und Vergänglichkeit",
+      "order": 2,
+      "content": "Die Sechs Daseinsbereiche (oder Wiedergeburtsbereiche), die alle Möglichkeiten innerhalb des Samsara umfassen, sind nicht nur wörtlich zu verstehende Orte, sondern auch eng mit Bewusstseinszuständen und karmischen Prägungen verbunden. Die Götterwelten (Devaloka) schimmern von unvorstellbarem Vergnügen und grenzenlosem Komfort. Dort leben Wesen, die Devas heißen, unvorstellbar lange, manche Millionen von Jahren. Sie bewohnen feinstoffliche Körper aus reinem Licht, und jeder Wunsch scheint mühelos erfüllt. Sie besitzen gewaltige Macht, wohnen in prächtigen himmlischen Palästen und erleben dauerhafte Freude und sinnliche Genüsse. Doch gerade dieser Komfort stellt ein tiefgreifendes geistiges Hindernis dar: Geistiger Fortschritt, etwa das Üben des Dharma oder das Kultivieren von Weisheit, ist in einem Zustand ohne Leid und ohne Dringlichkeit äußerst schwierig, wenn nicht unmöglich. Die Devas, in ihren Freuden versunken, vergessen oft die Vergänglichkeit ihres Daseins. Wenn sich ihr gewaltiger Vorrat an positivem Karma schließlich erschöpft, erleben sie einen verheerenden 'Sturz'. Sie erkennen das bevorstehende Ende ihrer seligen Existenz, was oft großen Kummer und in der Folge eine Wiedergeburt in niederen Bereichen nach sich zieht, bedingt durch ihr Anhaften und ihre Bindung. Die Asura-Welten werden von den Asuras bewohnt, mächtigen Halbgöttern, die nahezu göttliche Stärke und Langlebigkeit besitzen und oft in prächtigen Städten leben. Doch sie sind unablässig von maßloser Eifersucht, Neid und Stolz verzehrt. Ihr Bereich ist von ständigem Streit und endlosem Krieg gegen die Devas gekennzeichnet, die sie beneiden. Trotz ihrer Macht verschwenden die Asuras ihre großartigen Kräfte in unaufhörlichem Konflikt und Unzufriedenheit und finden niemals wahren Frieden oder Zufriedenheit. Die Wiedergeburt in der Asura-Welt ist in der Regel die Folge vergangener Handlungen, die von intensivem Konkurrenzdenken, Eifersucht, Überheblichkeit und dem Wunsch, andere zu beherrschen, angetrieben waren. Sowohl die Götter- als auch die Asura-Welten sind trotz ihrer scheinbaren Pracht oder Macht letztlich vergängliche Stationen innerhalb des Samsara und bieten keine dauerhafte Befreiung vom Leid.",
+      "keyTerms": [
+        "Sechs Daseinsbereiche",
+        "Götterwelt (Devaloka)",
+        "Devas",
+        "Asuras",
+        "Erschöpfung des Karmas",
+        "Vergänglichkeit",
+        "Eifersucht",
+        "Stolz"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q2-1",
+          "type": "multipleChoice",
+          "question": "Warum ist geistiger Fortschritt in den Götterwelten schwierig?",
+          "options": [
+            "Zu viel Leid",
+            "Zu viel Komfort",
+            "Mangel an Begierde",
+            "Mangel an Wissen"
+          ],
+          "correctAnswer": "Zu viel Komfort",
+          "explanation": "Geistiger Fortschritt erweist sich in den Götterwelten angesichts des vielen Komforts als unmöglich."
+        },
+        {
+          "id": "buddhism-q2-2",
+          "type": "trueFalse",
+          "question": "Asuras sind für ihre friedfertige und kooperative Art bekannt.",
+          "correctAnswer": "false",
+          "explanation": "Asuras brennen vor Eifersucht und führen einen ewigen Krieg gegen die Götter."
+        },
+        {
+          "id": "buddhism-q2-3",
+          "type": "multipleChoice",
+          "question": "Was geschieht mit den Devas, wenn ihr positives Karma erschöpft ist?",
+          "options": [
+            "Sie erlangen das Nirwana",
+            "Sie werden zu Asuras",
+            "Sie erleben einen verheerenden Sturz und eine Wiedergeburt in niederen Bereichen",
+            "Sie bleiben für immer in den Götterwelten"
+          ],
+          "correctAnswer": "Sie erleben einen verheerenden Sturz und eine Wiedergeburt in niederen Bereichen",
+          "explanation": "Wenn sich ihr gewaltiger Vorrat an positivem Karma erschöpft, erleben sie einen verheerenden 'Sturz', der oft großen Kummer und eine Wiedergeburt in niederen Bereichen nach sich zieht, bedingt durch ihr Anhaften und ihre Bindung."
+        },
+        {
+          "id": "buddhism-q2-4",
+          "type": "trueFalse",
+          "question": "Devas können in himmlischen Palästen Millionen von Jahren leben.",
+          "correctAnswer": "true",
+          "explanation": "Dort leben Wesen, die Devas heißen, unvorstellbar lange, manche Millionen von Jahren, in feinstofflichen Körpern aus reinem Licht."
+        },
+        {
+          "id": "buddhism-q2-5",
+          "type": "multipleChoice",
+          "question": "Was kennzeichnet vor allem den Asura-Bereich?",
+          "options": [
+            "Vollkommener Frieden und Zufriedenheit",
+            "Ständiger Streit und endloser Krieg",
+            "Tiefe Meditation und Weisheit",
+            "Extreme Armut und Hunger"
+          ],
+          "correctAnswer": "Ständiger Streit und endloser Krieg",
+          "explanation": "Ihr Bereich ist von ständigem Streit und endlosem Krieg gegen die Devas gekennzeichnet, die sie beneiden."
+        },
+        {
+          "id": "buddhism-q2-6",
+          "type": "trueFalse",
+          "question": "Sowohl die Götter- als auch die Asura-Welten bieten eine dauerhafte Befreiung vom Leid.",
+          "correctAnswer": "false",
+          "explanation": "Beide sind trotz ihrer scheinbaren Pracht oder Macht letztlich vergängliche Stationen innerhalb des Samsara und bieten keine dauerhafte Befreiung vom Leid."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-human-animal",
+      "title": "Die Menschen- und Tierwelt: Chance und Hindernis",
+      "order": 3,
+      "content": "Die Menschenwelt (Manusya Loka) gilt als einzigartig kostbar und für die geistige Entwicklung innerhalb des Kreislaufs des Samsara besonders geeignet. Sie ist der einzige Bereich, in dem Erleuchtung (Bodhi) und letztlich das Nirwana wirklich erreichbar sind. Der Grund liegt im feinen und entscheidenden Gleichgewicht von Leid und Glück, das das menschliche Dasein bietet. Anders als in den Extremen der Götterwelten, wo der Komfort geistiges Suchen überflüssig macht, oder in den niederen Bereichen, wo das Leid für konzentrierte Praxis zu überwältigend ist, gibt der menschliche Zustand gerade so viel Leid, dass es die Suche nach Befreiung antreibt, und genug Freiheit und Verstand, um sie zu verfolgen. Deshalb wird eine 'kostbare menschliche Geburt' oft mit einem seltenen Juwel verglichen, einer flüchtigen Gelegenheit, die man nicht verschwenden sollte. Sie ist der ideale Boden, um die Vier Edlen Wahrheiten zu verstehen und den Achtfachen Pfad zu üben. Die Wiedergeburt in der Menschenwelt ist das Ergebnis eines Gleichgewichts von heilsamem und unheilsamem Karma, verbunden mit dem Streben nach künftigem menschlichem Dasein. Die Tierwelt (Tiryak Yoni) ist durch ein Bewusstsein gekennzeichnet, das überwiegend von Unwissenheit, Instinkt und einer durchdringenden Unfähigkeit getrübt ist, den Dharma zu verstehen oder zu üben. Tiere erleiden unermessliches Leid durch Raubtiere, Ausbeutung durch Menschen und ständige Angst. Ihr Dasein wird weitgehend von urtümlichen Trieben wie Hunger, Überleben und Fortpflanzung bestimmt, sodass wenig Raum für geistige Betrachtung oder ethische Unterscheidung bleibt. Tibetische buddhistische Texte geben ausführliche Schilderungen spezifischer karmischer Ursachen, die zur Wiedergeburt im Tierreich führen können. Schwere sexuelle Verfehlungen, besonders Ehebruch oder Ausbeutung, sollen etwa zur Wiedergeburt als Würmer, Insekten oder Vögel führen. Diebstahl kann dazu führen, als Haustier wiedergeboren zu werden, das dauerhaft zur Arbeit oder zum Verzehr ausgebeutet wird. Töten kann zur Wiedergeburt als Beutetier führen, das ständig gejagt wird. Diese Schilderungen machen den direkten, ursächlichen Zusammenhang zwischen Handlungen (Karma) und den daraus folgenden Daseinszuständen deutlich und betonen die Dringlichkeit ethischen Handelns in der Menschenwelt, um solche unglücklichen Wiedergeburten zu vermeiden.",
+      "keyTerms": [
+        "Menschenwelt",
+        "Erleuchtung (Bodhi)",
+        "Kostbare menschliche Geburt",
+        "Tierwelt",
+        "Dharma",
+        "Vier Edle Wahrheiten",
+        "Achtfacher Pfad",
+        "Karmische Ursachen"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q3-1",
+          "type": "multipleChoice",
+          "question": "Welcher Daseinsbereich gilt im Buddhismus als optimal für geistige Entwicklung und Erleuchtung?",
+          "options": [
+            "Götterwelt",
+            "Tierwelt",
+            "Menschenwelt",
+            "Höllenwelt"
+          ],
+          "correctAnswer": "Menschenwelt",
+          "explanation": "Die Menschenwelt hält Leid und Glück optimal im Gleichgewicht, sodass Erleuchtung dort möglich ist."
+        },
+        {
+          "id": "buddhism-q3-2",
+          "type": "trueFalse",
+          "question": "Tiere in der Tierwelt sind fähig, den Dharma zu verstehen.",
+          "correctAnswer": "false",
+          "explanation": "Tiere erleben ein Bewusstsein, das von Unwissenheit getrübt ist, und können den Dharma nicht verstehen."
+        },
+        {
+          "id": "buddhism-q3-3",
+          "type": "multipleChoice",
+          "question": "Warum gilt die menschliche Geburt im Buddhismus als 'kostbar'?",
+          "options": [
+            "Menschen haben die längste Lebensdauer",
+            "Menschen sind die mächtigsten Wesen",
+            "Sie bietet das ideale Gleichgewicht für geistige Befreiung",
+            "Menschen erleben kein Leid"
+          ],
+          "correctAnswer": "Sie bietet das ideale Gleichgewicht für geistige Befreiung",
+          "explanation": "Das menschliche Dasein bietet ein feines und entscheidendes Gleichgewicht von Leid und Glück und ist der einzige Bereich, in dem Erleuchtung möglich ist."
+        },
+        {
+          "id": "buddhism-q3-4",
+          "type": "trueFalse",
+          "question": "Eine 'kostbare menschliche Geburt' ist häufig und leicht zu erlangen.",
+          "correctAnswer": "false",
+          "explanation": "Eine 'kostbare menschliche Geburt' wird oft mit einem seltenen Juwel verglichen, einer flüchtigen Gelegenheit, die man nicht verschwenden sollte."
+        },
+        {
+          "id": "buddhism-q3-5",
+          "type": "multipleChoice",
+          "question": "Was kann nach tibetischen Texten zur Wiedergeburt als Haustier führen?",
+          "options": [
+            "Meditationspraxis",
+            "Diebstahl bei anderen",
+            "Wohltätige Taten",
+            "Das Streben nach Weisheit"
+          ],
+          "correctAnswer": "Diebstahl bei anderen",
+          "explanation": "Diebstahl kann dazu führen, als Haustier wiedergeboren zu werden, das dauerhaft zur Arbeit oder zum Verzehr ausgebeutet wird."
+        },
+        {
+          "id": "buddhism-q3-6",
+          "type": "trueFalse",
+          "question": "Die Tierwelt ist vor allem durch ein Bewusstsein geprägt, das von Instinkt und Urtrieben bestimmt wird.",
+          "correctAnswer": "true",
+          "explanation": "Ihr Dasein wird weitgehend von urtümlichen Trieben wie Hunger, Überleben und Fortpflanzung bestimmt, sodass wenig Raum für geistige Betrachtung bleibt."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-hungry-ghosts",
+      "title": "Die Welt der Hungergeister: Ewige Gier und Mangel",
+      "order": 4,
+      "content": "Die Welt der Hungergeister (Preta Loka) ist ein besonders erschütternder und bedrückender Zustand innerhalb des Samsara, der von unstillbarer Gier und dauerhaftem Mangel gekennzeichnet ist. Die Hungergeister (Pretas) leben in einer Zwielichtwelt, die sich oft mit unserer Menschenwelt überschneiden soll. Sie bleiben unsichtbar, sind aber stets gegenwärtig. Ihre auffälligsten körperlichen Merkmale sind nadeldünne Hälse, oft so eng wie das Öhr einer Nadel, und bergegroße Bäuche, ständig geschwollen und doch leer. Diese körperliche Fehlbildung verkörpert ihren inneren Zustand vollkommen: ein unlöschbarer Hunger und Durst, der sich nie stillen lässt, egal wie viel sie zu sich nehmen. Sie mögen Nahrung oder Wasser finden, doch oft verwandelt es sich beim Erreichen ihres Mundes in Feuer, Eiter oder andere abstoßende Stoffe, oder es zieht einfach durch ihre winzigen Hälse, ohne Nahrung zu schenken. Das Leid der Pretas ist heftig: Sie werden von ständig nagendem Hunger, extremem Durst, Erschöpfung durch das endlose Suchen nach Nahrung sowie von tiefer Frustration und Verzweiflung gequält. Sie können zudem unter rauen Elementen und extremen Temperaturen leiden. Die Wiedergeburt in der Welt der Hungergeister ist vor allem das Ergebnis von Handlungen, die in früheren Leben aus extremer Gier, Geiz, Knauserigkeit und Horten entsprangen. Wer sich übermäßig an seinen Besitz klammerte, anderen nichts abgeben wollte oder andere zum materiellen Vorteil ausnutzte, findet sich oft in diesem Bereich wieder und erlebt genau den Mangel, den er anderen zugefügt oder gefürchtet hatte. Zum Beispiel sind die Verweigerung von Almosen, das Horten von Gütern oder das Manipulieren anderer zum persönlichen Gewinn karmische Ursachen, die zu diesem qualvollen Zustand führen. Dieser Bereich veranschaulicht eindringlich das buddhistische Prinzip, dass unheilsame Geisteszustände und Handlungen sich unmittelbar als entsprechende Leidenszustände in künftigen Existenzen zeigen.",
+      "keyTerms": [
+        "Hungergeister (Pretas)",
+        "Pretaloka",
+        "Unstillbare Gier",
+        "Dauerhafter Mangel",
+        "Gier",
+        "Geiz",
+        "Horten",
+        "Karmische Ursache"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q4-1",
+          "type": "multipleChoice",
+          "question": "Was ist ein wesentliches Merkmal eines Hungergeistes?",
+          "options": [
+            "Vollkommene Weisheit",
+            "Ewige Freude",
+            "Nadeldünne Hälse und bergegroße Bäuche",
+            "Außergewöhnliche Stärke"
+          ],
+          "correctAnswer": "Nadeldünne Hälse und bergegroße Bäuche",
+          "explanation": "Hungergeister werden mit nadeldünnen Hälsen und bergegroßen Bäuchen beschrieben, ständig ausgehungert."
+        },
+        {
+          "id": "buddhism-q4-2",
+          "type": "multipleChoice",
+          "question": "Was ist die wichtigste karmische Ursache für die Wiedergeburt in der Welt der Hungergeister?",
+          "options": [
+            "Außergewöhnliche Großzügigkeit",
+            "Extreme Gier und Geiz",
+            "Gute Taten",
+            "Das Streben nach Erleuchtung"
+          ],
+          "correctAnswer": "Extreme Gier und Geiz",
+          "explanation": "Die Wiedergeburt in der Welt der Hungergeister ist vor allem das Ergebnis extremer Gier, Geiz, Knauserigkeit und Hortens in früheren Leben."
+        },
+        {
+          "id": "buddhism-q4-3",
+          "type": "trueFalse",
+          "question": "Hungergeister können ihren Hunger und Durst leicht stillen.",
+          "correctAnswer": "false",
+          "explanation": "Nahrung oder Wasser verwandelt sich oft beim Erreichen ihres Mundes in Feuer, Eiter oder andere abstoßende Stoffe, oder zieht ungenährt durch ihre winzigen Hälse."
+        },
+        {
+          "id": "buddhism-q4-4",
+          "type": "trueFalse",
+          "question": "Die Welt der Hungergeister existiert völlig getrennt von der Menschenwelt.",
+          "correctAnswer": "false",
+          "explanation": "Hungergeister (Pretas) leben in einer Zwielichtwelt, die sich oft mit der Menschenwelt überschneiden soll, unsichtbar, aber stets gegenwärtig."
+        },
+        {
+          "id": "buddhism-q4-5",
+          "type": "multipleChoice",
+          "question": "Was kann sich Nahrung beim Erreichen des Mundes eines Hungergeistes verwandeln?",
+          "options": [
+            "Gold und Juwelen",
+            "Süßer Nektar",
+            "Feuer, Eiter oder abstoßende Stoffe",
+            "Reines Wasser"
+          ],
+          "correctAnswer": "Feuer, Eiter oder abstoßende Stoffe",
+          "explanation": "Nahrung oder Wasser verwandelt sich oft in Feuer, Eiter oder andere abstoßende Stoffe, sobald es den Mund erreicht."
+        },
+        {
+          "id": "buddhism-q4-6",
+          "type": "trueFalse",
+          "question": "Die Verweigerung von Almosen in einem früheren Leben kann zur Wiedergeburt als Hungergeist führen.",
+          "correctAnswer": "true",
+          "explanation": "Die Verweigerung von Almosen, das Horten von Gütern oder das Manipulieren anderer zum persönlichen Gewinn sind karmische Ursachen, die zu diesem qualvollen Zustand führen."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-hell",
+      "title": "Die Höllenwelten: Intensives Leid und karmische Läuterung",
+      "order": 5,
+      "content": "Die Höllenwelten (Naraka Loka) sind die untersten und qualvollsten Daseinszustände innerhalb des Samsara, gekennzeichnet durch intensives und lang anhaltendes Leid. Sie sind im abrahamitischen Sinn keine Orte ewiger Verdammnis, sondern Zustände, in denen Wesen die volle Reifung äußerst negativen Karmas erfahren, bis diese karmische Schuld abgetragen ist. Die Dauer kann Äonen betragen, ist aber letztlich endlich. Die buddhistische Kosmologie beschreibt verschiedene Arten von Höllen ausführlich, vor allem acht Heiße Höllen und acht Kalte Höllen, dazu zahlreiche Randhöllen. Die Acht Heißen Höllen fügen Leid durch extreme Hitze und Feuer zu: 1. **Sanjiva (Wiederbelebungshölle):** Die Wesen werden ständig getötet und wiederbelebt, um die Qual immer wieder neu zu erleiden. 2. **Kala Sutra (Schwarze-Faden-Hölle):** Die Körper werden mit schwarzen Linien markiert und entlang dieser zersägt. 3. **Sanghata (Zerquetschungshölle):** Die Wesen werden zwischen Bergen oder eisernen Pressen zerquetscht. 4. **Raurava (Schreihölle):** Die Bewohner stoßen qualvolle Schreie des Schmerzes aus. 5. **Maha Raurava (Große Schreihölle):** Noch heftigeres Schreien und Leiden. 6. **Tapana (Hitzehölle):** Die Wesen werden auf glühende eiserne Pfähle gespießt. 7. **Pratapana (Intensive Hitzehölle):** Noch heißeres Aufspießen. 8. **Avici (Ununterbrochene Hölle):** Die schrecklichste der Heißen Höllen, in der das Leid ständig und ununterbrochen über unvorstellbar lange Zeiträume anhält. Die Acht Kalten Höllen fügen Leid durch extreme Kälte zu: 1. **Arbuda (Blasenhölle):** Der Körper ist mit Blasen bedeckt. 2. **Nirarbuda (Platzende Blasenhölle):** Die Blasen platzen auf. 3. **Atata (Zitterhölle):** Ständiges Zittern mit lautem Klang. 4. **Hahava (Klagehölle):** Die Leidenden stoßen klagende Schreie aus. 5. **Huhuva (Stöhnhölle):** Stöhnen wegen der extremen Kälte. 6. **Utpala (Blaue-Lotus-Hölle):** Der Körper wird blau und zerspringt wie eine blaue Lotusblüte. 7. **Padma (Rote-Lotus-Hölle):** Der Körper wird rot und bricht auf wie eine rote Lotusblüte. 8. **Maha Padma (Große Lotus-Hölle):** Der Körper zerspringt in unzählige Stücke wie eine große Lotusblüte. Diese Höllen sind die unmittelbare Folge von Handlungen, die von heftigem Hass, Zorn, Grausamkeit und Gewalt angetrieben wurden. Mord, schwere körperliche Verletzung oder anhaltende böswillige Absicht können etwa zur Wiedergeburt in diesen schrecklichen Bereichen führen. Trotz ihrer erschreckenden Natur dient die Hölle der Läuterung durch Leid: Das karmische Gepräge wird aufgearbeitet, und nach Erschöpfung des negativen Karmas folgt schließlich eine Wiedergeburt in höheren Bereichen.",
+      "keyTerms": [
+        "Höllenwelten (Naraka Loka)",
+        "Heiße Höllen",
+        "Kalte Höllen",
+        "Sanjiva-Hölle",
+        "Avici-Hölle",
+        "Karmische Schuld",
+        "Endliches Leid",
+        "Hass",
+        "Grausamkeit"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q5-1",
+          "type": "multipleChoice",
+          "question": "Welche der folgenden Höllen gehört NICHT zu den acht Heißen Höllen?",
+          "options": [
+            "Sanjiva",
+            "Avici",
+            "Kala Sutra",
+            "Arbuda"
+          ],
+          "correctAnswer": "Arbuda",
+          "explanation": "Arbuda gehört zu den acht Kalten Höllen, nicht zu den Heißen Höllen."
+        },
+        {
+          "id": "buddhism-q5-2",
+          "type": "trueFalse",
+          "question": "Buddhistische Höllen gelten als ewige Verdammnis.",
+          "correctAnswer": "false",
+          "explanation": "Anders als eine ewige Verdammnis dauern diese Zustände genau so lange, wie das Karma es bestimmt, vielleicht Äonen, aber sie sind endlich."
+        },
+        {
+          "id": "buddhism-q5-3",
+          "type": "multipleChoice",
+          "question": "Was ist die wichtigste karmische Ursache für die Wiedergeburt in den Höllenwelten?",
+          "options": [
+            "Außergewöhnliche Großzügigkeit",
+            "Heftiger Hass, Zorn und Grausamkeit",
+            "Das Streben nach Erleuchtung",
+            "Intellektueller Stolz"
+          ],
+          "correctAnswer": "Heftiger Hass, Zorn und Grausamkeit",
+          "explanation": "Diese Höllen sind die unmittelbare Folge von Handlungen, die von heftigem Hass, Zorn, Grausamkeit und Gewalt angetrieben wurden."
+        },
+        {
+          "id": "buddhism-q5-4",
+          "type": "multipleChoice",
+          "question": "In welcher Heißen Hölle werden Wesen ständig getötet und wiederbelebt, um die Qual von Neuem zu erleiden?",
+          "options": [
+            "Avici",
+            "Sanghata",
+            "Sanjiva",
+            "Tapana"
+          ],
+          "correctAnswer": "Sanjiva",
+          "explanation": "Sanjiva (Wiederbelebungshölle) ist der Ort, an dem Wesen ständig getötet und wiederbelebt werden, um die Qual von Neuem zu erleiden."
+        },
+        {
+          "id": "buddhism-q5-5",
+          "type": "trueFalse",
+          "question": "Die Avici-Hölle ist für zeitweilige Erleichterung vom Leid bekannt.",
+          "correctAnswer": "false",
+          "explanation": "Avici (Ununterbrochene Hölle): Die schrecklichste der Heißen Höllen, in der das Leid ständig und ununterbrochen ist."
+        },
+        {
+          "id": "buddhism-q5-6",
+          "type": "multipleChoice",
+          "question": "In welcher Kalten Hölle wird der Körper blau und zerspringt wie eine blaue Lotusblüte?",
+          "options": [
+            "Arbuda",
+            "Atata",
+            "Utpala",
+            "Padma"
+          ],
+          "correctAnswer": "Utpala",
+          "explanation": "Utpala (Blaue-Lotus-Hölle): Der Körper wird blau und zerspringt wie eine blaue Lotusblüte."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-bardo-nirvana",
+      "title": "Das Bardo und das Nirwana: Übergang, Befreiung und das Unbedingte",
+      "order": 6,
+      "content": "Im tibetisch-buddhistischen Traditionsstrom ist das Bardo, der Zwischenzustand nach dem Tod, eine entscheidende und tiefgreifende Zeit. Sie kann bis zu neunundvierzig Tage dauern und bietet bedeutende Gelegenheiten zur Befreiung oder bestimmt die nächste Wiedergeburt. Es gliedert sich grob in drei Hauptphasen: 1. **Chikhai Bardo (Bardo des Augenblicks des Todes):** Im genauen Moment des Todes zeigt sich das feinste Bewusstseinsniveau als 'klares Licht der Wirklichkeit', das grundlegende reine Gewahrsein. Für einen hoch verwirklichten Praktizierenden führt das Erkennen dieses klaren Lichts zur sofortigen Befreiung ins Nirwana. 2. **Chonyid Bardo (Bardo des Dharmata, des Erlebens der Wirklichkeit):** Auf das klare Licht folgt eine lebhafte, oft überwältigende Phase, in der das Bewusstsein leuchtenden Visionen und Klängen begegnet, darunter friedlichen und zornvollen Gottheiten. Diese Gottheiten sind keine äußeren Wesen, sondern dynamische, energiegeladene Projektionen des eigenen Geistes, die aus früheren karmischen Prägungen entstehen. Sie als solche zu erkennen, statt sie als äußere Bedrohung oder Retter zu sehen, ist der Schlüssel zur Befreiung. Wer sie nicht erkennt, verfällt Furcht und Verwirrung. 3. **Sidpa Bardo (Bardo des Werdens, der Wiedergeburt):** Wird die Befreiung in den vorigen Stadien nicht erreicht, tritt das Bewusstsein in diese letzte Bardo-Phase ein, angetrieben von 'karmischen Winden'. Hier erlebt man starke Triebe und Visionen in Bezug auf künftige Wiedergeburten und sieht manchmal Ausschnitte möglicher Eltern oder neuer Umgebungen. Der Geist, der sehr formbar ist, kann seinen Bestimmungsort noch beeinflussen. Das oberste Ziel der Bardo-Lehren besteht darin, das Bewusstsein durch diese Stadien zu führen, Furcht und Verwirrung zu mindern und die Chance auf eine heilsame Wiedergeburt oder im Idealfall auf vollständige Befreiung zu erhöhen. Jenseits aller Daseinsbereiche des Samsara, jenseits von Sein und Nichtsein, liegt das Nirwana. Dieses letzte Ziel des Buddhismus ist kein Ort, kein Himmel und kein Seinszustand im gewöhnlichen Sinn. Es ist das vollständige Aufhören von Leid (Dukkha), Begierde und dem Kreislauf der Wiedergeburt. Der Buddha verweigerte berühmterweise die Antwort auf die Frage, ob erleuchtete Wesen nach dem Tod weiter existieren, und verglich dies mit einer 'erloschenen Flamme': Sie geht einfach aus, unbestimmbar und jenseits gewöhnlicher Beschreibung. Manche buddhistische Schulen beschreiben das Nirwana als tiefes Erlöschen, als das 'Ausblasen' der Feuer von Gier, Hass und Unwissenheit. Andere betonen es als unbedingten, nicht zusammengesetzten Zustand höchster Seligkeit, Ruhe und Freiheit, der alle gedanklichen Konstrukte und Dualitäten übersteigt. Alle sind sich jedoch einig, dass das Nirwana das vollständige und unumkehrbare Ende des mühsamen Kreislaufs von Wiedergeburt und Leid darstellt, die endgültige Freiheit vom Samsara.",
+      "keyTerms": [
+        "Bardo",
+        "Chikhai Bardo",
+        "Chonyid Bardo",
+        "Sidpa Bardo",
+        "Klares Licht der Wirklichkeit",
+        "Friedliche und zornvolle Gottheiten",
+        "Karmische Winde",
+        "Nirwana",
+        "Ende des Leidens",
+        "Unbedingte Seligkeit",
+        "Samsara"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q6-1",
+          "type": "multipleChoice",
+          "question": "Wie lange kann der Bardo-Zustand dauern?",
+          "options": [
+            "Sieben Tage",
+            "Einundzwanzig Tage",
+            "Neunundvierzig Tage",
+            "Ewig"
+          ],
+          "correctAnswer": "Neunundvierzig Tage",
+          "explanation": "Das Bardo (tibetische Tradition) ist der Zwischenzustand nach dem Tod, der bis zu neunundvierzig Tage dauern kann."
+        },
+        {
+          "id": "buddhism-q6-2",
+          "type": "trueFalse",
+          "question": "Nirwana gilt als eine wörtliche Daseinsebene wie ein Paradies.",
+          "correctAnswer": "false",
+          "explanation": "Das Nirwana übersteigt alle Daseinsbereiche. Es ist weder Sein noch Nichtsein, sondern jenseits aller Kategorien."
+        },
+        {
+          "id": "buddhism-q6-3",
+          "type": "multipleChoice",
+          "question": "Was ist das 'klare Licht der Wirklichkeit' im Bardo?",
+          "options": [
+            "Eine Halluzination",
+            "Eine Chance zur sofortigen Befreiung",
+            "Eine Vision der Hölle",
+            "Ein Zeichen der Wiedergeburt"
+          ],
+          "correctAnswer": "Eine Chance zur sofortigen Befreiung",
+          "explanation": "Im Augenblick des Todes zeigt sich das klare Licht der Wirklichkeit, eine Chance zur sofortigen Befreiung, wenn man es erkennt."
+        },
+        {
+          "id": "buddhism-q6-4",
+          "type": "multipleChoice",
+          "question": "In welcher Bardo-Phase begegnet man friedlichen und zornvollen Gottheiten?",
+          "options": [
+            "Chikhai Bardo",
+            "Chonyid Bardo",
+            "Sidpa Bardo",
+            "Nirvana Bardo"
+          ],
+          "correctAnswer": "Chonyid Bardo",
+          "explanation": "Im Chonyid Bardo begegnet das Bewusstsein leuchtenden Visionen und Klängen, darunter friedlichen und zornvollen Gottheiten."
+        },
+        {
+          "id": "buddhism-q6-5",
+          "type": "trueFalse",
+          "question": "Die friedlichen und zornvollen Gottheiten im Bardo sind äußere Wesen, die die Seele richten sollen.",
+          "correctAnswer": "false",
+          "explanation": "Diese Gottheiten sind keine äußeren Wesen, sondern dynamische, energiegeladene Projektionen des eigenen Geistes, die aus früheren karmischen Prägungen entstehen."
+        },
+        {
+          "id": "buddhism-q6-6",
+          "type": "multipleChoice",
+          "question": "Was treibt das Bewusstsein in der Sidpa-Bardo-Phase an?",
+          "options": [
+            "Göttliche Führung",
+            "Karmische Winde",
+            "Zufall",
+            "Äußere Gottheiten"
+          ],
+          "correctAnswer": "Karmische Winde",
+          "explanation": "Wird die Befreiung in den vorigen Stadien nicht erreicht, wird das Bewusstsein von 'karmischen Winden' in die letzte Bardo-Phase getrieben."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "buddhism-mastery",
+    "title": "Buddhismus-Meisterschaftstest",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "buddhism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Welcher Daseinsbereich gilt im Buddhismus als optimal für geistige Entwicklung?",
+        "options": [
+          "Götterwelt",
+          "Tierwelt",
+          "Menschenwelt",
+          "Welt der Hungergeister"
+        ],
+        "correctAnswer": "Menschenwelt",
+        "explanation": "Die Menschenwelt hält Leid und Glück optimal im Gleichgewicht und eignet sich daher am besten für geistige Entwicklung."
+      },
+      {
+        "id": "buddhism-mt-q2",
+        "type": "trueFalse",
+        "question": "Die buddhistischen Höllenwelten sind ewig.",
+        "correctAnswer": "false",
+        "explanation": "Die buddhistischen Höllenwelten dauern genau so lange, wie das Karma es bestimmt, vielleicht Äonen, aber sie sind endlich."
+      },
+      {
+        "id": "buddhism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Was ist das 'Bardo' im tibetischen Buddhismus?",
+        "options": [
+          "Ein Zustand ewiger Seligkeit",
+          "Der Kreislauf der Wiedergeburt",
+          "Ein Zwischenzustand nach dem Tod",
+          "Eine Art der Meditation"
+        ],
+        "correctAnswer": "Ein Zwischenzustand nach dem Tod",
+        "explanation": "Das Bardo ist der Zwischenzustand nach dem Tod, der bis zu neunundvierzig Tage dauern kann."
+      },
+      {
+        "id": "buddhism-mt-q4",
+        "type": "matching",
+        "question": "Ordne das buddhistische Konzept seiner Beschreibung zu:",
+        "pairs": [
+          {
+            "left": "Samsara",
+            "right": "Kreislauf von Tod und Wiedergeburt"
+          },
+          {
+            "left": "Nirwana",
+            "right": "Überschreiten aller Daseinsbereiche, Ende der Wiedergeburt"
+          },
+          {
+            "left": "Devas",
+            "right": "Wesen in den Götterwelten"
+          },
+          {
+            "left": "Pretas",
+            "right": "Hungergeister"
+          }
+        ],
+        "correctAnswer": [
+          "Samsara",
+          "Kreislauf von Tod und Wiedergeburt",
+          "Nirwana",
+          "Überschreiten aller Daseinsbereiche, Ende der Wiedergeburt",
+          "Devas",
+          "Wesen in den Götterwelten",
+          "Pretas",
+          "Hungergeister"
+        ],
+        "explanation": "Diese Begriffe gehören zu den zentralen Vorstellungen des Buddhismus über das Leben nach dem Tod."
+      },
+      {
+        "id": "buddhism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Welches Element löst sich im Sterbeprozess nach buddhistischer Lehre zuerst auf?",
+        "options": [
+          "Wasser",
+          "Feuer",
+          "Erde",
+          "Luft"
+        ],
+        "correctAnswer": "Erde",
+        "explanation": "Das Element 'Erde' (Festigkeit, körperliche Funktionen) löst sich zuerst in 'Wasser' auf."
+      },
+      {
+        "id": "buddhism-mt-q6",
+        "type": "multipleChoice",
+        "question": "Was geschieht mit den Devas, wenn ihr positives Karma erschöpft ist?",
+        "options": [
+          "Sie erlangen das Nirwana",
+          "Sie werden zu Asuras",
+          "Sie erleben einen verheerenden Sturz und eine Wiedergeburt in niederen Bereichen",
+          "Sie bleiben für immer in den Götterwelten"
+        ],
+        "correctAnswer": "Sie erleben einen verheerenden Sturz und eine Wiedergeburt in niederen Bereichen",
+        "explanation": "Wenn sich ihr gewaltiger Vorrat an positivem Karma erschöpft, erleben sie einen verheerenden 'Sturz' und eine Wiedergeburt in niederen Bereichen."
+      },
+      {
+        "id": "buddhism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Was ist die wichtigste karmische Ursache für die Wiedergeburt in der Welt der Hungergeister?",
+        "options": [
+          "Außergewöhnliche Großzügigkeit",
+          "Extreme Gier und Geiz",
+          "Gute Taten",
+          "Das Streben nach Erleuchtung"
+        ],
+        "correctAnswer": "Extreme Gier und Geiz",
+        "explanation": "Die Wiedergeburt in der Welt der Hungergeister ist vor allem Folge extremer Gier, Geiz, Knauserigkeit und Hortens in früheren Leben."
+      },
+      {
+        "id": "buddhism-mt-q8",
+        "type": "multipleChoice",
+        "question": "Welche Heiße Hölle ist dadurch gekennzeichnet, dass Wesen ständig getötet und zur Qual wiederbelebt werden?",
+        "options": [
+          "Avici",
+          "Sanghata",
+          "Sanjiva",
+          "Tapana"
+        ],
+        "correctAnswer": "Sanjiva",
+        "explanation": "Sanjiva (Wiederbelebungshölle) ist der Ort, an dem Wesen ständig getötet und wiederbelebt werden, um die Qual von Neuem zu erleiden."
+      },
+      {
+        "id": "buddhism-mt-q9",
+        "type": "multipleChoice",
+        "question": "In welcher Bardo-Phase begegnet man friedlichen und zornvollen Gottheiten?",
+        "options": [
+          "Chikhai Bardo",
+          "Chonyid Bardo",
+          "Sidpa Bardo",
+          "Nirvana Bardo"
+        ],
+        "correctAnswer": "Chonyid Bardo",
+        "explanation": "Im Chonyid Bardo begegnet das Bewusstsein leuchtenden Visionen und Klängen, darunter friedlichen und zornvollen Gottheiten."
+      },
+      {
+        "id": "buddhism-mt-q10",
+        "type": "trueFalse",
+        "question": "Die Menschenwelt gilt wegen zu viel Leid als ungeeignet für geistige Entwicklung.",
+        "correctAnswer": "false",
+        "explanation": "Die Menschenwelt verbindet Leid und Glück auf einzigartige Weise und eignet sich daher optimal für geistige Entwicklung und Erleuchtung."
+      }
+    ]
+  }
+}

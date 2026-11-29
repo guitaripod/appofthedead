@@ -1,0 +1,560 @@
+{
+  "id": "mandaeism",
+  "name": "Mandeismi",
+  "description": "Kannaðu einstaka gnóstíska sýn mandeisma, kortleggðu hættulega för sálarinnar gegnum kosmískt myrkur og varðstöðvar, aftur til Ljósheimsins, og áskoranir illra arkonta.",
+  "icon": "living_water",
+  "color": "#4B0082",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "mandaeism-intro",
+      "title": "Hin gnóstíska sál: Ljós fangað í myrkri",
+      "order": 1,
+      "content": "Mandeismi er djúpstæð tvíhyggjutrú af gnóstískum toga sem gerir skarpan greinarmun á „Alma d-Nhura“ (Ljósheiminum) og „Bit Tumia“ (Myrkraheiminum). Hinn æðsti guð, sem nefnist „Hayyi Rabbi“ (Hið mikla líf), ræður yfir ljósinu, en undirheimunum ræður Myrkrakonungurinn („Ur“). Vandi mannkyns á rætur í þessari kosmísku baráttu. Sérhver manneskja ber í sér guðlegan neista ljóss, sálina eða „nishimta“, sem hefur verið hremmd og fangelsuð í efnisheiminum. Þessi heimur og líkaminn („pagra“) eru talin sköpunarverk lægri og gallaðrar veru sem nefnist Ptahil og vann með myrkraöflum Ruha og Sjö plánetnanna. Lífið á jörðinni er því útlegð og dauðinn er fyrsta mikilvæga skrefið í mögulegri frelsun „nishimtans“ og endurkomu hans til ljómandi uppruna síns. Þessi för heim er meginatriði mandeískrar dauðafræði.",
+      "keyTerms": [
+        "Mandeismi",
+        "Gnósisma",
+        "Nishimta",
+        "Alma d-Nhura",
+        "Bit Tumia",
+        "Hayyi Rabbi",
+        "Pagra",
+        "Ptahil"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvað er „nishimta“ í trú mandea?",
+          "options": [
+            "Líkamlegi líkaminn",
+            "Efnisheimurinn",
+            "Guðlegur neisti ljóss, sálin",
+            "Illur andi"
+          ],
+          "correctAnswer": "Guðlegur neisti ljóss, sálin",
+          "explanation": "„Nishimta“ er guðleg sál, neisti ljóss úr Ljósheiminum sem er fangaður í efnisheiminum."
+        },
+        {
+          "id": "mandaeism-q1-2",
+          "type": "multipleChoice",
+          "question": "Hver er hinn æðsti guð í Ljósheimi mandea?",
+          "options": [
+            "Ptahil",
+            "Ur",
+            "Hayyi Rabbi (Hið mikla líf)",
+            "Ruha"
+          ],
+          "correctAnswer": "Hayyi Rabbi (Hið mikla líf)",
+          "explanation": "Hayyi Rabbi, sem merkir „Hið mikla líf“, er hinn æðsti guð sem ræður yfir Ljósheiminum í kosmólógíu mandea."
+        },
+        {
+          "id": "mandaeism-q1-3",
+          "type": "multipleChoice",
+          "question": "Samkvæmt mandeisma, hver skapaði efnisheiminn og líkamann?",
+          "options": [
+            "Hayyi Rabbi beint",
+            "Uthrarnir",
+            "Ptahil, sem vann með myrkraöflum",
+            "Hibil Ziwa"
+          ],
+          "correctAnswer": "Ptahil, sem vann með myrkraöflum",
+          "explanation": "Efnisheimurinn og líkaminn eru talin sköpunarverk Ptahils, lægri og gallaðrar veru sem vann með myrkraöflum Ruha og Sjö plánetnanna."
+        },
+        {
+          "id": "mandaeism-q1-4",
+          "type": "trueFalse",
+          "question": "Mandeismi lítur á efnisheiminn sem fullkomna sköpun og endanlegt heimili sálarinnar.",
+          "correctAnswer": "false",
+          "explanation": "Efnisheimurinn er talinn gölluð sköpun og fangelsi fyrir guðlegu sálina, sem leitast við að flýja og snúa aftur til Ljósheimsins."
+        },
+        {
+          "id": "mandaeism-q1-5",
+          "type": "trueFalse",
+          "question": "Í trú mandea er dauðinn talinn fyrsta skrefið í átt að frelsun sálarinnar.",
+          "correctAnswer": "true",
+          "explanation": "Dauðinn er talinn fyrsta mikilvæga skrefið í mögulegri frelsun nishimtans og endurkomu hans til ljómandi uppruna síns í Ljósheiminum."
+        },
+        {
+          "id": "mandaeism-q1-6",
+          "type": "trueFalse",
+          "question": "Líkaminn („pagra“) er talinn heilagur og guðdómlegur í mandeisma.",
+          "correctAnswer": "false",
+          "explanation": "Líkaminn („pagra“) er talinn hluti af efnisfangelsinu sem gallaði guðinn Ptahil skapaði, en ekki eitthvað heilagt eða guðdómlegt."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-messengers",
+      "title": "Guðlegir boðberar: Leiðsögumenn til ljóssins",
+      "order": 2,
+      "content": "Hin fangaða sál er ekki skilin eftir án vonar eða hjálpar. Ljósheimurinn sendir velviljaðar verur, sem nefnast „uthrar“ (ljósverur eða englar), til að leiða og aðstoða mannkynið. Mikilvægastur þeirra er Hibil Ziwa, messíasarleg persóna og frelsari. Samkvæmt helgiritum mandea steig Hibil Ziwa niður í Myrkraheiminn, lagði valdhafa hans undir sig og lagði braut fyrir sálirnar til að feta sjálfar upp á við. Hann er hin ímynda leiðsögumaður sem býr yfir leyndri þekkingu („gnósis“) sem þarf til að sneiða hjá hættum ferðalagsins. Aðrir mikilvægir „uthrar“ eru meðal annars Anush Uthra og Sam Ziwa, sem gegna einnig hlutverki hjálparmanna og opinberara guðlegrar þekkingar. Þessar persónur stinga mjög í stúf við skaparann Ptahil, sem oft er litinn sem hrokafullur og fáfróður demiúrgur þar sem gallaða sköpun hafði upphaflega fangað „nishimtann“.",
+      "keyTerms": [
+        "Uthri",
+        "Hibil Ziwa",
+        "Anush Uthra",
+        "Gnósis",
+        "Frelsari"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q2-1",
+          "type": "multipleChoice",
+          "question": "Hver er helsti frelsari og leiðsögumaður í mandeisma sem ruddi braut fyrir sálirnar?",
+          "options": [
+            "Ptahil",
+            "Ur",
+            "Hibil Ziwa",
+            "Abatur"
+          ],
+          "correctAnswer": "Hibil Ziwa",
+          "explanation": "Hibil Ziwa er lykilfrelsarinn sem steig niður í Myrkraheiminn til að skapa braut upp á við fyrir sálirnar."
+        },
+        {
+          "id": "mandaeism-q2-2",
+          "type": "multipleChoice",
+          "question": "Hvað eru „uthrar“ í kosmólógíu mandea?",
+          "options": [
+            "Illir arkontar sem gæta mataratanna",
+            "Líkamleg líkami manna",
+            "Velviljaðar ljósverur eða englar frá Ljósheiminum",
+            "Plánetunar sjö"
+          ],
+          "correctAnswer": "Velviljaðar ljósverur eða englar frá Ljósheiminum",
+          "explanation": "Uthrar eru velviljaðar verur sendar frá Ljósheiminum til að leiða og aðstoða mannkynið á andlegri för þess."
+        },
+        {
+          "id": "mandaeism-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvaða leynda þekkingu býr Hibil Ziwa yfir sem hjálpar sálum á ferð þeirra?",
+          "options": [
+            "Veraldlegan auð",
+            "Líkamlegan styrk",
+            "Leynda þekkingu („gnósis“) til að sneiða hjá hættum",
+            "Pólitískt vald"
+          ],
+          "correctAnswer": "Leynda þekkingu („gnósis“) til að sneiða hjá hættum",
+          "explanation": "Hibil Ziwa býr yfir leyndri þekkingu (gnósis) sem þarf til að sneiða hjá hættum ferðalagsins gegnum kosmísku heimana."
+        },
+        {
+          "id": "mandaeism-q2-4",
+          "type": "trueFalse",
+          "question": "„Uthrarnir“ eru illar verur sem reyna að hremma sálina.",
+          "correctAnswer": "false",
+          "explanation": "„Uthrar“ eru velviljaðar ljósverur úr Ljósheiminum, sendar til að hjálpa og leiða sálina á för hennar."
+        },
+        {
+          "id": "mandaeism-q2-5",
+          "type": "trueFalse",
+          "question": "Ptahil er í mandeisma talinn velviljaður skapari.",
+          "correctAnswer": "false",
+          "explanation": "Ptahil er talinn hrokafullur og fáfróður demiúrgur þar sem gallaða sköpun fangaði nishimtann í efnisheiminum."
+        },
+        {
+          "id": "mandaeism-q2-6",
+          "type": "trueFalse",
+          "question": "Hibil Ziwa steig niður í Myrkraheiminn og lagði valdhafa hans undir sig.",
+          "correctAnswer": "true",
+          "explanation": "Samkvæmt helgiritum mandea steig Hibil Ziwa niður í Myrkraheiminn, lagði valdhafa hans undir sig og lagði braut fyrir sálirnar."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-dangers",
+      "title": "Uppstigningin og varðmenn hennar: Ferðast um mataratas",
+      "order": 3,
+      "content": "Við dauðann er uppstigning sálarinnar full hættu, þar sem hún fer um röð „mataratas“, varðstöðva eða tollstöðva sem gæta leiðarinnar til Ljósheimsins. Yfirleitt eru „mataratas“ sjö, og hver þeirra samsvarar einni af Sjö plánetunum, sem taldar eru djöfullegir kraftar. Þær eru undir stjórn illra arkonta sem þjóna móður sinni, Ruha, persónugervingu hins lægra, efnislega anda. Auk Sjö plánetnanna verður sálin einnig að komast framhjá tólf djöfullegum öflum stjörnumerkja dýrahringsins. Við hverja „matarta“ er sálin áskorað af varðarkontinum. Til þess að komast framhjá verður sálin að vera helgisiðalega hrein og framvísa réttum lykilorðum, táknum og bænum sem kennd voru í lifanda lífi. Mistök þýða að sálin er haldin, pínd eða jafnvel send aftur í efnisheiminn til endurholdgunar.",
+      "keyTerms": [
+        "Mataratas",
+        "Arkontar",
+        "Sjö plánetur",
+        "Ruha",
+        "Tólf stjörnumerki",
+        "Lykilorð"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvað þarf sál til að komast með góðum árangri gegnum „matarta“?",
+          "options": [
+            "Líkamlegan styrk",
+            "Auð og fórnir",
+            "Helgisiðalega hreinleika og leynda þekkingu (lykilorð og bænir)",
+            "Bón um miskunn"
+          ],
+          "correctAnswer": "Helgisiðalega hreinleika og leynda þekkingu (lykilorð og bænir)",
+          "explanation": "Árangur á hverri varðstöð veltur á helgisiðalegri hreinleika sálarinnar og getu hennar til að fara með réttu leyndu lykilorðin og bænirnar."
+        },
+        {
+          "id": "mandaeism-q3-2",
+          "type": "multipleChoice",
+          "question": "Hversu margar mataratas (varðstöðvar) þarf sálin venjulega að fara um?",
+          "options": [
+            "Þrjár",
+            "Fimm",
+            "Sjö",
+            "Tólf"
+          ],
+          "correctAnswer": "Sjö",
+          "explanation": "Yfirleitt eru mataratas sjö, og hver þeirra samsvarar einni af Sjö plánetunum, sem taldar eru djöfullegir kraftar."
+        },
+        {
+          "id": "mandaeism-q3-3",
+          "type": "multipleChoice",
+          "question": "Hver er móðir arkontanna sem gæta mataratanna?",
+          "options": [
+            "Hið mikla líf",
+            "Ruha",
+            "Velviljaður uthri",
+            "Sálin sjálf"
+          ],
+          "correctAnswer": "Ruha",
+          "explanation": "Ruha er persónugervingur hins lægra, efnislega anda og móðir hinna illu arkonta sem gæta varðstöðvanna."
+        },
+        {
+          "id": "mandaeism-q3-4",
+          "type": "trueFalse",
+          "question": "Sjö plánetur og tólf stjörnumerki eru í mandeisma talin velviljaðir leiðsögumenn.",
+          "correctAnswer": "false",
+          "explanation": "Sjö plánetur og tólf stjörnumerki eru talin djöfullegir kraftar sem ógna uppstígandi sálinni í mataratas."
+        },
+        {
+          "id": "mandaeism-q3-5",
+          "type": "trueFalse",
+          "question": "Sál sem mistekst við matarta getur verið send aftur í efnisheiminn til endurholdgunar.",
+          "correctAnswer": "true",
+          "explanation": "Mistök við matarta geta þýtt að sálin er haldin, pínd eða send aftur í efnisheiminn til endurholdgunar."
+        },
+        {
+          "id": "mandaeism-q3-6",
+          "type": "trueFalse",
+          "question": "Lykilorðin og bænirnar sem þarf fyrir mataratas eru lærð í jarðlífinu.",
+          "correctAnswer": "true",
+          "explanation": "Sálin verður að framvísa réttum lykilorðum, táknum og bænum sem kennd voru í lifanda lífi til að komast framhjá hverri matarta."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-judgment",
+      "title": "Vogarskálar Abatur: Dómur í hreinsunareldinum",
+      "order": 4,
+      "content": "Eftir að hafa farið með góðum árangri um neðri „mataratas“ nær sálin afgerandi hreinsunarstöð sem uthrinn Abatur stýrir. Þetta svæði er oft ímyndað sem yst á landamærum Ljósheimsins. Abatur er þekktur sem „vigtari sálnanna“. Hann situr með vog og vegur hreinleika sálarinnar og góðverk hennar á móti syndum hennar og tengslum við efnisheiminn. Rannsókn Abatur er miskunnarlaus og óhlutdræg. Sálir sem reynast verðugar fá að halda áfram inn í Ljósheiminn. Þær sem reynast vanbúnar og syndir þeirra vega þær niður eru taldar óhæfar til inngöngu. Þær kunna að vera sendar á stað hreinsunar eða, algengara, kastað aftur niður í efnisheiminn til að fæðast í nýjum líkama og þola hringrás lífs og dauða enn á ný til að reyna aftur.",
+      "keyTerms": [
+        "Abatur",
+        "Vigtun sálarinnar",
+        "Hreinsunareldur",
+        "Vogarskálar",
+        "Endurholdgun"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvert er meginhlutverk uthrans Abatur?",
+          "options": [
+            "Að leiða sálina gegnum allar mataratas",
+            "Að vega sálina á vog til að dæma hreinleika hennar",
+            "Að ráða yfir Myrkraheiminum",
+            "Að framkvæma lokaskírnina"
+          ],
+          "correctAnswer": "Að vega sálina á vog til að dæma hreinleika hennar",
+          "explanation": "Abatur er „vigtari sálnanna“, sem ákvarðar hvort sálin er nógu hrein til að komast inn í Ljósheiminn eða hvort henni verður vísað aftur."
+        },
+        {
+          "id": "mandaeism-q4-2",
+          "type": "multipleChoice",
+          "question": "Hvar er hreinsunarstöð Abatur staðsett?",
+          "options": [
+            "Í dýpsta hluta Myrkraheimsins",
+            "Á jörðinni",
+            "Yst á landamærum Ljósheimsins",
+            "Inni í fyrstu matarta"
+          ],
+          "correctAnswer": "Yst á landamærum Ljósheimsins",
+          "explanation": "Svæði Abatur er oft ímyndað yst á landamærum Ljósheimsins, sem er afgerandi hreinsunarstöð."
+        },
+        {
+          "id": "mandaeism-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvað vegur Abatur á vog sinni?",
+          "options": [
+            "Auð sálarinnar",
+            "Líkamlegan styrk sálarinnar",
+            "Hreinleika sálarinnar og góðverk gegn syndum hennar",
+            "Þekkingu sálarinnar á helgiritum"
+          ],
+          "correctAnswer": "Hreinleika sálarinnar og góðverk gegn syndum hennar",
+          "explanation": "Abatur vegur hreinleika sálarinnar og góðverk hennar á móti syndum hennar og tengslum við efnisheiminn."
+        },
+        {
+          "id": "mandaeism-q4-4",
+          "type": "trueFalse",
+          "question": "Að komast á stöð Abatur tryggir inngöngu í Ljósheiminn.",
+          "correctAnswer": "false",
+          "explanation": "Jafnvel eftir að hafa farið um neðri mataratas getur Abatur dæmt sálina óverðuga og sent hana aftur til endurholdgunar."
+        },
+        {
+          "id": "mandaeism-q4-5",
+          "type": "trueFalse",
+          "question": "Rannsókn Abatur á sálum er lýst sem miskunnarlausri og óhlutdrægri.",
+          "correctAnswer": "true",
+          "explanation": "Rannsókn Abatur er miskunnarlaus og óhlutdræg og vegur sálirnar án hlutdrægni eða miskunnar."
+        },
+        {
+          "id": "mandaeism-q4-6",
+          "type": "trueFalse",
+          "question": "Sálir sem Abatur telur óverðugar eru tafarlaust eyddar.",
+          "correctAnswer": "false",
+          "explanation": "Sálir sem reynast vanbúnar eru yfirleitt sendar á stað hreinsunar eða kastað aftur niður í efnisheiminn til endurholdgunar, en ekki eyddar."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-rituals",
+      "title": "Helgisiðapassar: Masbuta og Masiqta",
+      "order": 5,
+      "content": "Mandeisti mætir ekki lífinu eftir dauðann óundirbúinn. Ævilöng þátttaka í helgisiðum er nauðsynleg fyrir för sálarinnar. Mikilvægastur þeirra er „masbuta“, tíð skírn í rennandi, lifandi vatni („yardna“). Þetta er ekki einskiptisatburður heldur reglubundinn helgisiður hreinsunar sem hreinsar sálina af veraldlegri saurgun og styrkir ljósið innra með henni. Við dauðann er framkvæmd enn mikilvægari og flóknari röð athafna: „masiqta“. Masiqta er helgisiðuleg uppstigning, „brautargerðar“-athöfn sem prestar framkvæma fyrir hönd hins látna. Hún felur í sér sérstakar bænir, máltíðir fyrir hina dauðu („lofani“) og smurningu sem þjóna sem bein leiðsögn fyrir hina látnu sál, hjálpa henni að rata um mataratas, svara arkontunum og ná örugglega að vogarskálum Abatur. Án vel framkvæmdrar „masiqta“ eru líkur sálarinnar á árangursríkri för taldar hættulega litlar.",
+      "keyTerms": [
+        "Masbuta",
+        "Masiqta",
+        "Yardna",
+        "Lofani",
+        "Helgisiðuleg uppstigning",
+        "Hreinsun"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvað er „masiqta“?",
+          "options": [
+            "Vikuleg skírn fyrir þá lifandi",
+            "Texti með leyndum lykilorðum",
+            "Flókin helgisiðir eftir dauðann sem prestar framkvæma til leiðsagnar sálinni",
+            "Sérstök flík sem hinir látnu klæðast"
+          ],
+          "correctAnswer": "Flókin helgisiðir eftir dauðann sem prestar framkvæma til leiðsagnar sálinni",
+          "explanation": "Masiqta er mikilvæg röð helgisiða eftir dauðann sem þjónar sem helgisiðuleg leiðarvísir fyrir uppstigningu sálarinnar gegnum mataratas."
+        },
+        {
+          "id": "mandaeism-q5-2",
+          "type": "multipleChoice",
+          "question": "Hvað þarf til masbuta-skírnarinnar?",
+          "options": [
+            "Saltvatn úr hafinu",
+            "Heilög olía",
+            "Rennandi, lifandi vatn („yardna“)",
+            "Vatn blessað af prestum"
+          ],
+          "correctAnswer": "Rennandi, lifandi vatn („yardna“)",
+          "explanation": "Masbuta verður að fara fram í rennandi, lifandi vatni sem kallast „yardna“ og hefur hreinsandi eiginleika."
+        },
+        {
+          "id": "mandaeism-q5-3",
+          "type": "multipleChoice",
+          "question": "Hvaða þættir eru hluti af masiqta-helgisiðnum við andlátið?",
+          "options": [
+            "Aðeins þögul hugleiðsla",
+            "Sérstakar bænir, máltíðir fyrir hina dauðu („lofani“) og smurning",
+            "Dýrafórn",
+            "Brennsla líkamans"
+          ],
+          "correctAnswer": "Sérstakar bænir, máltíðir fyrir hina dauðu („lofani“) og smurning",
+          "explanation": "Masiqta felur í sér sérstakar bænir, helgisiðamáltíðir fyrir hina dauðu sem kallast „lofani“, og smurningu til að leiða sálina."
+        },
+        {
+          "id": "mandaeism-q5-4",
+          "type": "trueFalse",
+          "question": "Masbuta (skírnin) er helgisiður sem framkvæmdur er aðeins einu sinni á ævi mandeista.",
+          "correctAnswer": "false",
+          "explanation": "Masbuta er tíð hreinsunarathöfn sem framkvæmd er alla ævi mandeista til að undirbúa sálina fyrir för hennar."
+        },
+        {
+          "id": "mandaeism-q5-5",
+          "type": "trueFalse",
+          "question": "Án vel framkvæmdrar masiqta er för sálarinnar talin mun erfiðari.",
+          "correctAnswer": "true",
+          "explanation": "Án vel framkvæmdrar masiqta eru líkur sálarinnar á árangursríkri för taldar hættulega litlar."
+        },
+        {
+          "id": "mandaeism-q5-6",
+          "type": "trueFalse",
+          "question": "Masbuta-skírnin styrkir ljósið innra með sálinni.",
+          "correctAnswer": "true",
+          "explanation": "Masbuta hreinsar sálina af veraldlegri saurgun og styrkir ljósið innra með henni, og undirbýr hana þannig fyrir för lífsins eftir dauðann."
+        }
+      ]
+    },
+    {
+      "id": "mandaeism-destination",
+      "title": "Lokaáfangastaðurinn: Ljós eða myrkur",
+      "order": 6,
+      "content": "Fyrir sálina sem hefur lifað hreinu lífi, fengið réttu helgisiðina og staðist allar prófraunir er lokaáfangastaðurinn „Alma d-Nhura“, Ljósheimurinn. Þetta er ekki paradís í mannlegum skilningi, heldur endurkoma til uppruna síns. Sálin er fagnandi tekin á móti af uthrunum, baðast í ljósi kosmísku „yardnanna“ (ljósfljótanna), er klædd skikkju geislans og sameinast loks Hinu mikla lífi, „Hayyi Rabbi“. Í þessu ástandi leysist einstaklingsbundið sjálfið upp í takmarkalausu ljósinu og finnur þar æðstu ró og tilvist. Þeir sem mistakast, og eru sokknir í myrkur og synd, bíður þungbær örlög. Þeir eru sendir í „Bit Tumia“, Myrkrahúsið, kvalastað undir stjórn hins mikla dreka „Ur“. Þar eru þeir pyndaðir þar til endanleg kosmísk endurlausn verður við endalok heimsins, þegar Hibil Ziwa er spáð því að hann bjargi öllum ljósneistunum úr myrkrinu.",
+      "keyTerms": [
+        "Alma d-Nhura",
+        "Bit Tumia",
+        "Hayyi Rabbi",
+        "Ur",
+        "Skikkja ljóssins",
+        "Kosmísk endurlausn"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "mandaeism-q6-1",
+          "type": "multipleChoice",
+          "question": "Hvað gerist við sálina þegar hún kemst inn í „Alma d-Nhura“ (Ljósheiminn)?",
+          "options": [
+            "Hún fær nýjan líkama og ríki til að stjórna",
+            "Hún heldur veislu og fagnar um alla eilífð",
+            "Hún leysir upp einstaklingsbundna sjálfsmynd sína og sameinast Hinu mikla lífi",
+            "Henni er sent aftur til að hjálpa öðrum sálum"
+          ],
+          "correctAnswer": "Hún leysir upp einstaklingsbundna sjálfsmynd sína og sameinast Hinu mikla lífi",
+          "explanation": "Æðsta markmiðið og launin eru að snúa aftur til uppruna síns, „Hayyi Rabbi“, þar sem einstaklingssálin sameinast aftur Ljósheiminum."
+        },
+        {
+          "id": "mandaeism-q6-2",
+          "type": "multipleChoice",
+          "question": "Hvað fær sálin þegar hún gengur inn í Ljósheiminn?",
+          "options": [
+            "Veraldlegar eigur",
+            "Skikkju geislans",
+            "Nýjan efnislegan líkama",
+            "Jarðnesk völd"
+          ],
+          "correctAnswer": "Skikkju geislans",
+          "explanation": "Sálin er klædd skikkju geislans þegar henni er tekið á móti í Ljósheiminum."
+        },
+        {
+          "id": "mandaeism-q6-3",
+          "type": "multipleChoice",
+          "question": "Hver ræður yfir Bit Tumia (Myrkrahúsinu)?",
+          "options": [
+            "Ptahil",
+            "Abatur",
+            "Hinn mikli dreki Ur",
+            "Ruha"
+          ],
+          "correctAnswer": "Hinn mikli dreki Ur",
+          "explanation": "Bit Tumia, eða Myrkrahúsið, er kvalastaður undir stjórn hins mikla dreka Ur."
+        },
+        {
+          "id": "mandaeism-q6-4",
+          "type": "trueFalse",
+          "question": "Í trú mandea eru sálir sem sendar eru í Myrkraheiminn fastar þar að eilífu án nokkurrar vonar um undankomu.",
+          "correctAnswer": "false",
+          "explanation": "Mandeismi gerir ráð fyrir lokaendurlausn þar sem jafnvel sálirnar í Bit Tumia verða að lokum bjargað og leiddar til ljóssins."
+        },
+        {
+          "id": "mandaeism-q6-5",
+          "type": "trueFalse",
+          "question": "Ljósheimurinn er lýstur sem paradís jarðneskra unaðsemda.",
+          "correctAnswer": "false",
+          "explanation": "Ljósheimurinn er ekki paradís í mannlegum skilningi heldur endurkoma til uppruna síns þar sem sálin sameinast guðlegu ljósi."
+        },
+        {
+          "id": "mandaeism-q6-6",
+          "type": "trueFalse",
+          "question": "Hibil Ziwa er spáð því að hann bjargi loks öllum ljósneistum úr myrkrinu.",
+          "correctAnswer": "true",
+          "explanation": "Við endalok heimsins er Hibil Ziwa spáð því að hann bjargi öllum ljósneistunum úr myrkrinu í lokaendurlausn kosmosins."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "mandaeism-mastery",
+    "title": "Lokapróf í mandeisma",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "mandaeism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvað eru „mataratas“ í trú mandea?",
+        "options": [
+          "Helgisiðabað til hreinsunar",
+          "Velviljaðir englar til leiðsagnar",
+          "Varðstöðvar gætt af illum arkontum milli jarðar og Ljósheimsins",
+          "Leynileg lykilorð fyrir lífið eftir dauðann"
+        ],
+        "correctAnswer": "Varðstöðvar gætt af illum arkontum milli jarðar og Ljósheimsins",
+        "explanation": "Mataratas eru röð hættulegra varðstöðva eða tollstöðva sem sálin verður að fara um á leið sinni aftur til Ljósheimsins."
+      },
+      {
+        "id": "mandaeism-mt-q2",
+        "type": "trueFalse",
+        "question": "Masiqta er helgisiður framkvæmdur til að leiða sál hins látna.",
+        "correctAnswer": "true",
+        "explanation": "Masiqta er mikilvæg og flókin röð helgisiða eftir dauðann sem prestar framkvæma og þjónar sem leiðarvísir fyrir uppstigningu sálarinnar."
+      },
+      {
+        "id": "mandaeism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hver er lokaáfangastaður farsællar sálar í mandeisma?",
+        "options": [
+          "Svið Abatur",
+          "Hagstæð endurholdgun",
+          "Alma d-Nhura (Ljósheimurinn)",
+          "Hirðsvið Ptahil"
+        ],
+        "correctAnswer": "Alma d-Nhura (Ljósheimurinn)",
+        "explanation": "Lokamarkmið hreinnar sálar er að standast allan dóm og sameinast Hinu mikla lífi í Alma d-Nhura."
+      },
+      {
+        "id": "mandaeism-mt-q4",
+        "type": "matching",
+        "question": "Paraðu persónu úr mandeisma við hlutverk hennar:",
+        "pairs": [
+          {
+            "left": "Hibil Ziwa",
+            "right": "Helsti frelsari og leiðsögumaður sálna"
+          },
+          {
+            "left": "Abatur",
+            "right": "Vigtari sálnanna á hreinsunarstöð"
+          },
+          {
+            "left": "Ptahil",
+            "right": "Gallaður skapari efnisheimsins"
+          },
+          {
+            "left": "Ruha",
+            "right": "Móðir djöfullegra valdhafa plánetnanna"
+          }
+        ],
+        "correctAnswer": [
+          "Hibil Ziwa",
+          "Helsti frelsari og leiðsögumaður sálna",
+          "Abatur",
+          "Vigtari sálnanna á hreinsunarstöð",
+          "Ptahil",
+          "Gallaður skapari efnisheimsins",
+          "Ruha",
+          "Móðir djöfullegra valdhafa plánetnanna"
+        ],
+        "explanation": "Þessar persónur gegna lykilhlutverkum í kosmíska drama mandea um sköpun sálarinnar, fangelsun hennar og för til frelsunar."
+      },
+      {
+        "id": "mandaeism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Ef sál mistekst dómurinn á vogarskálum Abatur, hvert er líklegasta örlög hennar?",
+        "options": [
+          "Tafarlaus eyðing",
+          "Innganga í neðra stig himnaríkis",
+          "Að vera send að eilífu í Myrkraheiminn",
+          "Endurholdgun í efnisheiminum"
+        ],
+        "correctAnswer": "Endurholdgun í efnisheiminum",
+        "explanation": "Sálum sem Abatur telur óverðugar er yfirleitt kastað aftur niður í efnisheiminn til annars lífs, til að ganga í gegnum hringrásina á ný."
+      }
+    ]
+  }
+}

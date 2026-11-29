@@ -1,0 +1,1194 @@
+{
+  "id": "aboriginal-dreamtime",
+  "name": "Aboriginernas drömtid i Australien",
+  "description": "Utforska den australiska urbefolkningens syn på döden som en återgång till Drömtiden, det tidlösa rike där individuella andar förenas med förfädersväsen och själva landet, med betoning på vikten av rätt ceremonier.",
+  "icon": "boomerang",
+  "color": "#800000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "aboriginal-intro",
+      "title": "Aboriginernas drömtid: återvändandet till Drömtiden",
+      "order": 1,
+      "content": "De australiska aboriginerna ser döden som en återgång till Drömtiden, det tidlösa rike där all tillvaro har sitt ursprung och förblir. Drömtiden är inte en händelse i det förflutna utan ett evigt ’nu’. Skapelsens förfäder fortsätter att vandra där, och deras färder formar och upprätthåller landskapet. När människor dör återvänder deras andar till denna eviga berättartid och förenas med förfädersväsen och med själva landet.",
+      "keyTerms": [
+        "Drömtiden",
+        "Evigt nu",
+        "Skapelsens förfäder",
+        "Mokoi",
+        "Jarnpa"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q1-1",
+          "type": "multipleChoice",
+          "question": "Vad är ’Drömtiden’ i den australiska urbefolkningens tro?",
+          "options": [
+            "Ett paradis i framtiden",
+            "En historisk period i det förflutna",
+            "Ett tidlöst rike där all tillvaro har sitt ursprung och förblir",
+            "En form av straff efter döden"
+          ],
+          "correctAnswer": "Ett tidlöst rike där all tillvaro har sitt ursprung och förblir",
+          "explanation": "De australiska aboriginerna ser döden som en återgång till Drömtiden, det tidlösa rike där all tillvaro har sitt ursprung och förblir."
+        },
+        {
+          "id": "aboriginal-q1-2",
+          "type": "trueFalse",
+          "question": "Drömtiden betraktas som en historisk händelse som avslutades för länge sedan.",
+          "correctAnswer": "false",
+          "explanation": "Drömtiden är inte förflutet, nutid eller framtid utan ett evigt nu."
+        },
+        {
+          "id": "aboriginal-q1-3",
+          "type": "multipleChoice",
+          "question": "Hur förhåller sig skapelsens förfäder till det fysiska landskapet?",
+          "options": [
+            "De förstörde det under skapelsen",
+            "Deras färder formade det och upprätthåller det fortfarande",
+            "De har ingen koppling till den fysiska verkligheten",
+            "De fanns bara innan landet bildades"
+          ],
+          "correctAnswer": "Deras färder formade det och upprätthåller det fortfarande",
+          "explanation": "Skapelsens förfäder fortsätter att vandra i Drömtiden, och deras färder formar och upprätthåller landskapet."
+        },
+        {
+          "id": "aboriginal-q1-4",
+          "type": "trueFalse",
+          "question": "Döden är i aboriginsk tro ett slut snarare än en förvandling.",
+          "correctAnswer": "false",
+          "explanation": "När människor dör återvänder deras andar till denna eviga berättartid och förenas med förfädersväsen och med själva landet."
+        },
+        {
+          "id": "aboriginal-q1-5",
+          "type": "multipleChoice",
+          "question": "Vad händer med individuella andar när de dör?",
+          "options": [
+            "De upphör att existera",
+            "De förenas med förfädersväsen och med landet",
+            "De blir stjärnor på himlen",
+            "De döms och skickas till himlen eller helvetet"
+          ],
+          "correctAnswer": "De förenas med förfädersväsen och med landet",
+          "explanation": "När människor dör återvänder deras andar till denna eviga berättartid och förenas med förfädersväsen och med själva landet."
+        },
+        {
+          "id": "aboriginal-q1-6",
+          "type": "trueFalse",
+          "question": "Drömtiden existerar samtidigt som dåtid, nutid och framtid, som ett evigt ’nu’.",
+          "correctAnswer": "true",
+          "explanation": "Drömtiden är inte en händelse i det förflutna utan ett evigt ’nu’."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-ceremonies-ghosts",
+      "title": "Ceremonier och andar",
+      "order": 2,
+      "content": "Rätta ceremonier är avgörande för att andarna ska kunna ta sig säkert tillbaka till Drömtiden. Utan dem kan andarna bli ’mokoi’ eller ’jarnpa’, farliga spöken som kan föra sjukdom och olycka över de levande. Begravningsriterna skiljer sig avsevärt mellan de hundratals aboriginska grupperna, men innehåller ofta rökceremonier för att vägleda andarna, tabun kring namn och ägodelar som undviks samt slutgiltiga ritualer som gör det möjligt för de döda att fullt ut införlivas i Drömtiden.",
+      "keyTerms": [
+        "Mokoi",
+        "Jarnpa",
+        "Rökceremonier",
+        "Undvikandetabun",
+        "Begravningsriter"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q2-1",
+          "type": "multipleChoice",
+          "question": "Vad kan andar bli utan rätta ceremonier?",
+          "options": [
+            "Skapelsens förfäder",
+            "Skyddande kami",
+            "Mokoi eller jarnpa (farliga spöken)",
+            "Stjärnor"
+          ],
+          "correctAnswer": "Mokoi eller jarnpa (farliga spöken)",
+          "explanation": "Utan dem blir andarna mokoi eller jarnpa, farliga spöken som för med sig sjukdom och olycka."
+        },
+        {
+          "id": "aboriginal-q2-2",
+          "type": "trueFalse",
+          "question": "Begravningsriterna är identiska i alla australiska aboriginska grupper.",
+          "correctAnswer": "false",
+          "explanation": "Begravningsriterna varierar mellan hundratals grupper men har gemensamma inslag."
+        },
+        {
+          "id": "aboriginal-q2-3",
+          "type": "matching",
+          "question": "Para ihop den ceremoniella praktiken med dess syfte:",
+          "pairs": [
+            {
+              "left": "Rökceremonier",
+              "right": "Leder andarna säkert"
+            },
+            {
+              "left": "Undvikandetabun",
+              "right": "Respekt för den avlidne"
+            },
+            {
+              "left": "Slutgiltiga ritualer",
+              "right": "Ger full införlivning i Drömtiden"
+            }
+          ],
+          "correctAnswer": [
+            "Rökceremonier",
+            "Leder andarna säkert",
+            "Undvikandetabun",
+            "Respekt för den avlidne",
+            "Slutgiltiga ritualer",
+            "Ger full införlivning i Drömtiden"
+          ],
+          "explanation": "Dessa ceremoniella inslag samverkar för att säkerställa en rätt andlig övergång."
+        },
+        {
+          "id": "aboriginal-q2-4",
+          "type": "trueFalse",
+          "question": "Mokoi och jarnpa är välvilliga andar som skyddar de levande.",
+          "correctAnswer": "false",
+          "explanation": "Utan rätta ceremonier kan andarna bli ’mokoi’ eller ’jarnpa’, farliga spöken som kan föra sjukdom och olycka över de levande."
+        },
+        {
+          "id": "aboriginal-q2-5",
+          "type": "multipleChoice",
+          "question": "Vad är syftet med undvikandetabun i begravningsriterna?",
+          "options": [
+            "Att snabbt glömma den avlidne",
+            "Att visa respekt för den avlidne",
+            "Att förhindra att andra dör",
+            "Att spara pengar på ceremonierna"
+          ],
+          "correctAnswer": "Att visa respekt för den avlidne",
+          "explanation": "Undvikandetabun kring namn och ägodelar visar respekt för den avlidne."
+        },
+        {
+          "id": "aboriginal-q2-6",
+          "type": "trueFalse",
+          "question": "Slutgiltiga ritualer gör det möjligt för de döda att fullt ut införlivas i Drömtiden.",
+          "correctAnswer": "true",
+          "explanation": "Slutgiltiga ritualer gör det möjligt för de döda att fullt ut införlivas i Drömtiden."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-integration",
+      "title": "Införlivning i landet och förfäderna",
+      "order": 3,
+      "content": "När vissa andar har införlivats helt går de in i särskilda delar av landskapet, till exempel stenar, träd eller vattenhål, och blir ’förökningsplatser’ där deras väsen stärker deras totemart. Andra andar ansluter sig till förfädersväsendena på deras eviga färder, och deras individuella identitet smälter samman med större arketypiska krafter. Denna djupa förbindelse understryker att döden inte är ett slut utan en förvandling, där individen blir en del av Drömtidens och landets större, tidlösa väv.",
+      "keyTerms": [
+        "Förökningsplatser",
+        "Totemart",
+        "Arketypiska krafter",
+        "Förvandling"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q3-1",
+          "type": "multipleChoice",
+          "question": "Vad är ’förökningsplatser’ (increase sites)?",
+          "options": [
+            "Platser där andar straffas",
+            "Platser där andarnas väsen stärker totemarter",
+            "Tillfälliga viloplatser för andar",
+            "Områden där ritualer är förbjudna"
+          ],
+          "correctAnswer": "Platser där andarnas väsen stärker totemarter",
+          "explanation": "Vissa andar går in i särskilda delar av landskapet, som stenar, träd eller vattenhål, och blir förökningsplatser där deras väsen stärker deras totemart."
+        },
+        {
+          "id": "aboriginal-q3-2",
+          "type": "trueFalse",
+          "question": "Den individuella identiteten bevaras alltid skild från förfädersväsendena i Drömtiden.",
+          "correctAnswer": "false",
+          "explanation": "Andra ansluter sig till förfädersväsendena på deras eviga färder, och deras individuella identitet smälter samman med större arketypiska krafter."
+        },
+        {
+          "id": "aboriginal-q3-3",
+          "type": "multipleChoice",
+          "question": "Hur bidrar andar som går in i landskapsdelar till den naturliga världen?",
+          "options": [
+            "De förstör landskapet",
+            "De har ingen effekt på naturen",
+            "Deras väsen stärker deras totemart",
+            "De hindrar andra från att besöka platsen"
+          ],
+          "correctAnswer": "Deras väsen stärker deras totemart",
+          "explanation": "Vissa andar går in i särskilda delar av landskapet, som stenar, träd eller vattenhål, och blir förökningsplatser där deras väsen stärker deras totemart."
+        },
+        {
+          "id": "aboriginal-q3-4",
+          "type": "trueFalse",
+          "question": "I aboriginsk kosmologi betraktas döden som ett slut.",
+          "correctAnswer": "false",
+          "explanation": "Denna djupa förbindelse understryker att döden inte är ett slut utan en förvandling, där individen blir en del av Drömtidens och landets större, tidlösa väv."
+        },
+        {
+          "id": "aboriginal-q3-5",
+          "type": "multipleChoice",
+          "question": "Vad händer när andar ansluter sig till förfädersväsendena?",
+          "options": [
+            "De behåller sin individuella identitet helt",
+            "De straffas för jordiska synder",
+            "Deras identitet smälter samman med större arketypiska krafter",
+            "De blir människor igen omedelbart"
+          ],
+          "correctAnswer": "Deras identitet smälter samman med större arketypiska krafter",
+          "explanation": "Andra andar ansluter sig till förfädersväsendena på deras eviga färder, och deras individuella identitet smälter samman med större arketypiska krafter."
+        },
+        {
+          "id": "aboriginal-q3-6",
+          "type": "trueFalse",
+          "question": "Förökningsplatser är platser där andar stärker sina totemarter.",
+          "correctAnswer": "true",
+          "explanation": "Vissa andar går in i särskilda delar av landskapet, som stenar, träd eller vattenhål, och blir förökningsplatser där deras väsen stärker deras totemart."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-regional-variations",
+      "title": "Regionala variationer i synen på livet efter detta",
+      "order": 4,
+      "content": "Även om Drömtiden är ett enande begrepp varierar de specifika föreställningarna om livet efter detta kraftigt mellan kontinentens över 250 språkgrupper. I Arnhemland tror yolngufolket att andarna reser till de dödas ö, Burralku, i en kanot som dras av morgonstjärnsandar. Folk i centrala öknen talar ofta om att andarna återvänder till bestämda vattenhål eller klippformationer. Kustgrupper kan föreställa sig att andarna reser över havet till avlägsna länder. Dessa variationer speglar djupa band till lokala landskap och visar hur geografin formar den andliga förståelsen. Trots skillnaderna delar alla den grundläggande tron att döden för tillbaka andan till tillvarons heliga dimension.",
+      "keyTerms": [
+        "Burralku",
+        "Morgonstjärnsandar",
+        "Regional mångfald",
+        "Helig geografi",
+        "Andarnas färder"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q4-1",
+          "type": "multipleChoice",
+          "question": "Vad är Burralku i yolngufolkets tro?",
+          "options": [
+            "En typ av begravningsceremoni",
+            "De dödas ö",
+            "Ett farligt spöke",
+            "En skapelsens förfader"
+          ],
+          "correctAnswer": "De dödas ö",
+          "explanation": "Yolngufolket tror att andarna reser till Burralku, de dödas ö, i en kanot som dras av morgonstjärnsandar."
+        },
+        {
+          "id": "aboriginal-q4-2",
+          "type": "trueFalse",
+          "question": "Alla aboriginska grupper delar identiska specifika föreställningar om vart andarna går efter döden.",
+          "correctAnswer": "false",
+          "explanation": "De specifika föreställningarna om livet efter detta varierar kraftigt mellan över 250 språkgrupper, men alla delar tron på återgång till den heliga dimensionen."
+        },
+        {
+          "id": "aboriginal-q4-3",
+          "type": "multipleChoice",
+          "question": "Hur påverkar geografin aboriginernas föreställningar om livet efter detta?",
+          "options": [
+            "Den har ingen påverkan på de andliga föreställningarna",
+            "Olika landskap formar olika andliga uppfattningar",
+            "Endast öknens folk har föreställningar om livet efter detta",
+            "Geografin avgör vem som får hålla ceremonier"
+          ],
+          "correctAnswer": "Olika landskap formar olika andliga uppfattningar",
+          "explanation": "Variationerna speglar djupa band till lokala landskap och visar hur geografin formar den andliga förståelsen."
+        },
+        {
+          "id": "aboriginal-q4-4",
+          "type": "trueFalse",
+          "question": "Morgonstjärnsandar drar kanoten till Burralku i yolngufolkets tro.",
+          "correctAnswer": "true",
+          "explanation": "Yolngufolket tror att andarna reser till Burralku, de dödas ö, i en kanot som dras av morgonstjärnsandar."
+        },
+        {
+          "id": "aboriginal-q4-5",
+          "type": "multipleChoice",
+          "question": "Vart tror folk i centrala öknen ofta att andarna återvänder?",
+          "options": [
+            "Till havet",
+            "Till bergstoppar",
+            "Till bestämda vattenhål eller klippformationer",
+            "Till underjordiska grottor"
+          ],
+          "correctAnswer": "Till bestämda vattenhål eller klippformationer",
+          "explanation": "Folk i centrala öknen talar ofta om att andarna återvänder till bestämda vattenhål eller klippformationer."
+        },
+        {
+          "id": "aboriginal-q4-6",
+          "type": "trueFalse",
+          "question": "Trots regionala skillnader delar alla aboriginska grupper tron på återgång till den heliga dimensionen.",
+          "correctAnswer": "true",
+          "explanation": "Trots skillnaderna delar alla den grundläggande tron att döden för tillbaka andan till tillvarons heliga dimension."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-ancestral-kinship",
+      "title": "Förfäder, släktskap och fortsatta relationer",
+      "order": 5,
+      "content": "Döden bryter inte släktbanden i aboriginsk förståelse. De avlidna förblir aktiva medlemmar i familjen och klanen och kräver fortlöpande erkännande och respekt. Levande släktingar upprätthåller relationerna genom drömmar, ceremonier och erkännandet av förfädernas närvaro i landet. Förfäderna kommunicerar genom naturens tecken, till exempel ovanligt djurbeteende, väderomslag eller drömmar, och vägleder och ibland varnar sina ättlingar. Begreppet ’sorry business’ omfattar inte bara begravningsriterna utan även det fortlöpande ansvaret att hedra förfäderliga band. Släktskapssystemen avgör specifika ritualförpliktelser, där mors- och farssläktingar ofta har olika ceremoniella roller. Denna fortsatta relation understryker att döden förvandlar snarare än avslutar sociala band.",
+      "keyTerms": [
+        "Sorry business",
+        "Släktskapsförpliktelser",
+        "Förfädernas kommunikation",
+        "Besök i drömmar",
+        "Ritualansvar"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q5-1",
+          "type": "multipleChoice",
+          "question": "Vad är ’sorry business’ i aboriginsk kultur?",
+          "options": [
+            "En formell ursäktceremoni",
+            "Affärer med sorg",
+            "Begravningsriter och fortlöpande skyldigheter att hedra förfäderna",
+            "En typ av meditation"
+          ],
+          "correctAnswer": "Begravningsriter och fortlöpande skyldigheter att hedra förfäderna",
+          "explanation": "’Sorry business’ omfattar inte bara begravningsriterna utan även det fortlöpande ansvaret att hedra förfäderliga band."
+        },
+        {
+          "id": "aboriginal-q5-2",
+          "type": "trueFalse",
+          "question": "Förfäder kan kommunicera med levande släktingar genom naturens tecken och drömmar.",
+          "correctAnswer": "true",
+          "explanation": "Förfäderna kommunicerar genom naturens tecken, ovanligt djurbeteende, väderomslag eller drömmar, och vägleder och ibland varnar sina ättlingar."
+        },
+        {
+          "id": "aboriginal-q5-3",
+          "type": "matching",
+          "question": "Para ihop begreppet med dess innebörd:",
+          "pairs": [
+            {
+              "left": "Släktskapsförpliktelser",
+              "right": "Avgör ritualansvar"
+            },
+            {
+              "left": "Besök i drömmar",
+              "right": "Metod för kommunikation med förfäderna"
+            },
+            {
+              "left": "Naturens tecken",
+              "right": "Budskap från väder och djur"
+            },
+            {
+              "left": "Sorry business",
+              "right": "Fortlöpande hedrande av förfäderna"
+            }
+          ],
+          "correctAnswer": [
+            "Släktskapsförpliktelser",
+            "Avgör ritualansvar",
+            "Besök i drömmar",
+            "Metod för kommunikation med förfäderna",
+            "Naturens tecken",
+            "Budskap från väder och djur",
+            "Sorry business",
+            "Fortlöpande hedrande av förfäderna"
+          ],
+          "explanation": "Dessa inslag bildar det komplexa nätverket av fortsatta relationer mellan levande och döda."
+        },
+        {
+          "id": "aboriginal-q5-4",
+          "type": "trueFalse",
+          "question": "Döden bryter alla släktband i aboriginsk förståelse.",
+          "correctAnswer": "false",
+          "explanation": "Döden bryter inte släktbanden i aboriginsk förståelse. De avlidna förblir aktiva medlemmar i familjen och klanen."
+        },
+        {
+          "id": "aboriginal-q5-5",
+          "type": "multipleChoice",
+          "question": "Hur upprätthåller levande släktingar relationen till de avlidna?",
+          "options": [
+            "Genom att helt glömma dem",
+            "Genom drömmar, ceremonier och erkännande av förfädernas närvaro",
+            "Endast genom skriftliga dokument",
+            "Genom att undvika all omnämnande av dem"
+          ],
+          "correctAnswer": "Genom drömmar, ceremonier och erkännande av förfädernas närvaro",
+          "explanation": "Levande släktingar upprätthåller relationerna genom drömmar, ceremonier och erkännandet av förfädernas närvaro i landet."
+        },
+        {
+          "id": "aboriginal-q5-6",
+          "type": "trueFalse",
+          "question": "Släktskapssystemen avgör specifika ritualförpliktelser, där mors- och farssläktingar ofta har olika ceremoniella roller.",
+          "correctAnswer": "true",
+          "explanation": "Släktskapssystemen avgör specifika ritualförpliktelser, där mors- och farssläktingar ofta har olika ceremoniella roller."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-sacred-sites",
+      "title": "Heliga platser och andarnas land",
+      "order": 6,
+      "content": "Heliga platser fungerar som portaler mellan den fysiska världen och Drömtiden, platser där gränsen mellan liv och död blir genomsläpplig. Dessa platser, som ofta är slående geologiska formationer, markerar var skapelsens förfäder uppstod, utförde viktiga handlingar eller gick in i jorden. Uluru har till exempel många platser knutna till förfädersaktiviteter och andliga övergångar. Många heliga platser är ’avlatsplatser’ där andar väntar på att födas, medan andra är bestämmelseorter för nyligen avlidna. Tillträdet till dessa platser regleras strikt av traditionell lag, och vissa platser är förbjudna för vissa kön eller för oinvigda personer. Att förstöra eller vanhelga heliga platser tros störa både förfädernas andar och den kosmiska ordningen. Att förstå och skydda dessa platser är väsentligt för att upprätthålla det andliga välbefinnandet hos både land och folk.",
+      "keyTerms": [
+        "Heliga platser",
+        "Avlatsplatser",
+        "Andarnas land",
+        "Traditionell lag",
+        "Kosmisk ordning"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q6-1",
+          "type": "multipleChoice",
+          "question": "Vilken roll spelar heliga platser i den aboriginska andligheten?",
+          "options": [
+            "De är turistattraktioner",
+            "Portaler mellan den fysiska världen och Drömtiden",
+            "Platser som man bör undvika till varje pris",
+            "Moderna ceremoniella uppfinningar"
+          ],
+          "correctAnswer": "Portaler mellan den fysiska världen och Drömtiden",
+          "explanation": "Heliga platser fungerar som portaler mellan den fysiska världen och Drömtiden, där gränsen mellan liv och död blir genomsläpplig."
+        },
+        {
+          "id": "aboriginal-q6-2",
+          "type": "trueFalse",
+          "question": "Vem som helst kan fritt besöka alla aboriginska heliga platser.",
+          "correctAnswer": "false",
+          "explanation": "Tillträdet till dessa platser regleras strikt av traditionell lag, och vissa platser är förbjudna för vissa kön eller för oinvigda personer."
+        },
+        {
+          "id": "aboriginal-q6-3",
+          "type": "multipleChoice",
+          "question": "Vad är ’avlatsplatser’ (conception sites)?",
+          "options": [
+            "Moderna sjukhus",
+            "Platser där idéer formas",
+            "Platser där andar väntar på att födas",
+            "Platser för planering av ceremonier"
+          ],
+          "correctAnswer": "Platser där andar väntar på att födas",
+          "explanation": "Många heliga platser är ’avlatsplatser’ där andar väntar på att födas."
+        },
+        {
+          "id": "aboriginal-q6-4",
+          "type": "trueFalse",
+          "question": "Att förstöra heliga platser tros störa den kosmiska ordningen.",
+          "correctAnswer": "true",
+          "explanation": "Att förstöra eller vanhelga heliga platser tros störa både förfädernas andar och den kosmiska ordningen."
+        },
+        {
+          "id": "aboriginal-q6-5",
+          "type": "multipleChoice",
+          "question": "Vilka geologiska drag fungerar ofta som heliga platser?",
+          "options": [
+            "Endast byggnader av människor",
+            "Parkeringsplatser",
+            "Slående geologiska formationer",
+            "Moderna byggnader"
+          ],
+          "correctAnswer": "Slående geologiska formationer",
+          "explanation": "Dessa platser, som ofta är slående geologiska formationer, markerar var skapelsens förfäder uppstod, utförde viktiga handlingar eller gick in i jorden."
+        },
+        {
+          "id": "aboriginal-q6-6",
+          "type": "trueFalse",
+          "question": "Att förstå och skydda heliga platser är väsentligt för det andliga välbefinnandet hos både land och folk.",
+          "correctAnswer": "true",
+          "explanation": "Att förstå och skydda dessa platser är väsentligt för att upprätthålla det andliga välbefinnandet hos både land och folk."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-time-eternity",
+      "title": "Tid, evighet och tillvarons natur",
+      "order": 7,
+      "content": "Aboriginernas tidsbegrepp skiljer sig i grunden från den linjära västerländska förståelsen. Drömtiden existerar som ett evigt nu där dåtid, nutid och framtid möts. Döden är inte en förflyttning från en tid till en annan utan en förskjutning i den dimensionella medvetenheten. Skapelsehändelser är inte historiska utan pågår evigt: förfäderna skapar världen och bor i den samtidigt. Detta cykliska tidsbegrepp innebär att individer alltid har funnits i Drömtiden och alltid kommer att finnas där. Livet utgör en kort framträdelse i fysisk form innan man återvänder till den eviga dimensionen. Vissa grupper beskriver flera själar eller andliga aspekter, där olika delar får olika öden efter döden. Denna komplexa tidsfilosofi utmanar västerländska föreställningar om dödligheten och antyder att döden bara är en förändring av det eviga existensens sätt.",
+      "keyTerms": [
+        "Evigt nu",
+        "Cyklisk tid",
+        "Dimensionell medvetenhet",
+        "Flera själar",
+        "Evig tillvaro"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q7-1",
+          "type": "multipleChoice",
+          "question": "Hur skiljer sig det aboriginska tidsbegreppet från den västerländska linjära tiden?",
+          "options": [
+            "Det går bakåt i stället för framåt",
+            "Dåtid, nutid och framtid möts i ett evigt nu",
+            "Tiden går snabbare i Drömtiden",
+            "Det finns inget tidsbegrepp"
+          ],
+          "correctAnswer": "Dåtid, nutid och framtid möts i ett evigt nu",
+          "explanation": "Drömtiden existerar som ett evigt nu där dåtid, nutid och framtid möts."
+        },
+        {
+          "id": "aboriginal-q7-2",
+          "type": "trueFalse",
+          "question": "Skapelsehändelser i aboriginsk tro är historiska händelser som inträffade en gång i det förflutna.",
+          "correctAnswer": "false",
+          "explanation": "Skapelsehändelser är inte historiska utan pågår evigt: förfäderna skapar världen och bor i den samtidigt."
+        },
+        {
+          "id": "aboriginal-q7-3",
+          "type": "multipleChoice",
+          "question": "Vad representerar döden i detta tidsliga ramverk?",
+          "options": [
+            "Slutet på tillvaron",
+            "En förflyttning till framtiden",
+            "En förskjutning i den dimensionella medvetenheten",
+            "Straff för missgärningar"
+          ],
+          "correctAnswer": "En förskjutning i den dimensionella medvetenheten",
+          "explanation": "Döden är inte en förflyttning från en tid till en annan utan en förskjutning i den dimensionella medvetenheten."
+        },
+        {
+          "id": "aboriginal-q7-4",
+          "type": "trueFalse",
+          "question": "Vissa aboriginska grupper tror på flera själar med olika öden efter döden.",
+          "correctAnswer": "true",
+          "explanation": "Vissa grupper beskriver flera själar eller andliga aspekter, där olika delar får olika öden efter döden."
+        },
+        {
+          "id": "aboriginal-q7-5",
+          "type": "multipleChoice",
+          "question": "Vad innebär det cykliska tidsbegreppet för individens tillvaro?",
+          "options": [
+            "Individer existerar bara en gång",
+            "Individer har alltid funnits och kommer alltid att finnas i Drömtiden",
+            "Tiden går bakåt för andarna",
+            "Tillvaron begränsas till det jordiska livet"
+          ],
+          "correctAnswer": "Individer har alltid funnits och kommer alltid att finnas i Drömtiden",
+          "explanation": "Detta cykliska tidsbegrepp innebär att individer alltid har funnits i Drömtiden och alltid kommer att finnas där."
+        },
+        {
+          "id": "aboriginal-q7-6",
+          "type": "trueFalse",
+          "question": "Livet är ett permanent tillstånd medan döden är tillfällig i aboriginsk tro.",
+          "correctAnswer": "false",
+          "explanation": "Livet utgör en kort framträdelse i fysisk form innan man återvänder till den eviga dimensionen."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-death-rituals",
+      "title": "Dödsriter i olika grupper",
+      "order": 8,
+      "content": "Dödsriterna varierar enormt i Australiens aboriginska kulturer, vilket speglar kulturell mångfald och anpassning till miljön. Tiwifolket på Bathurst- och Melvilleöarna genomför utarbetade Pukumani-ceremonier med skulpterade stolpar och månader av ritualförpliktelser. Vissa grupper i centrala öknen praktiserar sekundär begravning, där benen tas upp efter förmultningen och får slutliga riter. Nordliga kustfolk kan använda begravningsplattformar, så att elementen rensar benen innan den slutliga gravsättningen. Sorgepraktiker omfattar att klippa håret, täcka kroppen med lera eller aska och självtillfogade sår för att visa sorg. Sorgeperiodens längd varierar från veckor till år, och änkor observerar ibland talförbud. Många grupper förstör eller fördelar om den avlidnes ägodelar, byter namn på platser som är förknippade med den avlidne och undviker att använda hens namn. Dessa olika praktiker tjänar alla till att på rätt sätt skilja de levande från de döda samtidigt som lämpliga andliga band bevaras.",
+      "keyTerms": [
+        "Pukumani-ceremonier",
+        "Sekundär begravning",
+        "Begravningsplattformar",
+        "Sorgepraktiker",
+        "Talförbud"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q8-1",
+          "type": "multipleChoice",
+          "question": "Vad är Pukumani-ceremonier?",
+          "options": [
+            "Dagliga bönerituell",
+            "Skördefiranden",
+            "Utarbetade dödsriter hos tiwifolket",
+            "Ceremonier för myndighetsförklaring"
+          ],
+          "correctAnswer": "Utarbetade dödsriter hos tiwifolket",
+          "explanation": "Tiwifolket på Bathurst- och Melvilleöarna genomför utarbetade Pukumani-ceremonier med skulpterade stolpar och månader av ritualförpliktelser."
+        },
+        {
+          "id": "aboriginal-q8-2",
+          "type": "trueFalse",
+          "question": "Alla aboriginska grupper praktiserar identiska begravningsritualer.",
+          "correctAnswer": "false",
+          "explanation": "Dödsriterna varierar enormt i Australiens aboriginska kulturer, vilket speglar kulturell mångfald och anpassning till miljön."
+        },
+        {
+          "id": "aboriginal-q8-3",
+          "type": "matching",
+          "question": "Para ihop ritualpraktiken med dess beskrivning:",
+          "pairs": [
+            {
+              "left": "Sekundär begravning",
+              "right": "Ben tas upp efter förmultningen"
+            },
+            {
+              "left": "Begravningsplattformar",
+              "right": "Elementen rensar benen före gravsättningen"
+            },
+            {
+              "left": "Lerutsmörjning",
+              "right": "Sorgepraktik som visar sorg"
+            },
+            {
+              "left": "Talförbud",
+              "right": "Änkor undviker vissa ord"
+            }
+          ],
+          "correctAnswer": [
+            "Sekundär begravning",
+            "Ben tas upp efter förmultningen",
+            "Begravningsplattformar",
+            "Elementen rensar benen före gravsättningen",
+            "Lerutsmörjning",
+            "Sorgepraktik som visar sorg",
+            "Talförbud",
+            "Änkor undviker vissa ord"
+          ],
+          "explanation": "Dessa olika praktiker tjänar alla till att på rätt sätt skilja de levande från de döda."
+        },
+        {
+          "id": "aboriginal-q8-4",
+          "type": "trueFalse",
+          "question": "Sorgeperioder är standardiserade i alla aboriginska grupper.",
+          "correctAnswer": "false",
+          "explanation": "Sorgeperiodens längd varierar från veckor till år, och änkor observerar ibland talförbud."
+        },
+        {
+          "id": "aboriginal-q8-5",
+          "type": "multipleChoice",
+          "question": "Vad händer ofta med den avlidnes ägodelar?",
+          "options": [
+            "De bevaras för evigt",
+            "De säljs med vinst",
+            "De förstörs eller fördelas om",
+            "De begravs tillsammans med kroppen"
+          ],
+          "correctAnswer": "De förstörs eller fördelas om",
+          "explanation": "Många grupper förstör eller fördelar om den avlidnes ägodelar, byter namn på platser som är förknippade med hen och undviker att använda hens namn."
+        },
+        {
+          "id": "aboriginal-q8-6",
+          "type": "trueFalse",
+          "question": "Dödsriter tjänar till att skilja de levande från de döda samtidigt som andliga band bevaras.",
+          "correctAnswer": "true",
+          "explanation": "Dessa olika praktiker tjänar alla till att på rätt sätt skilja de levande från de döda samtidigt som lämpliga andliga band bevaras."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-land-spirit-identity",
+      "title": "Den heliga triangeln: land, ande och identitet",
+      "order": 9,
+      "content": "Aboriginsk andlighet förenar oupplösligt land, ande och personlig identitet. Varje person är knuten till ett särskilt ’land’ genom avlagringsdrömmen, den plats där hens ande trädde in i moderns livmoder. Detta skapar en obruten förbindelse mellan individen, förfädersandarna och bestämda landskap. Uttrycket ’landet äger dig’ beskriver hur landet formar identiteten i stället för att människor äger territorium. Döden återför andarna till deras land och sluter tillvarons cirkel. Att skiljas från de traditionella markerna orsakar djup andlig kris, eftersom det skiljer människor från deras förfäder och deras egen andliga kärna. Moderna rörelser för markrättigheter är därför inte bara politiska utan djupt andliga och strävar efter att upprätthålla dessa väsentliga band. Landets, gemenskapens och andens hälsa uppfattas som ett integrerat system, där skada på ett led påverkar alla andra.",
+      "keyTerms": [
+        "Avlagringsdrömmen",
+        "Land",
+        "Andlig kris",
+        "Markrättigheter",
+        "Integrerat system"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q9-1",
+          "type": "multipleChoice",
+          "question": "Vad är ’avlagringsdrömmen’ (conception dreaming)?",
+          "options": [
+            "Att planera att skaffa barn",
+            "Platsen där en ande trädde in i moderns livmoder",
+            "Drömmar under graviditeten",
+            "Modern medicinsk terminologi"
+          ],
+          "correctAnswer": "Platsen där en ande trädde in i moderns livmoder",
+          "explanation": "Varje person är knuten till ett särskilt ’land’ genom avlagringsdrömmen, den plats där hens ande trädde in i moderns livmoder."
+        },
+        {
+          "id": "aboriginal-q9-2",
+          "type": "trueFalse",
+          "question": "Uttrycket ’landet äger dig’ betyder att människor äger och kontrollerar territorium.",
+          "correctAnswer": "false",
+          "explanation": "Uttrycket ’landet äger dig’ beskriver hur landet formar identiteten i stället för att människor äger territorium."
+        },
+        {
+          "id": "aboriginal-q9-3",
+          "type": "multipleChoice",
+          "question": "Varför orsakar förflyttning från de traditionella markerna en andlig kris?",
+          "options": [
+            "Förlust av ekonomiska resurser",
+            "Svårighet att lära sig nya språk",
+            "Skiljsamhet från förfäderna och den egna andliga kärnan",
+            "Förändringar i vädermönstren"
+          ],
+          "correctAnswer": "Skiljsamhet från förfäderna och den egna andliga kärnan",
+          "explanation": "Att skiljas från de traditionella markerna orsakar djup andlig kris, eftersom det skiljer människor från deras förfäder och deras egen andliga kärna."
+        },
+        {
+          "id": "aboriginal-q9-4",
+          "type": "trueFalse",
+          "question": "Land, gemenskap och ande uppfattas som separata och oberoende system.",
+          "correctAnswer": "false",
+          "explanation": "Landets, gemenskapens och andens hälsa uppfattas som ett integrerat system, där skada på ett led påverkar alla andra."
+        },
+        {
+          "id": "aboriginal-q9-5",
+          "type": "multipleChoice",
+          "question": "Varför betraktas moderna rörelser för markrättigheter som andliga?",
+          "options": [
+            "De handlar enbart om äganderätt",
+            "De strävar efter att upprätthålla väsentliga andliga band",
+            "De har ingen andlig dimension",
+            "De fokuserar uteslutande på ekonomiska fördelar"
+          ],
+          "correctAnswer": "De strävar efter att upprätthålla väsentliga andliga band",
+          "explanation": "Moderna rörelser för markrättigheter är därför inte bara politiska utan djupt andliga och strävar efter att upprätthålla dessa väsentliga band."
+        },
+        {
+          "id": "aboriginal-q9-6",
+          "type": "trueFalse",
+          "question": "Döden återför andarna till deras land och sluter tillvarons cirkel.",
+          "correctAnswer": "true",
+          "explanation": "Döden återför andarna till deras land och sluter tillvarons cirkel."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-taboos-restrictions",
+      "title": "Dödstabun och andliga restriktioner",
+      "order": 10,
+      "content": "Omfattande tabusystem omger döden i aboriginska kulturer, och de skyddar både levande och döda från andlig skada. Namntabun förbjuder att tala den avlidnes namn, ibland i flera år eller för alltid, vilket kräver språkliga omvägar eller namnbyten för levande personer som delar namnet. Bildtabun förbjuder att titta på fotografier eller inspelningar av de döda, vilket ligger bakom den välbekanta varningen ’det här programmet innehåller bilder på avlidna personer’. Platstabun kan göra vissa platser tillfälligt eller permanent otillgängliga. Könsspecifika tabun begränsar män och kvinnor från vissa delar av begravningsriterna eller från kunskap om döden. Dessa restriktioner är inte godtyckliga utan uppfattas som nödvändiga för att förhindra andlig förorening eller att reta den avlidnes ande. Att bryta tabun kan leda till sjukdom, olycka eller andligt angrepp. Moderna aboriginska samhällen navigerar mellan att upprätthålla dessa traditionella skydd och att leva i en värld som ständigt utmanar dem genom medier och teknik.",
+      "keyTerms": [
+        "Namntabun",
+        "Bildtabun",
+        "Platstabun",
+        "Könsrestriktioner",
+        "Andlig förorening"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q10-1",
+          "type": "multipleChoice",
+          "question": "Varför undviks den avlidnes namn i många aboriginska kulturer?",
+          "options": [
+            "För att snabbt glömma dem",
+            "Namntabun skyddar mot andlig skada",
+            "Namn anses vara privat egendom",
+            "För att förvirra onda andar"
+          ],
+          "correctAnswer": "Namntabun skyddar mot andlig skada",
+          "explanation": "Namntabun förbjuder att tala den avlidnes namn för att skydda både levande och döda från andlig skada."
+        },
+        {
+          "id": "aboriginal-q10-2",
+          "type": "trueFalse",
+          "question": "Bildtabun gäller bara handgjorda bilder, inte fotografier eller video.",
+          "correctAnswer": "false",
+          "explanation": "Bildtabun förbjuder att titta på fotografier eller inspelningar av de döda, vilket ligger bakom varningar om avlidna personer i medier."
+        },
+        {
+          "id": "aboriginal-q10-3",
+          "type": "multipleChoice",
+          "question": "Vad kan hända om dödstabun bryts?",
+          "options": [
+            "Ingenting av betydelse",
+            "Rättsligt åtal",
+            "Sjukdom, olycka eller andligt angrepp",
+            "Automatisk förlåtelse"
+          ],
+          "correctAnswer": "Sjukdom, olycka eller andligt angrepp",
+          "explanation": "Att bryta tabun kan leda till sjukdom, olycka eller andligt angrepp."
+        },
+        {
+          "id": "aboriginal-q10-4",
+          "type": "matching",
+          "question": "Para ihop tabutypen med dess restriktion:",
+          "pairs": [
+            {
+              "left": "Namntabun",
+              "right": "Får inte nämna den avlidnes namn"
+            },
+            {
+              "left": "Bildtabun",
+              "right": "Får inte se bilder på de döda"
+            },
+            {
+              "left": "Platstabun",
+              "right": "Vissa platser är otillgängliga"
+            },
+            {
+              "left": "Könstabun",
+              "right": "Begränsat deltagande i begravningen"
+            }
+          ],
+          "correctAnswer": [
+            "Namntabun",
+            "Får inte nämna den avlidnes namn",
+            "Bildtabun",
+            "Får inte se bilder på de döda",
+            "Platstabun",
+            "Vissa platser är otillgängliga",
+            "Könstabun",
+            "Begränsat deltagande i begravningen"
+          ],
+          "explanation": "Dessa tabusystem skyddar både levande och döda från andlig skada."
+        },
+        {
+          "id": "aboriginal-q10-5",
+          "type": "trueFalse",
+          "question": "Namntabun kan kräva att levande personer byter namn om de delar namn med den avlidne.",
+          "correctAnswer": "true",
+          "explanation": "Namntabun förbjuder att tala den avlidnes namn, ibland i flera år eller för alltid, vilket kräver språkliga omvägar eller namnbyten för levande personer som delar namnet."
+        },
+        {
+          "id": "aboriginal-q10-6",
+          "type": "multipleChoice",
+          "question": "Hur hanterar moderna aboriginska samhällen traditionella tabun?",
+          "options": [
+            "De överger alla traditionella restriktioner",
+            "De ignorerar modern teknik",
+            "De navigerar mellan att upprätthålla skydden och att leva i en modern värld",
+            "De upprätthåller tabun med rättsliga åtgärder"
+          ],
+          "correctAnswer": "De navigerar mellan att upprätthålla skydden och att leva i en modern värld",
+          "explanation": "Moderna aboriginska samhällen navigerar mellan att upprätthålla dessa traditionella skydd och att leva i en värld som ständigt utmanar dem genom medier och teknik."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-elders-knowledge",
+      "title": "Äldste, kunskapsbärare och helig visdom",
+      "order": 11,
+      "content": "De äldste har avgörande roller som broar mellan den fysiska och den andliga världen. De besitter kunskap om döden, ceremonier och kommunikation med förfäderna, och den säkrar kulturens kontinuitet. Inte alla äldre personer blir äldste, eftersom statusen kräver djup kulturell kunskap, andlig auktoritet och gemenskapens erkännande. De äldste tolkar tecken från avlidna förfäder, leder begravningsceremonierna och avgör när sorgeperioderna tar slut. De bär på ’insiderkunskap’ om dödens mysterier, som avslöjas gradvis genom initieringsstadier. Vissa äldste specialiserar sig som ’kloka människor’ eller traditionella healers, som kan kommunicera direkt med andar och röra sig mellan världarna. Förlusten av en äldste är särskilt smärtsam, eftersom den innebär inte bara personlig sorg utan också en möjlig förlust av oersättlig helig kunskap. Moderna utmaningar består i att säkerställa kunskapsöverföringen när de traditionella initieringssystemen råkar i kris. Unga människor söker allt oftare de äldstes vägledning för att förstå döden och upprätthålla andliga band i en samtida kontext.",
+      "keyTerms": [
+        "Äldste",
+        "Insiderkunskap",
+        "Kloka människor",
+        "Kunskapsöverföring",
+        "Andlig auktoritet"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q11-1",
+          "type": "multipleChoice",
+          "question": "Vad skiljer en äldste från en helt vanlig äldre person?",
+          "options": [
+            "Enbart ålder avgör äldsteställningen",
+            "Statlig utnämning",
+            "Djup kulturell kunskap och andlig auktoritet",
+            "Rikedom och egendom"
+          ],
+          "correctAnswer": "Djup kulturell kunskap och andlig auktoritet",
+          "explanation": "Inte alla äldre personer blir äldste, eftersom statusen kräver djup kulturell kunskap, andlig auktoritet och gemenskapens erkännande."
+        },
+        {
+          "id": "aboriginal-q11-2",
+          "type": "trueFalse",
+          "question": "All helig kunskap om döden delas fritt med alla i gemenskapen.",
+          "correctAnswer": "false",
+          "explanation": "De äldste bär på ’insiderkunskap’ om dödens mysterier, som avslöjas gradvis genom initieringsstadier."
+        },
+        {
+          "id": "aboriginal-q11-3",
+          "type": "multipleChoice",
+          "question": "Vilka är ’kloka människor’ i aboriginsk kultur?",
+          "options": [
+            "Universitetsutexaminerade",
+            "Skickliga hantverkare",
+            "Traditionella healers som kommunicerar med andar",
+            "Politiska ledare"
+          ],
+          "correctAnswer": "Traditionella healers som kommunicerar med andar",
+          "explanation": "Vissa äldste specialiserar sig som ’kloka människor’ eller traditionella healers, som kan kommunicera direkt med andar och röra sig mellan världarna."
+        },
+        {
+          "id": "aboriginal-q11-4",
+          "type": "trueFalse",
+          "question": "Förlusten av en äldste påverkar endast hens närmaste familj.",
+          "correctAnswer": "false",
+          "explanation": "Förlusten av en äldste är särskilt smärtsam, eftersom den innebär inte bara personlig sorg utan också en möjlig förlust av oersättlig helig kunskap."
+        },
+        {
+          "id": "aboriginal-q11-5",
+          "type": "multipleChoice",
+          "question": "Vilken modern utmaning finns för kunskapsöverföringen om äldstes kunskap?",
+          "options": [
+            "För många äldste",
+            "Överdriven dokumentation",
+            "De traditionella initieringssystemen råkar i kris",
+            "Brist på intresse från de äldste"
+          ],
+          "correctAnswer": "De traditionella initieringssystemen råkar i kris",
+          "explanation": "Moderna utmaningar består i att säkerställa kunskapsöverföringen när de traditionella initieringssystemen råkar i kris."
+        },
+        {
+          "id": "aboriginal-q11-6",
+          "type": "trueFalse",
+          "question": "Unga människor söker allt oftare de äldstes vägledning för att förstå döden och upprätthålla andliga band.",
+          "correctAnswer": "true",
+          "explanation": "Unga människor söker allt oftare de äldstes vägledning för att förstå döden och upprätthålla andliga band i en samtida kontext."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-contemporary-challenges",
+      "title": "Samtida utmaningar och anpassningar",
+      "order": 12,
+      "content": "Moderna aboriginska samhällen möter särskilda utmaningar när de ska bevara traditionella dödsseder i det samtida australiensiska samhället. Stadsboende aboriginer kan ha svårt att föra avlidna släktingar tillbaka till sitt land för en rätt begravning, och tvingas då till kreativa anpassningar, till exempel att bära med sig jord från hemlandet till begravningar i staden. Den digitala tidsåldern skapar dilemman kring avlidnas profiler i sociala medier och minnessidor på nätet, som krockar med bildtabun. Vissa samhällen utvecklar protokoll för ’digital sorry business’, som innebär att man hanterar den avlidnes närvaro på nätet. Klimatförändringarna hotar heliga platser och stör de säsongsbundna ceremoniella cyklerna. Rättssystemen kolliderar ofta med de traditionella seden kring begravningsplatser och tidsramar. Trots utmaningarna präglas de samtida angreppssätten av påfallande motståndskraft och innovation. Samhällena blandar traditionella och moderna inslag och använder tekniken för att upprätthålla band över stora avstånd samtidigt som de bevarar det väsentliga andliga innehållet. Unga aboriginer tar allt oftare tillbaka traditionell kunskap om döden och ser den som avgörande för sin kulturella identitet och sitt andliga välbefinnande.",
+      "keyTerms": [
+        "Stadsanpassningar",
+        "Digital sorry business",
+        "Klimatförändringarnas effekter",
+        "Rättsliga konflikter",
+        "Kulturell motståndskraft"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q12-1",
+          "type": "multipleChoice",
+          "question": "Hur anpassar stadsboende aboriginer sina begravningsseder?",
+          "options": [
+            "Överger alla traditionella seder",
+            "Bär med sig jord från hemlandet till begravningar i staden",
+            "Använder enbart moderna västerländska metoder",
+            "Undviker begravningar helt"
+          ],
+          "correctAnswer": "Bär med sig jord från hemlandet till begravningar i staden",
+          "explanation": "Stadsboende aboriginer kan ha svårt att föra avlidna släktingar tillbaka till sitt land, och tvingas då till anpassningar som att bära med sig jord från hemlandet till begravningar i staden."
+        },
+        {
+          "id": "aboriginal-q12-2",
+          "type": "trueFalse",
+          "question": "Sociala medier och digital minneskultur skapar inga konflikter med traditionella aboriginska begravningsseder.",
+          "correctAnswer": "false",
+          "explanation": "Den digitala tidsåldern skapar dilemman där avlidnas profiler i sociala medier och minnessidor på nätet krockar med bildtabun."
+        },
+        {
+          "id": "aboriginal-q12-3",
+          "type": "multipleChoice",
+          "question": "Vad är ’digital sorry business’?",
+          "options": [
+            "Nätshopping av begravningsartiklar",
+            "Ett dataspel om döden",
+            "Hantering av den avlidnes närvaro på nätet",
+            "Digital betalning för ceremonier"
+          ],
+          "correctAnswer": "Hantering av den avlidnes närvaro på nätet",
+          "explanation": "Vissa samhällen utvecklar protokoll för ’digital sorry business’, som innebär att man hanterar den avlidnes närvaro på nätet."
+        },
+        {
+          "id": "aboriginal-q12-4",
+          "type": "matching",
+          "question": "Para ihop samtida utmaningar med deras effekter:",
+          "pairs": [
+            {
+              "left": "Klimatförändringar",
+              "right": "Hotar heliga platser"
+            },
+            {
+              "left": "Rättssystem",
+              "right": "Konflikt med begravningsseder"
+            },
+            {
+              "left": "Sociala medier",
+              "right": "Utmanar bildtabun"
+            },
+            {
+              "left": "Stadsliv",
+              "right": "Avstånd från landet"
+            }
+          ],
+          "correctAnswer": [
+            "Klimatförändringar",
+            "Hotar heliga platser",
+            "Rättssystem",
+            "Konflikt med begravningsseder",
+            "Sociala medier",
+            "Utmanar bildtabun",
+            "Stadsliv",
+            "Avstånd från landet"
+          ],
+          "explanation": "Det moderna livet innebär flera utmaningar som kräver kreativa anpassningar."
+        },
+        {
+          "id": "aboriginal-q12-5",
+          "type": "trueFalse",
+          "question": "Unga aboriginer visar ett ökande intresse för traditionell kunskap om döden.",
+          "correctAnswer": "true",
+          "explanation": "Unga aboriginer tar allt oftare tillbaka traditionell kunskap om döden och ser den som avgörande för sin kulturella identitet och sitt andliga välbefinnande."
+        },
+        {
+          "id": "aboriginal-q12-6",
+          "type": "multipleChoice",
+          "question": "Hur blandar samhällen traditionella och moderna synsätt på döden?",
+          "options": [
+            "Genom att helt förkasta det ena eller det andra",
+            "Genom teknik som upprätthåller band och bevarar andliga inslag",
+            "Genom att hålla dem helt åtskilda",
+            "Genom att ignorera samtida utmaningar"
+          ],
+          "correctAnswer": "Genom teknik som upprätthåller band och bevarar andliga inslag",
+          "explanation": "Samhällena blandar traditionella och moderna inslag och använder tekniken för att upprätthålla band över stora avstånd samtidigt som de bevarar det väsentliga andliga innehållet."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "aboriginal-mastery",
+    "title": "Aboriginernas drömtid i Australien: behärskningsprov",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "aboriginal-mt-q1",
+        "type": "multipleChoice",
+        "question": "Vad kallas Drömtiden ofta för?",
+        "options": [
+          "En historisk period",
+          "En framtida utopi",
+          "Ett evigt ’nu’",
+          "En mytisk drömsekvens"
+        ],
+        "correctAnswer": "Ett evigt ’nu’",
+        "explanation": "Drömtiden är inte förflutet, nutid eller framtid utan ett evigt nu."
+      },
+      {
+        "id": "aboriginal-mt-q2",
+        "type": "trueFalse",
+        "question": "Rätta ceremonier är oviktiga för en andes säkra färd till Drömtiden.",
+        "correctAnswer": "false",
+        "explanation": "Rätta ceremonier säkerställer en säker färd. Utan dem blir andarna mokoi eller jarnpa, farliga spöken."
+      },
+      {
+        "id": "aboriginal-mt-q3",
+        "type": "multipleChoice",
+        "question": "Vad händer med andarna hos dem som dör i aboriginsk tro?",
+        "options": [
+          "De återfödas som människor",
+          "De döms för sina handlingar",
+          "De återvänder till Drömtiden och förenas med förfädersväsen och landet",
+          "De utplånas"
+        ],
+        "correctAnswer": "De återvänder till Drömtiden och förenas med förfädersväsen och landet",
+        "explanation": "När människor dör återvänder deras andar till denna eviga berättartid och förenas med förfädersväsen och med själva landet."
+      },
+      {
+        "id": "aboriginal-mt-q4",
+        "type": "matching",
+        "question": "Para ihop det aboriginska begreppet med dess beskrivning:",
+        "pairs": [
+          {
+            "left": "Drömtiden",
+            "right": "Tidlöst existensrike"
+          },
+          {
+            "left": "Mokoi/jarnpa",
+            "right": "Farliga spöken"
+          },
+          {
+            "left": "Förökningsplatser",
+            "right": "Landskapsdrag där andar stärker totemarter"
+          },
+          {
+            "left": "Rökceremonier",
+            "right": "Ritualer för att vägleda andarna"
+          }
+        ],
+        "correctAnswer": [
+          "Drömtiden",
+          "Tidlöst existensrike",
+          "Mokoi/jarnpa",
+          "Farliga spöken",
+          "Förökningsplatser",
+          "Landskapsdrag där andar stärker totemarter",
+          "Rökceremonier",
+          "Ritualer för att vägleda andarna"
+        ],
+        "explanation": "Dessa är centrala delar av den australiska urbefolkningens tro."
+      },
+      {
+        "id": "aboriginal-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hur ser aboriginska folk på förhållandet mellan land och identitet?",
+        "options": [
+          "Land är helt enkelt egendom som ska ägas",
+          "Landet äger dig, landet formar identiteten",
+          "Ingen förbindelse finns mellan land och ande",
+          "Endast vissa stammar har förbindelse med landet"
+        ],
+        "correctAnswer": "Landet äger dig, landet formar identiteten",
+        "explanation": "Uttrycket ’landet äger dig’ beskriver hur landet formar identiteten i stället för att människor äger territorium."
+      },
+      {
+        "id": "aboriginal-mt-q6",
+        "type": "trueFalse",
+        "question": "Dödstabun, som att undvika den avlidnes namn och bilder, är godtyckliga sociala seder utan andlig betydelse.",
+        "correctAnswer": "false",
+        "explanation": "Dessa restriktioner uppfattas som nödvändiga för att förhindra andlig förorening eller att reta den avlidnes ande."
+      },
+      {
+        "id": "aboriginal-mt-q7",
+        "type": "multipleChoice",
+        "question": "Vilken roll spelar äldste i frågor som rör döden?",
+        "options": [
+          "Ingen särskild roll utöver sin ålder",
+          "Endast administrativ planering av begravningen",
+          "Bro mellan den fysiska och den andliga världen med helig kunskap",
+          "Uteslutande ekonomiska ansvar"
+        ],
+        "correctAnswer": "Bro mellan den fysiska och den andliga världen med helig kunskap",
+        "explanation": "De äldste har avgörande roller som broar mellan den fysiska och den andliga världen, och de besitter kunskap om döden, ceremonier och kommunikation med förfäderna."
+      },
+      {
+        "id": "aboriginal-mt-q8",
+        "type": "matching",
+        "question": "Para ihop regionala variationer med deras föreställningar:",
+        "pairs": [
+          {
+            "left": "Yolngufolket",
+            "right": "Andarna reser till ön Burralku"
+          },
+          {
+            "left": "Folk i centrala öknen",
+            "right": "Andarna återvänder till vattenhål"
+          },
+          {
+            "left": "Kustgrupper",
+            "right": "Andarna reser över havet"
+          },
+          {
+            "left": "Alla grupper",
+            "right": "Återgång till den heliga dimensionen"
+          }
+        ],
+        "correctAnswer": [
+          "Yolngufolket",
+          "Andarna reser till ön Burralku",
+          "Folk i centrala öknen",
+          "Andarna återvänder till vattenhål",
+          "Kustgrupper",
+          "Andarna reser över havet",
+          "Alla grupper",
+          "Återgång till den heliga dimensionen"
+        ],
+        "explanation": "Även om de specifika föreställningarna varierar mellan regionerna delar alla den grundläggande tron på återgång till den heliga dimensionen."
+      },
+      {
+        "id": "aboriginal-mt-q9",
+        "type": "trueFalse",
+        "question": "Samtida aboriginska samhällen överger helt de traditionella dödssederna i urbana miljöer.",
+        "correctAnswer": "false",
+        "explanation": "Samhällena blandar traditionella och moderna inslag, och de samtida angreppssätten präglas av påfallande motståndskraft och innovation."
+      },
+      {
+        "id": "aboriginal-mt-q10",
+        "type": "multipleChoice",
+        "question": "Vad är ’avlagringsdrömmen’ (conception dreaming)?",
+        "options": [
+          "Drömmar under graviditeten",
+          "Planering för barn",
+          "Platsen där en ande trädde in i moderns livmoder",
+          "Modern fertilitetsbehandling"
+        ],
+        "correctAnswer": "Platsen där en ande trädde in i moderns livmoder",
+        "explanation": "Varje person är knuten till ett särskilt ’land’ genom avlagringsdrömmen, den plats där hens ande trädde in i moderns livmoder."
+      }
+    ]
+  }
+}

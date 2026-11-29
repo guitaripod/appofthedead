@@ -1,0 +1,1194 @@
+{
+  "id": "aboriginal-dreamtime",
+  "name": "Czas Snu Aborygenów australijskich",
+  "description": "Poznaj aborygeńskie rozumienie śmierci jako powrotu do Czasu Snu (Dreaming), ponadczasowej sfery, w której indywidualne duchy łączą się z przodkami i samą ziemią, z podkreśleniem wagi właściwych obrzędów.",
+  "icon": "boomerang",
+  "color": "#800000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "aboriginal-intro",
+      "title": "Czas Snu: Powrót do Czasu Snu",
+      "order": 1,
+      "content": "Aborygeni australijscy rozumieją śmierć jako powrót do Czasu Snu (Dreaming), ponadczasowej sfery, z której wywodzi się całe istnienie i w której ono trwa. Czas Snu nie jest wydarzeniem z przeszłości, lecz wiecznym 'teraz'. Przodkowie stwórczy wciąż tam wędrują, a ich wędrówki kształtują i podtrzymują krajobraz. Gdy ludzie umierają, ich duchy powracają do tej wiecznej opowieści, łącząc się z przodkami i samą ziemią.",
+      "keyTerms": [
+        "Czas Snu (Dreaming)",
+        "Wieczne teraz",
+        "Przodkowie stwórczy",
+        "Mokoi",
+        "Jarnpa"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q1-1",
+          "type": "multipleChoice",
+          "question": "Czym jest 'Czas Snu' (Dreaming) w wierzeniach Aborygenów australijskich?",
+          "options": [
+            "Przyszłym rajem",
+            "Minionym okresem historycznym",
+            "Ponadczasową sferą, z której wywodzi się całe istnienie i w której ono trwa",
+            "Formą kary po śmierci"
+          ],
+          "correctAnswer": "Ponadczasową sferą, z której wywodzi się całe istnienie i w której ono trwa",
+          "explanation": "Aborygeni australijscy rozumieją śmierć jako powrót do Czasu Snu, ponadczasowej sfery, z której wywodzi się całe istnienie i w której ono trwa."
+        },
+        {
+          "id": "aboriginal-q1-2",
+          "type": "trueFalse",
+          "question": "Czas Snu uważa się za wydarzenie historyczne, które zakończyło się dawno temu.",
+          "correctAnswer": "false",
+          "explanation": "Czas Snu nie jest ani przeszłością, ani teraźniejszością, ani przyszłością, lecz wiecznym 'teraz'."
+        },
+        {
+          "id": "aboriginal-q1-3",
+          "type": "multipleChoice",
+          "question": "Jak przodkowie stwórczy odnoszą się do fizycznego krajobrazu?",
+          "options": [
+            "Zniszczyli go podczas stworzenia",
+            "Ich wędrówki ukształtowały go i wciąż podtrzymują",
+            "Nie mają żadnego związku z rzeczywistością fizyczną",
+            "Istnieli tylko przed ukształtowaniem ziemi"
+          ],
+          "correctAnswer": "Ich wędrówki ukształtowały go i wciąż podtrzymują",
+          "explanation": "Przodkowie stwórczy wciąż wędrują w Czasie Snu, a ich wędrówki kształtują i podtrzymują krajobraz."
+        },
+        {
+          "id": "aboriginal-q1-4",
+          "type": "trueFalse",
+          "question": "W aborygeńskim wierzeniu śmierć jest zakończeniem, a nie przemianą.",
+          "correctAnswer": "false",
+          "explanation": "Gdy ludzie umierają, ich duchy powracają do wiecznej opowieści, łącząc się z przodkami i ziemią."
+        },
+        {
+          "id": "aboriginal-q1-5",
+          "type": "multipleChoice",
+          "question": "Co dzieje się z indywidualnymi duchami po śmierci?",
+          "options": [
+            "Przestają istnieć",
+            "Łączą się z przodkami i ziemią",
+            "Stają się gwiazdami na niebie",
+            "Zostają osądzone i wysłane do nieba lub piekła"
+          ],
+          "correctAnswer": "Łączą się z przodkami i ziemią",
+          "explanation": "Gdy ludzie umierają, ich duchy powracają do tej wiecznej opowieści, łącząc się z przodkami i samą ziemią."
+        },
+        {
+          "id": "aboriginal-q1-6",
+          "type": "trueFalse",
+          "question": "Czas Snu istnieje jednocześnie jako przeszłość, teraźniejszość i przyszłość, jako wieczne 'teraz'.",
+          "correctAnswer": "true",
+          "explanation": "Czas Snu nie jest wydarzeniem przeszłym, lecz wiecznym 'teraz'."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-ceremonies-ghosts",
+      "title": "Obrzędy i duchy",
+      "order": 2,
+      "content": "Właściwe obrzędy są niezbędne, by zapewnić duchom bezpieczną drogę powrotu do Czasu Snu. Bez nich duchy mogą stać się 'mokoi' lub 'jarnpa', niebezpiecznymi zjawami zdolnymi do sprowadzania choroby i nieszczęścia na żyjących. Obrzędy pogrzebowe różnią się znacznie między setkami grup aborygeńskich, ale zwykle obejmują ceremonie z dymem, które prowadzą duchy, tabu unikania imion i rzeczy należących do zmarłego oraz ostateczne rozwiązania, pozwalające zmarłemu w pełni wtopić się w Czas Snu.",
+      "keyTerms": [
+        "Mokoi",
+        "Jarnpa",
+        "Ceremonie z dymem",
+        "Tabu unikania",
+        "Obrzędy pogrzebowe"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q2-1",
+          "type": "multipleChoice",
+          "question": "Kim mogą stać się duchy bez właściwych obrzędów?",
+          "options": [
+            "Przodkami stwórczymi",
+            "Opiekuńczymi kami",
+            "Mokoi lub jarnpa (niebezpiecznymi zjawami)",
+            "Gwiazdami"
+          ],
+          "correctAnswer": "Mokoi lub jarnpa (niebezpiecznymi zjawami)",
+          "explanation": "Bez obrzędów duchy stają się mokoi lub jarnpa, niebezpiecznymi zjawami, które sprowadzają chorobę i nieszczęście."
+        },
+        {
+          "id": "aboriginal-q2-2",
+          "type": "trueFalse",
+          "question": "Obrzędy pogrzebowe są identyczne we wszystkich grupach aborygeńskich w Australii.",
+          "correctAnswer": "false",
+          "explanation": "Obrzędy pogrzebowe różnią się między setkami grup, lecz mają wspólne elementy."
+        },
+        {
+          "id": "aboriginal-q2-3",
+          "type": "matching",
+          "question": "Dopasuj praktykę obrzędową do jej celu:",
+          "pairs": [
+            {
+              "left": "Ceremonie z dymem",
+              "right": "Bezpieczne prowadzenie duchów"
+            },
+            {
+              "left": "Tabu unikania",
+              "right": "Szacunek dla zmarłego"
+            },
+            {
+              "left": "Obrzędy rozwiązania",
+              "right": "Pełne wtopienie się w Czas Snu"
+            }
+          ],
+          "correctAnswer": [
+            "Ceremonie z dymem",
+            "Bezpieczne prowadzenie duchów",
+            "Tabu unikania",
+            "Szacunek dla zmarłego",
+            "Obrzędy rozwiązania",
+            "Pełne wtopienie się w Czas Snu"
+          ],
+          "explanation": "Te elementy obrzędowe razem zapewniają właściwe przejście duchowe."
+        },
+        {
+          "id": "aboriginal-q2-4",
+          "type": "trueFalse",
+          "question": "Mokoi i jarnpa to życzliwe duchy, które chronią żywych.",
+          "correctAnswer": "false",
+          "explanation": "Bez właściwych obrzędów duchy mogą stać się mokoi lub jarnpa, niebezpiecznymi zjawami sprowadzającymi chorobę i nieszczęście na żyjących."
+        },
+        {
+          "id": "aboriginal-q2-5",
+          "type": "multipleChoice",
+          "question": "Jaki jest cel tabu unikania w obrzędach pogrzebowych?",
+          "options": [
+            "Szybkie zapomnienie o zmarłym",
+            "Okazanie szacunku zmarłemu",
+            "Zapobieganie kolejnym śmierciom",
+            "Oszczędność na ceremoniach"
+          ],
+          "correctAnswer": "Okazanie szacunku zmarłemu",
+          "explanation": "Tabu unikania imion i rzeczy należących do zmarłego okazują mu szacunek."
+        },
+        {
+          "id": "aboriginal-q2-6",
+          "type": "trueFalse",
+          "question": "Obrzędy rozwiązania pozwalają zmarłemu w pełni wtopić się w Czas Snu.",
+          "correctAnswer": "true",
+          "explanation": "Ostateczne rozwiązania pozwalają zmarłemu w pełni wtopić się w Czas Snu."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-integration",
+      "title": "Wtopienie się w ziemię i przodków",
+      "order": 3,
+      "content": "Po pełnym wtopieniu niektóre duchy wchodzą w określone formy krajobrazu, takie jak skały, drzewa czy oczka wodne, i stają się 'miejscami wzrostu', gdzie ich esencja wzmacnia ich gatunek totemiczny. Inne duchy dołączają do przodków stwórczych w ich wiecznych wędrówkach, a ich indywidualna tożsamość łączy się z większymi archetypowymi mocami. Ten głęboki związek pokazuje, że śmierć nie jest końcem, lecz przemianą, w której jednostka staje się częścią większej, ponadczasowej tkanki Czasu Snu i samej ziemi.",
+      "keyTerms": [
+        "Miejsca wzrostu",
+        "Gatunek totemiczny",
+        "Moce archetypowe",
+        "Przemiana"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q3-1",
+          "type": "multipleChoice",
+          "question": "Czym są 'miejsca wzrostu'?",
+          "options": [
+            "Miejscami, w których duchy są karane",
+            "Miejscami, w których esencja duchów wzmacnia gatunki totemiczne",
+            "Tymczasowymi miejscami spoczynku duchów",
+            "Obszarami, na których zakazano rytuałów"
+          ],
+          "correctAnswer": "Miejscami, w których esencja duchów wzmacnia gatunki totemiczne",
+          "explanation": "Niektóre duchy wchodzą w określone formy krajobrazu, takie jak skały, drzewa czy oczka wodne, i stają się miejscami wzrostu, gdzie ich esencja wzmacnia gatunek totemiczny."
+        },
+        {
+          "id": "aboriginal-q3-2",
+          "type": "trueFalse",
+          "question": "Indywidualna tożsamość jest zawsze zachowana oddzielnie od przodków stwórczych w Czasie Snu.",
+          "correctAnswer": "false",
+          "explanation": "Inne duchy dołączają do przodków w ich wiecznych wędrówkach, a ich indywidualna tożsamość łączy się z większymi mocami archetypowymi."
+        },
+        {
+          "id": "aboriginal-q3-3",
+          "type": "multipleChoice",
+          "question": "W jaki sposób duchy, które wchodzą w formy krajobrazu, wpływają na świat przyrody?",
+          "options": [
+            "Niszczą krajobraz",
+            "Nie mają żadnego wpływu na przyrodę",
+            "Ich esencja wzmacnia gatunek totemiczny",
+            "Uniemożliwiają innym odwiedzanie tych miejsc"
+          ],
+          "correctAnswer": "Ich esencja wzmacnia gatunek totemiczny",
+          "explanation": "Niektóre duchy wchodzą w określone formy krajobrazu, takie jak skały, drzewa czy oczka wodne, i stają się miejscami wzrostu, gdzie ich esencja wzmacnia gatunek totemiczny."
+        },
+        {
+          "id": "aboriginal-q3-4",
+          "type": "trueFalse",
+          "question": "W kosmologii aborygeńskiej śmierć jest postrzegana jako zakończenie.",
+          "correctAnswer": "false",
+          "explanation": "Ten głęboki związek pokazuje, że śmierć nie jest zakończeniem, lecz przemianą, w której jednostka staje się częścią większej, ponadczasowej tkanki Czasu Snu i ziemi."
+        },
+        {
+          "id": "aboriginal-q3-5",
+          "type": "multipleChoice",
+          "question": "Co się dzieje, gdy duchy dołączają do przodków stwórczych?",
+          "options": [
+            "Zachowują pełną indywidualną tożsamość",
+            "Są karane za grzechy popełnione na ziemi",
+            "Ich tożsamość łączy się z większymi mocami archetypowymi",
+            "Natychmiast znów stają się ludźmi"
+          ],
+          "correctAnswer": "Ich tożsamość łączy się z większymi mocami archetypowymi",
+          "explanation": "Inne duchy dołączają do przodków w ich wiecznych wędrówkach, a ich indywidualna tożsamość łączy się z większymi mocami archetypowymi."
+        },
+        {
+          "id": "aboriginal-q3-6",
+          "type": "trueFalse",
+          "question": "Miejsca wzrostu to miejsca, w których duchy wzmacniają swój gatunek totemiczny.",
+          "correctAnswer": "true",
+          "explanation": "Niektóre duchy wchodzą w określone formy krajobrazu, takie jak skały, drzewa czy oczka wodne, i stają się miejscami wzrostu, gdzie ich esencja wzmacnia gatunek totemiczny."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-regional-variations",
+      "title": "Regionalne odmiany wierzeń o życiu pozagrobowym",
+      "order": 4,
+      "content": "Choć Czas Snu jest koncepcją łączącą, konkretne wierzenia o życiu pozagrobowym znacznie różnią się w obrębie ponad 250 grup językowych kontynentu. W Arnhem Land lud Yolngu wierzy, że duchy udają się na wyspę umarłych, Burralku, płynąc w łodzi ciągniętej przez duchy porannej gwiazdy. Ludy Pustyni Centralnej często mówią o powrocie duchów do określonych oczek wodnych lub formacji skalnych. Grupy nadbrzeżne mogą wyobrażać sobie duchy podróżujące przez morze do odległych ziem. Te odmiany odzwierciedlają głębokie związki z lokalnymi krajobrazami i pokazują, jak geografia kształtuje rozumienie duchowe. Mimo różnic wszystkie podzielają podstawowe przekonanie, że śmierć przywraca ducha świętemu wymiarowi istnienia.",
+      "keyTerms": [
+        "Burralku",
+        "Duchy porannej gwiazdy",
+        "Różnorodność regionalna",
+        "Sakralna geografia",
+        "Wędrówki duchów"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q4-1",
+          "type": "multipleChoice",
+          "question": "Czym jest Burralku w wierzeniach ludu Yolngu?",
+          "options": [
+            "Rodzajem obrzędu pogrzebowego",
+            "Wyspą umarłych",
+            "Niebezpiecznym zjawą",
+            "Przodkiem stwórczym"
+          ],
+          "correctAnswer": "Wyspą umarłych",
+          "explanation": "Lud Yolngu wierzy, że duchy udają się na Burralku, wyspę umarłych, płynąc w łodzi ciągniętej przez duchy porannej gwiazdy."
+        },
+        {
+          "id": "aboriginal-q4-2",
+          "type": "trueFalse",
+          "question": "Wszystkie grupy aborygeńskie podzielają identyczne konkretne wierzenia o tym, dokąd udają się duchy po śmierci.",
+          "correctAnswer": "false",
+          "explanation": "Konkretne wierzenia o życiu pozagrobowym znacznie różnią się w obrębie ponad 250 grup językowych, choć wszystkie podzielają wiarę w powrót do świętego wymiaru."
+        },
+        {
+          "id": "aboriginal-q4-3",
+          "type": "multipleChoice",
+          "question": "W jaki sposób geografia wpływa na aborygeńskie wierzenia o życiu pozagrobowym?",
+          "options": [
+            "Nie ma żadnego wpływu na wierzenia duchowe",
+            "Różne krajobrazy kształtują różne rozumienie duchowe",
+            "Tylko ludy pustynne mają wierzenia o życiu pozagrobowym",
+            "Geografia decyduje, kto może odprawiać obrzędy"
+          ],
+          "correctAnswer": "Różne krajobrazy kształtują różne rozumienie duchowe",
+          "explanation": "Odmiany regionalne odzwierciedlają głębokie związki z lokalnymi krajobrazami i pokazują, jak geografia kształtuje rozumienie duchowe."
+        },
+        {
+          "id": "aboriginal-q4-4",
+          "type": "trueFalse",
+          "question": "W wierzeniach ludu Yolngu duchy porannej gwiazdy ciągną łódź do Burralku.",
+          "correctAnswer": "true",
+          "explanation": "Lud Yolngu wierzy, że duchy udają się na Burralku, płynąc w łodzi ciągniętej przez duchy porannej gwiazdy."
+        },
+        {
+          "id": "aboriginal-q4-5",
+          "type": "multipleChoice",
+          "question": "Dokąd według ludów Pustyni Centralnej często powracają duchy?",
+          "options": [
+            "Do oceanu",
+            "Na szczyty gór",
+            "Do określonych oczek wodnych lub formacji skalnych",
+            "Do podziemnych jaskiń"
+          ],
+          "correctAnswer": "Do określonych oczek wodnych lub formacji skalnych",
+          "explanation": "Ludy Pustyni Centralnej często mówią o powrocie duchów do określonych oczek wodnych lub formacji skalnych."
+        },
+        {
+          "id": "aboriginal-q4-6",
+          "type": "trueFalse",
+          "question": "Mimo różnic regionalnych wszystkie grupy aborygeńskie podzielają wiarę w powrót do świętego wymiaru.",
+          "correctAnswer": "true",
+          "explanation": "Mimo różnic wszystkie podzielają podstawowe przekonanie, że śmierć przywraca ducha świętemu wymiarowi istnienia."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-ancestral-kinship",
+      "title": "Przodkowie, pokrewieństwo i trwające relacje",
+      "order": 5,
+      "content": "W rozumieniu Aborygenów śmierć nie zrywa więzi pokrewieństwa. Zmarli pozostają aktywnymi członkami rodziny i klanu, wymagając stałego uznania i szacunku. Krewni żyjący utrzymują relacje poprzez sny, obrzędy oraz rozpoznawanie obecności przodków w ziemi. Przodkowie komunikują się przez znaki w przyrodzie, takie jak nietypowe zachowanie zwierząt, zjawiska pogodowe czy sny, prowadząc swoich potomków i czasem ostrzegając ich. Pojęcie 'sorry business' obejmuje nie tylko obrzędy pogrzebowe, lecz także ciągłą odpowiedzialność za honorowanie więzi z przodkami. Systemy pokrewieństwa określają konkretne obowiązki obrzędowe, przy czym krewni ze strony matki i ojca często pełnią odrębne role ceremonialne. Ta trwająca relacja podkreśla, że śmierć przekształca, a nie kończy więzi społeczne.",
+      "keyTerms": [
+        "Sorry business",
+        "Obowiązki pokrewieństwa",
+        "Komunikacja z przodkami",
+        "Odwiedziny we śnie",
+        "Obowiązki obrzędowe"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q5-1",
+          "type": "multipleChoice",
+          "question": "Czym jest 'sorry business' w kulturze aborygeńskiej?",
+          "options": [
+            "Formalną ceremonią przeprosin",
+            "Interesami prowadzonymi ze smutkiem",
+            "Obrzędami pogrzebowymi i ciągłymi obowiązkami wobec przodków",
+            "Rodzajem medytacji"
+          ],
+          "correctAnswer": "Obrzędami pogrzebowymi i ciągłymi obowiązkami wobec przodków",
+          "explanation": "Sorry business obejmuje nie tylko obrzędy pogrzebowe, lecz także ciągłą odpowiedzialność za honorowanie więzi z przodkami."
+        },
+        {
+          "id": "aboriginal-q5-2",
+          "type": "trueFalse",
+          "question": "Przodkowie mogą komunikować się z żyjącymi krewnymi przez naturalne znaki i sny.",
+          "correctAnswer": "true",
+          "explanation": "Przodkowie komunikują się przez naturalne znaki, takie jak nietypowe zachowanie zwierząt, zjawiska pogodowe czy sny, prowadząc potomków i czasem ich ostrzegając."
+        },
+        {
+          "id": "aboriginal-q5-3",
+          "type": "matching",
+          "question": "Dopasuj pojęcie do jego znaczenia:",
+          "pairs": [
+            {
+              "left": "Obowiązki pokrewieństwa",
+              "right": "Określają obowiązki obrzędowe"
+            },
+            {
+              "left": "Odwiedziny we śnie",
+              "right": "Sposób komunikacji z przodkami"
+            },
+            {
+              "left": "Znaki przyrody",
+              "right": "Przekazy od pogody i zwierząt"
+            },
+            {
+              "left": "Sorry business",
+              "right": "Trwałe honorowanie przodków"
+            }
+          ],
+          "correctAnswer": [
+            "Obowiązki pokrewieństwa",
+            "Określają obowiązki obrzędowe",
+            "Odwiedziny we śnie",
+            "Sposób komunikacji z przodkami",
+            "Znaki przyrody",
+            "Przekazy od pogody i zwierząt",
+            "Sorry business",
+            "Trwałe honorowanie przodków"
+          ],
+          "explanation": "Te elementy tworzą złożoną sieć trwających relacji między żywymi a zmarłymi."
+        },
+        {
+          "id": "aboriginal-q5-4",
+          "type": "trueFalse",
+          "question": "Śmierć zrywa wszystkie więzi pokrewieństwa w rozumieniu Aborygenów.",
+          "correctAnswer": "false",
+          "explanation": "Śmierć nie zrywa więzi pokrewieństwa w rozumieniu Aborygenów. Zmarli pozostają aktywnymi członkami rodziny i klanu."
+        },
+        {
+          "id": "aboriginal-q5-5",
+          "type": "multipleChoice",
+          "question": "Jak krewni żyjący utrzymują relacje ze zmarłymi?",
+          "options": [
+            "Zupełnie o nich zapominając",
+            "Przez sny, obrzędy i rozpoznawanie obecności przodków",
+            "Wyłącznie przez zapisy na piśmie",
+            "Unikając jakiejkolwiek wzmianki o nich"
+          ],
+          "correctAnswer": "Przez sny, obrzędy i rozpoznawanie obecności przodków",
+          "explanation": "Krewni żyjący utrzymują relacje poprzez sny, obrzędy oraz rozpoznawanie obecności przodków w ziemi."
+        },
+        {
+          "id": "aboriginal-q5-6",
+          "type": "trueFalse",
+          "question": "Systemy pokrewieństwa określają konkretne obowiązki obrzędowe krewnych ze strony matki i ojca.",
+          "correctAnswer": "true",
+          "explanation": "Systemy pokrewieństwa określają konkretne obowiązki obrzędowe, przy czym krewni ze strony matki i ojca często pełnią odrębne role ceremonialne."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-sacred-sites",
+      "title": "Miejsca święte i kraina duchów",
+      "order": 6,
+      "content": "Miejsca święte służą jako portale między światem fizycznym a Czasem Snu, miejsca, w których granica między życiem a śmiercią staje się przepuszczalna. Te lokalizacje, często uderzające formy geologiczne, wyznaczają miejsca, w których przodkowie stwórczy się pojawili, dokonali ważnych czynów lub weszli w ziemię. Uluru, na przykład, zawiera liczne miejsca związane z działaniami przodków i przejściami duchowymi. Wiele miejsc świętych to 'miejsca poczęcia', w których duchy czekają na narodziny, podczas gdy inne są celem dla nowo zmarłych. Dostęp do tych miejsc jest ściśle regulowany przez tradycyjne prawo, a niektóre z nich są zakazane dla określonych płci lub nie wtajemniczonych osób. Zniszczenie lub profanacja miejsc świętych uważane są za zakłócenie zarówno duchów przodków, jak i porządku kosmicznego. Zrozumienie i ochrona tych miejsc są niezbędne dla utrzymania duchowego zdrowia zarówno ziemi, jak i ludzi.",
+      "keyTerms": [
+        "Miejsca święte",
+        "Miejsca poczęcia",
+        "Kraina duchów",
+        "Tradycyjne prawo",
+        "Porządek kosmiczny"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q6-1",
+          "type": "multipleChoice",
+          "question": "Jaką rolę odgrywają miejsca święte w aborygeńskiej duchowości?",
+          "options": [
+            "Są atrakcjami turystycznymi",
+            "Są portalami między światem fizycznym a Czasem Snu",
+            "Są miejscami, których należy unikać za wszelką cenę",
+            "Są współczesnymi wynalazkami obrzędowymi"
+          ],
+          "correctAnswer": "Są portalami między światem fizycznym a Czasem Snu",
+          "explanation": "Miejsca święte służą jako portale między światem fizycznym a Czasem Snu, gdzie granica między życiem a śmiercią staje się przepuszczalna."
+        },
+        {
+          "id": "aboriginal-q6-2",
+          "type": "trueFalse",
+          "question": "Każdy może swobodnie wchodzić na wszystkie aborygeńskie miejsca święte.",
+          "correctAnswer": "false",
+          "explanation": "Dostęp do tych miejsc jest ściśle regulowany przez tradycyjne prawo, a niektóre są zakazane dla określonych płci lub nie wtajemniczonych osób."
+        },
+        {
+          "id": "aboriginal-q6-3",
+          "type": "multipleChoice",
+          "question": "Czym są 'miejsca poczęcia'?",
+          "options": [
+            "Nowoczesnymi placówkami medycznymi",
+            "Miejscami, w których powstają pomysły",
+            "Miejscami, w których duchy czekają na narodziny",
+            "Miejscami do planowania ceremonii"
+          ],
+          "correctAnswer": "Miejscami, w których duchy czekają na narodziny",
+          "explanation": "Wiele miejsc świętych to 'miejsca poczęcia', w których duchy czekają na narodziny."
+        },
+        {
+          "id": "aboriginal-q6-4",
+          "type": "trueFalse",
+          "question": "Zniszczenie miejsc świętych uważane jest za zakłócenie porządku kosmicznego.",
+          "correctAnswer": "true",
+          "explanation": "Zniszczenie lub profanacja miejsc świętych uważane są za zakłócenie zarówno duchów przodków, jak i porządku kosmicznego."
+        },
+        {
+          "id": "aboriginal-q6-5",
+          "type": "multipleChoice",
+          "question": "Jakie cechy geologiczne często pełnią rolę miejsc świętych?",
+          "options": [
+            "Wyłącznie budowle wzniesione przez człowieka",
+            "Parkingi",
+            "Uderzające formy geologiczne",
+            "Nowoczesne budynki"
+          ],
+          "correctAnswer": "Uderzające formy geologiczne",
+          "explanation": "Te lokalizacje, często uderzające formy geologiczne, wyznaczają miejsca, w których przodkowie stwórczy się pojawili lub weszli w ziemię."
+        },
+        {
+          "id": "aboriginal-q6-6",
+          "type": "trueFalse",
+          "question": "Zrozumienie i ochrona miejsc świętych są niezbędne dla duchowego zdrowia ziemi i ludzi.",
+          "correctAnswer": "true",
+          "explanation": "Zrozumienie i ochrona tych miejsc są niezbędne dla utrzymania duchowego zdrowia zarówno ziemi, jak i ludzi."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-time-eternity",
+      "title": "Czas, wieczność i natura istnienia",
+      "order": 7,
+      "content": "Aborygeńskie pojęcia czasu zasadniczo różnią się od liniowego rozumienia zachodniego. Czas Snu istnieje jako wieczna teraźniejszość, w której przeszłość, teraźniejszość i przyszłość się zbiegają. Śmierć nie jest przejściem z jednego czasu w inny, lecz zmianą w świadomości wymiaru. Wydarzenia stwórcze nie są historyczne, lecz zachodzą wiecznie: przodkowie jednocześnie tworzą świat i w nim przebywają. Ta cykliczna koncepcja czasu oznacza, że jednostki zawsze istniały w Czasie Snu i zawsze w nim będą istnieć. Życie jest krótkim wynurzeniem w formę fizyczną, po którym następuje powrót do wiecznego wymiaru. Niektóre grupy opisują wiele dusz lub aspektów ducha, z których różne części mają różne losy po śmierci. Ta złożona filozofia czasu podważa zachodnie pojęcia śmiertelności i sugeruje, że śmierć jest jedynie zmianą sposobu wiecznego istnienia.",
+      "keyTerms": [
+        "Wieczna teraźniejszość",
+        "Czas cykliczny",
+        "Świadomość wymiaru",
+        "Wiele dusz",
+        "Wieczne istnienie"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q7-1",
+          "type": "multipleChoice",
+          "question": "Czym aborygeńskie pojęcie czasu różni się od zachodniego, liniowego czasu?",
+          "options": [
+            "Płynie wstecz zamiast naprzód",
+            "Przeszłość, teraźniejszość i przyszłość zbiegają się w wiecznej teraźniejszości",
+            "W Czasie Snu czas płynie szybciej",
+            "Nie ma w ogóle pojęcia czasu"
+          ],
+          "correctAnswer": "Przeszłość, teraźniejszość i przyszłość zbiegają się w wiecznej teraźniejszości",
+          "explanation": "Czas Snu istnieje jako wieczna teraźniejszość, w której przeszłość, teraźniejszość i przyszłość się zbiegają."
+        },
+        {
+          "id": "aboriginal-q7-2",
+          "type": "trueFalse",
+          "question": "Wydarzenia stwórcze w wierzeniach aborygeńskich są wydarzeniami historycznymi, które zdarzyły się raz w przeszłości.",
+          "correctAnswer": "false",
+          "explanation": "Wydarzenia stwórcze nie są historyczne, lecz zachodzą wiecznie: przodkowie jednocześnie tworzą świat i w nim przebywają."
+        },
+        {
+          "id": "aboriginal-q7-3",
+          "type": "multipleChoice",
+          "question": "Co śmierć oznacza w tej ramie czasowej?",
+          "options": [
+            "Koniec istnienia",
+            "Przejście do przyszłości",
+            "Zmianę w świadomości wymiaru",
+            "Karę za przewinienia"
+          ],
+          "correctAnswer": "Zmianę w świadomości wymiaru",
+          "explanation": "Śmierć nie jest przejściem z jednego czasu w inny, lecz zmianą w świadomości wymiaru."
+        },
+        {
+          "id": "aboriginal-q7-4",
+          "type": "trueFalse",
+          "question": "Niektóre grupy aborygeńskie wierzą w wiele dusz o różnych losach po śmierci.",
+          "correctAnswer": "true",
+          "explanation": "Niektóre grupy opisują wiele dusz lub aspektów ducha, z których różne części mają różne losy po śmierci."
+        },
+        {
+          "id": "aboriginal-q7-5",
+          "type": "multipleChoice",
+          "question": "Co cykliczna koncepcja czasu oznacza dla indywidualnego istnienia?",
+          "options": [
+            "Jednostki istnieją tylko raz",
+            "Jednostki zawsze istniały i zawsze będą istnieć w Czasie Snu",
+            "Czas płynie wstecz dla duchów",
+            "Istnienie ogranicza się do ziemskiego życia"
+          ],
+          "correctAnswer": "Jednostki zawsze istniały i zawsze będą istnieć w Czasie Snu",
+          "explanation": "Ta cykliczna koncepcja czasu oznacza, że jednostki zawsze istniały w Czasie Snu i zawsze w nim będą istnieć."
+        },
+        {
+          "id": "aboriginal-q7-6",
+          "type": "trueFalse",
+          "question": "W wierzeniach aborygeńskich życie jest stanem trwałym, a śmierć jest stanem przejściowym.",
+          "correctAnswer": "false",
+          "explanation": "Życie jest krótkim wynurzeniem w formę fizyczną, po którym następuje powrót do wiecznego wymiaru."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-death-rituals",
+      "title": "Obrzędy pogrzebowe w różnych grupach",
+      "order": 8,
+      "content": "Obrzędy pogrzebowe są bardzo zróżnicowane w całej Australii Aborygeńskiej, co odzwierciedla różnorodność kulturową i przystosowanie do środowiska. Tiwi z wysp Bathurst i Melville prowadzą rozbudowane ceremonie Pukumani z rzeźbionymi słupami i miesiącami obowiązków obrzędowych. Niektóre grupy Pustyni Centralnej praktykują pochówek wtórny, w którym kości są zbierane po rozkładzie ciała i otrzymują ostateczne obrzędy. Ludy północnego wybrzeża mogą używać platform pogrzebowych, pozwalając żywiołom oczyścić kości przed ostatecznym pochówkiem. Praktyki żałobne obejmują obcinanie włosów, pokrywanie ciała gliną lub popiołem oraz samookaleczenia, by okazać żal. Czas żałoby waha się od tygodni do lat, a wdowy niekiedy przestrzegają tabu mowy. Wiele grup niszczy lub rozdziela rzeczy należące do zmarłego, zmienia nazwy miejsc z nim związanych i unika używania jego imienia. Te różnorodne praktyki służą jednemu celowi: należycie oddzielić żywych od zmarłych, zachowując jednocześnie właściwe więzi duchowe.",
+      "keyTerms": [
+        "Ceremonie Pukumani",
+        "Pochówek wtórny",
+        "Platformy pogrzebowe",
+        "Praktyki żałobne",
+        "Tabu mowy"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q8-1",
+          "type": "multipleChoice",
+          "question": "Czym są ceremonie Pukumani?",
+          "options": [
+            "Codziennymi modlitwami",
+            "Świętami plonów",
+            "Rozbudowanymi obrzędami pogrzebowymi ludu Tiwi",
+            "Ceremoniami przejścia do dorosłości"
+          ],
+          "correctAnswer": "Rozbudowanymi obrzędami pogrzebowymi ludu Tiwi",
+          "explanation": "Tiwi z wysp Bathurst i Melville prowadzą rozbudowane ceremonie Pukumani z rzeźbionymi słupami i miesiącami obowiązków obrzędowych."
+        },
+        {
+          "id": "aboriginal-q8-2",
+          "type": "trueFalse",
+          "question": "Wszystkie grupy aborygeńskie praktykują identyczne obrzędy pogrzebowe.",
+          "correctAnswer": "false",
+          "explanation": "Obrzędy pogrzebowe są bardzo zróżnicowane, co odzwierciedla różnorodność kulturową i przystosowanie do środowiska."
+        },
+        {
+          "id": "aboriginal-q8-3",
+          "type": "matching",
+          "question": "Dopasuj praktykę obrzędową do jej opisu:",
+          "pairs": [
+            {
+              "left": "Pochówek wtórny",
+              "right": "Kości zbierane po rozkładzie ciała"
+            },
+            {
+              "left": "Platformy pogrzebowe",
+              "right": "Żywioły oczyszczają kości przed pochówkiem"
+            },
+            {
+              "left": "Pokrywanie gliną",
+              "right": "Praktyka żałobna okazująca smutek"
+            },
+            {
+              "left": "Tabu mowy",
+              "right": "Wdowy unikają określonych słów"
+            }
+          ],
+          "correctAnswer": [
+            "Pochówek wtórny",
+            "Kości zbierane po rozkładzie ciała",
+            "Platformy pogrzebowe",
+            "Żywioły oczyszczają kości przed pochówkiem",
+            "Pokrywanie gliną",
+            "Praktyka żałobna okazująca smutek",
+            "Tabu mowy",
+            "Wdowy unikają określonych słów"
+          ],
+          "explanation": "Te różnorodne praktyki służą temu, by należycie oddzielić żywych od zmarłych."
+        },
+        {
+          "id": "aboriginal-q8-4",
+          "type": "trueFalse",
+          "question": "Okresy żałoby są ustandaryzowane we wszystkich grupach aborygeńskich.",
+          "correctAnswer": "false",
+          "explanation": "Czas żałoby waha się od tygodni do lat, a wdowy niekiedy przestrzegają tabu mowy."
+        },
+        {
+          "id": "aboriginal-q8-5",
+          "type": "multipleChoice",
+          "question": "Co często dzieje się z rzeczami należącymi do zmarłego?",
+          "options": [
+            "Są zachowywane na zawsze",
+            "Są sprzedawane dla zysku",
+            "Są niszczone lub rozdzielane",
+            "Są chowane razem z ciałem"
+          ],
+          "correctAnswer": "Są niszczone lub rozdzielane",
+          "explanation": "Wiele grup niszczy lub rozdziela rzeczy należące do zmarłego, zmienia nazwy miejsc z nim związanych i unika używania jego imienia."
+        },
+        {
+          "id": "aboriginal-q8-6",
+          "type": "trueFalse",
+          "question": "Obrzędy pogrzebowe służą oddzieleniu żywych od zmarłych, przy zachowaniu właściwych więzi duchowych.",
+          "correctAnswer": "true",
+          "explanation": "Te różnorodne praktyki służą temu, by należycie oddzielić żywych od zmarłych, zachowując jednocześnie właściwe więzi duchowe."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-land-spirit-identity",
+      "title": "Święty trójkąt: ziemia, duch i tożsamość",
+      "order": 9,
+      "content": "Aborygeńska duchowość nierozerwalnie łączy ziemię, duszę i osobistą tożsamość. Każda osoba jest związana z określoną 'ziemią' (country) poprzez sen poczęcia, czyli miejsce, w którym jej duch wszedł do łona matki. Tworzy to nierozerwalną więź między jednostką, duchami przodków i konkretnymi krajobrazami. Wyrażenie 'country owns you' (ziemia cię posiada) oznacza, że ziemia kształtuje tożsamość, a nie że ludzie posiadają terytorium. Śmierć przywraca duchy ich ziemi, domykając krąg istnienia. Wysiedlenie z tradycyjnych ziem wywołuje głęboki kryzys duchowy, ponieważ oddziela ludzi od ich przodków i od ich własnej esencji duchowej. Współczesne ruchy na rzecz praw do ziemi nie są więc wyłącznie polityczne, lecz głęboko duchowe, dążą bowiem do utrzymania tych istotnych więzi. Zdrowie ziemi, wspólnoty i ducha rozumie się jako jeden zintegrowany system, w którym uszkodzenie któregokolwiek elementu wpływa na wszystkie pozostałe.",
+      "keyTerms": [
+        "Sen poczęcia",
+        "Ziemia (country)",
+        "Kryzys duchowy",
+        "Prawa do ziemi",
+        "Zintegrowany system"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q9-1",
+          "type": "multipleChoice",
+          "question": "Czym jest 'sen poczęcia' (conception dreaming)?",
+          "options": [
+            "Planowaniem posiadania dzieci",
+            "Miejscem, w którym duch wszedł do łona matki",
+            "Snami w czasie ciąży",
+            "Nowoczesnym terminem medycznym"
+          ],
+          "correctAnswer": "Miejscem, w którym duch wszedł do łona matki",
+          "explanation": "Każda osoba jest związana z określoną 'ziemią' poprzez sen poczęcia, czyli miejsce, w którym jej duch wszedł do łona matki."
+        },
+        {
+          "id": "aboriginal-q9-2",
+          "type": "trueFalse",
+          "question": "Wyrażenie 'country owns you' oznacza, że ludzie posiadają i kontrolują terytorium.",
+          "correctAnswer": "false",
+          "explanation": "Wyrażenie 'country owns you' oznacza, że ziemia kształtuje tożsamość, a nie że ludzie posiadają terytorium."
+        },
+        {
+          "id": "aboriginal-q9-3",
+          "type": "multipleChoice",
+          "question": "Dlaczego wysiedlenie z tradycyjnych ziem wywołuje kryzys duchowy?",
+          "options": [
+            "Utrata zasobów ekonomicznych",
+            "Trudności z nauką nowych języków",
+            "Oddzielenie od przodków i własnej esencji duchowej",
+            "Zmiany w pogodzie"
+          ],
+          "correctAnswer": "Oddzielenie od przodków i własnej esencji duchowej",
+          "explanation": "Wysiedlenie z tradycyjnych ziem wywołuje głęboki kryzys duchowy, ponieważ oddziela ludzi od ich przodków i od ich własnej esencji duchowej."
+        },
+        {
+          "id": "aboriginal-q9-4",
+          "type": "trueFalse",
+          "question": "Ziemia, wspólnota i duch są uważane za odrębne, niezależne systemy.",
+          "correctAnswer": "false",
+          "explanation": "Zdrowie ziemi, wspólnoty i ducha rozumie się jako jeden zintegrowany system, w którym uszkodzenie któregokolwiek elementu wpływa na wszystkie pozostałe."
+        },
+        {
+          "id": "aboriginal-q9-5",
+          "type": "multipleChoice",
+          "question": "Dlaczego współczesne ruchy na rzecz praw do ziemi uważa się za duchowe?",
+          "options": [
+            "Dotyczą wyłącznie własności",
+            "Dążą do utrzymania istotnych więzi duchowych",
+            "Nie mają wymiaru duchowego",
+            "Koncentrują się wyłącznie na korzyściach ekonomicznych"
+          ],
+          "correctAnswer": "Dążą do utrzymania istotnych więzi duchowych",
+          "explanation": "Współczesne ruchy na rzecz praw do ziemi nie są wyłącznie polityczne, lecz głęboko duchowe, dążą bowiem do utrzymania tych istotnych więzi."
+        },
+        {
+          "id": "aboriginal-q9-6",
+          "type": "trueFalse",
+          "question": "Śmierć przywraca duchy ich ziemi, domykając krąg istnienia.",
+          "correctAnswer": "true",
+          "explanation": "Śmierć przywraca duchy ich ziemi, domykając krąg istnienia."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-taboos-restrictions",
+      "title": "Tabu związane ze śmiercią i ograniczenia duchowe",
+      "order": 10,
+      "content": "Wokół śmierci w kulturach aborygeńskich istnieją złożone systemy tabu, służące ochronie zarówno żywych, jak i zmarłych przed szkodą duchową. Tabu imion zakazuje wypowiadania imienia zmarłego, czasem przez lata lub na stałe, co wymaga obejścia językowego lub zmiany imienia u żyjących, którzy noszą to samo imię. Tabu obrazów zakazuje oglądania fotografii lub nagrań zmarłych, czego wyrazem jest znane ostrzeżenie: 'ten program zawiera wizerunki zmarłych osób'. Tabu miejsc mogą czynić określone lokalizacje tymczasowo lub trwale niedostępnymi. Tabu związane z płcią ograniczają mężczyzn i kobiety w pewnych aspektach obrzędów pogrzebowych lub w wiedzy o śmierci. Te ograniczenia nie są arbitralne, lecz rozumiane jako niezbędne do zapobiegania skażeniu duchowemu lub do uniknięcia rozgniewania ducha zmarłego. Złamanie tabu może skutkować chorobą, nieszczęściem lub atakiem duchowym. Współczesne społeczności aborygeńskie starają się zachować te tradycyjne ochrony, żyjąc w świecie, który nieustannie je kwestionuje za pośrednictwem mediów i technologii.",
+      "keyTerms": [
+        "Tabu imion",
+        "Tabu obrazów",
+        "Tabu miejsc",
+        "Ograniczenia płciowe",
+        "Skażenie duchowe"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q10-1",
+          "type": "multipleChoice",
+          "question": "Dlaczego w wielu kulturach aborygeńskich unika się imion zmarłych?",
+          "options": [
+            "Aby szybko o nich zapomnieć",
+            "Tabu imion chroni przed szkodą duchową",
+            "Imiona uważa się za prywatną własność",
+            "Aby zmylić złe duchy"
+          ],
+          "correctAnswer": "Tabu imion chroni przed szkodą duchową",
+          "explanation": "Tabu imion zakazuje wypowiadania imienia zmarłego, aby chronić zarówno żywych, jak i zmarłych przed szkodą duchową."
+        },
+        {
+          "id": "aboriginal-q10-2",
+          "type": "trueFalse",
+          "question": "Tabu obrazów dotyczy wyłącznie ręcznie rysowanych obrazów, a nie fotografii czy nagrań wideo.",
+          "correctAnswer": "false",
+          "explanation": "Tabu obrazów zakazuje oglądania fotografii lub nagrań zmarłych, czego wyrazem są ostrzeżenia o wizerunkach zmarłych w mediach."
+        },
+        {
+          "id": "aboriginal-q10-3",
+          "type": "multipleChoice",
+          "question": "Co może się stać, gdy zostanie złamane tabu związane ze śmiercią?",
+          "options": [
+            "Nic istotnego",
+            "Postępowanie sądowe",
+            "Choroba, nieszczęście lub atak duchowy",
+            "Automatyczne przebaczenie"
+          ],
+          "correctAnswer": "Choroba, nieszczęście lub atak duchowy",
+          "explanation": "Złamanie tabu może skutkować chorobą, nieszczęściem lub atakiem duchowym."
+        },
+        {
+          "id": "aboriginal-q10-4",
+          "type": "matching",
+          "question": "Dopasuj rodzaj tabu do jego ograniczenia:",
+          "pairs": [
+            {
+              "left": "Tabu imion",
+              "right": "Nie wolno wypowiadać imienia zmarłego"
+            },
+            {
+              "left": "Tabu obrazów",
+              "right": "Nie wolno oglądać zdjęć zmarłych"
+            },
+            {
+              "left": "Tabu miejsc",
+              "right": "Określone lokalizacje są niedostępne"
+            },
+            {
+              "left": "Tabu płciowe",
+              "right": "Ograniczony udział w pogrzebie"
+            }
+          ],
+          "correctAnswer": [
+            "Tabu imion",
+            "Nie wolno wypowiadać imienia zmarłego",
+            "Tabu obrazów",
+            "Nie wolno oglądać zdjęć zmarłych",
+            "Tabu miejsc",
+            "Określone lokalizacje są niedostępne",
+            "Tabu płciowe",
+            "Ograniczony udział w pogrzebie"
+          ],
+          "explanation": "Te systemy tabu chronią zarówno żywych, jak i zmarłych przed szkodą duchową."
+        },
+        {
+          "id": "aboriginal-q10-5",
+          "type": "trueFalse",
+          "question": "Tabu imion może wymagać od żyjących zmiany imienia, jeśli dzielą je ze zmarłym.",
+          "correctAnswer": "true",
+          "explanation": "Tabu imion zakazuje wypowiadania imienia zmarłego, czasem przez lata lub na stałe, co wymaga obejścia językowego lub zmiany imienia u żyjących, którzy noszą to samo imię."
+        },
+        {
+          "id": "aboriginal-q10-6",
+          "type": "multipleChoice",
+          "question": "Jak współczesne społeczności aborygeńskie radzą sobie z tradycyjnymi tabu?",
+          "options": [
+            "Całkowicie porzucają wszystkie tradycyjne ograniczenia",
+            "Ignorują nowoczesną technologię",
+            "Starają się zachować ochrony, żyjąc we współczesnym świecie",
+            "Egzekwują tabu na drodze prawnej"
+          ],
+          "correctAnswer": "Starają się zachować ochrony, żyjąc we współczesnym świecie",
+          "explanation": "Współczesne społeczności aborygeńskie starają się zachować te tradycyjne ochrony, żyjąc w świecie, który nieustannie je kwestionuje."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-elders-knowledge",
+      "title": "Starsi, strażnicy wiedzy i święta mądrość",
+      "order": 11,
+      "content": "Starsi pełnią kluczowe role jako mosty między światem fizycznym a duchowym, posiadając wiedzę o śmierci, obrzędach i komunikacji z przodkami, która zapewnia ciągłość kultury. Nie każdy starszy człowiek staje się Starszym; ten status wymaga głębokiej wiedzy kulturowej, autorytetu duchowego i uznania wspólnoty. Starsi interpretują znaki od zmarłych przodków, prowadzą ceremonie pogrzebowe i decydują, kiedy kończy się żałoba. Posiadają 'wewnętrzną wiedzę' o tajemnicach śmierci, ujawnianą stopniowo w etapach inicjacji. Niektórzy Starsi specjalizują się jako 'mądrzy ludzie' (clever people) lub tradycyjni uzdrowiciele, którzy potrafią bezpośrednio komunikować się z duchami i poruszać się między światami. Utrata Starszego jest szczególnie dotkliwa, ponieważ oznacza nie tylko osobisty żal, lecz także możliwość utraty niezastąpionej świętej wiedzy. Współczesne wyzwania obejmują zapewnienie przekazu wiedzy, gdy tradycyjne systemy inicjacji ulegają zakłóceniom. Młodzi ludzie coraz częściej szukają wskazówek Starszych, by zrozumieć śmierć i utrzymywać więzi duchowe we współczesnych okolicznościach.",
+      "keyTerms": [
+        "Starsi",
+        "Wewnętrzna wiedza",
+        "Mądrzy ludzie",
+        "Przekaz wiedzy",
+        "Autorytet duchowy"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q11-1",
+          "type": "multipleChoice",
+          "question": "Co odróżnia Starszego od zwykłego starszego człowieka?",
+          "options": [
+            "Sam wiek decyduje o statusie Starszego",
+            "Nominacja rządowa",
+            "Głęboka wiedza kulturowa i autorytet duchowy",
+            "Bogactwo i posiadanie majątku"
+          ],
+          "correctAnswer": "Głęboka wiedza kulturowa i autorytet duchowy",
+          "explanation": "Nie każdy starszy człowiek staje się Starszym; ten status wymaga głębokiej wiedzy kulturowej, autorytetu duchowego i uznania wspólnoty."
+        },
+        {
+          "id": "aboriginal-q11-2",
+          "type": "trueFalse",
+          "question": "Cała święta wiedza o śmierci jest swobodnie udostępniana wszystkim członkom wspólnoty.",
+          "correctAnswer": "false",
+          "explanation": "Starsi posiadają 'wewnętrzną wiedzę' o tajemnicach śmierci, ujawnianą stopniowo w etapach inicjacji."
+        },
+        {
+          "id": "aboriginal-q11-3",
+          "type": "multipleChoice",
+          "question": "Kim są 'mądrzy ludzie' (clever people) w kulturze aborygeńskiej?",
+          "options": [
+            "Absolwentami uniwersytetów",
+            "Wykwalifikowanymi rzemieślnikami",
+            "Tradycyjnymi uzdrowicielami komunikującymi się z duchami",
+            "Przywódcami politycznymi"
+          ],
+          "correctAnswer": "Tradycyjnymi uzdrowicielami komunikującymi się z duchami",
+          "explanation": "Niektórzy Starsi specjalizują się jako 'mądrzy ludzie' lub tradycyjni uzdrowiciele, którzy potrafią bezpośrednio komunikować się z duchami i poruszać się między światami."
+        },
+        {
+          "id": "aboriginal-q11-4",
+          "type": "trueFalse",
+          "question": "Utrata Starszego dotyczy wyłącznie jego najbliższej rodziny.",
+          "correctAnswer": "false",
+          "explanation": "Utrata Starszego jest szczególnie dotkliwa, ponieważ oznacza nie tylko osobisty żal, lecz także możliwość utraty niezastąpionej świętej wiedzy."
+        },
+        {
+          "id": "aboriginal-q11-5",
+          "type": "multipleChoice",
+          "question": "Jakie współczesne wyzwanie dotyczy przekazu wiedzy Starszych?",
+          "options": [
+            "Zbyt wielu Starszych",
+            "Nadmierna dokumentacja",
+            "Tradycyjne systemy inicjacji ulegają zakłóceniom",
+            "Brak zainteresowania ze strony Starszych"
+          ],
+          "correctAnswer": "Tradycyjne systemy inicjacji ulegają zakłóceniom",
+          "explanation": "Współczesne wyzwania obejmują zapewnienie przekazu wiedzy, gdy tradycyjne systemy inicjacji ulegają zakłóceniom."
+        },
+        {
+          "id": "aboriginal-q11-6",
+          "type": "trueFalse",
+          "question": "Młodzi ludzie coraz częściej szukają wskazówek Starszych, by zrozumieć śmierć i utrzymywać więzi duchowe.",
+          "correctAnswer": "true",
+          "explanation": "Młodzi ludzie coraz częściej szukają wskazówek Starszych, by zrozumieć śmierć i utrzymywać więzi duchowe we współczesnych okolicznościach."
+        }
+      ]
+    },
+    {
+      "id": "aboriginal-contemporary-challenges",
+      "title": "Współczesne wyzwania i adaptacje",
+      "order": 12,
+      "content": "Współczesne społeczności aborygeńskie mierzą się z wyjątkowymi wyzwaniami w utrzymaniu tradycyjnych praktyk związanych ze śmiercią, równocześnie poruszając się w obrębie współczesnego społeczeństwa australijskiego. Miejscy Aborygeni mogą mieć trudności z przewiezieniem zmarłych krewnych na ziemię przodków, by odbyć właściwy pochówek, dlatego stosują twórcze adaptacje, takie jak przenoszenie ziemi z ojczyzny na miejskie pogrzeby. Era cyfrowa stawia dylematy związane z profilami zmarłych w mediach społecznościowych i z cyfrowym upamiętnianiem, które kolidują z tabu obrazów. Niektóre społeczności opracowują protokoły 'cyfrowego sorry business', zarządzając obecnością online po śmierci. Zmiany klimatu zagrażają miejscom świętym i zakłócają sezonowe cykle ceremonialne. Systemy prawne często kolidują z tradycyjnymi praktykami dotyczącymi miejsc pochówku i terminów. Mimo tych trudności charakterystyczna jest niezwykła odporność i pomysłowość we współczesnych podejściach. Społeczności łączą elementy tradycyjne i nowoczesne, wykorzystując technologię do utrzymywania więzi na ogromnych odległościach przy zachowaniu istotnych elementów duchowych. Młodzi Aborygeni coraz częściej odzyskują tradycyjną wiedzę o śmierci, uznając ją za kluczową dla tożsamości kulturowej i dobrostanu duchowego.",
+      "keyTerms": [
+        "Adaptacje miejskie",
+        "Cyfrowe sorry business",
+        "Skutki zmian klimatu",
+        "Konflikty prawne",
+        "Odporność kulturowa"
+      ],
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "aboriginal-q12-1",
+          "type": "multipleChoice",
+          "question": "Jak miejscy Aborygeni adaptują praktyki pogrzebowe?",
+          "options": [
+            "Całkowicie porzucają tradycyjne praktyki",
+            "Przenoszą ziemię z ojczyzny na miejskie pogrzeby",
+            "Stosują wyłącznie zachodnie metody",
+            "Unikają pogrzebów w ogóle"
+          ],
+          "correctAnswer": "Przenoszą ziemię z ojczyzny na miejskie pogrzeby",
+          "explanation": "Miejscy Aborygeni mogą mieć trudności z przewiezieniem zmarłych na ziemię przodków, dlatego stosują adaptacje, takie jak przenoszenie ziemi z ojczyzny na miejskie pogrzeby."
+        },
+        {
+          "id": "aboriginal-q12-2",
+          "type": "trueFalse",
+          "question": "Media społecznościowe i cyfrowe upamiętnianie nie wywołują żadnych konfliktów z tradycyjnymi praktykami pogrzebowymi.",
+          "correctAnswer": "false",
+          "explanation": "Era cyfrowa stawia dylematy, bo profile w mediach społecznościowych i cyfrowe upamiętnianie kolidują z tabu obrazów."
+        },
+        {
+          "id": "aboriginal-q12-3",
+          "type": "multipleChoice",
+          "question": "Czym jest 'cyfrowe sorry business'?",
+          "options": [
+            "Zakupy online artykułów pogrzebowych",
+            "Gra wideo o śmierci",
+            "Zarządzanie obecnością online po śmierci",
+            "Cyfrowa płatność za ceremonie"
+          ],
+          "correctAnswer": "Zarządzanie obecnością online po śmierci",
+          "explanation": "Niektóre społeczności opracowują protokoły 'cyfrowego sorry business', zarządzając obecnością online po śmierci."
+        },
+        {
+          "id": "aboriginal-q12-4",
+          "type": "matching",
+          "question": "Dopasuj współczesne wyzwanie do jego skutku:",
+          "pairs": [
+            {
+              "left": "Zmiany klimatu",
+              "right": "Zagrażają miejscom świętym"
+            },
+            {
+              "left": "Systemy prawne",
+              "right": "Kolidują z praktykami pochówku"
+            },
+            {
+              "left": "Media społecznościowe",
+              "right": "Podważają tabu obrazów"
+            },
+            {
+              "left": "Życie w mieście",
+              "right": "Oddalenie od ziemi przodków"
+            }
+          ],
+          "correctAnswer": [
+            "Zmiany klimatu",
+            "Zagrażają miejscom świętym",
+            "Systemy prawne",
+            "Kolidują z praktykami pochówku",
+            "Media społecznościowe",
+            "Podważają tabu obrazów",
+            "Życie w mieście",
+            "Oddalenie od ziemi przodków"
+          ],
+          "explanation": "Współczesne życie stawia wiele wyzwań, wymagających twórczych adaptacji."
+        },
+        {
+          "id": "aboriginal-q12-5",
+          "type": "trueFalse",
+          "question": "Młodzi Aborygeni wykazują rosnące zainteresowanie tradycyjną wiedzą o śmierci.",
+          "correctAnswer": "true",
+          "explanation": "Młodzi Aborygeni coraz częściej odzyskują tradycyjną wiedzę o śmierci, uznając ją za kluczową dla tożsamości kulturowej i dobrostanu duchowego."
+        },
+        {
+          "id": "aboriginal-q12-6",
+          "type": "multipleChoice",
+          "question": "W jaki sposób społeczności łączą tradycyjne i nowoczesne podejścia do śmierci?",
+          "options": [
+            "Całkowicie odrzucając jedno lub drugie",
+            "Dzięki technologii, która utrzymuje więzi przy zachowaniu elementów duchowych",
+            "Trzymając je całkowicie osobno",
+            "Ignorując współczesne wyzwania"
+          ],
+          "correctAnswer": "Dzięki technologii, która utrzymuje więzi przy zachowaniu elementów duchowych",
+          "explanation": "Społeczności łączą elementy tradycyjne i nowoczesne, wykorzystując technologię do utrzymywania więzi na ogromnych odległościach przy zachowaniu istotnych elementów duchowych."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "aboriginal-mastery",
+    "title": "Test mistrzowski: Czas Snu Aborygenów australijskich",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "aboriginal-mt-q1",
+        "type": "multipleChoice",
+        "question": "Jak często określa się Czas Snu (Dreaming)?",
+        "options": [
+          "Okres historyczny",
+          "Przyszła utopia",
+          "Wieczne 'teraz'",
+          "Mityczna sekwencja snu"
+        ],
+        "correctAnswer": "Wieczne 'teraz'",
+        "explanation": "Czas Snu nie jest ani przeszłością, ani teraźniejszością, ani przyszłością, lecz wiecznym 'teraz'."
+      },
+      {
+        "id": "aboriginal-mt-q2",
+        "type": "trueFalse",
+        "question": "Właściwe obrzędy są nieważne dla bezpiecznego przejścia ducha do Czasu Snu.",
+        "correctAnswer": "false",
+        "explanation": "Właściwe obrzędy zapewniają bezpieczne przejście. Bez nich duchy stają się mokoi lub jarnpa, niebezpiecznymi zjawami."
+      },
+      {
+        "id": "aboriginal-mt-q3",
+        "type": "multipleChoice",
+        "question": "Co dzieje się z duchami osób, które umarły, według wierzeń aborygeńskich?",
+        "options": [
+          "Odradzają się jako ludzie",
+          "Zostają osądzone za swoje czyny",
+          "Powracają do Czasu Snu i łączą się z przodkami oraz ziemią",
+          "Zostają unicestwione"
+        ],
+        "correctAnswer": "Powracają do Czasu Snu i łączą się z przodkami oraz ziemią",
+        "explanation": "Gdy ludzie umierają, ich duchy powracają do tej wiecznej opowieści, łącząc się z przodkami i samą ziemią."
+      },
+      {
+        "id": "aboriginal-mt-q4",
+        "type": "matching",
+        "question": "Dopasuj pojęcie aborygeńskie do jego opisu:",
+        "pairs": [
+          {
+            "left": "Czas Snu",
+            "right": "Ponadczasowa sfera istnienia"
+          },
+          {
+            "left": "Mokoi/jarnpa",
+            "right": "Niebezpieczne zjawy"
+          },
+          {
+            "left": "Miejsca wzrostu",
+            "right": "Formy krajobrazu, w których duchy wzmacniają gatunek totemiczny"
+          },
+          {
+            "left": "Ceremonie z dymem",
+            "right": "Obrzędy prowadzące duchy"
+          }
+        ],
+        "correctAnswer": [
+          "Czas Snu",
+          "Ponadczasowa sfera istnienia",
+          "Mokoi/jarnpa",
+          "Niebezpieczne zjawy",
+          "Miejsca wzrostu",
+          "Formy krajobrazu, w których duchy wzmacniają gatunek totemiczny",
+          "Ceremonie z dymem",
+          "Obrzędy prowadzące duchy"
+        ],
+        "explanation": "To kluczowe pojęcia aborygeńskich wierzeń w Australii."
+      },
+      {
+        "id": "aboriginal-mt-q5",
+        "type": "multipleChoice",
+        "question": "Jak Aborygeni postrzegają związek między ziemią a tożsamością?",
+        "options": [
+          "Ziemia jest po prostu własnością do posiadania",
+          "Ziemia cię posiada: ziemia kształtuje tożsamość",
+          "Nie istnieje żaden związek między ziemią a duchem",
+          "Tylko niektóre plemiona łączą się z ziemią"
+        ],
+        "correctAnswer": "Ziemia cię posiada: ziemia kształtuje tożsamość",
+        "explanation": "Wyrażenie 'country owns you' oznacza, że ziemia kształtuje tożsamość, a nie że ludzie posiadają terytorium."
+      },
+      {
+        "id": "aboriginal-mt-q6",
+        "type": "trueFalse",
+        "question": "Tabu związane ze śmiercią, takie jak unikanie imion i obrazów zmarłych, to arbitralne zwyczaje społeczne bez znaczenia duchowego.",
+        "correctAnswer": "false",
+        "explanation": "Te ograniczenia rozumie się jako niezbędne do zapobiegania skażeniu duchowemu lub rozgniewaniu ducha zmarłego."
+      },
+      {
+        "id": "aboriginal-mt-q7",
+        "type": "multipleChoice",
+        "question": "Jaką rolę pełnią Starsi w sprawach związanych ze śmiercią?",
+        "options": [
+          "Brak szczególnej roli poza wiekiem",
+          "Wyłącznie planowanie pogrzebów pod względem administracyjnym",
+          "Most między światem fizycznym a duchowym, z wiedzą świętą",
+          "Wyłącznie obowiązki finansowe"
+        ],
+        "correctAnswer": "Most między światem fizycznym a duchowym, z wiedzą świętą",
+        "explanation": "Starsi pełnią kluczowe role jako mosty między światem fizycznym a duchowym, posiadając wiedzę o śmierci, obrzędach i komunikacji z przodkami."
+      },
+      {
+        "id": "aboriginal-mt-q8",
+        "type": "matching",
+        "question": "Dopasuj regionalne odmiany do ich wierzeń:",
+        "pairs": [
+          {
+            "left": "Lud Yolngu",
+            "right": "Duchy udają się na wyspę Burralku"
+          },
+          {
+            "left": "Ludy Pustyni Centralnej",
+            "right": "Duchy wracają do oczek wodnych"
+          },
+          {
+            "left": "Grupy nadbrzeżne",
+            "right": "Duchy podróżują przez morze"
+          },
+          {
+            "left": "Wszystkie grupy",
+            "right": "Powrót do świętego wymiaru"
+          }
+        ],
+        "correctAnswer": [
+          "Lud Yolngu",
+          "Duchy udają się na wyspę Burralku",
+          "Ludy Pustyni Centralnej",
+          "Duchy wracają do oczek wodnych",
+          "Grupy nadbrzeżne",
+          "Duchy podróżują przez morze",
+          "Wszystkie grupy",
+          "Powrót do świętego wymiaru"
+        ],
+        "explanation": "Choć konkretne wierzenia różnią się regionalnie, wszystkie podzielają podstawową wiarę w powrót do świętego wymiaru."
+      },
+      {
+        "id": "aboriginal-mt-q9",
+        "type": "trueFalse",
+        "question": "Współczesne społeczności aborygeńskie w miastach całkowicie porzucają tradycyjne praktyki pogrzebowe.",
+        "correctAnswer": "false",
+        "explanation": "Społeczności łączą elementy tradycyjne i nowoczesne, a dla współczesnych podejść charakterystyczna jest niezwykła odporność i pomysłowość."
+      },
+      {
+        "id": "aboriginal-mt-q10",
+        "type": "multipleChoice",
+        "question": "Czym jest 'sen poczęcia' (conception dreaming)?",
+        "options": [
+          "Snami w czasie ciąży",
+          "Planowaniem dzieci",
+          "Miejscem, w którym duch wszedł do łona matki",
+          "Nowoczesną terapią płodności"
+        ],
+        "correctAnswer": "Miejscem, w którym duch wszedł do łona matki",
+        "explanation": "Każda osoba jest związana z określoną 'ziemią' poprzez sen poczęcia, czyli miejsce, w którym jej duch wszedł do łona matki."
+      }
+    ]
+  }
+}

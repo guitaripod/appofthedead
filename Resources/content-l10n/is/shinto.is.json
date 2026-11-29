@@ -1,0 +1,451 @@
+{
+  "id": "shinto",
+  "name": "Shintó",
+  "description": "Kannaðu hvernig Shintó lítur á dauðann sem mengun og umbreytingu, allt frá ferðinni til Yomi-no-kuni til hreinsunar andans í verndandi kami og áframhaldandi tengsla við forfeðraandana.",
+  "icon": "torii_gate",
+  "color": "#8B0000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "shinto-intro",
+      "title": "Shintó: Umbreyting í kami og kegare",
+      "order": 1,
+      "content": "Shintó lítur á dauðann sem mestu mengun (kegare) og viðurkennir jafnframt að hann sé umbreyting sem gerir hinn látna að verndandi kami. Þessi þverstæða einkennir japanska nálgun á dauðleikann. Við dauðann skilur tamashii (sál/andi) sig frá líkamanum og hefur umbreytingu sína í kami, ferli sem krefst tíma og réttra helgisiða. Hugtakið kegare nær lengra en dauðinn og tekur til ýmissa mynda óhreinleika eða saurgunar, bæði líkamlegrar og andlegrar. Þessi óhreinindi raska samhljómi manna og kami og verður að hreinsa með helgisiðum til að koma jafnvægi og vellíðan á að nýju. Þess vegna þarf dauðinn, sem uppspretta mikillar kegare, sérstaka helgisiði til að hemja truflandi áhrif hans.",
+      "keyTerms": [
+        "Kami",
+        "Kegare (mengun)",
+        "Tamashii (sál/andi)",
+        "Onryō",
+        "Yomi-no-kuni",
+        "Hreinsunarhelgisiðir"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvernig lítur Shintó fyrst og fremst á dauðann?",
+          "options": [
+            "Sem gleðilegan endurfund",
+            "Sem mestu mengun og umbreytingu",
+            "Sem refsingu fyrir syndir",
+            "Sem algjör endalok tilverunnar"
+          ],
+          "correctAnswer": "Sem mestu mengun og umbreytingu",
+          "explanation": "Shintó lítur á dauðann sem mestu mengun (kegare) en umbreytir jafnframt hinum látna í verndandi kami."
+        },
+        {
+          "id": "shinto-q1-2",
+          "type": "trueFalse",
+          "question": "Umbreyting tamashii í kami á sér stað samstundis við dauðann.",
+          "correctAnswer": "false",
+          "explanation": "Við dauðann skilur sálin sig algjörlega frá líkamanum og hefur umbreytingu sína í kami, en ferlið tekur tíma og krefst réttra helgisiða."
+        },
+        {
+          "id": "shinto-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvað er kegare í Shintó?",
+          "options": [
+            "Ein tegund blessunar",
+            "Ein tegund fórnar",
+            "Mengun eða saurgun",
+            "Guðleg vera"
+          ],
+          "correctAnswer": "Mengun eða saurgun",
+          "explanation": "Hugtakið kegare nær lengra en dauðinn og tekur til ýmissa mynda óhreinleika eða saurgunar, bæði líkamlegrar og andlegrar."
+        },
+        {
+          "id": "shinto-q1-4",
+          "type": "trueFalse",
+          "question": "Hreinsunarhelgisiðir skipta miklu máli í Shintó til að takast á við kegare.",
+          "correctAnswer": "true",
+          "explanation": "Þessi óhreinindi raska samhljómi manna og kami og verður að hreinsa með helgisiðum til að koma jafnvægi og vellíðan á að nýju."
+        },
+        {
+          "id": "shinto-q1-5",
+          "type": "multipleChoice",
+          "question": "Hvað er tamashii í Shintó?",
+          "options": [
+            "Líkaminn",
+            "Sálin eða andinn",
+            "Ein tegund helgisiðar",
+            "Illt afl"
+          ],
+          "correctAnswer": "Sálin eða andinn",
+          "explanation": "Við dauðann skilur tamashii (sál/andi) sig frá líkamanum og hefur umbreytingu sína í kami."
+        },
+        {
+          "id": "shinto-q1-6",
+          "type": "trueFalse",
+          "question": "Dauðinn er talinn smávægileg tegund kegare í Shintó.",
+          "correctAnswer": "false",
+          "explanation": "Þess vegna þarf dauðinn, sem uppspretta mikillar kegare, sérstaka helgisiði til að hemja truflandi áhrif hans."
+        }
+      ]
+    },
+    {
+      "id": "shinto-souls-onryo",
+      "title": "Margar sálir og onryō: Að hemja hefnigjarna anda",
+      "order": 2,
+      "content": "Hin hefðbundna trú Shintó gerir ráð fyrir að sérhver einstaklingur búi yfir mörgum sálum: aramitama (grófum anda) og nigimitama (mildum anda). Án réttra helgisiða gæti aramitama orðið að hefnigjörnum onryō sem ásækir lifendur og veldur ógæfu eins og náttúruhamförum, sjúkdómum eða samfélagsóróa. Þetta undirstrikar mikilvægi mannlegra gjörða fyrir ástand hins látna anda. Viðeigandi athafnir, þar á meðal umfangsmiklar útfararathafnir, hreinsunarhelgisiðir og áframhaldandi fórnir við forfeðraaltari, skipta sköpum til að friða aramitama, þannig að nigimitama geti komið fram sem verndandi forfaðir. Greiningin á þessum þáttum sálarinnar sýnir kraftmikið samband milli lifenda og hinna dánu, þar sem velferð samfélagsins byggist á virðingu í meðferð forfeðraandanna. Ef onryō birtist geta prestar Shintó framkvæmt sérstaka útrásarhelgisiði til að milda hann eða reka hann á brott.",
+      "keyTerms": [
+        "Aramitama (grófur andi)",
+        "Nigimitama (mildur andi)",
+        "Onryō (hefnigjarn andi)",
+        "Verndandi forfaðir",
+        "Útfararsiðir",
+        "Forfeðraaltari",
+        "Útrásarhelgisiðir"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvaða andi gæti orðið að hefnigjörnum onryō án réttra helgisiða?",
+          "options": [
+            "Nigimitama",
+            "Tamashii",
+            "Aramitama",
+            "Kami"
+          ],
+          "correctAnswer": "Aramitama",
+          "explanation": "Án réttra helgisiða gæti aramitama orðið að hefnigjörnum onryō sem ásækir lifendur."
+        },
+        {
+          "id": "shinto-q2-2",
+          "type": "trueFalse",
+          "question": "Nigimitama er grófi andinn sem þarf að friða.",
+          "correctAnswer": "false",
+          "explanation": "Aramitama er grófi andinn sem gæti án réttra helgisiða orðið að hefnigjörnum onryō. Nigimitama kemur fram sem verndandi forfaðir."
+        },
+        {
+          "id": "shinto-q2-3",
+          "type": "multipleChoice",
+          "question": "Hver er afleiðing þess að onryō er ekki friðaður?",
+          "options": [
+            "Hann færir gæfu",
+            "Hann veldur ógæfu og ásækir lifendur",
+            "Hann verður að verndarvætti",
+            "Hann endurfæðist samstundis"
+          ],
+          "correctAnswer": "Hann veldur ógæfu og ásækir lifendur",
+          "explanation": "Án réttra helgisiða gæti aramitama orðið að hefnigjörnum onryō sem ásækir lifendur og veldur ógæfu eins og náttúruhamförum, sjúkdómum eða samfélagsóróa."
+        },
+        {
+          "id": "shinto-q2-4",
+          "type": "trueFalse",
+          "question": "Shintó leggur áherslu á að gjörðir manna hafi engin áhrif á ástand hinna látnu anda.",
+          "correctAnswer": "false",
+          "explanation": "Þetta undirstrikar mikilvægi mannlegra gjörða fyrir ástand hins látna anda."
+        },
+        {
+          "id": "shinto-q2-5",
+          "type": "multipleChoice",
+          "question": "Hvað gerir það kleift að nigimitama komi fram sem verndandi forfaðir?",
+          "options": [
+            "Náttúrulegt niðurbrot með tímanum",
+            "Vilji andans sjálfs",
+            "Réttir helgisiðir og áframhaldandi fórnir",
+            "Tilskipun stjórnvalda"
+          ],
+          "correctAnswer": "Réttir helgisiðir og áframhaldandi fórnir",
+          "explanation": "Viðeigandi athafnir, þar á meðal umfangsmiklar útfararathafnir, hreinsunarhelgisiðir og áframhaldandi fórnir við forfeðraaltari, skipta sköpum til að friða aramitama, þannig að nigimitama geti komið fram sem verndandi forfaðir."
+        },
+        {
+          "id": "shinto-q2-6",
+          "type": "trueFalse",
+          "question": "Ef onryō birtist er ekkert hægt að gera til að bregðast við því.",
+          "correctAnswer": "false",
+          "explanation": "Ef onryō birtist geta prestar Shintó framkvæmt sérstaka útrásarhelgisiði til að milda hann eða reka hann á brott."
+        }
+      ]
+    },
+    {
+      "id": "shinto-yomi-no-kuni",
+      "title": "Yomi-no-kuni: Hinn skuggalegi undirheimur",
+      "order": 3,
+      "content": "Eftir dauðann ferðast hinir nýlátnu venjulega til Yomi-no-kuni, skuggalegs undirheims. Yomi er lýst í fornum japönskum goðsögnum eins og Kojiki sem eyðilegum, menguðum og rotnandi stað, oft tengdum myrkri og óhreinindum. Þetta er ekki staður refsingar í vestrænum skilningi, þar sem eilífar kvalir bíða, heldur ríki helgisiðabundinnar saurgunar sem menn eiga að snúa aftur úr hreinsaðir. Hinir lifandi eru varaðir við að leggja leið sína inn í Yomi vegna saurgandi eðlis hans, eins og goðsögnin um tilraun Izanagi til að sækja Izanami úr Yomi sýnir, en hún endaði með helgisiðabundinni hreinsun hans við heimkomuna í heim hinna lifandi. Ferðin til Yomi og dvölin þar eru hluti af ferlinu þar sem tamashii losar smám saman sig við jarðnesk óhreinindi og umbreytist í hreinsaðan forfeðraanda eða kami, og tekur loks sæti meðal sameiginlegra forfeðraanda.",
+      "keyTerms": [
+        "Yomi-no-kuni (undirheimar)",
+        "Kojiki (forn texti)",
+        "Eyðilegt/menguð",
+        "Helgisiðabundin saurgun",
+        "Izanagi",
+        "Izanami",
+        "Forfeðraandi"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvert ferðast hinir nýlátnu venjulega samkvæmt trú Shintó?",
+          "options": [
+            "Takamagahara",
+            "Tokoyo-no-kuni",
+            "Yomi-no-kuni",
+            "Ne-no-kuni"
+          ],
+          "correctAnswer": "Yomi-no-kuni",
+          "explanation": "Hinir nýlátnu ferðast til Yomi-no-kuni, skuggalegra undirheima."
+        },
+        {
+          "id": "shinto-q3-2",
+          "type": "trueFalse",
+          "question": "Yomi-no-kuni er lýst sem stað lifandi fegurðar og gleði.",
+          "correctAnswer": "false",
+          "explanation": "Yomi er eyðilegur, menguður og rotnandi staður, oft tengdur myrkri og óhreinindum."
+        },
+        {
+          "id": "shinto-q3-3",
+          "type": "multipleChoice",
+          "question": "Hver er helsta einkenni Yomi-no-kuni hvað varðar áhrif þess á anda?",
+          "options": [
+            "Það veitir eilífa sælu",
+            "Það hreinsar anda samstundis",
+            "Það er ríki helgisiðabundinnar saurgunar",
+            "Það býður upp á endurholdgun"
+          ],
+          "correctAnswer": "Það er ríki helgisiðabundinnar saurgunar",
+          "explanation": "Þetta er ekki staður refsingar í vestrænum skilningi, heldur ríki helgisiðabundinnar saurgunar sem menn eiga að snúa aftur úr hreinsaðir."
+        },
+        {
+          "id": "shinto-q3-4",
+          "type": "trueFalse",
+          "question": "Goðsögnin um Izanagi og Izanami sýnir jákvætt og aðlaðandi eðli Yomi-no-kuni.",
+          "correctAnswer": "false",
+          "explanation": "Hinir lifandi eru varaðir við að leggja leið sína inn í Yomi vegna saurgandi eðlis hans, eins og goðsögnin um tilraun Izanagi til að sækja Izanami úr Yomi sýnir, en hún endaði með helgisiðabundinni hreinsun hans."
+        },
+        {
+          "id": "shinto-q3-5",
+          "type": "multipleChoice",
+          "question": "Í hvaða fornum texta er Yomi-no-kuni lýst?",
+          "options": [
+            "Sögunni af Genji",
+            "Kojiki",
+            "Aðeins Nihon Shoki",
+            "Bókinni um teið"
+          ],
+          "correctAnswer": "Kojiki",
+          "explanation": "Yomi er lýst í fornum japönskum goðsögnum eins og Kojiki sem eyðilegum, menguðum og rotnandi stað."
+        },
+        {
+          "id": "shinto-q3-6",
+          "type": "trueFalse",
+          "question": "Ferðin til Yomi er hluti af umbreytingu andans í kami.",
+          "correctAnswer": "true",
+          "explanation": "Ferðin til Yomi og dvölin þar eru hluti af ferlinu þar sem tamashii losar smám saman sig við jarðnesk óhreinindi og umbreytist í hreinsaðan forfeðraanda eða kami."
+        }
+      ]
+    },
+    {
+      "id": "shinto-ancestor-worship-obon",
+      "title": "Forfeðurnir sem kami og Obon-hátíðin",
+      "order": 4,
+      "content": "Í Shintó eru forfeðraandar ekki einungis minnst; þeir eru virkt heiðraðir og geta orðið að kami, guðlegum öndum sem halda áfram að hafa áhrif á líf afkomenda sinna. Heimilisskrín (kamidana) eru miðlæg í þessari iðkun og þjóna sem miðpunktar daglegra fórna og bæna og styrkja stöðugt samband lifenda og hinna dánu. Umbreyting hins látna í heiðraðan forfeðra-kami verður venjulega á nokkrum kynslóðum, með stöðugum útfararsiðum og heiðrun, og táknar hreinsun hans og upphefð til helgrar stöðu. Þetta áframhaldandi samband tryggir að forfeðurnir veiti fjölskyldum sínum vernd, leiðsögn og blessun. Hin árlega Obon-hátíð (venjulega í ágúst) er mikilvægur viðburður þar sem japanskar fjölskyldur bjóða anda forfeðra sinna velkomna heim til sín. Ljósker eru kveikt til að leiða andana, sérstakur matur er útbúinn og fjölskyldusamkomur styrkja tengsl samfélagsins. Þessi hátíð undirstrikar gleðilegu hlið forfeðradýrkunarinnar og trúna á varanlega nærveru og velviljuð áhrif hinna látnu.",
+      "keyTerms": [
+        "Forfeðra-kami",
+        "Kamidana (heimilisskrín)",
+        "Fórnir/bænir",
+        "Obon-hátíðin",
+        "Varanleg nærvera",
+        "Velviljuð áhrif",
+        "Umbreyting í kami"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvað eru kamidana í Shintó?",
+          "options": [
+            "Heilög fjöll",
+            "Heimilisskrín fyrir forfeðraanda",
+            "Tegundir hreinsunarhelgisiða",
+            "Hefnigjarnir andar"
+          ],
+          "correctAnswer": "Heimilisskrín fyrir forfeðraanda",
+          "explanation": "Heimilisskrín (kamidana) eru miðlæg í þessari iðkun og þjóna sem miðpunktar daglegra fórna og bæna."
+        },
+        {
+          "id": "shinto-q4-2",
+          "type": "trueFalse",
+          "question": "Talið er að forfeðraandar í Shintó hafi engin áhrif á hina lifandi.",
+          "correctAnswer": "false",
+          "explanation": "Forfeðraandar eru virkt heiðraðir og geta orðið að kami, guðlegum öndum sem halda áfram að hafa áhrif á líf afkomenda sinna."
+        },
+        {
+          "id": "shinto-q4-3",
+          "type": "multipleChoice",
+          "question": "Hver er meginmarkmið Obon-hátíðarinnar?",
+          "options": [
+            "Að hrekja illa anda á brott",
+            "Að fagna nýrri uppskeru",
+            "Að bjóða anda forfeðranna velkomna heim",
+            "Að framkvæma útrásarhelgisiði"
+          ],
+          "correctAnswer": "Að bjóða anda forfeðranna velkomna heim",
+          "explanation": "Hin árlega Obon-hátíð er mikilvægur viðburður þar sem japanskar fjölskyldur bjóða anda forfeðra sinna velkomna heim til sín."
+        },
+        {
+          "id": "shinto-q4-4",
+          "type": "trueFalse",
+          "question": "Umbreyting í forfeðra-kami gerist samstundis eftir dauðann.",
+          "correctAnswer": "false",
+          "explanation": "Umbreyting hins látna í heiðraðan forfeðra-kami verður venjulega á nokkrum kynslóðum, með stöðugum útfararsiðum og heiðrun."
+        },
+        {
+          "id": "shinto-q4-5",
+          "type": "multipleChoice",
+          "question": "Hvað er notað til að leiða andana á Obon?",
+          "options": [
+            "Bjöllur og trommur",
+            "Ljósker",
+            "Helgir textar",
+            "Blaðkrónur blóma"
+          ],
+          "correctAnswer": "Ljósker",
+          "explanation": "Ljósker eru kveikt til að leiða andana, sérstakur matur er útbúinn og fjölskyldusamkomur styrkja tengsl samfélagsins."
+        },
+        {
+          "id": "shinto-q4-6",
+          "type": "trueFalse",
+          "question": "Forfeðra-kami veita fjölskyldum sínum vernd, leiðsögn og blessun.",
+          "correctAnswer": "true",
+          "explanation": "Þetta áframhaldandi samband tryggir að forfeðurnir veiti fjölskyldum sínum vernd, leiðsögn og blessun."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "shinto-mastery",
+    "title": "Próf um líf eftir dauðann í Shintó",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "shinto-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hver er mesta mengun í Shintó?",
+        "options": [
+          "Lygi",
+          "Þjófnaður",
+          "Dauðinn (kegare)",
+          "Virðingarleysi við öldunga"
+        ],
+        "correctAnswer": "Dauðinn (kegare)",
+        "explanation": "Shintó lítur á dauðann sem mestu mengun (kegare)."
+      },
+      {
+        "id": "shinto-mt-q2",
+        "type": "trueFalse",
+        "question": "Nigimitama er grófi andinn sem getur orðið að onryō.",
+        "correctAnswer": "false",
+        "explanation": "Án réttra helgisiða gæti aramitama (grófi andinn) orðið að hefnigjörnum onryō."
+      },
+      {
+        "id": "shinto-mt-q3",
+        "type": "multipleChoice",
+        "question": "Einkennist Yomi-no-kuni fyrst og fremst af hverju?",
+        "options": [
+          "Eilífri sælu",
+          "Lifandi landslagi",
+          "Skuggalegri og menguðum eyðileika",
+          "Hringrás endurholdgunar"
+        ],
+        "correctAnswer": "Skuggalegri og menguðum eyðileika",
+        "explanation": "Yomi er eyðilegur, menguður og rotnandi staður, oft tengdur myrkri og óhreinindum."
+      },
+      {
+        "id": "shinto-mt-q4",
+        "type": "matching",
+        "question": "Paraðu saman hugtak í Shintó og lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Tamashii",
+            "right": "Sál/andi"
+          },
+          {
+            "left": "Onryō",
+            "right": "Hefnigjarn andi"
+          },
+          {
+            "left": "Kamidana",
+            "right": "Heimilisskrín"
+          },
+          {
+            "left": "Obon",
+            "right": "Hátíð til að bjóða forfeðurna velkomna heim"
+          }
+        ],
+        "correctAnswer": [
+          "Tamashii",
+          "Sál/andi",
+          "Onryō",
+          "Hefnigjarn andi",
+          "Kamidana",
+          "Heimilisskrín",
+          "Obon",
+          "Hátíð til að bjóða forfeðurna velkomna heim"
+        ],
+        "explanation": "Þetta eru lykilhugtök í trú og iðkun Shintó."
+      },
+      {
+        "id": "shinto-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvað gerist við anda hins látna á nokkrum kynslóðum réttrar heiðrunar?",
+        "options": [
+          "Hann hverfur með öllu",
+          "Hann verður að heiðruðum forfeðra-kami",
+          "Hann verður að onryō",
+          "Hann endurfæðist"
+        ],
+        "correctAnswer": "Hann verður að heiðruðum forfeðra-kami",
+        "explanation": "Umbreyting hins látna í heiðraðan forfeðra-kami verður venjulega á nokkrum kynslóðum, með stöðugum útfararsiðum og heiðrun."
+      },
+      {
+        "id": "shinto-mt-q6",
+        "type": "trueFalse",
+        "question": "Yomi-no-kuni er talinn staður eilífrar refsingar fyrir hina illu.",
+        "correctAnswer": "false",
+        "explanation": "Þetta er ekki staður refsingar í vestrænum skilningi, heldur ríki helgisiðabundinnar saurgunar sem menn eiga að snúa aftur úr hreinsaðir."
+      },
+      {
+        "id": "shinto-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hvert er meginhlutverk forfeðra-kami fyrir hina lifandi?",
+        "options": [
+          "Að valda ógæfu",
+          "Að veita vernd, leiðsögn og blessun",
+          "Að krefjast fórna",
+          "Að halda sér fjarri jarðneskum málefnum"
+        ],
+        "correctAnswer": "Að veita vernd, leiðsögn og blessun",
+        "explanation": "Þetta áframhaldandi samband tryggir að forfeðurnir veiti fjölskyldum sínum vernd, leiðsögn og blessun."
+      },
+      {
+        "id": "shinto-mt-q8",
+        "type": "matching",
+        "question": "Paraðu saman þátt sálarinnar í Shintó og einkenni hans:",
+        "pairs": [
+          {
+            "left": "Aramitama",
+            "right": "Grófur andi, hugsanlega hefnigjarn"
+          },
+          {
+            "left": "Nigimitama",
+            "right": "Mildur andi, verndandi forfaðir"
+          }
+        ],
+        "correctAnswer": [
+          "Aramitama",
+          "Grófur andi, hugsanlega hefnigjarn",
+          "Nigimitama",
+          "Mildur andi, verndandi forfaðir"
+        ],
+        "explanation": "Þetta eru tveir þættir sálarinnar í hefðbundinni trú Shintó."
+      }
+    ]
+  }
+}

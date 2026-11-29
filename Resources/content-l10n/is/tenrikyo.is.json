@@ -1,0 +1,543 @@
+{
+  "id": "tenrikyo",
+  "name": "Tenrikyo",
+  "description": "Kannaðu einstaka sýn Tenrikyo á dauðann sem skil á láni líkama til Guðs-Foreldrisins, sem leiðir til endurfæðingar og nýrrar tilraunar til „Gleðilegs lífs“, og áherslu á sameiginlega andlega þróun.",
+  "icon": "sacred_fan",
+  "color": "#DC143C",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "tenrikyo-intro",
+      "title": "Tenrikyo: Gleðileg heimkoma og láni líkaminn",
+      "order": 1,
+      "content": "Tenrikyo býður upp á djúpstæðan og sérstæðan skilning á mannlegri tilveru sem snýst um hugtakið „láni líkaminn“. Frá sjónarhóli Guðs-Foreldrisins, hinnar æðstu uppsprettu og viðhaldara alls lífs, eru líkamar okkar ekki raunverulega okkar eigin heldur eru þeir náðarsamlega lánaðir okkur um takmarkað skeið, nákvæmlega 115 ár samkvæmt kenningum Tenrikyo, þótt það sé fremur hugsjón en ströng takmörk. Þessi „láni líkami“ er dýrmætt tæki til að lifa út guðlegan vilja. Dauðinn er því ekki endir sem ber að óttast heldur eðlileg og nauðsynleg athöfn: að skila þessu láni ílátinu aftur til Guðs-Foreldrisins. Þetta er „burtför til endurfæðingar“ og felur í sér stöðuga endurnýjun og andlega framþróun. Lykilþáttur sem hefur áhrif á lengd og gæði lífsins er uppsöfnun „ryks í huganum“. Þetta „ryk“ vísar til neikvæðra hugsana, viðhorfa og hegðunar, svo sem ágirndar, hroka, haturs, sjálfselsku, nísku, hefndarþorsta og græðgi. Þessar hugarflekkir hylja hið meðfædda guðlega eðli okkar og hamla því að láni líkaminn starfi í samhljómi. Þegar mikið ryk hefur safnast fyrir getur það leitt til veikinda, óhappa og jafnvel ótímabærs dauða. Á hinn bóginn getur það að sópa þessu ryki burt með einlægri sjálfsskoðun, iðrun og iðkun dyggðugra verka, eins og að gefa, aðstoða aðra og sýna þakklæti, gert okkur kleift að lifa í meira samræmi við vilja Guðs, tryggt heilbrigðara og gleðilegra líf og greiðari umskipti aftur til Guðs-Foreldrisins. Þessi hugmynd leggur áherslu á ábyrgð mannsins á eigin andlegri velferð og á stöðugt tækifæri til sjálfsbóta innan hringrásar tilverunnar.",
+      "keyTerms": [
+        "Guð-Foreldrið",
+        "Láni líkaminn",
+        "Ryk í huganum",
+        "Gleðilegt líf",
+        "Burtför til endurfæðingar",
+        "Guðlegur vilji",
+        "Hugarflekkir"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvernig lítur Tenrikyo fyrst og fremst á dauðann?",
+          "options": [
+            "Sem lokadóm",
+            "Sem skil á láni líkama til Guðs-Foreldrisins",
+            "Sem refsingu fyrir syndir",
+            "Sem endi tilverunnar"
+          ],
+          "correctAnswer": "Sem skil á láni líkama til Guðs-Foreldrisins",
+          "explanation": "Tenrikyo sér dauðann sem skil á „láni líkama“ til Guðs-Foreldrisins, tímabundna endurkomu og undirbúning fyrir nýtt upphaf."
+        },
+        {
+          "id": "tenrikyo-q1-2",
+          "type": "multipleChoice",
+          "question": "Hvað vísar „ryk í huganum“ til í Tenrikyo?",
+          "options": [
+            "Líkamlegur óhreinindi",
+            "Neikvæðar hugsanir og viðhorf",
+            "Skortur á þekkingu",
+            "Of mikill auður"
+          ],
+          "correctAnswer": "Neikvæðar hugsanir og viðhorf",
+          "explanation": "„Ryk í huganum“ vísar til neikvæðra hugsana, viðhorfa og hegðunar eins og ágirndar, hroka, haturs og sjálfselsku."
+        },
+        {
+          "id": "tenrikyo-q1-3",
+          "type": "multipleChoice",
+          "question": "Samkvæmt Tenrikyo, hver er hugsjónalengd lífs sem nefnd er fyrir láni líkamann?",
+          "options": [
+            "70 ár",
+            "100 ár",
+            "115 ár",
+            "Ótakmörkuð"
+          ],
+          "correctAnswer": "115 ár",
+          "explanation": "Kenningar Tenrikyo nefna 115 ár sem hugsjónalengd lífs fyrir láni líkamann, þótt það sé fremur hugsjón en ströng takmörk."
+        },
+        {
+          "id": "tenrikyo-q1-4",
+          "type": "trueFalse",
+          "question": "Ótímabær dauði í Tenrikyo er rakinn til tilviljunar.",
+          "correctAnswer": "false",
+          "explanation": "Ótímabær dauði stafar af því að „ryk“ safnast í huganum, það er neikvæðar hugsanir og viðhorf sem spilla hinni guðlegu gjöf."
+        },
+        {
+          "id": "tenrikyo-q1-5",
+          "type": "trueFalse",
+          "question": "Í Tenrikyo eru líkamar okkar taldir vera raunverulega okkar eigin eignir.",
+          "correctAnswer": "false",
+          "explanation": "Frá sjónarhóli Guðs-Foreldrisins eru líkamar okkar ekki raunverulega okkar eigin heldur náðarsamlega lánaðir okkur, þeir eru „lánaðir líkamar“."
+        },
+        {
+          "id": "tenrikyo-q1-6",
+          "type": "trueFalse",
+          "question": "Að sópa burt „ryki í huganum“ með góðum verkum getur leitt til heilbrigðara og gleðilegra lífs í Tenrikyo.",
+          "correctAnswer": "true",
+          "explanation": "Með því að sópa hugarrykinu burt með einlægri sjálfsskoðun, iðrun og dyggðugum verkum lifum við í meira samræmi við vilja Guðs, sem tryggir heilbrigðara og gleðilegra líf."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-transition",
+      "title": "Umskiptin: Burtför til endurfæðingar og andlegt samhengi",
+      "order": 2,
+      "content": "Í Tenrikyo er augnablik dauðans, eða „burtförin“, óaðfinnanleg og eðlileg umskipti frekar en snögg rof. Því er lýst sem því að sálin („tama“) losni frá líkamanum sem síðan er skilað til Guðs-Foreldrisins. Þessi losun er ekki tortíming heldur tignarleg lausn, líkt og lauf sem fellur af tré eða barn sem snýr heim til elskandi foreldris. Tímabilið strax eftir líkamlegan dauða einkennist oft af andlegu samhengi, þar sem hin látna sál er áfram undir beinni, velviljaðri umsjá og leiðsögn Guðs-Foreldrisins. Engin hugmynd er um dóm eða fastan áfangastað í framhaldslífinu, eins og himnaríki eða helvíti í hefðbundnum skilningi. Í staðinn er sálin nærð og búin undir næstu holdgun. Guð-Foreldrið skipuleggur, í óendanlegri foreldrakærleika og visku, aðstæðurnar fyrir endurfæðingu sálarinnar, og tryggir að hún fái líkama og kringumstæður sem best stuðla að andlegum þroska hennar og því að guðlegur vilji fyrir mannkynið nái fram að ganga. Þetta tryggir að sérhver einstaklingur fær stöðugt tækifæri til að sópa burt uppsafnað „ryk“ sitt og nálgast hugsjónina um „Gleðilegt líf“. Lokamarkmiðið er ekki að flýja hringrás endurfæðingar heldur að hreinsa og fullkomna anda sinn í gegnum röð lífa og leggja að lokum sitt af mörkum til sameiginlegrar andlegrar þróunar mannkyns. Þessi sýn breytir dauðanum úr ótta við endi í vonarríka stund endurnýjunar, mikilvægt skref í áframhaldandi för náms og andlegrar betrumbótar, alltaf innan faðmlags Guðs-Foreldrisins.",
+      "keyTerms": [
+        "Tama (sálin)",
+        "Andlegt samhengi",
+        "Endurfæðing",
+        "Guðleg leiðsögn",
+        "Andlegur þroski",
+        "Enginn himnaríki/helvíti (hefðbundið)",
+        "Áframhaldandi för"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvað gerist um sálina strax eftir dauðann í Tenrikyo?",
+          "options": [
+            "Hún fer á ákveðið himnaríki eða helvíti",
+            "Hún eyðist",
+            "Hún er áfram undir beinni umsjá og leiðsögn Guðs-Foreldrisins",
+            "Hún reikar stefnulaust"
+          ],
+          "correctAnswer": "Hún er áfram undir beinni umsjá og leiðsögn Guðs-Foreldrisins",
+          "explanation": "Hin látna sál er áfram undir beinni, velviljaðri umsjá og leiðsögn Guðs-Foreldrisins."
+        },
+        {
+          "id": "tenrikyo-q2-2",
+          "type": "multipleChoice",
+          "question": "Hvert er lokamarkmið endurtekinna endurfæðinga í Tenrikyo?",
+          "options": [
+            "Að flýja hringrásina alfarið",
+            "Að safna meiri auði",
+            "Að hreinsa og fullkomna anda sinn og leggja sitt af mörkum til sameiginlegrar andlegrar þróunar",
+            "Að öðlast meiri völd"
+          ],
+          "correctAnswer": "Að hreinsa og fullkomna anda sinn og leggja sitt af mörkum til sameiginlegrar andlegrar þróunar",
+          "explanation": "Lokamarkmiðið er ekki að flýja hringrás endurfæðingar heldur að hreinsa og fullkomna anda sinn í gegnum röð lífa og leggja að lokum sitt af mörkum til sameiginlegrar andlegrar þróunar mannkyns."
+        },
+        {
+          "id": "tenrikyo-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvernig er augnablik dauðans lýst í Tenrikyo?",
+          "options": [
+            "Sem ofbeldisfullt rof",
+            "Sem refsing",
+            "Sem óaðfinnanleg og eðlileg umskipti, líkt og lauf sem fellur af tré",
+            "Sem algjör tortíming"
+          ],
+          "correctAnswer": "Sem óaðfinnanleg og eðlileg umskipti, líkt og lauf sem fellur af tré",
+          "explanation": "Dauðinn er lýstur sem óaðfinnanlegum og eðlilegum umskiptum, líkt og lauf sem fellur af tré eða barn sem snýr heim til elskandi foreldris."
+        },
+        {
+          "id": "tenrikyo-q2-4",
+          "type": "trueFalse",
+          "question": "Tenrikyo trúir á fastan himnaríki eða helvíti fyrir sálir eftir dauðann.",
+          "correctAnswer": "false",
+          "explanation": "Engin hugmynd er um dóm eða fastan áfangastað í framhaldslífinu, eins og himnaríki eða helvíti í hefðbundnum skilningi."
+        },
+        {
+          "id": "tenrikyo-q2-5",
+          "type": "trueFalse",
+          "question": "Guð-Foreldrið skipuleggur aðstæður fyrir endurfæðingu hverrar sálar til að styðja best við andlegan þroska hennar.",
+          "correctAnswer": "true",
+          "explanation": "Guð-Foreldrið skipuleggur, í óendanlegri foreldrakærleika og visku, aðstæðurnar fyrir endurfæðingu sálarinnar og tryggir henni líkama og kringumstæður sem stuðla að andlegum þroska hennar."
+        },
+        {
+          "id": "tenrikyo-q2-6",
+          "type": "trueFalse",
+          "question": "Sálin eða „tama“ eyðist þegar hún losnar frá líkamanum við dauðann.",
+          "correctAnswer": "false",
+          "explanation": "Losunin er ekki tortíming heldur tignarleg lausn. Sálin heldur áfram undir umsjá Guðs og er búin undir næstu holdgun."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-joyous-life",
+      "title": "Markmiðið: Gleðilegt líf í þessum heimi",
+      "order": 3,
+      "content": "Ólíkt mörgum trúarbrögðum, sem leggja áherslu á hjálpræði eða sælt líf í fjarlægu tilverusviði, leggur Tenrikyo höfuðáherslu á að ná fram „Gleðilegu lífi“ (Yoki Gurashi) hér og nú, í þessum heimi. „Gleðilegt líf“ er ekki einungis ástand persónulegrar hamingju heldur sameiginleg, samfélagsleg tilvera einkennd af gagnkvæmri hjálp, heiðarleika, einlægni og alheimskærleika (hinokishin). Þetta er heimur þar sem öll mannkynið lifir í fullkomnu samræmi og viðurkennir sameiginlegan uppruna sinn sem börn Guðs-Foreldrisins. Dauðinn er þannig nátengdur þessari jarðnesku þrá. Endurteknar hringrásir endurfæðingar eru ekki ætlaðar til að lengja þjáningu heldur til að veita einstaklingum endalaus tækifæri til að fágast í skapgerð, sigrast á „rykinu“ og læra að lifa í samræmi við vilja Guðs. Sérhvert líf er tækifæri til að færast nær hugsjóninni um Gleðilegt líf. Uppsöfnun góðra verka, óeigingjarnrar þjónustu (hinokishin) og einlæg viðleitni til að hreinsa hugann stuðla beint að því að skapa skilyrðin fyrir Gleðilegu lífi, ekki aðeins fyrir sjálfan sig heldur fyrir allt mannkynið. Jafnvel þegar einstaklingar upplifa þjáningu eða ótímabæran dauða er það skoðað sem eins konar guðleg leiðsögn eða foreldrakennsla, sem hvetur þá til að íhuga „rykið“ sitt og gera andlegar breytingar. Þjáningin sjálf er ekki refsing heldur mild ýtt í átt að sjálfsskoðun og vexti, sem að lokum miðar að því að leiða allt mannkynið að veruleikagerð þessa fullkomna, samhljóma heims á jörðinni. „Lífið eftir dauðann“ í Tenrikyo er því stöðug hringrás endurkomu til lífsins þar til þessari sameiginlegu umbreytingu er náð.",
+      "keyTerms": [
+        "Gleðilegt líf (Yoki Gurashi)",
+        "Hinokishin",
+        "Gagnkvæm hjálp",
+        "Alheimskærleikur",
+        "Þessi heimur",
+        "Sameiginleg umbreyting",
+        "Guðleg leiðsögn",
+        "Sjálfshreinsun"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q3-1",
+          "type": "multipleChoice",
+          "question": "Hver er höfuðáhersla Tenrikyo varðandi tilgang lífsins?",
+          "options": [
+            "Að öðlast himneskt líf eftir dauðann",
+            "Að ná fram „Gleðilegu lífi“ í þessum heimi",
+            "Að flýja hringrás endurfæðingar",
+            "Að öðlast persónuleg völd"
+          ],
+          "correctAnswer": "Að ná fram „Gleðilegu lífi“ í þessum heimi",
+          "explanation": "Tenrikyo leggur höfuðáherslu á að ná fram „Gleðilegu lífi“ hér og nú, í þessum heimi."
+        },
+        {
+          "id": "tenrikyo-q3-2",
+          "type": "multipleChoice",
+          "question": "Hvað vísar „hinokishin“ til í Tenrikyo?",
+          "options": [
+            "Ákveðin tegund hugleiðslu",
+            "Helgur texti",
+            "Óeigingjarnar þjónustu og alheimskærleika",
+            "Helgibæn"
+          ],
+          "correctAnswer": "Óeigingjarnar þjónustu og alheimskærleika",
+          "explanation": "Hinokishin vísar til óeigingjarnrar þjónustu og alheimskærleika, sem stuðla að Gleðilegu lífi."
+        },
+        {
+          "id": "tenrikyo-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvað einkennir „Gleðilegt líf“ (Yoki Gurashi) í Tenrikyo?",
+          "options": [
+            "Persónulegur auður og velgengni",
+            "Flótti frá veraldlegum áhyggjum",
+            "Gagnkvæm hjálp, heiðarleiki, einlægni og alheimskærleikur",
+            "Einmana hugleiðsla"
+          ],
+          "correctAnswer": "Gagnkvæm hjálp, heiðarleiki, einlægni og alheimskærleikur",
+          "explanation": "„Gleðilegt líf“ er sameiginleg, samfélagsleg tilvera einkennd af gagnkvæmri hjálp, heiðarleika, einlægni og alheimskærleika."
+        },
+        {
+          "id": "tenrikyo-q3-4",
+          "type": "trueFalse",
+          "question": "Þjáning og ótímabær dauði eru í Tenrikyo talin refsing.",
+          "correctAnswer": "false",
+          "explanation": "Jafnvel þegar einstaklingar upplifa þjáningu eða ótímabæran dauða er það skoðað sem guðleg leiðsögn eða foreldrakennsla, sem hvetur þá til að íhuga „rykið“ sitt og gera andlegar breytingar."
+        },
+        {
+          "id": "tenrikyo-q3-5",
+          "type": "trueFalse",
+          "question": "Endurteknar hringrásir endurfæðingar í Tenrikyo eru ætlaðar til að lengja þjáningu.",
+          "correctAnswer": "false",
+          "explanation": "Endurteknar hringrásir endurfæðingar eru ekki ætlaðar til að lengja þjáningu heldur til að veita endalaus tækifæri til að fágast í skapgerð, sigrast á „rykinu“ og lifa í samræmi við vilja Guðs."
+        },
+        {
+          "id": "tenrikyo-q3-6",
+          "type": "trueFalse",
+          "question": "Gleðilegt líf snýst fyrst og fremst um að öðlast persónulega hamingju.",
+          "correctAnswer": "false",
+          "explanation": "Gleðilegt líf er ekki einungis ástand persónulegrar hamingju heldur sameiginleg, samfélagsleg tilvera þar sem allt mannkynið lifir í fullkomnu samræmi."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-spiritual-evolution",
+      "title": "Andleg þróun og guðsríkið",
+      "order": 4,
+      "content": "Kjarninn í heimsfræði Tenrikyo um endalokin er hugtakið „sameiginleg andleg þróun“. Það snýst ekki aðeins um einstaklingsbundna uppljómun eða hjálpræði, heldur um það að allt mannkynið þroskist andlega saman til að umbreyta heiminum í „guðsríki“, heim „Kanrodai“ (Sætadöggvarstallsins). Þessi hugsjónaheimur, sem lýst er sem æðsta birtingarmynd Gleðilegs lífs, er þar sem allir lifa í fullkomnu samræmi, lausir við veikindi, þjáningu og átök, og viðurkenna Guð-Foreldrið sem sameiginlegan uppruna sinn. Sérhvert líf einstaklings, þar á meðal sérhver endurfæðing, er ómissandi skref í þessari miklu og þróandi áætlun Guðs-Foreldrisins. Endurteknar endurfæðingar eru taldar endurtekin tækifæri fyrir sálina til að hreinsa sig frekar, losa sig við uppsafnað „ryk“ og rækta dyggðir eins og einlægni, heiðarleika og gagnkvæma aðstoð. Sérhver jákvæð athöfn og sérhver viðleitni til að sópa burt hugarflekkjum stuðlar ekki aðeins að persónulegri andlegri fágun heldur, og það skiptir sköpum, að andlegum þroska mannkynsins í heild. Guðlegur vilji er að mannkynið nái því ástandi að það geti fullkomlega skilið og brugðist við vilja Guðs, og skapað heim þar sem guðleg forsjón streymir óhindrað. Dauðinn er í þessu samhengi einungis augnablikshlé, endurkoma í faðm Guðs, áður en sálin er send aftur út með nýjum líkama og nýjum kringumstæðum, sem henta best til að halda áfram för sinni og sameiginlegrar för mannkynsins. Þannig er lífið eftir dauðann stöðug og markviss hringrás þátttöku í áframhaldandi sköpun Guðs og í því að hrinda í framkvæmd fullkomnum heimi á jörðinni, frekar en flótti til handan-veruleika.",
+      "keyTerms": [
+        "Sameiginleg andleg þróun",
+        "Guðsríki",
+        "Kanrodai (Sætadöggvarstallurinn)",
+        "Andlegur þroski",
+        "Endurteknar endurfæðingar",
+        "Guðleg forsjón",
+        "Áframhaldandi sköpun Guðs"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvert er lokamarkmið „sameiginlegrar andlegrar þróunar“ í Tenrikyo?",
+          "options": [
+            "Persónuleg hjálpræði á himnum",
+            "Að flýja alla þjáningu",
+            "Að umbreyta heiminum í „guðsríki“",
+            "Að öðlast persónulegan auð"
+          ],
+          "correctAnswer": "Að umbreyta heiminum í „guðsríki“",
+          "explanation": "Lokamarkmiðið er að umbreyta heiminum í „guðsríki“, heim Kanrodai, þar sem allir lifa í fullkomnu samræmi."
+        },
+        {
+          "id": "tenrikyo-q4-2",
+          "type": "multipleChoice",
+          "question": "Hvað er „Kanrodai“?",
+          "options": [
+            "Helgiathöfn",
+            "Ákveðin tegund fórnar",
+            "Heitið á guðsríkinu á jörðinni",
+            "Tiltekinn helgur texti"
+          ],
+          "correctAnswer": "Heitið á guðsríkinu á jörðinni",
+          "explanation": "Heimurinn Kanrodai (Sætadöggvarstallurinn) er hugsjónaheimurinn, lýstur sem æðsta birtingarmynd Gleðilegs lífs, þar sem allir lifa í fullkomnu samræmi."
+        },
+        {
+          "id": "tenrikyo-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvernig lítur Tenrikyo á tilgang endurtekinna endurfæðinga?",
+          "options": [
+            "Sem refsingu fyrir syndir fortíðar",
+            "Sem tilviljunarkennda atburði",
+            "Sem endurtekin tækifæri til andlegrar hreinsunar og þroska",
+            "Sem leið til að safna veraldlegum auði"
+          ],
+          "correctAnswer": "Sem endurtekin tækifæri til andlegrar hreinsunar og þroska",
+          "explanation": "Endurteknar endurfæðingar eru taldar endurtekin tækifæri fyrir sálina til að hreinsa sig frekar, losa sig við uppsafnað „ryk“ og rækta dyggðir eins og einlægni, heiðarleika og gagnkvæma aðstoð."
+        },
+        {
+          "id": "tenrikyo-q4-4",
+          "type": "trueFalse",
+          "question": "Sérhvert einstaklingslíf er talið óviðkomandi sameiginlegri andlegri þróun í Tenrikyo.",
+          "correctAnswer": "false",
+          "explanation": "Sérhvert líf einstaklings, þar á meðal sérhver endurfæðing, er ómissandi skref í áætlun Guðs-Foreldrisins og stuðlar að sameiginlegum andlegum þroska."
+        },
+        {
+          "id": "tenrikyo-q4-5",
+          "type": "trueFalse",
+          "question": "Guðsríkið í Tenrikyo verður laust við veikindi, þjáningu og átök.",
+          "correctAnswer": "true",
+          "explanation": "Hugsjónaheimurinn er lýstur sem heimur þar sem allir lifa í fullkomnu samræmi, lausir við veikindi, þjáningu og átök, og viðurkenna Guð-Foreldrið sem sameiginlegan uppruna sinn."
+        },
+        {
+          "id": "tenrikyo-q4-6",
+          "type": "trueFalse",
+          "question": "Í Tenrikyo er dauðinn skoðaður sem flótti til handan-veruleika.",
+          "correctAnswer": "false",
+          "explanation": "Dauðinn er einungis augnablikshlé áður en sálin er send aftur út til að halda áfram þátttöku í áframhaldandi sköpun Guðs og í því að skapa fullkominn heim á jörðinni, frekar en flótti til handan-veruleika."
+        }
+      ]
+    },
+    {
+      "id": "tenrikyo-unseen-guidance",
+      "title": "Hin ósýnilega leiðsögn: Kraftaverk og guðleg forsjón",
+      "order": 5,
+      "content": "Í Tenrikyo er för að Gleðilegu lífi og víðtækari sameiginleg andleg þróun ekki látin eftir mannlegri fyrirhöfn einni saman. Hún mótast djúpt af stöðugri, velviljaðri íhlutun Guðs-Foreldrisins, sem skilin er sem „guðleg forsjón“ eða „ósýnileg leiðsögn“. Þessi guðlega leiðsögn er virk í öllum þáttum tilverunnar og birtist bæði á lúmskan og augljósan hátt. Sérhver atburður, hvort sem hann virðist góður eða slæmur, er túlkaður sem birtingarmynd foreldrakærleika Guðs, sem þjónar sem lexía eða hvatning til að beina mannkyninu til andlegrar fágunar. Kraftaverk, þótt þeirra sé ekki leitað sjálfra sín vegna, eru talin skýr merki um virka þátttöku og velvilja Guðs og sýna guðlegan mátt til að lækna, vernda og leiða. Þetta eru ekki yfirnáttúrlegar truflanir á náttúrulögmálum heldur eðlilegar birtingarmyndir forsjónar Guðs, sem oft virðast einstæðar vegna takmarkaðs skilnings mannsins á verkum guðdómsins. Til dæmis getur skyndilegur bati eftir veikindi í kjölfar einlægrar bænar og sjálfsskoðunar, eða óvænt lausn á erfiðu vandamáli, talist bein birtingarmynd leiðsagnar Guðs. Jafnvel þjáning, veikindi og bakslög, þar með talinn dauðinn sjálfur, eru í grundvallaratriðum skoðuð sem „foreldraleiðsögn“ eða „viðvaranir“ (oshie) frá Guði-Foreldrinu, sem ætlað er að kalla fram sjálfsskoðun og „sópun“ á „ryki í huganum“. Þau eru ekki refsingar heldur miskunnsamar lexíur sem hjálpa einstaklingum að leiðrétta viðhorf sín og hegðun og færa þá nær vegi Gleðilegs lífs og stuðla að hreinsun heimsins. Þessi skilningur elur af sér djúpt þakklæti og reiðan á Guð-Foreldrið og breytir áskorunum í tækifæri til andlegs vaxtar, og staðfestir stöðugt, kærleiksríkt samband mannkyns og uppsprettu þess, jafnvel yfir hringrásir endurfæðingar.",
+      "keyTerms": [
+        "Guðleg forsjón",
+        "Ósýnileg leiðsögn",
+        "Kraftaverk",
+        "Foreldraleiðsögn (oshie)",
+        "Andleg fágun",
+        "Sjálfsskoðun",
+        "Þakklæti",
+        "Virk þátttaka Guðs"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "tenrikyo-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvernig eru kraftaverk skoðuð í Tenrikyo?",
+          "options": [
+            "Sem yfirnáttúrlegar truflanir á náttúrulögmálum",
+            "Sem merki um mannlegan mátt",
+            "Sem skýr merki um virka þátttöku og velvilja Guðs",
+            "Sem tilviljunarkennd atvik"
+          ],
+          "correctAnswer": "Sem skýr merki um virka þátttöku og velvilja Guðs",
+          "explanation": "Kraftaverk eru talin skýr merki um virka þátttöku og velvilja Guðs og sýna guðlegan mátt til að lækna, vernda og leiða."
+        },
+        {
+          "id": "tenrikyo-q5-2",
+          "type": "multipleChoice",
+          "question": "Hvað er „guðleg forsjón“ í Tenrikyo?",
+          "options": [
+            "Safn strangra reglna sem fylgja ber",
+            "Tilviljunarkenndir atburðir í lífinu",
+            "Stöðug, velviljuð íhlutun Guðs-Foreldrisins í öllum þáttum tilverunnar",
+            "Einhvers konar örlög mannsins"
+          ],
+          "correctAnswer": "Stöðug, velviljuð íhlutun Guðs-Foreldrisins í öllum þáttum tilverunnar",
+          "explanation": "Guðleg forsjón er stöðug, velviljuð íhlutun Guðs-Foreldrisins, virk í öllum þáttum tilverunnar, sem leiðir mannkynið til andlegrar fágunar."
+        },
+        {
+          "id": "tenrikyo-q5-3",
+          "type": "multipleChoice",
+          "question": "Hvað nefnast þjáning og bakslög þegar þau eru skoðuð sem guðleg leiðsögn í Tenrikyo?",
+          "options": [
+            "Karma",
+            "Synd",
+            "Oshie (foreldraleiðsögn eða viðvaranir)",
+            "Óheppni"
+          ],
+          "correctAnswer": "Oshie (foreldraleiðsögn eða viðvaranir)",
+          "explanation": "Þjáning, veikindi eða bakslög eru í grundvallaratriðum skoðuð sem „foreldraleiðsögn“ eða „viðvaranir“ (oshie) frá Guði-Foreldrinu."
+        },
+        {
+          "id": "tenrikyo-q5-4",
+          "type": "trueFalse",
+          "question": "Þjáning og veikindi eru í Tenrikyo talin refsingar frá Guði-Foreldrinu.",
+          "correctAnswer": "false",
+          "explanation": "Jafnvel þjáning, veikindi og bakslög, þar með talinn dauðinn sjálfur, eru skoðuð sem „foreldraleiðsögn“ eða „viðvaranir“ (oshie) og eru ekki refsingar, heldur miskunnsamar lexíur."
+        },
+        {
+          "id": "tenrikyo-q5-5",
+          "type": "trueFalse",
+          "question": "Kraftaverka er leitað í Tenrikyo sjálfra sín vegna.",
+          "correctAnswer": "false",
+          "explanation": "Kraftaverk, þótt þeirra sé ekki leitað sjálfra sín vegna, eru talin skýr merki um virka þátttöku og velvilja Guðs."
+        },
+        {
+          "id": "tenrikyo-q5-6",
+          "type": "trueFalse",
+          "question": "Sérhver atburður í lífinu, hvort sem hann er góður eða slæmur, er í Tenrikyo túlkaður sem birtingarmynd foreldrakærleika Guðs.",
+          "correctAnswer": "true",
+          "explanation": "Sérhver atburður, hvort sem hann virðist góður eða slæmur, er túlkaður sem birtingarmynd foreldrakærleika Guðs, sem þjónar sem lexía eða hvatning til andlegrar fágunar."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "tenrikyo-mastery",
+    "title": "Lokapróf í Tenrikyo",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "tenrikyo-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvernig lítur Tenrikyo á dauðann?",
+        "options": [
+          "Sem lokadóm",
+          "Sem skil á láni líkama til Guðs-Foreldrisins",
+          "Sem refsingu fyrir syndir",
+          "Sem endi tilverunnar"
+        ],
+        "correctAnswer": "Sem skil á láni líkama til Guðs-Foreldrisins",
+        "explanation": "Tenrikyo sér dauðann sem skil á „láni líkama“ til Guðs-Foreldrisins, tímabundna endurkomu og undirbúning fyrir nýtt upphaf."
+      },
+      {
+        "id": "tenrikyo-mt-q2",
+        "type": "trueFalse",
+        "question": "Ótímabær dauði í Tenrikyo er rakinn til tilviljunar.",
+        "correctAnswer": "false",
+        "explanation": "Ótímabær dauði stafar af því að „ryk“ safnast í huganum, það er neikvæðar hugsanir og viðhorf sem spilla hinni guðlegu gjöf."
+      },
+      {
+        "id": "tenrikyo-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hver er höfuðáhersla Tenrikyo varðandi tilgang lífsins?",
+        "options": [
+          "Að öðlast himneskt líf eftir dauðann",
+          "Að ná fram „Gleðilegu lífi“ í þessum heimi",
+          "Að flýja hringrás endurfæðingar",
+          "Að öðlast persónuleg völd"
+        ],
+        "correctAnswer": "Að ná fram „Gleðilegu lífi“ í þessum heimi",
+        "explanation": "Tenrikyo leggur höfuðáherslu á að ná fram „Gleðilegu lífi“ hér og nú, í þessum heimi."
+      },
+      {
+        "id": "tenrikyo-mt-q4",
+        "type": "matching",
+        "question": "Paraðu hugtak úr Tenrikyo við lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Láni líkaminn",
+            "right": "Mannlegt form lánað af Guði-Foreldrinu"
+          },
+          {
+            "left": "Ryk í huganum",
+            "right": "Neikvæðar hugsanir sem valda ótímabærum dauða"
+          },
+          {
+            "left": "Gleðilegt líf",
+            "right": "Mannkynið lifir í samhljómi eins og Guð ætlaðist til"
+          },
+          {
+            "left": "Burtför til endurfæðingar",
+            "right": "Sálin snýr aftur í faðm Guðs fyrir nýjan líkama"
+          }
+        ],
+        "correctAnswer": [
+          "Láni líkaminn",
+          "Mannlegt form lánað af Guði-Foreldrinu",
+          "Ryk í huganum",
+          "Neikvæðar hugsanir sem valda ótímabærum dauða",
+          "Gleðilegt líf",
+          "Mannkynið lifir í samhljómi eins og Guð ætlaðist til",
+          "Burtför til endurfæðingar",
+          "Sálin snýr aftur í faðm Guðs fyrir nýjan líkama"
+        ],
+        "explanation": "Þetta eru lykilhugtök í skilningi Tenrikyo á lífi og dauða."
+      },
+      {
+        "id": "tenrikyo-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvað gerist um sálina strax eftir dauðann í Tenrikyo?",
+        "options": [
+          "Hún fer á ákveðið himnaríki eða helvíti",
+          "Hún eyðist",
+          "Hún er áfram undir beinni umsjá og leiðsögn Guðs-Foreldrisins",
+          "Hún reikar stefnulaust"
+        ],
+        "correctAnswer": "Hún er áfram undir beinni umsjá og leiðsögn Guðs-Foreldrisins",
+        "explanation": "Hin látna sál er áfram undir beinni, velviljaðri umsjá og leiðsögn Guðs-Foreldrisins."
+      },
+      {
+        "id": "tenrikyo-mt-q6",
+        "type": "trueFalse",
+        "question": "Tenrikyo trúir á fastan himnaríki eða helvíti fyrir sálir eftir dauðann.",
+        "correctAnswer": "false",
+        "explanation": "Engin hugmynd er um dóm eða fastan áfangastað í framhaldslífinu, eins og himnaríki eða helvíti í hefðbundnum skilningi."
+      },
+      {
+        "id": "tenrikyo-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hvert er lokamarkmið „sameiginlegrar andlegrar þróunar“ í Tenrikyo?",
+        "options": [
+          "Persónuleg hjálpræði á himnum",
+          "Að flýja alla þjáningu",
+          "Að umbreyta heiminum í „guðsríki“",
+          "Að öðlast persónulegan auð"
+        ],
+        "correctAnswer": "Að umbreyta heiminum í „guðsríki“",
+        "explanation": "Lokamarkmiðið er að umbreyta heiminum í „guðsríki“, heim Kanrodai, þar sem allir lifa í fullkomnu samræmi."
+      },
+      {
+        "id": "tenrikyo-mt-q8",
+        "type": "trueFalse",
+        "question": "Þjáning og veikindi eru í Tenrikyo talin refsingar frá Guði-Foreldrinu.",
+        "correctAnswer": "false",
+        "explanation": "Jafnvel þjáning, veikindi og bakslög, þar með talinn dauðinn sjálfur, eru skoðuð sem „foreldraleiðsögn“ eða „viðvaranir“ (oshie) og eru ekki refsingar, heldur miskunnsamar lexíur."
+      },
+      {
+        "id": "tenrikyo-mt-q9",
+        "type": "multipleChoice",
+        "question": "Hvernig eru kraftaverk skoðuð í Tenrikyo?",
+        "options": [
+          "Sem yfirnáttúrlegar truflanir á náttúrulögmálum",
+          "Sem merki um mannlegan mátt",
+          "Sem skýr merki um virka þátttöku og velvilja Guðs",
+          "Sem tilviljunarkennd atvik"
+        ],
+        "correctAnswer": "Sem skýr merki um virka þátttöku og velvilja Guðs",
+        "explanation": "Kraftaverk eru talin skýr merki um virka þátttöku og velvilja Guðs og sýna guðlegan mátt til að lækna, vernda og leiða."
+      },
+      {
+        "id": "tenrikyo-mt-q10",
+        "type": "multipleChoice",
+        "question": "Hvað er „guðleg forsjón“ í Tenrikyo?",
+        "options": [
+          "Safn strangra reglna sem fylgja ber",
+          "Tilviljunarkenndir atburðir í lífinu",
+          "Stöðug, velviljuð íhlutun Guðs-Foreldrisins í öllum þáttum tilverunnar",
+          "Einhvers konar örlög mannsins"
+        ],
+        "correctAnswer": "Stöðug, velviljuð íhlutun Guðs-Foreldrisins í öllum þáttum tilverunnar",
+        "explanation": "Guðleg forsjón er stöðug, velviljuð íhlutun Guðs-Foreldrisins, virk í öllum þáttum tilverunnar, sem leiðir mannkynið til andlegrar fágunar."
+      }
+    ]
+  }
+}

@@ -1,0 +1,715 @@
+{
+  "id": "zoroastrianism",
+  "name": "琐罗亚斯德教",
+  "description": "探索深邃的琐罗亚斯德教末世论：灵魂死后的旅程、齐恩瓦德桥上的宇宙审判、地狱的暂时性，以及被称为弗拉绍克莱蒂的最终普遍救赎与世界更新。",
+  "icon": "faravahar",
+  "color": "#FF4500",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "zoroastrianism-soul-nature",
+      "title": "灵魂的本性：乌尔万与弗拉瓦希",
+      "order": 1,
+      "content": "在琐罗亚斯德教的思想中，人是一个复合的存在，肉身（坦）是若干灵性成分暂时的容器。其中最核心的是“乌尔万”，即灵魂。乌尔万是意识、自由意志与道德责任的所在，是人在死后接受审判的那一部分。每个乌尔万都伴随着一位“弗拉瓦希”，即先于存在而有的神圣守护灵，或称更高的自我。弗拉瓦希在人的一生中充当灵性的向导与守护者。乌尔万降入物质世界与恶战斗，而弗拉瓦希则留在灵性界，作为完美的典范。生命终结时，义人的乌尔万将与其弗拉瓦希重新合一，达到完整与圆满的境界。",
+      "keyTerms": [
+        "乌尔万（灵魂）",
+        "弗拉瓦希（守护灵）",
+        "坦（肉身）",
+        "自由意志",
+        "灵性向导"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q1-1",
+          "type": "multipleChoice",
+          "question": "琐罗亚斯德教中的“乌尔万”是什么？",
+          "options": [
+            "肉身",
+            "守护灵",
+            "负责道德抉择的灵魂",
+            "天界的审判者"
+          ],
+          "correctAnswer": "负责道德抉择的灵魂",
+          "explanation": "“乌尔万”即灵魂，它承载着个人的意识与自由意志，并在死后接受审判。"
+        },
+        {
+          "id": "zoroastrianism-q1-2",
+          "type": "trueFalse",
+          "question": "弗拉瓦希是灵魂的一部分，可以被邪恶所玷污。",
+          "correctAnswer": "false",
+          "explanation": "弗拉瓦希是先于存在而有的、完美的守护灵，它留在灵性界作为守护者，并不直接降入尘世与恶战斗。"
+        },
+        {
+          "id": "zoroastrianism-q1-3",
+          "type": "multipleChoice",
+          "question": "弗拉瓦希的角色是什么？",
+          "options": [
+            "在死后审判灵魂",
+            "在物质世界与恶战斗",
+            "充当灵性的向导与守护者",
+            "惩罚作恶之人"
+          ],
+          "correctAnswer": "充当灵性的向导与守护者",
+          "explanation": "弗拉瓦希在人的一生中充当灵性的向导与守护者，留在灵性界作为完美的典范。"
+        },
+        {
+          "id": "zoroastrianism-q1-4",
+          "type": "trueFalse",
+          "question": "在琐罗亚斯德教信仰中，人的肉身（坦）被视为永恒的。",
+          "correctAnswer": "false",
+          "explanation": "肉身（坦）是若干灵性成分暂时的容器。"
+        },
+        {
+          "id": "zoroastrianism-q1-5",
+          "type": "multipleChoice",
+          "question": "生命终结时，义人的乌尔万会发生什么？",
+          "options": [
+            "它不复存在",
+            "它与其弗拉瓦希重新合一",
+            "它变成恶魔",
+            "它立即转世投生"
+          ],
+          "correctAnswer": "它与其弗拉瓦希重新合一",
+          "explanation": "生命终结时，义人的乌尔万将与其弗拉瓦希重新合一，达到完整与圆满的境界。"
+        },
+        {
+          "id": "zoroastrianism-q1-6",
+          "type": "trueFalse",
+          "question": "自由意志是乌尔万本性中的一个根本面向。",
+          "correctAnswer": "true",
+          "explanation": "乌尔万是意识、自由意志与道德责任的所在。"
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-three-day-vigil",
+      "title": "三日守灵与仪式",
+      "order": 2,
+      "content": "琐罗亚斯德教将死亡视为光明与黑暗宇宙战争中的一场关键战役。死后三日内，乌尔万（灵魂）仍逗留于尘世，靠近遗体。在此期间，灵魂回顾自己的前世。据说，义人的灵魂坐在遗体的头部，欢欣地吟诵神圣的《伽萨》，预先体验天堂的滋味，并受到天使的安慰。相反，恶人的灵魂则蜷缩在脚边，哀诵《亚斯那》中的哀歌，被自己恶行的景象与将至的惩罚折磨，并受恶魔的骚扰。这段时间内要举行葬礼仪式，其中最关键的是“萨格迪德”仪式：人们会把一条狗带到尸体前。据信，狗的注视能驱散“德鲁季·纳苏”，即尸魔，并减轻恶魔的污染。这一仪式凸显了为离世的灵魂保持洁净与提供保护的重要性。",
+      "keyTerms": [
+        "乌尔万",
+        "伽萨",
+        "亚斯那",
+        "萨格迪德",
+        "德鲁季·纳苏",
+        "洁净"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q2-1",
+          "type": "multipleChoice",
+          "question": "“萨格迪德”仪式的目的是什么？",
+          "options": [
+            "引导灵魂升入天堂",
+            "衡量灵魂的功过",
+            "借狗的注视驱散恶魔的影响",
+            "为逝者哀悼三日"
+          ],
+          "correctAnswer": "借狗的注视驱散恶魔的影响",
+          "explanation": "在“萨格迪德”仪式中，人们把狗带到尸体前，因为狗的注视被认为能驱散尸魔德鲁季·纳苏。"
+        },
+        {
+          "id": "zoroastrianism-q2-2",
+          "type": "trueFalse",
+          "question": "死后的三天里，义人与恶人的灵魂都体验着平静与安宁。",
+          "correctAnswer": "false",
+          "explanation": "义人的灵魂预先体验天堂的滋味，而恶人的灵魂则被将至的惩罚的景象折磨。"
+        },
+        {
+          "id": "zoroastrianism-q2-3",
+          "type": "multipleChoice",
+          "question": "灵魂死后在尘世逗留多长时间？",
+          "options": [
+            "一天",
+            "三天",
+            "七天",
+            "四十天"
+          ],
+          "correctAnswer": "三天",
+          "explanation": "死后三日内，乌尔万（灵魂）仍逗留于尘世，靠近遗体。"
+        },
+        {
+          "id": "zoroastrianism-q2-4",
+          "type": "trueFalse",
+          "question": "在三日守灵期间，义人的灵魂坐在遗体的脚边。",
+          "correctAnswer": "false",
+          "explanation": "义人的灵魂坐在遗体的头部，而恶人的灵魂则蜷缩在脚边。"
+        },
+        {
+          "id": "zoroastrianism-q2-5",
+          "type": "multipleChoice",
+          "question": "“德鲁季·纳苏”是什么？",
+          "options": [
+            "一段神圣的祷文",
+            "尸魔",
+            "一种供品",
+            "通往天堂的桥"
+          ],
+          "correctAnswer": "尸魔",
+          "explanation": "德鲁季·纳苏是带来污染的尸魔，必须通过仪式将其驱散。"
+        },
+        {
+          "id": "zoroastrianism-q2-6",
+          "type": "trueFalse",
+          "question": "在琐罗亚斯德教中，死亡被视为光明与黑暗之间的一场关键战役。",
+          "correctAnswer": "true",
+          "explanation": "琐罗亚斯德教将死亡视为光明与黑暗宇宙战争中的一场关键战役。"
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-chinvat-bridge",
+      "title": "齐恩瓦德桥与少女达埃娜",
+      "order": 3,
+      "content": "第四日黎明，灵魂的守灵结束，它踏上通往齐恩瓦德桥的路途。这座“分界桥”横跨于物质世界与灵性境界（“阿胡”与“玛纳希亚”）之间的深渊之上。这座桥是决定性的考验，它会随灵魂的“阿沙”（正直）而变化。对义人而言，桥会拓宽成一条宽阔平坦的道路；对恶人而言，桥则收窄成利刃般的剃刀边缘，使其无法通行，灵魂因而坠入地狱的深渊。在桥上，灵魂会遇见“达埃娜”，即它良知的化身，也是其一生行为的总和。对义人的灵魂来说，达埃娜显现为一位美丽芬芳、年方十五的少女，她宣告：“我就是你自己的善念、善言与善行。”对恶人的灵魂来说，她则显现为一个丑陋而恶臭的老妇，体现着其全部罪恶，并引领它走向毁灭。",
+      "keyTerms": [
+        "齐恩瓦德桥",
+        "分界桥",
+        "达埃娜",
+        "阿沙",
+        "具象化的良知"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q3-1",
+          "type": "multipleChoice",
+          "question": "对恶人的灵魂来说，齐恩瓦德桥会发生什么？",
+          "options": [
+            "变成一条鲜花铺成的小路",
+            "完全消失",
+            "收窄成利刃般的边缘",
+            "被一条龙守卫"
+          ],
+          "correctAnswer": "收窄成利刃般的边缘",
+          "explanation": "对恶人而言，齐恩瓦德桥收窄成利刃般的边缘，使灵魂坠入深渊。"
+        },
+        {
+          "id": "zoroastrianism-q3-2",
+          "type": "trueFalse",
+          "question": "达埃娜是一位独立的天使，依据一部神圣经典来审判灵魂。",
+          "correctAnswer": "false",
+          "explanation": "达埃娜是灵魂自身良知与累积行为的具象化，而非外在的实体。"
+        },
+        {
+          "id": "zoroastrianism-q3-3",
+          "type": "multipleChoice",
+          "question": "灵魂前往齐恩瓦德桥的旅程何时开始？",
+          "options": [
+            "死后立即",
+            "一天之后",
+            "第四日黎明",
+            "四十天之后"
+          ],
+          "correctAnswer": "第四日黎明",
+          "explanation": "第四日黎明，灵魂的守灵结束，它踏上通往齐恩瓦德桥的路途。"
+        },
+        {
+          "id": "zoroastrianism-q3-4",
+          "type": "trueFalse",
+          "question": "无论灵魂是否正直，齐恩瓦德桥的宽度始终相同。",
+          "correctAnswer": "false",
+          "explanation": "桥会随灵魂的阿沙（正直）而变化：对义人拓宽，对恶人收窄。"
+        },
+        {
+          "id": "zoroastrianism-q3-5",
+          "type": "multipleChoice",
+          "question": "达埃娜对义人的灵魂显现为什么样的形象？",
+          "options": [
+            "一位凶猛的战士",
+            "一位美丽芬芳、年方十五的少女",
+            "一位智慧的老者",
+            "一位天界的审判官"
+          ],
+          "correctAnswer": "一位美丽芬芳、年方十五的少女",
+          "explanation": "对义人的灵魂而言，达埃娜显现为一位美丽芬芳、年方十五的少女。"
+        },
+        {
+          "id": "zoroastrianism-q3-6",
+          "type": "trueFalse",
+          "question": "齐恩瓦德桥也被称为“分界桥”。",
+          "correctAnswer": "true",
+          "explanation": "齐恩瓦德桥，即“分界桥”，横跨于物质界与灵性界之间的深渊之上。"
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-judges-destinations",
+      "title": "神圣法庭与公义的天平",
+      "order": 4,
+      "content": "齐恩瓦德桥上的审判由一个神圣法庭主持，它由三位伟大的灵性存在，即“雅扎塔”组成。第一位是密特拉，他是契约、真理与誓约之主，负责主持整个审判程序。第二位是斯罗沙，他是顺服、纪律之雅扎塔，也是灵魂的守护者，引导配得的人走过此桥。第三位是拉什努，他是神圣公义的化身。拉什努手持金色的审判天平，衡量灵魂的行为。生前的每一个念头、每一句话与每一个行动，都要放上天平：善行轻盈而芬芳，恶行沉重而恶臭。依据这一称量，灵魂的去向便被确定。主要有三种可能：歌之屋（天堂）、谎言之屋（地狱），或混杂者之所。",
+      "keyTerms": [
+        "密特拉",
+        "斯罗沙",
+        "拉什努",
+        "宇宙天平",
+        "雅扎塔"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q4-1",
+          "type": "multipleChoice",
+          "question": "哪一位雅扎塔手持金色天平，衡量灵魂的行为？",
+          "options": [
+            "密特拉",
+            "斯罗沙",
+            "达埃娜",
+            "拉什努"
+          ],
+          "correctAnswer": "拉什努",
+          "explanation": "拉什努是公义之雅扎塔，他在宇宙天平上衡量灵魂的行为。"
+        },
+        {
+          "id": "zoroastrianism-q4-2",
+          "type": "trueFalse",
+          "question": "斯罗沙的主要职责是因灵魂的不顺服而起诉它。",
+          "correctAnswer": "false",
+          "explanation": "斯罗沙是顺服之雅扎塔，充当守护者，引导配得的灵魂走过齐恩瓦德桥。"
+        },
+        {
+          "id": "zoroastrianism-q4-3",
+          "type": "multipleChoice",
+          "question": "密特拉在神圣法庭中扮演什么角色？",
+          "options": [
+            "衡量灵魂的行为",
+            "引导灵魂过桥",
+            "作为契约与真理之主，主持审判程序",
+            "惩罚恶人"
+          ],
+          "correctAnswer": "作为契约与真理之主，主持审判程序",
+          "explanation": "密特拉是契约、真理与誓约之主，负责主持整个审判程序。"
+        },
+        {
+          "id": "zoroastrianism-q4-4",
+          "type": "trueFalse",
+          "question": "在拉什努的天平上，善行显得沉重而恶臭。",
+          "correctAnswer": "false",
+          "explanation": "善行轻盈而芬芳，恶行沉重而恶臭。"
+        },
+        {
+          "id": "zoroastrianism-q4-5",
+          "type": "multipleChoice",
+          "question": "神圣法庭决定的主要去向有几种？",
+          "options": [
+            "两种",
+            "三种",
+            "四种",
+            "七种"
+          ],
+          "correctAnswer": "三种",
+          "explanation": "主要有三种可能：歌之屋（天堂）、谎言之屋（地狱），或混杂者之所。"
+        },
+        {
+          "id": "zoroastrianism-q4-6",
+          "type": "trueFalse",
+          "question": "神圣法庭由三位雅扎塔组成。",
+          "correctAnswer": "true",
+          "explanation": "法庭由三位伟大的灵性存在组成：密特拉、斯罗沙与拉什努。"
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-heaven-hell",
+      "title": "天堂与地狱：分级的实境",
+      "order": 5,
+      "content": "琐罗亚斯德教的来世包含一套分级的天堂与地狱，与一个人行为的性质相对应。天堂称为“歌罗德曼”，又名歌之屋，有若干上升的层级。最初的三层以琐罗亚斯德教的根本信经命名：“胡玛塔”（善念之天）、“胡赫塔”（善言之天）与“瓦尔什塔”（善行之天）。最高的境界是“阿纳格拉·劳恰”，即无限光明之境，其中最为正直的灵魂得以直接临在于阿胡拉·马兹达面前。相反，“德鲁吉·德曼”，即谎言之屋（地狱），也有向下的层级，与上述类别相互映照：有恶念之境、恶言之境与恶行之境。刑罚并非任意而为，而是直接与尘世所犯的罪相关：残忍的人经历残忍，说谎的人则被欺骗所折磨。最关键的是，这一地狱是暂时的净化之所，而非永恒的诅咒。",
+      "keyTerms": [
+        "歌罗德曼（歌之屋）",
+        "德鲁吉·德曼（谎言之屋）",
+        "胡玛塔、胡赫塔、瓦尔什塔",
+        "阿纳格拉·劳恰（无限光明）",
+        "暂时的净化"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q5-1",
+          "type": "multipleChoice",
+          "question": "直接临在于阿胡拉·马兹达面前的最高天界叫什么？",
+          "options": [
+            "胡赫塔",
+            "胡玛塔",
+            "歌罗德曼",
+            "阿纳格拉·劳恰"
+          ],
+          "correctAnswer": "阿纳格拉·劳恰",
+          "explanation": "无限光明之境“阿纳格拉·劳恰”是最高的天界，灵魂在此临在于阿胡拉·马兹达面前。歌罗德曼则是天堂的总称。"
+        },
+        {
+          "id": "zoroastrianism-q5-2",
+          "type": "trueFalse",
+          "question": "谎言之屋中的刑罚是永恒的。",
+          "correctAnswer": "false",
+          "explanation": "琐罗亚斯德教中的地狱是恶人净化的暂时状态，而非永恒的诅咒。"
+        },
+        {
+          "id": "zoroastrianism-q5-3",
+          "type": "multipleChoice",
+          "question": "天堂最初的三层是以什么命名的？",
+          "options": [
+            "三位审判官",
+            "自然的元素",
+            "善念、善言与善行",
+            "古代先知的名字"
+          ],
+          "correctAnswer": "善念、善言与善行",
+          "explanation": "最初的三层以根本信经命名：胡玛塔（善念）、胡赫塔（善言）与瓦尔什塔（善行）。"
+        },
+        {
+          "id": "zoroastrianism-q5-4",
+          "type": "trueFalse",
+          "question": "地狱中的刑罚是任意的，与尘世的罪无关。",
+          "correctAnswer": "false",
+          "explanation": "刑罚并非任意而为，而是直接与尘世所犯的罪相关：残忍的人经历残忍，说谎的人被欺骗所折磨。"
+        },
+        {
+          "id": "zoroastrianism-q5-5",
+          "type": "multipleChoice",
+          "question": "“歌罗德曼”是什么？",
+          "options": [
+            "地狱最底层",
+            "天堂/歌之屋的总称",
+            "审判之桥",
+            "一段特定的祷文"
+          ],
+          "correctAnswer": "天堂/歌之屋的总称",
+          "explanation": "天堂称为“歌罗德曼”，又名歌之屋，有若干上升的层级。"
+        },
+        {
+          "id": "zoroastrianism-q5-6",
+          "type": "trueFalse",
+          "question": "在琐罗亚斯德教中，地狱是一个净化的场所。",
+          "correctAnswer": "true",
+          "explanation": "最关键的是，这一地狱是暂时的净化之所，而非永恒的诅咒。"
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-misvan-universal-salvation",
+      "title": "米斯万·加图与普遍救赎的应许",
+      "order": 6,
+      "content": "“米斯万·加图”，即“混杂者之所”，是为那些极少数善恶行为在拉什努的天平上恰好平衡的灵魂所设的特定去处。它是一个中性、灰色的影之境，既无喜乐，也无悲伤。居于米斯万·加图的灵魂处于灵性的停滞状态，等候世界最终的更新。这一境域的存在，连同地狱的暂时性，指向琐罗亚斯德教末世论的一个核心信条：普遍救赎。没有一个灵魂会永远丧失。阿胡拉·马兹达创造的终极目标，是彻底消灭邪恶，并救赎每一个灵魂。这段分离与净化的时期，不过是一个必要的阶段，为所有灵魂的最终、完美的存在状态做准备。",
+      "keyTerms": [
+        "米斯万·加图",
+        "混杂者之所",
+        "普遍救赎",
+        "灵性的停滞",
+        "救赎"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q6-1",
+          "type": "multipleChoice",
+          "question": "谁会去往米斯万·加图？",
+          "options": [
+            "最为正直的灵魂",
+            "最为邪恶的灵魂",
+            "善恶行为恰好平衡的灵魂",
+            "非琐罗亚斯德教徒"
+          ],
+          "correctAnswer": "善恶行为恰好平衡的灵魂",
+          "explanation": "米斯万·加图是“混杂者之所”，为善恶行为在公义天平上恰好平衡的灵魂所设。"
+        },
+        {
+          "id": "zoroastrianism-q6-2",
+          "type": "trueFalse",
+          "question": "普遍救赎的概念意味着某些灵魂会在时间终结时被湮灭。",
+          "correctAnswer": "false",
+          "explanation": "琐罗亚斯德教的普遍救赎应许：所有灵魂最终都将得到救赎与净化，没有灵魂会被湮灭或永远定罪。"
+        },
+        {
+          "id": "zoroastrianism-q6-3",
+          "type": "multipleChoice",
+          "question": "米斯万·加图中的存在状态是怎样的？",
+          "options": [
+            "极度的喜乐与快感",
+            "可怕的折磨与痛苦",
+            "一个中性、灰色、既无喜乐也无悲伤的境域",
+            "持续不断的审判与考验"
+          ],
+          "correctAnswer": "一个中性、灰色、既无喜乐也无悲伤的境域",
+          "explanation": "它是一个中性、灰色的影之境，既无喜乐，也无悲伤。"
+        },
+        {
+          "id": "zoroastrianism-q6-4",
+          "type": "trueFalse",
+          "question": "居于米斯万·加图的灵魂在等候世界最终的更新。",
+          "correctAnswer": "true",
+          "explanation": "居于米斯万·加图的灵魂处于灵性的停滞状态，等候世界最终的更新。"
+        },
+        {
+          "id": "zoroastrianism-q6-5",
+          "type": "multipleChoice",
+          "question": "阿胡拉·马兹达创造的终极目标是什么？",
+          "options": [
+            "永远惩罚恶人",
+            "永远将善与恶分开",
+            "彻底消灭邪恶，并救赎每一个灵魂",
+            "维持善与恶之间的平衡"
+          ],
+          "correctAnswer": "彻底消灭邪恶，并救赎每一个灵魂",
+          "explanation": "阿胡拉·马兹达创造的终极目标，是彻底消灭邪恶，并救赎每一个灵魂。"
+        },
+        {
+          "id": "zoroastrianism-q6-6",
+          "type": "trueFalse",
+          "question": "分离与净化的时期在琐罗亚斯德教中是永久的。",
+          "correctAnswer": "false",
+          "explanation": "这段分离与净化的时期不过是一个必要的阶段，为所有灵魂的最终、完美的存在状态做准备。"
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-frashokereti",
+      "title": "弗拉绍克莱蒂：最终的更新",
+      "order": 7,
+      "content": "琐罗亚斯德教以一场宏大的宇宙事件作为终结，即“弗拉绍克莱蒂”，意为宇宙的最终更新，或“使之美好”。在当前历史纪元的末期，一位最终的救主，即“索希扬特”，将从琐罗亚斯德先知的种子中，由一位童女所生。索希扬特将开启“雷斯塔希兹”，即死者的复活。自古至今所有的死者都将从地里站起，家人得以重聚。复活之后，是伟大的考验。一颗彗星或陨石将撞击大地，使其所有的山峦与金属熔化，形成一条浩瀚而净化的熔融金属之河。每一个灵魂，无论活着的还是复活的，都必须穿越这条河流。对义人而言，它会如同温暖的牛奶浴一般令人愉悦。对恶人而言，它则是一场痛苦却最终的净化，焚尽一切残存的罪与污点。这场考验洁净了整个世界，以及其中的每一个灵魂。",
+      "keyTerms": [
+        "弗拉绍克莱蒂",
+        "索希扬特",
+        "雷斯塔希兹（复活）",
+        "伟大的考验",
+        "熔融金属",
+        "普遍的净化"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q7-1",
+          "type": "multipleChoice",
+          "question": "什么是“弗拉绍克莱蒂”？",
+          "options": [
+            "神与恶魔之间的最终战役",
+            "琐罗亚斯德教地狱的名字",
+            "世界最终的更新，即“使之美好”",
+            "一部预言书"
+          ],
+          "correctAnswer": "世界最终的更新，即“使之美好”",
+          "explanation": "“弗拉绍克莱蒂”是琐罗亚斯德教末世论中宇宙最终更新的术语。"
+        },
+        {
+          "id": "zoroastrianism-q7-2",
+          "type": "trueFalse",
+          "question": "在伟大的考验中，熔融金属之河永远地消灭了恶人。",
+          "correctAnswer": "false",
+          "explanation": "熔融金属之河是恶人最终的、强烈的净化，而非将其毁灭。对义人而言，它如同温暖的牛奶浴。"
+        },
+        {
+          "id": "zoroastrianism-q7-3",
+          "type": "multipleChoice",
+          "question": "谁是索希扬特？",
+          "options": [
+            "现任的大祭司",
+            "由童女所生的最终救主",
+            "地狱之主",
+            "一个邪恶的恶魔"
+          ],
+          "correctAnswer": "由童女所生的最终救主",
+          "explanation": "一位最终的救主“索希扬特”，将从琐罗亚斯德先知的种子中，由一位童女所生。"
+        },
+        {
+          "id": "zoroastrianism-q7-4",
+          "type": "trueFalse",
+          "question": "雷斯塔希兹指的是世界的毁灭。",
+          "correctAnswer": "false",
+          "explanation": "索希扬特将开启“雷斯塔希兹”，即死者的复活。"
+        },
+        {
+          "id": "zoroastrianism-q7-5",
+          "type": "multipleChoice",
+          "question": "熔融金属之河对义人而言是什么感觉？",
+          "options": [
+            "如同灼热的火焰",
+            "如同冰冷的寒冰",
+            "如同温暖的牛奶浴一般令人愉悦",
+            "他们无需穿越它"
+          ],
+          "correctAnswer": "如同温暖的牛奶浴一般令人愉悦",
+          "explanation": "对义人而言，它会如同温暖的牛奶浴一般令人愉悦。"
+        },
+        {
+          "id": "zoroastrianism-q7-6",
+          "type": "trueFalse",
+          "question": "在雷斯塔希兹中，所有时代的死者都将复活。",
+          "correctAnswer": "true",
+          "explanation": "自古至今所有的死者都将从地里站起，家人得以重聚。"
+        }
+      ]
+    },
+    {
+      "id": "zoroastrianism-perfected-world",
+      "title": "圆满的世界与最终的胜利",
+      "order": 8,
+      "content": "在熔融金属的伟大考验洁净了每一个灵魂与世界的本体之后，最终的胜利得以达成。索希扬特作为阿胡拉·马兹达的使者，将献上最后的祭祀，使所有灵魂获得不朽。安格拉·曼纽，即邪恶的原则，以及他所有的恶魔之力，要么被彻底摧毁，要么永远失去能力，并被逐出创造之外。洁净的大地将得到更新，被整平得分外平坦光滑，成为圆满的人类永久的物质家园。所有灵魂，既已洁净，并与其弗拉瓦希重新合一，将在阿胡拉·马兹达的实际临在之中，永享永恒的福乐、青春与喜悦。在这个更新的世界里，再也没有痛苦、苦难、饥饿、干渴或死亡。人类将使用同一种语言，如同一个家庭般生活，处于永恒的光明与良善之中，成就创造最初的、完美的计划。",
+      "keyTerms": [
+        "阿胡拉·马兹达",
+        "安格拉·曼纽",
+        "不朽",
+        "更新的大地",
+        "永恒的福乐"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "zoroastrianism-q8-1",
+          "type": "multipleChoice",
+          "question": "在时间终结之时，安格拉·曼纽（邪恶）会怎样？",
+          "options": [
+            "他被宽恕，并与阿胡拉·马兹达合一",
+            "他被立为地狱的永恒统治者",
+            "他被彻底摧毁，或永远失去能力",
+            "他逃脱出去，创造一个新的邪恶世界"
+          ],
+          "correctAnswer": "他被彻底摧毁，或永远失去能力",
+          "explanation": "在最终的胜利中，安格拉·曼纽与邪恶之力被彻底且永久地击败，并逐出创造之外。"
+        },
+        {
+          "id": "zoroastrianism-q8-2",
+          "type": "trueFalse",
+          "question": "在圆满的世界中，灵魂只以无形体的灵性存在而存在。",
+          "correctAnswer": "false",
+          "explanation": "最终的状态包括身体的复活与肉体大地的更新；人类将作为圆满的存在，生活在圆满的物质世界中。"
+        },
+        {
+          "id": "zoroastrianism-q8-3",
+          "type": "multipleChoice",
+          "question": "是什么使所有灵魂在最后的日子里获得不朽？",
+          "options": [
+            "熔融金属之河",
+            "索希扬特献上的最后祭祀",
+            "阿胡拉·马兹达的直接干预",
+            "自然的演化"
+          ],
+          "correctAnswer": "索希扬特献上的最后祭祀",
+          "explanation": "索希扬特作为阿胡拉·马兹达的使者，将献上最后的祭祀，使所有灵魂获得不朽。"
+        },
+        {
+          "id": "zoroastrianism-q8-4",
+          "type": "trueFalse",
+          "question": "更新后的大地会保留它的山峦与山谷。",
+          "correctAnswer": "false",
+          "explanation": "洁净的大地将得到更新，被整平得分外平坦光滑。"
+        },
+        {
+          "id": "zoroastrianism-q8-5",
+          "type": "multipleChoice",
+          "question": "在圆满的世界中，人类将会：",
+          "options": [
+            "因语言不同而分裂",
+            "生活在各自分离的王国中",
+            "使用同一种语言，如同一个家庭般生活",
+            "退回原始的状态"
+          ],
+          "correctAnswer": "使用同一种语言，如同一个家庭般生活",
+          "explanation": "人类将使用同一种语言，如同一个家庭般生活，处于永恒的光明与良善之中。"
+        },
+        {
+          "id": "zoroastrianism-q8-6",
+          "type": "trueFalse",
+          "question": "在弗拉绍克莱蒂之后的更新世界中，死亡依然存在。",
+          "correctAnswer": "false",
+          "explanation": "在这个更新的世界里，再也没有痛苦、苦难、饥饿、干渴或死亡。"
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "zoroastrianism-mastery",
+    "title": "琐罗亚斯德教综合测验",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "zoroastrianism-mt-q1",
+        "type": "multipleChoice",
+        "question": "琐罗亚斯德教中世界最终更新的概念叫什么？",
+        "options": [
+          "雷斯塔希兹",
+          "弗拉绍克莱蒂",
+          "歌罗德曼",
+          "萨格迪德"
+        ],
+        "correctAnswer": "弗拉绍克莱蒂",
+        "explanation": "弗拉绍克莱蒂即宇宙的“使之美好”，是琐罗亚斯德教宇宙历史的终结。"
+      },
+      {
+        "id": "zoroastrianism-mt-q2",
+        "type": "trueFalse",
+        "question": "在琐罗亚斯德教中，灵魂自身的良知达埃娜会在齐恩瓦德桥上向它显现。",
+        "correctAnswer": "true",
+        "explanation": "达埃娜，即灵魂自身的良知的具象化，依据灵魂一生的行为，显现为美丽的少女或丑陋的老妇。"
+      },
+      {
+        "id": "zoroastrianism-mt-q3",
+        "type": "multipleChoice",
+        "question": "伴随每个灵魂的、先于存在而有的神圣守护灵叫作：",
+        "options": [
+          "乌尔万",
+          "索希扬特",
+          "阿沙",
+          "弗拉瓦希"
+        ],
+        "correctAnswer": "弗拉瓦希",
+        "explanation": "弗拉瓦希是完美的守护灵，作为乌尔万（灵魂）的向导与守护者。"
+      },
+      {
+        "id": "zoroastrianism-mt-q4",
+        "type": "matching",
+        "question": "将琐罗亚斯德教概念与其描述配对：",
+        "pairs": [
+          {
+            "left": "齐恩瓦德桥",
+            "right": "审判开始之处的分界桥。"
+          },
+          {
+            "left": "拉什努",
+            "right": "衡量行为的公义雅扎塔。"
+          },
+          {
+            "left": "索希扬特",
+            "right": "使死者复活的最终救主。"
+          },
+          {
+            "left": "米斯万·加图",
+            "right": "为善恶平衡的灵魂所设的“混杂者之所”。"
+          }
+        ],
+        "correctAnswer": [
+          "齐恩瓦德桥",
+          "审判开始之处的分界桥。",
+          "拉什努",
+          "衡量行为的公义雅扎塔。",
+          "索希扬特",
+          "使死者复活的最终救主。",
+          "米斯万·加图",
+          "为善恶平衡的灵魂所设的“混杂者之所”。"
+        ],
+        "explanation": "这些都是琐罗亚斯德教末世论中的核心概念。"
+      },
+      {
+        "id": "zoroastrianism-mt-q5",
+        "type": "trueFalse",
+        "question": "琐罗亚斯德教的地狱德鲁吉·德曼是恶人永恒定罪之所。",
+        "correctAnswer": "false",
+        "explanation": "谎言之屋是恶人净化的暂时之所，因为琐罗亚斯德教应许普遍救赎。"
+      },
+      {
+        "id": "zoroastrianism-mt-q6",
+        "type": "multipleChoice",
+        "question": "通往阿胡拉·马兹达临在的三重天堂，是以什么原则命名的？",
+        "options": [
+          "神圣的元素：火、水与土",
+          "三位审判官：密特拉、斯罗沙与拉什努",
+          "信经：善念、善言与善行",
+          "四季：春、夏与秋"
+        ],
+        "correctAnswer": "信经：善念、善言与善行",
+        "explanation": "天堂最初的三层是胡玛塔（善念）、胡赫塔（善言）与瓦尔什塔（善行）。"
+      }
+    ]
+  }
+}

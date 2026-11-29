@@ -1,0 +1,544 @@
+{
+  "id": "bahai",
+  "name": "Bahá'í",
+  "description": "Upptäck bahá'í-trons syn på döden som en födelse till en större tillvaro, en oändlig utveckling genom andliga världar och att himmel och helvete är tillstånd av närhet till eller avstånd från Gud.",
+  "icon": "nine_pointed_star",
+  "color": "#FFC0CB",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "bahai-intro",
+      "title": "Bahá'í: Döden som glädjebud och andlig födelse",
+      "order": 1,
+      "content": "Bahá'í-tron har en unik och djup syn på döden. Den ser inte döden som ett slut utan som en födelse till en större och evig tillvaro. Det jordiska livet liknas vid en livmoder, en nödvändig period av förberedelse och utveckling för själen innan den övergår till nästa värld. Precis som ett foster i livmodern utvecklar organ och förmågor som är nödvändiga för livet i den fysiska världen, ska den mänskliga själen i den här jordiska tillvaron odla och förfina andliga egenskaper. Dessa dygder, såsom kärlek, rättvisa, medkänsla, ärlighet, sanningsenlighet, pålitlighet och frigörelse från materiella ting, är inte bara etiska riktlinjer utan betraktas som väsentliga andliga \"verktyg\" eller förmågor. De är själens verkliga \"rikedom\" och påverkar direkt dess förmåga att trivas och utvecklas i de rent andliga världarna efter döden. Döden ses som befrielse för själen från den fysiska kroppens begränsningar och villkor, en övergång från formens värld till andens värld. Bahá'u'lláh, bahá'í-trons profet och grundare, uttryckte denna syn med eftertryck när han sade: \"Jag har gjort döden till ett glädjebud för dig. Varför sörjer du?\" Detta understryker att sorgen över den bortgångne, även om den är naturlig, bör mildras av insikten om hans eller hennes andliga befrielse och början på en storslagen, oändlig resa. Från och med befruktningen skapas själen och börjar sin resa, och den använder det jordiska livet för att odla och förfina dessa andliga egenskaper, som är avgörande för dess framsteg och välmåga i den nästa, rent andliga tillvaron. Den fysiska kroppen är bara det instrument genom vilket själen uttrycker sig i denna värld, och när den upphör kan själen fortsätta sin resa obehindrad.",
+      "keyTerms": [
+        "Andlig födelse",
+        "Livmoders liknelse",
+        "Andliga egenskaper",
+        "Själens befrielse",
+        "Bahá'u'lláh",
+        "Glädjebud",
+        "Andliga verktyg"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q1-1",
+          "type": "multipleChoice",
+          "question": "Hur ser bahá'í-tron främst på döden?",
+          "options": [
+            "Som ett slut på tillvaron",
+            "Som ett straff för synder",
+            "Som en födelse till en större tillvaro",
+            "Som en djup sömn"
+          ],
+          "correctAnswer": "Som en födelse till en större tillvaro",
+          "explanation": "Bahá'í-tron ser döden som en födelse till en större och evig tillvaro, en befrielse av själen från den fysiska kroppens begränsningar."
+        },
+        {
+          "id": "bahai-q1-2",
+          "type": "trueFalse",
+          "question": "Det jordiska livet ses inom bahá'í-tron som en tid av straff.",
+          "correctAnswer": "false",
+          "explanation": "Det jordiska livet liknas vid en livmoder, en nödvändig period av förberedelse och utveckling för själen innan den övergår till nästa värld."
+        },
+        {
+          "id": "bahai-q1-3",
+          "type": "multipleChoice",
+          "question": "Vad betraktas som själens verkliga \"rikedom\" inför resan i nästa värld?",
+          "options": [
+            "Materiella ägodelar",
+            "Andliga egenskaper som odlats i det här livet",
+            "Yttre skönhet",
+            "Social ställning"
+          ],
+          "correctAnswer": "Andliga egenskaper som odlats i det här livet",
+          "explanation": "Andliga egenskaper som kärlek, rättvisa, medkänsla, ärlighet och sanningsenlighet betraktas som väsentliga andliga \"verktyg\" eller förmågor och är själens verkliga \"rikedom\"."
+        },
+        {
+          "id": "bahai-q1-4",
+          "type": "trueFalse",
+          "question": "Bahá'u'lláh beskrev döden som ett \"glädjebud\" i bahá'í-skrifterna.",
+          "correctAnswer": "true",
+          "explanation": "Bahá'u'lláh, bahá'í-trons profet och grundare, sade: \"Jag har gjort döden till ett glädjebud för dig. Varför sörjer du?\""
+        },
+        {
+          "id": "bahai-q1-5",
+          "type": "multipleChoice",
+          "question": "Enligt bahá'í-tron, när börjar själen sin resa?",
+          "options": [
+            "Vid födelsen",
+            "Från och med befruktningen",
+            "Vid andlig mognad (15 års ålder)",
+            "När man förklarar sin tro"
+          ],
+          "correctAnswer": "Från och med befruktningen",
+          "explanation": "Från och med befruktningen skapas själen och börjar sin resa, och den använder det jordiska livet för att odla och förfina andliga egenskaper."
+        },
+        {
+          "id": "bahai-q1-6",
+          "type": "trueFalse",
+          "question": "I bahá'í-läran anses den fysiska kroppen vara viktigare än själen.",
+          "correctAnswer": "false",
+          "explanation": "Den fysiska kroppen är bara det instrument genom vilket själen uttrycker sig i denna värld, och när den upphör kan själen fortsätta sin resa obehindrad."
+        }
+      ]
+    },
+    {
+      "id": "bahai-spiritual-worlds",
+      "title": "De andliga världarna: Oändlig utveckling och gåtor som avslöjas",
+      "order": 2,
+      "content": "Bahá'í-läran beskriver livet efter detta som en oändlig utveckling genom olika andliga världar, snarare än ett enda, statiskt mål. Resan är en färd av ständig tillväxt och allt större närhet till Gud. Själens framsteg har ingen yttersta gräns; den fortsätter att utveckla sina latenta andliga förmågor och fördjupa sin förståelse för gudomliga mysterier under hela evigheten. Efter döden lämnar själen tidens och rummets begränsningar, som är kännetecken för den materiella världen. Den träder in i ett rike där förståelsen inte längre är beroende av sinnesupplevelser utan av andlig insikt och upplysning. De andliga världarna är inte fysiska platser i den mening vi förstår dem i det materiella universum; de är snarare medvetandets, kunskapens och gudomliga egenskapernas rike. Själens ställning i nästa värld bestäms av den andliga utveckling den nått under sitt jordiska liv. Ju fler dygder man odlat och ju närmare man levt Guds vilja, desto större är förmågan till framsteg och glädje i de andliga världarna. Omvänt kommer en själ som inte utvecklat dessa andliga förmågor på jorden inte att kunna uppskatta eller delta fullt ut i den andliga verkligheten i nästa värld, utan kommer att uppleva en brist i förhållande till sin potential. Även om resan är oändlig går varje själ framåt i sin egen takt och efter sin egen andliga beredskap. Bahá'í-skrifterna betonar att de andliga världarna i sitt nuvarande tillstånd ligger bortom den mänskliga förståelsen, men att de är rike av obeskrivlig skönhet, ljus och glädje för de själar som är redo att träda in i dem. De är andens rena rike, där själen finner sann frihet och oändliga möjligheter till kunskap och andlig gemenskap.",
+      "keyTerms": [
+        "Oändlig utveckling",
+        "Andliga världar",
+        "Närhet till Gud",
+        "Latenta andliga förmågor",
+        "Tids- och rumsbegränsningar lämnas bakom",
+        "Medvetandets världar",
+        "Gudomliga egenskaper"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q2-1",
+          "type": "multipleChoice",
+          "question": "Hur beskrivs själens resa i livet efter detta enligt bahá'í-läran?",
+          "options": [
+            "Som ett statiskt mål",
+            "Som en oändlig utveckling genom andliga världar",
+            "Som en återgång till intet",
+            "Som en återfödelse i en annan fysisk kropp"
+          ],
+          "correctAnswer": "Som en oändlig utveckling genom andliga världar",
+          "explanation": "Bahá'í-läran beskriver livet efter detta som en oändlig utveckling genom olika andliga världar, utan någon yttersta gräns för själens framsteg."
+        },
+        {
+          "id": "bahai-q2-2",
+          "type": "trueFalse",
+          "question": "De andliga världarna är fysiska platser som kan lokaliseras i rummet.",
+          "correctAnswer": "false",
+          "explanation": "De andliga världarna är inte fysiska platser utan medvetandets, kunskapens och gudomliga egenskapernas rike, där förståelsen bygger på andlig insikt."
+        },
+        {
+          "id": "bahai-q2-3",
+          "type": "multipleChoice",
+          "question": "Vad avgör själens ställning i nästa värld?",
+          "options": [
+            "Rikedom som samlats på jorden",
+            "Yttre skönhet",
+            "Den andliga utveckling som nåtts under det jordiska livet",
+            "Social ställning"
+          ],
+          "correctAnswer": "Den andliga utveckling som nåtts under det jordiska livet",
+          "explanation": "Själens ställning i nästa värld bestäms av den andliga utveckling den nått under sitt jordiska liv."
+        },
+        {
+          "id": "bahai-q2-4",
+          "type": "trueFalse",
+          "question": "I bahá'í-tron finns det en yttersta gräns för själens framsteg i livet efter detta.",
+          "correctAnswer": "false",
+          "explanation": "Själens framsteg har ingen yttersta gräns; den fortsätter att utveckla sina latenta andliga förmågor och fördjupa sin förståelse för gudomliga mysterier under hela evigheten."
+        },
+        {
+          "id": "bahai-q2-5",
+          "type": "multipleChoice",
+          "question": "Vad händer med själens förhållande till tid och rum efter döden?",
+          "options": [
+            "Den fryser fast i tiden",
+            "Den lämnar tidens och rummets begränsningar bakom sig",
+            "Den upplever tiden långsammare",
+            "Den rör sig bakåt i tiden"
+          ],
+          "correctAnswer": "Den lämnar tidens och rummets begränsningar bakom sig",
+          "explanation": "Efter döden lämnar själen tidens och rummets begränsningar, som är kännetecken för den materiella världen."
+        },
+        {
+          "id": "bahai-q2-6",
+          "type": "trueFalse",
+          "question": "Alla själar går framåt i samma takt i de andliga världarna.",
+          "correctAnswer": "false",
+          "explanation": "Även om resan är oändlig går varje själ framåt i sin egen takt och efter sin egen andliga beredskap."
+        }
+      ]
+    },
+    {
+      "id": "bahai-heaven-hell",
+      "title": "Himmel och helvete: Tillstånd av närhet till eller avstånd från Gud",
+      "order": 3,
+      "content": "I bahá'í-tron förstås himmel och helvete inte som bokstavliga fysiska platser för belöning eller straff, utan som andliga tillstånd eller varandetillstånd, som speglar själens förhållande till Gud. **Himlen (Paradiset)** är ett tillstånd av närhet till Gud, präglat av glädje, andlig förståelse, upplysning och välmåga. Detta tillstånd upplevs av själar som har odlat gudomliga dygder under sina jordiska liv och strävat efter att leva i enlighet med Guds vilja och framträda Hans egenskaper. Himmelns \"belöningar\" är alltså andliga: en allt djupare medvetenhet om Guds kärlek, skönhet och vishet, och den ständiga utvecklingen av själens inneboende fullkomlighet. Det är ett tillstånd av andlig tillfredsställelse och framsteg, där själen gläds över sin närhet till sin skapare. Omvänt är **Helvetet (Jahannam)** ett tillstånd av andligt avstånd från Gud, präglat av andlig brist, sorg, okunnighet och avstånd från gudomliga egenskaper. Detta tillstånd upplevs av själar som i sina jordiska liv underlåtit att utveckla andliga egenskaper och i stället fokuserat på materiella strävanden och självcentrerade begär, och därmed vänt sig bort från Gud. Helvetets \"straff\" är inte en yttre plåga som tillfogas av en arg Gud, utan det inneboende lidande som uppstår ur själens outvecklade tillstånd och dess oförmåga att uppfatta och delta i de andliga verkligheter som utgör sann lycka. Det är ett tillstånd av ånger över förlorade tillfällen och den naturliga följden av andliga brister. Både himmel och helvete är alltså inre tillstånd som har sitt ursprung i denna värld och som manifesteras fullt ut i nästa. Målet för ett bahá'í-liv är att steg för steg komma Gud närmare genom bön, meditation, tjänst för mänskligheten och efterlevnad av andliga lagar, och därigenom träda in i ett \"himmelskt\" tillstånd redan på jorden och fortsätta den utvecklingen oändligt i de andliga världarna.",
+      "keyTerms": [
+        "Himlen (Paradiset)",
+        "Helvetet (Jahannam)",
+        "Varandetillstånd",
+        "Närhet till Gud",
+        "Avstånd från Gud",
+        "Andlig brist",
+        "Gudomliga dygder",
+        "Andlig tillfredsställelse"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q3-1",
+          "type": "multipleChoice",
+          "question": "Hur förstås himmel och helvete inom bahá'í-tron?",
+          "options": [
+            "Som bokstavliga fysiska platser för belöning eller straff",
+            "Som drömtillstånd",
+            "Som andliga tillstånd eller varandetillstånd i förhållande till Gud",
+            "Som tillfälliga illusioner"
+          ],
+          "correctAnswer": "Som andliga tillstånd eller varandetillstånd i förhållande till Gud",
+          "explanation": "Himmel och helvete förstås som andliga tillstånd eller varandetillstånd som speglar själens förhållande till Gud, inte som bokstavliga fysiska platser."
+        },
+        {
+          "id": "bahai-q3-2",
+          "type": "trueFalse",
+          "question": "Helvetets \"straff\" i bahá'í-tron är främst yttre plåga som Gud tillfogar.",
+          "correctAnswer": "false",
+          "explanation": "Helvetets \"straff\" är inte en yttre plåga som tillfogas av en arg Gud, utan det inneboende lidande som uppstår ur själens outvecklade tillstånd och dess oförmåga att uppfatta de andliga verkligheterna."
+        },
+        {
+          "id": "bahai-q3-3",
+          "type": "multipleChoice",
+          "question": "Vad kännetecknar \"himlen\" i bahá'í-tron?",
+          "options": [
+            "Att befinna sig på en vacker fysisk plats",
+            "Ett tillstånd av fullständig vila och overksamhet",
+            "Ett tillstånd av närhet till Gud, präglat av glädje och andlig förståelse",
+            "Ackumulering av materiell rikedom"
+          ],
+          "correctAnswer": "Ett tillstånd av närhet till Gud, präglat av glädje och andlig förståelse",
+          "explanation": "Himlen är ett tillstånd av närhet till Gud, präglat av glädje, andlig förståelse, upplysning och välmåga."
+        },
+        {
+          "id": "bahai-q3-4",
+          "type": "trueFalse",
+          "question": "Både himmel och helvete är inre tillstånd som har sitt ursprung i denna värld.",
+          "correctAnswer": "true",
+          "explanation": "Både himmel och helvete är inre tillstånd som har sitt ursprung i denna värld och som manifesteras fullt ut i nästa."
+        },
+        {
+          "id": "bahai-q3-5",
+          "type": "multipleChoice",
+          "question": "Vad kännetecknar helvetet (Jahannam) i bahá'í-läran?",
+          "options": [
+            "Fysisk tortyr och eld",
+            "Själens fullständiga utplåning",
+            "Andligt avstånd från Gud och oförmåga att uppfatta andliga verkligheter",
+            "Evig sömn"
+          ],
+          "correctAnswer": "Andligt avstånd från Gud och oförmåga att uppfatta andliga verkligheter",
+          "explanation": "Helvetet är ett tillstånd av andligt avstånd från Gud, präglat av andlig brist och själens oförmåga att uppfatta och delta i de andliga verkligheter som utgör sann lycka."
+        },
+        {
+          "id": "bahai-q3-6",
+          "type": "trueFalse",
+          "question": "Himmelns \"belöningar\" i bahá'í-tron är främst materiella njutningar.",
+          "correctAnswer": "false",
+          "explanation": "Himmelns \"belöningar\" är andliga: en allt djupare medvetenhet om Guds kärlek, skönhet och vishet, och den ständiga utvecklingen av själens inneboende fullkomlighet."
+        }
+      ]
+    },
+    {
+      "id": "bahai-prayers-deeds",
+      "title": "Bönernas och gärningarnas roll för de avlidna",
+      "order": 4,
+      "content": "I bahá'í-tron bestäms själens ställning i livet efter detta främst av dess andliga utveckling under det jordiska livet, men de levande är inte utan medel att hjälpa de avlidna. Bahá'í-läran betonar den stora betydelsen av **böner som de levande frambär för de avlidna**. Dessa böner tros i hög grad underlätta den avlidna själens framsteg i de andliga världarna. De är inte avsedda att ändra Guds beslut eller att dra en själ ur ett \"helvetiskt\" tillstånd, utan att fungera som en katalysator som ger andlig energi och ljus, så att själen kan fortsätta sin uppåtgående resa med större lätthet och glädje. Sådana böner är ett uttryck för kärlek, minne och fortsatt andlig förbindelse. Bahá'u'lláh och 'Abdu'l-Bahá, trons centrala gestalter, uppenbarade särskilda böner för de döda och betonade deras kraft och verkan. Dessutom betraktas de dygder och goda gärningar som odlats under det jordiska livet som andliga \"verktyg\" eller förmågor som själen tar med sig till nästa värld. Dessa är inte bara etiska riktlinjer utan inneboende andliga egenskaper (som kärlek, vishet, medkänsla, rättvisa och uppriktighet) som är avgörande för själens framsteg och välmåga i den rent andliga världen. De gör det möjligt för själen att förstå andliga verkligheter, uppleva djup glädje och komma allt närmare Gud. Omvänt kan andliga brister eller ouppklarade negativa drag från det jordiska livet fungera som hinder och göra själens resa svårare, tills dessa brister övervinns genom gudomlig nåd och själens egen ansträngning. Bahá'í-betoningen på rättfärdigt levnadssätt, osjälvisk tjänst och fortlöpande andlig växt i detta liv hänger därför direkt samman med själens förmåga att navigera och trivas i de andliga världarna efter döden, där de levandes kärleksfulla böner ger ytterligare stöd.",
+      "keyTerms": [
+        "Böner för de avlidna",
+        "Andlig utveckling",
+        "Bahá'u'lláh",
+        "'Abdu'l-Bahá",
+        "Andliga verktyg",
+        "Gudomlig nåd",
+        "Osjälvisk tjänst",
+        "Andlig växt"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q4-1",
+          "type": "multipleChoice",
+          "question": "Vilken betydelse har böner som de levande frambär för de avlidna i bahá'í-tron?",
+          "options": [
+            "De kan ändra Guds beslut om själen",
+            "De tros i hög grad underlätta själens andliga framsteg",
+            "De är rent symboliska utan verklig verkan",
+            "De avgör själens slutliga bestämmelse"
+          ],
+          "correctAnswer": "De tros i hög grad underlätta själens andliga framsteg",
+          "explanation": "Böner som frambärs av de levande tros i hög grad underlätta den avlidna själens framsteg i de andliga världarna genom att ge andlig energi och ljus."
+        },
+        {
+          "id": "bahai-q4-2",
+          "type": "trueFalse",
+          "question": "Andliga brister från det jordiska livet har ingen inverkan på själens resa i livet efter detta.",
+          "correctAnswer": "false",
+          "explanation": "Andliga brister eller ouppklarade negativa drag från det jordiska livet kan fungera som hinder och göra själens resa svårare, tills de övervinns."
+        },
+        {
+          "id": "bahai-q4-3",
+          "type": "multipleChoice",
+          "question": "Vad fungerar dygder och goda gärningar från det jordiska livet som för själen i nästa värld?",
+          "options": [
+            "Tillfälliga distraktioner",
+            "Fysiska ägodelar",
+            "Andliga \"verktyg\" eller förmågor för framsteg",
+            "Minnesförstärkare"
+          ],
+          "correctAnswer": "Andliga \"verktyg\" eller förmågor för framsteg",
+          "explanation": "Dygder och goda gärningar som odlats under det jordiska livet betraktas som andliga \"verktyg\" eller förmågor som själen tar med sig till nästa värld, avgörande för dess framsteg."
+        },
+        {
+          "id": "bahai-q4-4",
+          "type": "trueFalse",
+          "question": "Böner för de avlidna är avsedda att ändra Guds beslut eller dra en själ ur helvetet.",
+          "correctAnswer": "false",
+          "explanation": "De är inte avsedda att ändra Guds beslut eller dra en själ ur ett \"helvetiskt\" tillstånd, utan fungerar som en katalysator som ger andlig energi och ljus, så att själen kan fortsätta sin uppåtgående resa."
+        },
+        {
+          "id": "bahai-q4-5",
+          "type": "multipleChoice",
+          "question": "Vilka andliga egenskaper nämns som avgörande för själens framsteg i livet efter detta?",
+          "options": [
+            "Fysisk styrka och skönhet",
+            "Kärlek, vishet, medkänsla, rättvisa och uppriktighet",
+            "Rikedom och sociala kontakter",
+            "Enbart intellektuell kunskap"
+          ],
+          "correctAnswer": "Kärlek, vishet, medkänsla, rättvisa och uppriktighet",
+          "explanation": "Dessa inneboende andliga egenskaper gör det möjligt för själen att förstå andliga verkligheter, uppleva djup glädje och komma allt närmare Gud."
+        },
+        {
+          "id": "bahai-q4-6",
+          "type": "trueFalse",
+          "question": "Bahá'u'lláh och 'Abdu'l-Bahá uppenbarade särskilda böner för de döda.",
+          "correctAnswer": "true",
+          "explanation": "Bahá'u'lláh och 'Abdu'l-Bahá, trons centrala gestalter, uppenbarade särskilda böner för de döda och betonade deras kraft och verkan."
+        }
+      ]
+    },
+    {
+      "id": "bahai-interconnectedness",
+      "title": "Världarnas sammanhang och Guds manifestationer",
+      "order": 5,
+      "content": "Bahá'í-tron betonar ett djupt sammanhang mellan alla världar: den materiella, den mänskliga och den andliga. Dessa är inte skilda, isolerade rike utan olika dimensioner av en enda, enhetlig verklighet, som alla utgår från den enda gudomliga källan. De andliga världar dit själen går efter döden är nära förbundna med vår jordiska tillvaro. Denna länk upprätthålls främst genom den ständiga uppenbarelsen av Guds vilja och egenskaper genom Hans utvalda budbärare, som kallas **Guds manifestationer**. Gestalter som Bahá'u'lláh, Báb, Jesus Kristus, Mose, Muhammed, Zarathustra, Buddha, Krishna och andra ses som fulländade speglar som reflekterar Guds ljus in i den mänskliga världen. Deras lära och exempel ger de andliga lagar, principer och den vägledning som behövs för att själar ska kunna utveckla de dygder som säkrar deras framsteg både i detta liv och i nästa. Guds manifestationer fungerar som bron mellan det mänskliga och det gudomliga, och gör det möjligt för mänskligheten att förstå Guds syfte och odla de andliga förmågor som krävs för framsteg i livet efter detta. Deras inflytande är inte begränsat till det fysiska planet; deras andliga verklighet överskrider döden och fortsätter att vägleda och inspirera själar i de andliga världarna. Genom sin lära får själar i livet efter detta en djupare förståelse för de mysterier de möter och kan fortsätta sin resa mot allt större närhet till Gud. Den andliga grund som läggs i denna värld genom att följa Guds manifestationers lära påverkar alltså direkt själens förmåga till glädje och förståelse i de andliga världarna. Bahá'í-synen på livet efter detta är därför en bild av dynamisk, ständig växelverkan i ett vidsträckt, sammanhängande andligt kosmos, som evigt vägleds och upprätthålls av Guds gränslösa kärlek och vishet, uppenbarade genom Hans gudomliga lärare.",
+      "keyTerms": [
+        "Världarnas sammanhang",
+        "Guds manifestationer",
+        "Den gudomliga källan",
+        "Bahá'u'lláh",
+        "Andliga lagar",
+        "Andliga förmågor",
+        "Gudomliga lärare",
+        "Enhetlig verklighet"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q5-1",
+          "type": "multipleChoice",
+          "question": "Vilka är \"Guds manifestationer\" inom bahá'í-tron?",
+          "options": [
+            "Endast Bahá'u'lláh",
+            "Vanliga människor med andlig insikt",
+            "Gudomliga budbärare som fulländat speglar Guds ljus och vägleder mänskligheten",
+            "Änglar som hjälper själar efter döden"
+          ],
+          "correctAnswer": "Gudomliga budbärare som fulländat speglar Guds ljus och vägleder mänskligheten",
+          "explanation": "Guds manifestationer är gudomliga budbärare som fulländat speglar Guds ljus och vägleder mänskligheten, till exempel Bahá'u'lláh, Báb, Jesus Kristus, Mose och andra."
+        },
+        {
+          "id": "bahai-q5-2",
+          "type": "trueFalse",
+          "question": "De andliga världarna är helt skilda från och isolerade från den materiella världen.",
+          "correctAnswer": "false",
+          "explanation": "Bahá'í-tron betonar ett djupt sammanhang mellan alla världar, den materiella, den mänskliga och den andliga, som olika dimensioner av en enda verklighet."
+        },
+        {
+          "id": "bahai-q5-3",
+          "type": "multipleChoice",
+          "question": "Vilken är Guds manifestationers främsta roll i förhållande till livet efter detta?",
+          "options": [
+            "Att döma själar efter döden",
+            "Att ge andliga lagar och vägledning så att själar kan utvecklas i både detta liv och nästa",
+            "Att fysiskt föra själar till himlen",
+            "Att skapa nya andliga världar"
+          ],
+          "correctAnswer": "Att ge andliga lagar och vägledning så att själar kan utvecklas i både detta liv och nästa",
+          "explanation": "Deras lära och exempel ger de andliga lagar, principer och vägledning som behövs för att själar ska kunna utveckla de dygder som säkrar deras framsteg både i detta liv och i nästa."
+        },
+        {
+          "id": "bahai-q5-4",
+          "type": "trueFalse",
+          "question": "Guds manifestationers inflytande är begränsat till det fysiska planet och upphör med deras död.",
+          "correctAnswer": "false",
+          "explanation": "Deras inflytande är inte begränsat till det fysiska planet; deras andliga verklighet överskrider döden och fortsätter att vägleda och inspirera själar i de andliga världarna."
+        },
+        {
+          "id": "bahai-q5-5",
+          "type": "multipleChoice",
+          "question": "Vilka religiösa gestalter nämns som exempel på Guds manifestationer?",
+          "options": [
+            "Endast Bahá'u'lláh och Báb",
+            "Helgon och mystiker från olika traditioner",
+            "Bahá'u'lláh, Báb, Jesus, Mose, Muhammed, Zarathustra, Buddha och Krishna",
+            "Politiska och sociala reformatorer"
+          ],
+          "correctAnswer": "Bahá'u'lláh, Báb, Jesus, Mose, Muhammed, Zarathustra, Buddha och Krishna",
+          "explanation": "Gestalter som Bahá'u'lláh, Báb, Jesus Kristus, Mose, Muhammed, Zarathustra, Buddha, Krishna och andra ses som fulländade speglar som reflekterar Guds ljus in i den mänskliga världen."
+        },
+        {
+          "id": "bahai-q5-6",
+          "type": "trueFalse",
+          "question": "Bahá'í-synen på livet efter detta innebär en statisk, oföränderlig andlig tillvaro.",
+          "correctAnswer": "false",
+          "explanation": "Bahá'í-synen på livet efter detta är en bild av dynamisk, ständig växelverkan i ett vidsträckt, sammanhängande andligt kosmos, vägledd och upprätthållen av Guds gränslösa kärlek och vishet."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "bahai-mastery",
+    "title": "Bahá'í: Mästarprov",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "bahai-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hur ser bahá'í-tron främst på döden?",
+        "options": [
+          "Som ett slut på tillvaron",
+          "Som ett straff för synder",
+          "Som en födelse till en större tillvaro",
+          "Som en djup sömn"
+        ],
+        "correctAnswer": "Som en födelse till en större tillvaro",
+        "explanation": "Bahá'í-tron ser döden som en födelse till en större och evig tillvaro, en befrielse av själen från den fysiska kroppens begränsningar."
+      },
+      {
+        "id": "bahai-mt-q2",
+        "type": "trueFalse",
+        "question": "Det jordiska livet ses inom bahá'í-tron som en tid av straff.",
+        "correctAnswer": "false",
+        "explanation": "Det jordiska livet liknas vid en livmoder, en nödvändig period av förberedelse och utveckling för själen innan den övergår till nästa värld."
+      },
+      {
+        "id": "bahai-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hur beskrivs själens resa i livet efter detta enligt bahá'í-läran?",
+        "options": [
+          "Som ett statiskt mål",
+          "Som en oändlig utveckling genom andliga världar",
+          "Som en återgång till intet",
+          "Som en återfödelse i en annan fysisk kropp"
+        ],
+        "correctAnswer": "Som en oändlig utveckling genom andliga världar",
+        "explanation": "Bahá'í-läran beskriver livet efter detta som en oändlig utveckling genom olika andliga världar, utan någon yttersta gräns för själens framsteg."
+      },
+      {
+        "id": "bahai-mt-q4",
+        "type": "matching",
+        "question": "Para ihop bahá'í-begreppet med dess beskrivning:",
+        "pairs": [
+          {
+            "left": "Himlen",
+            "right": "Tillstånd av närhet till Gud"
+          },
+          {
+            "left": "Helvetet",
+            "right": "Tillstånd av avstånd från Gud"
+          },
+          {
+            "left": "Andliga egenskaper",
+            "right": "Verktyg för framsteg i nästa värld"
+          },
+          {
+            "left": "Guds manifestationer",
+            "right": "Gudomliga budbärare som speglar Guds ljus"
+          }
+        ],
+        "correctAnswer": [
+          "Himlen",
+          "Tillstånd av närhet till Gud",
+          "Helvetet",
+          "Tillstånd av avstånd från Gud",
+          "Andliga egenskaper",
+          "Verktyg för framsteg i nästa värld",
+          "Guds manifestationer",
+          "Gudomliga budbärare som speglar Guds ljus"
+        ],
+        "explanation": "Dessa är centrala begrepp i bahá'í-läran om livet efter detta."
+      },
+      {
+        "id": "bahai-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hur förstås himmel och helvete inom bahá'í-tron?",
+        "options": [
+          "Som bokstavliga fysiska platser för belöning eller straff",
+          "Som drömtillstånd",
+          "Som andliga tillstånd eller varandetillstånd i förhållande till Gud",
+          "Som tillfälliga illusioner"
+        ],
+        "correctAnswer": "Som andliga tillstånd eller varandetillstånd i förhållande till Gud",
+        "explanation": "Himmel och helvete förstås som andliga tillstånd eller varandetillstånd som speglar själens förhållande till Gud, inte som bokstavliga fysiska platser."
+      },
+      {
+        "id": "bahai-mt-q6",
+        "type": "trueFalse",
+        "question": "Helvetets \"straff\" i bahá'í-tron är främst yttre plåga som Gud tillfogar.",
+        "correctAnswer": "false",
+        "explanation": "Helvetets \"straff\" är inte en yttre plåga som tillfogas av en arg Gud, utan det inneboende lidande som uppstår ur själens outvecklade tillstånd och dess oförmåga att uppfatta de andliga verkligheterna."
+      },
+      {
+        "id": "bahai-mt-q7",
+        "type": "multipleChoice",
+        "question": "Vilken betydelse har böner som de levande frambär för de avlidna i bahá'í-tron?",
+        "options": [
+          "De kan ändra Guds beslut om själen",
+          "De tros i hög grad underlätta själens andliga framsteg",
+          "De är rent symboliska utan verklig verkan",
+          "De avgör själens slutliga bestämmelse"
+        ],
+        "correctAnswer": "De tros i hög grad underlätta själens andliga framsteg",
+        "explanation": "Böner som frambärs av de levande tros i hög grad underlätta den avlidna själens framsteg i de andliga världarna genom att ge andlig energi och ljus."
+      },
+      {
+        "id": "bahai-mt-q8",
+        "type": "multipleChoice",
+        "question": "Vem är \"Guds manifestationer\" inom bahá'í-tron?",
+        "options": [
+          "Endast Bahá'u'lláh",
+          "Vanliga människor med andlig insikt",
+          "Gudomliga budbärare som fulländat speglar Guds ljus och vägleder mänskligheten",
+          "Änglar som hjälper själar efter döden"
+        ],
+        "correctAnswer": "Gudomliga budbärare som fulländat speglar Guds ljus och vägleder mänskligheten",
+        "explanation": "Guds manifestationer är gudomliga budbärare som fulländat speglar Guds ljus och vägleder mänskligheten, till exempel Bahá'u'lláh, Báb, Jesus Kristus, Mose och andra."
+      },
+      {
+        "id": "bahai-mt-q9",
+        "type": "trueFalse",
+        "question": "De andliga världarna är helt skilda från och isolerade från den materiella världen.",
+        "correctAnswer": "false",
+        "explanation": "Bahá'í-tron betonar ett djupt sammanhang mellan alla världar, den materiella, den mänskliga och den andliga, som olika dimensioner av en enda verklighet."
+      },
+      {
+        "id": "bahai-mt-q10",
+        "type": "multipleChoice",
+        "question": "Vilken är Guds manifestationers främsta roll i förhållande till livet efter detta?",
+        "options": [
+          "Att döma själar efter döden",
+          "Att ge andliga lagar och vägledning så att själar kan utvecklas i både detta liv och nästa",
+          "Att fysiskt föra själar till himlen",
+          "Att skapa nya andliga världar"
+        ],
+        "correctAnswer": "Att ge andliga lagar och vägledning så att själar kan utvecklas i både detta liv och nästa",
+        "explanation": "Deras lära och exempel ger de andliga lagar, principer och vägledning som behövs för att själar ska kunna utveckla de dygder som säkrar deras framsteg både i detta liv och i nästa."
+      }
+    ]
+  }
+}

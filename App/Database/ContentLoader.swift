@@ -41,8 +41,8 @@ nonisolated final class ContentLoader: Sendable {
         let bundle = Bundle(for: type(of: self))
         
         for beliefSystemId in beliefSystemIds {
-            if let path = bundle.path(forResource: beliefSystemId, ofType: "json"),
-               let jsonData = NSData(contentsOfFile: path) as Data? {
+            if let url = Self.contentURL(beliefSystemId, in: bundle),
+               let jsonData = try? Data(contentsOf: url) {
                 do {
                     let decoder = JSONDecoder()
                     let beliefSystem = try decoder.decode(BeliefSystem.self, from: jsonData)
@@ -69,8 +69,8 @@ nonisolated final class ContentLoader: Sendable {
         
         let bundle = Bundle(for: type(of: self))
         
-        guard let path = bundle.path(forResource: "achievements", ofType: "json"),
-              let jsonData = NSData(contentsOfFile: path) as Data? else {
+        guard let url = Self.contentURL("achievements", in: bundle),
+              let jsonData = try? Data(contentsOf: url) else {
             MidgarLog.error("Could not find achievements.json file in bundle", category: .content)
             return []
         }
@@ -86,6 +86,23 @@ nonisolated final class ContentLoader: Sendable {
         }
     }
     
+    /// The language the lessons, quizzes, achievements and path previews are read in: the app's own localization when
+    /// their translation ships in the bundle (`Resources/content-l10n/<language>/<name>.<language>.json`), else nil
+    /// for the English originals.
+    static var contentLanguage: String? {
+        guard let language = Bundle.main.preferredLocalizations.first, language != "en",
+              Bundle.main.url(forResource: "path_previews.\(language)", withExtension: "json") != nil else { return nil }
+        return language
+    }
+
+    /// The bundled JSON named `name`, in the content language when it has been translated, else the English original.
+    static func contentURL(_ name: String, in bundle: Bundle, language: String? = contentLanguage) -> URL? {
+        if let language, let translated = bundle.url(forResource: "\(name).\(language)", withExtension: "json") {
+            return translated
+        }
+        return bundle.url(forResource: name, withExtension: "json")
+    }
+
     func reloadContent() {
         cache.withLock { $0 = Cache() }
     }
@@ -134,7 +151,7 @@ nonisolated final class ContentLoader: Sendable {
         if let cached = cache.withLock({ $0.pathPreviews }) {
             return cached
         }
-        guard let url = Bundle.main.url(forResource: "path_previews", withExtension: "json"),
+        guard let url = Self.contentURL("path_previews", in: .main),
               let data = try? Data(contentsOf: url),
               let previews = try? JSONDecoder().decode([String: PathPreview].self, from: data) else {
             MidgarLog.error("Failed to load path previews", category: .content)

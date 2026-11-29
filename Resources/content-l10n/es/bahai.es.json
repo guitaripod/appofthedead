@@ -1,0 +1,544 @@
+{
+  "id": "bahai",
+  "name": "Bahá'í",
+  "description": "Descubre la perspectiva de la Fe bahá'í sobre la muerte como un nacimiento a una existencia mayor, una progresión infinita a través de mundos espirituales, y la existencia del Cielo y el Infierno como estados de cercanía o distancia respecto a Dios.",
+  "icon": "nine_pointed_star",
+  "color": "#FFC0CB",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "bahai-intro",
+      "title": "Bahá'í: la muerte como mensajera de alegría y nacimiento espiritual",
+      "order": 1,
+      "content": "La Fe bahá'í presenta una comprensión única y profunda de la muerte: no la considera un final, sino un nacimiento a una existencia mayor y eterna. La vida terrenal se compara con un seno materno, un periodo necesario de preparación y desarrollo del alma antes de su tránsito al mundo siguiente. Del mismo modo que el feto desarrolla en el seno órganos y capacidades indispensables para su vida en el mundo físico, el alma humana, en esta existencia terrenal, está llamada a cultivar y refinar cualidades espirituales. Estas virtudes —como el amor, la justicia, la compasión, la honestidad, la veracidad, la fidelidad y el desapego de las cosas materiales— no son solo pautas éticas, sino « herramientas » o capacidades espirituales esenciales. Son la verdadera « riqueza » del alma y influyen directamente en su capacidad para prosperar y progresar en los reinos puramente espirituales después de la muerte. La muerte se entiende como una liberación del alma de las limitaciones y restricciones del cuerpo físico, un tránsito del mundo de la forma al mundo del espíritu. Bahá'u'lláh, el Fundador-Profeta de la Fe bahá'í, expresó con elocuencia esta perspectiva al declarar: « Te he hecho de la muerte una mensajera de alegría. ¿Por qué te afliges? ». Con ello se subraya que, aunque el dolor natural por los que han partido es reconocido, debe atemperarse con la comprensión de su liberación espiritual y del inicio de un magnífico viaje infinito. Desde el momento de la concepción, el alma es creada y comienza su camino, y utiliza la vida terrenal para cultivar y refinar esos atributos espirituales, que son cruciales para su progreso y su plenitud en el siguiente reino, puramente espiritual. El cuerpo físico es solo el instrumento por el que el alma se expresa en este mundo, y su cese permite que el alma continúe su viaje sin cargas.",
+      "keyTerms": [
+        "Nacimiento espiritual",
+        "Analogía del seno materno",
+        "Cualidades espirituales",
+        "Liberación del alma",
+        "Bahá'u'lláh",
+        "Mensajera de alegría",
+        "Herramientas espirituales"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q1-1",
+          "type": "multipleChoice",
+          "question": "¿Cómo ve principalmente la Fe bahá'í la muerte?",
+          "options": [
+            "Como un final de la existencia",
+            "Como un castigo por los pecados",
+            "Como un nacimiento a una existencia mayor",
+            "Como un sueño profundo"
+          ],
+          "correctAnswer": "Como un nacimiento a una existencia mayor",
+          "explanation": "La Fe bahá'í ve la muerte como un nacimiento a una existencia mayor y eterna, una liberación del alma de las limitaciones del cuerpo físico."
+        },
+        {
+          "id": "bahai-q1-2",
+          "type": "trueFalse",
+          "question": "En la Fe bahá'í, la vida terrenal se considera un periodo de castigo.",
+          "correctAnswer": "false",
+          "explanation": "La vida terrenal se compara con un seno materno, un periodo necesario de preparación y desarrollo del alma antes de su tránsito al mundo siguiente."
+        },
+        {
+          "id": "bahai-q1-3",
+          "type": "multipleChoice",
+          "question": "¿Qué se considera la « verdadera riqueza » del alma para su viaje al mundo siguiente?",
+          "options": [
+            "Las posesiones materiales",
+            "Las cualidades espirituales cultivadas en esta vida",
+            "La belleza física",
+            "El estatus social"
+          ],
+          "correctAnswer": "Las cualidades espirituales cultivadas en esta vida",
+          "explanation": "Cualidades espirituales como el amor, la justicia, la compasión, la honestidad y la veracidad se consideran « herramientas » o capacidades espirituales esenciales, que son la verdadera « riqueza » del alma."
+        },
+        {
+          "id": "bahai-q1-4",
+          "type": "trueFalse",
+          "question": "Bahá'u'lláh describió la muerte como una « mensajera de alegría » en los escritos bahá'ís.",
+          "correctAnswer": "true",
+          "explanation": "Bahá'u'lláh, el Fundador-Profeta de la Fe bahá'í, declaró: « Te he hecho de la muerte una mensajera de alegría. ¿Por qué te afliges? »."
+        },
+        {
+          "id": "bahai-q1-5",
+          "type": "multipleChoice",
+          "question": "Según la Fe bahá'í, ¿cuándo comienza el alma su viaje?",
+          "options": [
+            "En el nacimiento",
+            "En el momento de la concepción",
+            "A la edad de la madurez espiritual (15 años)",
+            "Cuando la persona declara su fe"
+          ],
+          "correctAnswer": "En el momento de la concepción",
+          "explanation": "Desde el momento de la concepción, el alma es creada y comienza su viaje, utilizando la vida terrenal para cultivar y refinar sus atributos espirituales."
+        },
+        {
+          "id": "bahai-q1-6",
+          "type": "trueFalse",
+          "question": "En las enseñanzas bahá'ís, el cuerpo físico es más importante que el alma.",
+          "correctAnswer": "false",
+          "explanation": "El cuerpo físico es solo el instrumento por el que el alma se expresa en este mundo, y su cese permite que el alma continúe su viaje sin cargas."
+        }
+      ]
+    },
+    {
+      "id": "bahai-spiritual-worlds",
+      "title": "Los mundos espirituales: progreso infinito y misterios revelados",
+      "order": 2,
+      "content": "Las enseñanzas bahá'ís describen el más allá como una progresión infinita a través de diversos mundos espirituales, en lugar de un único destino estático. Este viaje es de crecimiento continuo y de cercanía cada vez mayor a Dios. No hay un límite último para el avance del alma; esta sigue desplegando sus capacidades espirituales latentes y profundizando su comprensión de los misterios divinos a lo largo de la eternidad. Tras la muerte, el alma se desprende de las limitaciones del tiempo y del espacio, que son características del mundo material. Entra en un reino donde la comprensión ya no depende de la percepción sensorial, sino de la intuición y la iluminación espirituales. Los mundos espirituales no son lugares físicos en el sentido en que los entendemos en el universo material; son más bien reinos de conciencia, conocimiento y atributos divinos. La posición del alma en el mundo siguiente la determina el desarrollo espiritual que alcanzó durante su vida terrenal. Cuantas más virtudes se cultivan y más cerca se vive de la voluntad de Dios, mayor es la capacidad de progreso y de gozo en los reinos espirituales. Por el contrario, un alma que no desarrolló estas capacidades espirituales en la Tierra no podrá apreciar ni participar plenamente en las realidades espirituales del mundo siguiente, y vivirá un estado de privación respecto a su potencial. Aunque el viaje es infinito, cada alma progresa a su propio ritmo y según su preparación espiritual. Los escritos bahá'ís subrayan que los mundos espirituales están más allá de la comprensión humana en su estado actual, pero son reinos de una belleza, una luz y un gozo inimaginables para las almas preparadas para entrar en ellos. Son reinos de espíritu puro, donde el alma encuentra la verdadera libertad y oportunidades ilimitadas de conocimiento y comunión espiritual.",
+      "keyTerms": [
+        "Progresión infinita",
+        "Mundos espirituales",
+        "Cercanía a Dios",
+        "Capacidades espirituales latentes",
+        "Desprendimiento de las limitaciones de tiempo y espacio",
+        "Reinos de conciencia",
+        "Atributos divinos"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q2-1",
+          "type": "multipleChoice",
+          "question": "¿Cuál es la naturaleza del viaje del alma en el más allá según las enseñanzas bahá'ís?",
+          "options": [
+            "Un destino estático",
+            "Una progresión infinita a través de mundos espirituales",
+            "Un retorno a la nada",
+            "Una reencarnación en otro cuerpo físico"
+          ],
+          "correctAnswer": "Una progresión infinita a través de mundos espirituales",
+          "explanation": "Las enseñanzas bahá'ís describen el más allá como una progresión infinita a través de diversos mundos espirituales, sin un límite último para el avance del alma."
+        },
+        {
+          "id": "bahai-q2-2",
+          "type": "trueFalse",
+          "question": "Los mundos espirituales son lugares físicos que pueden situarse en el espacio.",
+          "correctAnswer": "false",
+          "explanation": "Los mundos espirituales no son lugares físicos, sino reinos de conciencia, conocimiento y atributos divinos, donde la comprensión depende de la intuición espiritual."
+        },
+        {
+          "id": "bahai-q2-3",
+          "type": "multipleChoice",
+          "question": "¿Qué determina la posición del alma en el mundo siguiente?",
+          "options": [
+            "La riqueza acumulada en la Tierra",
+            "La belleza física",
+            "El desarrollo espiritual alcanzado durante la vida terrenal",
+            "El estatus social"
+          ],
+          "correctAnswer": "El desarrollo espiritual alcanzado durante la vida terrenal",
+          "explanation": "La posición del alma en el mundo siguiente la determina el desarrollo espiritual que alcanzó durante su vida terrenal."
+        },
+        {
+          "id": "bahai-q2-4",
+          "type": "trueFalse",
+          "question": "En la Fe bahá'í, existe un límite último para el avance del alma en el más allá.",
+          "correctAnswer": "false",
+          "explanation": "No hay un límite último para el avance del alma; sigue desplegando sus capacidades espirituales latentes y profundizando en los misterios divinos a lo largo de la eternidad."
+        },
+        {
+          "id": "bahai-q2-5",
+          "type": "multipleChoice",
+          "question": "Tras la muerte, ¿qué ocurre con la relación del alma con el tiempo y el espacio?",
+          "options": [
+            "Queda congelada en el tiempo",
+            "Se desprende de las limitaciones del tiempo y el espacio",
+            "Experimenta el tiempo más lentamente",
+            "Retrocede en el tiempo"
+          ],
+          "correctAnswer": "Se desprende de las limitaciones del tiempo y el espacio",
+          "explanation": "Tras la muerte, el alma se desprende de las limitaciones del tiempo y el espacio, que son características del mundo material."
+        },
+        {
+          "id": "bahai-q2-6",
+          "type": "trueFalse",
+          "question": "Todas las almas progresan al mismo ritmo en los mundos espirituales.",
+          "correctAnswer": "false",
+          "explanation": "Aunque el viaje es infinito, cada alma progresa a su propio ritmo y según su preparación espiritual."
+        }
+      ]
+    },
+    {
+      "id": "bahai-heaven-hell",
+      "title": "Cielo e Infierno: estados de cercanía o distancia respecto a Dios",
+      "order": 3,
+      "content": "En la Fe bahá'í, el Cielo y el Infierno no se entienden como lugares físicos literales de recompensa o castigo, sino como condiciones espirituales o estados del ser, que representan la relación del alma con Dios. El **Cielo (Paraíso)** es un estado de cercanía a Dios, caracterizado por el gozo, la comprensión espiritual, la iluminación y la plenitud. Este estado lo experimentan las almas que cultivaron las virtudes divinas durante su vida terrenal, esforzándose por vivir de acuerdo con la voluntad de Dios y manifestando sus atributos. Las « recompensas » del Cielo son, por tanto, espirituales: una conciencia cada vez más profunda del amor, la belleza y la sabiduría de Dios, y el despliegue continuo de las perfecciones inherentes del alma. Es un estado de contento y progreso espirituales, en el que el alma se regocija en su cercanía a su Creador. Por el contrario, el **Infierno (Jahannam)** es un estado de distancia espiritual respecto a Dios, caracterizado por la privación espiritual, el dolor, la ignorancia y el alejamiento de los atributos divinos. Este estado lo experimentan las almas que, durante su vida terrenal, descuidaron el desarrollo de las cualidades espirituales y se centraron en los intereses materiales y en los deseos egocéntricos, apartándose así de Dios. El « castigo » del Infierno no es un tormento externo infligido por un Dios airado, sino el sufrimiento inherente que surge del estado no desarrollado del alma y de su incapacidad para percibir y participar de las realidades espirituales que constituyen la verdadera felicidad. Es un estado de arrepentimiento por las oportunidades perdidas y la consecuencia natural de las carencias espirituales. Tanto el Cielo como el Infierno son, por tanto, estados internos que tienen su origen en este mundo y se manifiestan más plenamente en el siguiente. El objetivo de la vida bahá'í es acercarse progresivamente a Dios mediante la oración, la meditación, el servicio a la humanidad y la observancia de las leyes espirituales, entrando así en un estado de « Cielo » mientras aún se está en la Tierra, y continuando ese progreso de manera infinita en los mundos espirituales.",
+      "keyTerms": [
+        "Cielo (Paraíso)",
+        "Infierno (Jahannam)",
+        "Estados del ser",
+        "Cercanía a Dios",
+        "Distancia de Dios",
+        "Privación espiritual",
+        "Virtudes divinas",
+        "Contento espiritual"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q3-1",
+          "type": "multipleChoice",
+          "question": "¿Cómo se entienden el Cielo y el Infierno en la Fe bahá'í?",
+          "options": [
+            "Como lugares físicos literales de recompensa o castigo",
+            "Como estados de ensueño",
+            "Como condiciones espirituales o estados del ser en relación con Dios",
+            "Como ilusiones temporales"
+          ],
+          "correctAnswer": "Como condiciones espirituales o estados del ser en relación con Dios",
+          "explanation": "El Cielo y el Infierno se entienden como condiciones o estados espirituales del ser, que representan la relación del alma con Dios, y no como lugares físicos."
+        },
+        {
+          "id": "bahai-q3-2",
+          "type": "trueFalse",
+          "question": "El « castigo » del Infierno en la creencia bahá'í es principalmente un tormento externo infligido por Dios.",
+          "correctAnswer": "false",
+          "explanation": "El « castigo » del Infierno no es un tormento externo infligido por un Dios airado, sino el sufrimiento inherente que surge del estado no desarrollado del alma y de su incapacidad para percibir y participar de las realidades espirituales."
+        },
+        {
+          "id": "bahai-q3-3",
+          "type": "multipleChoice",
+          "question": "¿Qué define al « Cielo » en la creencia bahá'í?",
+          "options": [
+            "Estar en un lugar físico hermoso",
+            "Un estado de descanso y de inactividad total",
+            "Un estado de cercanía a Dios, caracterizado por el gozo y la comprensión espiritual",
+            "La acumulación de riqueza material"
+          ],
+          "correctAnswer": "Un estado de cercanía a Dios, caracterizado por el gozo y la comprensión espiritual",
+          "explanation": "El Cielo es un estado de cercanía a Dios, caracterizado por el gozo, la comprensión espiritual, la iluminación y la plenitud."
+        },
+        {
+          "id": "bahai-q3-4",
+          "type": "trueFalse",
+          "question": "Tanto el Cielo como el Infierno son estados internos que tienen su origen en este mundo.",
+          "correctAnswer": "true",
+          "explanation": "Tanto el Cielo como el Infierno son estados internos que tienen su origen en este mundo y se manifiestan más plenamente en el siguiente."
+        },
+        {
+          "id": "bahai-q3-5",
+          "type": "multipleChoice",
+          "question": "¿Qué caracteriza al estado del Infierno (Jahannam) en las enseñanzas bahá'ís?",
+          "options": [
+            "Tortura física y fuego",
+            "La aniquilación completa del alma",
+            "La distancia espiritual respecto a Dios y la incapacidad de percibir las realidades espirituales",
+            "El sueño eterno"
+          ],
+          "correctAnswer": "La distancia espiritual respecto a Dios y la incapacidad de percibir las realidades espirituales",
+          "explanation": "El Infierno es un estado de distancia espiritual respecto a Dios, caracterizado por la privación espiritual y la incapacidad del alma para percibir y participar de las realidades espirituales que constituyen la verdadera felicidad."
+        },
+        {
+          "id": "bahai-q3-6",
+          "type": "trueFalse",
+          "question": "Las « recompensas » del Cielo en la creencia bahá'í son principalmente placeres materiales.",
+          "correctAnswer": "false",
+          "explanation": "Las « recompensas » del Cielo son espirituales: una conciencia cada vez más profunda del amor, la belleza y la sabiduría de Dios, y el despliegue continuo de las perfecciones inherentes del alma."
+        }
+      ]
+    },
+    {
+      "id": "bahai-prayers-deeds",
+      "title": "El papel de las oraciones y las obras por los difuntos",
+      "order": 4,
+      "content": "En la Fe bahá'í, aunque la posición del alma en el más allá se determina principalmente por su desarrollo espiritual durante la vida terrenal, los vivos no carecen de medios para ayudar a los difuntos. Las enseñanzas bahá'ís subrayan la gran importancia de las **oraciones que los vivos ofrecen por los difuntos**. Se cree que estas oraciones ayudan en gran medida al progreso del alma que ha partido en los mundos espirituales. No pretenden cambiar el decreto de Dios ni sacar a un alma de un estado « infernal », sino actuar como un catalizador que aporta energía y luz espirituales, lo que permite al alma continuar su ascenso con mayor facilidad y gozo. Estas oraciones son una expresión de amor, de recuerdo y de conexión espiritual continuada. Bahá'u'lláh y 'Abdu'l-Bahá, las figuras centrales de la Fe, revelaron oraciones específicas por los difuntos, y subrayaron su poder y su eficacia. Además, las virtudes y las buenas obras cultivadas durante la vida terrenal se consideran « herramientas » o capacidades espirituales que el alma se lleva consigo al mundo siguiente. No son meras pautas éticas, sino atributos espirituales intrínsecos (como el amor, la sabiduría, la compasión, la justicia o la sinceridad) que son cruciales para el progreso del alma y su plenitud en el reino puramente espiritual. Permiten al alma comprender las realidades espirituales, experimentar un gozo profundo y acercarse cada vez más a Dios. Por el contrario, las carencias espirituales o los rasgos negativos no resueltos de la vida terrenal pueden actuar como obstáculos, y hacer más difícil el viaje del alma hasta que esas carencias se superen mediante la gracia divina y su propio esfuerzo. Por eso, el énfasis bahá'í en la conducta recta, el servicio desinteresado y el crecimiento espiritual continuo en esta vida está directamente ligado a la capacidad del alma para desenvolverse y prosperar en los mundos espirituales después de la muerte, y las oraciones amorosas de los vivos ofrecen un apoyo adicional.",
+      "keyTerms": [
+        "Oraciones por los difuntos",
+        "Progreso espiritual",
+        "Bahá'u'lláh",
+        "'Abdu'l-Bahá",
+        "Herramientas espirituales",
+        "Gracia divina",
+        "Servicio desinteresado",
+        "Crecimiento espiritual"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q4-1",
+          "type": "multipleChoice",
+          "question": "¿Qué significado tienen en la Fe bahá'í las oraciones que ofrecen los vivos por los difuntos?",
+          "options": [
+            "Pueden cambiar el decreto de Dios para el alma",
+            "Se cree que ayudan en gran medida al progreso espiritual del alma",
+            "Son puramente simbólicas y no tienen ningún efecto real",
+            "Determinan el destino final del alma"
+          ],
+          "correctAnswer": "Se cree que ayudan en gran medida al progreso espiritual del alma",
+          "explanation": "Se cree que las oraciones de los vivos ayudan en gran medida al progreso del alma en los mundos espirituales, al aportar energía y luz espirituales."
+        },
+        {
+          "id": "bahai-q4-2",
+          "type": "trueFalse",
+          "question": "Las carencias espirituales de la vida terrenal no tienen ningún efecto en el viaje del alma en el más allá.",
+          "correctAnswer": "false",
+          "explanation": "Las carencias espirituales o los rasgos negativos no resueltos pueden actuar como obstáculos y hacer más difícil el viaje del alma hasta que se superen."
+        },
+        {
+          "id": "bahai-q4-3",
+          "type": "multipleChoice",
+          "question": "¿Qué son para el alma, en el mundo siguiente, las buenas obras y virtudes cultivadas en esta vida?",
+          "options": [
+            "Distracciones pasajeras",
+            "Posesiones físicas",
+            "« Herramientas » o capacidades espirituales para el progreso",
+            "Potenciadores de la memoria"
+          ],
+          "correctAnswer": "« Herramientas » o capacidades espirituales para el progreso",
+          "explanation": "Las virtudes y las buenas obras cultivadas durante la vida terrenal se consideran « herramientas » o capacidades espirituales que el alma se lleva al mundo siguiente, cruciales para su progreso."
+        },
+        {
+          "id": "bahai-q4-4",
+          "type": "trueFalse",
+          "question": "Las oraciones por los difuntos pretenden cambiar el decreto de Dios o sacar al alma del Infierno.",
+          "correctAnswer": "false",
+          "explanation": "Las oraciones no pretenden cambiar el decreto de Dios ni sacar al alma de un estado « infernal », sino actuar como catalizador que permite al alma continuar su ascenso."
+        },
+        {
+          "id": "bahai-q4-5",
+          "type": "multipleChoice",
+          "question": "¿Qué atributos espirituales se mencionan como cruciales para el progreso del alma en el más allá?",
+          "options": [
+            "Fuerza física y belleza",
+            "Amor, sabiduría, compasión, justicia y sinceridad",
+            "Riqueza y contactos sociales",
+            "Solo el conocimiento intelectual"
+          ],
+          "correctAnswer": "Amor, sabiduría, compasión, justicia y sinceridad",
+          "explanation": "Estos atributos espirituales intrínsecos permiten al alma comprender las realidades espirituales, experimentar un gozo profundo y acercarse cada vez más a Dios."
+        },
+        {
+          "id": "bahai-q4-6",
+          "type": "trueFalse",
+          "question": "Bahá'u'lláh y 'Abdu'l-Bahá revelaron oraciones específicas por los difuntos.",
+          "correctAnswer": "true",
+          "explanation": "Bahá'u'lláh y 'Abdu'l-Bahá, las figuras centrales de la Fe, revelaron oraciones específicas por los difuntos, y subrayaron su poder y su eficacia."
+        }
+      ]
+    },
+    {
+      "id": "bahai-interconnectedness",
+      "title": "La interconexión de los mundos y las Manifestaciones de Dios",
+      "order": 5,
+      "content": "La Fe bahá'í subraya una profunda interconexión entre todos los mundos: el material, el humano y el espiritual. No son reinos separados y aislados, sino dimensiones distintas de una única realidad unificada, todas ellas emanadas de la Fuente Divina única. Los mundos espirituales, en los que el alma progresa tras la muerte, están íntimamente ligados a nuestra existencia terrenal. Este vínculo se mantiene principalmente mediante la revelación continua de la Voluntad y los Atributos de Dios por parte de Sus Mensajeros escogidos, conocidos como las **Manifestaciones de Dios**. Figuras como Bahá'u'lláh, el Báb, Jesucristo, Moisés, Mahoma, Zoroastro, Buda, Krishna y otros son considerados espejos perfectos que reflejan la luz de Dios en el mundo humano. Sus enseñanzas y sus ejemplos proporcionan las leyes espirituales, los principios y la guía necesarios para que las almas desarrollen las virtudes que aseguran su progreso tanto en esta vida como en la siguiente. Las Manifestaciones de Dios sirven de puente entre los reinos humano y divino, y permiten a la humanidad comprender el propósito de Dios y cultivar las capacidades espirituales indispensables para el progreso en el más allá. Su influencia no se limita al plano físico; su realidad espiritual trasciende la muerte y sigue guiando e inspirando a las almas en los mundos espirituales. A través de sus enseñanzas, las almas del más allá adquieren una comprensión más profunda de los misterios que encuentran y se sienten capacitadas para seguir su camino de acercamiento a Dios. Así, el fundamento espiritual que el alma establece en este mundo mediante la adhesión a las enseñanzas de las Manifestaciones de Dios influye directamente en su capacidad de gozo y de comprensión en los mundos espirituales. La visión bahá'í del más allá es, por tanto, la de una interacción dinámica y continua dentro de un vasto cosmos espiritual interconectado, guiado y sostenido eternamente por el amor y la sabiduría sin límites de Dios, revelados a través de Sus educadores divinos.",
+      "keyTerms": [
+        "Interconexión de los mundos",
+        "Manifestaciones de Dios",
+        "Fuente Divina",
+        "Bahá'u'lláh",
+        "Leyes espirituales",
+        "Capacidades espirituales",
+        "Educadores divinos",
+        "Realidad unificada"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q5-1",
+          "type": "multipleChoice",
+          "question": "¿Quiénes son las « Manifestaciones de Dios » en la Fe bahá'í?",
+          "options": [
+            "Solo Bahá'u'lláh",
+            "Seres humanos ordinarios con intuición espiritual",
+            "Mensajeros divinos que reflejan perfectamente la luz de Dios y guían a la humanidad",
+            "Ángeles que asisten a las almas tras la muerte"
+          ],
+          "correctAnswer": "Mensajeros divinos que reflejan perfectamente la luz de Dios y guían a la humanidad",
+          "explanation": "Las Manifestaciones de Dios son mensajeros divinos que reflejan perfectamente la luz de Dios y guían a la humanidad, como Bahá'u'lláh, el Báb, Jesucristo, Moisés y otros."
+        },
+        {
+          "id": "bahai-q5-2",
+          "type": "trueFalse",
+          "question": "Los mundos espirituales están completamente separados y aislados del mundo material.",
+          "correctAnswer": "false",
+          "explanation": "La Fe bahá'í subraya una profunda interconexión entre todos los mundos (material, humano y espiritual), como dimensiones distintas de una única realidad unificada."
+        },
+        {
+          "id": "bahai-q5-3",
+          "type": "multipleChoice",
+          "question": "¿Cuál es el papel principal de las Manifestaciones de Dios en relación con el más allá?",
+          "options": [
+            "Juzgar a las almas tras la muerte",
+            "Proporcionar leyes espirituales y guía para que las almas progresen en esta vida y en la siguiente",
+            "Transportar físicamente a las almas al cielo",
+            "Crear nuevos mundos espirituales"
+          ],
+          "correctAnswer": "Proporcionar leyes espirituales y guía para que las almas progresen en esta vida y en la siguiente",
+          "explanation": "Sus enseñanzas y ejemplos proporcionan las leyes espirituales, los principios y la guía necesarios para que las almas desarrollen las virtudes que aseguran su progreso en esta vida y en la siguiente."
+        },
+        {
+          "id": "bahai-q5-4",
+          "type": "trueFalse",
+          "question": "La influencia de las Manifestaciones de Dios se limita al plano físico y termina con su muerte.",
+          "correctAnswer": "false",
+          "explanation": "Su influencia no se limita al plano físico; su realidad espiritual trasciende la muerte y sigue guiando e inspirando a las almas en los mundos espirituales."
+        },
+        {
+          "id": "bahai-q5-5",
+          "type": "multipleChoice",
+          "question": "¿Qué figuras religiosas se mencionan como ejemplos de Manifestaciones de Dios?",
+          "options": [
+            "Solo Bahá'u'lláh y el Báb",
+            "Santos y místicos de diversas tradiciones",
+            "Bahá'u'lláh, el Báb, Jesús, Moisés, Mahoma, Zoroastro, Buda y Krishna",
+            "Reformadores políticos y sociales"
+          ],
+          "correctAnswer": "Bahá'u'lláh, el Báb, Jesús, Moisés, Mahoma, Zoroastro, Buda y Krishna",
+          "explanation": "Figuras como Bahá'u'lláh, el Báb, Jesucristo, Moisés, Mahoma, Zoroastro, Buda, Krishna y otras son considerados espejos perfectos que reflejan la luz de Dios en el mundo humano."
+        },
+        {
+          "id": "bahai-q5-6",
+          "type": "trueFalse",
+          "question": "La visión bahá'í del más allá implica una existencia espiritual estática e inmutable.",
+          "correctAnswer": "false",
+          "explanation": "La visión bahá'í del más allá es la de una interacción dinámica y continua dentro de un vasto cosmos espiritual interconectado, guiado eternamente por el amor y la sabiduría de Dios."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "bahai-mastery",
+    "title": "Prueba de dominio de la Fe bahá'í",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "bahai-mt-q1",
+        "type": "multipleChoice",
+        "question": "¿Cómo ve principalmente la Fe bahá'í la muerte?",
+        "options": [
+          "Como un final de la existencia",
+          "Como un castigo por los pecados",
+          "Como un nacimiento a una existencia mayor",
+          "Como un sueño profundo"
+        ],
+        "correctAnswer": "Como un nacimiento a una existencia mayor",
+        "explanation": "La Fe bahá'í ve la muerte como un nacimiento a una existencia mayor y eterna, una liberación del alma de las limitaciones del cuerpo físico."
+      },
+      {
+        "id": "bahai-mt-q2",
+        "type": "trueFalse",
+        "question": "En la Fe bahá'í, la vida terrenal se considera un periodo de castigo.",
+        "correctAnswer": "false",
+        "explanation": "La vida terrenal se compara con un seno materno, un periodo necesario de preparación y desarrollo del alma antes de su tránsito al mundo siguiente."
+      },
+      {
+        "id": "bahai-mt-q3",
+        "type": "multipleChoice",
+        "question": "¿Cuál es la naturaleza del viaje del alma en el más allá según las enseñanzas bahá'ís?",
+        "options": [
+          "Un destino estático",
+          "Una progresión infinita a través de mundos espirituales",
+          "Un retorno a la nada",
+          "Una reencarnación en otro cuerpo físico"
+        ],
+        "correctAnswer": "Una progresión infinita a través de mundos espirituales",
+        "explanation": "Las enseñanzas bahá'ís describen el más allá como una progresión infinita a través de diversos mundos espirituales, sin un límite último para el avance del alma."
+      },
+      {
+        "id": "bahai-mt-q4",
+        "type": "matching",
+        "question": "Relaciona cada concepto bahá'í con su descripción:",
+        "pairs": [
+          {
+            "left": "Cielo",
+            "right": "Estado de cercanía a Dios"
+          },
+          {
+            "left": "Infierno",
+            "right": "Estado de distancia de Dios"
+          },
+          {
+            "left": "Cualidades espirituales",
+            "right": "Herramientas para el progreso en el mundo siguiente"
+          },
+          {
+            "left": "Manifestaciones de Dios",
+            "right": "Mensajeros divinos que reflejan la luz de Dios"
+          }
+        ],
+        "correctAnswer": [
+          "Cielo",
+          "Estado de cercanía a Dios",
+          "Infierno",
+          "Estado de distancia de Dios",
+          "Cualidades espirituales",
+          "Herramientas para el progreso en el mundo siguiente",
+          "Manifestaciones de Dios",
+          "Mensajeros divinos que reflejan la luz de Dios"
+        ],
+        "explanation": "Estos son conceptos centrales de las creencias bahá'ís sobre el más allá."
+      },
+      {
+        "id": "bahai-mt-q5",
+        "type": "multipleChoice",
+        "question": "¿Cómo se entienden el Cielo y el Infierno en la Fe bahá'í?",
+        "options": [
+          "Como lugares físicos literales de recompensa o castigo",
+          "Como estados de ensueño",
+          "Como condiciones espirituales o estados del ser en relación con Dios",
+          "Como ilusiones temporales"
+        ],
+        "correctAnswer": "Como condiciones espirituales o estados del ser en relación con Dios",
+        "explanation": "El Cielo y el Infierno se entienden como condiciones o estados espirituales del ser, que representan la relación del alma con Dios, y no como lugares físicos."
+      },
+      {
+        "id": "bahai-mt-q6",
+        "type": "trueFalse",
+        "question": "El « castigo » del Infierno en la creencia bahá'í es principalmente un tormento externo infligido por Dios.",
+        "correctAnswer": "false",
+        "explanation": "El « castigo » del Infierno no es un tormento externo infligido por un Dios airado, sino el sufrimiento inherente que surge del estado no desarrollado del alma y de su incapacidad para percibir las realidades espirituales."
+      },
+      {
+        "id": "bahai-mt-q7",
+        "type": "multipleChoice",
+        "question": "¿Qué significado tienen en la Fe bahá'í las oraciones que ofrecen los vivos por los difuntos?",
+        "options": [
+          "Pueden cambiar el decreto de Dios para el alma",
+          "Se cree que ayudan en gran medida al progreso espiritual del alma",
+          "Son puramente simbólicas y no tienen ningún efecto real",
+          "Determinan el destino final del alma"
+        ],
+        "correctAnswer": "Se cree que ayudan en gran medida al progreso espiritual del alma",
+        "explanation": "Se cree que las oraciones de los vivos ayudan en gran medida al progreso del alma en los mundos espirituales, al aportar energía y luz espirituales."
+      },
+      {
+        "id": "bahai-mt-q8",
+        "type": "multipleChoice",
+        "question": "¿Quiénes son las « Manifestaciones de Dios » en la Fe bahá'í?",
+        "options": [
+          "Solo Bahá'u'lláh",
+          "Seres humanos ordinarios con intuición espiritual",
+          "Mensajeros divinos que reflejan perfectamente la luz de Dios y guían a la humanidad",
+          "Ángeles que asisten a las almas tras la muerte"
+        ],
+        "correctAnswer": "Mensajeros divinos que reflejan perfectamente la luz de Dios y guían a la humanidad",
+        "explanation": "Las Manifestaciones de Dios son mensajeros divinos que reflejan perfectamente la luz de Dios y guían a la humanidad, como Bahá'u'lláh, el Báb, Jesucristo, Moisés y otros."
+      },
+      {
+        "id": "bahai-mt-q9",
+        "type": "trueFalse",
+        "question": "Los mundos espirituales están completamente separados y aislados del mundo material.",
+        "correctAnswer": "false",
+        "explanation": "La Fe bahá'í subraya una profunda interconexión entre todos los mundos (material, humano y espiritual), como dimensiones distintas de una única realidad unificada."
+      },
+      {
+        "id": "bahai-mt-q10",
+        "type": "multipleChoice",
+        "question": "¿Cuál es el papel principal de las Manifestaciones de Dios en relación con el más allá?",
+        "options": [
+          "Juzgar a las almas tras la muerte",
+          "Proporcionar leyes espirituales y guía para que las almas progresen en esta vida y en la siguiente",
+          "Transportar físicamente a las almas al cielo",
+          "Crear nuevos mundos espirituales"
+        ],
+        "correctAnswer": "Proporcionar leyes espirituales y guía para que las almas progresen en esta vida y en la siguiente",
+        "explanation": "Sus enseñanzas y ejemplos proporcionan las leyes espirituales, los principios y la guía necesarios para que las almas desarrollen las virtudes que aseguran su progreso en esta vida y en la siguiente."
+      }
+    ]
+  }
+}

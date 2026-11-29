@@ -1,0 +1,699 @@
+{
+  "id": "wicca",
+  "name": "Wicca",
+  "description": "Kynntu þér mildari sýn nútíma-heiðni á dauðann, þar sem dauðinn er talinn enn ein beygjan á Hjóli ársins, sem leiðir til Sumarlandsins til hvíldar, íhugunar og undirbúnings fyrir nýja holdgervinga.",
+  "icon": "triple_goddess",
+  "color": "#800080",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "wicca-intro",
+      "title": "Wicca: Sumarlandið, hringrásarferð handan dauðans",
+      "order": 1,
+      "content": "Nútíma-heiðni, þar á meðal Wicca, býður upp á mildari og hringrásarbundnari sýn á dauðann, sem leggur áherslu á náttúrleg ferli og samfellu fremur en stífan dóm. Wiccar líta ekki á dauðann sem skyndilegan endi eða lokadóm, heldur einfaldlega sem enn eina beygju á „Hjóli ársins“, hinni náttúrulegu hringrás fæðingar, lífs, dauða og endurfæðingar sem sjá má í náttúrunni. Ferð sálarinnar eftir líkamsdauðann liggur til „Sumarlandsins“, staðar sem oft er lýst minna sem bókstaflegum, föstum stað og meira sem sælu, léttgerðu tilverustigi eða vídd milli holdgervinga. Þar finna sálirnar djúpa hvíld, lækningu og tækifæri til íhugunar, laus við byrðar jarðnesks dóms, refsingar og hefnda. Þetta er tímabil endurheimtar og tileinkunar reynslu fyrra lífs, friðsæl „eilíf sumarskímu“ áður en sálin býr sig undir að snúa aftur á efnisplanið. Þessi skilningur tekur burt ótta sem oft tengist dauðanum og skilgreinir hann á ný sem nauðsynlegan og samhljóma hluta af áframhaldandi andlegri þróun.",
+      "keyTerms": [
+        "Sumarlandið",
+        "Hjól ársins",
+        "Endurholdgun",
+        "Íhugun",
+        "Náttúrulegar hringrásir",
+        "Andleg þróun"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvernig líta Wiccar fyrst og fremst á dauðann?",
+          "options": [
+            "Sem refsingu",
+            "Sem eilífa fordæmingu",
+            "Sem enn eina beygju á Hjóli ársins",
+            "Sem lokaendi tilverunnar"
+          ],
+          "correctAnswer": "Sem enn eina beygju á Hjóli ársins",
+          "explanation": "Wiccar líta á dauðann einfaldlega sem enn eina beygju á Hjóli ársins."
+        },
+        {
+          "id": "wicca-q1-2",
+          "type": "trueFalse",
+          "question": "Sumarlandið er staður eilífs dóms.",
+          "correctAnswer": "false",
+          "explanation": "Í Sumarlandinu hvílast sálirnar og íhuga án dóms eða refsingar."
+        },
+        {
+          "id": "wicca-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvernig er Sumarlandið lýst í trú Wicca?",
+          "options": [
+            "Sem bókstaflegur undirheimur",
+            "Sem eldheimur hreinsunar",
+            "Sem tilverustig eða vídd milli holdgervinga",
+            "Sem staður endalausra átaka"
+          ],
+          "correctAnswer": "Sem tilverustig eða vídd milli holdgervinga",
+          "explanation": "Sálin ferðast til Sumarlandsins, sem er ekki bókstaflegur staður heldur tilverustig milli holdgervinga."
+        },
+        {
+          "id": "wicca-q1-4",
+          "type": "trueFalse",
+          "question": "Trú Wicca á dauðann leggur áherslu á ótta, refsingu og hefnd.",
+          "correctAnswer": "false",
+          "explanation": "Þessi skilningur tekur burt ótta sem oft tengist dauðanum, því sálirnar finna hvíld laus við byrðar jarðnesks dóms, refsingar og hefnda."
+        },
+        {
+          "id": "wicca-q1-5",
+          "type": "multipleChoice",
+          "question": "Hvað gerist í Sumarlandinu samkvæmt trú Wicca?",
+          "options": [
+            "Sálirnar standa fyrir rétti og dómi",
+            "Sálirnar finna hvíld, lækningu og tækifæri til íhugunar",
+            "Sálirnar endurfæðast strax",
+            "Sálirnar hætta að vera til"
+          ],
+          "correctAnswer": "Sálirnar finna hvíld, lækningu og tækifæri til íhugunar",
+          "explanation": "Þar finna sálirnar djúpa hvíld, lækningu og tækifæri til íhugunar, laus við byrðar jarðnesks dóms."
+        },
+        {
+          "id": "wicca-q1-6",
+          "type": "trueFalse",
+          "question": "Sumarlandið er oft lýst sem „eilífri sumarskímu“ áður en sálirnar búa sig undir að snúa aftur.",
+          "correctAnswer": "true",
+          "explanation": "Þetta er friðsæl „eilíf sumarskíma“ áður en sálin býr sig undir að snúa aftur á efnisplanið."
+        }
+      ]
+    },
+    {
+      "id": "wicca-summerland-experience",
+      "title": "Reynslan í Sumarlandinu: lækning, íhugun og lífsyfirlit",
+      "order": 2,
+      "content": "Sumarlandið er oft sýnt sem staður óspilltrar, hugsjónakenndrar náttúru: gróskumikla, forna skóga, tærar lækjarsprænur engjanna, sólblettótta rjóðra og tignarlega steina sem marka helga staði. Það er myndað sem huggunarríkt og fallegt landslag sem færir sálinni frið. Í þessu mildu ríki hittast sálir á ný með ástkæra dýrafélaga, vini og ættingja úr fyrri lífum, og það skapar djúpa tilfinningu fyrir samfellu og tengslum. Mikilvægast er að Sumarlandið er staður djúprar lækningar þar sem áfallaminningar, tilfinningasár og álag úr fyrra lífi dofna smám saman, svo skýrleiki og viska geti mótast af reynslunni. Tíminn flæðir öðruvísi þar; hann er fljótandi og huglægur, svo einn dagur getur virst eins og öld á jörðu, eða öfugt, sem gefur ríkulegt svigrúm til hvíldar og tileinkunar. Kjarninn í reynslunni í Sumarlandinu er „lífsyfirlitið“, þar sem sálirnar skoða fyrra líf sitt hlutlaust, eins og kvikmynd, og öðlast djúpan skilning á gjörðum sínum, afleiðingum þeirra á þær sjálfar og aðra, samböndum sínum og þeim lærdómum sem þær áttu að læra. Þessi yfirferð er án dóms, eingöngu til innsæis og vaxtar, og er mikilvægur undirbúningur fyrir næsta holdgerving.",
+      "keyTerms": [
+        "Hugsjónakennd náttúra",
+        "Lækning",
+        "Flæði tímans",
+        "Lífsyfirlit",
+        "Karmískur skilningur",
+        "Endurfundir sálna"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvað gerist við áfallaminningar í Sumarlandinu?",
+          "options": [
+            "Þær magnast",
+            "Þær eru endurlifaðar að eilífu",
+            "Þær dofna og viskan mótast",
+            "Þær gleymast algjörlega"
+          ],
+          "correctAnswer": "Þær dofna og viskan mótast",
+          "explanation": "Þetta er staður lækningar þar sem áfallaminningar dofna og viskan mótast."
+        },
+        {
+          "id": "wicca-q2-2",
+          "type": "trueFalse",
+          "question": "Tíminn í Sumarlandinu líður á sama hraða og á jörðinni.",
+          "correctAnswer": "false",
+          "explanation": "Tíminn flæðir öðruvísi; einn dagur getur virst eins og öld á jörðu, eða öfugt."
+        },
+        {
+          "id": "wicca-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvers eðlis er „lífsyfirlitið“ í Sumarlandinu?",
+          "options": [
+            "Dómur sem guðdómar kveða upp",
+            "Hlutlaus skoðun til innsæis og vaxtar",
+            "Sársaukafull endurupplifun á fyrri mistökum",
+            "Ferli sem þurrkar út allar minningar"
+          ],
+          "correctAnswer": "Hlutlaus skoðun til innsæis og vaxtar",
+          "explanation": "Sálirnar skoða fyrra líf sitt eins og kvikmynd og öðlast skilning á afleiðingum gjörða sinna. Þessi yfirferð er án dóms, eingöngu til innsæis og vaxtar."
+        },
+        {
+          "id": "wicca-q2-4",
+          "type": "trueFalse",
+          "question": "Í Sumarlandinu hittast sálir á ný með ástkæra félaga úr fyrri lífum.",
+          "correctAnswer": "true",
+          "explanation": "Í þessu mildu ríki hittast sálir á ný með ástkæra dýrafélaga, vini og ættingja úr fyrri lífum."
+        },
+        {
+          "id": "wicca-q2-5",
+          "type": "multipleChoice",
+          "question": "Hvernig er umhverfi Sumarlandsins venjulega myndað?",
+          "options": [
+            "Sem auðn",
+            "Sem nútímaborg",
+            "Sem óspillt, hugsjónakennd náttúra með skógum og engjum",
+            "Sem tómt tóm"
+          ],
+          "correctAnswer": "Sem óspillt, hugsjónakennd náttúra með skógum og engjum",
+          "explanation": "Sumarlandið er oft sýnt sem staður óspilltrar, hugsjónakenndrar náttúru: gróskumikla, forna skóga, tærar lækjarsprænur engjanna og sólblettóttra rjóðra."
+        },
+        {
+          "id": "wicca-q2-6",
+          "type": "trueFalse",
+          "question": "Lífsyfirlitið í Sumarlandinu þjónar sem undirbúningur fyrir næsta holdgerving.",
+          "correctAnswer": "true",
+          "explanation": "Þessi yfirferð er án dóms, eingöngu til innsæis og vaxtar, og er mikilvægur undirbúningur fyrir næsta holdgerving."
+        }
+      ]
+    },
+    {
+      "id": "wicca-next-life-samhain",
+      "title": "Val á næsta lífi og merking Samhain",
+      "order": 3,
+      "content": "Þegar sál hefur nægilega hvílst, læknast og tekið inn lærdóma lífsyfirlitsins í Sumarlandinu, býr hún sig undir næsta holdgerving. Í hefðum Wicca er almennt talið að sálirnar hafi val í þessu ferli og velji virkan næsta líf sitt, frekar en að vera handahófskennt úthlutað því. Sumar lýsingar fela í sér helga athöfn þar sem sálirnar velja þær sérstöku áskoranir, sambönd og lærdóma sem þær vilja upplifa í komandi holdgervingu til að efla andlegan vöxt sinn og leysa karmísk mynstur. Sérlega þróaðar sálir gætu jafnvel boðið sig fram í sérlega erfið eða krefjandi líf, í þeim skilningi að slík reynsla geti hratt „brennt upp“ mikið karma eða þjónað æðri tilgangi við að styðja sameiginlega þróun mannkynsins. Milli lífa, eða jafnvel meðan þær hvílast í Sumarlandinu, geta sálirnar verið velviljaðir andaleiðsögumenn, veitt listamönnum innblástur, veitt huggun eða vakað yfir ástvinum sínum sem enn eru á jarðnesku plani. Sérstaklega mikilvægur tími tengsla milli lifandi og látinna er Samhain (borið fram „Sow-in“), nýárshátíð Wicca, sem venjulega er haldin í kringum 31. október. Á Samhain er talið að slæðan milli heimanna þynnist, sem gerir samskipti og samvinnu milli efnislegs og andlegs sviðs auðveldari. Þessi tengsl eru ekki talin óttaleg ásókn, heldur kærleiksrík og virðingarfull tengsl yfir mörk dauðans, sem fagna áframhaldandi hringrás lífs, dauða og endurfæðingar.",
+      "keyTerms": [
+        "Næsta holdgerving",
+        "Lífsval",
+        "Karma brennt upp",
+        "Andaleiðsögumenn",
+        "Samhain",
+        "Þynnandi slæða",
+        "Andlegur vöxtur"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvað gerist við sálir í Sumarlandinu þegar þær eru tilbúnar í næsta holdgerving?",
+          "options": [
+            "Þeim er úthlutað nýju lífi af handahófi",
+            "Þær velja næsta líf og áskoranir þess",
+            "Þær neyðast í erfitt líf",
+            "Þær gleymast af hinum lifandi"
+          ],
+          "correctAnswer": "Þær velja næsta líf og áskoranir þess",
+          "explanation": "Þegar þær eru tilbúnar velja sálirnar næsta líf. Sumar hefðir lýsa athöfn þar sem sálirnar velja áskoranir sínar, sambönd og lærdóma."
+        },
+        {
+          "id": "wicca-q3-2",
+          "type": "trueFalse",
+          "question": "Slæðan milli heimanna er alltaf þykk og kemur í veg fyrir samskipti hinna lifandi og látinna.",
+          "correctAnswer": "false",
+          "explanation": "Slæðan milli heimanna þynnist á Samhain, sem gerir samskipti auðveldari."
+        },
+        {
+          "id": "wicca-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvað er Samhain í trú Wicca, varðandi lífið eftir dauðann?",
+          "options": [
+            "Tími lokadóms",
+            "Tímabil strangs aðskilnaðar milli heimanna",
+            "Tími þegar slæðan milli heimanna þynnist og samskipti verða möguleg",
+            "Dagur til sorgar án samskipta"
+          ],
+          "correctAnswer": "Tími þegar slæðan milli heimanna þynnist og samskipti verða möguleg",
+          "explanation": "Slæðan milli heimanna þynnist á Samhain, sem gerir samskipti og samvinnu milli efnislegs og andlegs sviðs auðveldari."
+        },
+        {
+          "id": "wicca-q3-4",
+          "type": "trueFalse",
+          "question": "Sérlega þróaðar sálir gætu boðið sig fram í erfið líf til að leysa karmísk mynstur hratt.",
+          "correctAnswer": "true",
+          "explanation": "Sérlega þróaðar sálir gætu boðið sig fram í sérlega erfið eða krefjandi líf, þar sem slík reynsla geti hratt „brennt upp“ mikið karma."
+        },
+        {
+          "id": "wicca-q3-5",
+          "type": "multipleChoice",
+          "question": "Hvaða hlutverki geta sálir gegnt milli holdgervinga samkvæmt trú Wicca?",
+          "options": [
+            "Þær verða djöflar",
+            "Þær eru velviljaðir andaleiðsögumenn",
+            "Þær eru fastar í limbói",
+            "Þær hafa engin áhrif á hina lifandi"
+          ],
+          "correctAnswer": "Þær eru velviljaðir andaleiðsögumenn",
+          "explanation": "Milli lífa, eða jafnvel meðan þær hvílast í Sumarlandinu, geta sálirnar verið velviljaðir andaleiðsögumenn, veitt listamönnum innblástur og huggun."
+        },
+        {
+          "id": "wicca-q3-6",
+          "type": "trueFalse",
+          "question": "Samskipti við hina látnu á Samhain eru talin óttaleg ásókn í trú Wicca.",
+          "correctAnswer": "false",
+          "explanation": "Þessi tengsl eru ekki talin óttaleg ásókn, heldur kærleiksrík og virðingarfull tengsl yfir mörk dauðans."
+        }
+      ]
+    },
+    {
+      "id": "wicca-divine-roles",
+      "title": "Hlutverk gyðjunnar og guðsins í lífinu eftir dauðann",
+      "order": 4,
+      "content": "Í guðfræði Wicca gegna hið guðlega kvenlega (gyðjan) og hið guðlega karllega (guðinn) lykilhlutverkum í hringrás lífs, dauða og endurfæðingar. Gyðjan, sem er oft virt í birtingarmyndum sínum sem Meyjan, Móðirin og Krónan, tengist sérstaklega dauðanum og endurfæðingunni. Sem Krónan er hún hin vitra gamla kona sem leiðir sálir gegnum umskiptin við dauðann og veitir huggun og næringu þegar þær stíga inn í Sumarlandið. Hún er frjó jörðin sem líkamarnir hverfa aftur til og sprettur nýtt líf úr. Guðinn, sem oft er séður sem Hyrndi guðinn eða Herra dauða og endurfæðingar, er einnig leiðsögumaður í undirheimunum eða Sumarlandinu, fylgir sálum til hvílu þeirra og hefur umsjón með undirbúningstímanum fyrir endurholdgun. Hann táknar hin villtu, ótömdu öfl náttúrunnar og stöðuga endurnýjun lífsins. Saman tákna gyðjan og guðinn hinn helga jafnvægi sköpunar og eyðingar, lífs og dauða, og fela í sér hringrásarbundið eðli tilverunnar. Þau eru ekki talin dómarar heldur kærleiksrík, nærandi guðdómleg öfl sem greiða fyrir ferð sálarinnar um hina ýmsu fasa eilífrar tilvistar hennar og tryggja að lærdómarnir séu teknir og vöxturinn haldi áfram.",
+      "keyTerms": [
+        "Gyðjan",
+        "Guðinn",
+        "Krónu-birtingarmyndin",
+        "Hyrndi guðinn",
+        "Hið guðlega kvenlega",
+        "Hið guðlega karllega",
+        "Hringrás endurfæðingar",
+        "Helgur jafnvægi"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvaða birtingarmynd gyðjunnar tengist sérstaklega því að leiða sálir gegnum dauða og endurfæðingu?",
+          "options": [
+            "Meyjan",
+            "Móðirin",
+            "Krónan",
+            "Stríðskonan"
+          ],
+          "correctAnswer": "Krónan",
+          "explanation": "Sem Krónan er hún hin vitra gamla kona sem leiðir sálir gegnum umskiptin við dauðann og veitir huggun og næringu þegar þær stíga inn í Sumarlandið."
+        },
+        {
+          "id": "wicca-q4-2",
+          "type": "trueFalse",
+          "question": "Guðinn og gyðjan í trú Wicca eru fyrst og fremst séð sem dómharðir í lífinu eftir dauðann.",
+          "correctAnswer": "false",
+          "explanation": "Þau eru ekki talin dómarar heldur kærleiksrík, nærandi guðdómleg öfl sem greiða fyrir ferð sálarinnar."
+        },
+        {
+          "id": "wicca-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvað táknar Hyrndi guðinn í tengslum við lífið eftir dauðann?",
+          "options": [
+            "Eilífa refsingu",
+            "Tortímanda sálna",
+            "Leiðsögumann í Sumarlandinu og umsjónarmann endurfæðingar",
+            "Vörð að helvíti"
+          ],
+          "correctAnswer": "Leiðsögumann í Sumarlandinu og umsjónarmann endurfæðingar",
+          "explanation": "Guðinn, sem oft er séður sem Hyrndi guðinn eða Herra dauða og endurfæðingar, er leiðsögumaður í undirheimunum eða Sumarlandinu og hefur umsjón með undirbúningstímanum fyrir endurholdgun."
+        },
+        {
+          "id": "wicca-q4-4",
+          "type": "trueFalse",
+          "question": "Gyðjan tengist frjórri jörðinni sem líkamarnir hverfa aftur til og nýtt líf sprettur úr.",
+          "correctAnswer": "true",
+          "explanation": "Hún er frjó jörðin sem líkamarnir hverfa aftur til og sprettur nýtt líf úr."
+        },
+        {
+          "id": "wicca-q4-5",
+          "type": "multipleChoice",
+          "question": "Hvað tákna gyðjan og guðinn saman í trú Wicca?",
+          "options": [
+            "Eilífa baráttu milli góðs og ills",
+            "Hinn helga jafnvægi sköpunar og eyðingar, lífs og dauða",
+            "Refsingu og umbun",
+            "Aðskilin, ótengd ríki"
+          ],
+          "correctAnswer": "Hinn helga jafnvægi sköpunar og eyðingar, lífs og dauða",
+          "explanation": "Saman tákna gyðjan og guðinn hinn helga jafnvægi sköpunar og eyðingar, lífs og dauða, og fela í sér hringrásarbundið eðli tilverunnar."
+        },
+        {
+          "id": "wicca-q4-6",
+          "type": "trueFalse",
+          "question": "Guðinn í trú Wicca táknar hin villtu, ótömdu öfl náttúrunnar og stöðuga endurnýjun.",
+          "correctAnswer": "true",
+          "explanation": "Hann táknar hin villtu, ótömdu öfl náttúrunnar og stöðuga endurnýjun lífsins."
+        }
+      ]
+    },
+    {
+      "id": "wicca-ancestors-spirits",
+      "title": "Tengsl við forfeðurna og andaheiminn",
+      "order": 5,
+      "content": "Auk árlegs Samhain-hátíðarhalds viðhalda Wiccar oft áframhaldandi og virðingarfullu sambandi við forfeður sína og víðari andaheiminn allt árið. Þetta samband byggist ekki á ótta heldur á lotningu fyrir þeim sem gengu á undan og skilningi á stöðugu flæði orku milli heima. Margir Wiccar koma sér upp forfeðraaltörum á heimilum sínum, helguðum rýmum þar sem þeir geta heiðrað ætt sína. Á þessum altörum geta verið myndir af látnum ástvinum, arfgripir og munir sem minna þá á forfeðurna. Matfórnir (eins og brauð eða ávextir), drykkir (vatn, vín eða safi), blóm, kerti og reykelsi eru algeng á þessum altörum sem tákn um kærleika og minningu, og er talið að þær næri andana og styrki tengslin. Samskipti við forfeður eða velviljaða anda geta tekið ýmsar myndir, þar á meðal hugleiðslu, bænahald, spádóm (t.d. tarot, skrýingu) eða helgisiði. Markmiðið er oft að leita leiðsagnar, visku, huggunar eða einfaldlega að viðurkenna nærveru þeirra og tjá þakklæti. Þessi stöðuga samskipti styrkja þá trú Wicca að dauðinn sé umskipti, ekki endir, og að andlegu tengslin við þá sem eru farnir séu áfram mikilvæg og styðjandi fyrir hina lifandi.",
+      "keyTerms": [
+        "Forfeðraaltari",
+        "Fórnir",
+        "Andaheimurinn",
+        "Lotning",
+        "Spádómur",
+        "Andleg tengsl"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "wicca-q5-1",
+          "type": "multipleChoice",
+          "question": "Hver er megintilgangur forfeðraaltara í Wicca?",
+          "options": [
+            "Að fanga anda",
+            "Að heiðra ætt og viðhalda tengslum við hina látnu",
+            "Að öðlast veraldlegan auð",
+            "Að framkvæma skaðlega galdra"
+          ],
+          "correctAnswer": "Að heiðra ætt og viðhalda tengslum við hina látnu",
+          "explanation": "Margir Wiccar koma sér upp forfeðraaltörum á heimilum sínum, helguðum rýmum þar sem þeir geta heiðrað ætt sína."
+        },
+        {
+          "id": "wicca-q5-2",
+          "type": "trueFalse",
+          "question": "Samskipti Wicca við forfeðurna byggjast fyrst og fremst á ótta við illsku anda.",
+          "correctAnswer": "false",
+          "explanation": "Þetta samband byggist ekki á ótta heldur á lotningu fyrir þeim sem gengu á undan."
+        },
+        {
+          "id": "wicca-q5-3",
+          "type": "multipleChoice",
+          "question": "Hvaða fórnir eru algengar á forfeðraaltörum Wicca?",
+          "options": [
+            "Blóðfórnir og dýrir steinar",
+            "Matur, drykkur, blóm, kerti og reykelsi",
+            "Peningar og gullpeningar eingöngu",
+            "Nútíma raftæki og græjur"
+          ],
+          "correctAnswer": "Matur, drykkur, blóm, kerti og reykelsi",
+          "explanation": "Matfórnir (eins og brauð eða ávextir), drykkir (vatn, vín eða safi), blóm, kerti og reykelsi eru algeng á þessum altörum."
+        },
+        {
+          "id": "wicca-q5-4",
+          "type": "trueFalse",
+          "question": "Wiccar hafa samskipti við forfeðurna aðeins á Samhain og hunsa þá restina af árinu.",
+          "correctAnswer": "false",
+          "explanation": "Auk árlegs Samhain-hátíðarhalds viðhalda Wiccar oft áframhaldandi og virðingarfullu sambandi við forfeður sína allt árið."
+        },
+        {
+          "id": "wicca-q5-5",
+          "type": "multipleChoice",
+          "question": "Hvaða myndir geta samskipti við forfeðurna tekið í iðkun Wicca?",
+          "options": [
+            "Aðeins í gegnum faglega miðla",
+            "Eingöngu í gegnum drauma",
+            "Hugleiðslu, bænahald, spádóm eða helgisiði",
+            "Aðeins í gegnum raftæki"
+          ],
+          "correctAnswer": "Hugleiðslu, bænahald, spádóm eða helgisiði",
+          "explanation": "Samskipti við forfeður eða velviljaða anda geta tekið ýmsar myndir, þar á meðal hugleiðslu, bænahald, spádóm (t.d. tarot, skrýingu) eða helgisiði."
+        },
+        {
+          "id": "wicca-q5-6",
+          "type": "trueFalse",
+          "question": "Talið er að fórnir á forfeðraaltörum næri andana og styrki tengslin við hina lifandi.",
+          "correctAnswer": "true",
+          "explanation": "Fórnirnar eru algengar á þessum altörum sem tákn um kærleika og minningu, og er talið að þær næri andana og styrki tengslin."
+        }
+      ]
+    },
+    {
+      "id": "wicca-karma-threefold",
+      "title": "Karma og þríþætta endurgjaldslögmálið",
+      "order": 6,
+      "content": "Hugmyndin um karma, eða kosmíska afleiðingu, er til staðar í trú Wicca, þótt hún sé oft orðuð sérstaklega í gegnum „Þríþætta endurgjaldslögmálið“ (eða „Þríþætta lögmálið“). Þessi meginregla segir að hver sú orka sem einstaklingur sendir frá sér út í heiminn, hvort sem hún er jákvæð eða neikvæð, muni koma aftur til hans þrefalt. Þetta á ekki aðeins við um gjörðir, heldur einnig hugsanir og ásetning, og afleiðingarnar geta birst í núverandi lífi eða í síðari holdgervingum. Ólíkt sumum austrænum heimspekistefnum, þar sem karma er stíft skuldakerfi, er það í Wicca oftar skilið sem lærdómsgjafi í andlegum skilningi og náttúrlegt orkubergmál. Þríþætta endurgjaldslögmálið þjónar sem sterk siðferðisleg leiðsögn og hvetur Wiccar til að breyta af ábyrgð, samúð og íhygli, því gjörðir þeirra munu óhjákvæmilega bergmála aftur til þeirra. Þegar kemur að endurholdgun hefur Þríþætta endurgjaldslögmálið áhrif á þær aðstæður og áskoranir sem sálin velur sér í næsta lífi. Erfiðar aðstæður í núverandi lífi má skilja sem beina endurkomu neikvæðrar orku sem var send út í fyrra lífi, eða sem valda áskorun til að „brenna upp“ hratt uppsafnaða karmíska skuld og flýta fyrir andlegum vexti. Á hinn bóginn geta jákvæð verk og dyggðugt líferni í einu lífi leitt til hagstæðari aðstæðna og tækifæra til vaxtar í síðari holdgervingum, sem styrkir hringrásarbundið eðli náms og andlegrar framvindu innan Hjóls ársins.",
+      "keyTerms": [
+        "Karma",
+        "Þríþætta endurgjaldslögmálið",
+        "Þríþætta lögmálið",
+        "Kosmísk afleiðing",
+        "Andlegir lærdómar",
+        "Siðferðisleg leiðsögn",
+        "Karmísk skuld",
+        "Andlegur vöxtur"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "wicca-q6-1",
+          "type": "multipleChoice",
+          "question": "Hvað segir „Þríþætta endurgjaldslögmálið“?",
+          "options": [
+            "Hver orka sem einstaklingur sendir frá sér kemur aftur einu sinni",
+            "Hver orka sem einstaklingur sendir frá sér kemur aftur tífalt",
+            "Hver orka sem einstaklingur sendir frá sér kemur aftur þrefalt",
+            "Karma er ekki hugtak í Wicca"
+          ],
+          "correctAnswer": "Hver orka sem einstaklingur sendir frá sér kemur aftur þrefalt",
+          "explanation": "Þessi meginregla segir að hver sú orka sem einstaklingur sendir frá sér út í heiminn, hvort sem hún er jákvæð eða neikvæð, muni koma aftur til hans þrefalt."
+        },
+        {
+          "id": "wicca-q6-2",
+          "type": "trueFalse",
+          "question": "Áhrif Þríþætta endurgjaldslögmálsins koma alltaf strax fram og takmarkast við núverandi líf.",
+          "correctAnswer": "false",
+          "explanation": "Afleiðingarnar geta birst í núverandi lífi eða í síðari holdgervingum."
+        },
+        {
+          "id": "wicca-q6-3",
+          "type": "multipleChoice",
+          "question": "Hvernig er karma fyrst og fremst skilið í Wicca?",
+          "options": [
+            "Sem stíft refsikerfi skulda",
+            "Sem tilviljun",
+            "Sem lærdómsgjafi í andlegum skilningi og náttúrlegt orkubergmál",
+            "Sem óviðkomandi hugtak"
+          ],
+          "correctAnswer": "Sem lærdómsgjafi í andlegum skilningi og náttúrlegt orkubergmál",
+          "explanation": "Ólíkt sumum austrænum heimspekistefnum, þar sem karma er stíft skuldakerfi, er það í Wicca oftar skilið sem lærdómsgjafi í andlegum skilningi og náttúrlegt orkubergmál."
+        },
+        {
+          "id": "wicca-q6-4",
+          "type": "trueFalse",
+          "question": "Þríþætta endurgjaldslögmálið á aðeins við um gjörðir, ekki hugsanir eða ásetning.",
+          "correctAnswer": "false",
+          "explanation": "Þetta á ekki aðeins við um gjörðir, heldur einnig hugsanir og ásetning."
+        },
+        {
+          "id": "wicca-q6-5",
+          "type": "multipleChoice",
+          "question": "Hvernig má skilja erfiðar aðstæður í núverandi lífi í ljósi Þríþætta endurgjaldslögmálsins?",
+          "options": [
+            "Sem tilviljunarkennda óheppni",
+            "Sem guðlega refsingu",
+            "Sem endurkomu neikvæðrar orku eða valdar áskoranir til andlegs vaxtar",
+            "Sem sönnun þess að karma sé ekki til"
+          ],
+          "correctAnswer": "Sem endurkomu neikvæðrar orku eða valdar áskoranir til andlegs vaxtar",
+          "explanation": "Erfiðar aðstæður má skilja sem beina endurkomu neikvæðrar orku sem var send út í fyrra lífi, eða sem valda áskorun til að „brenna upp“ uppsafnaða karmíska skuld."
+        },
+        {
+          "id": "wicca-q6-6",
+          "type": "trueFalse",
+          "question": "Jákvæð verk í einu lífi geta leitt til hagstæðari aðstæðna í síðari holdgervingum.",
+          "correctAnswer": "true",
+          "explanation": "Jákvæð verk og dyggðugt líferni í einu lífi geta leitt til hagstæðari aðstæðna og tækifæra til vaxtar í síðari holdgervingum."
+        }
+      ]
+    },
+    {
+      "id": "wicca-funerary-memorials",
+      "title": "Útfararsiðir Wicca og minningarathafnir",
+      "order": 7,
+      "content": "Útfararsiðir og minningarathafnir Wicca eru oft persónulegar og endurspegla andlega leið einstaklingsins, en þær eiga yfirleitt sameiginleg stef: að heiðra hinn látna, fagna lífi hans og greiða fyrir friðsælu umskiptum hans til Sumarlandsins og síðar endurfæðingar. Ólíkt hefðum sem einblína á dóm leggja athafnir Wicca áherslu á kærleika, samþykki og hina náttúrulegu hringrás dauða og endurnýjunar. Athafnir geta farið fram utandyra í náttúrunni eða í helgu rými, oft við sólsetur eða rökkur til að tákna umskiptin. Lykilþættir geta verið: \n\n* **Vakning/erfidrykkja:** Tími þar sem ástvinir koma saman, deila minningum og veita huggun, oft við líkið eða táknræna framsetningu þess. \n* **Athöfn lausnar:** Helgisiðir sem eru hannaðir til að greiða mjúklega fyrir aðskilnaði sálarinnar frá líkamanum og tengslum hennar við jarðneska heiminn, svo hún geti hreyfst frjáls í átt að Sumarlandinu. \n* **Fórnir:** Táknrænar fórnir blóma, jurta, matar eða persónulegra muna geta verið færðar hinum látna eða lagðar á altari til að heiðra ferð hans. \n* **Heiðrun frumefnanna:** Oft eru frumefnin fjögur (Jörð, Loft, Eldur, Vatn) ákölluð til að tákna upplausn líkamans og hina varanlegu sál, með sérstökum helgisiðum fyrir hvert þeirra. \n* **Trjágróðursetning/minningargarður:** Vinsæl venja er að gróðursetja tré eða skapa minningargarð til heiðurs hinum látna, sem styrkir tengslin við náttúruna og hringrás lífsins. \n* **Fögnuður lífsins:** Margar útfarir Wicca eru fremur líkar „fögnuði lífsins“, þar sem áherslan er á gleðina sem viðkomandi færði, einstaka anda hans og huggunina í því að hann sé einfaldlega „milli holdgervinga“ en ekki raunverulega horfinn. \n\nBrenndir líkamar eru algengt val, sem táknar endurkomu til frumefnanna, en náttúruleg greftrun er einnig vinsæl. Þessir helgisiðir veita hinum syrgjandi huggun með því að styrkja trúna á samfellu og fyrirheitið um endurfundi innan Hjóls ársins.",
+      "keyTerms": [
+        "Útfararsiðir",
+        "Minningarathafnir",
+        "Fögnuður lífsins",
+        "Athöfn lausnar",
+        "Fórnir",
+        "Frumefnin",
+        "Bruni",
+        "Náttúruleg greftrun",
+        "Hjól ársins"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "wicca-q7-1",
+          "type": "multipleChoice",
+          "question": "Hvað er algengt stef í útfararsiðum Wicca?",
+          "options": [
+            "Strangur dómur yfir hinum látna",
+            "Áhersla á eilífa fordæmingu",
+            "Að heiðra hinn látna og fagna lífi hans innan hringrásar endurnýjunar",
+            "Útilokun náttúrulegra frumefna"
+          ],
+          "correctAnswer": "Að heiðra hinn látna og fagna lífi hans innan hringrásar endurnýjunar",
+          "explanation": "Athafnir Wicca leggja áherslu á kærleika, samþykki og hina náttúrulegu hringrás dauða og endurnýjunar. Margar útfarir Wicca eru líkar „fögnuði lífsins“."
+        },
+        {
+          "id": "wicca-q7-2",
+          "type": "trueFalse",
+          "question": "Útfararathafnir Wicca fara yfirleitt fram innandyra og forðast náttúrulegt umhverfi með öllu.",
+          "correctAnswer": "false",
+          "explanation": "Athafnir geta farið fram utandyra í náttúrunni eða í helgu rými."
+        },
+        {
+          "id": "wicca-q7-3",
+          "type": "multipleChoice",
+          "question": "Hver er tilgangur „Athafnar lausnar“ í útförum Wicca?",
+          "options": [
+            "Að fanga sálina í hinum efnislega heimi",
+            "Að hvetja til ásóknar",
+            "Að greiða fyrir aðskilnaði sálarinnar frá líkamanum og tengslum hennar",
+            "Að refsa hinum látna"
+          ],
+          "correctAnswer": "Að greiða fyrir aðskilnaði sálarinnar frá líkamanum og tengslum hennar",
+          "explanation": "Helgisiðir sem eru hannaðir til að greiða mjúklega fyrir aðskilnaði sálarinnar frá líkamanum og tengslum hennar við jarðneska heiminn, svo hún geti hreyfst frjáls í átt að Sumarlandinu."
+        },
+        {
+          "id": "wicca-q7-4",
+          "type": "trueFalse",
+          "question": "Bruni og náttúruleg greftrun eru algeng val í útfararsiðum Wicca.",
+          "correctAnswer": "true",
+          "explanation": "Brenndir líkamar eru algengt val, sem táknar endurkomu til frumefnanna, en náttúruleg greftrun er einnig vinsæl."
+        },
+        {
+          "id": "wicca-q7-5",
+          "type": "multipleChoice",
+          "question": "Hvaða táknræna venja styrkir tengslin við náttúruna og hringrás lífsins í minningarathöfnum Wicca?",
+          "options": [
+            "Að reisa steinsteypta minnisvarða",
+            "Að gróðursetja tré eða skapa minningargarð",
+            "Að reisa málmstyttur",
+            "Að skapa stafræna minnisvarða eingöngu"
+          ],
+          "correctAnswer": "Að gróðursetja tré eða skapa minningargarð",
+          "explanation": "Vinsæl venja er að gróðursetja tré eða skapa minningargarð til heiðurs hinum látna, sem styrkir tengslin við náttúruna og hringrás lífsins."
+        },
+        {
+          "id": "wicca-q7-6",
+          "type": "trueFalse",
+          "question": "Frumefnin fjögur eru oft ákölluð í útförum Wicca til að tákna upplausn líkamans og hina varanlegu sál.",
+          "correctAnswer": "true",
+          "explanation": "Oft eru frumefnin fjögur (Jörð, Loft, Eldur, Vatn) ákölluð til að tákna upplausn líkamans og hina varanlegu sál."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "wicca-mastery",
+    "title": "Lokapróf í Wicca",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "wicca-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvað er Sumarlandið í trú Wicca?",
+        "options": [
+          "Staður eilífrar refsingar",
+          "Bókstaflegur staður paradísar",
+          "Tilverustig milli holdgervinga",
+          "Ríki myrkurs"
+        ],
+        "correctAnswer": "Tilverustig milli holdgervinga",
+        "explanation": "Sálin ferðast til Sumarlandsins, sem er ekki staður heldur tilverustig milli holdgervinga."
+      },
+      {
+        "id": "wicca-mt-q2",
+        "type": "trueFalse",
+        "question": "Wicca leggur áherslu á dóm og refsingu í lífinu eftir dauðann.",
+        "correctAnswer": "false",
+        "explanation": "Wiccar líta á dauðann sem enn eina beygju á Hjóli ársins... án dóms eða refsingar."
+      },
+      {
+        "id": "wicca-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hvenær þynnist slæðan milli heimanna og samskipti verða auðveldari?",
+        "options": [
+          "Á Yule",
+          "Á Beltane",
+          "Á Samhain",
+          "Á Litha"
+        ],
+        "correctAnswer": "Á Samhain",
+        "explanation": "Slæðan milli heimanna þynnist á Samhain, sem gerir samskipti auðveldari."
+      },
+      {
+        "id": "wicca-mt-q4",
+        "type": "matching",
+        "question": "Paraðu hugtak Wicca við lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Sumarlandið",
+            "right": "Hvíld og íhugun milli holdgervinga"
+          },
+          {
+            "left": "Hjól ársins",
+            "right": "Náttúrulegar hringrásir lífs, dauða og endurfæðingar"
+          },
+          {
+            "left": "Lífsyfirlit",
+            "right": "Skilningur á fyrri gjörðum og afleiðingum"
+          },
+          {
+            "left": "Samhain",
+            "right": "Tími þegar slæðan milli heimanna þynnist"
+          }
+        ],
+        "correctAnswer": [
+          "Sumarlandið",
+          "Hvíld og íhugun milli holdgervinga",
+          "Hjól ársins",
+          "Náttúrulegar hringrásir lífs, dauða og endurfæðingar",
+          "Lífsyfirlit",
+          "Skilningur á fyrri gjörðum og afleiðingum",
+          "Samhain",
+          "Tími þegar slæðan milli heimanna þynnist"
+        ],
+        "explanation": "Þetta eru lykilhugtök í trú Wicca um lífið eftir dauðann."
+      },
+      {
+        "id": "wicca-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvaða birtingarmynd gyðjunnar tengist oft því að leiða sálir gegnum dauða og endurfæðingu?",
+        "options": [
+          "Meyjan",
+          "Móðirin",
+          "Krónan",
+          "Stríðskonan"
+        ],
+        "correctAnswer": "Krónan",
+        "explanation": "Sem Krónan er hún hin vitra gamla kona sem leiðir sálir gegnum umskiptin við dauðann."
+      },
+      {
+        "id": "wicca-mt-q6",
+        "type": "trueFalse",
+        "question": "Þríþætta endurgjaldslögmálið segir að neikvæð orka komi aðeins einu sinni aftur til sendandans.",
+        "correctAnswer": "false",
+        "explanation": "Hver sú orka sem einstaklingur sendir frá sér út í heiminn, hvort sem hún er jákvæð eða neikvæð, kemur aftur til hans þrefalt."
+      },
+      {
+        "id": "wicca-mt-q7",
+        "type": "multipleChoice",
+        "question": "Hvert er meginmarkmið lífsyfirlitsins í Sumarlandinu?",
+        "options": [
+          "Að úthluta dómi",
+          "Að refsa fyrir fyrri misgjörðir",
+          "Að öðlast innsæi og vöxt fyrir komandi holdgervinga",
+          "Að endurupplifa áfallareynslu"
+        ],
+        "correctAnswer": "Að öðlast innsæi og vöxt fyrir komandi holdgervinga",
+        "explanation": "Lífsyfirlitið er eingöngu til innsæis og vaxtar og er mikilvægur undirbúningur fyrir næsta holdgerving."
+      },
+      {
+        "id": "wicca-mt-q8",
+        "type": "matching",
+        "question": "Paraðu útfarasið eða hugtak Wicca við tilgang þess:",
+        "pairs": [
+          {
+            "left": "Forfeðraaltari",
+            "right": "Heiðra ætt og viðhalda tengslum við hina látnu"
+          },
+          {
+            "left": "Athöfn lausnar",
+            "right": "Greiða fyrir aðskilnaði sálar frá líkama"
+          },
+          {
+            "left": "Pappírsfórnir",
+            "right": "Efnislegir hlutir sendir hinum látna í andaheiminum"
+          },
+          {
+            "left": "Þríþætta lögmálið",
+            "right": "Siðferðisleg leiðsögn um karmíska afleiðingu"
+          }
+        ],
+        "correctAnswer": [
+          "Forfeðraaltari",
+          "Heiðra ætt og viðhalda tengslum við hina látnu",
+          "Athöfn lausnar",
+          "Greiða fyrir aðskilnaði sálar frá líkama",
+          "Pappírsfórnir",
+          "Efnislegir hlutir sendir hinum látna í andaheiminum",
+          "Þríþætta lögmálið",
+          "Siðferðisleg leiðsögn um karmíska afleiðingu"
+        ],
+        "explanation": "Þessi hugtök tengjast iðkun og trú Wicca um dauðann og lífið eftir dauðann."
+      }
+    ]
+  }
+}

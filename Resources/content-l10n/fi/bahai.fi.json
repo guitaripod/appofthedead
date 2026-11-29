@@ -1,0 +1,544 @@
+{
+  "id": "bahai",
+  "name": "Baháʼí-usko",
+  "description": "Tutustu Baháʼí-uskon käsitykseen kuolemasta syntymänä suurempaan olemassaoloon, loputtomaan etenemiseen henkisissä maailmoissa sekä taivaan ja helvetin olemassaoloon Jumalan läheisyyden tai etäisyyden tiloina.",
+  "icon": "nine_pointed_star",
+  "color": "#FFC0CB",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "bahai-intro",
+      "title": "Baháʼí: kuolema iloa tuovana sanansaattajana ja hengellisenä syntymänä",
+      "order": 1,
+      "content": "Baháʼí-usko tarjoaa omaleimaisen ja syvällisen käsityksen kuolemasta. Se ei näe kuolemaa päätöksenä vaan syntymänä suurempaan ja ikuiseen olemassaoloon. Maallista elämää verrataan kohtuun, joka on sielun välttämätön valmistumisen ja kehittymisen jakso ennen siirtymistä seuraavaan maailmaan. Aivan kuten sikiö kehittää kohdussa elimiä ja kykyjä, jotka ovat välttämättömiä sen elämälle fyysisessä maailmassa, tämän maallisen olemassaolon aikana ihmissielun tehtävänä on vaalia ja jalostaa hengellisiä ominaisuuksia. Näitä hyveitä, kuten rakkautta, oikeudenmukaisuutta, myötätuntoa, rehellisyyttä, totuudellisuutta, luotettavuutta ja irtautumista aineellisista asioista, ei pidetä pelkästään eettisinä ohjeina, vaan niitä pidetään välttämättömänä hengellisinä ’työkaluina’ tai kykyinä. Ne ovat sielun todellista ’varallisuutta’, ja ne vaikuttavat suoraan siihen, kuinka hyvin sielu voi menestyä ja edistyä puhtaasti henkisissä todellisuuksissa kuoleman jälkeen. Kuolema nähdään sielun vapautumisena fyysisen ruumiin rajoituksista ja rajoitteista, siirtymänä muodon maailmasta hengen maailmaan. Baháʼu’lláh, Baháʼí-uskon profeetta ja perustaja, ilmaisi tämän näkemyksen kauniisti sanoen: ’Olen tehnyt kuoleman sinulle ilon sanansaattajaksi. Miksi siis suret?’ Tämä korostaa, että vainajan luonnollinen suru hyväksytään, mutta sitä tulisi lievittää ymmärtämällä vainajan hengellinen vapautuminen ja loistavan, loputtoman matkan alkaminen. Sielu luodaan hedelmöityshetkestä alkaen, ja se aloittaa matkansa. Maallista elämää käytetään hengellisten ominaisuuksien vaalimiseen ja jalostamiseen, ja ne ovat ratkaisevia sielun etenemiselle ja kukoistukselle seuraavassa, puhtaasti henkisessä maailmassa. Ruumis on vain väline, jonka kautta sielu ilmaisee itseään tässä maailmassa, ja sen päättyminen antaa sielun jatkaa matkaansa esteettä.",
+      "keyTerms": [
+        "Hengellinen syntymä",
+        "Kohtuvertaus",
+        "Hengelliset ominaisuudet",
+        "Sielun vapautuminen",
+        "Baháʼu’lláh",
+        "Ilon sanansaattaja",
+        "Hengelliset työkalut"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q1-1",
+          "type": "multipleChoice",
+          "question": "Miten Baháʼí-usko pääasiassa näkee kuoleman?",
+          "options": [
+            "Olemassaolon loppuna",
+            "Syntien rangaistuksena",
+            "Syntymänä suurempaan olemassaoloon",
+            "Syvänä unena"
+          ],
+          "correctAnswer": "Syntymänä suurempaan olemassaoloon",
+          "explanation": "Baháʼí-usko näkee kuoleman syntymänä suurempaan ja ikuiseen olemassaoloon, sielun vapautumisena fyysisen ruumiin rajoituksista."
+        },
+        {
+          "id": "bahai-q1-2",
+          "type": "trueFalse",
+          "question": "Baháʼí-uskossa maallista elämää pidetään rangaistuksen aikana.",
+          "correctAnswer": "false",
+          "explanation": "Maallista elämää verrataan kohtuun, joka on sielun välttämätön valmistumisen ja kehittymisen jakso ennen siirtymistä seuraavaan maailmaan."
+        },
+        {
+          "id": "bahai-q1-3",
+          "type": "multipleChoice",
+          "question": "Mitä pidetään sielun ’todellisena varallisuutena’ matkalle seuraavaan maailmaan?",
+          "options": [
+            "Aineelliset omaisuudet",
+            "Tässä elämässä vaalitut hengelliset ominaisuudet",
+            "Fyysinen kauneus",
+            "Yhteiskunnallinen asema"
+          ],
+          "correctAnswer": "Tässä elämässä vaalitut hengelliset ominaisuudet",
+          "explanation": "Rakkauden, oikeudenmukaisuuden, myötätunnon ja rehellisyyden kaltaisia hengellisiä ominaisuuksia pidetään sielun välttämättöminä hengellisinä työkaluina, jotka ovat sen todellista varallisuutta."
+        },
+        {
+          "id": "bahai-q1-4",
+          "type": "trueFalse",
+          "question": "Baháʼu’lláh kuvasi kuolemaa ’ilon sanansaattajana’ Baháʼí-kirjoituksissa.",
+          "correctAnswer": "true",
+          "explanation": "Baháʼu’lláh, Baháʼí-uskon profeetta ja perustaja, sanoi: ’Olen tehnyt kuoleman sinulle ilon sanansaattajaksi. Miksi siis suret?’"
+        },
+        {
+          "id": "bahai-q1-5",
+          "type": "multipleChoice",
+          "question": "Baháʼí-uskon mukaan milloin sielun matka alkaa?",
+          "options": [
+            "Syntymässä",
+            "Hedelmöityshetkellä",
+            "Hengellisen täysi-ikäisyyden iässä (15-vuotiaana)",
+            "Kun ihminen julistaa uskonsa"
+          ],
+          "correctAnswer": "Hedelmöityshetkellä",
+          "explanation": "Sielu luodaan hedelmöityshetkestä alkaen, ja se aloittaa matkansa käyttäen maallista elämää hengellisten ominaisuuksien vaalimiseen ja jalostamiseen."
+        },
+        {
+          "id": "bahai-q1-6",
+          "type": "trueFalse",
+          "question": "Baháʼí-opetuksissa fyysistä ruumista pidetään tärkeämpänä kuin sielua.",
+          "correctAnswer": "false",
+          "explanation": "Ruumis on vain väline, jonka kautta sielu ilmaisee itseään tässä maailmassa, ja sen päättyminen antaa sielun jatkaa matkaansa esteettä."
+        }
+      ]
+    },
+    {
+      "id": "bahai-spiritual-worlds",
+      "title": "Henkiset maailmat: loputon edistyminen ja verhojen paljastuminen",
+      "order": 2,
+      "content": "Baháʼí-opetukset kuvaavat kuoleman jälkeistä elämää loputtomana etenemisenä eri henkisten maailmojen läpi, eivätkä ne näe sitä yhtenä muuttumattomana päämääränä. Tämä matka on jatkuvaa kasvua ja yhä lähempänä Jumalaa olemista. Sielun edistymisellä ei ole lopullista rajaa: se avaa jatkuvasti piilevät henkiset kykynsä ja syventää ymmärrystään jumalallisista mysteereistä ikuisuuden ajan. Kuoleman jälkeen sielu luopuu ajan ja tilan rajoituksista, jotka kuuluvat aineelliseen maailmaan. Se astuu todellisuuteen, jossa ymmärtäminen ei enää riipu aistihavainnoista vaan hengellisestä oivalluksesta ja valaistumisesta. Henkiset maailmat eivät ole fyysisiä paikkoja siinä merkityksessä, jossa ymmärrämme ne aineellisessa maailmankaikkeudessa, vaan tietoisuuden, tiedon ja jumalallisten ominaisuuksien todellisuuksia. Sielun asema seuraavassa maailmassa määräytyy sen maallisen elämän aikana saavuttaman hengellisen kehityksen mukaan. Mitä enemmän hyveitä on vaalittu ja mitä lähempänä Jumalan tahtoa on eletty, sitä suurempi on kyky edistyä ja kokea iloa henkisissä maailmoissa. Jos taas sielu ei ole kehittänyt näitä henkisiä kykyjä maan päällä, se ei pysty täysin ymmärtämään tai osallistumaan seuraavan maailman henkisiin todellisuuksiin, ja se kokee puutteen tilan suhteessa omaan mahdollisuuteensa. Vaikka matka on loputon, jokainen sielu edistyy omaan tahtiinsa ja oman henkisen valmistautumisensa mukaan. Baháʼí-kirjoitukset korostavat, että henkiset maailmat ovat tällä hetkellä ihmisen ymmärryksen ulottumattomissa, mutta ne ovat kuvittelemattoman kauniita, valoisia ja iloisia maailmoja niille sieluille, jotka ovat valmistautuneet astumaan niihin. Ne ovat puhtaan hengen todellisuuksia, joissa sielu löytää todellisen vapauden ja rajattomat mahdollisuudet tiedon ja hengellisen yhteyden saavuttamiseen.",
+      "keyTerms": [
+        "Loputon edistyminen",
+        "Henkiset maailmat",
+        "Lähempänä Jumalaa",
+        "Piilevät henkiset kyvyt",
+        "Ajan ja tilan rajoitusten karistaminen",
+        "Tietoisuuden todellisuudet",
+        "Jumalalliset ominaisuudet"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q2-1",
+          "type": "multipleChoice",
+          "question": "Millainen sielun matka kuoleman jälkeen on Baháʼí-opetusten mukaan?",
+          "options": [
+            "Muuttumaton päämäärä",
+            "Loputon eteneminen henkisten maailmojen läpi",
+            "Paluu olemattomuuteen",
+            "Jälleensyntyminen toiseen fyysiseen ruumiiseen"
+          ],
+          "correctAnswer": "Loputon eteneminen henkisten maailmojen läpi",
+          "explanation": "Baháʼí-opetukset kuvaavat kuoleman jälkeistä elämää loputtomana etenemisenä eri henkisten maailmojen läpi, eikä sielun edistymiselle ole lopullista rajaa."
+        },
+        {
+          "id": "bahai-q2-2",
+          "type": "trueFalse",
+          "question": "Henkiset maailmat ovat fyysisiä paikkoja, jotka voidaan paikantaa avaruudessa.",
+          "correctAnswer": "false",
+          "explanation": "Henkiset maailmat eivät ole fyysisiä paikkoja vaan tietoisuuden, tiedon ja jumalallisten ominaisuuksien todellisuuksia, joissa ymmärtäminen perustuu hengelliseen oivallukseen."
+        },
+        {
+          "id": "bahai-q2-3",
+          "type": "multipleChoice",
+          "question": "Mikä määrää sielun aseman seuraavassa maailmassa?",
+          "options": [
+            "Maan päällä kertynyt varallisuus",
+            "Fyysinen kauneus",
+            "Maallisen elämän aikana saavutettu hengellinen kehitys",
+            "Yhteiskunnallinen asema"
+          ],
+          "correctAnswer": "Maallisen elämän aikana saavutettu hengellinen kehitys",
+          "explanation": "Sielun asema seuraavassa maailmassa määräytyy sen maallisen elämän aikana saavuttaman hengellisen kehityksen mukaan."
+        },
+        {
+          "id": "bahai-q2-4",
+          "type": "trueFalse",
+          "question": "Baháʼí-uskossa sielun edistymiselle kuoleman jälkeen on lopullinen raja.",
+          "correctAnswer": "false",
+          "explanation": "Sielun edistymiselle ei ole lopullista rajaa. Se avaa jatkuvasti piileviä henkisiä kykyjään ja syventää ymmärrystään jumalallisista mysteereistä ikuisuuden ajan."
+        },
+        {
+          "id": "bahai-q2-5",
+          "type": "multipleChoice",
+          "question": "Mitä kuoleman jälkeen tapahtuu sielun suhteelle aikaan ja tilaan?",
+          "options": [
+            "Se jäätyy ajassa",
+            "Se karistaa ajan ja tilan rajoitukset",
+            "Se kokee ajan hitaammin",
+            "Se liikkuu ajassa taaksepäin"
+          ],
+          "correctAnswer": "Se karistaa ajan ja tilan rajoitukset",
+          "explanation": "Kuoleman jälkeen sielu luopuu ajan ja tilan rajoituksista, jotka ovat aineellisen maailman ominaisuuksia."
+        },
+        {
+          "id": "bahai-q2-6",
+          "type": "trueFalse",
+          "question": "Kaikki sielut etenevät henkisissä maailmoissa samassa tahdissa.",
+          "correctAnswer": "false",
+          "explanation": "Vaikka matka on loputon, jokainen sielu edistyy omaan tahtiinsa ja oman henkisen valmistautumisensa mukaan."
+        }
+      ]
+    },
+    {
+      "id": "bahai-heaven-hell",
+      "title": "Taivas ja helvetti: Jumalan läheisyyden tai etäisyyden tilat",
+      "order": 3,
+      "content": "Baháʼí-uskossa taivasta ja helvettiä ei ymmärretä kirjaimellisina fyysisinä palkinnon tai rangaistuksen paikkoina, vaan hengellisinä tiloina tai olemisen tiloina, jotka kuvaavat sielun suhdetta Jumalaan. **Taivas (paratiisi)** on Jumalan läheisyyden tila, jota luonnehtivat ilo, hengellinen ymmärrys, valaistuminen ja kukoistus. Tilan kokevat sielut, jotka ovat vaalineet jumalallisia hyveitä maallisen elämänsä aikana, pyrkineet elämään Jumalan tahdon mukaisesti ja ilmentäneet Hänen ominaisuuksiaan. Taivaan ’palkinnot’ ovat siis hengellisiä: jatkuvasti syvenevä tietoisuus Jumalan rakkaudesta, kauneudesta ja viisaudesta sekä sielun synnynnäisten täydellisyyksien jatkuva avautuminen. Se on hengellisen tyytyväisyyden ja edistymisen tila, jossa sielu iloitsee läheisyydestään Luojaansa. Vastaavasti **helvetti (jahannam)** on hengellisen etäisyyden tila Jumalasta, jota luonnehtivat hengellinen puute, suru, tietämättömyys ja etääntyminen jumalallisista ominaisuuksista. Tilan kokevat sielut, jotka ovat maallisessa elämässään laiminlyöneet hengellisten ominaisuuksien kehittämisen ja keskittyneet sen sijaan aineellisiin pyrkimyksiin ja itsekeskeisiin haluihin, kääntyen näin pois Jumalasta. Helvetin ’rangaistus’ ei ole vihaisen Jumalan kohdistama ulkoinen kidutus, vaan sielun kehittymättömästä tilasta johtuva sisäinen kärsimys ja kyvyttömyys havaita ja osallistua niihin hengellisiin todellisuuksiin, jotka muodostavat todellisen onnen. Se on katumusta menetetyistä mahdollisuuksista ja hengellisten puutteiden luonnollinen seuraus. Taivas ja helvetti ovat siis sisäisiä tiloja, joiden alkuperä on tässä maailmassa ja jotka ilmenevät täydemmin seuraavassa. Baháʼí-elämän päämääränä on kulkea asteittain lähemmäs Jumalaa rukouksen, mietiskelyn, ihmiskunnan palvelemisen ja hengellisten lakien noudattamisen kautta. Näin sielu voi jo maan päällä astua ’taivaan’ tilaan ja jatkaa tätä edistymistä loputtomasti henkisissä maailmoissa.",
+      "keyTerms": [
+        "Taivas (paratiisi)",
+        "Helvetti (jahannam)",
+        "Olemisen tilat",
+        "Läheisyys Jumalaan",
+        "Etäisyys Jumalasta",
+        "Hengellinen puute",
+        "Jumalalliset hyveet",
+        "Hengellinen tyytyväisyys"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q3-1",
+          "type": "multipleChoice",
+          "question": "Miten taivas ja helvetti ymmärretään Baháʼí-uskossa?",
+          "options": [
+            "Kirjaimellisina fyysisinä palkinnon tai rangaistuksen paikkoina",
+            "Unen tiloina",
+            "Hengellisinä tiloina tai olemisen tiloina suhteessa Jumalaan",
+            "Väliaikaisina harhakuvina"
+          ],
+          "correctAnswer": "Hengellisinä tiloina tai olemisen tiloina suhteessa Jumalaan",
+          "explanation": "Taivas ja helvetti ymmärretään hengellisinä tiloina tai olemisen tiloina, jotka kuvaavat sielun suhdetta Jumalaan, eivät kirjaimellisina fyysisinä paikkoina."
+        },
+        {
+          "id": "bahai-q3-2",
+          "type": "trueFalse",
+          "question": "Helvetin ’rangaistus’ Baháʼí-uskon mukaan on ensisijaisesti Jumalan kohdistama ulkoinen kidutus.",
+          "correctAnswer": "false",
+          "explanation": "Helvetin rangaistus ei ole vihaisen Jumalan kohdistama ulkoinen kidutus vaan sielun kehittymättömästä tilasta johtuva sisäinen kärsimys ja kyvyttömyys havaita hengellisiä todellisuuksia."
+        },
+        {
+          "id": "bahai-q3-3",
+          "type": "multipleChoice",
+          "question": "Mikä määrittelee ’taivaan’ Baháʼí-uskossa?",
+          "options": [
+            "Kauniissa fyysisessä paikassa oleminen",
+            "Täydellinen lepo ja toimettomuus",
+            "Jumalan läheisyyden tila, jota luonnehtivat ilo ja hengellinen ymmärrys",
+            "Aineellisen varallisuuden kerääminen"
+          ],
+          "correctAnswer": "Jumalan läheisyyden tila, jota luonnehtivat ilo ja hengellinen ymmärrys",
+          "explanation": "Taivas on Jumalan läheisyyden tila, jota luonnehtivat ilo, hengellinen ymmärrys, valaistuminen ja kukoistus."
+        },
+        {
+          "id": "bahai-q3-4",
+          "type": "trueFalse",
+          "question": "Sekä taivas että helvetti ovat sisäisiä tiloja, joiden alkuperä on tässä maailmassa.",
+          "correctAnswer": "true",
+          "explanation": "Sekä taivas että helvetti ovat sisäisiä tiloja, joiden alkuperä on tässä maailmassa ja jotka ilmenevät täydemmin seuraavassa."
+        },
+        {
+          "id": "bahai-q3-5",
+          "type": "multipleChoice",
+          "question": "Mitä helvetin tila (jahannam) Baháʼí-opetuksissa on luonteeltaan?",
+          "options": [
+            "Fyysistä kidutusta ja tulta",
+            "Sielun täydellistä tuhoutumista",
+            "Hengellistä etäisyyttä Jumalasta ja kyvyttömyyttä havaita hengellisiä todellisuuksia",
+            "Ikuista unta"
+          ],
+          "correctAnswer": "Hengellistä etäisyyttä Jumalasta ja kyvyttömyyttä havaita hengellisiä todellisuuksia",
+          "explanation": "Helvetti on hengellisen etäisyyden tila Jumalasta, jota luonnehtivat hengellinen puute ja sielun kyvyttömyys havaita ja osallistua todellisen onnen muodostaviin hengellisiin todellisuuksiin."
+        },
+        {
+          "id": "bahai-q3-6",
+          "type": "trueFalse",
+          "question": "Taivaan ’palkinnot’ Baháʼí-uskossa ovat ensisijaisesti aineellisia nautintoja.",
+          "correctAnswer": "false",
+          "explanation": "Taivaan palkinnot ovat hengellisiä: jatkuvasti syvenevä tietoisuus Jumalan rakkaudesta, kauneudesta ja viisaudesta sekä sielun synnynnäisten täydellisyyksien avautuminen."
+        }
+      ]
+    },
+    {
+      "id": "bahai-prayers-deeds",
+      "title": "Rukousten ja tekojen merkitys vainajille",
+      "order": 4,
+      "content": "Baháʼí-uskossa sielun asema kuoleman jälkeisessä elämässä määräytyy ensisijaisesti sen hengellisen kehityksen mukaan maallisen elämän aikana, mutta elävillä on keinoja auttaa vainajia. Baháʼí-opetukset korostavat syvällisesti **elävien vainajille tarjoamien rukousten** merkitystä. Näiden rukousten uskotaan edistävän merkittävästi vainajan sielun etenemistä henkisissä maailmoissa. Ne eivät ole tarkoitettuja muuttamaan Jumalan päätöstä tai nostamaan sielua pois ’helvetillisestä’ tilasta, vaan ne toimivat katalysaattorina: ne antavat henkistä energiaa ja valoa, joka mahdollistaa sielun jatkaa nousevaa matkaansa helpommin ja iloisemmin. Tällaiset rukoukset ovat rakkauden, muistamisen ja jatkuvan hengellisen yhteyden ilmaisua. Uskon keskeiset hahmot, Baháʼu’lláh ja ’Abdu’l-Bahá, ilmoittivat erityisiä rukouksia vainajille ja korostivat niiden voimaa ja tehokkuutta. Lisäksi maallisen elämän aikana vaalitut hyveet ja hyvät teot ovat hengellisiä ’työkaluja’ tai kykyjä, jotka sielu vie mukanaan seuraavaan maailmaan. Ne eivät ole pelkkiä eettisiä ohjeita vaan luontaisia hengellisiä ominaisuuksia, kuten rakkautta, viisautta, myötätuntoa, oikeudenmukaisuutta ja vilpittömyyttä, jotka ovat ratkaisevia sielun etenemiselle ja kukoistukselle puhtaasti henkisessä maailmassa. Ne antavat sielulle mahdollisuuden ymmärtää hengellisiä todellisuuksia, kokea syvää iloa ja lähestyä Jumalaa yhä enemmän. Päinvastoin hengelliset puutteet tai käsittelemättömät kielteiset piirteet maallisesta elämästä voivat toimia esteinä, jotka tekevät sielun matkasta haastavamman, kunnes puutteet voitetaan Jumalan armon ja sielun omien ponnistelujen kautta. Baháʼí-uskon painotus oikeamielisestä elämästä, epäitsekkäästä palvelusta ja jatkuvasta hengellisestä kasvusta tässä elämässä liittyy siis suoraan sielun kykyyn selviytyä ja menestyä henkisissä maailmoissa kuoleman jälkeen, ja elävien lempeät rukoukset tarjoavat siihen lisätukea.",
+      "keyTerms": [
+        "Rukoukset vainajille",
+        "Hengellinen eteneminen",
+        "Baháʼu’lláh",
+        "’Abdu’l-Bahá",
+        "Hengelliset työkalut",
+        "Jumalan armo",
+        "Epäitsekäs palvelus",
+        "Hengellinen kasvu"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q4-1",
+          "type": "multipleChoice",
+          "question": "Mikä merkitys elävien vainajille tarjoamilla rukouksilla on Baháʼí-uskossa?",
+          "options": [
+            "Ne voivat muuttaa Jumalan päätöksen sielun suhteen",
+            "Niiden uskotaan edistävän merkittävästi sielun hengellistä etenemistä",
+            "Ne ovat pelkästään symbolisia eikä niillä ole todellista vaikutusta",
+            "Ne määräävät sielun lopullisen kohtalon"
+          ],
+          "correctAnswer": "Niiden uskotaan edistävän merkittävästi sielun hengellistä etenemistä",
+          "explanation": "Elävien rukousten uskotaan edistävän merkittävästi vainajan sielun etenemistä henkisissä maailmoissa tuomalla henkistä energiaa ja valoa."
+        },
+        {
+          "id": "bahai-q4-2",
+          "type": "trueFalse",
+          "question": "Maallisen elämän hengellisillä puutteilla ei ole vaikutusta sielun matkaan kuoleman jälkeen.",
+          "correctAnswer": "false",
+          "explanation": "Hengelliset puutteet tai käsittelemättömät kielteiset piirteet voivat toimia esteinä, jotka tekevät sielun matkasta haastavamman, kunnes puutteet voitetaan."
+        },
+        {
+          "id": "bahai-q4-3",
+          "type": "multipleChoice",
+          "question": "Mitä tässä elämässä vaalitut hyveet ja hyvät teot ovat sielulle seuraavassa maailmassa?",
+          "options": [
+            "Ohimeneviä häiriötekijöitä",
+            "Aineellisia omaisuuksia",
+            "Hengellisiä ’työkaluja’ tai kykyjä edistymiseen",
+            "Muistin tehostajia"
+          ],
+          "correctAnswer": "Hengellisiä ’työkaluja’ tai kykyjä edistymiseen",
+          "explanation": "Hyveet ja hyvät teot ovat hengellisiä ’työkaluja’ tai kykyjä, jotka sielu vie mukanaan seuraavaan maailmaan ja jotka ovat ratkaisevia sen edistymiselle."
+        },
+        {
+          "id": "bahai-q4-4",
+          "type": "trueFalse",
+          "question": "Vainajille tarkoitettujen rukousten tarkoitus on muuttaa Jumalan päätös tai vetää sielu ulos helvetistä.",
+          "correctAnswer": "false",
+          "explanation": "Rukoukset eivät ole tarkoitettu muuttamaan Jumalan päätöstä tai nostamaan sielua pois helvetillisestä tilasta, vaan ne toimivat katalysaattorina, joka auttaa sielua jatkamaan nousevaa matkaansa."
+        },
+        {
+          "id": "bahai-q4-5",
+          "type": "multipleChoice",
+          "question": "Mitkä hengelliset ominaisuudet mainitaan ratkaisevina sielun edistymiselle kuoleman jälkeen?",
+          "options": [
+            "Fyysinen voima ja kauneus",
+            "Rakkaus, viisaus, myötätunto, oikeudenmukaisuus ja vilpittömyys",
+            "Varallisuus ja yhteiskunnalliset suhteet",
+            "Pelkästään älyllinen tieto"
+          ],
+          "correctAnswer": "Rakkaus, viisaus, myötätunto, oikeudenmukaisuus ja vilpittömyys",
+          "explanation": "Nämä luontaiset hengelliset ominaisuudet antavat sielulle mahdollisuuden ymmärtää hengellisiä todellisuuksia, kokea syvää iloa ja lähestyä Jumalaa yhä enemmän."
+        },
+        {
+          "id": "bahai-q4-6",
+          "type": "trueFalse",
+          "question": "Baháʼu’lláh ja ’Abdu’l-Bahá ilmoittivat erityisiä rukouksia vainajille.",
+          "correctAnswer": "true",
+          "explanation": "Baháʼu’lláh ja ’Abdu’l-Bahá, uskon keskeiset hahmot, ilmoittivat erityisiä rukouksia vainajille ja korostivat niiden voimaa ja tehokkuutta."
+        }
+      ]
+    },
+    {
+      "id": "bahai-interconnectedness",
+      "title": "Maailmojen yhteenkuuluvuus ja Jumalan ilmentymät",
+      "order": 5,
+      "content": "Baháʼí-usko korostaa syvää yhteenkuuluvuutta kaikkien maailmojen välillä: aineellisen, inhimillisen ja hengellisen. Ne eivät ole erillisiä, eristettyjä todellisuuksia vaan saman yhtenäisen todellisuuden eri ulottuvuuksia, jotka kaikki lähtevät yhdestä ainoasta jumalallisesta lähteestä. Hengelliset maailmat, joissa sielu etenee kuoleman jälkeen, ovat läheisesti yhteydessä maalliseen olemassaoloomme. Tämä yhteys säilyy ensisijaisesti Jumalan tahdon ja ominaisuuksien jatkuvan ilmoittamisen kautta Hänen valituilla lähettiläillään, joita kutsutaan **Jumalan ilmentymiksi**. Baháʼu’lláh, Báb, Jeesus Kristus, Mooses, Muhammed, Zarathustra, Buddha, Krishna ja muut hahmot nähdään täydellisinä peileinä, jotka heijastavat Jumalan valoa ihmisten maailmaan. Heidän opetuksensa ja esimerkkinsä tarjoavat hengelliset lait, periaatteet ja ohjauksen, joita sielut tarvitsevat hyveiden kehittämiseen, jotka takaavat niiden edistymisen tässä elämässä ja seuraavassa. Jumalan ilmentymät toimivat siltana ihmisen ja jumalallisten todellisuuksien välillä, ja ne mahdollistavat ihmiskunnan ymmärtää Jumalan tarkoituksen ja vaalia hengellisiä kykyjä, jotka ovat välttämättömiä edistymiselle kuoleman jälkeen. Niiden vaikutus ei rajoitu fyysiseen tasoon. Niiden hengellinen todellisuus ylittää kuoleman ja jatkaa ohjaamista ja innoittamista sieluille henkisissä maailmoissa. Opetustensa kautta sielut kuoleman jälkeen ymmärtävät syvemmin kohtaamiaan mysteereitä ja saavat voimaa jatkaa matkaansa kohti Jumalaa. Siksi sielun hengellinen perusta, joka rakennetaan tässä maailmassa Jumalan ilmentymien opetuksiin sitoutumalla, vaikuttaa suoraan sen kykyyn iloita ja ymmärtää henkisissä maailmoissa. Baháʼí-käsitys kuoleman jälkeisestä elämästä on siis dynaamisen, jatkuvan vuorovaikutuksen näkemys laajassa, yhteenkuuluvassa henkisessä kosmoksessa, jota Jumalan rajaton rakkaus ja viisaus ohjaavat ja ylläpitävät iankaikkisesti, ilmoitettuna Hänen jumalallisten kasvattajiensa kautta.",
+      "keyTerms": [
+        "Maailmojen yhteenkuuluvuus",
+        "Jumalan ilmentymät",
+        "Jumalallinen lähde",
+        "Baháʼu’lláh",
+        "Hengelliset lait",
+        "Hengelliset kyvyt",
+        "Jumalalliset kasvattajat",
+        "Yhtenäinen todellisuus"
+      ],
+      "xpReward": 120,
+      "questions": [
+        {
+          "id": "bahai-q5-1",
+          "type": "multipleChoice",
+          "question": "Keitä ovat Baháʼí-uskon ’Jumalan ilmentymät’?",
+          "options": [
+            "Vain Baháʼu’lláh",
+            "Tavallisia ihmisiä, joilla on hengellistä näkemystä",
+            "Jumalallisia lähettiläitä, jotka heijastavat täydellisesti Jumalan valoa ja ohjaavat ihmiskuntaa",
+            "Enkeleitä, jotka avustavat sieluja kuoleman jälkeen"
+          ],
+          "correctAnswer": "Jumalallisia lähettiläitä, jotka heijastavat täydellisesti Jumalan valoa ja ohjaavat ihmiskuntaa",
+          "explanation": "Jumalan ilmentymät ovat jumalallisia lähettiläitä, jotka heijastavat täydellisesti Jumalan valoa ja ohjaavat ihmiskuntaa, kuten Baháʼu’lláh, Báb, Jeesus Kristus, Mooses ja muut."
+        },
+        {
+          "id": "bahai-q5-2",
+          "type": "trueFalse",
+          "question": "Henkiset maailmat ovat täysin erillisiä ja eristettyjä aineellisesta maailmasta.",
+          "correctAnswer": "false",
+          "explanation": "Baháʼí-usko korostaa syvää yhteenkuuluvuutta aineellisen, inhimillisen ja hengellisen maailman välillä, jotka ovat saman yhtenäisen todellisuuden ulottuvuuksia."
+        },
+        {
+          "id": "bahai-q5-3",
+          "type": "multipleChoice",
+          "question": "Mikä on Jumalan ilmentymien pääasiallinen rooli suhteessa kuoleman jälkeiseen elämään?",
+          "options": [
+            "Tuomita sielut kuoleman jälkeen",
+            "Tarjota hengelliset lait ja ohjauksen, jotta sielut voivat edistyä tässä ja seuraavassa elämässä",
+            "Kuljettaa sielut fyysisesti taivaaseen",
+            "Luoda uusia henkisiä maailmoja"
+          ],
+          "correctAnswer": "Tarjota hengelliset lait ja ohjauksen, jotta sielut voivat edistyä tässä ja seuraavassa elämässä",
+          "explanation": "Heidän opetuksensa ja esimerkkinsä tarjoavat hengelliset lait, periaatteet ja ohjauksen, joita sielut tarvitsevat hyveiden kehittämiseen ja edistymiseen tässä ja seuraavassa elämässä."
+        },
+        {
+          "id": "bahai-q5-4",
+          "type": "trueFalse",
+          "question": "Jumalan ilmentymien vaikutus rajoittuu fyysiselle tasolle ja päättyy heidän kuolemaansa.",
+          "correctAnswer": "false",
+          "explanation": "Heidän vaikutuksensa ei rajoitu fyysiselle tasolle, vaan heidän hengellinen todellisuutensa ylittää kuoleman ja jatkaa sielujen ohjaamista henkisissä maailmoissa."
+        },
+        {
+          "id": "bahai-q5-5",
+          "type": "multipleChoice",
+          "question": "Mitkä uskonnolliset hahmot mainitaan esimerkkeinä Jumalan ilmentymistä?",
+          "options": [
+            "Vain Baháʼu’lláh ja Báb",
+            "Pyhimykset ja mystikot eri perinteistä",
+            "Baháʼu’lláh, Báb, Jeesus, Mooses, Muhammed, Zarathustra, Buddha ja Krishna",
+            "Poliittiset ja yhteiskunnalliset uudistajat"
+          ],
+          "correctAnswer": "Baháʼu’lláh, Báb, Jeesus, Mooses, Muhammed, Zarathustra, Buddha ja Krishna",
+          "explanation": "Hahmot kuten Baháʼu’lláh, Báb, Jeesus Kristus, Mooses, Muhammed, Zarathustra, Buddha, Krishna ja muut nähdään täydellisinä peileinä, jotka heijastavat Jumalan valoa ihmisten maailmaan."
+        },
+        {
+          "id": "bahai-q5-6",
+          "type": "trueFalse",
+          "question": "Baháʼí-käsitys kuoleman jälkeisestä elämästä kuvaa staattista, muuttumatonta hengellistä olemassaoloa.",
+          "correctAnswer": "false",
+          "explanation": "Baháʼí-käsitys kuoleman jälkeisestä elämästä on dynaamisen, jatkuvan vuorovaikutuksen näkemys laajassa, yhteenkuuluvassa henkisessä kosmoksessa."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "bahai-mastery",
+    "title": "Baháʼí-uskon mestaruuskoe",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "bahai-mt-q1",
+        "type": "multipleChoice",
+        "question": "Miten Baháʼí-usko pääasiassa näkee kuoleman?",
+        "options": [
+          "Olemassaolon loppuna",
+          "Syntien rangaistuksena",
+          "Syntymänä suurempaan olemassaoloon",
+          "Syvänä unena"
+        ],
+        "correctAnswer": "Syntymänä suurempaan olemassaoloon",
+        "explanation": "Baháʼí-usko näkee kuoleman syntymänä suurempaan ja ikuiseen olemassaoloon, sielun vapautumisena fyysisen ruumiin rajoituksista."
+      },
+      {
+        "id": "bahai-mt-q2",
+        "type": "trueFalse",
+        "question": "Maallista elämää pidetään Baháʼí-uskossa rangaistuksen aikana.",
+        "correctAnswer": "false",
+        "explanation": "Maallista elämää verrataan kohtuun, joka on sielun välttämätön valmistumisen ja kehittymisen jakso ennen siirtymistä seuraavaan maailmaan."
+      },
+      {
+        "id": "bahai-mt-q3",
+        "type": "multipleChoice",
+        "question": "Millainen sielun matka kuoleman jälkeen on Baháʼí-opetusten mukaan?",
+        "options": [
+          "Muuttumaton päämäärä",
+          "Loputon eteneminen henkisten maailmojen läpi",
+          "Paluu olemattomuuteen",
+          "Jälleensyntyminen toiseen fyysiseen ruumiiseen"
+        ],
+        "correctAnswer": "Loputon eteneminen henkisten maailmojen läpi",
+        "explanation": "Baháʼí-opetukset kuvaavat kuoleman jälkeistä elämää loputtomana etenemisenä henkisten maailmojen läpi, sillä sielun edistymiselle ei ole ylintä rajaa."
+      },
+      {
+        "id": "bahai-mt-q4",
+        "type": "matching",
+        "question": "Yhdistä Baháʼí-uskon käsite sen kuvaukseen:",
+        "pairs": [
+          {
+            "left": "Taivas",
+            "right": "Jumalan läheisyyden tila"
+          },
+          {
+            "left": "Helvetti",
+            "right": "Jumalasta etäisyyden tila"
+          },
+          {
+            "left": "Hengelliset ominaisuudet",
+            "right": "Työkaluja edistymiseen seuraavassa maailmassa"
+          },
+          {
+            "left": "Jumalan ilmentymät",
+            "right": "Jumalallisia lähettiläitä, jotka heijastavat Jumalan valoa"
+          }
+        ],
+        "correctAnswer": [
+          "Taivas",
+          "Jumalan läheisyyden tila",
+          "Helvetti",
+          "Jumalasta etäisyyden tila",
+          "Hengelliset ominaisuudet",
+          "Työkaluja edistymiseen seuraavassa maailmassa",
+          "Jumalan ilmentymät",
+          "Jumalallisia lähettiläitä, jotka heijastavat Jumalan valoa"
+        ],
+        "explanation": "Nämä ovat Baháʼí-uskon kuoleman jälkeisen elämän keskeisiä käsitteitä."
+      },
+      {
+        "id": "bahai-mt-q5",
+        "type": "multipleChoice",
+        "question": "Miten taivas ja helvetti ymmärretään Baháʼí-uskossa?",
+        "options": [
+          "Kirjaimellisina fyysisinä palkinnon tai rangaistuksen paikkoina",
+          "Unen tiloina",
+          "Hengellisinä tiloina tai olemisen tiloina suhteessa Jumalaan",
+          "Väliaikaisina harhakuvina"
+        ],
+        "correctAnswer": "Hengellisinä tiloina tai olemisen tiloina suhteessa Jumalaan",
+        "explanation": "Taivas ja helvetti ymmärretään hengellisinä tiloina tai olemisen tiloina, jotka kuvaavat sielun suhdetta Jumalaan, eivät kirjaimellisina fyysisinä paikkoina."
+      },
+      {
+        "id": "bahai-mt-q6",
+        "type": "trueFalse",
+        "question": "Helvetin ’rangaistus’ Baháʼí-uskon mukaan on ensisijaisesti Jumalan kohdistama ulkoinen kidutus.",
+        "correctAnswer": "false",
+        "explanation": "Helvetin rangaistus on sielun kehittymättömästä tilasta johtuva sisäinen kärsimys eikä vihaisen Jumalan kohdistama ulkoinen kidutus."
+      },
+      {
+        "id": "bahai-mt-q7",
+        "type": "multipleChoice",
+        "question": "Mikä merkitys elävien vainajille tarjoamilla rukouksilla on Baháʼí-uskossa?",
+        "options": [
+          "Ne voivat muuttaa Jumalan päätöksen sielun suhteen",
+          "Niiden uskotaan edistävän merkittävästi sielun hengellistä etenemistä",
+          "Ne ovat pelkästään symbolisia eikä niillä ole todellista vaikutusta",
+          "Ne määräävät sielun lopullisen kohtalon"
+        ],
+        "correctAnswer": "Niiden uskotaan edistävän merkittävästi sielun hengellistä etenemistä",
+        "explanation": "Elävien rukousten uskotaan edistävän merkittävästi vainajan sielun etenemistä henkisissä maailmoissa."
+      },
+      {
+        "id": "bahai-mt-q8",
+        "type": "multipleChoice",
+        "question": "Keitä ovat Baháʼí-uskon ’Jumalan ilmentymät’?",
+        "options": [
+          "Vain Baháʼu’lláh",
+          "Tavallisia ihmisiä, joilla on hengellistä näkemystä",
+          "Jumalallisia lähettiläitä, jotka heijastavat täydellisesti Jumalan valoa ja ohjaavat ihmiskuntaa",
+          "Enkeleitä, jotka avustavat sieluja kuoleman jälkeen"
+        ],
+        "correctAnswer": "Jumalallisia lähettiläitä, jotka heijastavat täydellisesti Jumalan valoa ja ohjaavat ihmiskuntaa",
+        "explanation": "Jumalan ilmentymät ovat jumalallisia lähettiläitä, jotka heijastavat täydellisesti Jumalan valoa, kuten Baháʼu’lláh, Báb, Jeesus Kristus, Mooses ja muut."
+      },
+      {
+        "id": "bahai-mt-q9",
+        "type": "trueFalse",
+        "question": "Henkiset maailmat ovat täysin erillisiä ja eristettyjä aineellisesta maailmasta.",
+        "correctAnswer": "false",
+        "explanation": "Baháʼí-usko korostaa syvää yhteenkuuluvuutta kaikkien maailmojen välillä, saman yhtenäisen todellisuuden eri ulottuvuuksina."
+      },
+      {
+        "id": "bahai-mt-q10",
+        "type": "multipleChoice",
+        "question": "Mikä on Jumalan ilmentymien pääasiallinen rooli suhteessa kuoleman jälkeiseen elämään?",
+        "options": [
+          "Tuomita sielut kuoleman jälkeen",
+          "Tarjota hengelliset lait ja ohjauksen, jotta sielut voivat edistyä tässä ja seuraavassa elämässä",
+          "Kuljettaa sielut fyysisesti taivaaseen",
+          "Luoda uusia henkisiä maailmoja"
+        ],
+        "correctAnswer": "Tarjota hengelliset lait ja ohjauksen, jotta sielut voivat edistyä tässä ja seuraavassa elämässä",
+        "explanation": "Heidän opetuksensa ja esimerkkinsä tarjoavat hengelliset lait, periaatteet ja ohjauksen, joita sielut tarvitsevat hyveiden kehittämiseen."
+      }
+    ]
+  }
+}

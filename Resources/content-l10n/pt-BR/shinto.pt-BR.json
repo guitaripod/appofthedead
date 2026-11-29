@@ -1,0 +1,451 @@
+{
+  "id": "shinto",
+  "name": "Xintoísmo",
+  "description": "Explore a percepção xintoísta da morte como impureza e transformação, desde a jornada a Yomi-no-kuni até a purificação do espírito em um kami protetor e a conexão contínua com os espíritos ancestrais.",
+  "icon": "torii_gate",
+  "color": "#8B0000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "shinto-intro",
+      "title": "Xintoísmo: a transformação em kami e o kegare",
+      "order": 1,
+      "content": "O xintoísmo vê a morte como a máxima impureza (“kegare”) e, ao mesmo tempo, reconhece nela uma transformação que faz do falecido um kami protetor. Esse paradoxo define a abordagem japonesa da mortalidade. Na morte, o “tamashii” (alma/espírito) se separa do corpo e começa sua transformação em kami, um processo que exige tempo e ritos adequados. O conceito de “kegare” vai além da morte e inclui diversas formas de impureza ou contaminação, tanto físicas quanto espirituais. Essas impurezas perturbam a harmonia entre os seres humanos e os kami, e precisam ser purificadas por meio de rituais para restaurar o equilíbrio e o bem-estar. É por isso que a morte, como fonte extrema de kegare, exige rituais específicos para conter sua influência perturbadora.",
+      "keyTerms": [
+        "Kami",
+        "Kegare (impureza)",
+        "Tamashii (alma/espírito)",
+        "Onryō",
+        "Yomi-no-kuni",
+        "Rituais de purificação"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q1-1",
+          "type": "multipleChoice",
+          "question": "Como o xintoísmo vê principalmente a morte?",
+          "options": [
+            "Como um reencontro alegre",
+            "Como a máxima impureza e transformação",
+            "Como um castigo pelos pecados",
+            "Como um fim completo da existência"
+          ],
+          "correctAnswer": "Como a máxima impureza e transformação",
+          "explanation": "O xintoísmo percebe a morte como a máxima impureza (kegare) e, ao mesmo tempo, como a transformação do falecido em um kami protetor."
+        },
+        {
+          "id": "shinto-q1-2",
+          "type": "trueFalse",
+          "question": "A transformação do tamashii em kami é instantânea no momento da morte.",
+          "correctAnswer": "false",
+          "explanation": "No momento da morte, ele se separa por completo e começa sua transformação em kami, embora esse processo leve tempo e exija rituais adequados."
+        },
+        {
+          "id": "shinto-q1-3",
+          "type": "multipleChoice",
+          "question": "O que é o “kegare” no xintoísmo?",
+          "options": [
+            "Uma forma de bênção",
+            "Um tipo de oferenda",
+            "Impureza ou contaminação",
+            "Um espírito divino"
+          ],
+          "correctAnswer": "Impureza ou contaminação",
+          "explanation": "O conceito de “kegare” vai além da morte e inclui diversas formas de impureza ou contaminação, tanto físicas quanto espirituais."
+        },
+        {
+          "id": "shinto-q1-4",
+          "type": "trueFalse",
+          "question": "Os rituais de purificação são importantes no xintoísmo para tratar o kegare.",
+          "correctAnswer": "true",
+          "explanation": "Essas impurezas perturbam a harmonia entre os seres humanos e os kami, e precisam ser purificadas por meio de rituais para restaurar o equilíbrio e o bem-estar."
+        },
+        {
+          "id": "shinto-q1-5",
+          "type": "multipleChoice",
+          "question": "O que é o “tamashii” no xintoísmo?",
+          "options": [
+            "O corpo físico",
+            "A alma/espírito",
+            "Um tipo de ritual",
+            "Uma entidade maligna"
+          ],
+          "correctAnswer": "A alma/espírito",
+          "explanation": "Na morte, o “tamashii” (alma/espírito) se separa do corpo e começa sua transformação em kami."
+        },
+        {
+          "id": "shinto-q1-6",
+          "type": "trueFalse",
+          "question": "A morte é considerada uma forma menor de kegare no xintoísmo.",
+          "correctAnswer": "false",
+          "explanation": "Por isso, a morte, como fonte extrema de kegare, exige rituais específicos para conter sua influência perturbadora."
+        }
+      ]
+    },
+    {
+      "id": "shinto-souls-onryo",
+      "title": "Almas múltiplas e onryō: o manejo dos espíritos vingativos",
+      "order": 2,
+      "content": "A crença xintoísta tradicional sustenta que cada pessoa possui múltiplas almas: o “aramitama” (espírito bruto) e o “nigimitama” (espírito gentil). Sem os ritos adequados, o aramitama pode se tornar um “onryō” vingativo, que assombra os vivos e causa calamidades como desastres naturais, doenças ou agitação social. Isso enfatiza a importância das ações humanas na condição do espírito dos mortos. Cerimônias adequadas, incluindo ritos fúnebres elaborados, rituais de purificação e oferendas contínuas nos altares ancestrais, são cruciais para pacificar o aramitama, permitindo que o nigimitama surja como um ancestral protetor. A distinção entre esses aspectos da alma evidencia uma relação dinâmica entre os vivos e os mortos, em que o bem-estar da comunidade depende do trato respeitoso com os espíritos ancestrais. Se um onryō se manifesta, sacerdotes xintoístas podem realizar ritos específicos de exorcismo para apaziguá-lo ou afastá-lo.",
+      "keyTerms": [
+        "Aramitama (espírito bruto)",
+        "Nigimitama (espírito gentil)",
+        "Onryō (espírito vingativo)",
+        "Ancestral protetor",
+        "Ritos fúnebres",
+        "Altares ancestrais",
+        "Ritos de exorcismo"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q2-1",
+          "type": "multipleChoice",
+          "question": "Qual espírito pode se tornar um “onryō” vingativo sem os ritos adequados?",
+          "options": [
+            "Nigimitama",
+            "Tamashii",
+            "Aramitama",
+            "Kami"
+          ],
+          "correctAnswer": "Aramitama",
+          "explanation": "Sem os ritos adequados, o aramitama pode se tornar um onryō vingativo, que assombra os vivos."
+        },
+        {
+          "id": "shinto-q2-2",
+          "type": "trueFalse",
+          "question": "O nigimitama é o espírito bruto que precisa ser pacificado.",
+          "correctAnswer": "false",
+          "explanation": "O aramitama é o espírito bruto que, sem os ritos adequados, pode se tornar um onryō vingativo. O nigimitama surge como um ancestral protetor."
+        },
+        {
+          "id": "shinto-q2-3",
+          "type": "multipleChoice",
+          "question": "Qual é a consequência de um onryō não pacificado?",
+          "options": [
+            "Traz boa sorte",
+            "Causa calamidades e assombra os vivos",
+            "Torna-se um espírito guardião",
+            "Reencarna imediatamente"
+          ],
+          "correctAnswer": "Causa calamidades e assombra os vivos",
+          "explanation": "Sem os ritos adequados, o aramitama pode se tornar um onryō vingativo, que assombra os vivos e causa calamidades como desastres naturais, doenças ou agitação social."
+        },
+        {
+          "id": "shinto-q2-4",
+          "type": "trueFalse",
+          "question": "O xintoísmo enfatiza que as ações humanas não têm influência sobre o estado dos espíritos dos mortos.",
+          "correctAnswer": "false",
+          "explanation": "Isso enfatiza a importância das ações humanas na condição do espírito dos mortos."
+        },
+        {
+          "id": "shinto-q2-5",
+          "type": "multipleChoice",
+          "question": "O que permite que o nigimitama surja como um ancestral protetor?",
+          "options": [
+            "A decadência natural com o tempo",
+            "A própria vontade do espírito",
+            "Cerimônias adequadas e oferendas contínuas",
+            "Um decreto do governo"
+          ],
+          "correctAnswer": "Cerimônias adequadas e oferendas contínuas",
+          "explanation": "Cerimônias adequadas, incluindo ritos fúnebres elaborados, rituais de purificação e oferendas contínuas nos altares ancestrais, são cruciais para pacificar o aramitama, permitindo que o nigimitama surja como um ancestral protetor."
+        },
+        {
+          "id": "shinto-q2-6",
+          "type": "trueFalse",
+          "question": "Se um onryō se manifesta, nada pode ser feito para lidar com ele.",
+          "correctAnswer": "false",
+          "explanation": "Se um onryō se manifesta, sacerdotes xintoístas podem realizar ritos específicos de exorcismo para apaziguá-lo ou afastá-lo."
+        }
+      ]
+    },
+    {
+      "id": "shinto-yomi-no-kuni",
+      "title": "Yomi-no-kuni: o sombrio mundo inferior",
+      "order": 3,
+      "content": "Após a morte, os recém-falecidos costumam viajar para “Yomi-no-kuni”, um mundo inferior e sombrio. Descrito em antigos mitos japoneses como o Kojiki, Yomi é um lugar desolado, contaminado e em decomposição, frequentemente associado às trevas e à impureza. Não é um lugar de castigo no sentido ocidental de tormento eterno, mas um reino de contaminação ritual, do qual se deve retornar purificado. Os vivos são advertidos contra se aventurar em Yomi por causa de sua natureza contaminadora, como exemplifica o mito de Izanagi, que tentou resgatar Izanami de Yomi e terminou sendo submetido à purificação ritual ao retornar ao mundo dos vivos. A jornada até Yomi e a permanência ali fazem parte do processo pelo qual um “tamashii” gradualmente se livra de suas impurezas terrenas e se transforma em um espírito ancestral purificado ou em um kami, tomando por fim seu lugar entre os espíritos ancestrais coletivos.",
+      "keyTerms": [
+        "Yomi-no-kuni (mundo inferior)",
+        "Kojiki (texto antigo)",
+        "Desolado/contaminado",
+        "Contaminação ritual",
+        "Izanagi",
+        "Izanami",
+        "Espírito ancestral"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q3-1",
+          "type": "multipleChoice",
+          "question": "Para onde costumam viajar os recém-falecidos na crença xintoísta?",
+          "options": [
+            "Takamagahara",
+            "Tokoyo-no-kuni",
+            "Yomi-no-kuni",
+            "Ne-no-kuni"
+          ],
+          "correctAnswer": "Yomi-no-kuni",
+          "explanation": "Os recém-falecidos viajam para Yomi-no-kuni, o sombrio mundo inferior."
+        },
+        {
+          "id": "shinto-q3-2",
+          "type": "trueFalse",
+          "question": "Yomi-no-kuni é descrito como um lugar de beleza vibrante e alegria.",
+          "correctAnswer": "false",
+          "explanation": "Yomi é um lugar desolado, contaminado e em decomposição, frequentemente associado às trevas e à impureza."
+        },
+        {
+          "id": "shinto-q3-3",
+          "type": "multipleChoice",
+          "question": "Qual é a característica principal de Yomi-no-kuni em seu efeito sobre os espíritos?",
+          "options": [
+            "Oferece bem-aventurança eterna",
+            "Purifica os espíritos instantaneamente",
+            "É um reino de contaminação ritual",
+            "Oferece a reencarnação"
+          ],
+          "correctAnswer": "É um reino de contaminação ritual",
+          "explanation": "Não é um lugar de castigo no sentido ocidental de tormento eterno, mas um reino de contaminação ritual, do qual se deve retornar purificado."
+        },
+        {
+          "id": "shinto-q3-4",
+          "type": "trueFalse",
+          "question": "O mito de Izanagi e Izanami ilustra a natureza positiva e atraente de Yomi-no-kuni.",
+          "correctAnswer": "false",
+          "explanation": "Os vivos são advertidos contra se aventurar em Yomi por causa de sua natureza contaminadora, como exemplifica o mito de Izanagi, que tentou resgatar Izanami de Yomi e terminou sendo submetido à purificação ritual ao retornar ao mundo dos vivos."
+        },
+        {
+          "id": "shinto-q3-5",
+          "type": "multipleChoice",
+          "question": "Em que texto antigo Yomi-no-kuni é descrito?",
+          "options": [
+            "O Conto de Genji",
+            "O Kojiki",
+            "Somente o Nihon Shoki",
+            "O Livro do Chá"
+          ],
+          "correctAnswer": "O Kojiki",
+          "explanation": "Descrito em antigos mitos japoneses como o Kojiki, Yomi é um lugar desolado, contaminado e em decomposição."
+        },
+        {
+          "id": "shinto-q3-6",
+          "type": "trueFalse",
+          "question": "A jornada até Yomi faz parte da transformação eventual do espírito em kami.",
+          "correctAnswer": "true",
+          "explanation": "A jornada até Yomi e a permanência ali fazem parte do processo pelo qual um “tamashii” gradualmente se livra de suas impurezas terrenas e se transforma em um espírito ancestral purificado ou em um kami."
+        }
+      ]
+    },
+    {
+      "id": "shinto-ancestor-worship-obon",
+      "title": "Ancestrais como kami e o festival Obon",
+      "order": 4,
+      "content": "No xintoísmo, os espíritos ancestrais não são apenas lembrados; são ativamente venerados e podem se tornar “kami”, espíritos divinos que continuam a influenciar a vida de seus descendentes. Os santuários domésticos (“kamidana”) são centrais nessa prática, servindo como pontos de convergência para oferendas e orações diárias, o que reforça a conexão contínua entre os vivos e os mortos. A transformação de um falecido em um kami ancestral honrado ocorre tipicamente ao longo de várias gerações, por meio de ritos fúnebres constantes e de veneração, o que significa sua purificação e sua elevação a um status sagrado. Essa relação contínua garante que os ancestrais ofereçam proteção, orientação e bênçãos às suas famílias vivas. O festival anual Obon (geralmente em agosto) é um evento significativo em que as famílias japonesas recebem de volta, em suas casas, os espíritos de seus antepassados. Lanternas são acesas para guiar os espíritos, preparam-se alimentos especiais e as reuniões familiares reforçam os laços comunitários. Esse festival destaca o aspecto alegre da veneração dos ancestrais e a crença na presença duradoura e na influência benevolente dos falecidos.",
+      "keyTerms": [
+        "Kami ancestral",
+        "Kamidana (santuários domésticos)",
+        "Oferendas/orações",
+        "Festival Obon",
+        "Presença duradoura",
+        "Influência benevolente",
+        "Transformação em kami"
+      ],
+      "xpReward": 150,
+      "questions": [
+        {
+          "id": "shinto-q4-1",
+          "type": "multipleChoice",
+          "question": "O que são os “kamidana” no xintoísmo?",
+          "options": [
+            "Montanhas sagradas",
+            "Santuários domésticos para os espíritos ancestrais",
+            "Tipos de rituais de purificação",
+            "Espíritos vingativos"
+          ],
+          "correctAnswer": "Santuários domésticos para os espíritos ancestrais",
+          "explanation": "Os santuários domésticos (“kamidana”) são centrais nessa prática, servindo como pontos de convergência para oferendas e orações diárias."
+        },
+        {
+          "id": "shinto-q4-2",
+          "type": "trueFalse",
+          "question": "Acredita-se que os espíritos ancestrais no xintoísmo não tenham influência sobre os vivos.",
+          "correctAnswer": "false",
+          "explanation": "Os espíritos ancestrais são ativamente venerados e podem se tornar “kami”, espíritos divinos que continuam a influenciar a vida de seus descendentes."
+        },
+        {
+          "id": "shinto-q4-3",
+          "type": "multipleChoice",
+          "question": "Qual é a finalidade principal do festival Obon?",
+          "options": [
+            "Afastar espíritos malignos",
+            "Celebrar as novas colheitas",
+            "Receber de volta em casa os espíritos dos ancestrais",
+            "Realizar ritos de exorcismo"
+          ],
+          "correctAnswer": "Receber de volta em casa os espíritos dos ancestrais",
+          "explanation": "O festival anual Obon é um evento significativo em que as famílias japonesas recebem de volta, em suas casas, os espíritos de seus antepassados."
+        },
+        {
+          "id": "shinto-q4-4",
+          "type": "trueFalse",
+          "question": "A transformação em kami ancestral acontece instantaneamente após a morte.",
+          "correctAnswer": "false",
+          "explanation": "A transformação de um falecido em um kami ancestral honrado ocorre tipicamente ao longo de várias gerações, por meio de ritos fúnebres constantes e de veneração."
+        },
+        {
+          "id": "shinto-q4-5",
+          "type": "multipleChoice",
+          "question": "Durante o Obon, o que é usado para guiar os espíritos?",
+          "options": [
+            "Sinos e tambores",
+            "Lanternas",
+            "Textos sagrados",
+            "Pétalas de flores"
+          ],
+          "correctAnswer": "Lanternas",
+          "explanation": "Lanternas são acesas para guiar os espíritos, preparam-se alimentos especiais e as reuniões familiares reforçam os laços comunitários."
+        },
+        {
+          "id": "shinto-q4-6",
+          "type": "trueFalse",
+          "question": "Os kami ancestrais oferecem proteção, orientação e bênçãos às suas famílias vivas.",
+          "correctAnswer": "true",
+          "explanation": "Essa relação contínua garante que os ancestrais ofereçam proteção, orientação e bênçãos às suas famílias vivas."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "shinto-mastery",
+    "title": "Teste de domínio do pós-vida xintoísta",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "shinto-mt-q1",
+        "type": "multipleChoice",
+        "question": "Qual é a máxima impureza no xintoísmo?",
+        "options": [
+          "Mentir",
+          "Roubar",
+          "A morte (kegare)",
+          "Desrespeitar os anciãos"
+        ],
+        "correctAnswer": "A morte (kegare)",
+        "explanation": "O xintoísmo vê a morte como a máxima impureza (“kegare”)."
+      },
+      {
+        "id": "shinto-mt-q2",
+        "type": "trueFalse",
+        "question": "O “nigimitama” é o espírito bruto que pode se tornar um “onryō”.",
+        "correctAnswer": "false",
+        "explanation": "Sem os ritos adequados, o “aramitama” (espírito bruto) pode se tornar um onryō vingativo."
+      },
+      {
+        "id": "shinto-mt-q3",
+        "type": "multipleChoice",
+        "question": "Por que Yomi-no-kuni é principalmente caracterizado?",
+        "options": [
+          "Bem-aventurança eterna",
+          "Paisagens vibrantes",
+          "Desolação sombria e contaminada",
+          "Ciclos de reencarnação"
+        ],
+        "correctAnswer": "Desolação sombria e contaminada",
+        "explanation": "Yomi é um lugar desolado, contaminado e em decomposição, frequentemente associado às trevas e à impureza."
+      },
+      {
+        "id": "shinto-mt-q4",
+        "type": "matching",
+        "question": "Associe o conceito xintoísta à sua descrição:",
+        "pairs": [
+          {
+            "left": "Tamashii",
+            "right": "Alma/espírito"
+          },
+          {
+            "left": "Onryō",
+            "right": "Espírito vingativo"
+          },
+          {
+            "left": "Kamidana",
+            "right": "Santuários domésticos"
+          },
+          {
+            "left": "Obon",
+            "right": "Festival para receber os ancestrais em casa"
+          }
+        ],
+        "correctAnswer": [
+          "Tamashii",
+          "Alma/espírito",
+          "Onryō",
+          "Espírito vingativo",
+          "Kamidana",
+          "Santuários domésticos",
+          "Obon",
+          "Festival para receber os ancestrais em casa"
+        ],
+        "explanation": "Estes são termos-chave das crenças e práticas xintoístas."
+      },
+      {
+        "id": "shinto-mt-q5",
+        "type": "multipleChoice",
+        "question": "O que acontece com o espírito do falecido após várias gerações de veneração adequada?",
+        "options": [
+          "Desaparece por completo",
+          "Torna-se um kami ancestral honrado",
+          "Torna-se um onryō",
+          "É reencarnado"
+        ],
+        "correctAnswer": "Torna-se um kami ancestral honrado",
+        "explanation": "A transformação de um falecido em um kami ancestral honrado ocorre tipicamente ao longo de várias gerações, por meio de ritos fúnebres constantes e de veneração."
+      },
+      {
+        "id": "shinto-mt-q6",
+        "type": "trueFalse",
+        "question": "Yomi-no-kuni é considerado um lugar de castigo eterno para os perversos.",
+        "correctAnswer": "false",
+        "explanation": "Não é um lugar de castigo no sentido ocidental de tormento eterno, mas um reino de contaminação ritual, do qual se deve retornar purificado."
+      },
+      {
+        "id": "shinto-mt-q7",
+        "type": "multipleChoice",
+        "question": "Qual é o papel principal dos kami ancestrais para os vivos?",
+        "options": [
+          "Causar infortúnio",
+          "Oferecer proteção, orientação e bênçãos",
+          "Exigir sacrifícios",
+          "Permanecer alheios aos assuntos terrenos"
+        ],
+        "correctAnswer": "Oferecer proteção, orientação e bênçãos",
+        "explanation": "Essa relação contínua garante que os ancestrais ofereçam proteção, orientação e bênçãos às suas famílias vivas."
+      },
+      {
+        "id": "shinto-mt-q8",
+        "type": "matching",
+        "question": "Associe o aspecto da alma xintoísta à sua característica:",
+        "pairs": [
+          {
+            "left": "Aramitama",
+            "right": "Espírito bruto, potencialmente vingativo"
+          },
+          {
+            "left": "Nigimitama",
+            "right": "Espírito gentil, ancestral protetor"
+          }
+        ],
+        "correctAnswer": [
+          "Aramitama",
+          "Espírito bruto, potencialmente vingativo",
+          "Nigimitama",
+          "Espírito gentil, ancestral protetor"
+        ],
+        "explanation": "Estes são os dois aspectos da alma na crença xintoísta tradicional."
+      }
+    ]
+  }
+}

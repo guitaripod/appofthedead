@@ -1,0 +1,712 @@
+{
+  "id": "taoism",
+  "name": "Taoismen",
+  "description": "Upptäck det taoistiska synsättet på döden som en naturlig förvandling inom yin och yangs eviga dans, spridningen av flera själar och strävan efter odödlighet eller återvändandet till Tao.",
+  "icon": "yin_yang",
+  "color": "#000000",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "taoism-intro",
+      "title": "Taoismen: Återvändandet till källan och själens spridning",
+      "order": 1,
+      "content": "Taoismen betraktar döden som en naturlig förvandling inom yin och yangs eviga dans, en process av upplösning och återintegrering snarare än ett abrupt slut. Den mänskliga kroppen tros bestå av ett komplext samspel av livsenergier, framför allt ’qi’, som sprids vid döden. Mer specifikt tros kroppen innehålla flera själar som sprids på olika sätt. ’Hun’-själarna (tre eteriska, yang-aspekter) förknippas med medvetande, intellekt och personlighet; man tror att de stiger mot himlen efter döden och fortsätter sin existens i himmelska rike. ’Po’-själarna (sju kroppsliga, yin-aspekter) är däremot knutna till den fysiska kroppen och dess förnimmelser; de sägs sjunka mot jorden, animera liket och kan bli besvärliga om de inte hanteras på rätt sätt genom lämpliga begravningsriter. Denna detaljerade förståelse av själarnas spridning ligger till grund för de utarbetade taoistiska begravningsseder, som noggrant utformats för att säkra po-själarnas fridfulla vila och förhindra att de blir rastlösa andar, samtidigt som de underlättar hun-själarnas uppstigning och smidiga färd till sina avsedda himmelska boningar. Balansen mellan yin och yang är avgörande även i döden och styr själskomponenternas rätta upplösning och övergång.",
+      "keyTerms": [
+        "Yin och yang",
+        "Hun-själar",
+        "Po-själar",
+        "Qi",
+        "Tao",
+        "Själens spridning",
+        "Begravningsriter"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q1-1",
+          "type": "multipleChoice",
+          "question": "Hur betraktar taoismen främst döden?",
+          "options": [
+            "Som ett straff",
+            "Som ett slut på tillvaron",
+            "Som en naturlig förvandling inom yin och yang",
+            "Som en moralisk dom"
+          ],
+          "correctAnswer": "Som en naturlig förvandling inom yin och yang",
+          "explanation": "Taoismen betraktar döden som en naturlig förvandling inom yin och yangs eviga dans."
+        },
+        {
+          "id": "taoism-q1-2",
+          "type": "trueFalse",
+          "question": "’Hun’-själarna betraktas som de kroppsliga aspekter som sjunker mot jorden efter döden.",
+          "correctAnswer": "false",
+          "explanation": "’Hun’-själarna (tre eteriska aspekter) stiger mot himlen, medan ’po’-själarna (sju kroppsliga aspekter) sjunker mot jorden."
+        },
+        {
+          "id": "taoism-q1-3",
+          "type": "multipleChoice",
+          "question": "Vilket är syftet med de utarbetade begravningsriterna i taoismen när det gäller ’po’-själarna?",
+          "options": [
+            "Att skicka dem till ett högre himmelrike",
+            "Att säkra deras fridfulla vila och förhindra att de blir besvärliga",
+            "Att omedelbart återfödda dem",
+            "Att låta dem smälta samman med ’hun’-själarna"
+          ],
+          "correctAnswer": "Att säkra deras fridfulla vila och förhindra att de blir besvärliga",
+          "explanation": "Begravningsriterna syftar till att hålla po-själarna i frid samtidigt som de underlättar hun-själarnas uppstigning."
+        },
+        {
+          "id": "taoism-q1-4",
+          "type": "trueFalse",
+          "question": "Enligt taoistisk tro har människan bara en själ.",
+          "correctAnswer": "false",
+          "explanation": "Kroppen tros innehålla flera själar som sprids på olika sätt, hun-själar och po-själar."
+        },
+        {
+          "id": "taoism-q1-5",
+          "type": "multipleChoice",
+          "question": "Hur många hun-själar och po-själar har en människa?",
+          "options": [
+            "En hun och en po",
+            "Tre hun och sju po",
+            "Sju hun och tre po",
+            "Fem av varje"
+          ],
+          "correctAnswer": "Tre hun och sju po",
+          "explanation": "Hun-själarna (tre eteriska, yang-aspekter) och po-själarna (sju kroppsliga, yin-aspekter)."
+        },
+        {
+          "id": "taoism-q1-6",
+          "type": "trueFalse",
+          "question": "Hun-själarna förknippas med medvetande, intellekt och personlighet.",
+          "correctAnswer": "true",
+          "explanation": "Hun-själarna förknippas med medvetande, intellekt och personlighet; man tror att de stiger mot himlen efter döden."
+        }
+      ]
+    },
+    {
+      "id": "taoism-realms",
+      "title": "Taoistisk geografi i livet efter detta: himlar, fängelser och rättvisa",
+      "order": 2,
+      "content": "Den taoistiska geografin för livet efter detta är rik och komplex och omfattar en mängd olika destinationer för själarna. De himmelska rikena, eller de trettiosex himlarna, är lagrade ovanför det jordiska planet, och varje nivå styrs av olika himmelska gudomligheter, bland dem Jadekejsaren och de tre rena. Dessa himlar är inte enbart fysiska platser utan tillstånd av högre andlig tillvaro, dit själar stiger beroende på sin dygd, sin odling och de andliga förtjänster som samlats under det jordiska livet. De högsta himlarna överskrider form och består av rena ’qi’-rymder (kosmisk energi) och ljus, och är förbehållna de mest förfarna odödliga och upplysta väsendena. I motsats till de uppåtstigande himlarna finns under jorden de jordiska fängelserna (eller Dizang Wangs underjord), vanligen beskrivna som arton nivåer. Dessa motsvarar inte de västerländska begreppen om evigt fördärv utan är snarare platser för rening, moralisk upprättelse och tillfälligt straff för själar som tyngs av negativ karma. Där genomgår själarna olika prövningar och lektioner för att rensa bort sina orenheter innan de kan återfödas. Kung Yama, en framträdande gestalt vars ursprung kan spåras till buddhistisk mytologi men som fullt ut integrerats i den taoistiska kosmologin, leder domen i dessa jordiska fängelser och övervakar den noggranna bokföringen av förtjänster och brister. Själarna bedöms efter sina handlingar, och deras erfarenheter i dessa riken står i direkt proportion till deras karmiska skuld, vilket säkerställer ett omfattande system av gudomlig rättvisa och moralisk räkenskap innan nästa transmigration.",
+      "keyTerms": [
+        "Himmelska riken",
+        "De trettiosex himlarna",
+        "Jordiska fängelser",
+        "Kung Yama",
+        "Jadekejsaren",
+        "De tre rena",
+        "Qi",
+        "Odling",
+        "Rening",
+        "Karmisk skuld"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q2-1",
+          "type": "multipleChoice",
+          "question": "Hur många nivåer har de himmelska himlarna i taoismen?",
+          "options": [
+            "Tolv",
+            "Arton",
+            "Trettiosex",
+            "Sjuttiotvå"
+          ],
+          "correctAnswer": "Trettiosex",
+          "explanation": "De himmelska rikena: trettiosex himlar lagrade ovanför jorden."
+        },
+        {
+          "id": "taoism-q2-2",
+          "type": "trueFalse",
+          "question": "De taoistiska ’jordiska fängelserna’ är platser för evigt fördärv.",
+          "correctAnswer": "false",
+          "explanation": "Under jorden finns arton nivåer av jordiska fängelser (inte helt och hållet helvetet), där själarna genomgår rening innan återfödelse."
+        },
+        {
+          "id": "taoism-q2-3",
+          "type": "multipleChoice",
+          "question": "Vem leder domen i de taoistiska jordiska fängelserna?",
+          "options": [
+            "Jadekejsaren",
+            "Kung Yama",
+            "De tre rena",
+            "Penglai"
+          ],
+          "correctAnswer": "Kung Yama",
+          "explanation": "Kung Yama leder domen i dessa fängelser."
+        },
+        {
+          "id": "taoism-q2-4",
+          "type": "trueFalse",
+          "question": "De högsta himmelska himlarna är fysiska platser med fasta strukturer.",
+          "correctAnswer": "false",
+          "explanation": "De högsta himlarna överskrider form och består av ren qi (energi)."
+        },
+        {
+          "id": "taoism-q2-5",
+          "type": "multipleChoice",
+          "question": "Hur många nivåer av jordiska fängelser beskrivs vanligen i taoismen?",
+          "options": [
+            "Nio",
+            "Tolv",
+            "Arton",
+            "Trettiosex"
+          ],
+          "correctAnswer": "Arton",
+          "explanation": "Under jorden finns de jordiska fängelserna (eller Dizang Wangs underjord), vanligen beskrivna som arton nivåer."
+        },
+        {
+          "id": "taoism-q2-6",
+          "type": "trueFalse",
+          "question": "Själar stiger till högre himlar enbart beroende på hur rika de var i livet.",
+          "correctAnswer": "false",
+          "explanation": "Själar stiger beroende på sin dygd, sin odling och de andliga förtjänster som samlats under det jordiska livet."
+        }
+      ]
+    },
+    {
+      "id": "taoism-immortal-realms",
+      "title": "Odödliga riken, alkemi och strävan efter långt liv",
+      "order": 3,
+      "content": "För den som når det sällsynta tillståndet av odödlighet i taoismen upphävs den vanliga cykeln av återfödelse och rening. Dessa förfarna odödliga (Xian) dör inte helt enkelt utan förvandlas och bor på särskilda, ofta mytiska platser. Exempel är Penglai, en legendarisk flytande ö i östra havet; Kunlun, ett kosmiskt berg i väster, hem för Västerns drottning; eller dolda grottor och paradis inom heliga berg. Somliga kan till och med uppnå den yttersta andliga transcendensen och smälta samman med Tao självt. Strävan efter odödlighet är ett centralt tema i den taoistiska praktiken, framför allt genom inre alkemi (Neidan). Den går ut på att odla det ’gyllene elixiret’ (jindan) inne i kroppen genom invecklad meditation, andningsövningar (Qigong) och ibland sexuella praktiker. Målet är att rena och förvandla den vitala essensen (jing), livsenergin (qi) och anden (shen) till ett andligt embryo, vilket leder till fysisk och andlig transcendens. Historiskt sökte yttre alkemi (Waidan) bokstavliga odödlighetsdrycker eller elixir av mineraler som kvicksilver och cinnober. Ironiskt nog ledde dessa farliga blandningar ofta till att många kejsare och utövare dog i förtid av kvicksilverförgiftning, vilket visar riskerna med att tolka andliga mål som rent fysiska. Med tiden flyttades fokus från yttre till inre alkemi, eftersom man insåg att sann odödlighet är ett andligt tillstånd av harmoni med Tao, som överskrider den dödliga kroppens begränsningar.",
+      "keyTerms": [
+        "Odödliga riken",
+        "Penglai",
+        "Kunlun",
+        "Inre alkemi",
+        "Gyllene elixir",
+        "Yttre alkemi",
+        "Xian",
+        "Qi",
+        "Jing",
+        "Shen"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q3-1",
+          "type": "multipleChoice",
+          "question": "Vad är ’inre alkemi’ i taoismen?",
+          "options": [
+            "Att omvandla bly till guld",
+            "Att odla det ’gyllene elixiret’ inombords genom meditation och andningsövningar",
+            "Att brygga odödlighetsdrycker av mineraler",
+            "Att studera forntida texter för att finna hemligheter"
+          ],
+          "correctAnswer": "Att odla det ’gyllene elixiret’ inombords genom meditation och andningsövningar",
+          "explanation": "Inre alkemi odlar det ’gyllene elixiret’ inombords genom meditation, andningsövningar och sexuella praktiker."
+        },
+        {
+          "id": "taoism-q3-2",
+          "type": "trueFalse",
+          "question": "Yttre alkemi ledde alltid till en lyckad fysisk odödlighet.",
+          "correctAnswer": "false",
+          "explanation": "Yttre alkemi sökte bokstavliga odödlighetsdrycker och dödade ironiskt nog många kejsare genom kvicksilverförgiftning."
+        },
+        {
+          "id": "taoism-q3-3",
+          "type": "multipleChoice",
+          "question": "Vilket av följande är ett legendariskt odödligt rike i taoismen?",
+          "options": [
+            "Mount Everest",
+            "Penglai",
+            "Hades",
+            "Atlantis"
+          ],
+          "correctAnswer": "Penglai",
+          "explanation": "Uppnådda odödliga överskrider de vanliga livet-efter-detta-cyklerna och bor på särskilda platser som Penglai, en flytande ö i östra havet."
+        },
+        {
+          "id": "taoism-q3-4",
+          "type": "multipleChoice",
+          "question": "Vad är det främsta målet med inre alkemi i taoismen?",
+          "options": [
+            "Att samla rikedom",
+            "Att uppnå andlig transcendens och harmoni med Tao",
+            "Att förlänga livet obegränsat med fysiska medel",
+            "Att kontrollera vädret"
+          ],
+          "correctAnswer": "Att uppnå andlig transcendens och harmoni med Tao",
+          "explanation": "Med tiden flyttades fokus från yttre till inre alkemi, eftersom man insåg att sann odödlighet är ett andligt tillstånd av harmoni med Tao, som överskrider den dödliga kroppens begränsningar."
+        },
+        {
+          "id": "taoism-q3-5",
+          "type": "trueFalse",
+          "question": "Xian är förfarna odödliga i taoismen.",
+          "correctAnswer": "true",
+          "explanation": "Dessa förfarna odödliga (Xian) dör inte helt enkelt utan förvandlas."
+        },
+        {
+          "id": "taoism-q3-6",
+          "type": "multipleChoice",
+          "question": "Vilka tre essenser förvandlas i inre alkemi?",
+          "options": [
+            "Kropp, sinne och själ",
+            "Jing (essens), qi (energi) och shen (ande)",
+            "Jord, vatten och eld",
+            "Dåtid, nutid och framtid"
+          ],
+          "correctAnswer": "Jing (essens), qi (energi) och shen (ande)",
+          "explanation": "Målet är att rena och förvandla den vitala essensen (jing), livsenergin (qi) och anden (shen) till ett andligt embryo."
+        }
+      ]
+    },
+    {
+      "id": "taoism-return-to-tao",
+      "title": "Det högsta idealet: återvändandet till Tao och en befriad tillvaro",
+      "order": 4,
+      "content": "Det högsta idealet i taoismen är fortfarande att återvända till Tao, ett tillstånd av yttersta befrielse som överskrider personlig överlevnad eller individualistisk odödlighet. Detta djupa filosofiska begrepp uttrycker insikten att den individuella tillvaron, med dess övergående glädjeämnen och sorger, alltid på något sätt var illusorisk, en tillfällig manifestation inom det gränslösa och eviga Tao. Likt en våg som inser att den alltid var en oskiljaktig del av havet möter en förfaren taoist döden inte som ett slut utan som ett medvetet återvändande till den odifferentierade källa från vilken hen aldrig egentligen skildes. Detta yttersta tillstånd innebär befrielse från cykeln av individuell tillvaro, från karmans flöde och från behovet av återfödelse. Det är en fullständig sammansmältning med det kosmiska energiflödets och medvetandets universella flöde, att bli ett med den grundläggande princip som ligger till grund för all verklighet. Denna sammansmältning innebär inte en förlust av identitet i västerländsk mening, utan snarare en utvidgning av medvetandet så att det omfattar hela Tao. Det är den yttersta friheten från lidande och anknytning, ett tillstånd av fullkomlig harmoni och enhet med kosmos underliggande mönster, och det markerar kulmen på andlig odling.",
+      "keyTerms": [
+        "Återvändande till Tao",
+        "Illusorisk tillvaro",
+        "Universellt flöde",
+        "Befrielse",
+        "Kosmiska Tao",
+        "Andlig odling",
+        "Sammansmältning med källan"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q4-1",
+          "type": "multipleChoice",
+          "question": "Vad innebär främst ’att återvända till Tao’?",
+          "options": [
+            "Personlig överlevnad efter döden",
+            "Återfödelse i en högre form",
+            "Insikten att den individuella tillvaron alltid var illusorisk och en sammansmältning med källan",
+            "Att nå ett visst himmelrike"
+          ],
+          "correctAnswer": "Insikten att den individuella tillvaron alltid var illusorisk och en sammansmältning med källan",
+          "explanation": "Det högsta idealet är fortfarande att återvända till Tao, inte personlig överlevnad utan insikten att den individuella tillvaron alltid var illusorisk."
+        },
+        {
+          "id": "taoism-q4-2",
+          "type": "trueFalse",
+          "question": "Det yttersta målet i taoismen är att uppnå personlig odödlighet i ett himmelskt rike, skilt från Tao.",
+          "correctAnswer": "false",
+          "explanation": "Det högsta idealet är fortfarande att återvända till Tao, inte personlig överlevnad eller individualistisk odödlighet."
+        },
+        {
+          "id": "taoism-q4-3",
+          "type": "multipleChoice",
+          "question": "Hur förstås ’sammansmältningen med det universella flödet’ i taoismen?",
+          "options": [
+            "Som en förlust av all identitet",
+            "Som en utvidgning av medvetandet så att det omfattar hela Tao",
+            "Som ett tillfälligt tillstånd före återfödelse",
+            "Som att få en ny fysisk kropp"
+          ],
+          "correctAnswer": "Som en utvidgning av medvetandet så att det omfattar hela Tao",
+          "explanation": "Denna sammansmältning innebär inte en förlust av identitet i västerländsk mening, utan snarare en utvidgning av medvetandet så att det omfattar hela Tao."
+        },
+        {
+          "id": "taoism-q4-4",
+          "type": "trueFalse",
+          "question": "Att återvända till Tao innebär en fullständig utplåning av medvetandet.",
+          "correctAnswer": "false",
+          "explanation": "Det är en fullständig sammansmältning med det kosmiska energiflödets och medvetandets universella flöde, att bli ett med den grundläggande princip som ligger till grund för all verklighet."
+        },
+        {
+          "id": "taoism-q4-5",
+          "type": "multipleChoice",
+          "question": "Vad illustrerar metaforen med vågen och havet i taoismen?",
+          "options": [
+            "Faran att drunkna",
+            "Vattnets tillfälliga natur",
+            "Att den individuella tillvaron tillfälligt är skild från den eviga Tao",
+            "Behovet av båtar i livet efter detta"
+          ],
+          "correctAnswer": "Att den individuella tillvaron tillfälligt är skild från den eviga Tao",
+          "explanation": "Likt en våg som inser att den alltid var en oskiljaktig del av havet möter en förfaren taoist döden som ett medvetet återvändande till den odifferentierade källan."
+        },
+        {
+          "id": "taoism-q4-6",
+          "type": "trueFalse",
+          "question": "Att återvända till Tao innebär befrielse från cykeln av individuell tillvaro.",
+          "correctAnswer": "true",
+          "explanation": "Detta yttersta tillstånd innebär befrielse från cykeln av individuell tillvaro, karmans flöde och behovet av återfödelse."
+        }
+      ]
+    },
+    {
+      "id": "taoism-ancestor-veneration",
+      "title": "Förfadersvördnad och kindlig fromhet i livet efter detta",
+      "order": 5,
+      "content": "Förfadersvördnad är en hörnsten i den taoistiska praktiken, djupt sammanflätad med föreställningarna om livet efter detta och om både de levandes och de dödas välfärd. Den är ett uttryck för kindlig fromhet (xiao), en grundläggande dygd i den kinesiska kulturen. Tanken är att de avlidna förfäderna fortsätter att existera i ett andligt rike och kan påverka sina levande ättlingars lycka. Rätta begravningsriter, regelbundna offergåvor och respektfullt minne säkerställer förfädernas komfort och välbefinnande i andevärlden. I gengäld tros förfäderna skänka välsignelser, skydd och välstånd åt sina levande familjemedlemmar. Om förfäderna försummas eller deras andar störs, till exempel genom en felaktig begravning eller brist på offergåvor, kan de bli onda andar som för olycka över familjen. Detta ömsesidiga förhållande betonar en kontinuerlig, ömsesidigt beroende förbindelse mellan de levande och de döda, där livet efter detta inte är ett avlägset och frånkopplat rike utan en aktiv del av den familjära och kosmiska ordningen. Offergåvorna består ofta av mat, rökelse, papperspengar och andra symboliska föremål som bränns för att överföras till andevärlden för förfädernas bruk, så att deras behov blir tillgodosedda i deras nuvarande tillvaro.",
+      "keyTerms": [
+        "Förfadersvördnad",
+        "Kindlig fromhet (xiao)",
+        "Offergåvor",
+        "Ömsesidigt förhållande",
+        "Onda andar",
+        "Andligt rike",
+        "Begravningsriter"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "taoism-q5-1",
+          "type": "multipleChoice",
+          "question": "Hur uttrycks främst ’kindlig fromhet’ (xiao) i taoistiska praktiker för livet efter detta?",
+          "options": [
+            "Genom att ignorera förfäderna efter döden",
+            "Genom förfadersvördnad och rätta begravningsriter",
+            "Genom att enbart sträva efter personlig odödlighet",
+            "Genom att bekämpa de avlidnas andar"
+          ],
+          "correctAnswer": "Genom förfadersvördnad och rätta begravningsriter",
+          "explanation": "Förfadersvördnad är en hörnsten i den taoistiska praktiken, djupt sammanflätad med föreställningarna om livet efter detta och de levandes och de dödas välfärd. Den är ett uttryck för kindlig fromhet (xiao)."
+        },
+        {
+          "id": "taoism-q5-2",
+          "type": "trueFalse",
+          "question": "Enligt taoistisk tro kan försummade förfäder föra lycka till sina ättlingar.",
+          "correctAnswer": "false",
+          "explanation": "Om förfäderna försummas eller deras andar störs kan de bli onda andar som för olycka över familjen."
+        },
+        {
+          "id": "taoism-q5-3",
+          "type": "multipleChoice",
+          "question": "Vilka slags offergåvor brukar göras till förfäderna i taoismen?",
+          "options": [
+            "Endast guld och ädelstenar",
+            "Mat, rökelse och papperspengar",
+            "Levande djur",
+            "Sällsynta böcker"
+          ],
+          "correctAnswer": "Mat, rökelse och papperspengar",
+          "explanation": "Offergåvorna består ofta av mat, rökelse, papperspengar och andra symboliska föremål som bränns för att överföras till andevärlden för förfädernas bruk."
+        },
+        {
+          "id": "taoism-q5-4",
+          "type": "trueFalse",
+          "question": "Förhållandet mellan levande och döda i taoismen är enkelriktat.",
+          "correctAnswer": "false",
+          "explanation": "Detta ömsesidiga förhållande betonar en kontinuerlig, ömsesidigt beroende förbindelse mellan de levande och de döda."
+        },
+        {
+          "id": "taoism-q5-5",
+          "type": "multipleChoice",
+          "question": "Vad ger förfäderna i utbyte mot rätt vördnad?",
+          "options": [
+            "Ingenting, de är helt frånkopplade",
+            "Förbannelser och olycka",
+            "Välsignelser, skydd och välstånd",
+            "Omedelbar återfödelse"
+          ],
+          "correctAnswer": "Välsignelser, skydd och välstånd",
+          "explanation": "I gengäld tros förfäderna skänka välsignelser, skydd och välstånd åt sina levande familjemedlemmar."
+        },
+        {
+          "id": "taoism-q5-6",
+          "type": "trueFalse",
+          "question": "Papperssaker bränns för att överföras till andevärlden.",
+          "correctAnswer": "true",
+          "explanation": "Offergåvorna består ofta av mat, rökelse, papperspengar och andra symboliska föremål som bränns för att överföras till andevärlden för förfädernas bruk."
+        }
+      ]
+    },
+    {
+      "id": "taoism-reincarnation-karma",
+      "title": "Återfödelse och karmiska cykler i taoistiskt tänkande",
+      "order": 6,
+      "content": "Även om begreppen återfödelse och karmisk vedergällning inte betonas lika starkt som inom buddhismen, finns de inom flera taoistiska skolor, särskilt de som påverkats av buddhistiskt tänkande. I dessa traditioner är själens färd efter döden inte alltid en direkt väg till himlarna eller en sammansmältning med Tao; för många innebär den en cykel av återfödelse (samsara). Kvaliteten på ens handlingar, tankar och gärningar i livet, deras karma, avgör hur nästa inkarnation blir. Positiv karma kan leda till återfödelse i en gynnsammare tillvaro, kanske i en rikare familj, med god hälsa eller till och med i ett himmelskt rike. Negativ karma kan däremot resultera i återfödelse under mindre önskvärda omständigheter, eller till och med i ett av de jordiska fängelserna för rening innan ett nytt liv. Denna cykel ses inte nödvändigtvis som ett straffande system utan som en naturlig följd av den universella balansen mellan yin och yang, där handlingar oundvikligen leder till reaktioner. Det yttersta målet för många taoister är fortfarande befrielse från denna cykel, antingen genom att uppnå odödlighet eller genom att återvända till Tao. För den stora majoriteten av mänskligheten tjänar dock förståelsen av karmisk orsak och verkan och möjligheten till återfödelse som ett moraliskt ramverk, som uppmuntrar till dygdigt handlande och ackumulering av förtjänster för att säkra en gynnsam framtida tillvaro och en gradvis andlig utveckling.",
+      "keyTerms": [
+        "Återfödelse",
+        "Karma",
+        "Samsara",
+        "Karmisk vedergällning",
+        "Återfödelsens cykel",
+        "Jordiska fängelser",
+        "Befrielse",
+        "Andlig utveckling"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "taoism-q6-1",
+          "type": "multipleChoice",
+          "question": "Vad avgör naturen hos nästa inkarnation i taoistiska synsätt som inkluderar karma?",
+          "options": [
+            "Slumpen",
+            "Kvaliteten på ens handlingar, tankar och gärningar i livet",
+            "Enbart gudomligt beslut",
+            "Den rikedom som samlats under det föregående livet"
+          ],
+          "correctAnswer": "Kvaliteten på ens handlingar, tankar och gärningar i livet",
+          "explanation": "Kvaliteten på ens handlingar, tankar och gärningar i livet, deras karma, avgör hur nästa inkarnation blir."
+        },
+        {
+          "id": "taoism-q6-2",
+          "type": "trueFalse",
+          "question": "Återfödelse är en central och allmänt accepterad doktrin i alla taoistiska skolor, på samma nivå som i buddhismen.",
+          "correctAnswer": "false",
+          "explanation": "Även om begreppen inte betonas lika starkt som inom buddhismen finns återfödelse och karmisk vedergällning inom flera taoistiska skolor, särskilt de som påverkats av buddhistiskt tänkande."
+        },
+        {
+          "id": "taoism-q6-3",
+          "type": "multipleChoice",
+          "question": "Vad är det yttersta målet för många taoister när det gäller återfödelsens cykel?",
+          "options": [
+            "Att uppleva oändliga återfödelser",
+            "Att nå den högsta positionen i de jordiska fängelserna",
+            "Att uppnå befrielse från cykeln, genom odödlighet eller genom att återvända till Tao",
+            "Att samla så mycket negativ karma som möjligt"
+          ],
+          "correctAnswer": "Att uppnå befrielse från cykeln, genom odödlighet eller genom att återvända till Tao",
+          "explanation": "Det yttersta målet för många taoister är fortfarande befrielse från denna cykel, antingen genom att uppnå odödlighet eller genom att återvända till Tao."
+        },
+        {
+          "id": "taoism-q6-4",
+          "type": "trueFalse",
+          "question": "Negativ karma leder alltid till evigt straff.",
+          "correctAnswer": "false",
+          "explanation": "Negativ karma kan resultera i återfödelse under mindre önskvärda omständigheter, eller till och med i ett av de jordiska fängelserna för rening innan ett nytt liv."
+        },
+        {
+          "id": "taoism-q6-5",
+          "type": "multipleChoice",
+          "question": "Hur betraktas det karmiska systemet i taoismen?",
+          "options": [
+            "Som ett straffande system utformat för att plåga själar",
+            "Som en naturlig följd av den universella balansen mellan yin och yang",
+            "Som helt slumpmässigt och orättvist",
+            "Som styrt av onda demoner"
+          ],
+          "correctAnswer": "Som en naturlig följd av den universella balansen mellan yin och yang",
+          "explanation": "Cykeln ses inte nödvändigtvis som ett straffande system utan som en naturlig följd av den universella balansen mellan yin och yang."
+        },
+        {
+          "id": "taoism-q6-6",
+          "type": "trueFalse",
+          "question": "Insikten om karma fungerar som ett moraliskt ramverk i taoismen.",
+          "correctAnswer": "true",
+          "explanation": "Förståelsen av karmisk orsak och verkan och möjligheten till återfödelse tjänar som ett moraliskt ramverk, som uppmuntrar till dygdigt handlande."
+        }
+      ]
+    },
+    {
+      "id": "taoism-funerary-practices",
+      "title": "Taoistiska begravningsriter och övergången till livet efter detta",
+      "order": 7,
+      "content": "Taoistiska begravningsseder är utarbetade och mycket ritualiserade, och de är avsedda att underlätta den avlidnes själs smidiga övergång till livet efter detta samt att upprätthålla harmonin mellan de levande och de döda. Dessa riter är avgörande för att hantera spridningen av hun- och po-själarna. För hun-själarna syftar ritualerna till att stödja deras uppåtgående färd till de himmelska rikena, ofta med böner, åkallanden och brännande av rökelse för att vägleda och rena dem inför det gudomliga mottagandet. För po-själarna, som förblir närmare det jordiska planet och liket, fokuserar ritualerna på pacifiering. Detta inkluderar en korrekt begravning eller kremering, ibland med särskilda talismaner eller amuletter, för att förhindra att po-själarna blir rastlösa, hämndlystna spöken (gui) som kan föra olycka över de levande. Exorcismer eller särskilda ceremonier kan genomföras om ett dödsfall anses olycksbådande eller om ett spöke orsakar problem. Dessutom bränns papperssaker – såsom papperspengar, hus, bilar och tjänare – under begravningar och vid de efterföljande minnesdagarna. Dessa offergåvor tros överföras till den avlidne i andevärlden och säkerställa hens materiella komfort och status i livet efter detta, vilket speglar en fortsättning av världsliga behov i andarnas värld. Den noggranna efterlevnaden av dessa seder understryker den taoistiska tron på sammanlänkningen mellan världarna och de dödas fortsatta inflytande över de levande.",
+      "keyTerms": [
+        "Begravningsseder",
+        "Hun-själar",
+        "Po-själar",
+        "Spöken (gui)",
+        "Papperssaker",
+        "Himmelska riken",
+        "Pacifiering",
+        "Exorcismer"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "taoism-q7-1",
+          "type": "multipleChoice",
+          "question": "Vad är det främsta syftet med taoistiska begravningsriter för hun-själarna?",
+          "options": [
+            "Att hålla dem bundna vid liket",
+            "Att stödja deras uppåtgående färd till de himmelska rikena",
+            "Att förvandla dem till spöken",
+            "Att omedelbart återfödda dem"
+          ],
+          "correctAnswer": "Att stödja deras uppåtgående färd till de himmelska rikena",
+          "explanation": "För hun-själarna syftar ritualerna till att stödja deras uppåtgående färd till de himmelska rikena."
+        },
+        {
+          "id": "taoism-q7-2",
+          "type": "trueFalse",
+          "question": "Papperssaker i taoismen är rent symboliska och har ingen märkbar effekt på den avlidne i livet efter detta.",
+          "correctAnswer": "false",
+          "explanation": "Papperssaker tros överföras till den avlidne i andevärlden och säkerställa hens materiella komfort och status i livet efter detta."
+        },
+        {
+          "id": "taoism-q7-3",
+          "type": "multipleChoice",
+          "question": "Vad kan po-själar bli om de inte hanteras på rätt sätt efter döden?",
+          "options": [
+            "Odödliga himmelska väsen",
+            "Buddhor",
+            "Rastlösa, hämndlystna spöken (gui)",
+            "Upplysta väsen"
+          ],
+          "correctAnswer": "Rastlösa, hämndlystna spöken (gui)",
+          "explanation": "För po-själarna fokuserar ritualerna på pacifiering, för att förhindra att de blir rastlösa, hämndlystna spöken (gui) som kan föra olycka över de levande."
+        },
+        {
+          "id": "taoism-q7-4",
+          "type": "trueFalse",
+          "question": "Taoistiska begravningsseder är enkla och minimalistiska.",
+          "correctAnswer": "false",
+          "explanation": "Taoistiska begravningsseder är utarbetade och mycket ritualiserade, avsedda att underlätta den avlidnes själs smidiga övergång."
+        },
+        {
+          "id": "taoism-q7-5",
+          "type": "multipleChoice",
+          "question": "Vilka slags papperssaker kan brännas under taoistiska begravningar?",
+          "options": [
+            "Endast papperspengar",
+            "Religiösa texter och skrifter",
+            "Papperspengar, hus, bilar och tjänare",
+            "Personliga brev till den avlidne"
+          ],
+          "correctAnswer": "Papperspengar, hus, bilar och tjänare",
+          "explanation": "Papperssaker – såsom papperspengar, hus, bilar och tjänare – bränns under begravningar och vid de efterföljande minnesdagarna."
+        },
+        {
+          "id": "taoism-q7-6",
+          "type": "trueFalse",
+          "question": "Exorcismer kan genomföras om ett dödsfall anses olycksbådande.",
+          "correctAnswer": "true",
+          "explanation": "Exorcismer eller särskilda ceremonier kan genomföras om ett dödsfall anses olycksbådande eller om ett spöke orsakar problem."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "taoism-mastery",
+    "title": "Taoismen: Behärskningsprov",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "taoism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Vilken aspekt av själen tros sjunka mot jorden efter döden i taoismen?",
+        "options": [
+          "Hun-själar",
+          "Qi",
+          "Po-själar",
+          "Tao"
+        ],
+        "correctAnswer": "Po-själar",
+        "explanation": "Po-själarna (sju kroppsliga aspekter) sjunker mot jorden."
+      },
+      {
+        "id": "taoism-mt-q2",
+        "type": "trueFalse",
+        "question": "De taoistiska jordiska fängelserna är platser för evigt fördärv.",
+        "correctAnswer": "false",
+        "explanation": "Under jorden finns arton nivåer av jordiska fängelser (inte helt och hållet helvetet), där själarna genomgår rening innan återfödelse."
+      },
+      {
+        "id": "taoism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Vad är det yttersta idealet för en förfaren taoist?",
+        "options": [
+          "Att uppnå yttre odödlighet",
+          "Att bo på Penglai",
+          "Att återvända till Tao",
+          "Att bli Kung Yama"
+        ],
+        "correctAnswer": "Att återvända till Tao",
+        "explanation": "Det högsta idealet är fortfarande att återvända till Tao."
+      },
+      {
+        "id": "taoism-mt-q4",
+        "type": "matching",
+        "question": "Para ihop det taoistiska begreppet med dess beskrivning:",
+        "pairs": [
+          {
+            "left": "Hun-själar",
+            "right": "Eteriska aspekter som stiger mot himlen"
+          },
+          {
+            "left": "Po-själar",
+            "right": "Kroppsliga aspekter som sjunker mot jorden"
+          },
+          {
+            "left": "Penglai",
+            "right": "Flytande odödlig ö"
+          },
+          {
+            "left": "Inre alkemi",
+            "right": "Odling av det ’gyllene elixiret’ inombords"
+          }
+        ],
+        "correctAnswer": [
+          "Hun-själar",
+          "Eteriska aspekter som stiger mot himlen",
+          "Po-själar",
+          "Kroppsliga aspekter som sjunker mot jorden",
+          "Penglai",
+          "Flytande odödlig ö",
+          "Inre alkemi",
+          "Odling av det ’gyllene elixiret’ inombords"
+        ],
+        "explanation": "Dessa är centrala begrepp i den taoistiska tron på livet efter detta."
+      },
+      {
+        "id": "taoism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Vem leder domen i de taoistiska jordiska fängelserna?",
+        "options": [
+          "Jadekejsaren",
+          "Kung Yama",
+          "De tre rena",
+          "Penglais odödliga"
+        ],
+        "correctAnswer": "Kung Yama",
+        "explanation": "Kung Yama leder domen i dessa fängelser."
+      },
+      {
+        "id": "taoism-mt-q6",
+        "type": "trueFalse",
+        "question": "Förfadersvördnad i taoismen tros sakna påverkan på de levande ättlingarnas lycka.",
+        "correctAnswer": "false",
+        "explanation": "Om förfäderna försummas eller deras andar störs kan de bli onda andar som för olycka över familjen."
+      },
+      {
+        "id": "taoism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Vad representerar de papperssaker som bränns vid taoistiska begravningar?",
+        "options": [
+          "Rent symboliska gester",
+          "Materiella ting som överförs till den avlidne i andevärlden",
+          "Bränsle för de jordiska fängelserna",
+          "En form av yttre alkemi"
+        ],
+        "correctAnswer": "Materiella ting som överförs till den avlidne i andevärlden",
+        "explanation": "Papperssaker tros överföras till den avlidne i andevärlden och säkerställa hens materiella komfort och status i livet efter detta."
+      },
+      {
+        "id": "taoism-mt-q8",
+        "type": "matching",
+        "question": "Para ihop det taoistiska begreppet om livet efter detta med dess beskrivning:",
+        "pairs": [
+          {
+            "left": "Himmelska riken",
+            "right": "Trettiosex himlar lagrade ovanför jorden"
+          },
+          {
+            "left": "Karmisk vedergällning",
+            "right": "Handlingar som avgör nästa inkarnations natur"
+          },
+          {
+            "left": "Gui",
+            "right": "Rastlösa, hämndlystna spöken"
+          },
+          {
+            "left": "Neidan",
+            "right": "Inre alkemi för andlig transcendens"
+          }
+        ],
+        "correctAnswer": [
+          "Himmelska riken",
+          "Trettiosex himlar lagrade ovanför jorden",
+          "Karmisk vedergällning",
+          "Handlingar som avgör nästa inkarnations natur",
+          "Gui",
+          "Rastlösa, hämndlystna spöken",
+          "Neidan",
+          "Inre alkemi för andlig transcendens"
+        ],
+        "explanation": "Dessa begrepp belyser olika aspekter av den taoistiska tron på livet efter detta och dess praktiker."
+      }
+    ]
+  }
+}

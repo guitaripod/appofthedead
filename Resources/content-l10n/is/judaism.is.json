@@ -1,0 +1,633 @@
+{
+  "id": "judaism",
+  "name": "Gyðingdómur",
+  "description": "Kannaðu djúpar en hulda sýnir um dauðann og lífið eftir dauðann í gyðinglegri hefð, allt frá skuggalega Sheol til hins bjarta Gan Eden og hins endanlega Olam Ha-Ba.",
+  "icon": "star_of_david",
+  "color": "#003F7F",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "judaism-intro",
+      "title": "Gyðingdómur: Helgi þessa lífs",
+      "order": 1,
+      "content": "Meginrit gyðingdóms, einkum Tóran, fjalla fyrst og fremst um *Olam Ha-Zeh*, „þennan heim“. Megináhersla hefðarinnar er á að lifa réttlátu, siðferðilega góðu og heilögu lífi hér og nú, í samræmi við *mitsvot* (boðorðin). Þessi áhersla á jarðneskt líf þýðir að lýsingar á lífinu eftir dauðann eru oft minna nákvæmar og fjölbreyttari en í öðrum trúarbrögðum. Það þýðir þó ekki að trúnni skorti. Heldur endurspeglar þetta þá afstöðu að helsta guðlega boðið beinist að gjörðum í þessum heimi. Engu að síður hafa djúpar og flóknar hugmyndir um ferð sálarinnar eftir dauðann þróast í gegnum sögu gyðingdóms, allt frá fyrstu biblíutímanum í gegnum rabbínskar bókmenntir, miðaldaheimspeki og kabbalíska dulspeki. Kjarnatrúin er sú að lífið endar ekki með síðasta andardrættinum; sálin, guðlegur neisti frá Guði, varir og heldur áfram mikilvægri ferð í átt til *Olam Ha-Ba* (komandi heims).",
+      "keyTerms": [
+        "Olam Ha-Zeh",
+        "Mitsvot",
+        "Helgi lífsins",
+        "Olam Ha-Ba",
+        "Tóran"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "judaism-q1-1",
+          "type": "multipleChoice",
+          "question": "Hver er megináhersla Tórunnar varðandi mannlega tilveru?",
+          "options": [
+            "Nákvæm kort af lífinu eftir dauðann",
+            "Að lifa réttlátu og heilögu lífi í þessum heimi",
+            "Eðli engla",
+            "Geimstríð milli góðs og ills"
+          ],
+          "correctAnswer": "Að lifa réttlátu og heilögu lífi í þessum heimi",
+          "explanation": "Meginrit gyðingdóms, eins og Tóran, leggja áherslu á *Olam Ha-Zeh*, „þennan heim“, og mikilvægi þess að lifa heilögu lífi og fylgja boðorðunum."
+        },
+        {
+          "id": "judaism-q1-2",
+          "type": "multipleChoice",
+          "question": "Hvað vísar „Olam Ha-Zeh“ til í gyðinglegri hugsun?",
+          "options": [
+            "Lífið eftir dauðann",
+            "Þennan heim",
+            "Komandi heiminn",
+            "Edengarðinn"
+          ],
+          "correctAnswer": "Þennan heim",
+          "explanation": "„Olam Ha-Zeh“ merkir bókstaflega „þennan heim“ og lýsir áherslu gyðingdóms á að lifa þýðingarmiklu lífi í núinu fremur en að einblína fyrst og fremst á lífið eftir dauðann."
+        },
+        {
+          "id": "judaism-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvað eru mitsvot í gyðinglegri hefð?",
+          "options": [
+            "Englar sem leiða sálir",
+            "Staðir í lífinu eftir dauðann",
+            "Boðorð sem fylgja skal í þessu lífi",
+            "Bænir fyrir hina dánu"
+          ],
+          "correctAnswer": "Boðorð sem fylgja skal í þessu lífi",
+          "explanation": "Mitsvot eru boðorð sem Guð gaf og leiðbeina siðferðis- og helgisiðalífi gyðinga, og leggja áherslu á réttláta breytni í þessum heimi."
+        },
+        {
+          "id": "judaism-q1-4",
+          "type": "trueFalse",
+          "question": "Gyðingdómur hefur eina, almennt viðurkennda lýsingu á lífinu eftir dauðann.",
+          "correctAnswer": "false",
+          "explanation": "Í gyðinglegri hefð eru margvíslegar og þróandi skoðanir á lífinu eftir dauðann, sem hafa mótast á ólíkum tímabilum og í ólíkum skólum hugsunar, allt frá rabbínskum bókmenntum til kabbala."
+        },
+        {
+          "id": "judaism-q1-5",
+          "type": "trueFalse",
+          "question": "Tóran gefur ítarlegar og nákvæmar lýsingar á lífinu eftir dauðann.",
+          "correctAnswer": "false",
+          "explanation": "Tóran er áberandi fátækleg af upplýsingum um lífið eftir dauðann og einbeitir sér þess í stað að því hvernig lifa skuli réttlátu lífi í þessum heimi samkvæmt boðorðum Guðs."
+        },
+        {
+          "id": "judaism-q1-6",
+          "type": "trueFalse",
+          "question": "Gyðinglegu hefðin kennir að sálin haldi áfram að vera til eftir líkamlegan dauða.",
+          "correctAnswer": "true",
+          "explanation": "Þrátt fyrir ólíkar skoðanir á eðli lífsins eftir dauðann heldur gyðingleg hefð því fram að sálin, sem guðlegur neisti frá Guði, lifi dauðann af og haldi áfram andlegri ferð."
+        }
+      ]
+    },
+    {
+      "id": "judaism-soul-anatomy",
+      "title": "Líffærafræði sálarinnar",
+      "order": 2,
+      "content": "Gyðinglega dulspekin, einkum kabbalan, kennir að sálin sé ekki einföld heild heldur flókin, margslungin vitund. Þrjú stig eru algengust í umfjöllun: *Nefesh*, *Ruach* og *Neshamah*. *Nefesh* er neðsta stigið, lífskrafturinn eða dýrssálin, sem tengist líkamanum og eðlishvötum hans. Eftir dauðann dvelur hún um tíma nálægt líkamanum. *Ruach* („andinn“) er hærra stig sem tengist tilfinningum og siðferði; það er sá þáttur sem vegur dyggðir og lesti. Hæst þessara þriggja er *Neshamah* („andardrátturinn“), guðlegi neistinn í vitsmunum og hreinu andlegu eðli, sem tengist Guði beint. Hún er talin óforgengileg og hrein. Sumar hefðir lýsa enn hærri stigum, *Chayah* (lifandi kjarna) og *Yechidah* (einstæðum kjarna), sem tákna ástand nær algjörri einingu við hið guðlega. Að skilja þessa andlegu líffærafræði er lykillinn að því að skilja ferð sálarinnar, því mismunandi þættir hennar upplifa lífið eftir dauðann á ólíkan hátt.",
+      "keyTerms": [
+        "Nefesh",
+        "Ruach",
+        "Neshamah",
+        "Kabbala",
+        "Chayah",
+        "Yechidah"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "judaism-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvaða hluti sálarinnar tengist líkamanum og eðlishvötum helst?",
+          "options": [
+            "Ruach",
+            "Neshamah",
+            "Nefesh",
+            "Yechidah"
+          ],
+          "correctAnswer": "Nefesh",
+          "explanation": "*Nefesh* er talin lífskrafturinn eða dýrssálin, tengd líkamanum og löngunum hans. Hún er fyrsta og grunnstig sálarinnar."
+        },
+        {
+          "id": "judaism-q2-2",
+          "type": "multipleChoice",
+          "question": "Hvaða þáttum mannlegrar reynslu tengist Ruach?",
+          "options": [
+            "Líkamlegum eðlishvötum og löngunum",
+            "Tilfinningum og siðferði",
+            "Hreinum guðlegum vitsmunum",
+            "Einingu við Guð"
+          ],
+          "correctAnswer": "Tilfinningum og siðferði",
+          "explanation": "Ruach („andinn“) er miðstig sálarinnar, tengt tilfinningum, siðferðilegu vali og siðferðilegu vídd mannlegrar reynslu."
+        },
+        {
+          "id": "judaism-q2-3",
+          "type": "multipleChoice",
+          "question": "Hve mörg meginstig hefur sálin samkvæmt kabbölunni?",
+          "options": [
+            "Eina samfellda sál",
+            "Tvö stig",
+            "Þrjú til fimm stig",
+            "Sjö stig"
+          ],
+          "correctAnswer": "Þrjú til fimm stig",
+          "explanation": "Kabbalan kennir þrjú meginstig (Nefesh, Ruach, Neshamah) og tvö viðbótarstig, hærri (Chayah og Yechidah), fyrir þá sem ná meiri andlegum hæðum."
+        },
+        {
+          "id": "judaism-q2-4",
+          "type": "trueFalse",
+          "question": "*Neshamah* er sá hluti sálarinnar sem tengist synd og spillingu.",
+          "correctAnswer": "false",
+          "explanation": "*Neshamah* er hæst þriggja meginstiga sálarinnar, hinn hreini og óforgengilegi guðlegi neisti vitsmunanna sem tengir mannkynið við Guð."
+        },
+        {
+          "id": "judaism-q2-5",
+          "type": "trueFalse",
+          "question": "Eftir dauðann stígur Nefesh strax upp til himins ásamt hinum hlutum sálarinnar.",
+          "correctAnswer": "false",
+          "explanation": "Nefesh, sem tengist líkamanum, dvelur, sagt er, um tíma nálægt líkamanum eftir dauðann áður en hún deyr hægt út."
+        },
+        {
+          "id": "judaism-q2-6",
+          "type": "trueFalse",
+          "question": "Chayah og Yechidah tákna hæstu stig sálarinnar sem ná nær algjörri einingu við hið guðlega.",
+          "correctAnswer": "true",
+          "explanation": "Þessi tvö hæstu stig sálarinnar tákna ástand djúprar andlegrar fullkomnunar þar sem sálin upplifir djúpa einingu við eðli Guðs."
+        }
+      ]
+    },
+    {
+      "id": "judaism-sheol",
+      "title": "Sheol: Hinn skuggalegi undirheimur",
+      "order": 3,
+      "content": "Fornir biblíutextar, eins og Tanakh, lýsa áfangastað eftir dauðann sem nefnist *Sheol*. Það er hvorki staður launa né refsingar sem miðast við verk manna, heldur hlutlaus undirheimur, „land myrkurs og djúps skugga“. Allar sálir, bæði réttlátar og illar, voru taldar stíga niður til Sheol, þar sem þær voru til sem *refaim* (skuggar) í skertri meðvitund og þögn, aðskildar bæði frá jarðneska heiminum og Guði. Þetta er víðáttumikil, dimm og rykug gröf þar sem minning og sjálfsvitund dofna. Þessi frumhugmynd endurspeglar tíma þar sem megináherslan var á lífið, og lífið eftir dauðann var álitið dapurleg, óumflýjanleg og almenn örlög. Síðari rabbínska og dulspekilega hefðin ýtti þessari hugmynd að mestu til hliðar fyrir flóknari áfangastaði á borð við Gan Eden og Gehinnom, en hin forna hugmynd um Sheol er áfram grundvallarlag í gyðinglegri endalokafræði.",
+      "keyTerms": [
+        "Sheol",
+        "Tanakh",
+        "Refaim",
+        "Skert meðvitund",
+        "Undirheimar"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "judaism-q3-1",
+          "type": "multipleChoice",
+          "question": "Hver fór til Sheol samkvæmt fornum biblíutextum?",
+          "options": [
+            "Aðeins hinir réttlátu",
+            "Aðeins hinir illu",
+            "Allar sálir, án tillits til siðferðis",
+            "Aðeins þeir sem ekki voru gyðingar"
+          ],
+          "correctAnswer": "Allar sálir, án tillits til siðferðis",
+          "explanation": "Sheol var álitinn sameiginlegur áfangastaður alls mannkyns, hlutlaus staður þar sem allir stigu niður eftir dauðann, frá konungum til alþýðufólks."
+        },
+        {
+          "id": "judaism-q3-2",
+          "type": "multipleChoice",
+          "question": "Hvernig eru sálir lýstar í Sheol samkvæmt Tanakh?",
+          "options": [
+            "Sem englar sem lofsyngja Guð",
+            "Sem refaim (skuggar) með skerta meðvitund",
+            "Sem kvaldir andar í logum",
+            "Sem fullmeðvitaðar verur með allar minningar óskertar"
+          ],
+          "correctAnswer": "Sem refaim (skuggar) með skerta meðvitund",
+          "explanation": "Í Sheol eru sálir til sem refaim eða skuggar, skuggaleifar með dofna meðvitund, minni og sjálfsvitund."
+        },
+        {
+          "id": "judaism-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvaða myndlíkingu er oft beitt til að lýsa Sheol í biblíutextum?",
+          "options": [
+            "Unaðslegur garður",
+            "Eldvatn",
+            "Víðáttumikil, dimm gryfja eða gröf",
+            "Gullin borg"
+          ],
+          "correctAnswer": "Víðáttumikil, dimm gryfja eða gröf",
+          "explanation": "Sheol er oft lýst sem gryfju, gröf eða neðanjarðarríki ryks og skugga, sem leggur áherslu á myrkrið og aðskilnaðinn."
+        },
+        {
+          "id": "judaism-q3-4",
+          "type": "trueFalse",
+          "question": "Sheol er í Tanakh lýst sem stað virkra, eldheitra kvala vegna synda.",
+          "correctAnswer": "false",
+          "explanation": "Sheol er sýnd sem staður skugga, ryks og skertrar meðvitundar, ekki sem staður dóms eða refsingar eins og síðar þróuðu hugmyndir um helvíti."
+        },
+        {
+          "id": "judaism-q3-5",
+          "type": "trueFalse",
+          "question": "Í Sheol halda sálir sambandi sínu við Guð og halda áfram að lofa hann.",
+          "correctAnswer": "false",
+          "explanation": "Einn sá erfiðasti þáttur Sheol í fornri gyðinglegri hugsun var aðskilnaðurinn frá Guði: sálirnar þar gátu hvorki lofað né tengst hinu guðlega."
+        },
+        {
+          "id": "judaism-q3-6",
+          "type": "trueFalse",
+          "question": "Síðari gyðingleg hefð leysti hugmyndina um Sheol að mestu af hólmi með flóknari hugmyndum eins og Gan Eden og Gehinnom.",
+          "correctAnswer": "true",
+          "explanation": "Þegar guðfræði gyðinga þróaðist var hinn einfaldi og hlutlausi undirheimur Sheol aukinn og að mestu leystur af hólmi af hugmyndum um dóm, hreinsun og laun."
+        }
+      ]
+    },
+    {
+      "id": "judaism-gehinnom",
+      "title": "Gehinnom: Andlegur þvottur",
+      "order": 4,
+      "content": "Þegar hugsun gyðinga þróaðist vék hugmyndin um einsleitt líf eftir dauðann í Sheol fyrir trú á dóm. *Gehinnom* (heitið er dregið af Hinnomdal nálægt Jerúsalem) varð til sem staður hreinsunar. Hann er sjaldan talinn staður eilífrar fordæmingar. Í staðinn lýsa gyðingleg dulspekingar honum sem „andlegu þvottahúsi“ þar sem sálin er hreinsuð af blettum syndar og afbrota sem hún hlaut í jarðlífinu. Þetta ferli er talið sársaukafullt: sálin skynjar beint andlegt tjón sem gjörðir hennar ollu og upplifir djúpa skömm og iðrun. Þessi þjáning er þó markviss og endurhæfandi. Fyrir flestar sálir er þetta hreinsunartímabil tímabundið og er hefðbundið talið vara í mesta lagi tólf mánuði. Eftir hreinsunina er sálin nógu hrein til að stíga upp til síns sanna heimkynnis í Gan Eden. Aðeins hinir óbætanlega illu, sem hafa enga löngun til iðrunar, eru sagðir mæta algjörri andlegri eyðingu (*karet*) eða dveljast í Gehinnom um óákveðinn tíma.",
+      "keyTerms": [
+        "Gehinnom",
+        "Hreinsun",
+        "Dómur",
+        "Tólf mánuðir",
+        "Karet"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "judaism-q4-1",
+          "type": "multipleChoice",
+          "question": "Hver er meginhlutverk Gehinnom í almennri gyðinglegri hugsun?",
+          "options": [
+            "Eilíf refsing fyrir alla syndara",
+            "Biðstofa fyrir endurholdgun",
+            "Hreinsun og þvottur synda sálarinnar",
+            "Endanleg tortíming sálarinnar"
+          ],
+          "correctAnswer": "Hreinsun og þvottur synda sálarinnar",
+          "explanation": "Gehinnom er fyrst og fremst skilinn ekki sem eilíft helvíti, heldur sem tímabundinn staður hreinsunar þar sem sálin er hreinsuð áður en hún getur gengið inn í Gan Eden."
+        },
+        {
+          "id": "judaism-q4-2",
+          "type": "multipleChoice",
+          "question": "Hversu lengi varir hreinsunarferlið í Gehinnom venjulega?",
+          "options": [
+            "Sjö daga",
+            "Fjörutíu daga",
+            "Í mesta lagi tólf mánuði",
+            "Að eilífu"
+          ],
+          "correctAnswer": "Í mesta lagi tólf mánuði",
+          "explanation": "Gyðingleg hefð kennir að fyrir flestar sálir varir hreinsunarferlið í Gehinnom í mesta lagi tólf mánuði."
+        },
+        {
+          "id": "judaism-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvað gerist við hinar óbætanlega illu sálir samkvæmt gyðingdóms dulspeki?",
+          "options": [
+            "Þeim er fyrirgefið strax",
+            "Þær mæta karet (andlegri eyðingu) eða dvelja í Gehinnom um óákveðinn tíma",
+            "Þær endurfæðast sem dýr",
+            "Þær verða að illum öndum"
+          ],
+          "correctAnswer": "Þær mæta karet (andlegri eyðingu) eða dvelja í Gehinnom um óákveðinn tíma",
+          "explanation": "Aðeins hinar illustu sálir, sem hafna allri iðrun, mæta annaðhvort algjörri andlegri eyðingu (karet) eða óákveðinni hreinsun."
+        },
+        {
+          "id": "judaism-q4-4",
+          "type": "trueFalse",
+          "question": "Samkvæmt hefðinni varir hreinsunarferlið í Gehinnom venjulega að eilífu.",
+          "correctAnswer": "false",
+          "explanation": "Fyrir langflestar sálir er hreinsunin í Gehinnom tímabundið ferli sem sagt er vara í mesta lagi tólf mánuði."
+        },
+        {
+          "id": "judaism-q4-5",
+          "type": "trueFalse",
+          "question": "Þjáningin í Gehinnom er lýst sem markvissri og endurhæfandi, en ekki hefndarfullri.",
+          "correctAnswer": "true",
+          "explanation": "Gyðingleg dulspekingar lýsa Gehinnom sem „andlegu þvottahúsi“ þar sem þjáningin þjónar því að hreinsa sálina af syndum sínum, ekki því að refsa af hefnd."
+        },
+        {
+          "id": "judaism-q4-6",
+          "type": "trueFalse",
+          "question": "Gehinnom dregur nafn sitt af dal nálægt Jerúsalem.",
+          "correctAnswer": "true",
+          "explanation": "Gehinnom er nefndur eftir Hinnomdal (Gei Hinnom) nálægt Jerúsalem, sem hafði neikvæð tengsl á tímum Biblíunnar."
+        }
+      ]
+    },
+    {
+      "id": "judaism-gan-eden",
+      "title": "Gan Eden: Garður sálnanna",
+      "order": 5,
+      "content": "*Gan Eden* („Edengarðurinn“) er hugtak gyðingdóms um paradís, endanlegan áfangastað réttlátra sálna. Þetta er ekki einungis staður óvirkra launa heldur ríki mikillar andlegrar og vitsmunalegrar starfsemi. Hefðin lýsir oft tveimur stigum: Neðra Gan Eden, sem er jarðnesk paradís þar sem sálirnar njóta áþreifanlegrar, þótt enn andlegrar, sælu, og Efra Gan Eden, hrein andleg og himnesk ríki. Í Efra Gan Eden „hvíla“ sálirnar ekki heldur taka virkan þátt í að skilja dýpstu leyndardóma Tórunnar og eðli Guðs. Mesta gleðin er ekki líkamleg nautn heldur upplifunin af *Ziv HaShekhinah*, að baða sig í geislum nærveru Guðs. Sálirnar sitja þar sagðar í himneskum akademíu (*yeshiva shel ma'alah*) og halda áfram andlegum þroska sínum, nálgast Guð sífellt meira í ástandi endalausrar sælu og skilnings.",
+      "keyTerms": [
+        "Gan Eden",
+        "Paradís",
+        "Ziv HaShekhinah",
+        "Nærvera Guðs",
+        "Yeshiva shel ma'alah"
+      ],
+      "xpReward": 86,
+      "questions": [
+        {
+          "id": "judaism-q5-1",
+          "type": "multipleChoice",
+          "question": "Hver er talin mesta gleði sálar í Gan Eden?",
+          "options": [
+            "Að hitta alla týnda ættingja",
+            "Að hvíla sig eftir strit lífsins",
+            "Að nema Tóruna og baða sig í nærveru Guðs",
+            "Að njóta endalausra líkamlegra nautna"
+          ],
+          "correctAnswer": "Að nema Tóruna og baða sig í nærveru Guðs",
+          "explanation": "Hin endanlega umbun í Gan Eden er andleg og vitsmunaleg: að baða sig í *Ziv HaShekhinah* (geislum nærveru Guðs) og kafa í endalausa visku Tórunnar."
+        },
+        {
+          "id": "judaism-q5-2",
+          "type": "multipleChoice",
+          "question": "Hvað er „yeshiva shel ma'alah“ í Gan Eden?",
+          "options": [
+            "Staður líkamlegrar hvíldar",
+            "Himnesk akademía fyrir áframhaldandi Tórunám",
+            "Dómstóll",
+            "Samkomusalur fjölskyldna"
+          ],
+          "correctAnswer": "Himnesk akademía fyrir áframhaldandi Tórunám",
+          "explanation": "Yeshiva shel ma'alah er „himneska akademían“ þar sem sálirnar halda áfram andlegum og vitsmunalegum þroska sínum með Tórunámi."
+        },
+        {
+          "id": "judaism-q5-3",
+          "type": "multipleChoice",
+          "question": "Hversu mörg stig Gan Eden eru hefðbundið lýst?",
+          "options": [
+            "Ein samfelld paradís",
+            "Tvö stig: neðra og efra",
+            "Sjö himnar",
+            "Ótal stig"
+          ],
+          "correctAnswer": "Tvö stig: neðra og efra",
+          "explanation": "Hefðin lýsir Neðra Gan Eden (áþreifanlegri andlegri sælu) og Efra Gan Eden (hreinu andlegu, himnesku ríki)."
+        },
+        {
+          "id": "judaism-q5-4",
+          "type": "trueFalse",
+          "question": "Talið er að Gan Eden hafi aðeins eitt stig tilveru, hreint andlegt.",
+          "correctAnswer": "false",
+          "explanation": "Gyðingleg hefð talar oft um tvenns konar paradís: neðra, jarðneskt Gan Eden og efra, hreint himneskt Gan Eden."
+        },
+        {
+          "id": "judaism-q5-5",
+          "type": "trueFalse",
+          "question": "Talið er að sálir í Gan Eden „hvíli“ í óvirku ástandi.",
+          "correctAnswer": "false",
+          "explanation": "Sálirnar í Gan Eden taka virkan þátt í að skilja leyndardóma Tórunnar og eðli Guðs; þetta er staður mikillar andlegrar og vitsmunalegrar starfsemi."
+        },
+        {
+          "id": "judaism-q5-6",
+          "type": "trueFalse",
+          "question": "Upplifunin af Ziv HaShekhinah vísar til þess að baða sig í geislum nærveru Guðs.",
+          "correctAnswer": "true",
+          "explanation": "Ziv HaShekhinah, upplifun geisla nærveru Guðs, er lýst sem hinni endanlegu andlegu sælu í Gan Eden."
+        }
+      ]
+    },
+    {
+      "id": "judaism-gilgul",
+      "title": "Gilgul Neshamot: Hringrás sálnanna",
+      "order": 6,
+      "content": "Þótt endurholdgun, þekkt sem *Gilgul Neshamot* („hringrás sálnanna“), sé ekki almennt viðurkennd í öllum hreyfingum gyðingdóms, er hún kjarnastef í gyðinglegri dulspeki, einkum í kabbölunni eins og Ísak Lúría (Ari) kenndi hana. Samkvæmt þessari kenningu geta sálir fæðst að nýju í nýjum líkama, einu sinni eða oftar, til að uppfylla ákveðinn tilgang. Þetta er ekki séð sem refsing heldur tækifæri. Sál getur endurfæðst til að uppfylla *mitsvu* sem hún lauk ekki í fyrra lífi, til að fullkomna eiginleika í eigin fari eða til að hjálpa annarri sál á hennar ferð. Stundum getur réttlát sál verið endurfædd einfaldlega til að leiða kynslóð. Annað skylt hugtak er *Ibbur* („getnaður“), þar sem önnur, þroskaðri sál tengist manneskju tímabundið til að hjálpa henni að sigrast á mikilli áskorun eða vinna þýðingarmikið verk. *Gilgul* bætir enn einu lagi af flækjustigi við ferð sálarinnar og gefur til kynna að líf og líf eftir dauðann séu hluti af mun stærra kosmísku ferli *Tikkun Olam* (viðgerðar heimsins).",
+      "keyTerms": [
+        "Gilgul Neshamot",
+        "Endurholdgun",
+        "Kabbala",
+        "Ísak Lúría",
+        "Ibbur",
+        "Tikkun Olam"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "judaism-q6-1",
+          "type": "multipleChoice",
+          "question": "Hver er meginástæða *Gilgul Neshamot* (endurholdgunar) í kabbölskri hugsun?",
+          "options": [
+            "Sem eilíf refsing fyrir hina illu",
+            "Til að gefa sálinni tækifæri til að uppfylla mitsvot eða fullkomna sig",
+            "Til að upplifa sérhvert mögulegt lífsform",
+            "Sem tilviljunarkennd og merkingarlaus hringrás"
+          ],
+          "correctAnswer": "Til að gefa sálinni tækifæri til að uppfylla mitsvot eða fullkomna sig",
+          "explanation": "*Gilgul* er ekki refsing heldur tækifæri fyrir sálina til að halda áfram andlegu starfi sínu, uppfylla boðorð sem hún missti af eða fínstilla eiginleika sína á mörgum lífum."
+        },
+        {
+          "id": "judaism-q6-2",
+          "type": "multipleChoice",
+          "question": "Hvaða frægi kabbalisti er helst tengdur þróun hugtaksins Gilgul?",
+          "options": [
+            "Móse Maimonídes",
+            "Rashi",
+            "Ísak Lúría (Ari)",
+            "Baal Sjem Tov"
+          ],
+          "correctAnswer": "Ísak Lúría (Ari)",
+          "explanation": "Ísak Lúría, þekktur sem Ari, var kabbalisti á 16. öld sem þróaði kenninguna um endurholdgun í gyðinglegri dulspeki sem mest."
+        },
+        {
+          "id": "judaism-q6-3",
+          "type": "multipleChoice",
+          "question": "Hvað er „Ibbur“ í gyðinglegri dulspeki?",
+          "options": [
+            "Algjör tortíming sálar",
+            "Þegar þroskaðri sál tengist tímabundið til að hjálpa manneskju",
+            "Fyrsta stig dauðans",
+            "Tegund engla"
+          ],
+          "correctAnswer": "Þegar þroskaðri sál tengist tímabundið til að hjálpa manneskju",
+          "explanation": "Ibbur („getnaður“) á sér stað þegar réttlát sál tengist lifandi manneskju tímabundið til að hjálpa henni að sigrast á áskorunum eða vinna þýðingarmikil verk."
+        },
+        {
+          "id": "judaism-q6-4",
+          "type": "trueFalse",
+          "question": "Hugtakið endurholdgun er grundvallartrú í öllum greinum gyðingdóms.",
+          "correctAnswer": "false",
+          "explanation": "Þótt þetta sé miðlæg hugmynd í gyðinglegri dulspeki (kabbölunni) er trúin á endurholdgun ekki höfð af öllum gyðingum, einkum innan skynsemishefða."
+        },
+        {
+          "id": "judaism-q6-5",
+          "type": "trueFalse",
+          "question": "Samkvæmt kabbölunni getur sál endurfæðst einfaldlega til að hjálpa við að leiða kynslóð.",
+          "correctAnswer": "true",
+          "explanation": "Stundum eru réttlátar sálir endurfæddar ekki vegna eigin fullkomnunar heldur til að þjóna sem andlegir leiðtogar og leiðsögumenn kynslóðar sinnar."
+        },
+        {
+          "id": "judaism-q6-6",
+          "type": "trueFalse",
+          "question": "Gilgul Neshamot tengist hugtakinu Tikkun Olam (viðgerð heimsins).",
+          "correctAnswer": "true",
+          "explanation": "Endurholdgun er talin hluti af stærra kosmísku ferli Tikkun Olam, þar sem sálir vinna yfir margar ævir að því að hjálpa til við að gera við og fullkomna heiminn."
+        }
+      ]
+    },
+    {
+      "id": "judaism-resurrection-rituals",
+      "title": "Helgisiðir og komandi heimurinn",
+      "order": 7,
+      "content": "Sorgarsiðir gyðinga eru djúpt tengdir viðhorfum til ferðar sálarinnar. Hið stranga sjö daga sorgartímabil *Shiva* hjálpar sálinni að losna frá jarðneskum tengslum sínum. Lestur *Kaddish* fyrir syrgjendur er ekki bæn fyrir hina dánu, heldur staðfesting á mikilleika Guðs, sem talið er að lyfti sál hins látna upp í andlegu heimana. Endanleg örlög í mörgum hefðum gyðinga eru *Olam Ha-Ba* (komandi heimurinn), hugtak sem oft fléttar saman messíasartímann og upprisu hinna dánu, *Techiat HaMeitim*. Á þessu framtíðartímabili munu hið líkamlega og hið andlega sameinast í fullkomnu lífi á jörðinni þar sem dauðinn hefur ekki lengur vald. Trúin á framtíðarupprisu líkamans er ástæðan fyrir því að hefðbundinn gyðingdómur bannar bálfarir, því líkaminn verður að varðveitast til að sameinast sálinni á ný í komandi heiminum. Þessi lokalausn, sem er sameiginleg, er endanlegt markmið sögunnar.",
+      "keyTerms": [
+        "Olam Ha-Ba",
+        "Techiat HaMeitim",
+        "Upprisa",
+        "Shiva",
+        "Kaddish",
+        "Messíasartíminn"
+      ],
+      "xpReward": 85,
+      "questions": [
+        {
+          "id": "judaism-q7-1",
+          "type": "multipleChoice",
+          "question": "Hver er meginhlutverk þess að fara með Kaddish syrgjenda?",
+          "options": [
+            "Að biðja um fyrirgefningu synda hins látna",
+            "Að lofa Guð og lyfta þannig sál hins látna",
+            "Að eiga beint samband við hinn látna",
+            "Að flýta komu Messíasar"
+          ],
+          "correctAnswer": "Að lofa Guð og lyfta þannig sál hins látna",
+          "explanation": "Kaddish er lofgjörð til Guðs sem, með því að staðfesta mikilleika hans, er talin veita sál hins látna verðleika og andlega upphafningu."
+        },
+        {
+          "id": "judaism-q7-2",
+          "type": "multipleChoice",
+          "question": "Hversu langt er hefðbundið sorgartímabil Shiva?",
+          "options": [
+            "Þrjá daga",
+            "Sjö daga",
+            "Þrjátíu daga",
+            "Eitt ár"
+          ],
+          "correctAnswer": "Sjö daga",
+          "explanation": "Shiva er hið stranga sjö daga sorgartímabil sem hjálpar sálinni að losna frá jarðneskum tengslum sínum og styður jafnframt syrgjendur."
+        },
+        {
+          "id": "judaism-q7-3",
+          "type": "multipleChoice",
+          "question": "Hvað nær Olam Ha-Ba yfir í endalokafræði gyðinga?",
+          "options": [
+            "Aðeins núverandi heiminn",
+            "Aðeins paradís fyrir réttlátar sálir",
+            "Messíasartímann og upprisu hinna dánu",
+            "Aðeins hreinsunartímabilið"
+          ],
+          "correctAnswer": "Messíasartímann og upprisu hinna dánu",
+          "explanation": "Olam Ha-Ba (komandi heimurinn) vísar til endanlegra örlaga sem fela í sér bæði messíasartímann og upprisu hinna dánu (Techiat HaMeitim)."
+        },
+        {
+          "id": "judaism-q7-4",
+          "type": "trueFalse",
+          "question": "Trúin á *Techiat HaMeitim* (upprisu hinna dánu) er ástæðan fyrir því að hefðbundinn gyðingdómur hvetur til bálfara.",
+          "correctAnswer": "false",
+          "explanation": "Þvert á móti er trúin á framtíðarupprisu líkamans meginástæðan fyrir því að hefðbundinn gyðingdómur bannar bálfarir, þar sem líkaminn á að vera óskemmdur til að rísa upp."
+        },
+        {
+          "id": "judaism-q7-5",
+          "type": "trueFalse",
+          "question": "Kaddish syrgjenda inniheldur skýrar bænir fyrir sál hins látna.",
+          "correctAnswer": "false",
+          "explanation": "Athyglisvert er að Kaddish nefnir hvorki dauðann né hinn látna; þetta er eingöngu lofgjörð til Guðs sem gagnast sálinni í gegnum verðleika syrgjandans."
+        },
+        {
+          "id": "judaism-q7-6",
+          "type": "trueFalse",
+          "question": "Gyðinglega hefðin kennir að í komandi heiminum sameinist hið líkamlega og andlega í fullkomnu lífi.",
+          "correctAnswer": "true",
+          "explanation": "Hin endanlega sýn á Olam Ha-Ba felur í sér fullkomið ástand þar sem líkami og sál sameinast á ný í heimi þar sem dauðinn er ekki lengur til."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "judaism-mastery",
+    "title": "Próf um gyðingdóm",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "judaism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hver af þessum hlutum táknar grunnstig sálarinnar, sem tengist líkamanum?",
+        "options": [
+          "Neshamah",
+          "Ruach",
+          "Nefesh",
+          "Yechidah"
+        ],
+        "correctAnswer": "Nefesh",
+        "explanation": "*Nefesh* er „dýrssálin“ eða lífskrafturinn sem lífgar líkamann."
+      },
+      {
+        "id": "judaism-mt-q2",
+        "type": "trueFalse",
+        "question": "Í almennri gyðinglegri dulspeki er Gehinnom venjulega ástand eilífrar fordæmingar.",
+        "correctAnswer": "false",
+        "explanation": "Gehinnom er fyrst og fremst skilinn sem tímabundinn staður hreinsunar, „andlegur þvottur“, sem hefðbundið varir í mesta lagi 12 mánuði."
+      },
+      {
+        "id": "judaism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Kabbölsk hugmynd um endurholdgun nefnist...",
+        "options": [
+          "Techiat HaMeitim",
+          "Olam Ha-Ba",
+          "Gilgul Neshamot",
+          "Shekhinah"
+        ],
+        "correctAnswer": "Gilgul Neshamot",
+        "explanation": "*Gilgul Neshamot* merkir bókstaflega „hringrás sálnanna“ og er dulspekileg kenning gyðinga um endurholdgun."
+      },
+      {
+        "id": "judaism-mt-q4",
+        "type": "matching",
+        "question": "Paraðu saman hugtak gyðingdóms og lýsingu þess:",
+        "pairs": [
+          {
+            "left": "Olam Ha-Zeh",
+            "right": "Þessi heimur; hið líkamlega líf sem við lifum nú."
+          },
+          {
+            "left": "Sheol",
+            "right": "Hið forna biblíulega hugtak um skuggalegan undirheim fyrir allar sálir."
+          },
+          {
+            "left": "Gan Eden",
+            "right": "Paradísin „Edengarður“ fyrir hina réttlátu."
+          },
+          {
+            "left": "Techiat HaMeitim",
+            "right": "Upprisa hinna dánu á messíasartímanum."
+          }
+        ],
+        "correctAnswer": [
+          "Olam Ha-Zeh",
+          "Þessi heimur; hið líkamlega líf sem við lifum nú.",
+          "Sheol",
+          "Hið forna biblíulega hugtak um skuggalegan undirheim fyrir allar sálir.",
+          "Gan Eden",
+          "Paradísin „Edengarður“ fyrir hina réttlátu.",
+          "Techiat HaMeitim",
+          "Upprisa hinna dánu á messíasartímanum."
+        ],
+        "explanation": "Þessi hugtök lýsa mismunandi stigum og stöðum innan gyðinglegrar endalokafræði, allt frá núverandi lífi til endanlegrar lausnar."
+      },
+      {
+        "id": "judaism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Endanleg örlög sem fela í sér fullkomna veröld og upprisu hinna dánu nefnast:",
+        "options": [
+          "Gehinnom",
+          "Sheol",
+          "Olam Ha-Ba",
+          "Karet"
+        ],
+        "correctAnswer": "Olam Ha-Ba",
+        "explanation": "*Olam Ha-Ba*, „komandi heimurinn“, vísar til tímabils endanlegrar endurlausnar, sem felur í sér upprisu hinna dánu og fullkomið ástand tilverunnar."
+      }
+    ]
+  }
+}

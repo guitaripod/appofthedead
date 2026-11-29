@@ -1,0 +1,645 @@
+{
+  "id": "buddhism",
+  "name": "Buddhismen",
+  "description": "Utforska mekaniken bakom lidande och befrielse i buddhismen, med fokus på samsara-cykeln, elementens upplösning, de sex världarna, bardo och det yttersta målet nirvana.",
+  "icon": "dharma_wheel",
+  "color": "#FF8C00",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "buddhism-intro",
+      "title": "Buddhismen: lidandets arkitektur och elementens upplösning",
+      "order": 1,
+      "content": "Buddhismen skiljer sig från många andra andliga traditioner genom att dess läror inte kretsar kring en kosmisk skapare eller en enda dom, utan kring lidandets (dukkha) invecklade mekanik och vägen till befrielse (nirvana). Inom denna ram är döden inte något yttersta slut utan bara ännu en djupgående övergång i den begynnelselösa vandringen genom samsara, tillvarons oupphörliga cykel av existens, återfödelse och ny död. Cykeln drivs av begär, aversion och ovetskap och binder varelser vid olika tillvaroområden. Buddha beskrev med stor insikt dödsögonblicket med anmärkningsvärd klinisk precision och redogjorde för en stegvis upplösning av de element som utgör en levande varelse. Först upplöses ’jord’-elementet (fasthet, kroppsliga funktioner) i ’vatten’ (flytande form och fukt), vilket ger förnimmelser av att sjunka eller krossas. Därefter upplöses ’vatten’-elementet i ’eld’ (värme, ämnesomsättning), vilket leder till att kroppsvärmen förloras och förmågan att känna törst och hunger försvinner. Sedan upplöses ’eld’-elementet i ’luft’ (rörelse, andning), vilket resulterar i att andningen upphör och man upplever starka vindar eller inre oro. Efter detta upplöses ’luft’-elementet i ’medvetande’ (sinnlig medvetenhet), vilket gör att både yttre och inre förnimmelser bleknar. Slutligen upplöses själva ’medvetandet’ i ’rymden’, vilket kulminerar i ett djupt och genomträngande ljus. Varje skede för med sig särskilda inre och yttre syner och upplevelser och ger en sista möjlighet till insikt och befrielse för dem som förberetts genom meditation och förståelse. Denna noggranna uppdelning av dödsprocessen understryker allt sammansatt väsens oständighet och tillvarons kontinuerliga, karma-drivna natur inom samsara.",
+      "keyTerms": [
+        "Samsara",
+        "Nirvana",
+        "Elementens upplösning",
+        "Dukkha",
+        "Opermanens",
+        "Karma"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q1-1",
+          "type": "multipleChoice",
+          "question": "Vad markerar döden främst i buddhismen?",
+          "options": [
+            "Tillvarons slut",
+            "Början på evig salighet",
+            "En annan övergång i samsara",
+            "En direkt väg till nirvana"
+          ],
+          "correctAnswer": "En annan övergång i samsara",
+          "explanation": "Döden markerar bara ännu en övergång i den begynnelselösa vandringen genom samsara."
+        },
+        {
+          "id": "buddhism-q1-2",
+          "type": "trueFalse",
+          "question": "Buddha beskrev inte dödsögonblicket i detalj.",
+          "correctAnswer": "false",
+          "explanation": "Buddha beskrev dödsögonblicket med klinisk precision och redogjorde för upplösningen av elementen."
+        },
+        {
+          "id": "buddhism-q1-3",
+          "type": "multipleChoice",
+          "question": "Vilket element upplöses först i dödsprocessen enligt buddhistisk lära?",
+          "options": [
+            "Vatten",
+            "Eld",
+            "Jord",
+            "Luft"
+          ],
+          "correctAnswer": "Jord",
+          "explanation": "Elementet ’jord’ (fasthet, kroppsliga funktioner) upplöses först i ’vatten’."
+        },
+        {
+          "id": "buddhism-q1-4",
+          "type": "trueFalse",
+          "question": "Samsara avser tillvarons oupphörliga cykel av existens, återfödelse och ny död.",
+          "correctAnswer": "true",
+          "explanation": "Cykeln drivs av begär, aversion och ovetskap och binder varelser vid olika tillvaroområden."
+        },
+        {
+          "id": "buddhism-q1-5",
+          "type": "multipleChoice",
+          "question": "Vad driver samsara-cykeln enligt buddhismen?",
+          "options": [
+            "Gudomlig vilja",
+            "Slumpen",
+            "Begär, aversion och ovetskap",
+            "Naturlagen ensam"
+          ],
+          "correctAnswer": "Begär, aversion och ovetskap",
+          "explanation": "Cykeln drivs av begär, aversion och ovetskap och binder varelser vid olika tillvaroområden."
+        },
+        {
+          "id": "buddhism-q1-6",
+          "type": "trueFalse",
+          "question": "Medvetandet upplöses i rymden som det sista steget i dödsprocessen.",
+          "correctAnswer": "true",
+          "explanation": "Slutligen upplöses själva ’medvetandet’ i ’rymden’, vilket kulminerar i ett djupt och genomträngande ljus."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-god-asura",
+      "title": "Gudarnas och asuras världar: njutning, strid och obeständighet",
+      "order": 2,
+      "content": "De sex tillvarons världar (eller återfödelsens världar), som omfattar alla möjligheter inom samsara, är inte bara bokstavliga bestämmelser utan också djupt sammanflätade med medvetandetillstånd och karmiska avtryck. Gudarnas världar (Deva Loka) glimmar av ofattbar njutning och gränslös trygghet. Här lever väsen som kallas devas under oerhört långa tider, somliga i miljontals år, och bebor subtila kroppar av rent ljus, där varje önskan tycks uppfyllas utan ansträngning. De besitter enorm makt och bor i storslagna himmelspalats och upplever ständig glädje och sinnliga njutningar. Denna komfort utgör emellertid ett djupt andligt hinder: andlig utveckling, som att utöva Dharma eller odla visdom, är mycket svår, om inte omöjlig, i ett tillstånd utan lidande och brådska. Devas, uppslukade av sina njutningar, glömmer ofta sin tillvaros oständiga natur. När deras enorma ackumulerade förtjänst slutligen förbrukas upplever de ett förödande ’fall’ och inser att deras saliga tillvaro håller på att ta slut, vilket ofta leder till stor sorg och en efterföljande återfödelse i lägre världar på grund av deras klamrande och begär. Asura-världarna bebos av asuror, mäktiga halvgudar som har nästan gudomlig styrka och långt liv och ofta bor i överdådiga städer. Ändå är de ständigt förtärda av oerhörd svartsjuka, avund och högmod. Deras värld kännetecknas av ständig strid och evig krigföring mot devas, som de avundas. Trots sin makt slösar asuraerna sina storslagna krafter på oupphörlig konflikt och otillfredsställelse och finner aldrig verklig frid eller tillfredsställelse. Återfödelse i asura-världen är vanligtvis en följd av tidigare handlingar som drivits av intensiv tävlingslust, svartsjuka, arrogans och en önskan att dominera andra. Både gudarnas och asuras världar är, trots sin uppenbara prakt eller makt, i slutändan oständiga bestämmelser inom samsara och erbjuder ingen varaktig befrielse från lidande.",
+      "keyTerms": [
+        "De sex världarna",
+        "Gudarnas världar (Deva Loka)",
+        "Devas",
+        "Asuras",
+        "Karmisk utmattning",
+        "Oständighet",
+        "Svartsjuka",
+        "Högmod"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q2-1",
+          "type": "multipleChoice",
+          "question": "Varför är andlig utveckling svår i gudarnas världar?",
+          "options": [
+            "För mycket lidande",
+            "För mycket komfort",
+            "Brist på begär",
+            "Brist på kunskap"
+          ],
+          "correctAnswer": "För mycket komfort",
+          "explanation": "Andlig utveckling blir omöjlig i den komfort som råder i gudarnas världar."
+        },
+        {
+          "id": "buddhism-q2-2",
+          "type": "trueFalse",
+          "question": "Asuror är kända för sin fridfulla och samarbetsvilliga natur.",
+          "correctAnswer": "false",
+          "explanation": "Asuror brinner av svartsjuka och för en evig krig mot gudarna."
+        },
+        {
+          "id": "buddhism-q2-3",
+          "type": "multipleChoice",
+          "question": "Vad händer med devas när deras förtjänst tar slut?",
+          "options": [
+            "De uppnår nirvana",
+            "De blir asuror",
+            "De upplever ett förödande fall och återföds i lägre världar",
+            "De stannar för evigt i gudarnas världar"
+          ],
+          "correctAnswer": "De upplever ett förödande fall och återföds i lägre världar",
+          "explanation": "När deras enorma ackumulerade förtjänst slutligen förbrukas upplever de ett förödande ’fall’, som ofta leder till stor sorg och en efterföljande återfödelse i lägre världar på grund av deras klamrande och begär."
+        },
+        {
+          "id": "buddhism-q2-4",
+          "type": "trueFalse",
+          "question": "Devas kan leva i miljontals år i himmelspalats.",
+          "correctAnswer": "true",
+          "explanation": "Här lever väsen som kallas devas under oerhört långa tider, somliga i miljontals år, och bebor subtila kroppar av rent ljus."
+        },
+        {
+          "id": "buddhism-q2-5",
+          "type": "multipleChoice",
+          "question": "Vad kännetecknar främst asura-världen?",
+          "options": [
+            "Fullkomlig frid och tillfredsställelse",
+            "Ständig strid och evig krigföring",
+            "Djup meditation och visdom",
+            "Extrem fattigdom och hunger"
+          ],
+          "correctAnswer": "Ständig strid och evig krigföring",
+          "explanation": "Deras värld kännetecknas av ständig strid och evig krigföring mot devas, som de avundas."
+        },
+        {
+          "id": "buddhism-q2-6",
+          "type": "trueFalse",
+          "question": "Både gudarnas och asuras världar erbjuder permanent befrielse från lidande.",
+          "correctAnswer": "false",
+          "explanation": "Både gudarnas och asuras världar är, trots sin uppenbara prakt eller makt, i slutändan oständiga bestämmelser inom samsara och erbjuder ingen varaktig befrielse från lidande."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-human-animal",
+      "title": "Människans och djurens världar: möjlighet och hinder",
+      "order": 3,
+      "content": "Människovärlden (Manusya Loka) anses vara unikt värdefull och optimalt lämpad för andlig utveckling inom samsara. Det är den enda världen där upplysning (bodhi) och i slutändan nirvana verkligen kan uppnås. Detta beror på att den mänskliga erfarenheten erbjuder en känslig och avgörande balans mellan lidande och lycka. Till skillnad från extremerna i gudarnas världar, där komforten gör andlig sökan onödig, eller de lägre världarna, där lidandet är för överväldigande för fokuserad övning, ger den mänskliga tillvaron precis tillräckligt med lidande för att väcka sökandet efter befrielse, och tillräckligt med frihet och intelligens för att fullfölja det. Därför liknas en ’värdefull människofödsel’ ofta vid en sällsynt juvel, en flyktig möjlighet som inte bör slösas bort. Det är den idealiska grunden för att förstå de fyra ädla sanningarna och att utöva den åttafaldiga vägen. Återfödelse i människovärlden är ett resultat av en balans mellan goda och onda karmiska handlingar, kombinerat med önskningar om framtida mänsklig tillvaro. Djurvärlden (Tiryak Yoni) kännetecknas av ett medvetande som till övervägande del är höljt i ovetskap, instinkt och en genomgripande oförmåga att förstå eller utöva Dharma. Djur utstår enorma lidanden genom rovdjur, exploatering av människor och ständig rädsla. Deras tillvaro drivs i huvudsak av grundläggande drifter som hunger, överlevnad och fortplantning, vilket lämnar liten kapacitet för andlig kontemplation eller etisk urskiljning. Tibetanska buddhistiska texter ger detaljerade redogörelser för specifika karmiska orsaker som kan leda till återfödelse i djurvärlden. Till exempel sägs allvarligt sexuellt missbruk, särskilt otrohet eller exploatering, leda till återfödelse som maskar, insekter eller fåglar. Att stjäla från andra kan resultera i återfödelse som ett tamdjur som ständigt utnyttjas för arbete eller konsumtion. Att döda kan leda till återfödelse som ett bytesdjur som jagas oavbrutet. Dessa beskrivningar belyser det direkta, orsakssamband mellan handlingar (karma) och påföljande tillstånd av tillvaro och understryker vikten av etiskt handlande i människovärlden för att undvika sådana olyckliga återfödelser.",
+      "keyTerms": [
+        "Människovärlden",
+        "Upplysning (Bodhi)",
+        "Värdefull människofödsel",
+        "Djurvärlden",
+        "Dharma",
+        "De fyra ädla sanningarna",
+        "Den åttafaldiga vägen",
+        "Karmiska orsaker"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q3-1",
+          "type": "multipleChoice",
+          "question": "Vilken värld anses optimal för andlig utveckling och upplysning i buddhismen?",
+          "options": [
+            "Gudarnas värld",
+            "Djurvärlden",
+            "Människovärlden",
+            "Helvetsvärlden"
+          ],
+          "correctAnswer": "Människovärlden",
+          "explanation": "Människovärlden balanserar lidande och lycka optimalt för andlig utveckling, vilket gör upplysning möjlig där."
+        },
+        {
+          "id": "buddhism-q3-2",
+          "type": "trueFalse",
+          "question": "Djur i djurvärlden kan förstå dharma.",
+          "correctAnswer": "false",
+          "explanation": "Djur har ett medvetande som är höljt i ovetskap och saknar förmåga att förstå dharma."
+        },
+        {
+          "id": "buddhism-q3-3",
+          "type": "multipleChoice",
+          "question": "Varför anses mänsklig födsel vara ’värdefull’ i buddhismen?",
+          "options": [
+            "Människor har de längsta livslängderna",
+            "Människor är de mäktigaste varelserna",
+            "Den erbjuder den ideala balansen för andlig befrielse",
+            "Människor upplever inget lidande"
+          ],
+          "correctAnswer": "Den erbjuder den ideala balansen för andlig befrielse",
+          "explanation": "Den mänskliga erfarenheten erbjuder en känslig och avgörande balans mellan lidande och lycka, vilket gör den till den enda världen där upplysning är möjlig."
+        },
+        {
+          "id": "buddhism-q3-4",
+          "type": "trueFalse",
+          "question": "En ’värdefull människofödsel’ är vanlig och lätt att få.",
+          "correctAnswer": "false",
+          "explanation": "En ’värdefull människofödsel’ liknas ofta vid en sällsynt juvel, en flyktig möjlighet som inte bör slösas bort."
+        },
+        {
+          "id": "buddhism-q3-5",
+          "type": "multipleChoice",
+          "question": "Vad kan enligt tibetanska texter leda till återfödelse som tamdjur?",
+          "options": [
+            "Meditationsövning",
+            "Att stjäla från andra",
+            "Välgörenhet",
+            "Att söka visdom"
+          ],
+          "correctAnswer": "Att stjäla från andra",
+          "explanation": "Att stjäla från andra kan resultera i återfödelse som ett tamdjur som ständigt utnyttjas för arbete eller konsumtion."
+        },
+        {
+          "id": "buddhism-q3-6",
+          "type": "trueFalse",
+          "question": "Djurvärlden kännetecknas av ett medvetande som till övervägande del styrs av instinkt och grundläggande drifter.",
+          "correctAnswer": "true",
+          "explanation": "Deras tillvaro drivs i huvudsak av grundläggande drifter som hunger, överlevnad och fortplantning, vilket lämnar liten kapacitet för andlig kontemplation eller etisk urskiljning."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-hungry-ghosts",
+      "title": "Den hungrande andens värld: ständig längtan och brist",
+      "order": 4,
+      "content": "Den hungrande andens värld (Preta Loka) är ett särskilt gripande och oroande tillstånd inom samsara, präglat av omättlig längtan och ständig brist. Hungriga andar (pretas) lever i ett skymningsrike som sägs överlappa vår mänskliga värld, osynliga men ständigt närvarande. Deras mest påfallande fysiska kännetecken är nålsmala halsar, ofta lika smala som ett nålsöga, och bergsstora magar, ständigt svullna och tomma. Denna fysiska missbildning gestaltar på ett perfekt sätt deras inre tillstånd: en otillfredsställbar hunger och törst som aldrig kan stillas, hur mycket de än förtär. De kan hitta mat eller vatten, men det förvandlas ofta till eld, var eller andra motbjudande ämnen när det når deras munnar, eller passerar helt enkelt genom deras små halsar utan att ge näring. Pretas lidande är intensivt: de plågas av ständig gnagande hunger, extrem törst, utmattning av ett oupphörligt sökande efter föda, och djup frustration och förtvivlan. De kan också drabbas av exponering för hårda element och extrema temperaturer. Återfödelse i den hungriga andens värld är i första hand ett resultat av handlingar rotade i extrem girighet, snålhet, gnidighet och hamstring i tidigare liv. De som klamrade sig omåttligt fast vid sina ägodelar, vägrade dela med sig till andra eller utnyttjade andra för materiell vinning hamnar ofta fångade i denna värld och upplever just den brist de själva tillfogat andra eller fruktat. Att till exempel vägra ge välgörenhet, hamstra resurser eller manipulera andra för egen vinning är karmiska orsaker som leder till detta plågsamma tillstånd. Denna värld fungerar som en levande illustration av den buddhistiska principen att ohederliga sinnestillstånd och handlingar direkt tar sig uttryck i motsvarande lidande i framtida tillvaro.",
+      "keyTerms": [
+        "Hungriga andar (pretas)",
+        "Preta Loka",
+        "Omättlig längtan",
+        "Ständig brist",
+        "Girighet",
+        "Snålhet",
+        "Hamstring",
+        "Karmisk orsak"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q4-1",
+          "type": "multipleChoice",
+          "question": "Vad är ett främsta kännetecken för en hungrig ande?",
+          "options": [
+            "Fullkomlig visdom",
+            "Evig glädje",
+            "Nålsmala halsar och bergsstora magar",
+            "Exceptionell styrka"
+          ],
+          "correctAnswer": "Nålsmala halsar och bergsstora magar",
+          "explanation": "Hungriga andar beskrivs med nålsmala halsar och bergsstora magar och är ständigt utsvultna."
+        },
+        {
+          "id": "buddhism-q4-2",
+          "type": "multipleChoice",
+          "question": "Vilken är den främsta karmiska orsaken till återfödelse i den hungriga andens värld?",
+          "options": [
+            "Extrem generositet",
+            "Extrem girighet och snålhet",
+            "Att göra goda gärningar",
+            "Att söka upplysning"
+          ],
+          "correctAnswer": "Extrem girighet och snålhet",
+          "explanation": "Återfödelse i den hungriga andens värld är i första hand ett resultat av handlingar rotade i extrem girighet, snålhet, gnidighet och hamstring i tidigare liv."
+        },
+        {
+          "id": "buddhism-q4-3",
+          "type": "trueFalse",
+          "question": "Hungriga andar kan lätt finna tillfredsställelse för sin hunger och törst.",
+          "correctAnswer": "false",
+          "explanation": "De kan hitta mat eller vatten, men det förvandlas ofta till eld, var eller andra motbjudande ämnen när det når deras munnar, eller passerar genom deras små halsar utan att ge näring."
+        },
+        {
+          "id": "buddhism-q4-4",
+          "type": "trueFalse",
+          "question": "Den hungriga andens värld existerar helt skild från den mänskliga världen.",
+          "correctAnswer": "false",
+          "explanation": "Hungriga andar (pretas) lever i ett skymningsrike som sägs överlappa vår mänskliga värld, osynliga men ständigt närvarande."
+        },
+        {
+          "id": "buddhism-q4-5",
+          "type": "multipleChoice",
+          "question": "Vad kan mat förvandlas till när den når en hungrig andes mun?",
+          "options": [
+            "Guld och juveler",
+            "Söt nektar",
+            "Eld, var eller motbjudande ämnen",
+            "Rent vatten"
+          ],
+          "correctAnswer": "Eld, var eller motbjudande ämnen",
+          "explanation": "De kan hitta mat eller vatten, men det förvandlas ofta till eld, var eller andra motbjudande ämnen när det når deras munnar."
+        },
+        {
+          "id": "buddhism-q4-6",
+          "type": "trueFalse",
+          "question": "Att vägra ge välgörenhet i ett tidigare liv kan leda till återfödelse som hungrig ande.",
+          "correctAnswer": "true",
+          "explanation": "Att vägra ge välgörenhet, hamstra resurser eller manipulera andra för egen vinning är karmiska orsaker som leder till detta plågsamma tillstånd."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-hell",
+      "title": "Helvetsvärldarna: intensivt lidande och karmisk rening",
+      "order": 5,
+      "content": "Helvetsvärldarna (Naraka Loka) utgör de lägsta och mest plågsamma tillstånden inom samsara, präglade av intensivt och långvarigt lidande. Dessa världar är inte platser för evig fördömelse i den abrahamitiska meningen, utan tillstånd där väsen upplever hela mognadsprocessen av mycket negativ karma tills denna karmiska skuld är uttömd. Även om varaktigheten kan uppgå till eoner är den slutligen ändlig. Buddhistisk kosmologi beskriver utförligt olika slags helveten, som främst delas in i åtta heta helveten och åtta kalla helveten, samt ett stort antal kringliggande helveten. De åtta heta helvetena tillfogar lidande genom extrem värme och eld: 1. **Sanjiva (Återupplivningshelvetet):** Väsen dödas och återuppväcks oupphörligt för att på nytt uppleva tortyr. 2. **Kala Sutra (Svarta trådens helvete):** Kropparna märks med svarta linjer och sågas längs dem. 3. **Sanghata (Krossningshelvetet):** Väsen krossas mellan berg eller järnpressar. 4. **Raurava (Skrikhelvetet):** Invånarna utstöter plågsamma skrik av smärta. 5. **Maha Raurava (Det stora skrikhelvetet):** Ännu intensivare skrik och lidande. 6. **Tapana (Upphettningshelvetet):** Väsen spetsas på heta järnpålar. 7. **Pratapana (Det intensivt upphettande helvetet):** Ännu hetare spetsning. 8. **Avici (Det oavbrutna helvetet):** Det mest fruktansvärda av de heta helvetena, där lidandet är oupphörligt och utan avbrott under oanade tidsrymder. De åtta kalla helvetena tillfogar lidande genom extrem kyla: 1. **Arbuda (Blåsehelvetet):** Kroppen täcks av blåsor. 2. **Nirarbuda (Det brustande blåsehelvetet):** Blåsorna brister. 3. **Atata (Skakhelvetet):** Konstant darrning med ljud. 4. **Hahava (Klagohelvetet):** De lidande utstöter sorgsna rop. 5. **Huhuva (Stönhelvetet):** Stönande på grund av extrem kyla. 6. **Utpala (Blå lotushelvetet):** Kroppen blir blå och spricker likt en blå lotus. 7. **Padma (Lotushelvetet):** Kroppen blir röd och spricker upp likt en röd lotus. 8. **Maha Padma (Det stora lotushelvetet):** Kroppen spricker i otaliga bitar likt en stor lotus. Dessa helveten är det direkta resultatet av handlingar drivna av intensivt hat, vrede, grymhet och våld. Mord, allvarlig fysisk skada eller långvarig illvilja kan till exempel leda till återfödelse i dessa skräckinjagande världar. Trots sin skrämmande natur är helvetenas syfte rening genom lidande, så att de karmiska avtrycken kan arbetas ut och så småningom leda till återfödelse i högre världar när den negativa karman är uttömd.",
+      "keyTerms": [
+        "Helvetsvärldarna (Naraka Loka)",
+        "Heta helvetena",
+        "Kalla helvetena",
+        "Sanjiva-helvetet",
+        "Avici-helvetet",
+        "Karmisk skuld",
+        "Ändligt lidande",
+        "Hat",
+        "Grymhet"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q5-1",
+          "type": "multipleChoice",
+          "question": "Vilket av följande är INTE ett av de åtta heta helvetena?",
+          "options": [
+            "Sanjiva",
+            "Avici",
+            "Kala Sutra",
+            "Arbuda"
+          ],
+          "correctAnswer": "Arbuda",
+          "explanation": "Arbuda är ett av de åtta kalla helvetena, inte ett av de heta."
+        },
+        {
+          "id": "buddhism-q5-2",
+          "type": "trueFalse",
+          "question": "Buddhistiska helveten betraktas som evig fördömelse.",
+          "correctAnswer": "false",
+          "explanation": "Till skillnad från evig fördömelse varar dessa tillstånd precis så länge som karman bestämmer, kanske eoner, men ändå ändligt."
+        },
+        {
+          "id": "buddhism-q5-3",
+          "type": "multipleChoice",
+          "question": "Vad är den främsta karmiska orsaken till återfödelse i helvetsvärldarna?",
+          "options": [
+            "Extrem generositet",
+            "Intensivt hat, vrede och grymhet",
+            "Att söka upplysning",
+            "Intellektuell arrogans"
+          ],
+          "correctAnswer": "Intensivt hat, vrede och grymhet",
+          "explanation": "Dessa helveten är det direkta resultatet av handlingar drivna av intensivt hat, vrede, grymhet och våld."
+        },
+        {
+          "id": "buddhism-q5-4",
+          "type": "multipleChoice",
+          "question": "I vilket heta helvete dödas och återuppväcks väsen oupphörligt för att på nytt uppleva tortyr?",
+          "options": [
+            "Avici",
+            "Sanghata",
+            "Sanjiva",
+            "Tapana"
+          ],
+          "correctAnswer": "Sanjiva",
+          "explanation": "Sanjiva (Återupplivningshelvetet) är där väsen dödas och återuppväcks oupphörligt för att på nytt uppleva tortyr."
+        },
+        {
+          "id": "buddhism-q5-5",
+          "type": "trueFalse",
+          "question": "Avici-helvetet kännetecknas av tillfälliga perioder av lindring från lidandet.",
+          "correctAnswer": "false",
+          "explanation": "Avici (Det oavbrutna helvetet): Det mest fruktansvärda av de heta helvetena, där lidandet är oupphörligt och utan avbrott under oanade tidsrymder."
+        },
+        {
+          "id": "buddhism-q5-6",
+          "type": "multipleChoice",
+          "question": "I vilket kallt helvete blir kroppen blå och spricker likt en blå lotus?",
+          "options": [
+            "Arbuda",
+            "Atata",
+            "Utpala",
+            "Padma"
+          ],
+          "correctAnswer": "Utpala",
+          "explanation": "Utpala (Blå lotushelvetet): Kroppen blir blå och spricker likt en blå lotus."
+        }
+      ]
+    },
+    {
+      "id": "buddhism-bardo-nirvana",
+      "title": "Bardo och nirvana: övergång, befrielse och det obetingade",
+      "order": 6,
+      "content": "I den tibetanska buddhistiska traditionen är bardo, mellantillståndet efter döden, en avgörande och djupgående period som varar upp till fyrtionio dagar och som erbjuder betydande möjligheter till befrielse eller avgör nästa återfödelse. Den delas i huvudsak in i tre faser: 1. **Chikhai Bardo (Bardo i dödsögonblicket):** I det exakta ögonblicket av döden framträder den mest subtila nivån av medvetande som ’verklighetens klara ljus’, den grundläggande rena medvetenheten. För en högt realiserad utövare leder insikten om detta klara ljus till omedelbar befrielse in i nirvana. 2. **Chonyid Bardo (Bardo för dharmata/upplevelse av verkligheten):** Efter det klara ljuset går medvetandet in i en levande, ofta överväldigande fas där det möter lysande syner och ljud, inklusive både fredliga och vredgade gudomligheter. Dessa gudomligheter är inte yttre väsen utan dynamiska, energifyllda projektioner av ens egna sinne, som uppstår ur tidigare karmiska avtryck. Att känna igen dem som sådana, snarare än som yttre hot eller frälsare, är nyckeln till befrielse. Att inte känna igen dem leder till rädsla och förvirring. 3. **Sidpa Bardo (Bardo för blivande/återfödelse):** Om befrielse inte uppnås i de tidigare faserna övergår medvetandet i denna sista bardofas, drivet av ’karmiska vindar’. Här upplever man starka drifter och syner som rör framtida återfödelser och ser ibland glimtar av blivande föräldrar eller nya omgivningar. Sinnet, som är mycket formbart, kan ännu påverka sin destination. Bardoläras yttersta syfte är att vägleda medvetandet genom dessa faser, minimera rädsla och förvirring och maximera chansen till en gynnsam återfödelse eller, helst, fullständig befrielse. Bortom alla samsaras världar, bortom tillvaro och icke-tillvaro, ligger nirvana. Detta yttersta mål i buddhismen är inte en plats, en himmel eller ett tillstånd av varande i konventionell mening. Det är det fullständiga upphörandet av lidande (dukkha), begär och återfödelsens cykel. Buddha vägrade berömt att svara på om upplysta väsen existerar efter döden och jämförde det med en ’slocknad eld’: den går helt enkelt ut, obestämbar och bortom konventionell beskrivning. Vissa buddhistiska skolor beskriver nirvana som ett djupt upphörande, ’utblåsandet’ av elden från girighet, hat och ovetskap. Andra betonar det som ett obetingat, icke-sammansatt tillstånd av yttersta salighet, lugn och frihet, bortom alla mentala konstruktioner och dualiteter. Alla är dock överens om att nirvana innebär det fullständiga och oåterkalleliga slutet på den tröttsamma cykeln av återfödelse och lidande, den yttersta friheten från samsara.",
+      "keyTerms": [
+        "Bardo",
+        "Chikhai Bardo",
+        "Chonyid Bardo",
+        "Sidpa Bardo",
+        "Verklighetens klara ljus",
+        "Fredliga och vredgade gudomligheter",
+        "Karmiska vindar",
+        "Nirvana",
+        "Upphörande av lidande",
+        "Obetingad salighet",
+        "Samsara"
+      ],
+      "xpReward": 100,
+      "questions": [
+        {
+          "id": "buddhism-q6-1",
+          "type": "multipleChoice",
+          "question": "Hur länge kan bardo-tillståndet vara?",
+          "options": [
+            "Sju dagar",
+            "Tjugoen dagar",
+            "Fyrtionio dagar",
+            "Evigt"
+          ],
+          "correctAnswer": "Fyrtionio dagar",
+          "explanation": "Bardo, enligt den tibetanska traditionen, är mellantillståndet efter döden och varar upp till fyrtionio dagar."
+        },
+        {
+          "id": "buddhism-q6-2",
+          "type": "trueFalse",
+          "question": "Nirvana betraktas som en bokstavlig tillvarons värld, likt ett paradis.",
+          "correctAnswer": "false",
+          "explanation": "Nirvana överskrider alla världar: varken tillvaro eller icke-tillvaro, bortom alla kategorier."
+        },
+        {
+          "id": "buddhism-q6-3",
+          "type": "multipleChoice",
+          "question": "Vad är ’verklighetens klara ljus’ i bardo?",
+          "options": [
+            "En hallucination",
+            "En chans till omedelbar befrielse",
+            "En syn av helvetet",
+            "Ett tecken på återfödelse"
+          ],
+          "correctAnswer": "En chans till omedelbar befrielse",
+          "explanation": "Dödsögonblicket för med sig verklighetens klara ljus, en chans till omedelbar befrielse om det känns igen."
+        },
+        {
+          "id": "buddhism-q6-4",
+          "type": "multipleChoice",
+          "question": "Vilken bardofas innebär möten med fredliga och vredgade gudomligheter?",
+          "options": [
+            "Chikhai Bardo",
+            "Chonyid Bardo",
+            "Sidpa Bardo",
+            "Nirvana Bardo"
+          ],
+          "correctAnswer": "Chonyid Bardo",
+          "explanation": "I Chonyid Bardo möter medvetandet lysande syner och ljud, inklusive både fredliga och vredgade gudomligheter."
+        },
+        {
+          "id": "buddhism-q6-5",
+          "type": "trueFalse",
+          "question": "De fredliga och vredgade gudomligheterna i bardo är yttre väsen som skickats för att döma själen.",
+          "correctAnswer": "false",
+          "explanation": "Dessa gudomligheter är inte yttre väsen utan dynamiska, energifyllda projektioner av ens egna sinne, som uppstår ur tidigare karmiska avtryck."
+        },
+        {
+          "id": "buddhism-q6-6",
+          "type": "multipleChoice",
+          "question": "Vad driver medvetandet i Sidpa Bardo?",
+          "options": [
+            "Gudomlig vägledning",
+            "Karmiska vindar",
+            "Slumpen",
+            "Yttre gudomligheter"
+          ],
+          "correctAnswer": "Karmiska vindar",
+          "explanation": "Om befrielse inte uppnås i de tidigare faserna övergår medvetandet i denna sista bardofas, drivet av ’karmiska vindar’."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "buddhism-mastery",
+    "title": "Buddhismens mästarprov",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "buddhism-mt-q1",
+        "type": "multipleChoice",
+        "question": "Vilken av följande världar anses optimal för andlig utveckling i buddhismen?",
+        "options": [
+          "Gudarnas värld",
+          "Djurvärlden",
+          "Människovärlden",
+          "Den hungriga andens värld"
+        ],
+        "correctAnswer": "Människovärlden",
+        "explanation": "Människovärlden balanserar lidande och lycka optimalt för andlig utveckling."
+      },
+      {
+        "id": "buddhism-mt-q2",
+        "type": "trueFalse",
+        "question": "Buddhistiska helvetsvärldar är eviga.",
+        "correctAnswer": "false",
+        "explanation": "Buddhistiska helvetsvärldar varar precis så länge som karman bestämmer, kanske eoner, men ändå ändligt."
+      },
+      {
+        "id": "buddhism-mt-q3",
+        "type": "multipleChoice",
+        "question": "Vad är ’bardo’ i tibetansk buddhism?",
+        "options": [
+          "Ett tillstånd av evig salighet",
+          "Återfödelsens cykel",
+          "Ett mellantillstånd efter döden",
+          "En form av meditation"
+        ],
+        "correctAnswer": "Ett mellantillstånd efter döden",
+        "explanation": "Bardo är mellantillståndet efter döden som varar upp till fyrtionio dagar."
+      },
+      {
+        "id": "buddhism-mt-q4",
+        "type": "matching",
+        "question": "Para ihop det buddhistiska begreppet med dess beskrivning:",
+        "pairs": [
+          {
+            "left": "Samsara",
+            "right": "Cykeln av död och återfödelse"
+          },
+          {
+            "left": "Nirvana",
+            "right": "Överskridande av alla världar, slutet på återfödelsen"
+          },
+          {
+            "left": "Devas",
+            "right": "Väsen i gudarnas världar"
+          },
+          {
+            "left": "Pretas",
+            "right": "Hungriga andar"
+          }
+        ],
+        "correctAnswer": [
+          "Samsara",
+          "Cykeln av död och återfödelse",
+          "Nirvana",
+          "Överskridande av alla världar, slutet på återfödelsen",
+          "Devas",
+          "Väsen i gudarnas världar",
+          "Pretas",
+          "Hungriga andar"
+        ],
+        "explanation": "Dessa är centrala begrepp i buddhistisk föreställning om livet efter döden."
+      },
+      {
+        "id": "buddhism-mt-q5",
+        "type": "multipleChoice",
+        "question": "Vilket element upplöses först i dödsprocessen enligt buddhistisk lära?",
+        "options": [
+          "Vatten",
+          "Eld",
+          "Jord",
+          "Luft"
+        ],
+        "correctAnswer": "Jord",
+        "explanation": "Elementet ’jord’ (fasthet, kroppsliga funktioner) upplöses först i ’vatten’."
+      },
+      {
+        "id": "buddhism-mt-q6",
+        "type": "multipleChoice",
+        "question": "Vad händer med devas när deras förtjänst tar slut?",
+        "options": [
+          "De uppnår nirvana",
+          "De blir asuror",
+          "De upplever ett förödande fall och återföds i lägre världar",
+          "De stannar för evigt i gudarnas världar"
+        ],
+        "correctAnswer": "De upplever ett förödande fall och återföds i lägre världar",
+        "explanation": "När deras enorma ackumulerade förtjänst slutligen förbrukas upplever de ett förödande ’fall’, som ofta leder till stor sorg och en efterföljande återfödelse i lägre världar på grund av deras klamrande och begär."
+      },
+      {
+        "id": "buddhism-mt-q7",
+        "type": "multipleChoice",
+        "question": "Vilken är den främsta karmiska orsaken till återfödelse i den hungriga andens värld?",
+        "options": [
+          "Extrem generositet",
+          "Extrem girighet och snålhet",
+          "Att göra goda gärningar",
+          "Att söka upplysning"
+        ],
+        "correctAnswer": "Extrem girighet och snålhet",
+        "explanation": "Återfödelse i den hungriga andens värld är i första hand ett resultat av handlingar rotade i extrem girighet, snålhet, gnidighet och hamstring i tidigare liv."
+      },
+      {
+        "id": "buddhism-mt-q8",
+        "type": "multipleChoice",
+        "question": "Vilket heta helvete kännetecknas av att väsen dödas och återuppväcks oupphörligt för tortyr?",
+        "options": [
+          "Avici",
+          "Sanghata",
+          "Sanjiva",
+          "Tapana"
+        ],
+        "correctAnswer": "Sanjiva",
+        "explanation": "Sanjiva (Återupplivningshelvetet) är där väsen dödas och återuppväcks oupphörligt för att på nytt uppleva tortyr."
+      },
+      {
+        "id": "buddhism-mt-q9",
+        "type": "multipleChoice",
+        "question": "Vilken bardofas innebär möten med fredliga och vredgade gudomligheter?",
+        "options": [
+          "Chikhai Bardo",
+          "Chonyid Bardo",
+          "Sidpa Bardo",
+          "Nirvana Bardo"
+        ],
+        "correctAnswer": "Chonyid Bardo",
+        "explanation": "I Chonyid Bardo möter medvetandet lysande syner och ljud, inklusive både fredliga och vredgade gudomligheter."
+      },
+      {
+        "id": "buddhism-mt-q10",
+        "type": "trueFalse",
+        "question": "Människovärlden anses vara olämplig för andlig utveckling på grund av för mycket lidande.",
+        "correctAnswer": "false",
+        "explanation": "Människovärlden balanserar lidande och lycka unikt, vilket gör den optimalt lämpad för andlig utveckling och upplysning."
+      }
+    ]
+  }
+}

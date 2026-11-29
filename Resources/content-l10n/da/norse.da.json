@@ -1,0 +1,797 @@
+{
+  "id": "norse",
+  "name": "Nordisk",
+  "description": "Rejs gennem det nordiske dødsrige, hvor død i kamp fører til Valhallas evige gilde, mens de fleste sjæle vandrer til Hels tågede rige, og alle venter på Ragnaroks endelige forvandling.",
+  "icon": "mjolnir",
+  "color": "#4B0082",
+  "totalXP": 700,
+  "lessons": [
+    {
+      "id": "norse-intro",
+      "title": "Nordisk: Krigerens dødsrige",
+      "order": 1,
+      "content": "Den nordiske mytologi ser ikke døden som en ende, men som en overgang til riger, der afspejler, hvordan man døde. Dødsmåden afgjorde ens bestemmelsessted i dødsriget mere end den moralske levevis. Krigere, der døde ærefuldt i kamp, blev udvalgt af Odins valkyrier til Valhalla, mens dem, der druknede, hørte til under Rán, og de fleste andre drog til Hels rige. Denne kosmologi understregede, at en modig død gav de største belønninger, og den prægede vikingekulturens frygtløse tilgang til krig og opdagelsesrejser. Ifølge dette syn var omstændighederne ved ens død afgørende, og de påvirkede ikke blot ens sidste hvilested, men også ens fortsatte rolle i det kosmiske drama, der førte op til og fortsatte ud over Ragnarok. Det nordiske verdensbillede integrerede døden dybt i livets væv og så den som en fortsættelse af tilværelsen, om end i en anden form, ofte med nye pligter eller muligheder. Begrebet „ære i døden“ var centralt. Det hævede dem, der faldt tappert i kamp eller mødte deres ende med mod, og sikrede, at deres minde ville leve videre i sagaer og sange, en form for udødelighed i sig selv.",
+      "keyTerms": [
+        "Valhalla",
+        "Valkyrier",
+        "Hel",
+        "Rán",
+        "Odin",
+        "Ragnarok",
+        "Ære i døden"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q1-1",
+          "type": "multipleChoice",
+          "question": "Hvad afgjorde ens bestemmelsessted i dødsriget i nordisk tro?",
+          "options": [
+            "Den moralske levevis i livet",
+            "Dødsmåden",
+            "Rigdom og status",
+            "Religiøs hengivenhed"
+          ],
+          "correctAnswer": "Dødsmåden",
+          "explanation": "Dødsmåden afgjorde bestemmelsesstedet i dødsriget mere end den moralske levevis."
+        },
+        {
+          "id": "norse-q1-2",
+          "type": "trueFalse",
+          "question": "Alle nordiske krigere kom automatisk til Valhalla efter døden.",
+          "correctAnswer": "false",
+          "explanation": "Kun krigere, der døde ærefuldt i kamp, blev udvalgt af valkyrierne til Valhalla."
+        },
+        {
+          "id": "norse-q1-3",
+          "type": "multipleChoice",
+          "question": "Hvem udvalgte krigerne til Valhalla?",
+          "options": [
+            "Odin selv",
+            "Nornerne",
+            "Valkyrierne",
+            "Thor"
+          ],
+          "correctAnswer": "Valkyrierne",
+          "explanation": "Krigere, der døde ærefuldt i kamp, blev udvalgt af Odins valkyrier."
+        },
+        {
+          "id": "norse-q1-4",
+          "type": "multipleChoice",
+          "question": "Hvilket begreb var centralt i det nordiske verdensbillede om døden?",
+          "options": [
+            "Straf for synder",
+            "Evig fred og hvile",
+            "Ære i døden og fortsat tilværelse",
+            "Genfødsel i menneskelig skikkelse"
+          ],
+          "correctAnswer": "Ære i døden og fortsat tilværelse",
+          "explanation": "Det nordiske verdensbillede integrerede døden dybt i livets væv og så den som en fortsættelse af tilværelsen, om end i en anden form, ofte med nye pligter eller muligheder. Begrebet „ære i døden“ var centralt."
+        },
+        {
+          "id": "norse-q1-5",
+          "type": "trueFalse",
+          "question": "I nordisk tro blev døden set som en fuldstændig ende uden fortsættelse.",
+          "correctAnswer": "false",
+          "explanation": "Den nordiske mytologi ser ikke døden som en ende, men som en overgang til riger, der afspejler, hvordan man døde."
+        },
+        {
+          "id": "norse-q1-6",
+          "type": "trueFalse",
+          "question": "Nordboerne troede, at dem, der druknede, blev optaget af gudinden Rán.",
+          "correctAnswer": "true",
+          "explanation": "Dem, der druknede, hørte til under Rán, mens de fleste andre drog til Hels rige."
+        }
+      ]
+    },
+    {
+      "id": "norse-valhalla",
+      "title": "Valhalla: De faldnes hal",
+      "order": 2,
+      "content": "Valhalla, „De faldnes hal“, lå som en krigerens paradis i Åsgård, aserguddernes rige. Dens storslåede arkitektur afspejlede dens krigeriske formål. Sparrene var lavet af spydskafter, taget var tækket med skinnende skjolde, og de store bænke inde i hallen var fyldt med brynjer, klar til krigernes brug. Her førte einherjerne (de heroiske døde) et herligt liv. Deres dage gik med konstant, opslidende kamp, hvor de kæmpede voldsomt til døden i store skinkampe. Ved skumringen helbredtes alle sår som ved et mirakel, og de faldne opstod igen, klar til at deltage i de nattelige gilder. De drak endeløse strømme af kraftig mjød, der flød uophørligt fra yveret på det mytiske gede Heiðrún, som åd af løvet fra verdenstræet Yggdrasil. Deres føde kom også fra vildsvinet Sæhrímnir, hvis kød altid fornyede sig selv, og som hver dag blev kogt af den guddommelige kok Andhrímnir i kedlen Eldhrímnir. Denne evige cyklus af kamp, død og gilde var ikke blot lystighed, men et afgørende træningsforløb. Den forberedte dem grundigt på den uundgåelige og endelige kamp ved Ragnarok, hvor de ville marchere ud gennem Valhallas 540 døre for at kæmpe side om side med Odin og de andre guder mod kaosets kræfter. Odin, Allfaderen, præsiderede storslået over hallen og delte sin dybe visdom og modtog vigtige efterretninger fra sine to ravne, Huginn (Tanke) og Muninn (Erindring), der hver dag fløj over de ni verdener. Tilstedeværelsen af ravnene understregede Odins konstante overblik og hans strategiske forberedelser til tidens ende. Valhalla var derfor ikke et sted for fredfyldt hvile, men et livligt, larmende og målrettet dødsrige, der rummede de nordiske krigerkulturs højeste idealer.",
+      "keyTerms": [
+        "Einherjer",
+        "Heiðrún",
+        "Sæhrímnir",
+        "Ragnarok",
+        "Huginn og Muninn",
+        "Åsgård",
+        "Yggdrasil",
+        "Andhrímnir",
+        "Eldhrímnir",
+        "Odin"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q2-1",
+          "type": "multipleChoice",
+          "question": "Hvordan var krigernes daglige rutine i Valhalla?",
+          "options": [
+            "Evig hvile og fred",
+            "Kamp om dagen, gilde om natten",
+            "Konstant bøn til Odin",
+            "Opbygning af befæstninger"
+          ],
+          "correctAnswer": "Kamp om dagen, gilde om natten",
+          "explanation": "Einherjerne tilbragte dagene i kamp til døden og opstod så igen ved skumringen til de nattelige gilder."
+        },
+        {
+          "id": "norse-q2-2",
+          "type": "trueFalse",
+          "question": "Vildsvinet Sæhrímnir blev spist helt op hver nat.",
+          "correctAnswer": "false",
+          "explanation": "De spiste kød fra vildsvinet Sæhrímnir, som fornyede sig hver dag."
+        },
+        {
+          "id": "norse-q2-3",
+          "type": "multipleChoice",
+          "question": "Hvorfor trænede krigerne uophørligt i Valhalla?",
+          "options": [
+            "For underholdningens skyld",
+            "For at imponere Odin",
+            "For at forberede sig på Ragnarok",
+            "For at få bedre mjød"
+          ],
+          "correctAnswer": "For at forberede sig på Ragnarok",
+          "explanation": "Den evige cyklus forberedte dem på Ragnarok, hvor de ville kæmpe side om side med guderne i den sidste kamp."
+        },
+        {
+          "id": "norse-q2-4",
+          "type": "multipleChoice",
+          "question": "Hvorfra kom mjødet i Valhalla, der flød uophørligt?",
+          "options": [
+            "En magisk brønd",
+            "Gedet Heiðrún",
+            "Kedlen Eldhrímnir",
+            "Floden Gjöll"
+          ],
+          "correctAnswer": "Gedet Heiðrún",
+          "explanation": "De drak mjød, der flød uophørligt fra gedet Heiðrún."
+        },
+        {
+          "id": "norse-q2-5",
+          "type": "trueFalse",
+          "question": "Valhalla lå i Midgård, menneskenes rige.",
+          "correctAnswer": "false",
+          "explanation": "Valhalla lå som en krigerens paradis i Åsgård, aserguddernes rige."
+        },
+        {
+          "id": "norse-q2-6",
+          "type": "trueFalse",
+          "question": "Einherjerne opstod igen hver aften efter at være døde i kamp om dagen.",
+          "correctAnswer": "true",
+          "explanation": "Ved skumringen helbredtes alle sår, og de faldne opstod igen, klar til at deltage i de nattelige gilder."
+        }
+      ]
+    },
+    {
+      "id": "norse-hel-realm",
+      "title": "Hels rige: Den almindelige skæbne",
+      "order": 3,
+      "content": "For de allerfleste nordiske døde, dem der ikke døde ærefuldt i kamp eller ved druknedøden, førte vejen til Hel, riget som er opkaldt efter gudinden Hel, der regerede over det. Dette skyggefulde rige var hverken et sted for pine for de onde eller et paradis for de gode, men en kold og dæmrende tilværelse for almindelige sjæle. Gudinden Hel, datter af Loke og jætteinden Angrboða, regerede over riget med en ubøjelig hånd. Hun blev afbildet med et skræmmende dobbeltvæsen: den ene side af hendes ansigt var smuk og levende, den anden forfalden og som et lig, hvilket symboliserede hendes herredømme over både liv og død. Hendes hal, Éljúðnir („Dugget af slud“), lå dybt inde i riget, hinsides den skrækindjagende bro Gjallarbrú, som strakte sig over floden Gjöll. Broen blev berømt bevogtet af jomfruen Móðguðr, som kun lod de døde passere og krævede en klar redegørelse for deres rejse. Den besværlige vandring til Hels rige tog typisk ni dage og førte sjælene nordpå og nedad gennem golde, tågede dale. For de fleste tilbød Hel et roligt efterliv, hvor man kunne genforenes med afdøde slægtninge i hendes store, kolde haller. Visse overtrædere mødte dog en hårdere skæbne i hendes rige. Morderne, eddbryderne og dem, der havde begået særligt afskyelige forbrydelser, boede i Niflhel, eller mere præcist i Nastrond („Likstranden“). Det var en dyster hal, hvis vægge var flettet af slanger, der dryppede af gift. Her gnavede dragen Nidhögg på de vanæredes lig og fortærede deres rester uafbrudt. Hels rige understregede den nordiske overbevisning om, at der selv i døden fandtes forskellige grader af tilværelse, og at nogle skæbner var mere dystre end andre, men ingen var evig straf i den abrahamitiske forstand.",
+      "keyTerms": [
+        "Hel",
+        "Éljúðnir",
+        "Gjallarbrú",
+        "Móðguðr",
+        "Nastrond",
+        "Nidhögg",
+        "Lokes datter",
+        "Niflhel",
+        "Floden Gjöll"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q3-1",
+          "type": "multipleChoice",
+          "question": "Hvordan blev gudinden Hel beskrevet fysisk?",
+          "options": [
+            "Helt skeletagtig",
+            "Smuk og strålende",
+            "Halvt levende, halvt lig",
+            "Som en kæmpeslange"
+          ],
+          "correctAnswer": "Halvt levende, halvt lig",
+          "explanation": "Gudinden Hel regerede over riget med en krop, der var halvt levende og halvt lig."
+        },
+        {
+          "id": "norse-q3-2",
+          "type": "trueFalse",
+          "question": "Hels rige var primært et sted for pine og straf.",
+          "correctAnswer": "false",
+          "explanation": "Hel var hverken et rige for straf eller belønning, men et skyggefuldt tilstandsrum."
+        },
+        {
+          "id": "norse-q3-3",
+          "type": "multipleChoice",
+          "question": "Hvor boede morderne og eddbryderne i Hels rige?",
+          "options": [
+            "Éljúðnir",
+            "Valhalla",
+            "Nastrond",
+            "Gjallarbrú"
+          ],
+          "correctAnswer": "Nastrond",
+          "explanation": "Morderne og eddbryderne boede i Nastrond („Likstranden“)."
+        },
+        {
+          "id": "norse-q3-4",
+          "type": "multipleChoice",
+          "question": "Hvem bevogtede broen til Hels rige?",
+          "options": [
+            "Fenrir",
+            "Jormungand",
+            "Móðguðr",
+            "Sleipnir"
+          ],
+          "correctAnswer": "Móðguðr",
+          "explanation": "Hendes hal Éljúðnir lå hinsides broen Gjallarbrú, som blev bevogtet af jomfruen Móðguðr."
+        },
+        {
+          "id": "norse-q3-5",
+          "type": "trueFalse",
+          "question": "Rejsen til Hels rige tog typisk ni dage.",
+          "correctAnswer": "true",
+          "explanation": "Den besværlige vandring til Hels rige tog typisk ni dage og førte sjælene nordpå og nedad gennem golde, tågede dale."
+        },
+        {
+          "id": "norse-q3-6",
+          "type": "trueFalse",
+          "question": "Hel var søster til verdensslangen Jormungand.",
+          "correctAnswer": "true",
+          "explanation": "Gudinden Hel var datter af Loke og jætteinden Angrboða, hvilket gjorde hende til søster til verdensslangen og ulven Fenrir."
+        }
+      ]
+    },
+    {
+      "id": "norse-other-deaths",
+      "title": "Alternative efterliv og guddommelige skæbner",
+      "order": 4,
+      "content": "Ud over Valhalla og Hel kendte den nordiske kosmologi flere specialiserede efterlivsdestinationer, og hver blev bestemt af særlige omstændigheder ved døden eller livet. Dem, der mødte deres ende ved druknedød eller andre ulykker på havet, var ikke bestemt for Hel, men blev i stedet optaget af den vældige havgudinde Rán. Hun regerede sammen med sine ni døtre over en hal dækket af net under bølgerne, hvor de druknede sjæle boede, og de blev undertiden fremstillet som nydende en fredfyldt tilværelse i det vandige rige. En særlig og betydningsfuld destination var Fólkvangr, der betyder „Hærens mark“ eller „Folkets mark“, og som blev præsideret over af gudinden Freja. Denne rolige og smukke hal, kendt som Sessrúmnir („Sædesalen“), var stedet, hvor Freja modtog halvdelen af de slagne krigere og delte de hædrede krigere med Odin. Fólkvangr blev ofte set som et blødere, men lige så ærefuldt alternativ til Valhalla, og det understregede Frejas rolle som gudinde for kærlighed, krig og frugtbarhed og gav mulighed for en anden form for herlighed efter døden. Et andet vigtigt begreb var Gimlé, en strålende hal, der nævnes i nogle eddadigte. Gimlé blev beskrevet som „smukkere end solen“ og „skinnende“, og det var forudsagt som et tilflugtssted for de retfærdige og gode mennesker, der ville overleve Ragnarok. Det repræsenterede en ny, renset verden efter kosmos' ødelæggelse og genfødsel og tilbød en fremtid med evig fred og salighed, befriet for konfliktens kredsløb. Gudens Baldurs død belyste også en anden side af det nordiske efterliv: selv guder kunne dø og bo i Hels rige. Baldurs rejse til underverdenen og gudernes mislykkede forsøg på at hente ham tilbage understregede det ubøjelige i Hels herredømme. Profetierne lovede dog, at han ville vende tilbage fra Hel efter verdens genfødsel efter Ragnarok, hvilket symboliserede håb og fornyelse. Disse forskellige destinationer afspejlede den komplekse og nuancerede nordiske forståelse af, at døden, ligesom livet, rummede mange muligheder og tjente forskellige kosmiske formål.",
+      "keyTerms": [
+        "Rán",
+        "Fólkvangr",
+        "Freja",
+        "Gimlé",
+        "Baldur",
+        "Sessrúmnir",
+        "Druknedød",
+        "Overlevende fra Ragnarok"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q4-1",
+          "type": "multipleChoice",
+          "question": "Hvor kom dem, der druknede, hen efter døden?",
+          "options": [
+            "Valhalla",
+            "Hel",
+            "Rán's undervandshaller",
+            "Fólkvangr"
+          ],
+          "correctAnswer": "Rán's undervandshaller",
+          "explanation": "Dem, der druknede, blev optaget af havgudinden Rán og boede i hendes haller under bølgerne."
+        },
+        {
+          "id": "norse-q4-2",
+          "type": "trueFalse",
+          "question": "Freja modtog nogle af de slagne krigere i sin hal.",
+          "correctAnswer": "true",
+          "explanation": "Kvinder, der døde ædelt, kunne slutte sig til Freja i Fólkvangr, hvor hun modtog halvdelen af de slagne krigere."
+        },
+        {
+          "id": "norse-q4-3",
+          "type": "multipleChoice",
+          "question": "Hvordan blev Gimlé beskrevet?",
+          "options": [
+            "Et mørkt fængsel",
+            "En hal smukkere end solen",
+            "Et undervandspalads",
+            "Et slagmark"
+          ],
+          "correctAnswer": "En hal smukkere end solen",
+          "explanation": "Gimlé var en hal smukkere end solen, hvor de retfærdige ville leve efter Ragnarok."
+        },
+        {
+          "id": "norse-q4-4",
+          "type": "multipleChoice",
+          "question": "Hvad hed Frejas hal i Fólkvangr?",
+          "options": [
+            "Éljúðnir",
+            "Sessrúmnir",
+            "Valaskjálf",
+            "Bilskirnir"
+          ],
+          "correctAnswer": "Sessrúmnir",
+          "explanation": "Denne rolige og smukke hal, kendt som Sessrúmnir („Sædesalen“), var stedet, hvor Freja modtog halvdelen af de slagne krigere."
+        },
+        {
+          "id": "norse-q4-5",
+          "type": "trueFalse",
+          "question": "Baldurs død beviste, at selv guder kunne bo i Hels rige.",
+          "correctAnswer": "true",
+          "explanation": "Gudens Baldurs død belyste en side af det nordiske efterliv: selv guder kunne dø og bo i Hels rige."
+        },
+        {
+          "id": "norse-q4-6",
+          "type": "trueFalse",
+          "question": "Gimlé blev ødelagt under Ragnarok og blev aldrig genopbygget.",
+          "correctAnswer": "false",
+          "explanation": "Gimlé var forudsagt som et tilflugtssted for de retfærdige og gode mennesker, der ville overleve Ragnarok, og repræsenterede en ny, renset verden efter ødelæggelsen."
+        }
+      ]
+    },
+    {
+      "id": "norse-funeral-rites",
+      "title": "Begravelsesritualer og gravgaver: Forberedelse til rejsen",
+      "order": 5,
+      "content": "De nordiske begravelsesskikke var tæt forbundet med deres forestillinger om efterlivet og fungerede som afgørende ritualer, der skulle sikre den døde en vellykket overgang og en hædret status i de tilstødende riger. Disse udførlige ceremonier afspejlede en praktisk forberedelse til rejsen, der lå forude. Skibsgrave, en fremtrædende og ikonisk vikingepraksis, hvad enten de bestod af faktiske skibe, der blev sat i brand, eller af store stensætninger, der afgrænsede en grav, symboliserede den farefulde rejse til efterlivets riger og var et metaforisk (og undertiden bogstaveligt) transportmiddel for den døde. Den døde blev omhyggeligt udstyret med en mangfoldig række gravgaver, tilpasset deres jordiske status og forventede behov i efterlivet. Krigere kunne begraves med deres våben (sværd, spyd, skjolde), rustninger og endda deres heste, håndværkere med deres værktøj og de velhavende med kostbare smykker, husholdningsting og værdifulde ejendele. Denne skik viste troen på, at disse genstande ville være nyttige eller nødvendige i det næste liv. I nogle fornemme begravelser blev trælene (slaverne) desværre ofret og begravet sammen med deres herrer, for at de skulle fortsætte deres trældom i døden, hvilket understreger den sociale lagdeling, der rakte ud over livet. Valget mellem kremering (afbrænding) og jordfæstelse (begravelse) havde også stor betydning. At brænde liget mente man løsnede sjælen hurtigere, idet røgen førte den op mod himlen eller bestemte guddommelige riger. Begravelse derimod bevarede en stærkere forbindelse til jorden og forfædrene og sikrede, at den døde forblev knyttet til sin slægt og sit hjemland. Tilføjelsen af mad, drikke og andre forsyninger i gravene understregede yderligere den praktiske og vedvarende karakter af rejsen i efterlivet. Efter begravelsen blev der rejst tårnhøje runesten som varige mindesmærker, der sikrede, at den dødes navn og gerninger levede videre blandt de levende. For nordboerne var det at blive glemt en dyb tragedie, en „anden død“, langt værre end selve det fysiske dødsfald, for det betød fuldstændig udslettelse fra den kollektive erindring og dermed fra en vital del af den evige tilværelse. Disse skikke var ikke blot udtryk for sorg, men aktive bestræbelser på at sikre og hædre den dødes plads i den fortsatte kosmiske fortælling.",
+      "keyTerms": [
+        "Skibsgrave",
+        "Gravgaver",
+        "Trælle",
+        "Runesten",
+        "Anden død",
+        "Kremering",
+        "Jordfæstelse",
+        "Forfædre",
+        "Mindesmærker"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q5-1",
+          "type": "multipleChoice",
+          "question": "Hvad symboliserede skibsgrave?",
+          "options": [
+            "Kun rigdom og status",
+            "Rejsen til efterlivets riger",
+            "Frygt for havet",
+            "Straf for forbrydelser"
+          ],
+          "correctAnswer": "Rejsen til efterlivets riger",
+          "explanation": "Skibsgrave symboliserede rejsen til efterlivets riger."
+        },
+        {
+          "id": "norse-q5-2",
+          "type": "trueFalse",
+          "question": "Alle nordiske døde blev kremeret ifølge deres tro.",
+          "correctAnswer": "false",
+          "explanation": "Afbrænding løsnede sjælen hurtigere, mens begravelse bevarede forbindelsen til jorden og forfædrene."
+        },
+        {
+          "id": "norse-q5-3",
+          "type": "multipleChoice",
+          "question": "Hvad blev betragtet som en „anden død“ i nordisk kultur?",
+          "options": [
+            "At dø i kamp",
+            "At blive kremeret",
+            "At blive glemt",
+            "At drukne på havet"
+          ],
+          "correctAnswer": "At blive glemt",
+          "explanation": "At blive glemt blev betragtet som en anden, værre død."
+        },
+        {
+          "id": "norse-q5-4",
+          "type": "multipleChoice",
+          "question": "Hvad var formålet med at begrave trælene sammen med deres herrer?",
+          "options": [
+            "For at straffe dem",
+            "For at give selskab",
+            "For at tjene deres herrer i døden",
+            "Som tegn på rigdom"
+          ],
+          "correctAnswer": "For at tjene deres herrer i døden",
+          "explanation": "Trælle kunne ofres for at tjene deres herrer i døden."
+        },
+        {
+          "id": "norse-q5-5",
+          "type": "trueFalse",
+          "question": "Runesten fungerede som varige mindesmærker for at forhindre den „anden død“ ved at blive glemt.",
+          "correctAnswer": "true",
+          "explanation": "Efter begravelsen blev der rejst tårnhøje runesten som varige mindesmærker, der sikrede, at den dødes navn og gerninger levede videre blandt de levende."
+        },
+        {
+          "id": "norse-q5-6",
+          "type": "trueFalse",
+          "question": "De nordiske begravelsesskikke fokuserede udelukkende på sorg og havde intet praktisk formål.",
+          "correctAnswer": "false",
+          "explanation": "Disse skikke var ikke blot udtryk for sorg, men aktive bestræbelser på at sikre og hædre den dødes plads i den fortsatte kosmiske fortælling."
+        }
+      ]
+    },
+    {
+      "id": "norse-ragnarok-renewal",
+      "title": "Ragnarok og fornyelsens kredsløb",
+      "order": 6,
+      "content": "Ragnarok, ofte oversat som „Gudernes Tusmørke“, var ikke blot en apokalyptisk ende, men en katastrofal begivenhed, der førte til en dyb kosmisk forvandling og fornyelse. Denne forudsagte sidste kamp ville se einherjerne, Valhallas hædrede krigere, marchere ud gennem de 540 døre for at kæmpe side om side med aserguderne mod kaosets vældige kræfter, nemlig jætterne, de monstrøse dyr og Hels legioner. Selv med kendskab til deres forudbestemte undergang ville de kæmpe tappert og legemliggøre det ultimative nordiske ideal om mod over for skæbnen. Flere ikoniske skikkelser var skæbnebestemt til at falde. Den kolossale ulv Fenrir ville bryde sig fri og opsluge Odin, Allfaderen, hvilket er velkendt. Thor, torden-guden, ville slå den monstrøse verdensslange (Jormungand), men bukke under for dens gift efter at have taget ni skridt, før han faldt. Vagtguden Heimdal og tricksteren Loke ville indgå i en gensidig ødelæggende kamp, og begge ville omkomme. Kosmos' væv ville blive revet over; ild fra jætten Surt ville fortære verdenstræet Yggdrasil og kaste verdenerne i flammer og derefter i havet. Men af denne fuldstændige ødelæggelse ville en ny verden fremstå. Jorden ville stige op igen af det urgamle vand, grøn og rørt, som et tegn på en frisk begyndelse. En ny generation af guder, heriblandt Baldur, lysets og renhedens elskede gud, ville vende tilbage fra Hels rige sammen med nogle få overlevende aser. To menneskelige overlevende, Líf og Lífþrasir, skjulte sig i Yggdrasil og ville genbefolke den nye verden. Denne cykliske forestilling understregede en grundlæggende nordisk overbevisning: at døden, selv på kosmisk plan, ikke var en absolut ende, men en nødvendig forløber for genfødsel og en guldalder for fornyelse. Universet, ligesom livet, var bestemt til at gennemgå et kredsløb af ødelæggelse og skabelse, hvor fortidens erfaringer ville præge en renere fremtid.",
+      "keyTerms": [
+        "Ragnarok",
+        "Fenrir",
+        "Verdensslangen",
+        "Yggdrasil",
+        "Baldurs tilbagevenden",
+        "Fornyelse",
+        "Líf og Lífþrasir",
+        "Surt",
+        "Jormungand",
+        "Heimdal",
+        "Loke"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q6-1",
+          "type": "multipleChoice",
+          "question": "Hvad ville einherjerne gøre under Ragnarok?",
+          "options": [
+            "Gemme sig i Valhalla",
+            "Kæmpe side om side med guderne",
+            "Forråde guderne",
+            "Flygte til Midgård"
+          ],
+          "correctAnswer": "Kæmpe side om side med guderne",
+          "explanation": "Einherjerne ville marchere fra Valhalla for at kæmpe side om side med guderne mod jætter og monstre."
+        },
+        {
+          "id": "norse-q6-2",
+          "type": "trueFalse",
+          "question": "Ragnarok betød den permanente ende på alt.",
+          "correctAnswer": "false",
+          "explanation": "Efter ødelæggelsen kom fornyelse: jorden ville stige op igen af havet."
+        },
+        {
+          "id": "norse-q6-3",
+          "type": "multipleChoice",
+          "question": "Hvilken gud ville vende tilbage fra Hel efter Ragnarok?",
+          "options": [
+            "Odin",
+            "Thor",
+            "Loke",
+            "Baldur"
+          ],
+          "correctAnswer": "Baldur",
+          "explanation": "Baldur ville vende tilbage fra Hel efter Ragnarok."
+        },
+        {
+          "id": "norse-q6-4",
+          "type": "multipleChoice",
+          "question": "Hvem ville opsluge Odin under Ragnarok?",
+          "options": [
+            "Jormungand",
+            "Fenrir",
+            "Surt",
+            "Loke"
+          ],
+          "correctAnswer": "Fenrir",
+          "explanation": "Ulven Fenrir ville opsluge Odin."
+        },
+        {
+          "id": "norse-q6-5",
+          "type": "trueFalse",
+          "question": "Thor ville overleve sin kamp med verdensslangen Jormungand.",
+          "correctAnswer": "false",
+          "explanation": "Thor, torden-guden, ville slå den monstrøse verdensslange, men bukke under for dens gift efter at have taget ni skridt, før han faldt."
+        },
+        {
+          "id": "norse-q6-6",
+          "type": "trueFalse",
+          "question": "To menneskelige overlevende ville skjule sig i Yggdrasil under Ragnarok.",
+          "correctAnswer": "true",
+          "explanation": "To menneskelige overlevende, Líf og Lífþrasir, skjulte sig i Yggdrasil og ville genbefolke den nye verden."
+        }
+      ]
+    },
+    {
+      "id": "norse-soul-concepts",
+      "title": "Nordiske forestillinger om sjælen",
+      "order": 7,
+      "content": "I modsætning til nogle andre mytologier med klart adskilte sjæledele, såsom den egyptiske Ka og Ba, beskrev den nordiske tro ofte menneskets væsen i mere flydende og indbyrdes forbundne vendinger, selvom visse elementer konsekvent var til stede. **Hugr** (tanke, sind) var en vital åndelig bestanddel, tæt knyttet til et menneskes bevidsthed, intellekt og hukommelse. Den var tænkt i stand til at rejse selvstændigt under drømme eller trancetilstande, eller endda efter døden. **Fylgja** (ledsager, „følger“) var en beskyttende ånd, der ofte optrådte som et dyr svarende til personens karakter, eller som en kvindelig skikkelse. Den var tæt knyttet til et menneskes held og skæbne og blev undertiden set som en manifestation af dets sjæl. Et menneskes **Hamingja** (held, lykke) blev også set som en integreret del af dets væsen, en personlig aura af lykke, der kunne gå i arv gennem slægterne. **Líkami** (legemet) var det fysiske kar, afgørende i livet, men i sidste ende forgængeligt. Begrebet **Önd** (ånde, ånd) repræsenterede den vitale livskraft, givet af guderne, som opretholdt legemet. Desuden var et menneskes **Minni** (erindring) afgørende; at blive husket var at fortsætte med at eksistere på en meningsfuld måde, og det hang sammen med vigtigheden af sagaer og runesten. Disse sammenvævede begreber giver et helhedsbillede af individet, hvor de åndelige og fysiske sider var dybt forbundet med skæbne, slægt og ærens varige kraft. Helheden af disse elementer bidrog til et menneskes livskraft i livet og dets mulighed for fortsat tilværelse i efterlivet, hvad enten det var i gudernes haller, i Hel eller gennem sin varige berømmelse.",
+      "keyTerms": [
+        "Hugr",
+        "Fylgja",
+        "Hamingja",
+        "Líkami",
+        "Önd",
+        "Minni",
+        "Sjæledele",
+        "Held",
+        "Erindring"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q7-1",
+          "type": "multipleChoice",
+          "question": "Hvilket nordisk sjæleelement var knyttet til et menneskes bevidsthed og intellekt?",
+          "options": [
+            "Fylgja",
+            "Hamingja",
+            "Hugr",
+            "Önd"
+          ],
+          "correctAnswer": "Hugr",
+          "explanation": "Hugr (tanke, sind) var en vital åndelig bestanddel, tæt knyttet til et menneskes bevidsthed, intellekt og hukommelse."
+        },
+        {
+          "id": "norse-q7-2",
+          "type": "trueFalse",
+          "question": "Fylgja var primært et fysisk aspekt ved et menneske.",
+          "correctAnswer": "false",
+          "explanation": "Fylgja var en beskyttende ånd, der ofte optrådte som et dyr eller en kvindelig skikkelse, og den var tæt knyttet til held og skæbne."
+        },
+        {
+          "id": "norse-q7-3",
+          "type": "multipleChoice",
+          "question": "Hvad repræsenterede begrebet „Minni“?",
+          "options": [
+            "Fysisk styrke",
+            "Følelsesmæssig robusthed",
+            "Erindring og vigtigheden af at blive husket",
+            "Magiske evner"
+          ],
+          "correctAnswer": "Erindring og vigtigheden af at blive husket",
+          "explanation": "Et menneskes Minni (erindring) var afgørende; at blive husket var at fortsætte med at eksistere på en meningsfuld måde."
+        },
+        {
+          "id": "norse-q7-4",
+          "type": "trueFalse",
+          "question": "Et menneskes Hamingja (held) kunne gå i arv gennem slægterne.",
+          "correctAnswer": "true",
+          "explanation": "Et menneskes Hamingja (held, lykke) blev set som en integreret del af dets væsen, en personlig aura af lykke, der kunne gå i arv gennem slægterne."
+        },
+        {
+          "id": "norse-q7-5",
+          "type": "trueFalse",
+          "question": "Den nordiske opfattelse af sjælen var enkel og samlet, uden adskilte bestanddele.",
+          "correctAnswer": "false",
+          "explanation": "Den nordiske tro beskrev menneskets væsen i mere flydende og indbyrdes forbundne vendinger med flere elementer som Hugr, Fylgja, Hamingja og andre."
+        },
+        {
+          "id": "norse-q7-6",
+          "type": "multipleChoice",
+          "question": "Hvad repræsenterede Önd i de nordiske sjæleforestillinger?",
+          "options": [
+            "Personlig skæbne",
+            "En beskyttende dyreånd",
+            "Ånde og vital livskraft",
+            "Forfædrenes erindring"
+          ],
+          "correctAnswer": "Ånde og vital livskraft",
+          "explanation": "Begrebet Önd (ånde, ånd) repræsenterede den vitale livskraft, givet af guderne, som opretholdt legemet."
+        }
+      ]
+    },
+    {
+      "id": "norse-ancestor-worship",
+      "title": "Forfædre, højboernes beboere og dísirne",
+      "order": 8,
+      "content": "Forfædrenes dyrkelse spillede en afgørende rolle i den nordiske tro og udviskede grænsen mellem de levende og de døde. Afdøde familiemedlemmer, især dem der var begravet i højgrave, blev ofte kaldt „højboere“ (haugbúar). Disse forfædre var ikke helt fjernet fra de levendes verden; man troede, at de bevarede en vis indflydelse over deres efterkommere og kunne give beskyttelse, visdom eller endda forvolde ballade, hvis de var utilfredse. Offergaver af mad, drikke og værdifulde genstande blev undertiden lagt ved højgravene for at bevare et godt forhold og søge deres gunst, især før vigtige foretagender. Forfædrene blev betragtet som en del af den større familie og fællesskabet, og deres nærvær styrkede slægten og traditionen. Ud over de enkelte forfædre kendte nordboerne også dísirne (ental: Dís), en samlet betegnelse for forskellige kvindelige guddomme eller ånder, der var forbundet med skæbne, frugtbarhed og beskyttelse, og som ofte var knyttet til slægtslinjer eller bestemte steder. Blandt dem kunne være nornerne (der vævede skæbnen), valkyrierne (der udvalgte de faldne) eller andre mere lokale beskyttende ånder. Selvom dísirne ikke strengt taget var „efterlivsvæsener“ i den forstand, at de var afdøde mennesker, havde de ofte indflydelse på enkeltpersoners og fællesskabers skæbne, og man søgte deres gunst gennem ritualer, især under dísablótet, en efterårsfest viet dem. Denne tro på aktive, indflydelsesrige forfædre og beskyttende ånder understregede livets og dødens vedvarende kredsløb, hvor fortiden forblev en magtfuld kraft i nutiden, og understregede generationernes indbyrdes forbundethed og det varige åndelige landskab.",
+      "keyTerms": [
+        "Forfædre",
+        "Højboere",
+        "Haugbúar",
+        "Dísir",
+        "Nornerne",
+        "Valkyrierne",
+        "Dísablót",
+        "Forfaderdyrkelse",
+        "Slægt"
+      ],
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "norse-q8-1",
+          "type": "multipleChoice",
+          "question": "Hvad kaldte man afdøde familiemedlemmer begravet i høje?",
+          "options": [
+            "Einherjer",
+            "Højboere",
+            "Fylgjur",
+            "Draugr"
+          ],
+          "correctAnswer": "Højboere",
+          "explanation": "Afdøde familiemedlemmer, især dem der var begravet i højgrave, blev ofte kaldt „højboere“ (haugbúar)."
+        },
+        {
+          "id": "norse-q8-2",
+          "type": "trueFalse",
+          "question": "Nordiske forfædre havde ingen indflydelse på de levende.",
+          "correctAnswer": "false",
+          "explanation": "Forfædrene blev betragtet som værende i besiddelse af en vis indflydelse over deres efterkommere, og de kunne give beskyttelse, visdom eller forvolde ballade, hvis de var utilfredse."
+        },
+        {
+          "id": "norse-q8-3",
+          "type": "multipleChoice",
+          "question": "Hvad var dísirne?",
+          "options": [
+            "Onde jætter",
+            "Vogtere af Hel",
+            "Samlede kvindelige guddomme eller ånder, der var forbundet med skæbne og beskyttelse",
+            "Berømte vikingekrigere"
+          ],
+          "correctAnswer": "Samlede kvindelige guddomme eller ånder, der var forbundet med skæbne og beskyttelse",
+          "explanation": "Dísirne (ental: Dís) var en samlet betegnelse for forskellige kvindelige guddomme eller ånder, der var forbundet med skæbne, frugtbarhed og beskyttelse, og som ofte var knyttet til slægtslinjer eller bestemte steder."
+        },
+        {
+          "id": "norse-q8-4",
+          "type": "trueFalse",
+          "question": "Der blev undertiden lagt offergaver ved højgravene for at bevare et godt forhold til forfædrene.",
+          "correctAnswer": "true",
+          "explanation": "Offergaver af mad, drikke og værdifulde genstande blev undertiden lagt ved højgravene for at bevare et godt forhold og søge deres gunst, især før vigtige foretagender."
+        },
+        {
+          "id": "norse-q8-5",
+          "type": "trueFalse",
+          "question": "Nornerne og valkyrierne blev regnet for at være en slags dísir.",
+          "correctAnswer": "true",
+          "explanation": "Blandt dem kunne være nornerne (der vævede skæbnen), valkyrierne (der udvalgte de faldne) eller andre mere lokale beskyttende ånder."
+        },
+        {
+          "id": "norse-q8-6",
+          "type": "multipleChoice",
+          "question": "Hvad var dísablótet?",
+          "options": [
+            "En type højgrav",
+            "En kampformation",
+            "En efterårsfest viet dísirne",
+            "En spådomsmetode"
+          ],
+          "correctAnswer": "En efterårsfest viet dísirne",
+          "explanation": "Man søgte deres gunst gennem ritualer, især under dísablótet, en efterårsfest viet dem."
+        }
+      ]
+    }
+  ],
+  "masteryTest": {
+    "id": "norse-mastery",
+    "title": "Prøve i det nordiske efterliv",
+    "requiredScore": 80,
+    "xpReward": 100,
+    "questions": [
+      {
+        "id": "norse-mt-q1",
+        "type": "multipleChoice",
+        "question": "Hvilken gudinde rådede over halvdelen af de slagne krigere?",
+        "options": [
+          "Hel",
+          "Rán",
+          "Freja",
+          "Frigg"
+        ],
+        "correctAnswer": "Freja",
+        "explanation": "Freja modtog halvdelen af de slagne krigere i Fólkvangr."
+      },
+      {
+        "id": "norse-mt-q2",
+        "type": "trueFalse",
+        "question": "Dødsmåden var vigtigere end den moralske levevis i afgørelsen af ens efterliv.",
+        "correctAnswer": "true",
+        "explanation": "Dødsmåden afgjorde bestemmelsesstedet i dødsriget mere end den moralske levevis."
+      },
+      {
+        "id": "norse-mt-q3",
+        "type": "multipleChoice",
+        "question": "Hvad hed Hels hal?",
+        "options": [
+          "Valhalla",
+          "Fólkvangr",
+          "Éljúðnir",
+          "Gimlé"
+        ],
+        "correctAnswer": "Éljúðnir",
+        "explanation": "Hendes hal Éljúðnir („Dugget af slud“) lå hinsides broen."
+      },
+      {
+        "id": "norse-mt-q4",
+        "type": "matching",
+        "question": "Par det nordiske efterlivssted med dets beskrivelse:",
+        "pairs": [
+          {
+            "left": "Valhalla",
+            "right": "Hal for krigere, der døde i kamp"
+          },
+          {
+            "left": "Nastrond",
+            "right": "Likstranden for eddbrydere"
+          },
+          {
+            "left": "Fólkvangr",
+            "right": "Frejas hal for de ædle døde"
+          },
+          {
+            "left": "Gimlé",
+            "right": "Hal smukkere end solen efter Ragnarok"
+          }
+        ],
+        "correctAnswer": [
+          "Valhalla",
+          "Hal for krigere, der døde i kamp",
+          "Nastrond",
+          "Likstranden for eddbrydere",
+          "Fólkvangr",
+          "Frejas hal for de ædle døde",
+          "Gimlé",
+          "Hal smukkere end solen efter Ragnarok"
+        ],
+        "explanation": "Disse er de vigtigste efterlivsdestinationer i den nordiske mytologi."
+      },
+      {
+        "id": "norse-mt-q5",
+        "type": "multipleChoice",
+        "question": "Hvilket væsen gnavede på de vanæredes døde?",
+        "options": [
+          "Fenrir",
+          "Jormungand",
+          "Nidhögg",
+          "Sleipnir"
+        ],
+        "correctAnswer": "Nidhögg",
+        "explanation": "Dragen Nidhögg gnavede på de vanæredes lig i Nastrond."
+      },
+      {
+        "id": "norse-mt-q6",
+        "type": "multipleChoice",
+        "question": "Hvilke to menneskelige overlevende ville genbefolke den nye verden efter Ragnarok?",
+        "options": [
+          "Ask og Embla",
+          "Baldur og Nanna",
+          "Líf og Lífþrasir",
+          "Odin og Frigg"
+        ],
+        "correctAnswer": "Líf og Lífþrasir",
+        "explanation": "To menneskelige overlevende, Líf og Lífþrasir, skjulte sig i Yggdrasil og ville genbefolke den nye verden."
+      },
+      {
+        "id": "norse-mt-q7",
+        "type": "trueFalse",
+        "question": "Nordboerne mente, at det at blive glemt var et ønskeligt udfald efter døden.",
+        "correctAnswer": "false",
+        "explanation": "For nordboerne blev det at blive glemt betragtet som en dyb tragedie, en „anden død“, langt værre end selve det fysiske dødsfald."
+      },
+      {
+        "id": "norse-mt-q8",
+        "type": "multipleChoice",
+        "question": "Hvilket nordisk sjæleelement var en beskyttende ånd, der ofte optrådte som et dyr?",
+        "options": [
+          "Hugr",
+          "Hamingja",
+          "Fylgja",
+          "Önd"
+        ],
+        "correctAnswer": "Fylgja",
+        "explanation": "Fylgja (ledsager, „følger“) var en beskyttende ånd, der ofte optrådte som et dyr svarende til personens karakter."
+      },
+      {
+        "id": "norse-mt-q9",
+        "type": "multipleChoice",
+        "question": "Hvad var dísablótet?",
+        "options": [
+          "Et stort slag under Ragnarok",
+          "En type skibsgrav",
+          "En efterårsfest viet dísirne",
+          "En magisk besværgelse for genopstandelse"
+        ],
+        "correctAnswer": "En efterårsfest viet dísirne",
+        "explanation": "Man søgte deres gunst gennem ritualer, især under dísablótet, en efterårsfest viet dem."
+      },
+      {
+        "id": "norse-mt-q10",
+        "type": "multipleChoice",
+        "question": "Hvad hed den verdensslange, som Thor ville kæmpe med under Ragnarok?",
+        "options": [
+          "Fenrir",
+          "Nidhögg",
+          "Jormungand",
+          "Garm"
+        ],
+        "correctAnswer": "Jormungand",
+        "explanation": "Thor ville omkomme efter at have dræbt verdensslangen (Jormungand)."
+      }
+    ]
+  }
+}
