@@ -567,8 +567,8 @@ final class BookReaderViewController: UIViewController {
         
         
         let yOffset = rect.origin.y - textView.textContainerInset.top
-        let maxOffset = max(0, textView.contentSize.height - textView.bounds.height)
-        let targetOffset = CGPoint(x: 0, y: min(max(0, yOffset), maxOffset))
+        let offsets = scrollableOffsets
+        let targetOffset = CGPoint(x: 0, y: min(max(offsets.lowerBound, yOffset), offsets.upperBound))
         
         if animated {
             UIView.animate(withDuration: 0.3, animations: {
@@ -603,15 +603,17 @@ final class BookReaderViewController: UIViewController {
         hasRestoredPosition = true
         
         
-        let totalHeight = textView.contentSize.height
-        let viewHeight = textView.bounds.height
-        let maxScrollY = max(0, totalHeight - viewHeight)
-        
-        
-        let targetY = viewModel.readingProgress * maxScrollY
-        
-        
+        let offsets = scrollableOffsets
+        let targetY = offsets.lowerBound + viewModel.readingProgress * (offsets.upperBound - offsets.lowerBound)
         textView.setContentOffset(CGPoint(x: 0, y: targetY), animated: false)
+    }
+
+    /// The offsets the text scrolls between: from its resting offset, which the safe area puts above zero so the
+    /// first heading clears the header, to its last line.
+    private var scrollableOffsets: ClosedRange<CGFloat> {
+        let top = -textView.adjustedContentInset.top
+        let bottom = textView.contentSize.height + textView.adjustedContentInset.bottom - textView.bounds.height
+        return top...max(top, bottom)
     }
     
     private func updateProgress() {

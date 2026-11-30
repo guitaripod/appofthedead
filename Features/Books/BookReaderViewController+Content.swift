@@ -203,11 +203,13 @@ extension BookReaderViewController {
     }
 
     /// A wide window keeps the text to a comfortable measure and centres the column, instead of
-    /// running lines across the whole display.
+    /// running lines across the whole display. On the iPad the measure grows with the iPad's larger type, so a landscape
+    /// iPad Pro reads in a column rather than in lines of 170 characters.
     private func keepTextColumnReadable() {
-        guard !AdaptiveLayoutManager.shared.isIPad else { return }
+        let layout = AdaptiveLayoutManager.shared
+        let measure = Self.readableTextWidth * (layout.isIPad ? layout.fontSizeMultiplier(for: traitCollection) : 1)
         let current = textView.textContainerInset
-        let margin = max(CGFloat(viewModel.preferences.marginSize), (textView.bounds.width - Self.readableTextWidth) / 2)
+        let margin = max(CGFloat(viewModel.preferences.marginSize), (textView.bounds.width - measure) / 2)
         guard abs(current.left - margin) > 0.5 else { return }
         textView.textContainerInset = UIEdgeInsets(top: current.top, left: margin, bottom: current.bottom, right: margin)
     }
