@@ -184,6 +184,7 @@ final class BookReaderViewController: UIViewController {
         
         
         loadHighlights()
+        installSideBar()
         
         
         NotificationCenter.default.addObserver(
@@ -197,6 +198,19 @@ final class BookReaderViewController: UIViewController {
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
         MidgarSignals.noteScreen("book_reader")
+        installSideBar()
+    }
+
+    /// The foot of the vertical bar holds what the page's own footer holds: the type, the bookmark, the voice and the
+    /// next chapter, all inside the right thumb.
+    private func installSideBar() {
+        let items = [
+            DuoSideBar.item(String(localized: "Type"), symbol: "textformat.size", target: self, action: #selector(settingsTapped)),
+            DuoSideBar.item(String(localized: "Bookmark"), symbol: "bookmark.fill", target: self, action: #selector(bookmarkTapped)),
+            DuoSideBar.item(String(localized: "Read"), symbol: "speaker.wave.2.fill", target: self, action: #selector(speechTapped)),
+            DuoSideBar.item(String(localized: "Next"), symbol: "chevron.right", target: self, action: #selector(nextChapterTapped), keeping: true)
+        ]
+        DuoSideBar.install(items, on: self)
     }
     
     override func viewWillDisappear(_ animated: Bool) {
@@ -818,4 +832,8 @@ extension UIColor {
         
         return String(format: "#%06x", rgb)
     }
+}
+
+extension BookReaderViewController: DuoSideBarHost {
+    func refreshDuoSideBar() { installSideBar() }
 }

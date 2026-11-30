@@ -329,7 +329,10 @@ enum DemoWorld {
         guard let user = database.fetchUser(),
               let book = try? database.getBook(by: "book_\(bookPathId)") else { return }
         let reader = BookReaderViewController(viewModel: BookReaderViewModel(book: book, userId: user.id))
-        context.root.present(reader, animated: false)
+        let navigation = UINavigationController(rootViewController: reader)
+        navigation.setNavigationBarHidden(true, animated: false)
+        navigation.modalPresentationStyle = .fullScreen
+        context.root.present(navigation, animated: false)
     }
 
     private static func presentDeityPicker(in context: DemoContext) {

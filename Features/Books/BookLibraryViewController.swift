@@ -111,11 +111,13 @@ final class BookLibraryViewController: UIViewController {
         configureDataSource()
         bindViewModel()
         viewModel.loadBooks()
+        installSideBar()
     }
 
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
         MidgarSignals.noteScreen("books", feature: true)
+        installSideBar()
     }
     
     override func viewWillAppear(_ animated: Bool) {
@@ -126,8 +128,59 @@ final class BookLibraryViewController: UIViewController {
         if dataSource != nil {
             updateSnapshot()
         }
+        installSideBar()
     }
-    
+
+    /// The foot of the vertical bar: the two shelves past the top of the list and the grid the books are shown in.
+    private func installSideBar() {
+        var items = [
+            DuoSideBar.item(String(localized: "Layout"), symbol: isListLayout ? "square.grid.2x2" : "list.bullet", target: self, action: #selector(toggleLayoutFromSideBar))
+        ]
+        if !viewModel.readingBooks.isEmpty {
+            items.insert(DuoSideBar.item(String(localized: "Reading"), symbol: "book.pages.fill", target: self, action: #selector(showReadingShelf), keeping: true), at: 0)
+        }
+        if !viewModel.completedBooks.isEmpty {
+            items.insert(DuoSideBar.item(String(localized: "Finished"), symbol: "checkmark.circle.fill", target: self, action: #selector(showCompletedShelf)), at: 1)
+        }
+        DuoSideBar.install(items, on: self)
+    }
+
+    /// A reader keeps the whole display, so its bars can carry the page's own actions at the foot of the side bar.
+    private static func readerPresentation(of reader: BookReaderViewController) -> UIViewController {
+        let navigation = UINavigationController(rootViewController: reader)
+        navigation.setNavigationBarHidden(true, animated: false)
+        navigation.modalPresentationStyle = .fullScreen
+        return navigation
+    }
+
+    private var isListLayout: Bool {
+        UserDefaults.standard.object(forKey: "viewLayoutPreference") as? String == "list"
+    }
+
+    @objc private func toggleLayoutFromSideBar() {
+        Diagnostics.logUserAction("libraryLayoutToggled", parameters: ["layout": isListLayout ? "grid" : "list"])
+        UserDefaults.standard.set(isListLayout ? "grid" : "list", forKey: "viewLayoutPreference")
+        layoutPreferenceChanged()
+        installSideBar()
+    }
+
+    @objc private func showReadingShelf() {
+        scrollTo(section: .reading)
+    }
+
+    @objc private func showCompletedShelf() {
+        scrollTo(section: .completed)
+    }
+
+    /// Brings a shelf to the top of the list, which is the trip a reader would otherwise scroll for.
+    private func scrollTo(section: Section) {
+        guard let index = dataSource.snapshot().sectionIdentifiers.firstIndex(of: section),
+              collectionView.numberOfItems(inSection: index) > 0 else { return }
+        let attributes = collectionView.layoutAttributesForSupplementaryElement(ofKind: UICollectionView.elementKindSectionHeader, at: IndexPath(item: 0, section: index))
+        let top = attributes?.frame.minY ?? collectionView.layoutAttributesForItem(at: IndexPath(item: 0, section: index))?.frame.minY ?? 0
+        collectionView.setContentOffset(CGPoint(x: 0, y: max(0, top - collectionView.adjustedContentInset.top)), animated: true)
+    }
+
     @objc private func layoutPreferenceChanged() {
         
         let isListView = UserDefaults.standard.object(forKey: "viewLayoutPreference") as? String == "list"
@@ -362,7 +415,7 @@ extension BookLibraryViewController: UICollectionViewDelegate {
                 userId: viewModel.userId
             )
             let bookReaderVC = BookReaderViewController(viewModel: bookReaderViewModel)
-            present(bookReaderVC, animated: true)
+            present(Self.readerPresentation(of: bookReaderVC), animated: true)
         } else {
             
             let paywall = PaywallViewController(reason: .lockedPath(beliefSystemId: bookItem.book.beliefSystemId))
@@ -597,4 +650,8 @@ private class BookSectionHeaderView: UICollectionReusableView {
     func configure(with title: String) {
         titleLabel.text = title
     }
+}
+
+extension BookLibraryViewController: DuoSideBarHost {
+    func refreshDuoSideBar() { installSideBar() }
 }
