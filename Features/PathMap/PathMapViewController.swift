@@ -39,19 +39,48 @@ final class PathMapViewController: UIViewController {
         backdrop.glowIntensity = 0.3
         backdrop.translatesAutoresizingMaskIntoConstraints = false
         view.addSubview(backdrop)
-        let close = UIBarButtonItem(image: UIImage(systemName: "xmark"), style: .plain, target: self, action: #selector(closeTapped))
+        let close = UIBarButtonItem(title: String(localized: "Close"), image: UIImage(systemName: "xmark"), target: self, action: #selector(closeTapped))
         close.tintColor = PapyrusDesignSystem.Colors.Dynamic.secondaryText
-        close.accessibilityLabel = String(localized: "Close")
         navigationItem.leftBarButtonItem = close
         setupLayout()
         canvas.onSelectLesson = { [weak self] index in self?.selectLesson(index) }
         canvas.onSelectCrown = { [weak self] in self?.selectCrown() }
         render()
+        installSideBar()
+    }
+
+    /// The foot of the vertical bar: the next lesson and the crown, the two things a path is walked for.
+    private func installSideBar() {
+        var items: [UIBarButtonItem] = []
+        if viewModel.focusIndex != nil {
+            items.append(DuoSideBar.item(String(localized: "Continue"), symbol: "play.fill", target: self, action: #selector(continueFromSideBar), keeping: true))
+            items.append(DuoSideBar.item(String(localized: "Mastery"), symbol: "crown.fill", target: self, action: #selector(masteryFromSideBar), keeping: true))
+        } else {
+            items.append(DuoSideBar.item(String(localized: "Mastery"), symbol: "crown.fill", target: self, action: #selector(masteryFromSideBar), keeping: true))
+            items.append(DuoSideBar.item(String(localized: "Review"), symbol: "arrow.uturn.backward", target: self, action: #selector(reviewLastFromSideBar)))
+        }
+        DuoSideBar.install(items, on: self)
+    }
+
+    @objc private func continueFromSideBar() {
+        guard let focus = viewModel.focusIndex else { return }
+        selectLesson(focus)
+    }
+
+    @objc private func masteryFromSideBar() {
+        selectCrown()
+    }
+
+    /// A finished path still lets the last lesson be read again from the bar.
+    @objc private func reviewLastFromSideBar() {
+        guard let last = viewModel.nodes.last else { return }
+        selectLesson(last.index)
     }
 
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
         MidgarSignals.noteScreen("path_map")
+        installSideBar()
     }
 
     override func viewWillAppear(_ animated: Bool) {
@@ -59,6 +88,7 @@ final class PathMapViewController: UIViewController {
         navigationController?.setNavigationBarHidden(false, animated: animated)
         viewModel.reload()
         render()
+        installSideBar()
     }
 
     override func viewDidLayoutSubviews() {
@@ -172,8 +202,9 @@ final class PathMapCanvasView: UIView {
     private var crownView: PathMapNodeView?
     private var nodes: [PathMapViewModel.Node] = []
     private var crown: PathMapViewModel.CrownState?
-    private let spacing: CGFloat = 132
+    private let minimumSpacing: CGFloat = 148
     private let topInset: CGFloat = 56
+    private var spacing: CGFloat = 148
 
     init(accent: UIColor) {
         self.accent = accent
@@ -197,7 +228,7 @@ final class PathMapCanvasView: UIView {
     }
 
     override var intrinsicContentSize: CGSize {
-        CGSize(width: UIView.noIntrinsicMetric, height: topInset + CGFloat(nodes.count + 1) * spacing + 40)
+        CGSize(width: UIView.noIntrinsicMetric, height: topInset + CGFloat(nodes.count) * spacing + 160)
     }
 
     func configure(nodes: [PathMapViewModel.Node], crown: PathMapViewModel.CrownState) {
@@ -222,14 +253,39 @@ final class PathMapCanvasView: UIView {
 
     override func layoutSubviews() {
         super.layoutSubviews()
+        sizeNodes()
         let points = centers()
         for (view, point) in zip(nodeViews + [crownView].compactMap { $0 }, points) {
-            view.sizeToFitNode()
             view.center = CGPoint(x: point.x, y: point.y + view.labelOffset)
         }
         trailLayer.path = trail(through: points).cgPath
         let litCount = (nodes.lastIndex { $0.state == .completed }.map { $0 + 2 }) ?? 1
         litTrailLayer.path = trail(through: Array(points.prefix(max(1, min(litCount, points.count))))).cgPath
+    }
+
+    /// Sizes every stop to the width this canvas can give a title and spaces the rows so two titles never touch, which
+    /// a fixed row height did as soon as a lesson name wrapped to three lines.
+    private func sizeNodes() {
+        let all = nodeViews + [crownView].compactMap { $0 }
+        guard !all.isEmpty else { return }
+        let width = labelWidth
+        var tallest: CGFloat = 0
+        for view in all {
+            view.labelWidth = width
+            view.sizeToFitNode()
+            tallest = max(tallest, view.bounds.height)
+        }
+        let wanted = max(minimumSpacing, tallest + 26)
+        if abs(wanted - spacing) > 0.5 {
+            spacing = wanted
+            invalidateIntrinsicContentSize()
+        }
+    }
+
+    /// How wide a lesson's title may be before it stops being readable beside the winding trail.
+    private var labelWidth: CGFloat {
+        let amplitude = min(bounds.width * 0.26, 130)
+        return min(max(bounds.width - amplitude * 2 - 12, 150), 300)
     }
 
     /// Node centres swinging left and right down the canvas.
@@ -274,7 +330,9 @@ final class PathMapNodeView: UIControl {
     private let titleLabel = UILabel()
     private let badge = UILabel()
     private static let diameter: CGFloat = 72
-    private static let labelWidth: CGFloat = 170
+
+    /// The width a lesson's title is wrapped into, set by the canvas before it is sized.
+    var labelWidth: CGFloat = 170
 
     /// How far below the node's centre point the view's centre sits, because the title hangs under the circle.
     private(set) var labelOffset: CGFloat = 0
@@ -329,7 +387,7 @@ final class PathMapNodeView: UIControl {
         titleLabel.adjustsFontForContentSizeCategory = true
         titleLabel.textColor = PapyrusDesignSystem.Colors.Dynamic.secondaryText
         titleLabel.textAlignment = .center
-        titleLabel.numberOfLines = 2
+        titleLabel.numberOfLines = 0
         titleLabel.backgroundColor = PapyrusDesignSystem.Colors.Core.night.withAlphaComponent(0.88)
         titleLabel.layer.cornerRadius = 8
         titleLabel.layer.masksToBounds = true
@@ -390,9 +448,9 @@ final class PathMapNodeView: UIControl {
     /// Sizes the view around the circle, the badge above it and the title under it.
     func sizeToFitNode() {
         let diameter = Self.diameter
-        let titleSize = titleLabel.sizeThatFits(CGSize(width: Self.labelWidth - 12, height: .greatestFiniteMagnitude))
+        let titleSize = titleLabel.sizeThatFits(CGSize(width: labelWidth - 14, height: .greatestFiniteMagnitude))
         let badgeHeight: CGFloat = badge.text == nil ? 0 : 20
-        let width = max(Self.labelWidth, diameter)
+        let width = max(labelWidth, diameter)
         let height = badgeHeight + (badgeHeight > 0 ? 6 : 0) + diameter + 8 + titleSize.height + 4
         bounds = CGRect(x: 0, y: 0, width: width, height: height)
         let circleTop = badgeHeight > 0 ? badgeHeight + 6 : 0
@@ -403,7 +461,7 @@ final class PathMapNodeView: UIControl {
             let badgeWidth = badge.intrinsicContentSize.width + 20
             badge.frame = CGRect(x: (width - badgeWidth) / 2, y: 0, width: badgeWidth, height: badgeHeight)
         }
-        let titleWidth = min(Self.labelWidth, titleSize.width + 12)
+        let titleWidth = min(labelWidth, titleSize.width + 14)
         titleLabel.frame = CGRect(x: (width - titleWidth) / 2, y: circle.frame.maxY + 8, width: titleWidth, height: titleSize.height + 4)
         labelOffset = height / 2 - circle.frame.midY
     }
@@ -415,4 +473,8 @@ final class PathMapNodeView: UIControl {
             }
         }
     }
+}
+
+extension PathMapViewController: DuoSideBarHost {
+    func refreshDuoSideBar() { installSideBar() }
 }
