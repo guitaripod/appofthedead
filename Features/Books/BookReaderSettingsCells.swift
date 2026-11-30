@@ -95,13 +95,17 @@ class ThemeSettingCell: BaseSettingCell {
         }
     }
     
+    /// The hairline that keeps a swatch as pale as the sheet visible while another one is chosen.
+    private static let unselectedBorder = PapyrusDesignSystem.Colors.ancientInk.withAlphaComponent(0.14)
+
     private func createThemeButton(theme: ReadingTheme, key: String) -> UIButton {
         let button = UIButton()
         button.backgroundColor = theme.backgroundColor
         button.layer.cornerRadius = 8
         button.layer.borderWidth = 2
-        button.layer.borderColor = UIColor.clear.cgColor
+        button.layer.borderColor = Self.unselectedBorder.cgColor
         button.tag = themeButtons.count
+        button.accessibilityLabel = theme.name
         
         let label = UILabel()
         label.text = "Aa"
@@ -126,7 +130,7 @@ class ThemeSettingCell: BaseSettingCell {
     
     @objc private func themeButtonTapped(_ sender: UIButton) {
         themeButtons.forEach { button in
-            button.layer.borderColor = UIColor.clear.cgColor
+            button.layer.borderColor = Self.unselectedBorder.cgColor
             button.isSelected = false
         }
         
@@ -252,6 +256,7 @@ class FontCell: UICollectionViewCell {
         layer.borderColor = UIColor.clear.cgColor
         
         label.textAlignment = .center
+        label.textColor = PapyrusDesignSystem.Colors.ancientInk
         label.translatesAutoresizingMaskIntoConstraints = false
         
         contentView.addSubview(label)
@@ -282,7 +287,7 @@ class SliderSettingCell: BaseSettingCell {
         titleLabel.textColor = PapyrusDesignSystem.Colors.ancientInk
         
         valueLabel.font = PapyrusDesignSystem.Typography.caption1()
-        valueLabel.textColor = PapyrusDesignSystem.Colors.secondaryText
+        valueLabel.textColor = PapyrusDesignSystem.Colors.ancientInk.withAlphaComponent(0.55)
         valueLabel.textAlignment = .right
         
         slider.tintColor = PapyrusDesignSystem.Colors.goldLeaf

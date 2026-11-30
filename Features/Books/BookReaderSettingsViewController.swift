@@ -112,6 +112,7 @@ final class BookReaderSettingsViewController: UIViewController {
         self.preferences = preferences
         super.init(nibName: nil, bundle: nil)
         modalPresentationStyle = .pageSheet
+        overrideUserInterfaceStyle = .light
         if let sheet = sheetPresentationController {
             sheet.detents = [.medium(), .large()]
             sheet.selectedDetentIdentifier = .medium
