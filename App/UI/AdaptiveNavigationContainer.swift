@@ -74,6 +74,36 @@ final class AdaptiveNavigationContainer: UIViewController {
     override func viewDidLayoutSubviews() {
         super.viewDidLayoutSubviews()
         rebuildNavigationIfLayoutChanged()
+        logBarGeometryProbe()
+    }
+
+    /// QA probe: `AOTD_DUO_PROBE=1` writes the window's bar edge and safe insets to the app's log, so a capture run can
+    /// say what the system reported instead of guessing from a screenshot.
+    private func logBarGeometryProbe() {
+        #if DEBUG
+        guard ProcessInfo.processInfo.environment["AOTD_DUO_PROBE"] == "1",
+              view.bounds.width > 0 else { return }
+        MidgarLog.info(
+            "Duo probe",
+            metadata: [
+                "edge": verticalBarEdgeLabel,
+                "bounds": String(describing: view.bounds),
+                "insets": String(describing: view.safeAreaInsets),
+                "width": traitCollection.horizontalSizeClass == .regular ? "regular" : "compact",
+                "navBar": String(describing: homeNavigationController.navigationBar.frame),
+                "navHidden": String(homeNavigationController.isNavigationBarHidden),
+                "toolbar": "\(homeNavigationController.toolbar.isHidden ? "hidden" : "shown")"
+            ],
+            category: .ui
+        )
+        #endif
+    }
+
+    private var verticalBarEdgeLabel: String {
+        #if canImport(UIKit, _version: 9127.0.85)
+        if #available(iOS 27.1, *) { return "\(traitCollection.verticalBarEdge)" }
+        #endif
+        return "unspecified"
     }
 
     @objc private func modelRegionChanged() {
@@ -120,6 +150,15 @@ final class AdaptiveNavigationContainer: UIViewController {
             setupTabBarController()
         }
         selectViewController(at: selectedIndex)
+        refreshSideBars()
+    }
+
+    /// The arrangement swapped tabs for a sidebar, or back, so the foot of the bar belongs to a different bar than it
+    /// did a moment ago. Every section re-reads it because no trait moves when only the container changes.
+    private func refreshSideBars() {
+        for navigationController in navigationControllers {
+            (navigationController.topViewController as? DuoSideBarHost)?.refreshDuoSideBar()
+        }
     }
     private func detachEmbeddedControllers() {
         children.forEach { child in
@@ -280,6 +319,7 @@ final class AdaptiveNavigationContainer: UIViewController {
             sidebar.selectItem(at: target)
             embeddedSplitViewController?.setViewController(navigationControllers[target], for: .secondary)
         }
+        refreshSideBars()
     }
 }
 extension AdaptiveNavigationContainer: UITabBarControllerDelegate {

@@ -37,11 +37,45 @@ final class SettingsViewController: UIViewController {
         membershipCard.onSeePlans = { [weak self] in self?.presentPlans() }
         viewModel.onChange = { [weak self] in self?.render() }
         observeChanges()
+        installSideBar()
+    }
+
+    /// The foot of the vertical bar: the four things a person opens Settings to do.
+    private func installSideBar() {
+        let items = [
+            DuoSideBar.item(String(localized: "Verdict"), symbol: "scalemass.fill", target: self, action: #selector(openJudgmentFromSideBar), keeping: true),
+            DuoSideBar.item(String(localized: "Restore"), symbol: "arrow.clockwise", target: self, action: #selector(restoreFromSideBar)),
+            DuoSideBar.item(String(localized: "Share"), symbol: "square.and.arrow.up", target: self, action: #selector(shareFromSideBar)),
+            DuoSideBar.item(String(localized: "Support"), symbol: "envelope", target: self, action: #selector(supportFromSideBar))
+        ]
+        DuoSideBar.install(items, on: self)
+    }
+
+    @objc private func openJudgmentFromSideBar() {
+        presentJudgment(reviewing: JudgmentStore().verdict != nil)
+    }
+
+    @objc private func restoreFromSideBar() {
+        Task { try? await viewModel.restorePurchases() }
+    }
+
+    @objc private func shareFromSideBar() {
+        shareApp()
+    }
+
+    @objc private func supportFromSideBar() {
+        var components = URLComponents()
+        components.scheme = "mailto"
+        components.path = MidgarSupport.address
+        components.queryItems = [URLQueryItem(name: "subject", value: String(localized: "App of the Dead"))]
+        guard let url = components.url else { return }
+        UIApplication.shared.open(url)
     }
 
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
         MidgarSignals.noteScreen("settings")
+        installSideBar()
     }
 
     override func viewWillAppear(_ animated: Bool) {
@@ -49,6 +83,7 @@ final class SettingsViewController: UIViewController {
         navigationController?.setNavigationBarHidden(false, animated: animated)
         title = String(localized: "Settings")
         viewModel.reload()
+        installSideBar()
     }
 
     private func embedList() {
@@ -282,4 +317,8 @@ final class SettingsViewController: UIViewController {
         case .unsupported: return String(localized: "Needs a newer device")
         }
     }
+}
+
+extension SettingsViewController: DuoSideBarHost {
+    func refreshDuoSideBar() { installSideBar() }
 }

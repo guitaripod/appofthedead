@@ -66,6 +66,7 @@ final class ProfileViewController: UIViewController {
         setupUI()
         setupGameCenterButton()
         bindViewModel()
+        installSideBar()
 
         updateLayoutForIPad()
 
@@ -79,9 +80,24 @@ final class ProfileViewController: UIViewController {
         )
     }
 
+    /// The foot of the vertical bar: the three things a person comes to their own page to do.
+    @objc private func openSettingsFromSideBar() {
+        adaptiveContainer?.selectViewController(at: 4)
+    }
+
+    private func installSideBar() {
+        let items = [
+            DuoSideBar.item(String(localized: "Settings"), symbol: "gearshape.fill", target: self, action: #selector(openSettingsFromSideBar), keeping: true),
+            DuoSideBar.item(String(localized: "Rename"), symbol: "pencil", target: self, action: #selector(renameTapped)),
+            DuoSideBar.item(String(localized: "Plans"), symbol: "crown.fill", target: self, action: #selector(showPaywall))
+        ]
+        DuoSideBar.install(items, on: self)
+    }
+
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
         MidgarSignals.noteScreen("profile")
+        installSideBar()
     }
 
     override func traitCollectionDidChange(_ previousTraitCollection: UITraitCollection?) {
@@ -108,12 +124,13 @@ final class ProfileViewController: UIViewController {
         title = String(localized: "Profile")
         hasAnimatedStreak = false
         viewModel.loadData()
+        installSideBar()
     }
 
     private func setupGameCenterButton() {
         let button = UIBarButtonItem(
+            title: String(localized: "Honors"),
             image: UIImage(systemName: "trophy.fill"),
-            style: .plain,
             target: self,
             action: #selector(showGameCenter)
         )
@@ -630,4 +647,8 @@ extension ProfileViewController: UICollectionViewDataSource, UICollectionViewDel
             from: self
         )
     }
+}
+
+extension ProfileViewController: DuoSideBarHost {
+    func refreshDuoSideBar() { installSideBar() }
 }

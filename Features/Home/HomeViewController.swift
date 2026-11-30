@@ -34,6 +34,39 @@ final class HomeViewController: UIViewController {
         setupUI()
         bindViewModel()
         setupNotifications()
+        installSideBar()
+    }
+
+    /// The screen's own verbs at the foot of the vertical bar, so the right thumb never has to cross the display for
+    /// them: the Judgment, the Oracle, the Library and the person's standing.
+    private func installSideBar() {
+        let items = [
+            DuoSideBar.item(String(localized: "Judgment"), symbol: "scalemass.fill", target: self, action: #selector(openJudgmentFromSideBar), keeping: true),
+            DuoSideBar.item(String(localized: "Oracle"), symbol: "bubble.left.and.exclamationmark.bubble.right.fill", target: self, action: #selector(openOracleFromSideBar)),
+            DuoSideBar.item(String(localized: "Library"), symbol: "books.vertical.fill", target: self, action: #selector(openLibraryFromSideBar)),
+            DuoSideBar.item(String(localized: "Profile"), symbol: "person.crop.circle.fill", target: self, action: #selector(openProfileFromSideBar))
+        ]
+        DuoSideBar.install(items, on: self)
+    }
+
+    @objc private func openJudgmentFromSideBar() {
+        Diagnostics.logUserAction("judgmentSideBarTapped")
+        judgmentCardTapped(reviewing: JudgmentStore().verdict != nil)
+    }
+
+    @objc private func openOracleFromSideBar() {
+        Diagnostics.logUserAction("oracleSideBarTapped")
+        adaptiveContainer?.selectViewController(at: 2)
+    }
+
+    @objc private func openLibraryFromSideBar() {
+        Diagnostics.logUserAction("librarySideBarTapped")
+        adaptiveContainer?.selectViewController(at: 3)
+    }
+
+    @objc private func openProfileFromSideBar() {
+        Diagnostics.logUserAction("profileSideBarTapped")
+        adaptiveContainer?.selectViewController(at: 1)
     }
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
@@ -47,6 +80,7 @@ final class HomeViewController: UIViewController {
         }
         updateLayoutForCurrentDevice()
         viewModel.loadData()
+        installSideBar()
     }
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
@@ -593,6 +627,8 @@ extension HomeViewController: HomeHeaderViewDelegate {
         Diagnostics.logUserAction("profileButtonTapped")
         if let tabBarController = self.tabBarController {
             tabBarController.selectedIndex = 1
+        } else {
+            adaptiveContainer?.selectViewController(at: 1)
         }
     }
 }
@@ -627,4 +663,8 @@ extension HomeViewController {
             self?.updateHeader()
         }
     }
+}
+
+extension HomeViewController: DuoSideBarHost {
+    func refreshDuoSideBar() { installSideBar() }
 }

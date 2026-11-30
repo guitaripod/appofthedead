@@ -48,16 +48,45 @@ final class LessonViewController: UIViewController {
         setupGestures()
         deity = DatabaseManager.shared.getDeityForBeliefSystem(viewModel.beliefSystemId)
         show(index: 0, forward: true, animated: false)
+        installSideBar()
+    }
+
+    /// The foot of the vertical bar mirrors the card's own footer: forward, and back while there is a card behind.
+    private func installSideBar() {
+        var items = [
+            DuoSideBar.item(String(localized: "Back"), symbol: "chevron.left", target: self, action: #selector(retreatFromSideBar)),
+            DuoSideBar.item(nextButtonTitle, symbol: "chevron.right", target: self, action: #selector(advanceFromSideBar), keeping: true)
+        ]
+        if index == 0 {
+            items.removeFirst()
+        }
+        DuoSideBar.install(items, on: self)
+    }
+
+    private var nextButtonTitle: String {
+        isOnKeyTerms ? String(localized: "Begin the Quiz") : String(localized: "Next")
+    }
+
+    @objc private func advanceFromSideBar() {
+        advance()
+        installSideBar()
+    }
+
+    @objc private func retreatFromSideBar() {
+        retreat()
+        installSideBar()
     }
 
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
         MidgarSignals.noteScreen("lesson", feature: true)
+        installSideBar()
     }
 
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
         navigationController?.setNavigationBarHidden(false, animated: animated)
+        installSideBar()
     }
 
     override func viewDidLayoutSubviews() {
@@ -68,9 +97,8 @@ final class LessonViewController: UIViewController {
     private func setupNavigationBar() {
         navigationController?.navigationBar.prefersLargeTitles = false
         navigationItem.largeTitleDisplayMode = .never
-        let close = UIBarButtonItem(image: UIImage(systemName: "xmark"), style: .plain, target: self, action: #selector(closeTapped))
+        let close = UIBarButtonItem(title: String(localized: "Close"), image: UIImage(systemName: "xmark"), target: self, action: #selector(closeTapped))
         close.tintColor = PapyrusDesignSystem.Colors.Dynamic.secondaryText
-        close.accessibilityLabel = String(localized: "Close")
         navigationItem.leftBarButtonItem = close
         navigationItem.titleView = progress
         progress.widthAnchor.constraint(equalToConstant: 220).isActive = true
@@ -302,4 +330,8 @@ enum LessonText {
         }
         return result
     }
+}
+
+extension LessonViewController: DuoSideBarHost {
+    func refreshDuoSideBar() { installSideBar() }
 }
