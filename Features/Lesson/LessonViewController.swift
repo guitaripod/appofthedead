@@ -28,6 +28,7 @@ final class LessonViewController: UIViewController {
     init(viewModel: LessonViewModel) {
         self.viewModel = viewModel
         super.init(nibName: nil, bundle: nil)
+        hidesBottomBarWhenPushed = true
     }
 
     required init?(coder: NSCoder) {
