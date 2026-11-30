@@ -301,7 +301,7 @@ private final class PapyrusAlertViewController: UIViewController {
         
         switch action.style {
         case .default:
-            button.setTitleColor(UIColor.Papyrus.hieroglyphBlue, for: .normal)
+            button.setTitleColor(PapyrusDesignSystem.Colors.Core.goldLeaf, for: .normal)
         case .cancel:
             button.setTitleColor(UIColor.Papyrus.primaryText, for: .normal)
         case .destructive:
