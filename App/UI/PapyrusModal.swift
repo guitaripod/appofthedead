@@ -480,16 +480,15 @@ class PapyrusModal: UIViewController, UIAdaptivePresentationControllerDelegate {
                     maxTokens: config.maxTokens
                 )
                 
-                await MainActor.run {
-                    self.loadingView.stopAnimating()
-                    self.loadingView.isHidden = true
-                }
-                
                 let reveal = self.contentTextView.makeOracleReveal()
                 self.reveal = reveal
                 var fullText = ""
                 for try await chunk in stream {
                     try Task.checkCancellation()
+                    if fullText.isEmpty {
+                        self.loadingView.stopAnimating()
+                        self.loadingView.isHidden = true
+                    }
                     fullText += chunk
                     reveal.update(text: fullText, isComplete: false)
                 }

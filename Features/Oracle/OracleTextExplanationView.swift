@@ -443,10 +443,7 @@ final class OracleTextExplanationViewController: UIViewController, UIAdaptivePre
                 )
                 
                 await MainActor.run {
-                    
                     self.titleLabel.text = String(localized: "The Eternal")
-                    self.loadingView.stopAnimating()
-                    self.loadingView.isHidden = true
                 }
                 
                 let reveal = self.responseTextView.makeOracleReveal()
@@ -454,6 +451,10 @@ final class OracleTextExplanationViewController: UIViewController, UIAdaptivePre
                 var fullText = ""
                 for try await chunk in stream {
                     try Task.checkCancellation()
+                    if fullText.isEmpty {
+                        self.loadingView.stopAnimating()
+                        self.loadingView.isHidden = true
+                    }
                     fullText += chunk
                     reveal.update(text: fullText, isComplete: false)
                 }
