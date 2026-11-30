@@ -71,6 +71,7 @@ final class PathMapViewController: UIViewController {
     private func setupLayout() {
         scrollView.translatesAutoresizingMaskIntoConstraints = false
         scrollView.showsVerticalScrollIndicator = false
+        scrollView.contentInsetAdjustmentBehavior = .always
         view.addSubview(scrollView)
         stack.axis = .vertical
         stack.spacing = 8
