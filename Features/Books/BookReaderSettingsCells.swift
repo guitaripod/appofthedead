@@ -344,6 +344,7 @@ class SegmentedSettingCell: BaseSettingCell {
     private let titleLabel = UILabel()
     private let segmentedControl = UISegmentedControl()
     private var currentTitle: String = ""
+    private var values: [String]?
     
     override func setupUI() {
         titleLabel.font = PapyrusDesignSystem.Typography.body()
@@ -368,9 +369,12 @@ class SegmentedSettingCell: BaseSettingCell {
         ])
     }
     
-    func configure(title: String, value: String, options: [String], delegate: SettingsCellDelegate) {
+    /// Configures the segments. `values` are what each segment stores, in order; without them the stored values come
+    /// from the title's own table.
+    func configure(title: String, value: String, options: [String], values: [String]? = nil, delegate: SettingsCellDelegate) {
         self.delegate = delegate
         self.currentTitle = title
+        self.values = values
         
         titleLabel.text = title
         
@@ -396,6 +400,9 @@ class SegmentedSettingCell: BaseSettingCell {
     static let pageTransitionTitle = String(localized: "Page Transition")
     
     private func mapValueToSegmentIndex(value: String, for title: String) -> Int? {
+        if let values {
+            return values.firstIndex(of: value)
+        }
         switch title {
         case Self.textAlignmentTitle:
             return ["left", "center", "right", "justified"].firstIndex(of: value)
@@ -409,6 +416,9 @@ class SegmentedSettingCell: BaseSettingCell {
     }
     
     private func mapSegmentIndexToValue(index: Int, for title: String) -> String {
+        if let values {
+            return values.indices.contains(index) ? values[index] : ""
+        }
         switch title {
         case Self.textAlignmentTitle:
             return ["left", "center", "right", "justified"][index]

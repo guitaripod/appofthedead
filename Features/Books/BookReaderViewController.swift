@@ -722,14 +722,10 @@ final class BookReaderViewController: UIViewController {
         return min(AVSpeechUtteranceMaximumSpeechRate, max(AVSpeechUtteranceMinimumSpeechRate, rate))
     }
 
-    /// Resolves the persisted voice display name (as stored by the settings sheet)
-    /// to an installed voice, falling back to the system US English voice.
+    /// Resolves the voice name the settings sheet stored to an installed voice of the book's language, falling back to
+    /// that language's system voice.
     private func resolveSpeechVoice() -> AVSpeechSynthesisVoice? {
-        if let voiceName = viewModel.preferences.ttsVoice,
-           let voice = AVSpeechSynthesisVoice.speechVoices().first(where: { $0.name == voiceName }) {
-            return voice
-        }
-        return AVSpeechSynthesisVoice(language: "en-US")
+        BookSpeechVoices.voice(named: viewModel.preferences.ttsVoice)
     }
     
     

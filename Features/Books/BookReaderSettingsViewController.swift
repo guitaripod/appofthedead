@@ -14,6 +14,7 @@ protocol BookReaderSettingsDelegate: AnyObject {
     func settingsDidUpdateTheme(_ theme: String)
     func settingsDidUpdateBrightness(_ brightness: Double)
     func settingsDidUpdateTTSSpeed(_ speed: Float)
+    func settingsDidUpdateTTSVoice(_ voice: String?)
     func settingsDidUpdateAutoScrollSpeed(_ speed: Double)
     func settingsDidUpdateHyphenation(_ enabled: Bool)
     func settingsDidUpdatePageProgress(_ enabled: Bool)
@@ -367,7 +368,11 @@ final class BookReaderSettingsViewController: UIViewController {
                 
             case .ttsVoice(let value):
                 let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SegmentedCell", for: indexPath) as! SegmentedSettingCell
-                cell.configure(title: String(localized: "TTS Voice"), value: value, options: getAvailableVoices(), delegate: self)
+                let voices = BookSpeechVoices.available().map(\.name)
+                cell.configure(
+                    title: String(localized: "TTS Voice"), value: value,
+                    options: [String(localized: "Default")] + voices, values: [Self.defaultVoice] + voices, delegate: self
+                )
                 return cell
             }
         }
@@ -427,19 +432,14 @@ final class BookReaderSettingsViewController: UIViewController {
         snapshot.appendItems([
             .autoScrollSpeed(value: preferences.autoScrollSpeed ?? 50.0),
             .ttsSpeed(value: Double(preferences.ttsSpeed)),
-            .ttsVoice(value: preferences.ttsVoice ?? "Default")
+            .ttsVoice(value: preferences.ttsVoice ?? Self.defaultVoice)
         ], toSection: .automation)
         
         dataSource.apply(snapshot, animatingDifferences: false)
     }
     
-    private func getAvailableVoices() -> [String] {
-        let voices = AVSpeechSynthesisVoice.speechVoices()
-            .filter { $0.language.hasPrefix("en") }
-            .prefix(5)
-            .map { $0.name }
-        return ["Default"] + voices
-    }
+    /// What the voice setting stores for the language's system voice.
+    private static let defaultVoice = "Default"
     
     
     
@@ -540,6 +540,7 @@ extension BookReaderSettingsViewController: SettingsCellDelegate {
             
         case .ttsVoice:
             preferences.ttsVoice = value as? String
+            delegate?.settingsDidUpdateTTSVoice(preferences.ttsVoice)
         }
         
         

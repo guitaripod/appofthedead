@@ -10,9 +10,19 @@ extension BookReaderViewController: BookReaderSettingsDelegate {
         view.alpha = CGFloat(brightness)
     }
     
+    func settingsDidUpdateTTSVoice(_ voice: String?) {
+        viewModel.preferences.ttsVoice = voice
+        restartSpeechIfSpeaking()
+    }
+
     func settingsDidUpdateTTSSpeed(_ speed: Float) {
         viewModel.updateTTSSpeed(speed)
+        restartSpeechIfSpeaking()
+    }
 
+    /// Picks the speech up again where it is, a moment after the last change, so a new voice or speed is heard at
+    /// once without restarting it for every step of a slider.
+    private func restartSpeechIfSpeaking() {
         speechRestartWorkItem?.cancel()
         guard let synthesizer = speechSynthesizer, synthesizer.isSpeaking, !synthesizer.isPaused else { return }
 
