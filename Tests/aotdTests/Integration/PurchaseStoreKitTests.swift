@@ -77,15 +77,18 @@ extension StoreKitSuites {
                 directory: directory)
         }
 
-        /// Buys the purchases of an owner from before the move and waits until StoreKit lists all of them. A purchase that a
-        /// late `clearTransactions()` wiped is bought once more.
+        /// Buys the purchases of an owner from before the move one at a time, each once StoreKit lists the one before,
+        /// and waits until it lists all of them: bought back to back, the last of five sometimes never reached
+        /// `Transaction.currentEntitlements` although the test session held it, and buying it again failed as owned. A
+        /// purchase that a late `clearTransactions()` wiped from the session is bought once more.
         private func buyEarlier(_ earlier: [ProductIdentifier], in session: SKTestSession) async throws {
             for product in earlier {
                 _ = try await session.buyProduct(identifier: product.rawValue)
+                _ = await currentEntitlementsHold([product])
             }
             guard !(await currentEntitlementsHold(earlier)) else { return }
-            let owned = await currentEntitlementIDs()
-            for product in earlier where !owned.contains(product.rawValue) {
+            let held = Set(try session.allTransactions().map(\.productIdentifier))
+            for product in earlier where !held.contains(product.rawValue) {
                 _ = try await session.buyProduct(identifier: product.rawValue)
             }
             try #require(await currentEntitlementsHold(earlier))
