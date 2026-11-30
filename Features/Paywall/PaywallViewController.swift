@@ -44,10 +44,57 @@ class PaywallViewController: UIViewController {
     }
 
     private let foldAvoiding = FoldAvoidingLayout()
+    private let foldBenefitsColumn = UIStackView()
+    private var isBenefitsColumnShown = false
 
     override func viewDidLayoutSubviews() {
         super.viewDidLayoutSubviews()
         foldAvoiding.update(in: view)
+        placeBenefitsColumn()
+    }
+
+    /// A book pose puts the fold through the paywall. The benefits then move into the panel the fold leaves empty,
+    /// beside the plans, instead of letting a 455 pt column of night sit beside the offer.
+    private func placeBenefitsColumn() {
+        let panelWidth = foldAvoiding.guide.layoutFrame.minX - view.safeAreaLayoutGuide.layoutFrame.minX
+        let wanted = panelWidth > 320
+        guard wanted != isBenefitsColumnShown else { return }
+        isBenefitsColumnShown = wanted
+        if wanted {
+            mountBenefitsColumn(panelWidth: panelWidth)
+        } else {
+            foldBenefitsColumn.removeArrangedSubview(featuresStackView)
+            featuresStackView.removeFromSuperview()
+            contentStackView.insertArrangedSubview(featuresStackView, at: min(1, contentStackView.arrangedSubviews.count))
+            foldBenefitsColumn.isHidden = true
+        }
+    }
+
+    private func mountBenefitsColumn(panelWidth: CGFloat) {
+        if foldBenefitsColumn.superview == nil {
+            foldBenefitsColumn.axis = .vertical
+            foldBenefitsColumn.spacing = PapyrusDesignSystem.Spacing.large
+            foldBenefitsColumn.translatesAutoresizingMaskIntoConstraints = false
+            view.insertSubview(foldBenefitsColumn, belowSubview: dismissButton)
+            NSLayoutConstraint.activate([
+                foldBenefitsColumn.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor, constant: 32),
+                foldBenefitsColumn.trailingAnchor.constraint(equalTo: foldAvoiding.guide.leadingAnchor, constant: -32),
+                foldBenefitsColumn.centerYAnchor.constraint(equalTo: view.centerYAnchor),
+            ])
+        }
+        featuresStackView.removeFromSuperview()
+        foldBenefitsColumn.addArrangedSubview(foldBenefitsColumnHeading())
+        foldBenefitsColumn.addArrangedSubview(featuresStackView)
+        foldBenefitsColumn.isHidden = false
+    }
+
+    private func foldBenefitsColumnHeading() -> UILabel {
+        let label = UILabel()
+        label.text = String(localized: "What you open")
+        label.font = PapyrusDesignSystem.Typography.title2()
+        label.textColor = PapyrusDesignSystem.Colors.Dynamic.primaryText
+        label.numberOfLines = 0
+        return label
     }
 
     override func viewDidLoad() {

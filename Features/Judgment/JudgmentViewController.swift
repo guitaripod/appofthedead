@@ -22,6 +22,8 @@ final class JudgmentViewController: UIViewController {
     private let onFinish: (JudgmentOutcome) -> Void
     private let backdrop = UnderworldBackdropView(seed: 11)
     private let foldAvoiding = FoldAvoidingLayout()
+    private let sidePanel = UIView()
+    private var sideContent: UIView?
     private let pageContainer = UIView()
     private let topBar = UIStackView()
     private let backButton = UIButton(type: .system)
@@ -54,12 +56,18 @@ final class JudgmentViewController: UIViewController {
         foldAvoiding.install(in: view)
         setupTopBar()
         pageContainer.translatesAutoresizingMaskIntoConstraints = false
+        sidePanel.translatesAutoresizingMaskIntoConstraints = false
+        view.addSubview(sidePanel)
         view.addSubview(pageContainer)
         NSLayoutConstraint.activate([
             backdrop.topAnchor.constraint(equalTo: view.topAnchor),
             backdrop.bottomAnchor.constraint(equalTo: view.bottomAnchor),
             backdrop.leadingAnchor.constraint(equalTo: view.leadingAnchor),
             backdrop.trailingAnchor.constraint(equalTo: view.trailingAnchor),
+            sidePanel.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor, constant: 24),
+            sidePanel.trailingAnchor.constraint(equalTo: foldAvoiding.guide.leadingAnchor, constant: -24),
+            sidePanel.centerYAnchor.constraint(equalTo: view.centerYAnchor),
+            sidePanel.topAnchor.constraint(greaterThanOrEqualTo: topBar.bottomAnchor, constant: 12),
             pageContainer.topAnchor.constraint(equalTo: topBar.bottomAnchor, constant: 8),
             pageContainer.bottomAnchor.constraint(equalTo: view.bottomAnchor),
             pageContainer.leadingAnchor.constraint(equalTo: foldAvoiding.guide.leadingAnchor),
@@ -80,6 +88,54 @@ final class JudgmentViewController: UIViewController {
     override func viewDidLayoutSubviews() {
         super.viewDidLayoutSubviews()
         foldAvoiding.update(in: view)
+        placeSidePanel()
+    }
+
+    /// A book pose leaves the panel beside the fold empty beside a page of questions. What the panel carries is the
+    /// scene's own tradition, or the Soul Card the verdict earned, so the fold divides the story instead of the page.
+    private func placeSidePanel() {
+        let panelWidth = foldAvoiding.guide.layoutFrame.minX - view.safeAreaLayoutGuide.layoutFrame.minX
+        sidePanel.isHidden = panelWidth < 320 || sideContent == nil
+    }
+
+    private func showSidePanel(_ content: UIView) {
+        sideContent?.removeFromSuperview()
+        sideContent = content
+        content.translatesAutoresizingMaskIntoConstraints = false
+        sidePanel.addSubview(content)
+        NSLayoutConstraint.activate([
+            content.topAnchor.constraint(equalTo: sidePanel.topAnchor),
+            content.bottomAnchor.constraint(equalTo: sidePanel.bottomAnchor),
+            content.leadingAnchor.constraint(equalTo: sidePanel.leadingAnchor),
+            content.trailingAnchor.constraint(equalTo: sidePanel.trailingAnchor),
+        ])
+        foldAvoiding.update(in: view)
+        placeSidePanel()
+    }
+
+    private func makeTraditionPanel(symbol: String, name: String, color: UIColor) -> UIView {
+        let glyph = GlowingGlyphView(symbol: symbol, color: color, diameter: 148, pointSize: 62)
+        glyph.pulse()
+        let label = makeSerifLabel(name, size: 30, weight: .bold, color: color)
+        label.textAlignment = .center
+        label.numberOfLines = 0
+        let stack = UIStackView(arrangedSubviews: [glyph, label])
+        stack.axis = .vertical
+        stack.alignment = .center
+        stack.spacing = 22
+        return stack
+    }
+
+    private func makeSoulCardPanel(_ verdict: Verdict) -> UIView {
+        let card = UIImageView(image: SoulCardRenderer.render(verdict))
+        card.contentMode = .scaleAspectFit
+        card.layer.cornerRadius = 18
+        card.layer.cornerCurve = .continuous
+        card.layer.borderWidth = 1
+        card.layer.borderColor = PapyrusDesignSystem.Colors.Core.goldLeaf.withAlphaComponent(0.35).cgColor
+        card.clipsToBounds = true
+        card.widthAnchor.constraint(equalTo: card.heightAnchor, multiplier: 1080.0 / 1920.0).isActive = true
+        return card
     }
 
     private func setupTopBar() {
@@ -133,9 +189,12 @@ final class JudgmentViewController: UIViewController {
             page = makeIntroPage()
             setTopBar(back: false, progress: nil, close: true)
             backdrop.glowColor = PapyrusDesignSystem.Colors.Core.goldLeaf
+            showSidePanel(makeTraditionPanel(symbol: "pyramid.fill", name: String(localized: "App of the Dead"), color: PapyrusDesignSystem.Colors.Core.goldLeaf))
         case .scene(let index):
             let scene = viewModel.scenes[index]
             let tradition = traditionColor(for: scene)
+            let symbol = IconProvider.symbolName(for: scene.pathId) ?? "sparkles"
+            showSidePanel(makeTraditionPanel(symbol: symbol, name: traditionName(for: scene), color: tradition))
             page = makeScenePage(scene, index: index, color: tradition)
             setTopBar(back: true, progress: (index, tradition), close: true)
             backdrop.glowColor = tradition
@@ -144,10 +203,12 @@ final class JudgmentViewController: UIViewController {
             page = makeWeighingPage()
             setTopBar(back: false, progress: nil, close: false)
             backdrop.glowColor = PapyrusDesignSystem.Colors.Core.goldLeaf
+            showSidePanel(UIView())
         case .verdict(let verdict):
             page = makeVerdictPage(verdict)
             setTopBar(back: false, progress: nil, close: true)
             backdrop.glowColor = JudgmentCopy.color(for: verdict.leadingTradition)
+            showSidePanel(makeSoulCardPanel(verdict))
         }
         swap(to: page, animated: animated)
         UIAccessibility.post(notification: .screenChanged, argument: page)
