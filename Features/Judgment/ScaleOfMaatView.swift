@@ -87,7 +87,8 @@ final class ScaleOfMaatView: UIView {
         pillar.path = base.cgPath
         pillar.frame = bounds
 
-        let armLength = min(width * 0.42, 150)
+        let panSize = CGSize(width: 96, height: height * 0.52)
+        let armLength = min((width - panSize.width) / 2, 150)
         beamPivot.bounds = CGRect(x: 0, y: 0, width: armLength * 2, height: height)
         beamPivot.position = pivot
         beamPivot.anchorPoint = CGPoint(x: 0.5, y: 0)
@@ -96,7 +97,6 @@ final class ScaleOfMaatView: UIView {
         beamPath.addLine(to: CGPoint(x: armLength * 2, y: 0))
         beam.path = beamPath.cgPath
 
-        let panSize = CGSize(width: 96, height: height * 0.52)
         leftPan.frame = CGRect(x: -panSize.width / 2, y: 0, width: panSize.width, height: panSize.height)
         rightPan.frame = CGRect(x: armLength * 2 - panSize.width / 2, y: 0, width: panSize.width, height: panSize.height)
         leftPan.layoutPan()

@@ -157,11 +157,10 @@ final class JudgmentViewController: UIViewController {
         backButton.alpha = back ? 1 : 0
         backButton.isEnabled = back
         if let (index, color) = progress {
-            progressView.isHidden = false
             progressView.setCurrent(index, color: color)
-        } else {
-            progressView.isHidden = true
         }
+        progressView.alpha = progress == nil ? 0 : 1
+        progressView.accessibilityElementsHidden = progress == nil
         closeButton.alpha = close ? 1 : 0
         closeButton.isEnabled = close
     }
