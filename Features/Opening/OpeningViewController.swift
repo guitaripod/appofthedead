@@ -60,8 +60,9 @@ final class OpeningViewController: UIViewController {
             stage.trailingAnchor.constraint(equalTo: view.trailingAnchor),
             words.centerXAnchor.constraint(equalTo: view.centerXAnchor),
             words.bottomAnchor.constraint(equalTo: view.centerYAnchor, constant: -view.bounds.height * 0.02),
-            words.leadingAnchor.constraint(greaterThanOrEqualTo: view.readableContentGuide.leadingAnchor),
-            words.trailingAnchor.constraint(lessThanOrEqualTo: view.readableContentGuide.trailingAnchor),
+            words.leadingAnchor.constraint(greaterThanOrEqualTo: view.safeAreaLayoutGuide.leadingAnchor, constant: 24),
+            words.trailingAnchor.constraint(lessThanOrEqualTo: view.safeAreaLayoutGuide.trailingAnchor, constant: -24),
+            words.widthAnchor.constraint(lessThanOrEqualToConstant: 620),
         ])
         [titleLabel, taglineLabel].forEach { $0.layer.opacity = 0 }
         view.addGestureRecognizer(UITapGestureRecognizer(target: self, action: #selector(tapped)))
@@ -113,8 +114,12 @@ final class OpeningViewController: UIViewController {
         label.layer.add(group, forKey: "reveal")
     }
 
+    /// What the words animate at before the view has a scene to ask. The opening is drawn in a window of its own by the
+    /// time the words arrive, so this only covers the first frames.
+    private static let unresolvedRate = 60
+
     static func fullRate(for view: UIView) -> CAFrameRateRange {
-        let rate = Float(view.window?.windowScene?.screen.maximumFramesPerSecond ?? UIScreen.main.maximumFramesPerSecond)
+        let rate = Float(view.window?.windowScene?.screen.maximumFramesPerSecond ?? Self.unresolvedRate)
         return CAFrameRateRange(minimum: rate, maximum: rate, preferred: rate)
     }
 
