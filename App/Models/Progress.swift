@@ -57,8 +57,13 @@ nonisolated struct Progress: Codable, FetchableRecord, MutablePersistableRecord 
         updatedAt = Date()
     }
     
+    /// Adds earned XP. A path that has earned any is under way, so it leaves `notStarted` for `inProgress`: the
+    /// Profile's halls and Game Center count only paths that have left it.
     mutating func addXP(_ xp: Int) {
         earnedXP += xp
+        if status == .notStarted, earnedXP > 0 {
+            status = .inProgress
+        }
         updatedAt = Date()
     }
     

@@ -34,14 +34,25 @@ final class QuestionFlowCoordinator: NSObject {
     private let navigationController: UINavigationController
     private let questions: [Question]
     private let beliefSystem: BeliefSystem
+    private let lessonId: String?
+    private let isMasteryTest: Bool
     private var currentQuestionIndex: Int
+    private var questionShownAt = Date()
     private(set) var results: [QuestionResult] = []
     private(set) var session: QuizSessionViewController?
 
-    init(navigationController: UINavigationController, questions: [Question], beliefSystem: BeliefSystem, startingAt startIndex: Int = 0) {
+    /// The longest a single answer counts toward the time in the Duat, so a quiz left open does not count as study.
+    private static let longestCountedAnswer: TimeInterval = 180
+
+    init(
+        navigationController: UINavigationController, questions: [Question], beliefSystem: BeliefSystem,
+        lessonId: String? = nil, isMasteryTest: Bool = false, startingAt startIndex: Int = 0
+    ) {
         self.navigationController = navigationController
         self.questions = questions
         self.beliefSystem = beliefSystem
+        self.lessonId = lessonId
+        self.isMasteryTest = isMasteryTest
         self.currentQuestionIndex = startIndex
         super.init()
     }
@@ -61,6 +72,7 @@ final class QuestionFlowCoordinator: NSObject {
         session.delegate = self
         self.session = session
         session.show(screen(at: currentQuestionIndex), answeredCount: currentQuestionIndex, total: questions.count, animated: false)
+        questionShownAt = Date()
         var stack = navigationController.viewControllers
         if let finishedScreen, let position = stack.firstIndex(of: finishedScreen) {
             stack[position] = session
@@ -80,6 +92,27 @@ final class QuestionFlowCoordinator: NSObject {
         let amount = QuizXP.perCorrectAnswer(base: base, streakDays: user.streakDays)
         GamificationService.shared.awardXP(to: user.id, amount: amount, reason: "Correct answer")
         return amount
+    }
+
+    /// Keeps every checked answer with the time it took: the Profile's accuracy and time in the Duat and the Game
+    /// Center count of right answers are read from these.
+    private func saveAnswer(for question: Question, outcome: QuestionOutcome) {
+        guard let user = DatabaseManager.shared.fetchUser() else { return }
+        let answer = UserAnswer(
+            userId: user.id,
+            questionId: question.id,
+            userAnswer: outcome.givenAnswer,
+            isCorrect: outcome.isCorrect,
+            beliefSystemId: beliefSystem.id,
+            lessonId: lessonId,
+            isMasteryTest: isMasteryTest,
+            timeSpent: min(Date().timeIntervalSince(questionShownAt), Self.longestCountedAnswer)
+        )
+        do {
+            try DatabaseManager.shared.saveUserAnswer(answer)
+        } catch {
+            Diagnostics.logError(error, context: "Saving answer", category: .learning)
+        }
     }
 
     private func saveMistake(for question: Question, outcome: QuestionOutcome) {
@@ -106,6 +139,7 @@ final class QuestionFlowCoordinator: NSObject {
 extension QuestionFlowCoordinator: QuizSessionViewControllerDelegate {
     func quizSession(_ session: QuizSessionViewController, didAnswer outcome: QuestionOutcome, for viewModel: BaseQuestionViewModel) {
         let xp = outcome.isCorrect ? awardXPForCorrectAnswer(base: viewModel.xpReward) : 0
+        saveAnswer(for: viewModel.question, outcome: outcome)
         if !outcome.isCorrect {
             saveMistake(for: viewModel.question, outcome: outcome)
         }
@@ -121,6 +155,7 @@ extension QuestionFlowCoordinator: QuizSessionViewControllerDelegate {
             return
         }
         session.show(screen(at: currentQuestionIndex), answeredCount: currentQuestionIndex, total: questions.count, animated: true)
+        questionShownAt = Date()
     }
 
     func quizSessionDidRequestClose(_ session: QuizSessionViewController) {

@@ -97,7 +97,8 @@ final class LearningPathCoordinator {
         let flow = QuestionFlowCoordinator(
             navigationController: navigationController,
             questions: beliefSystem.masteryTest.questions,
-            beliefSystem: beliefSystem
+            beliefSystem: beliefSystem,
+            isMasteryTest: true
         )
         flow.delegate = self
         questionFlowCoordinator = flow
@@ -184,7 +185,8 @@ final class LearningPathCoordinator {
         questionFlowCoordinator = QuestionFlowCoordinator(
             navigationController: navigationController,
             questions: lesson.questions,
-            beliefSystem: beliefSystem
+            beliefSystem: beliefSystem,
+            lessonId: lesson.id
         )
         
         questionFlowCoordinator?.delegate = self
