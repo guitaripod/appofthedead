@@ -56,6 +56,35 @@ final class QuizSessionViewController: UIViewController {
         setupQuestionContainer()
         setupFooter()
         setupFeedbackPanel()
+        installSideBar()
+    }
+
+    /// The quiz's own foot in the side bar: the answer this card is waiting for, whatever follows it, and a way out —
+    /// all under the thumb, beside the panel the feedback rises from.
+    private func installSideBar() {
+        var items: [UIBarButtonItem] = []
+        if isShowingFeedback {
+            items.append(DuoSideBar.item(feedbackTitle, symbol: "arrow.right", target: self, action: #selector(continueFromSideBar), keeping: true))
+        } else {
+            let check = DuoSideBar.item(String(localized: "Check"), symbol: "checkmark.circle.fill", target: self, action: #selector(checkFromSideBar), keeping: true)
+            check.isEnabled = checkButton.isEnabled && !isAwaitingVerdict
+            items.append(check)
+        }
+        items.append(DuoSideBar.item(String(localized: "Close"), symbol: "xmark", target: self, action: #selector(closeTapped)))
+        DuoSideBar.install(items, on: self)
+    }
+
+    /// What the feedback panel calls its own next step: Continue, or See Results on the last question.
+    private var feedbackTitle: String {
+        answeredCount >= totalCount ? String(localized: "Results") : String(localized: "Continue")
+    }
+
+    @objc private func checkFromSideBar() {
+        check()
+    }
+
+    @objc private func continueFromSideBar() {
+        continueTapped()
     }
 
     override func viewWillAppear(_ animated: Bool) {
@@ -66,6 +95,7 @@ final class QuizSessionViewController: UIViewController {
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
         navigationController?.interactivePopGestureRecognizer?.isEnabled = false
+        installSideBar()
     }
 
     override func viewWillDisappear(_ animated: Bool) {
@@ -176,7 +206,10 @@ final class QuizSessionViewController: UIViewController {
         currentQuestion = question
         isAwaitingVerdict = false
         hasContinued = false
-        question.onReadinessChange = { [weak self] ready in self?.checkButton.isEnabled = ready }
+        question.onReadinessChange = { [weak self] ready in
+            self?.checkButton.isEnabled = ready
+            self?.installSideBar()
+        }
         addChild(question)
         question.view.translatesAutoresizingMaskIntoConstraints = false
         questionContainer.addSubview(question.view)
@@ -227,6 +260,7 @@ final class QuizSessionViewController: UIViewController {
         guard !isShowingFeedback, !isAwaitingVerdict, let question = currentQuestion, let outcome = question.submit() else { return }
         isAwaitingVerdict = true
         checkButton.isEnabled = false
+        installSideBar()
         progressBar.setProgress(CGFloat(answeredCount + 1) / CGFloat(totalCount), animated: true)
         UINotificationFeedbackGenerator().notificationOccurred(outcome.isCorrect ? .success : .error)
         delegate?.quizSession(self, didAnswer: outcome, for: question.viewModel)
@@ -252,6 +286,7 @@ final class QuizSessionViewController: UIViewController {
             UIView.animate(withDuration: 0.42, delay: 0, usingSpringWithDamping: 0.88, initialSpringVelocity: 0.3, options: [.allowUserInteraction], animations: animations)
         }
         currentQuestion?.setBottomObstruction(obstructionHeight, animated: true)
+        installSideBar()
         UIAccessibility.post(notification: .screenChanged, argument: feedbackPanel.verdictElement)
     }
 
@@ -333,4 +368,8 @@ final class QuizSessionViewController: UIViewController {
         check()
     }
     #endif
+}
+
+extension QuizSessionViewController: DuoSideBarHost {
+    func refreshDuoSideBar() { installSideBar() }
 }

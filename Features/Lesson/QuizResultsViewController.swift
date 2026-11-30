@@ -63,6 +63,7 @@ final class QuizResultsViewController: UIViewController {
         setupScrollView()
         setupFooter()
         buildContent()
+        installSideBar()
     }
 
     override func viewWillAppear(_ animated: Bool) {
@@ -70,8 +71,28 @@ final class QuizResultsViewController: UIViewController {
         navigationController?.setNavigationBarHidden(false, animated: animated)
     }
 
+    /// The results' own foot in the side bar: the next step, and the way out, under the thumb.
+    private func installSideBar() {
+        var items = [
+            DuoSideBar.item(String(localized: "Close"), symbol: "xmark", target: self, action: #selector(closeFromSideBar))
+        ]
+        if let next = actions.first {
+            items.insert(DuoSideBar.item(next.title, symbol: next.symbol ?? "arrow.right", target: self, action: #selector(runPrimaryFromSideBar), keeping: true), at: 0)
+        }
+        DuoSideBar.install(items, on: self)
+    }
+
+    @objc private func runPrimaryFromSideBar() {
+        actions.first?.handler()
+    }
+
+    @objc private func closeFromSideBar() {
+        onClose?()
+    }
+
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
+        installSideBar()
         navigationController?.interactivePopGestureRecognizer?.isEnabled = false
         guard !hasAppeared else { return }
         hasAppeared = true
@@ -156,7 +177,7 @@ final class QuizResultsViewController: UIViewController {
             QuizFooter.floor.withAlphaComponent(0).cgColor,
             QuizFooter.floor.cgColor,
         ]
-        footerFade.locations = [0, 0.4]
+        footerFade.locations = [0, 0.35]
         footer.layer.addSublayer(footerFade)
         view.addSubview(footer)
         let buttons = buttonStack
@@ -171,7 +192,7 @@ final class QuizResultsViewController: UIViewController {
             footer.leadingAnchor.constraint(equalTo: view.leadingAnchor),
             footer.trailingAnchor.constraint(equalTo: view.trailingAnchor),
             footer.bottomAnchor.constraint(equalTo: view.bottomAnchor),
-            footer.topAnchor.constraint(equalTo: buttons.topAnchor, constant: -32),
+            footer.topAnchor.constraint(equalTo: buttons.topAnchor, constant: -72),
             buttons.centerXAnchor.constraint(equalTo: foldAvoiding.guide.centerXAnchor),
             buttons.widthAnchor.constraint(lessThanOrEqualToConstant: 600),
             preferredWidth,
@@ -183,6 +204,7 @@ final class QuizResultsViewController: UIViewController {
     func setActions(_ newActions: [Action]) {
         actions = newActions
         guard isViewLoaded else { return }
+        installSideBar()
         buttonStack.arrangedSubviews.forEach { $0.removeFromSuperview() }
         newActions.map(makeButton).forEach(buttonStack.addArrangedSubview)
     }
@@ -555,4 +577,8 @@ final class QuizReviewRow: UIControl {
         chevron.transform = isExpanded ? CGAffineTransform(rotationAngle: .pi) : .identity
         accessibilityValue = isExpanded ? QuizText.plain(item.explanation) : nil
     }
+}
+
+extension QuizResultsViewController: DuoSideBarHost {
+    func refreshDuoSideBar() { installSideBar() }
 }
