@@ -547,6 +547,8 @@ class PaywallViewController: UIViewController {
                         title: String(localized: "Nothing to Restore"),
                         message: String(localized: "No previous purchases were found for this Apple Account.")
                     )
+                case .failure(is CancellationError):
+                    break
                 case .failure(let error):
                     self.showAlert(title: String(localized: "Error"), message: error.localizedDescription)
                 }

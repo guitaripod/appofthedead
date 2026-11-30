@@ -162,11 +162,22 @@ final class StoreManager {
                 MidgarLog.info("Restore completed, restored purchases found: \(restored)", category: .purchases)
                 completion(.success(restored))
                 notifications.post(name: Self.entitlementsUpdatedNotification, object: nil)
+            } catch where Self.isCancellation(error) {
+                MidgarLog.info("Restore cancelled at the Apple Account sign-in", category: .purchases)
+                completion(.failure(CancellationError()))
             } catch {
                 MidgarLog.error("Restore failed: \(error)", category: .purchases)
                 completion(.failure(StorePurchaseError.restoreFailed))
             }
         }
+    }
+
+    /// Whether a restore ended only because the person closed Apple's sign-in: StoreKit's `userCancelled`, which
+    /// `MidgarStore` passes on inside its description. A cancel is silent, as it is for a purchase.
+    private static func isCancellation(_ error: Error) -> Bool {
+        if error is CancellationError { return true }
+        if case MidgarStoreError.storeKit(let description) = error { return description.contains("userCancelled") }
+        return false
     }
 
     func refreshEntitlements(completion: @escaping () -> Void) {
