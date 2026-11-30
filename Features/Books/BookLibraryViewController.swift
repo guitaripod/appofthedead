@@ -399,9 +399,10 @@ private class BookCollectionViewCell: UICollectionViewCell {
         let label = UILabel()
         label.font = PapyrusDesignSystem.Typography.body().withSize(14)
         label.textColor = PapyrusDesignSystem.Colors.primaryText
-        label.numberOfLines = 2
+        label.numberOfLines = 4
         label.lineBreakMode = .byTruncatingTail
         label.textAlignment = .center
+        label.setContentHuggingPriority(.required, for: .vertical)
         return label
     }()
     
@@ -470,7 +471,7 @@ private class BookCollectionViewCell: UICollectionViewCell {
             titleLabel.leadingAnchor.constraint(equalTo: containerView.leadingAnchor, constant: 8),
             titleLabel.trailingAnchor.constraint(equalTo: containerView.trailingAnchor, constant: -8),
             
-            progressView.topAnchor.constraint(equalTo: titleLabel.bottomAnchor, constant: 8),
+            progressView.topAnchor.constraint(greaterThanOrEqualTo: titleLabel.bottomAnchor, constant: 8),
             progressView.leadingAnchor.constraint(equalTo: containerView.leadingAnchor, constant: 12),
             progressView.trailingAnchor.constraint(equalTo: containerView.trailingAnchor, constant: -12),
             progressView.heightAnchor.constraint(equalToConstant: 4),
