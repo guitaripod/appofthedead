@@ -26,6 +26,7 @@ final class OracleViewController: UIViewController {
     private var summonView: OracleSummonView?
     private var unavailableView: OracleUnavailableView?
     private let hapticConductor = OracleHapticConductor()
+    private let topScrim = UnderworldTopScrimView()
     private var messagesByID: [UUID: OracleViewModel.ChatMessage] = [:]
     private var reveal: OracleStreamReveal?
     private var revealMessageID: UUID?
@@ -44,13 +45,45 @@ final class OracleViewController: UIViewController {
         setupSummon()
         setupBindings()
         checkModelStatus()
+        installSideBar()
         NotificationCenter.default.addObserver(self, selector: #selector(handleMemoryWarning), name: UIApplication.didReceiveMemoryWarningNotification, object: nil)
+        for name in [UITextView.textDidBeginEditingNotification, UITextView.textDidEndEditingNotification] {
+            NotificationCenter.default.addObserver(self, selector: #selector(composerEditingChanged), name: name, object: nil)
+        }
+    }
+
+    /// The foot of the vertical bar: the conversation's own verbs, within the right thumb's reach while the composer
+    /// under it is busy with words.
+    private func installSideBar() {
+        var items = [
+            DuoSideBar.item(String(localized: "New"), symbol: "square.and.pencil", target: self, action: #selector(startNewConversationFromKeyboard), keeping: true),
+            DuoSideBar.item(String(localized: "Deity"), symbol: "person.3.fill", target: self, action: #selector(selectDeity)),
+            DuoSideBar.item(String(localized: "Latest"), symbol: "arrow.down.to.line", target: self, action: #selector(scrollToLatestFromSideBar))
+        ]
+        if composer.textView.isFirstResponder {
+            items.append(DuoSideBar.item(String(localized: "Done"), symbol: "keyboard.chevron.compact.down", target: self, action: #selector(dismissComposerKeyboard), keeping: true))
+        }
+        DuoSideBar.install(items, on: self)
+    }
+
+    @objc private func composerEditingChanged() {
+        installSideBar()
+    }
+
+    @objc private func dismissComposerKeyboard() {
+        view.endEditing(true)
+    }
+
+    @objc private func scrollToLatestFromSideBar() {
+        isPinnedToBottom = true
+        scrollToBottom(animated: true)
     }
 
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
         navigationController?.setNavigationBarHidden(false, animated: animated)
         checkModelStatus()
+        installSideBar()
     }
 
     override func viewDidAppear(_ animated: Bool) {
@@ -59,12 +92,14 @@ final class OracleViewController: UIViewController {
         if !composer.textView.isFirstResponder {
             becomeFirstResponder()
         }
+        installSideBar()
     }
 
     override func viewDidLayoutSubviews() {
         super.viewDidLayoutSubviews()
         keepConversationClearOfComposer()
         sizeDisclosureHeader()
+        sizeTopScrim()
     }
 
     /// The AI disclosure heads the conversation inside the safe area, clear of an iPad sidebar floating over the table.
@@ -150,6 +185,19 @@ final class OracleViewController: UIViewController {
             tableView.leadingAnchor.constraint(equalTo: view.leadingAnchor),
             tableView.trailingAnchor.constraint(equalTo: view.trailingAnchor),
         ])
+        view.addSubview(topScrim)
+        NSLayoutConstraint.activate([
+            topScrim.topAnchor.constraint(equalTo: view.topAnchor),
+            topScrim.leadingAnchor.constraint(equalTo: view.leadingAnchor),
+            topScrim.trailingAnchor.constraint(equalTo: view.trailingAnchor),
+            topScrim.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor, constant: 84),
+        ])
+    }
+
+    /// The words a conversation scrolls under the title dissolve into the night instead of showing through the bar,
+    /// which on a dark screen reads as a stain rather than as glass.
+    private func sizeTopScrim() {
+        topScrim.resizeGradient()
     }
 
     private func setupWelcome() {
@@ -492,6 +540,7 @@ final class OracleViewController: UIViewController {
 
     @objc private func selectDeity() {
         guard !viewModel.availableDeities.isEmpty, presentedViewController == nil else { return }
+        view.endEditing(true)
         let picker = DeitySelectionViewController(deities: viewModel.availableDeities, currentDeity: viewModel.selectedDeity) { [weak self] chosen in
             guard let self, let deity = viewModel.availableDeities.first(where: { $0.id == chosen.id }), deity.id != viewModel.selectedDeity?.id else { return }
             UIView.transition(with: view, duration: 0.3, options: [.transitionCrossDissolve, .allowUserInteraction]) {
@@ -806,4 +855,8 @@ final class OracleComposerScrim: UIView {
     required init?(coder: NSCoder) {
         fatalError("init(coder:) has not been implemented")
     }
+}
+
+extension OracleViewController: DuoSideBarHost {
+    func refreshDuoSideBar() { installSideBar() }
 }

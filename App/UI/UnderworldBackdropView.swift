@@ -124,3 +124,39 @@ struct SeededGenerator: RandomNumberGenerator {
         return value ^ (value >> 31)
     }
 }
+
+/// A night-to-clear gradient laid over the top of a scrolling screen, under the title, so the words passing beneath the
+/// bar fade into the dark instead of showing through it.
+final class UnderworldTopScrimView: UIView {
+    private let gradient = CAGradientLayer()
+
+    override init(frame: CGRect) {
+        super.init(frame: frame)
+        isUserInteractionEnabled = false
+        backgroundColor = .clear
+        gradient.colors = [
+            PapyrusDesignSystem.Colors.Core.night.cgColor,
+            PapyrusDesignSystem.Colors.Core.night.cgColor,
+            PapyrusDesignSystem.Colors.Core.night.withAlphaComponent(0).cgColor
+        ]
+        gradient.locations = [0, 0.62, 1]
+        layer.addSublayer(gradient)
+    }
+
+    required init?(coder: NSCoder) {
+        fatalError("init(coder:) has not been implemented")
+    }
+
+    override func layoutSubviews() {
+        super.layoutSubviews()
+        resizeGradient()
+    }
+
+    /// Keeps the gradient the size of the view after it has been laid out in a new window size.
+    func resizeGradient() {
+        CATransaction.begin()
+        CATransaction.setDisableActions(true)
+        gradient.frame = bounds
+        CATransaction.commit()
+    }
+}
