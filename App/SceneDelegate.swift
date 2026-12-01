@@ -1,5 +1,6 @@
 import UIKit
 import MidgarCore
+import MidgarUI
 import AppOfTheDeadCore
 
 final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
@@ -333,6 +334,16 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     
     func sceneDidBecomeActive(_ scene: UIScene) {
         MidgarLog.info("Scene did become active", category: .ui)
+    }
+
+    /// The scene already knows the new display's size while the window still wears the old one, so the move is
+    /// settled here instead of on the next layout pass, which would show the phone layout on the wide panel.
+    @available(iOS 26.0, *)
+    func windowScene(
+        _ windowScene: UIWindowScene, didUpdateEffectiveGeometry previousEffectiveGeometry: UIWindowScene.Geometry
+    ) {
+        guard !windowScene.effectiveGeometry.isInteractivelyResizing else { return }
+        MidgarDisplayMove.perform(in: window)
     }
     
     private func presentDemoRouteIfRequested(
