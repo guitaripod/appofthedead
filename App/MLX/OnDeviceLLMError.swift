@@ -20,7 +20,7 @@ nonisolated enum OnDeviceLLMError: LocalizedError {
         case let .insufficientStorage(required, available):
             return String(localized: "Not enough space. The Oracle needs \(Self.gb(required)) free, but only \(Self.gb(available)) is available.")
         case let .insufficientMemory(required, available):
-            return String(localized: "This device is low on memory for the Oracle. Close some apps and try again — the Oracle needs \(Self.gb(required)) free and \(Self.gb(available)) is available.")
+            return String(localized: "This device is low on memory for the Oracle. Close some apps and try again. The Oracle needs \(Self.gb(required)) free and \(Self.gb(available)) is available.")
         case .deviceNotSupported:
             return String(localized: "The Oracle needs Apple Intelligence or an iPhone 12 or later. This device cannot run its model, so downloading it would not help.")
         case .offline:
