@@ -1,6 +1,9 @@
 import Foundation
 import MidgarCore
 import MidgarIntelligence
+#if canImport(FoundationModels) && !os(tvOS)
+import FoundationModels
+#endif
 
 /// What the Oracle's conversation needs from the model that answers, so a test can stand in for it.
 protocol OracleVoicing: AnyObject {
@@ -33,8 +36,20 @@ final class OracleVoice: OracleVoicing {
             return forced
         }
         #endif
-        if case .available = systemModel.availability { return .apple }
+        if case .available = systemModel.availability, Self.appleModelSpeaksInterfaceLanguage { return .apple }
         return .gemma
+    }
+
+    /// Whether Apple's on-device model answers in the language the app runs in. It has no Finnish or Icelandic, so
+    /// those readers get the Oracle from Gemma instead of an error on every question.
+    private static var appleModelSpeaksInterfaceLanguage: Bool {
+        #if canImport(FoundationModels) && !os(tvOS)
+        if #available(iOS 26.0, macOS 26.0, visionOS 26.0, *) {
+            let language = Bundle.main.preferredLocalizations.first ?? "en"
+            return SystemLanguageModel.default.supportsLocale(Locale(identifier: language))
+        }
+        #endif
+        return true
     }
 
     /// Names the model that answers, so cached answers from one model are never shown as another's.
