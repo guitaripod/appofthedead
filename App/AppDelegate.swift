@@ -1,6 +1,7 @@
 import UIKit
 import MidgarCore
 import MidgarKit
+import MidgarStage
 
 @main
 class AppDelegate: UIResponder, UIApplicationDelegate {
@@ -22,6 +23,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         StoreManager.shared.start()
         Diagnostics.endActivity("StoreManager.start", since: storeActivity)
         AotdMidgar.shared.start()
+        MidgarHeroRenderer.prepare()
         AotdMidgar.shared.refreshModelRegion()
         ReviewPrompt.beginSession()
         

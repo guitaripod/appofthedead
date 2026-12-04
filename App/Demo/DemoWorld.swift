@@ -35,9 +35,15 @@ enum DemoWorld {
 
     static func present(_ context: DemoContext) {
         guard let route else { return }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + openingDelay) {
             open(route, in: context)
         }
+    }
+
+    /// How long after the launch a route opens: 0.6 s, or `AOTD_DEMO_AFTER` seconds for a run that times a screen
+    /// once the launch has settled.
+    private static var openingDelay: TimeInterval {
+        environment["AOTD_DEMO_AFTER"].flatMap(TimeInterval.init) ?? 0.6
     }
 
     private static func open(_ route: String, in context: DemoContext) {

@@ -1,5 +1,6 @@
 import AppOfTheDeadCore
 import MidgarCommerce
+import MidgarStage
 import SafariServices
 import UIKit
 
@@ -10,6 +11,9 @@ class PaywallViewController: UIViewController {
     private let dismissButton = UIButton()
     private let scrollView = UIScrollView()
     private let contentStackView = UIStackView()
+    let heroView = MidgarHeroView(look: PaywallStage.look)
+    var heroHeight: NSLayoutConstraint?
+    var heroRoom: PaywallHeroRoom?
     private let titleLabel = UILabel()
     private let subtitleLabel = UILabel()
     private let featuresStackView = UIStackView()
@@ -51,6 +55,7 @@ class PaywallViewController: UIViewController {
         super.viewDidLayoutSubviews()
         foldAvoiding.update(in: view)
         placeBenefitsColumn()
+        fitHero()
     }
 
     /// A book pose puts the fold through the paywall. The benefits then move into the panel the fold leaves empty,
@@ -264,6 +269,8 @@ class PaywallViewController: UIViewController {
     private func setupScrollContent() {
         scrollView.translatesAutoresizingMaskIntoConstraints = false
         scrollView.showsVerticalScrollIndicator = false
+        scrollView.delegate = self
+        scrollView.contentInsetAdjustmentBehavior = .always
         view.insertSubview(scrollView, belowSubview: dismissButton)
 
         contentStackView.axis = .vertical
@@ -279,13 +286,19 @@ class PaywallViewController: UIViewController {
         setupNoPaymentLabel()
         setupALaCarteButton()
 
+        let room = PaywallHeroRoom(
+            underCloseButton: scrollView.topAnchor.constraint(equalTo: dismissButton.bottomAnchor, constant: PapyrusDesignSystem.Spacing.xSmall),
+            raised: scrollView.topAnchor.constraint(equalTo: view.topAnchor),
+            contentTop: contentStackView.topAnchor.constraint(equalTo: scrollView.contentLayoutGuide.topAnchor, constant: PapyrusDesignSystem.Spacing.small)
+        )
+        heroRoom = room
         NSLayoutConstraint.activate([
-            scrollView.topAnchor.constraint(equalTo: dismissButton.bottomAnchor, constant: PapyrusDesignSystem.Spacing.xSmall),
+            room.underCloseButton,
             scrollView.leadingAnchor.constraint(equalTo: foldAvoiding.guide.leadingAnchor),
             scrollView.trailingAnchor.constraint(equalTo: foldAvoiding.guide.trailingAnchor),
             scrollView.bottomAnchor.constraint(equalTo: bottomBar.topAnchor),
 
-            contentStackView.topAnchor.constraint(equalTo: scrollView.contentLayoutGuide.topAnchor, constant: PapyrusDesignSystem.Spacing.small),
+            room.contentTop,
             contentStackView.leadingAnchor.constraint(equalTo: scrollView.contentLayoutGuide.leadingAnchor, constant: PapyrusDesignSystem.Spacing.large),
             contentStackView.trailingAnchor.constraint(equalTo: scrollView.contentLayoutGuide.trailingAnchor, constant: -PapyrusDesignSystem.Spacing.large),
             contentStackView.bottomAnchor.constraint(equalTo: scrollView.contentLayoutGuide.bottomAnchor, constant: -PapyrusDesignSystem.Spacing.large),
@@ -309,6 +322,7 @@ class PaywallViewController: UIViewController {
         let headerStack = UIStackView(arrangedSubviews: [titleLabel, subtitleLabel])
         headerStack.axis = .vertical
         headerStack.spacing = PapyrusDesignSystem.Spacing.xSmall
+        raiseHero(in: headerStack, reason: viewModel.reason, journey: viewModel.journey)
         contentStackView.addArrangedSubview(headerStack)
     }
 
@@ -427,6 +441,7 @@ class PaywallViewController: UIViewController {
         }
         viewModel.onSelectionChanged = { [weak self] in
             self?.selectionFeedback.selectionChanged()
+            self?.heroView.pulse()
             self?.refreshSelectionDependentUI()
         }
         viewModel.onALaCartePriceUpdated = { [weak self] in
@@ -557,7 +572,7 @@ class PaywallViewController: UIViewController {
             purchaseLoadingView?.removeFromSuperview()
             view.isUserInteractionEnabled = true
             notificationFeedback.notificationOccurred(.success)
-            showSuccessAndDismiss()
+            celebrateOnHero(in: scrollView) { [weak self] in self?.showSuccessAndDismiss() }
         case .pending:
             purchaseLoadingView?.removeFromSuperview()
             view.isUserInteractionEnabled = true
