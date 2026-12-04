@@ -33,6 +33,25 @@ enum OraclePrompt {
         "oyasama": ["tenrikyo"],
     ]
 
+    /// The English name of the language the app's lessons and books are read in, when it is not English. An answer
+    /// about that content (a lesson term, a book passage) is written in it: the prompts and personas are English, so
+    /// the model drifts into English unless the language is named.
+    static var contentLanguageName: String? {
+        ContentLoader.contentLanguage.flatMap { Locale(identifier: "en").localizedString(forIdentifier: $0) }
+    }
+
+    /// The sentence that asks for an answer about the app's content in the language it is read in, or an empty
+    /// string when that is English.
+    static var contentReplyInstruction: String {
+        contentLanguageName.map { " Write the whole answer in \($0)." } ?? ""
+    }
+
+    /// A cache key for an answer about the app's content that differs per content language, so a name that reads
+    /// the same in every language (Duat, Ka) never serves another language's answer. English keeps the bare input.
+    static func contentCacheInput(_ input: String) -> String {
+        ContentLoader.contentLanguage.map { "\(input)|\($0)" } ?? input
+    }
+
     static func instructions(persona: String, deityName: String, grounding: [String], mentionsSelfHarm: Bool = false, replyLanguage: String? = nil) -> String {
         var text = """
         \(persona)

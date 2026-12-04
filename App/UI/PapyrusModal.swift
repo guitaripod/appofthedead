@@ -88,7 +88,7 @@ class PapyrusModal: UIViewController, UIAdaptivePresentationControllerDelegate {
             kind: .keyword,
             modelId: OracleVoice.shared.modelId,
             deityId: deity.id,
-            input: keyword
+            input: OraclePrompt.contentCacheInput(keyword)
         ) else { return false }
 
         downloadContainerView.isHidden = true
@@ -459,7 +459,7 @@ class PapyrusModal: UIViewController, UIAdaptivePresentationControllerDelegate {
                         
                     }
                 }
-                let prompt = "Explain the concept of '\(keyword)' in the context of afterlife beliefs. Be informative yet concise, speaking in character as \(deity.name)."
+                let prompt = "Explain the concept of '\(keyword)' in the context of afterlife beliefs. Be informative yet concise, speaking in character as \(deity.name)." + OraclePrompt.contentReplyInstruction
                 
                 let messages = [
                     ChatMessage(role: .system, content: deity.systemPrompt),
@@ -499,7 +499,7 @@ class PapyrusModal: UIViewController, UIAdaptivePresentationControllerDelegate {
                     kind: .keyword,
                     modelId: OracleVoice.shared.modelId,
                     deityId: deity.id,
-                    input: keyword,
+                    input: OraclePrompt.contentCacheInput(keyword),
                     text: fullText
                 )
             } catch {

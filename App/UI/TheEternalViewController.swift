@@ -90,7 +90,7 @@ final class TheEternalViewController: UIViewController, UIAdaptivePresentationCo
     }
 
     private var cacheInput: String {
-        [selectedText, context ?? ""].joined(separator: "\u{1f}")
+        OraclePrompt.contentCacheInput([selectedText, context ?? ""].joined(separator: "\u{1f}"))
     }
 
     private func renderCachedWisdomIfAvailable() -> Bool {
@@ -402,7 +402,7 @@ final class TheEternalViewController: UIViewController, UIAdaptivePresentationCo
                 Selected text: "\(selectedText)"
                 \(context.map { "\nContext: \($0)" } ?? "")
                 
-                Offer transcendent wisdom that illuminates the deeper meaning, connecting this fragment of knowledge to the eternal truths that underlie all existence.
+                Offer transcendent wisdom that illuminates the deeper meaning, connecting this fragment of knowledge to the eternal truths that underlie all existence.\(OraclePrompt.contentReplyInstruction)
                 """
                 
                 let messages = [
