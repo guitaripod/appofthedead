@@ -1,3 +1,4 @@
+import MidgarUI
 import UIKit
 import MidgarCore
 
@@ -356,6 +357,10 @@ private class DeityCell: UICollectionViewCell {
     
     required init?(coder: NSCoder) {
         fatalError("init(coder:) has not been implemented")
+    }
+
+    override var isHighlighted: Bool {
+        didSet { contentView.midgarShowsPress(isHighlighted) }
     }
     
     override func traitCollectionDidChange(_ previousTraitCollection: UITraitCollection?) {

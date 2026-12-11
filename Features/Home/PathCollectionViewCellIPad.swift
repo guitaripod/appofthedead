@@ -1,3 +1,4 @@
+import MidgarUI
 import UIKit
 final class PathCollectionViewCellIPad: UICollectionViewCell {
     private let containerView = UIView()
@@ -23,11 +24,16 @@ final class PathCollectionViewCellIPad: UICollectionViewCell {
     required init?(coder: NSCoder) {
         fatalError("init(coder:) has not been implemented")
     }
+
+    override var isHighlighted: Bool {
+        didSet { contentView.midgarShowsPress(isHighlighted) }
+    }
     private func setupViews() {
         contentView.backgroundColor = .clear
         containerView.translatesAutoresizingMaskIntoConstraints = false
         containerView.backgroundColor = PapyrusDesignSystem.Colors.Dynamic.cardBackground
         containerView.layer.cornerRadius = PapyrusDesignSystem.CornerRadius.large
+        containerView.midgarLiftsOnHover(cornerRadius: PapyrusDesignSystem.CornerRadius.large)
         containerView.layer.borderWidth = 1.5
         containerView.layer.borderColor = PapyrusDesignSystem.Colors.Dynamic.border.cgColor
         contentView.addSubview(containerView)

@@ -1,3 +1,4 @@
+import MidgarUI
 import UIKit
 import AppOfTheDeadCore
 
@@ -93,6 +94,10 @@ final class BookListCell: UICollectionViewCell {
     
     required init?(coder: NSCoder) {
         fatalError("init(coder:) has not been implemented")
+    }
+
+    override var isHighlighted: Bool {
+        didSet { contentView.midgarShowsPress(isHighlighted) }
     }
     
     

@@ -1,3 +1,4 @@
+import MidgarUI
 import UIKit
 final class PathCollectionViewCell: UICollectionViewCell {
     private var pathPreview: PathPreview?
@@ -140,6 +141,10 @@ final class PathCollectionViewCell: UICollectionViewCell {
     }
     required init?(coder: NSCoder) {
         fatalError("init(coder:) has not been implemented")
+    }
+
+    override var isHighlighted: Bool {
+        didSet { contentView.midgarShowsPress(isHighlighted) }
     }
     private func setupUI() {
         contentView.addSubview(containerView)
