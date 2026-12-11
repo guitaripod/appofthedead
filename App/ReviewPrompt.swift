@@ -1,28 +1,17 @@
 import MidgarCommerce
+import MidgarCommerceUI
 import MidgarCore
-import StoreKit
 import UIKit
 
-/// Asks for an App Store rating after the user has gotten value from the app. A completed lesson is this app's core
-/// value moment, and a Daily Omen answered right is the moment of a return visit. `MidgarReviewPolicy` decides whether
-/// the ask is due; this type only reports the success and, when the policy says yes, shows Apple's prompt if nothing
-/// else is on screen.
+/// Asks for an App Store rating at the end of a good moment (`docs/review-moments.md` in the monorepo). A mastery test passed or a Soul Card shared is the peak and asks by itself; a lesson finished well or the Daily Omen read right is a good moment, which asks when another came in the half hour before it. `MidgarReviewPolicy` decides, and `MidgarReviewPrompter` asks after a beat, only while the screen the moment ended on is still on top and still.
 ///
-/// The prompt never fires on a launch, a tap, a preview, or a lesson the user only replayed, never on the very
-/// first completed lesson (that screen carries the reminder opt-in, see `ReminderOffer`), and it never interrupts a
-/// paywall, alert or other UI already on screen.
+/// The first completed lesson only adds to the momentum: its results carry the daily reminder opt-in (`ReminderOffer`), so two system dialogs never compete for one screen. A preview or a replayed lesson is no moment.
 @MainActor
 enum ReviewPrompt {
     private nonisolated static let successCountKey = "aotd.review.successCount"
-    private static let promptDelay: TimeInterval = 1.5
 
-    /// The success count at which the rating prompt may first fire. Earlier completions belong to the reminder offer.
+    /// The completed lesson from which a lesson may ask. Earlier completions belong to the reminder offer.
     nonisolated static let firstAskThreshold = 2
-
-    /// How long someone who has bought nothing must have had the app before the first ask: a day and a second session.
-    /// People open App of the Dead a few times a week rather than a few times a day, so the standard three days and six
-    /// sessions held back nearly every install (none of the first 160 downloads left a rating).
-    nonisolated static let floors = MidgarReviewFloors(daysSinceFirstLaunch: 1, sessions: 1)
 
     nonisolated static var recordedSuccessCount: Int {
         UserDefaults.standard.integer(forKey: successCountKey)
@@ -31,12 +20,14 @@ enum ReviewPrompt {
     nonisolated static let policy: MidgarReviewPolicy = {
         let storage = MidgarReviewFileStorage(appID: AotdMidgar.appID)
         LegacyReviewState.migrate(from: .standard, into: storage)
-        return MidgarReviewPolicy(storage: storage, floors: floors)
+        return MidgarReviewPolicy(storage: storage)
     }()
 
-    /// Counts one session. Call it once per launch.
-    static func beginSession() {
-        policy.beginSession()
+    private static let prompter = MidgarReviewPrompter(policy: policy)
+
+    /// Counts this launch and every return to the app as visits. Call it once at launch.
+    static func start() {
+        prompter.start()
     }
 
     /// Reports a purchase that failed, which holds the prompt back for a week.
@@ -44,60 +35,45 @@ enum ReviewPrompt {
         policy.notePurchaseFailure()
     }
 
-    /// Call when a lesson (or its quiz) has been marked complete outside a preview or a replay.
-    static func recordSuccess(in scene: UIWindowScene?) {
-        let successCount = recordedSuccessCount + 1
-        UserDefaults.standard.set(successCount, forKey: successCountKey)
-
-        let due = policy.noteSuccess()
-        guard due, successCount >= firstAskThreshold else {
-            MidgarLog.info("Review prompt skipped | due: \(due), successCount: \(successCount)", category: .learning)
-            return
-        }
-        askSoon(in: scene, moment: "lesson \(successCount)")
+    /// Counts a lesson completed outside a preview or a replay and returns how many there are now.
+    @discardableResult
+    nonisolated static func countCompletedLesson() -> Int {
+        let count = recordedSuccessCount + 1
+        UserDefaults.standard.set(count, forKey: successCountKey)
+        return count
     }
 
-    /// Call when today's Daily Omen is answered right for the first time.
-    static func recordOmenReadWell(in scene: UIWindowScene?) {
-        guard policy.noteSuccess() else {
-            MidgarLog.info("Review prompt skipped | moment: daily omen, due: false", category: .learning)
-            return
-        }
-        askSoon(in: scene, moment: "daily omen")
+    /// A finished lesson's results on screen, reported as they first appear.
+    static func noteLessonFinished(_ tier: QuizResultsViewModel.Tier, completedLessons: Int, on screen: UIViewController) {
+        guard let moment = lessonMoment(tier, completedLessons: completedLessons) else { return }
+        prompter.note(moment, from: screen)
     }
 
-    private static func askSoon(in scene: UIWindowScene?, moment: String) {
-        guard let scene else {
-            MidgarLog.info("Review prompt skipped | reason: no window scene, moment: \(moment)", category: .learning)
-            return
-        }
-        DispatchQueue.main.asyncAfter(deadline: .now() + promptDelay) {
-            requestReviewIfStillSafe(scene: scene)
+    /// What a finished lesson carries: good when it went well, from the second completed lesson on; the first one and a steady result only add to the momentum; a struggle carries nothing.
+    nonisolated static func lessonMoment(_ tier: QuizResultsViewModel.Tier, completedLessons: Int) -> MidgarReviewMoment? {
+        switch tier {
+        case .struggling:
+            return nil
+        case .steady:
+            return .minor(.mastery)
+        case .flawless, .strong:
+            return completedLessons < firstAskThreshold ? .minor(.mastery) : .good(.mastery)
         }
     }
 
-    private static func requestReviewIfStillSafe(scene: UIWindowScene) {
-        guard scene.activationState == .foregroundActive, !isSomethingPresented(in: scene) else {
-            MidgarLog.info("Review prompt dropped | reason: scene not eligible at fire time", category: .learning)
-            return
-        }
-        policy.notePrompted()
-        MidgarLog.info("Review prompt asked", category: .learning)
-        AppStore.requestReview(in: scene)
+    /// A passed mastery test's results on screen, reported as they first appear: the path is crowned.
+    static func noteMasteryPassed(on screen: UIViewController) {
+        prompter.note(.peak(.mastery), from: screen)
     }
 
-    /// Walks the full presentation chain rather than checking the root alone: a tab's own
-    /// navigation controller (not the window's root container) is what actually presents the
-    /// paywall and other sheets in this app, so only the root's `presentedViewController` would
-    /// miss them.
-    private static func isSomethingPresented(in scene: UIWindowScene) -> Bool {
-        var top = scene.keyWindow?.rootViewController
-        var foundSomething = false
-        while let presented = top?.presentedViewController {
-            foundSomething = true
-            top = presented
-        }
-        return foundSomething
+    /// A Soul Card shared, once the share went out.
+    static func noteSoulCardShared(from screen: UIViewController) {
+        prompter.note(.peak(.advocacy), from: screen)
+    }
+
+    /// Today's Daily Omen answered right for the first time.
+    static func noteOmenReadWell(on screen: UIViewController) {
+        prompter.note(.good(.mastery), from: screen)
     }
 }
 

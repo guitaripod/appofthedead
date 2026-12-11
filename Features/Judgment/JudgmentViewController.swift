@@ -523,10 +523,14 @@ final class JudgmentViewController: UIViewController {
         let controller = UIActivityViewController(activityItems: [SoulCardShareItem(image: image), message], applicationActivities: nil)
         controller.popoverPresentationController?.sourceView = source ?? view
         controller.popoverPresentationController?.sourceRect = (source ?? view).bounds
-        controller.completionWithItemsHandler = { activity, completed, _, _ in
+        controller.completionWithItemsHandler = { [weak self] activity, completed, _, _ in
             guard completed else { return }
             Diagnostics.logUserAction("soulCardShared", parameters: ["activity": activity?.rawValue ?? "unknown"], category: .learning)
             AppFunnel.note(.soulCardShared)
+            Task { @MainActor in
+                guard let self else { return }
+                ReviewPrompt.noteSoulCardShared(from: self)
+            }
         }
         present(controller, animated: true)
     }

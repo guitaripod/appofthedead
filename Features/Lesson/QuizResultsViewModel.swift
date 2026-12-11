@@ -82,7 +82,12 @@ struct QuizResultsViewModel {
     }
 
     var tier: Tier {
-        switch score {
+        Self.tier(correct: correctCount, of: totalCount)
+    }
+
+    /// The tier `correct` answers out of `total` earn. A session with no questions counts as flawless, as its score does.
+    static func tier(correct: Int, of total: Int) -> Tier {
+        switch total > 0 ? percent(correct: correct, of: total) : 100 {
         case 100...: return .flawless
         case 80..<100: return .strong
         case 50..<80: return .steady

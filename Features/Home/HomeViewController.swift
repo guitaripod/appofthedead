@@ -615,7 +615,7 @@ extension HomeViewController: HomeHeaderViewDelegate {
         viewModel.loadData()
         updateHeader()
         if correct, firstAnswerToday {
-            ReviewPrompt.recordOmenReadWell(in: view.window?.windowScene)
+            ReviewPrompt.noteOmenReadWell(on: self)
         }
     }
 

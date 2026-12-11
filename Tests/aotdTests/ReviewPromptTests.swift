@@ -13,6 +13,10 @@ private final class MemoryReviewStorage: MidgarReviewStorage, @unchecked Sendabl
         self.state = state
     }
 
+    convenience init(sessions: Int) {
+        self.init(MidgarReviewState(firstLaunch: Date(timeIntervalSince1970: 1_700_000_000), sessions: sessions))
+    }
+
     func load() -> MidgarReviewState {
         lock.lock(); defer { lock.unlock() }
         return state
@@ -98,36 +102,49 @@ private final class SteppedClock: @unchecked Sendable {
         #expect(policy.evaluate() == .hold(.promptedRecently))
     }
 
-    @Test func aReturnVisitTheNextDayIsEnoughToAsk() {
+    @Test func aSecondVisitMayAskAtAPassedMasteryTest() {
         let start = Date(timeIntervalSince1970: 1_800_000_000)
         let clock = SteppedClock(start)
-        let policy = MidgarReviewPolicy(storage: MemoryReviewStorage(), appVersion: "2.0.5", clock: { clock.now }, center: NotificationCenter(), floors: ReviewPrompt.floors)
+        let policy = MidgarReviewPolicy(storage: MemoryReviewStorage(), appVersion: "2.2", clock: { clock.now }, center: NotificationCenter())
 
         policy.beginSession()
-        #expect(!policy.noteSuccess())
+        #expect(policy.noteMoment(.peak(.mastery)) == .hold(.tooFewSessions))
 
-        clock.now = start.addingTimeInterval(86_400 + 60)
+        policy.noteLeft()
+        clock.now = start.addingTimeInterval(Double(MidgarReviewPolicy.visitGapMinutes + 1) * 60)
         policy.beginSession()
-        #expect(policy.noteSuccess())
+        #expect(policy.noteMoment(.peak(.mastery)) == .prompt)
     }
 
-    @Test func theFirstDayNeverAsks() {
+    @Test func aGoodLessonAsksOnlyWithAnotherMomentInTheHalfHourBeforeIt() {
         let start = Date(timeIntervalSince1970: 1_800_000_000)
         let clock = SteppedClock(start)
-        let policy = MidgarReviewPolicy(storage: MemoryReviewStorage(), appVersion: "2.0.5", clock: { clock.now }, center: NotificationCenter(), floors: ReviewPrompt.floors)
+        let policy = MidgarReviewPolicy(storage: MemoryReviewStorage(sessions: 3), appVersion: "2.2", clock: { clock.now }, center: NotificationCenter())
+        let lesson = ReviewPrompt.lessonMoment(.strong, completedLessons: 4)
 
-        policy.beginSession()
-        clock.now = start.addingTimeInterval(3_600)
-        policy.beginSession()
-
-        #expect(policy.evaluate() == .hold(.noPositiveMoment))
-        policy.noteSuccess()
-        #expect(policy.evaluate() == .hold(.tooSoonAfterInstall))
+        #expect(lesson.map(policy.noteMoment) == .hold(.momentTooSmall))
+        clock.now = start.addingTimeInterval(10 * 60)
+        #expect(lesson.map(policy.noteMoment) == .prompt)
     }
 
-    @Test func theRatingPromptWaitsForTheSecondCompletedLesson() {
-        #expect(ReviewPrompt.firstAskThreshold == 2)
+    @Test func aLessonCarriesWhatItsResultEarned() {
+        #expect(ReviewPrompt.lessonMoment(.struggling, completedLessons: 5) == nil)
+        #expect(ReviewPrompt.lessonMoment(.steady, completedLessons: 5) == .minor(.mastery))
+        #expect(ReviewPrompt.lessonMoment(.strong, completedLessons: 5) == .good(.mastery))
+        #expect(ReviewPrompt.lessonMoment(.flawless, completedLessons: ReviewPrompt.firstAskThreshold) == .good(.mastery))
+    }
+
+    @Test func theFirstLessonOnlyAddsToTheMomentumSoTheReminderOfferKeepsItsScreen() {
+        #expect(ReviewPrompt.lessonMoment(.flawless, completedLessons: 1) == .minor(.mastery))
         #expect(ReminderOffer(defaults: defaults()).shouldPresent(priorSuccesses: 0, reminderEnabled: false))
         #expect(!ReminderOffer(defaults: defaults()).shouldPresent(priorSuccesses: ReviewPrompt.firstAskThreshold - 1, reminderEnabled: false))
+    }
+
+    @Test func aResultsTierFollowsItsScore() {
+        #expect(QuizResultsViewModel.tier(correct: 0, of: 0) == .flawless)
+        #expect(QuizResultsViewModel.tier(correct: 5, of: 5) == .flawless)
+        #expect(QuizResultsViewModel.tier(correct: 4, of: 5) == .strong)
+        #expect(QuizResultsViewModel.tier(correct: 3, of: 5) == .steady)
+        #expect(QuizResultsViewModel.tier(correct: 2, of: 5) == .struggling)
     }
 }

@@ -306,7 +306,13 @@ extension LearningPathCoordinator: QuestionFlowCoordinatorDelegate {
                 reminderOffer.markShown()
                 MidgarLog.info("Showing lesson results with reminder offer", category: .learning)
             }
-            screen.onFirstAppear = { [weak self] in self?.offerAfterLessonIfDue() }
+            let reportsMoment = !isReplayMode
+            let tier = QuizResultsViewModel.tier(correct: results.filter(\.wasCorrect).count, of: results.count)
+            screen.onFirstAppear = { [weak self, weak screen] in
+                self?.offerAfterLessonIfDue()
+                guard reportsMoment, let screen else { return }
+                ReviewPrompt.noteLessonFinished(tier, completedLessons: ReviewPrompt.recordedSuccessCount, on: screen)
+            }
         }
     }
 
@@ -476,10 +482,7 @@ extension LearningPathCoordinator: QuestionFlowCoordinatorDelegate {
                 beliefSystemId: isReplayMode ? nil : beliefSystem.id
             )
             if !isReplayMode && !isPreviewMode {
-                let navigation = navigationController
-                Task { @MainActor in
-                    ReviewPrompt.recordSuccess(in: navigation.view.window?.windowScene)
-                }
+                ReviewPrompt.countCompletedLesson()
             }
             return lesson.xpReward
         } catch {
@@ -514,6 +517,12 @@ extension LearningPathCoordinator: QuestionFlowCoordinatorDelegate {
         }
         screen.setActions(actions)
         screen.onClose = leave
+        if passed {
+            screen.onFirstAppear = { [weak screen] in
+                guard let screen else { return }
+                ReviewPrompt.noteMasteryPassed(on: screen)
+            }
+        }
         replaceQuiz(session, with: screen)
     }
 

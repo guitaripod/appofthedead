@@ -25,7 +25,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         AotdMidgar.shared.start()
         MidgarHeroRenderer.prepare()
         AotdMidgar.shared.refreshModelRegion()
-        ReviewPrompt.beginSession()
+        ReviewPrompt.start()
         
         
         let contentActivity = Diagnostics.beginActivity("ContentLoader.initialize")
