@@ -68,6 +68,10 @@ final class QuizOptionCard: UIControl {
         isAccessibilityElement = true
         accessibilityTraits = .button
         apply(.idle, animated: false)
+        addPointerHighlight(cornerRadius: PapyrusDesignSystem.CornerRadius.medium) { [weak self] in
+            guard let self else { return false }
+            return self.isEnabled && self.acceptsPress
+        }
     }
 
     required init?(coder: NSCoder) {
@@ -76,6 +80,19 @@ final class QuizOptionCard: UIControl {
 
     override var isHighlighted: Bool {
         didSet { animatePress() }
+    }
+
+    override var canBecomeFocused: Bool {
+        isEnabled && acceptsPress
+    }
+
+    /// Return or Space on a focused answer chooses it, exactly as a tap does.
+    override func pressesBegan(_ presses: Set<UIPress>, with event: UIPressesEvent?) {
+        guard isFocused, acceptsPress, presses.contains(where: \.activatesControl) else {
+            super.pressesBegan(presses, with: event)
+            return
+        }
+        sendActions(for: .touchUpInside)
     }
 
     private func setupBadge(_ badge: Badge) {

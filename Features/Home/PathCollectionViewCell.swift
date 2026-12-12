@@ -148,6 +148,7 @@ final class PathCollectionViewCell: UICollectionViewCell {
     }
     private func setupUI() {
         contentView.addSubview(containerView)
+        containerView.midgarLiftsOnHover(cornerRadius: PapyrusDesignSystem.CornerRadius.large)
         containerView.addSubview(contentStackView)
         iconWell.addSubview(iconImageView)
         containerView.addSubview(lockOverlay)

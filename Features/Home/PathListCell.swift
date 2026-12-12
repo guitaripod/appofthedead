@@ -1,3 +1,4 @@
+import MidgarUI
 import UIKit
 
 final class PathListCell: UICollectionViewCell {
@@ -192,6 +193,7 @@ final class PathListCell: UICollectionViewCell {
         backgroundColor = .clear
         
         contentView.addSubview(containerView)
+        containerView.midgarLiftsOnHover(cornerRadius: 12)
         
         iconContainerView.addSubview(iconImageView)
         

@@ -339,8 +339,21 @@ final class QuizSessionViewController: UIViewController {
         let confirm = UIKeyCommand(title: String(localized: "Check or Continue"), action: #selector(returnPressed), input: "\r")
         confirm.wantsPriorityOverSystemBehavior = true
         commands.append(confirm)
+        commands.append(UIKeyCommand(
+            title: String(localized: "Close"),
+            action: #selector(escapePressed),
+            input: UIKeyCommand.inputEscape,
+            modifierFlags: []
+        ))
         commands.forEach { $0.wantsPriorityOverSystemBehavior = true }
         return commands
+    }
+
+    override func canPerformAction(_ action: Selector, withSender sender: Any?) -> Bool {
+        if action == #selector(escapePressed) {
+            return presentedViewController == nil
+        }
+        return super.canPerformAction(action, withSender: sender)
     }
 
     override func viewIsAppearing(_ animated: Bool) {
@@ -358,7 +371,28 @@ final class QuizSessionViewController: UIViewController {
             feedbackPanel.performContinue()
         } else if checkButton.isEnabled {
             check()
+        } else {
+            activateFocusedAnswer()
         }
+    }
+
+    /// Return on a focused answer picks it while nothing is chosen yet, so the keyboard can go arrows, Return, Return
+    /// through a question without reaching for the pointer.
+    private func activateFocusedAnswer() {
+        var candidate = UIFocusSystem.focusSystem(for: self)?.focusedItem as? UIView
+        while let current = candidate {
+            if let card = current as? QuizOptionCard {
+                card.sendActions(for: .touchUpInside)
+                return
+            }
+            candidate = current.superview
+        }
+    }
+
+    /// Escape leaves the quiz the way the close button does, unless something is presented over it.
+    @objc private func escapePressed() {
+        guard presentedViewController == nil else { return }
+        closeTapped()
     }
 
     #if DEBUG

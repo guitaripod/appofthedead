@@ -190,3 +190,52 @@ extension UIViewController {
         guard AdaptiveLayoutManager.shared.isIPad else { return }
     }
 }
+
+/// The platter UIKit draws over its own controls under a pointer. A custom control or a view that answers a tap gets
+/// none by itself, so each of those names the surface the platter covers and says whether it still takes taps.
+@MainActor
+final class PointerHighlight: NSObject, UIPointerInteractionDelegate {
+    private weak var surface: UIView?
+    private let cornerRadius: CGFloat?
+    private let isActive: (@MainActor () -> Bool)?
+
+    init(surface: UIView, cornerRadius: CGFloat?, isActive: (@MainActor () -> Bool)?) {
+        self.surface = surface
+        self.cornerRadius = cornerRadius
+        self.isActive = isActive
+        super.init()
+    }
+
+    func pointerInteraction(_ interaction: UIPointerInteraction, styleFor region: UIPointerRegion) -> UIPointerStyle? {
+        guard isActive?() ?? true, let surface, surface.bounds.width > 0, surface.bounds.height > 0 else { return nil }
+        guard let owner = interaction.view, owner.isUserInteractionEnabled, !owner.isHidden, !surface.isHidden else {
+            return nil
+        }
+        let parameters = UIPreviewParameters()
+        if let cornerRadius, cornerRadius > 0 {
+            parameters.visiblePath = UIBezierPath(roundedRect: surface.bounds, cornerRadius: cornerRadius)
+        }
+        return UIPointerStyle(effect: .highlight(UITargetedPreview(view: surface, parameters: parameters)))
+    }
+}
+
+extension UIView {
+    /// Gives a view built outside UIKit's controls the platter a button earns under a pointer. It adds one interaction
+    /// per view, so a second call leaves the first in place, and it never stacks a platter on a view that already has one.
+    func addPointerHighlight(cornerRadius: CGFloat? = nil, isActive: (@MainActor () -> Bool)? = nil) {
+        guard !interactions.contains(where: { $0 is UIPointerInteraction }) else { return }
+        let highlight = PointerHighlight(surface: self, cornerRadius: cornerRadius, isActive: isActive)
+        addInteraction(UIPointerInteraction(delegate: highlight))
+        pointerHighlight = highlight
+    }
+
+    private var pointerHighlight: PointerHighlight? {
+        get { objc_getAssociatedObject(self, &PointerHighlightKey.address) as? PointerHighlight }
+        set { objc_setAssociatedObject(self, &PointerHighlightKey.address, newValue, .OBJC_ASSOCIATION_RETAIN_NONATOMIC) }
+    }
+}
+
+private enum PointerHighlightKey {
+    @MainActor
+    static var address: UInt8 = 0
+}

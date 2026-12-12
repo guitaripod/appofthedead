@@ -352,6 +352,39 @@ extension AdaptiveNavigationContainer: SidebarViewControllerDelegate {
         }
     }
 }
+
+extension AdaptiveNavigationContainer {
+    override func canPerformAction(_ action: Selector, withSender sender: Any?) -> Bool {
+        switch action {
+        case #selector(showOracleFromMenu(_:)):
+            return GenerativeFeatureVisibility.current.showsOracle
+        case #selector(showJudgmentFromMenu(_:)), #selector(showDailyOmenFromMenu(_:)), #selector(showSettingsFromMenu(_:)):
+            return true
+        default:
+            return super.canPerformAction(action, withSender: sender)
+        }
+    }
+
+    /// The menu bar's Judgment, whether or not one has been taken: a saved verdict is shown, a new soul is weighed.
+    @objc func showJudgmentFromMenu(_ sender: Any?) {
+        (view.window?.windowScene?.delegate as? SceneDelegate)?.presentJudgment(reviewing: JudgmentStore().verdict != nil)
+    }
+
+    /// Today's omen waits at the top of Learn, so Learn comes all the way back to its header.
+    @objc func showDailyOmenFromMenu(_ sender: Any?) {
+        selectViewController(at: 0)
+        homeNavigationController.popToRootViewController(animated: false)
+        (homeNavigationController.viewControllers.first as? HomeViewController)?.revealDailyOmen()
+    }
+
+    @objc func showOracleFromMenu(_ sender: Any?) {
+        selectViewController(at: 2)
+    }
+
+    @objc func showSettingsFromMenu(_ sender: Any?) {
+        selectViewController(at: 4)
+    }
+}
 protocol SidebarViewControllerDelegate: AnyObject {
     func sidebar(_ sidebar: SidebarViewController, didSelectItemAt index: Int)
 }

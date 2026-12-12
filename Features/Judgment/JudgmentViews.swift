@@ -122,10 +122,22 @@ final class JudgmentAnswerButton: UIControl {
         isAccessibilityElement = true
         accessibilityLabel = title
         accessibilityTraits = .button
+        addPointerHighlight(cornerRadius: PapyrusDesignSystem.CornerRadius.medium)
     }
 
     required init?(coder: NSCoder) {
         fatalError("init(coder:) has not been implemented")
+    }
+
+    override var canBecomeFocused: Bool { isEnabled }
+
+    /// Return or Space on a focused answer chooses it, exactly as a tap does.
+    override func pressesBegan(_ presses: Set<UIPress>, with event: UIPressesEvent?) {
+        guard isFocused, presses.contains(where: \.activatesControl) else {
+            super.pressesBegan(presses, with: event)
+            return
+        }
+        sendActions(for: .touchUpInside)
     }
 
     override var isHighlighted: Bool {
@@ -252,10 +264,22 @@ final class VerdictRealmRow: UIControl {
         accessibilityTraits = .button
         accessibilityLabel = "\(JudgmentCopy.tradition(realm.tradition)): \(JudgmentCopy.realmName(realm)). \(JudgmentCopy.realmDescription(realm, verdict: verdict))"
         accessibilityHint = String(localized: "Opens this tradition's path")
+        addPointerHighlight(cornerRadius: PapyrusDesignSystem.CornerRadius.large)
     }
 
     required init?(coder: NSCoder) {
         fatalError("init(coder:) has not been implemented")
+    }
+
+    override var canBecomeFocused: Bool { isEnabled }
+
+    /// Return or Space on a focused realm opens it, exactly as a tap does.
+    override func pressesBegan(_ presses: Set<UIPress>, with event: UIPressesEvent?) {
+        guard isFocused, presses.contains(where: \.activatesControl) else {
+            super.pressesBegan(presses, with: event)
+            return
+        }
+        sendActions(for: .touchUpInside)
     }
 
     override var isHighlighted: Bool {

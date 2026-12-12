@@ -70,6 +70,14 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         BackgroundModelDownloader.shared.ensureSessionAlive()
     }
 
+    /// The iPad's menu bar: on iPadOS 26 it is where a hardware keyboard discovers what the app can do, so the ways in
+    /// are menu commands of their own rather than keys only the screens around them know.
+    override func buildMenu(with builder: UIMenuBuilder) {
+        super.buildMenu(with: builder)
+        guard UIDevice.current.userInterfaceIdiom == .pad else { return }
+        MainMenu.install(in: builder)
+    }
+
     /// iCloud posts this notification from a queue of its own, so the handler is nonisolated and hops to the main
     /// actor before it touches the database.
     @objc private nonisolated func cloudSyncDataChanged() {

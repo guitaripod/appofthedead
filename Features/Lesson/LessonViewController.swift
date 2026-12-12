@@ -81,6 +81,7 @@ final class LessonViewController: UIViewController {
         super.viewDidAppear(animated)
         MidgarSignals.noteScreen("lesson", feature: true)
         installSideBar()
+        becomeFirstResponder()
     }
 
     override func viewWillAppear(_ animated: Bool) {
@@ -334,4 +335,43 @@ enum LessonText {
 
 extension LessonViewController: DuoSideBarHost {
     func refreshDuoSideBar() { installSideBar() }
+}
+
+extension LessonViewController {
+    override var canBecomeFirstResponder: Bool { true }
+
+    override var keyCommands: [UIKeyCommand]? {
+        [
+            UIKeyCommand(
+                title: nextButtonTitle,
+                action: #selector(advanceFromKeyboard),
+                input: "\r",
+                modifierFlags: []
+            ),
+            UIKeyCommand(
+                title: String(localized: "Close"),
+                action: #selector(closeTapped),
+                input: UIKeyCommand.inputEscape,
+                modifierFlags: []
+            )
+        ]
+    }
+
+    override func canPerformAction(_ action: Selector, withSender sender: Any?) -> Bool {
+        if action == #selector(advanceFromKeyboard) {
+            return presentedViewController == nil && !(UIFocusSystem.focusSystem(for: self)?.focusedItem is UIControl)
+        }
+        if action == #selector(closeTapped) {
+            return presentedViewController == nil
+        }
+        return super.canPerformAction(action, withSender: sender)
+    }
+
+    /// Return turns the card the way the Next button does. A focused control keeps Return for itself, so a button under
+    /// the keyboard is pressed once rather than once by each.
+    @objc private func advanceFromKeyboard() {
+        guard presentedViewController == nil else { return }
+        guard !(UIFocusSystem.focusSystem(for: self)?.focusedItem is UIControl) else { return }
+        advance()
+    }
 }

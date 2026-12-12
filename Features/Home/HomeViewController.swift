@@ -14,6 +14,7 @@ final class HomeViewController: UIViewController {
         collectionView.translatesAutoresizingMaskIntoConstraints = false
         collectionView.backgroundColor = .clear
         collectionView.delegate = self
+        collectionView.allowsFocus = true
         return collectionView
     }()
     private lazy var collectionDataSource = createCollectionDataSource()
@@ -621,6 +622,17 @@ extension HomeViewController: HomeHeaderViewDelegate {
 
     func dailyOmenPathTapped(_ pathId: String) {
         openPath(withId: pathId)
+    }
+
+    /// Brings the day's omen back into sight from anywhere: the paths return to their header, where the question waits.
+    func revealDailyOmen() {
+        loadViewIfNeeded()
+        viewModel.loadData()
+        collectionView.setContentOffset(
+            CGPoint(x: 0, y: -collectionView.adjustedContentInset.top),
+            animated: true
+        )
+        UIAccessibility.post(notification: .layoutChanged, argument: collectionView)
     }
 
     func profileButtonTapped() {

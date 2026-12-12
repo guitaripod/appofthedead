@@ -83,6 +83,7 @@ final class JudgmentViewController: UIViewController {
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
         MidgarSignals.noteScreen("judgment")
+        becomeFirstResponder()
     }
 
     override func viewDidLayoutSubviews() {
@@ -533,5 +534,32 @@ final class JudgmentViewController: UIViewController {
             }
         }
         present(controller, animated: true)
+    }
+}
+
+extension JudgmentViewController {
+    override var canBecomeFirstResponder: Bool { true }
+
+    override var keyCommands: [UIKeyCommand]? {
+        [
+            UIKeyCommand(
+                title: String(localized: "Close"),
+                action: #selector(closeFromKeyboard),
+                input: UIKeyCommand.inputEscape,
+                modifierFlags: []
+            )
+        ]
+    }
+
+    override func canPerformAction(_ action: Selector, withSender sender: Any?) -> Bool {
+        if action == #selector(closeFromKeyboard) {
+            return closeButton.isEnabled && !closeButton.isHidden
+        }
+        return super.canPerformAction(action, withSender: sender)
+    }
+
+    /// Escape leaves the Judgment wherever it is on screen and can be left, as the close button does.
+    @objc private func closeFromKeyboard() {
+        close()
     }
 }
