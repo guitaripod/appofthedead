@@ -43,13 +43,13 @@ import XCTest
             trialDays: nil)
     )
 
-    func testPlanCardsOrderedAnnualLifetimeMonthly() {
+    func testPlanCardsLeadWithLifetimeThenAnnualThenMonthly() {
         store.plans = Self.fullPlans
         let sut = makeSut()
 
         sut.loadProducts()
 
-        XCTAssertEqual(sut.planCards.map(\.plan), [.annual, .lifetime, .monthly])
+        XCTAssertEqual(sut.planCards.map(\.plan), [.lifetime, .annual, .monthly])
     }
 
     func testAnnualCardCarriesTrialBadgeAndMonthlyEquivalent() {
@@ -75,15 +75,30 @@ import XCTest
         XCTAssertEqual(lifetime?.billedPrice, "$89.99 once")
     }
 
-    func testDefaultSelectionIsAnnualWithTrialCTA() {
+    func testDefaultSelectionIsLifetimeEvenBesideATrial() {
         store.plans = Self.fullPlans
         let sut = makeSut()
 
         sut.loadProducts()
 
-        XCTAssertEqual(sut.selectedPlan, .annual)
-        XCTAssertEqual(sut.ctaTitle, "Start My 7-Day Free Trial")
-        XCTAssertTrue(sut.showsNoPaymentDueNow)
+        XCTAssertEqual(sut.selectedPlan, .lifetime)
+        XCTAssertEqual(sut.ctaTitle, "Unlock Forever")
+        XCTAssertFalse(sut.showsNoPaymentDueNow)
+        XCTAssertNil(sut.timelineSteps)
+        XCTAssertTrue(sut.disclosureText.contains("One-time payment of $89.99"))
+        XCTAssertEqual(sut.assuranceSteps.map(\.title), ["Unlocks right away", "Yours for good", "On all your devices"])
+    }
+
+    func testBuyingWithoutChoosingBuysLifetime() {
+        store.plans = Self.fullPlans
+        store.purchaseResult = .success(.purchased)
+        let sut = makeSut()
+        sut.loadProducts()
+
+        sut.purchaseSelectedPlan()
+
+        XCTAssertEqual(store.purchasedProducts, [.ultimateEnlightenment])
+        XCTAssertTrue(scheduler.scheduledTrialDays.isEmpty)
     }
 
     func testTrialIneligibleAnnualShowsSubscribeCTA() {
@@ -142,26 +157,31 @@ import XCTest
         XCTAssertNil(sut.aLaCarteText)
     }
 
-    func testSelectingLifetimeUpdatesCTAAndHidesTrialUI() {
+    func testSelectingTheTrialAnnualShowsTrialCTAAndBackToLifetimeHidesIt() {
         store.plans = Self.fullPlans
         let sut = makeSut()
         sut.loadProducts()
 
-        var selectionChanged = false
-        sut.onSelectionChanged = { selectionChanged = true }
+        var selectionChanges = 0
+        sut.onSelectionChanged = { selectionChanges += 1 }
+        sut.select(.annual)
+
+        XCTAssertEqual(sut.ctaTitle, "Start My 7-Day Free Trial")
+        XCTAssertTrue(sut.showsNoPaymentDueNow)
+
         sut.select(.lifetime)
 
-        XCTAssertTrue(selectionChanged)
+        XCTAssertEqual(selectionChanges, 2)
         XCTAssertEqual(sut.ctaTitle, "Unlock Forever")
         XCTAssertFalse(sut.showsNoPaymentDueNow)
         XCTAssertNil(sut.timelineSteps)
-        XCTAssertTrue(sut.disclosureText.contains("One-time payment of $89.99"))
     }
 
     func testTimelineStepsForSevenDayTrial() {
         store.plans = Self.fullPlans
         let sut = makeSut()
         sut.loadProducts()
+        sut.select(.annual)
 
         let steps = sut.timelineSteps
         XCTAssertEqual(steps?.count, 3)
@@ -175,23 +195,24 @@ import XCTest
         store.plans = Self.fullPlans
         let sut = makeSut()
         sut.loadProducts()
+        sut.select(.annual)
 
         XCTAssertTrue(sut.disclosureText.contains("7 days free"))
         XCTAssertTrue(sut.disclosureText.contains("$39.99 per year"))
         XCTAssertTrue(sut.disclosureText.contains("Auto-renews"))
     }
 
-    func testSelectionFallsBackToFirstAvailablePlanWhenAnnualMissing() {
+    func testSelectionFallsBackToFirstAvailablePlanWhenLifetimeMissing() {
         store.plans = PremiumPlans(
-            annual: nil,
-            monthly: nil,
-            lifetime: PremiumPlanInfo(productId: .ultimateEnlightenment, localizedPrice: "$89.99", price: 89.99, monthlyEquivalentPrice: nil, trialDays: nil))
+            annual: PremiumPlanInfo(productId: .premiumAnnual, localizedPrice: "$39.99", price: 39.99, monthlyEquivalentPrice: nil, trialDays: nil),
+            monthly: PremiumPlanInfo(productId: .premiumMonthly, localizedPrice: "$9.99", price: 9.99, monthlyEquivalentPrice: nil, trialDays: nil),
+            lifetime: nil)
         let sut = makeSut()
 
         sut.loadProducts()
 
-        XCTAssertEqual(sut.selectedPlan, .lifetime)
-        XCTAssertEqual(sut.ctaTitle, "Unlock Forever")
+        XCTAssertEqual(sut.selectedPlan, .annual)
+        XCTAssertEqual(sut.ctaTitle, "Unlock All 21 Paths")
     }
 
     func testALaCarteProductForLockedPath() {
@@ -232,6 +253,7 @@ import XCTest
         store.purchaseResult = .success(.purchased)
         let sut = makeSut()
         sut.loadProducts()
+        sut.select(.annual)
 
         var states: [PaywallViewModel.PurchaseState] = []
         sut.onPurchaseStateChanged = { states.append($0) }

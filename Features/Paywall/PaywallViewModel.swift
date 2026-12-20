@@ -66,9 +66,9 @@ protocol TrialReminderScheduling: AnyObject {
 final class PaywallViewModel {
 
     enum Plan: CaseIterable {
+        case lifetime
         case annual
         case monthly
-        case lifetime
 
         var productId: ProductIdentifier {
             switch self {
@@ -116,7 +116,8 @@ final class PaywallViewModel {
     private let reminderScheduler: TrialReminderScheduling
     private var plans: PremiumPlans = .empty
 
-    private(set) var selectedPlan: Plan = .annual
+    /// Lifetime leads: one small payment that keeps everything is the offer, and the plans sit beside it.
+    private(set) var selectedPlan: Plan = .lifetime
     private(set) var planCards: [PlanCard] = []
 
     var onPlansUpdated: (() -> Void)?
@@ -388,6 +389,15 @@ final class PaywallViewModel {
     private func rebuildPlanCards() {
         var cards: [PlanCard] = []
 
+        if let lifetime = plans.lifetime {
+            cards.append(PlanCard(
+                plan: .lifetime,
+                title: String(localized: "Lifetime"),
+                billedPrice: String(localized: "\(lifetime.localizedPrice) once"),
+                detail: String(localized: "Pay once, keep everything forever"),
+                badge: .ownForever))
+        }
+
         if let annual = plans.annual {
             let detail = annual.monthlyEquivalentPrice.map { String(localized: "≈ \($0)/month, billed yearly") }
             cards.append(PlanCard(
@@ -396,15 +406,6 @@ final class PaywallViewModel {
                 billedPrice: String(localized: "\(annual.localizedPrice)/year"),
                 detail: detail,
                 badge: annual.trialDays.map { .freeTrial(days: $0) } ?? annualSavingsPercent.map { .savePercent($0) }))
-        }
-
-        if let lifetime = plans.lifetime {
-            cards.append(PlanCard(
-                plan: .lifetime,
-                title: String(localized: "Lifetime"),
-                billedPrice: String(localized: "\(lifetime.localizedPrice) once"),
-                detail: String(localized: "Pay once, keep everything forever"),
-                badge: .ownForever))
         }
 
         if let monthly = plans.monthly {
@@ -429,9 +430,9 @@ extension PaywallViewModel {
     /// Mirrors the live ASC configuration so screenshot runs render the full
     /// paywall without StoreKit (AOTD_DEMO_PLANS=1).
     static let demoPlans = PremiumPlans(
-        annual: PremiumPlanInfo(productId: .premiumAnnual, localizedPrice: "$9.99", price: 9.99, monthlyEquivalentPrice: "$0.83", trialDays: nil),
-        monthly: PremiumPlanInfo(productId: .premiumMonthly, localizedPrice: "$1.99", price: 1.99, monthlyEquivalentPrice: nil, trialDays: nil),
-        lifetime: PremiumPlanInfo(productId: .ultimateEnlightenment, localizedPrice: "$19.99", price: 19.99, monthlyEquivalentPrice: nil, trialDays: nil)
+        annual: PremiumPlanInfo(productId: .premiumAnnual, localizedPrice: "$2.99", price: 2.99, monthlyEquivalentPrice: "$0.24", trialDays: nil),
+        monthly: PremiumPlanInfo(productId: .premiumMonthly, localizedPrice: "$0.99", price: 0.99, monthlyEquivalentPrice: nil, trialDays: nil),
+        lifetime: PremiumPlanInfo(productId: .ultimateEnlightenment, localizedPrice: "$4.99", price: 4.99, monthlyEquivalentPrice: nil, trialDays: nil)
     )
 }
 #endif
