@@ -2,6 +2,7 @@ import Foundation
 import MidgarCommerce
 import MidgarCore
 import MidgarPortal
+import MidgarUI
 
 /// The composition root of everything App of the Dead shares with the other Midgar apps: the Midgar ID, the
 /// gateway client built on it, the anonymous signals client and the purchase store. One instance lives for the whole
@@ -65,6 +66,7 @@ nonisolated final class AotdMidgar: Sendable {
             MidgarLog.info("Midgar services not started: test host or demo world", category: .account)
             return
         }
+        MidgarCrashReplyBanner.install()
         MidgarSignals.configure(configuration: MidgarHTTPConfiguration(appID: Self.appID))
         let identity = identity
         let store = store
