@@ -139,22 +139,22 @@ extension StoreKitSuites {
             #expect(file.subscriptionGroups.count == 1)
             #expect(group.name == "Premium")
             #expect(Set(plans.keys) == ["com.appofthedead.premium.annual", "com.appofthedead.premium.monthly"])
-            #expect(plans["com.appofthedead.premium.monthly"]?.displayPrice == "1.99")
+            #expect(plans["com.appofthedead.premium.monthly"]?.displayPrice == "0.99")
             #expect(plans["com.appofthedead.premium.monthly"]?.recurringSubscriptionPeriod == "P1M")
             #expect(plans["com.appofthedead.premium.monthly"]?.introductoryOffer == nil)
-            #expect(plans["com.appofthedead.premium.annual"]?.displayPrice == "9.99")
+            #expect(plans["com.appofthedead.premium.annual"]?.displayPrice == "2.99")
             #expect(plans["com.appofthedead.premium.annual"]?.recurringSubscriptionPeriod == "P1Y")
             #expect(plans["com.appofthedead.premium.annual"]?.introductoryOffer == nil)
             #expect(file.products.allSatisfy { $0.type == "NonConsumable" })
             #expect(file.allProducts.allSatisfy { !$0.familyShareable })
             #expect(Set(file.allProducts.map(\.productID)) == Set(ProductIdentifier.allCases.map(\.rawValue)))
-            #expect(oneTime["com.appofthedead.ultimate"]?.displayPrice == "19.99")
-            #expect(oneTime["com.appofthedead.oracle.wisdom"]?.displayPrice == "9.99")
+            #expect(oneTime["com.appofthedead.ultimate"]?.displayPrice == "4.99")
+            #expect(oneTime["com.appofthedead.oracle.wisdom"]?.displayPrice == "2.99")
             for product in ProductIdentifier.allCases where product.beliefSystemId != nil {
-                #expect(oneTime[product.rawValue]?.displayPrice == "3.99")
+                #expect(oneTime[product.rawValue]?.displayPrice == "0.99")
             }
             for product in [ProductIdentifier.egyptianPantheon, .greekGuides, .easternWisdom] {
-                #expect(oneTime[product.rawValue]?.displayPrice == "1.99")
+                #expect(oneTime[product.rawValue]?.displayPrice == "0.99")
             }
         }
 
