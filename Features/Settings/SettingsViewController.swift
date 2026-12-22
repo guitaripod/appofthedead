@@ -1,5 +1,6 @@
 import UIKit
 import StoreKit
+import MidgarBoardUI
 import MidgarCore
 import MidgarPortal
 import MidgarUI
@@ -199,6 +200,8 @@ final class SettingsViewController: UIViewController {
             return .custom(id: "share", title: String(localized: "Share App of the Dead"), systemImage: "square.and.arrow.up", showsDisclosure: false) { [weak self] in
                 self?.shareApp()
             }
+        case .bugBoard:
+            return MidgarBugBoard.settingsRow()
         case .support:
             return .support(subject: "App of the Dead")
         case .usageCounts:

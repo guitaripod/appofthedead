@@ -1,4 +1,5 @@
 import UIKit
+import MidgarBoardUI
 import MidgarCore
 import MidgarUI
 import AppOfTheDeadCore
@@ -153,6 +154,7 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
                 self?.open(url)
             }
         }
+        MidgarBugBoard.handle(connectionOptions)
         
         Diagnostics.endActivity("SceneSetup", since: sceneSetupActivity, metadata: [
             "viewControllerCount": 5
@@ -296,6 +298,13 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         learningPathCoordinator?.start()
     }
     
+    /// The one quick action on the app's Home Screen icon opens the bug board.
+    func windowScene(
+        _ windowScene: UIWindowScene, performActionFor shortcutItem: UIApplicationShortcutItem, completionHandler: @escaping (Bool) -> Void
+    ) {
+        completionHandler(MidgarBugBoard.handle(shortcutItem))
+    }
+
     func scene(_ scene: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>) {
         guard let url = URLContexts.first?.url else { return }
         open(url)

@@ -22,6 +22,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         let storeActivity = Diagnostics.beginActivity("StoreManager.start")
         StoreManager.shared.start()
         Diagnostics.endActivity("StoreManager.start", since: storeActivity)
+        MidgarTheme.install(.aotd)
         AotdMidgar.shared.start()
         MidgarHeroRenderer.prepare()
         AotdMidgar.shared.refreshModelRegion()

@@ -38,6 +38,7 @@ enum SettingsItem: Hashable {
     case streamingHaptics
     case rate
     case share
+    case bugBoard
     case support
     case usageCounts
     case licenses
@@ -72,7 +73,7 @@ enum SettingsLayout {
                 .gameCenter(signedIn: state.isGameCenterSignedIn),
             ]),
             SettingsSectionModel(kind: .oracle, items: oracleItems(for: state)),
-            SettingsSectionModel(kind: .spread, items: [.rate, .share, .support]),
+            SettingsSectionModel(kind: .spread, items: [.rate, .share, .bugBoard, .support]),
             SettingsSectionModel(kind: .about, items: [.usageCounts, .licenses, .privacyPolicy, .termsOfUse, .version]),
             SettingsSectionModel(kind: .account, items: [.deleteMidgarID]),
         ].filter { !$0.items.isEmpty }

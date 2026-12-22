@@ -1,4 +1,5 @@
 import Foundation
+import MidgarBoardUI
 import MidgarCommerce
 import MidgarCore
 import MidgarPortal
@@ -67,6 +68,7 @@ nonisolated final class AotdMidgar: Sendable {
             return
         }
         MidgarCrashReplyBanner.install()
+        MidgarBugBoard.install(client: account, name: "App of the Dead") { [store] in await store?.purchaseSummary }
         MidgarSignals.configure(configuration: MidgarHTTPConfiguration(appID: Self.appID))
         let identity = identity
         let store = store
