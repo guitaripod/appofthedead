@@ -5,8 +5,8 @@ import MidgarCore
 import MidgarPortal
 import MidgarUI
 
-/// Settings: the membership card and the Midgar card on top, then purchases, the person's journey, the Oracle and its
-/// storage, sharing and support, what the app sends and its licenses, and deleting the Midgar ID. The list is
+/// Settings: the Midgar card, the bug board's and the membership card on top, then purchases, the person's journey, the
+/// Oracle and its storage, sharing, what the app sends and its licenses, and deleting the Midgar ID. The list is
 /// MidgarUI's settings screen in App of the Dead's night theme; the rows are rebuilt from ``SettingsViewModel``
 /// whenever what they show changes.
 final class SettingsViewController: UIViewController {
@@ -15,7 +15,7 @@ final class SettingsViewController: UIViewController {
     private lazy var list = MidgarSettingsViewController(
         title: String(localized: "Settings"),
         sections: [],
-        portalCardView: makeHeader(),
+        portalCards: [MidgarEntryView(config: AotdMidgar.shared.portalConfig), MidgarBugBoardEntryView(), membershipCard],
         theme: .aotd
     )
 
@@ -47,7 +47,7 @@ final class SettingsViewController: UIViewController {
             DuoSideBar.item(String(localized: "Verdict"), symbol: "scalemass.fill", target: self, action: #selector(openJudgmentFromSideBar), keeping: true),
             DuoSideBar.item(String(localized: "Restore"), symbol: "arrow.clockwise", target: self, action: #selector(restoreFromSideBar)),
             DuoSideBar.item(String(localized: "Share"), symbol: "square.and.arrow.up", target: self, action: #selector(shareFromSideBar)),
-            DuoSideBar.item(String(localized: "Support"), symbol: "envelope", target: self, action: #selector(supportFromSideBar))
+            DuoSideBar.item(MidgarBugBoard.title, symbol: MidgarBugBoard.symbolName, target: self, action: #selector(openBugBoardFromSideBar))
         ]
         DuoSideBar.install(items, on: self)
     }
@@ -64,13 +64,8 @@ final class SettingsViewController: UIViewController {
         shareApp()
     }
 
-    @objc private func supportFromSideBar() {
-        var components = URLComponents()
-        components.scheme = "mailto"
-        components.path = MidgarSupport.address
-        components.queryItems = [URLQueryItem(name: "subject", value: String(localized: "App of the Dead"))]
-        guard let url = components.url else { return }
-        UIApplication.shared.open(url)
+    @objc private func openBugBoardFromSideBar() {
+        MidgarBugBoard.open(from: self)
     }
 
     override func viewDidAppear(_ animated: Bool) {
@@ -98,12 +93,6 @@ final class SettingsViewController: UIViewController {
             list.view.trailingAnchor.constraint(equalTo: view.trailingAnchor),
         ])
         list.didMove(toParent: self)
-    }
-
-    private func makeHeader() -> UIView {
-        let header = UIStackView(arrangedSubviews: [membershipCard, MidgarEntryView(config: AotdMidgar.shared.portalConfig)])
-        header.axis = .vertical
-        return header
     }
 
     /// Purchases, a new Premium Week, a verdict and returning from the reminder screen all change what the rows show.
@@ -200,10 +189,6 @@ final class SettingsViewController: UIViewController {
             return .custom(id: "share", title: String(localized: "Share App of the Dead"), systemImage: "square.and.arrow.up", showsDisclosure: false) { [weak self] in
                 self?.shareApp()
             }
-        case .bugBoard:
-            return MidgarBugBoard.settingsRow()
-        case .support:
-            return .support(subject: "App of the Dead")
         case .usageCounts:
             return .usageCountsDetail { [weak self] in
                 self?.navigationController?.pushViewController(MidgarUsageCountsViewController(theme: .aotd), animated: true)
