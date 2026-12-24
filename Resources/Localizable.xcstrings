@@ -1980,7 +1980,7 @@
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld-DAGES GRATIS"
+            "value": "%#@days@"
           },
           "substitutions": {
             "days": {
@@ -2220,7 +2220,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%#@days@ GRATIS"
+            "value": "%#@days@"
           },
           "substitutions": {
             "days": {
@@ -2316,7 +2316,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%#@days@ GRATIS"
+            "value": "%#@days@"
           },
           "substitutions": {
             "days": {
@@ -2486,7 +2486,7 @@
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld-dages række%@"
+            "value": "%1$#@days@ række%2$@"
           },
           "substitutions": {
             "days": {
@@ -2497,13 +2497,13 @@
                   "one": {
                     "stringUnit": {
                       "state": "translated",
-                      "value": "%arg dag"
+                      "value": "%arg-dags"
                     }
                   },
                   "other": {
                     "stringUnit": {
                       "state": "translated",
-                      "value": "%arg dage"
+                      "value": "%arg-dages"
                     }
                   }
                 }
@@ -2898,7 +2898,7 @@
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld-dages gratis, derefter %@ pr. år. Fornyes automatisk, medmindre du opsiger i Indstillinger senest en dag før hver fornyelse."
+            "value": "%#@days@, derefter %2$@ pr. år. Fornyes automatisk, medmindre du opsiger i Indstillinger senest en dag før hver fornyelse."
           },
           "substitutions": {
             "days": {
@@ -3138,7 +3138,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%#@days@ gratis, deretter %2$@ per år. Fornyes automatisk til du kansellerer i Innstillinger minst én dag før hver fornyelse."
+            "value": "%#@days@, deretter %2$@ per år. Fornyes automatisk til du kansellerer i Innstillinger minst én dag før hver fornyelse."
           },
           "substitutions": {
             "days": {
@@ -3234,7 +3234,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%#@days@ gratis, sedan %2$@ per år. Förnyas automatiskt tills du avbryter i Inställningar minst en dag före varje förnyelse."
+            "value": "%#@days@, sedan %2$@ per år. Förnyas automatiskt tills du avbryter i Inställningar minst en dag före varje förnyelse."
           },
           "substitutions": {
             "days": {
@@ -3310,7 +3310,7 @@
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld lektioner og %lld %@ for at låse op"
+            "value": "%#@lessons@ og %2$lld %3$@ for at låse op"
           },
           "substitutions": {
             "lessons": {
@@ -3754,7 +3754,7 @@
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld lektioner • %lld %@"
+            "value": "%#@lessons@ • %2$lld %3$@"
           },
           "substitutions": {
             "lessons": {
