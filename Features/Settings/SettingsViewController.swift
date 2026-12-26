@@ -15,11 +15,12 @@ final class SettingsViewController: UIViewController {
     private lazy var list = MidgarSettingsViewController(
         title: String(localized: "Settings"),
         sections: [],
-        portalCards: [MidgarEntryView(config: AotdMidgar.shared.portalConfig), MidgarBugBoardEntryView(), membershipCard],
+        portalCards: [MidgarEntryView(config: AotdMidgar.shared.portalConfig), MidgarFeedbackView(appStoreID: SettingsViewController.appStoreID), membershipCard],
         theme: .aotd
     )
 
-    private static let writeReviewURL = URL(string: "https://apps.apple.com/app/id6746733380?action=write-review")!
+    private static let appStoreID = "6746733380"
+    private static let writeReviewURL = URL(string: "https://apps.apple.com/app/id\(appStoreID)?action=write-review")!
     private static let manageSubscriptionsURL = URL(string: "https://apps.apple.com/account/subscriptions")!
 
     init(viewModel: SettingsViewModel = SettingsViewModel()) {
