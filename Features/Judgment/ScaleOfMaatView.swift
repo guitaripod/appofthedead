@@ -1,3 +1,4 @@
+import MidgarCore
 import UIKit
 
 /// The balance of the Hall of Two Truths: a heart in one pan, the feather of Ma'at in the other. `weigh` swings the
@@ -121,6 +122,7 @@ final class ScaleOfMaatView: UIView {
         ticker.prepare()
         swingStart = CACurrentMediaTime()
         displayLink = CADisplayLink(target: self, selector: #selector(step))
+        displayLink?.preferredFrameRateRange = MidgarFrameRate.motion.range(on: self)
         displayLink?.add(to: .main, forMode: .common)
     }
 

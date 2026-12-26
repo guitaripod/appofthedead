@@ -1,5 +1,6 @@
 import UIKit
 import AppOfTheDeadCore
+import MidgarCore
 
 /// A glyph in a softly glowing ring, the emblem every Judgment page leads with.
 final class GlowingGlyphView: UIView {
@@ -45,6 +46,7 @@ final class GlowingGlyphView: UIView {
     func pulse() {
         guard !UIAccessibility.isReduceMotionEnabled else { return }
         let animation = CABasicAnimation(keyPath: "shadowRadius")
+        animation.preferredFrameRateRange = MidgarFrameRate.ambient.range()
         animation.fromValue = 14
         animation.toValue = 30
         animation.duration = 1.6

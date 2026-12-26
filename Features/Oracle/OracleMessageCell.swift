@@ -1,3 +1,4 @@
+import MidgarCore
 import UIKit
 
 /// One turn of an Oracle conversation in a readable column: the person's question on the trailing side, the deity's
@@ -385,6 +386,7 @@ final class OracleWritingIndicator: UIView {
         for (index, dot) in dots.enumerated() {
             dot.layer.removeAllAnimations()
             let pulse = CABasicAnimation(keyPath: "opacity")
+            pulse.preferredFrameRateRange = MidgarFrameRate.ambient.range()
             pulse.fromValue = 0.25
             pulse.toValue = 1
             pulse.duration = 0.6

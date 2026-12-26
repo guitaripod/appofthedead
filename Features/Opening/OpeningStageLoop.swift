@@ -65,7 +65,7 @@ nonisolated final class OpeningStageLoop: NSObject, CAMetalDisplayLinkDelegate, 
             let link = CAMetalDisplayLink(metalLayer: layer)
             link.delegate = self
             link.preferredFrameLatency = 2
-            link.preferredFrameRateRange = Self.single(fastestRate)
+            link.preferredFrameRateRange = .single(fastestRate)
             link.add(to: .current, forMode: .default)
             lock.withLock { metalLink = link }
             while RunLoop.current.run(mode: .default, before: .distantFuture) {}
@@ -101,10 +101,6 @@ nonisolated final class OpeningStageLoop: NSObject, CAMetalDisplayLinkDelegate, 
         layerLock.withLock { layer.drawableSize = size }
     }
 
-    private static func single(_ rate: Float) -> CAFrameRateRange {
-        CAFrameRateRange(minimum: rate, maximum: rate, preferred: rate)
-    }
-
     private var askedRate: Float { fastestRate }
 
     @objc private func endOnThread() {
@@ -134,7 +130,7 @@ nonisolated final class OpeningStageLoop: NSObject, CAMetalDisplayLinkDelegate, 
             metalLink?.invalidate()
             metalLink = nil
             let link = CADisplayLink(target: self, selector: #selector(plainLinkFired(_:)))
-            link.preferredFrameRateRange = Self.single(askedRate)
+            link.preferredFrameRateRange = .single(askedRate)
             link.add(to: .current, forMode: .default)
             plainLink = link
             MidgarLog.notice("Opening stage fell back to a plain display link", category: .ui)
@@ -202,8 +198,8 @@ nonisolated final class OpeningStageLoop: NSObject, CAMetalDisplayLinkDelegate, 
             MidgarLog.info("Opening stage late frames in flight: \(pacing.lateDetail.joined(separator: " "))", category: .ui)
         }
         isResting = resting
-        metalLink?.preferredFrameRateRange = Self.single(askedRate)
-        plainLink?.preferredFrameRateRange = Self.single(askedRate)
+        metalLink?.preferredFrameRateRange = .single(askedRate)
+        plainLink?.preferredFrameRateRange = .single(askedRate)
         pacing.restart()
     }
 }

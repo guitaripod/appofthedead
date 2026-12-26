@@ -317,6 +317,7 @@ final class PathMapCanvasView: UIView {
     func shake(lessonAt index: Int) {
         guard nodeViews.indices.contains(index), !UIAccessibility.isReduceMotionEnabled else { return }
         let animation = CAKeyframeAnimation(keyPath: "transform.translation.x")
+        animation.preferredFrameRateRange = MidgarFrameRate.motion.range()
         animation.values = [0, -8, 8, -5, 5, 0]
         animation.duration = 0.4
         nodeViews[index].layer.add(animation, forKey: "shake")
@@ -436,6 +437,7 @@ final class PathMapNodeView: UIControl {
     private func pulse() {
         guard !UIAccessibility.isReduceMotionEnabled else { return }
         let animation = CABasicAnimation(keyPath: "transform.scale")
+        animation.preferredFrameRateRange = MidgarFrameRate.ambient.range()
         animation.fromValue = 1
         animation.toValue = 1.07
         animation.duration = 1.1

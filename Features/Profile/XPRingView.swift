@@ -1,3 +1,4 @@
+import MidgarCore
 import UIKit
 
 final class XPRingView: UIView {
@@ -37,6 +38,7 @@ final class XPRingView: UIView {
         fraction = clamped
         if animated {
             let animation = CABasicAnimation(keyPath: "strokeEnd")
+            animation.preferredFrameRateRange = MidgarFrameRate.motion.range()
             animation.fromValue = 0
             animation.toValue = clamped
             animation.duration = PapyrusDesignSystem.Animation.reveal

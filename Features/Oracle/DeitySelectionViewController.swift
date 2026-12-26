@@ -631,6 +631,7 @@ private class DeityCell: UICollectionViewCell {
         
         
         let floatAnimation = CABasicAnimation(keyPath: "transform.translation.y")
+        floatAnimation.preferredFrameRateRange = MidgarFrameRate.drift.range()
         floatAnimation.fromValue = -3
         floatAnimation.toValue = 3
         floatAnimation.duration = 2.0

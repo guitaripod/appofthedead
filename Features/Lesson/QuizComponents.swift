@@ -1,3 +1,4 @@
+import MidgarCore
 import UIKit
 
 /// One answer of a quiz question: a card in the Judgment style with an optional letter or symbol badge, lit in the
@@ -237,6 +238,7 @@ final class QuizOptionCard: UIControl {
     func shake() {
         guard !UIAccessibility.isReduceMotionEnabled else { return }
         let animation = CAKeyframeAnimation(keyPath: "transform.translation.x")
+        animation.preferredFrameRateRange = MidgarFrameRate.motion.range()
         animation.values = [0, -8, 7, -5, 3, 0]
         animation.duration = 0.38
         animation.timingFunction = CAMediaTimingFunction(name: .easeOut)

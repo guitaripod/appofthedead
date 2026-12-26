@@ -400,6 +400,7 @@ final class QuizScoreRingView: UIView {
             return
         }
         let animation = CABasicAnimation(keyPath: "strokeEnd")
+        animation.preferredFrameRateRange = MidgarFrameRate.motion.range()
         animation.fromValue = 0
         animation.toValue = target
         animation.duration = 0.9

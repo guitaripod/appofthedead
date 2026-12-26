@@ -56,7 +56,7 @@ final class OpeningCurtain {
         fade.toValue = 0
         fade.duration = Self.fadeDuration
         fade.timingFunction = CAMediaTimingFunction(name: .easeInEaseOut)
-        fade.preferredFrameRateRange = OpeningViewController.fullRate(for: controller.view)
+        fade.preferredFrameRateRange = MidgarFrameRate.motion.range(on: controller.view)
         CATransaction.begin()
         CATransaction.setCompletionBlock { [self] in
             controller.stopStage()

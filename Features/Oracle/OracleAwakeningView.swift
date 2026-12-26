@@ -1,5 +1,6 @@
 import UIKit
 import MetalKit
+import MidgarCore
 import simd
 
 private struct AwakeningUniforms {
@@ -53,7 +54,7 @@ final class OracleAwakeningView: MTKView {
         colorPixelFormat = .bgra8Unorm
         framebufferOnly = true
         clearColor = MTLClearColor(red: 0.06, green: 0.05, blue: 0.04, alpha: 1)
-        preferredFramesPerSecond = 30
+        preferredFramesPerSecond = MidgarFrameRate.ambient.framesPerSecond()
         isPaused = false
         enableSetNeedsDisplay = false
         delegate = self
@@ -103,9 +104,9 @@ final class OracleAwakeningView: MTKView {
 
     private func applyThermalState() {
         switch ProcessInfo.processInfo.thermalState {
-        case .serious: preferredFramesPerSecond = 20; intensity = 0.9
-        case .critical: preferredFramesPerSecond = 12; intensity = 0.8
-        default: preferredFramesPerSecond = 30; intensity = 1
+        case .serious: preferredFramesPerSecond = MidgarFrameRate.meter.framesPerSecond(); intensity = 0.9
+        case .critical: preferredFramesPerSecond = MidgarFrameRate.meter.framesPerSecond(); intensity = 0.8
+        default: preferredFramesPerSecond = MidgarFrameRate.ambient.framesPerSecond(); intensity = 1
         }
     }
 

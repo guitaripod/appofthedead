@@ -109,18 +109,9 @@ final class OpeningViewController: UIViewController {
         group.beginTime = begin
         group.fillMode = .backwards
         group.timingFunction = CAMediaTimingFunction(name: .easeOut)
-        group.preferredFrameRateRange = Self.fullRate(for: view)
+        group.preferredFrameRateRange = MidgarFrameRate.motion.range(on: view)
         label.layer.opacity = 1
         label.layer.add(group, forKey: "reveal")
-    }
-
-    /// What the words animate at before the view has a scene to ask. The opening is drawn in a window of its own by the
-    /// time the words arrive, so this only covers the first frames.
-    private static let unresolvedRate = 60
-
-    static func fullRate(for view: UIView) -> CAFrameRateRange {
-        let rate = Float(view.window?.windowScene?.screen.maximumFramesPerSecond ?? Self.unresolvedRate)
-        return CAFrameRateRange(minimum: rate, maximum: rate, preferred: rate)
     }
 
     @objc private func tapped() {

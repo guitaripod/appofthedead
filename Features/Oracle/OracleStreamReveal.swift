@@ -1,3 +1,4 @@
+import MidgarCore
 import UIKit
 
 /// Shows a reply that is still being written a few characters at a time on the display's beat, each new letter fading
@@ -62,7 +63,7 @@ final class OracleStreamReveal: NSObject {
     private func startTicking() {
         guard displayLink == nil else { return }
         let link = CADisplayLink(target: WeakTarget(self), selector: #selector(WeakTarget.tick(_:)))
-        link.preferredFrameRateRange = CAFrameRateRange(minimum: 30, maximum: 60, preferred: 60)
+        link.preferredFrameRateRange = MidgarFrameRate.drift.range()
         link.add(to: .main, forMode: .common)
         displayLink = link
         lastTimestamp = nil

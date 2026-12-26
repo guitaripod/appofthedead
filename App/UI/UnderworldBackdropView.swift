@@ -1,3 +1,4 @@
+import MidgarCore
 import UIKit
 
 /// The night sky behind the 2.0 screens: a deep gradient, a glow in the tradition's color rising from below, and a
@@ -95,6 +96,7 @@ final class UnderworldBackdropView: UIView {
             star.opacity = opacity
             if animates && index % 3 == 0 {
                 let twinkle = CABasicAnimation(keyPath: "opacity")
+                twinkle.preferredFrameRateRange = MidgarFrameRate.ambient.range()
                 twinkle.fromValue = opacity
                 twinkle.toValue = opacity * 0.25
                 twinkle.duration = Double.random(in: 1.8...4.2, using: &generator)
