@@ -1,5 +1,7 @@
 import Foundation
 import MidgarCore
+import MidgarOffers
+import MidgarOffersUI
 
 enum PaywallReason {
     case lockedPath(beliefSystemId: String)
@@ -9,6 +11,8 @@ enum PaywallReason {
     case lessonFinished(nextPath: (id: String, name: String)?)
     /// Shown once when the Premium Week has ended.
     case premiumWeekEnded
+    /// Opened from a campaign's ribbon.
+    case campaign
 
     /// Where the paywall came from, as `paywall.view` reports it.
     var placement: MidgarSignal.Placement {
@@ -21,6 +25,8 @@ enum PaywallReason {
             return .settings
         case .lessonFinished, .premiumWeekEnded:
             return .moment
+        case .campaign:
+            return .ribbon
         }
     }
 
@@ -30,7 +36,7 @@ enum PaywallReason {
             return String(localized: "Unlock Your Journey")
         case .oracleLimit:
             return String(localized: "Continue the Conversation")
-        case .generalUpgrade:
+        case .generalUpgrade, .campaign:
             return String(localized: "Unlock Everything")
         case .lessonFinished:
             return String(localized: "Keep the Journey Going")
@@ -45,7 +51,7 @@ enum PaywallReason {
             return String(localized: "Every path, every deity, every lesson — one membership")
         case .oracleLimit:
             return String(localized: "Unlimited wisdom from all 21 divine guides")
-        case .generalUpgrade:
+        case .generalUpgrade, .campaign:
             guard showsOracle else { return String(localized: "Every path, every deity, every lesson — one membership") }
             return String(localized: "All 21 paths, unlimited Oracle and every path still to come")
         case .lessonFinished(let nextPath):
@@ -83,6 +89,8 @@ final class PaywallViewModel {
         case freeTrial(days: Int)
         case savePercent(Int)
         case ownForever
+        /// What a campaign saves on the plan's regular price, in the Kit's own words.
+        case saved(String)
     }
 
     struct PlanCard: Equatable {
@@ -91,6 +99,8 @@ final class PaywallViewModel {
         let billedPrice: String
         let detail: String?
         let badge: Badge?
+        /// The campaign that lowers this plan, for its regular price struck through beside the new one.
+        var campaign: MidgarPlanOffer?
     }
 
     struct TimelineStep: Equatable {
@@ -114,7 +124,11 @@ final class PaywallViewModel {
 
     private let store: PaywallProductProviding
     private let reminderScheduler: TrialReminderScheduling
+    private let campaign: ([String]) -> MidgarPlanOffer?
+    /// The plans at their regular prices, and as they are sold right now.
+    private var regularPlans: PremiumPlans = .empty
     private var plans: PremiumPlans = .empty
+    private var campaignChanges: NSObjectProtocol?
 
     /// Lifetime leads: one small payment that keeps everything is the offer, and the plans sit beside it.
     private(set) var selectedPlan: Plan = .lifetime
@@ -129,12 +143,51 @@ final class PaywallViewModel {
          journey: PaywallJourney = .unknown,
          generative: GenerativeFeatureVisibility = .current,
          store: PaywallProductProviding = StoreManager.shared,
-         reminderScheduler: TrialReminderScheduling = NotificationManager.shared) {
+         reminderScheduler: TrialReminderScheduling = NotificationManager.shared,
+         campaign: @escaping ([String]) -> MidgarPlanOffer? = { .current(among: $0) }) {
         self.reason = reason
         self.journey = journey
         self.generative = generative
         self.store = store
         self.reminderScheduler = reminderScheduler
+        self.campaign = campaign
+        campaignChanges = NotificationCenter.default.addObserver(forName: MidgarOffers.didChange, object: nil, queue: .main) { [weak self] _ in
+            MainActor.assumeIsolated { self?.sellAtTodaysPrices() }
+        }
+    }
+
+    isolated deinit {
+        campaignChanges.map(NotificationCenter.default.removeObserver)
+    }
+
+    /// The campaign that lowers one of the plans on screen.
+    var runningCampaign: MidgarPlanOffer? {
+        plans.campaign
+    }
+
+    /// Puts a campaign's price on its plan, or takes it off again when the campaign has ended. A campaign's plan opens
+    /// selected; a change that leaves every price alone leaves the screen alone.
+    func sellAtTodaysPrices() {
+        let sold = regularPlans.onSale(campaign(PremiumPlans.productIDs))
+        guard sold != plans else { return }
+        let began = sold.campaign != nil && sold.campaign != plans.campaign
+        plans = sold
+        if began, let lowered = Plan.allCases.first(where: { $0.productId.rawValue == sold.campaign?.insteadOf }) {
+            selectedPlan = lowered
+        }
+        rebuildPlanCards()
+        onPlansUpdated?()
+    }
+
+    private func show(_ loaded: PremiumPlans) {
+        regularPlans = loaded
+        guard loaded == .empty else {
+            sellAtTodaysPrices()
+            return
+        }
+        plans = .empty
+        rebuildPlanCards()
+        onPlansUpdated?()
     }
 
     /// The line under the title: about the person where the app knows enough, the reason's general line otherwise.
@@ -146,17 +199,12 @@ final class PaywallViewModel {
     func loadProducts() {
         #if DEBUG
         if ProcessInfo.processInfo.environment["AOTD_DEMO_PLANS"] == "1" {
-            plans = Self.demoPlans
-            rebuildPlanCards()
-            onPlansUpdated?()
+            show(Self.demoPlans)
             return
         }
         #endif
         store.fetchPremiumPlans { [weak self] plans in
-            guard let self else { return }
-            self.plans = plans
-            self.rebuildPlanCards()
-            self.onPlansUpdated?()
+            self?.show(plans)
         }
 
         for product in [aLaCarteProduct, oracleWisdomProduct].compactMap({ $0 }) where store.formattedPrice(for: product) == nil {
@@ -191,9 +239,9 @@ final class PaywallViewModel {
     }
 
     /// How much the annual plan saves against twelve months of the monthly one, in whole percent; nil when it does
-    /// not save or either price is missing.
+    /// not save, either price is missing, or a campaign lowers a price, since one saving at a time is all the screen names.
     var annualSavingsPercent: Int? {
-        guard let annual = plans.annual?.price, let monthly = plans.monthly?.price, monthly > 0 else { return nil }
+        guard plans.campaign == nil, let annual = plans.annual?.price, let monthly = plans.monthly?.price, monthly > 0 else { return nil }
         let year = (monthly as NSDecimalNumber).doubleValue * 12
         let percent = Int(((year - (annual as NSDecimalNumber).doubleValue) / year * 100).rounded(.down))
         return percent > 0 ? percent : nil
@@ -291,7 +339,7 @@ final class PaywallViewModel {
                 ("book.fill", String(localized: "All 21 Learning Paths"), paths ?? String(localized: "Every lesson and quiz included")),
                 ("sparkles", String(localized: "Everything We Add Next"), String(localized: "New paths included as they arrive"))
             ]
-        case .generalUpgrade, .premiumWeekEnded:
+        case .generalUpgrade, .campaign, .premiumWeekEnded:
             rows = [
                 ("book.fill", String(localized: "All 21 Learning Paths"), paths ?? String(localized: "From Valhalla to the Duat")),
                 generative.showsOracle
@@ -313,7 +361,7 @@ final class PaywallViewModel {
             return ProductIdentifier.allCases.first { $0.beliefSystemId == id }
         case .oracleLimit(let deityId, _):
             return ProductIdentifier.deityPack(for: deityId)
-        case .generalUpgrade, .premiumWeekEnded:
+        case .generalUpgrade, .campaign, .premiumWeekEnded:
             return nil
         }
     }
@@ -329,13 +377,13 @@ final class PaywallViewModel {
             return String(localized: "Or unlock just \(nextPath.name) for \(price)")
         case .oracleLimit:
             return String(localized: "Or get the \(product.displayName) for \(price)")
-        case .generalUpgrade, .premiumWeekEnded:
+        case .generalUpgrade, .campaign, .premiumWeekEnded:
             return nil
         }
     }
 
     func purchaseSelectedPlan() {
-        purchase(selectedPlan.productId, schedulingTrialReminder: showsNoPaymentDueNow)
+        purchase(selectedPlan.productId, soldAs: info(for: selectedPlan)?.soldAs, schedulingTrialReminder: showsNoPaymentDueNow)
     }
 
     func purchaseALaCarte() {
@@ -365,10 +413,18 @@ final class PaywallViewModel {
         store.restorePurchases(completion: completion)
     }
 
-    private func purchase(_ productId: ProductIdentifier, schedulingTrialReminder: Bool) {
+    private func info(for plan: Plan) -> PremiumPlanInfo? {
+        switch plan {
+        case .lifetime: plans.lifetime
+        case .annual: plans.annual
+        case .monthly: plans.monthly
+        }
+    }
+
+    private func purchase(_ productId: ProductIdentifier, soldAs: String? = nil, schedulingTrialReminder: Bool) {
         onPurchaseStateChanged?(.purchasing)
         let trialDays = annualTrialDays
-        store.purchase(productId: productId) { [weak self] result in
+        store.purchase(productId: productId, soldAs: soldAs ?? productId.rawValue) { [weak self] result in
             guard let self else { return }
             switch result {
             case .success(.purchased):
@@ -386,6 +442,10 @@ final class PaywallViewModel {
         }
     }
 
+    private func savedBadge(of plan: PremiumPlanInfo) -> Badge? {
+        plan.campaign?.savedBadge().map(Badge.saved)
+    }
+
     private func rebuildPlanCards() {
         var cards: [PlanCard] = []
 
@@ -394,8 +454,9 @@ final class PaywallViewModel {
                 plan: .lifetime,
                 title: String(localized: "Lifetime"),
                 billedPrice: String(localized: "\(lifetime.localizedPrice) once"),
-                detail: String(localized: "Pay once, keep everything forever"),
-                badge: .ownForever))
+                detail: lifetime.campaign?.detail ?? String(localized: "Pay once, keep everything forever"),
+                badge: savedBadge(of: lifetime) ?? .ownForever,
+                campaign: lifetime.campaign))
         }
 
         if let annual = plans.annual {
@@ -404,8 +465,9 @@ final class PaywallViewModel {
                 plan: .annual,
                 title: String(localized: "Annual"),
                 billedPrice: String(localized: "\(annual.localizedPrice)/year"),
-                detail: detail,
-                badge: annual.trialDays.map { .freeTrial(days: $0) } ?? annualSavingsPercent.map { .savePercent($0) }))
+                detail: annual.campaign?.detail ?? detail,
+                badge: savedBadge(of: annual) ?? annual.trialDays.map { .freeTrial(days: $0) } ?? annualSavingsPercent.map { .savePercent($0) },
+                campaign: annual.campaign))
         }
 
         if let monthly = plans.monthly {
@@ -413,8 +475,9 @@ final class PaywallViewModel {
                 plan: .monthly,
                 title: String(localized: "Monthly"),
                 billedPrice: String(localized: "\(monthly.localizedPrice)/month"),
-                detail: nil,
-                badge: nil))
+                detail: monthly.campaign?.detail,
+                badge: savedBadge(of: monthly),
+                campaign: monthly.campaign))
         }
 
         planCards = cards

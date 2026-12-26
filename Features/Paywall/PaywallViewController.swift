@@ -1,5 +1,6 @@
 import AppOfTheDeadCore
 import MidgarCommerce
+import MidgarOffersUI
 import MidgarStage
 import SafariServices
 import UIKit
@@ -26,6 +27,12 @@ class PaywallViewController: UIViewController {
     private let ctaButton = UIButton(type: .system)
     private let disclosureLabel = UILabel()
     private let legalStackView = UIStackView()
+    private let documentLinks = UIStackView()
+    private lazy var restoreLink = makeFooterLink(title: Self.restoreTitle) { [weak self] in
+        self?.handleRestorePurchases()
+    }
+
+    private static var restoreTitle: String { String(localized: "Restore Purchases") }
 
     private var planCardViews: [PlanCardView] = []
     private var pathPreviewAnimator: PathPreviewAnimator?
@@ -56,6 +63,7 @@ class PaywallViewController: UIViewController {
         foldAvoiding.update(in: view)
         placeBenefitsColumn()
         fitHero()
+        foldLegalLinks()
     }
 
     /// A book pose puts the fold through the paywall. The benefits then move into the panel the fold leaves empty,
@@ -118,6 +126,13 @@ class PaywallViewController: UIViewController {
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
         noteShownOnce()
+        noteCampaignShown()
+    }
+
+    /// Reports a campaign's price once it is on screen.
+    private func noteCampaignShown() {
+        guard viewIfLoaded?.window != nil else { return }
+        viewModel.runningCampaign?.didShow()
     }
 
     /// Reports the paywall once per presentation, not again when a sheet over it closes.
@@ -236,13 +251,13 @@ class PaywallViewController: UIViewController {
     }
 
     private func setupLegalLinks() {
+        documentLinks.axis = .horizontal
+        documentLinks.spacing = PapyrusDesignSystem.Spacing.medium
         legalStackView.axis = .horizontal
+        legalStackView.alignment = .center
         legalStackView.spacing = PapyrusDesignSystem.Spacing.medium
         legalStackView.translatesAutoresizingMaskIntoConstraints = false
 
-        let restore = makeFooterLink(title: String(localized: "Restore Purchases")) { [weak self] in
-            self?.handleRestorePurchases()
-        }
         let terms = makeFooterLink(title: String(localized: "Terms of Use")) { [weak self] in
             self?.openLegalLink(LegalLinks.termsOfService)
         }
@@ -250,18 +265,40 @@ class PaywallViewController: UIViewController {
             self?.openLegalLink(LegalLinks.privacyPolicy)
         }
 
-        [restore, terms, privacy].forEach { legalStackView.addArrangedSubview($0) }
+        [terms, privacy].forEach { documentLinks.addArrangedSubview($0) }
+        [restoreLink, documentLinks].forEach { legalStackView.addArrangedSubview($0) }
     }
 
-    private func makeFooterLink(title: String, action: @escaping () -> Void) -> UIButton {
-        var config = UIButton.Configuration.plain()
-        config.attributedTitle = AttributedString(title, attributes: AttributeContainer([
+    /// The restore link stands above the documents where the three do not fit side by side.
+    private func foldLegalLinks() {
+        let wide = restoreLink.intrinsicContentSize.width + PapyrusDesignSystem.Spacing.medium + documentLinks.systemLayoutSizeFitting(UIView.layoutFittingCompressedSize).width
+        let isFolded = wide > ctaButton.bounds.width
+        guard ctaButton.bounds.width > 0, isFolded != (legalStackView.axis == .vertical) else { return }
+        legalStackView.axis = isFolded ? .vertical : .horizontal
+        legalStackView.spacing = isFolded ? PapyrusDesignSystem.Spacing.xSmall : PapyrusDesignSystem.Spacing.medium
+    }
+
+    /// While a campaign lowers a price, the restore link speaks to whoever has it already, so nobody pays twice.
+    private func nameRestoreLink() {
+        let title = viewModel.runningCampaign == nil ? Self.restoreTitle : MidgarPlanOffer.alreadyHaveIt
+        restoreLink.configuration?.attributedTitle = footerTitle(title)
+    }
+
+    private func footerTitle(_ title: String) -> AttributedString {
+        AttributedString(title, attributes: AttributeContainer([
             .font: PapyrusDesignSystem.Typography.caption1(),
             .foregroundColor: PapyrusDesignSystem.Colors.Dynamic.secondaryText,
             .underlineStyle: NSUnderlineStyle.single.rawValue
         ]))
+    }
+
+    private func makeFooterLink(title: String, action: @escaping () -> Void) -> UIButton {
+        var config = UIButton.Configuration.plain()
+        config.attributedTitle = footerTitle(title)
         config.contentInsets = .zero
         let button = UIButton(configuration: config)
+        button.setContentHuggingPriority(.required, for: .horizontal)
+        button.setContentCompressionResistancePriority(.required, for: .horizontal)
         button.addAction(UIAction { _ in action() }, for: .touchUpInside)
         return button
     }
@@ -468,6 +505,8 @@ class PaywallViewController: UIViewController {
         if planCardViews.isEmpty {
             showPlansUnavailableState()
         }
+        nameRestoreLink()
+        noteCampaignShown()
         refreshALaCarteButton()
     }
 

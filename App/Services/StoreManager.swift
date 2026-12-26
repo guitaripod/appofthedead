@@ -1,6 +1,7 @@
 import Foundation
 import MidgarCommerce
 import MidgarCore
+import MidgarOffersUI
 import UIKit
 
 struct PremiumPlanInfo: Equatable {
@@ -9,6 +10,22 @@ struct PremiumPlanInfo: Equatable {
     let price: Decimal
     let monthlyEquivalentPrice: String?
     let trialDays: Int?
+
+    /// The campaign that sells this plan for less right now, if one does.
+    var campaign: MidgarPlanOffer?
+
+    /// The StoreKit product id to buy: the campaign's own while it lowers this plan.
+    var soldAs: String {
+        campaign?.productID ?? productId.rawValue
+    }
+
+    /// The plan as it is sold right now: at the campaign's price and without a trial when the campaign lowers it.
+    func onSale(_ campaign: MidgarPlanOffer?) -> PremiumPlanInfo {
+        guard let campaign, campaign.insteadOf == productId.rawValue else { return self }
+        return PremiumPlanInfo(
+            productId: productId, localizedPrice: campaign.priceDisplay, price: campaign.price, monthlyEquivalentPrice: nil,
+            trialDays: nil, campaign: campaign)
+    }
 }
 
 struct PremiumPlans: Equatable {
@@ -17,6 +34,17 @@ struct PremiumPlans: Equatable {
     let lifetime: PremiumPlanInfo?
 
     static let empty = PremiumPlans(annual: nil, monthly: nil, lifetime: nil)
+
+    static let productIDs = [ProductIdentifier.ultimateEnlightenment, .premiumAnnual, .premiumMonthly].map(\.rawValue)
+
+    /// The campaign that lowers one of the plans, if one does.
+    var campaign: MidgarPlanOffer? {
+        lifetime?.campaign ?? annual?.campaign ?? monthly?.campaign
+    }
+
+    func onSale(_ campaign: MidgarPlanOffer?) -> PremiumPlans {
+        PremiumPlans(annual: annual?.onSale(campaign), monthly: monthly?.onSale(campaign), lifetime: lifetime?.onSale(campaign))
+    }
 }
 
 /// What a purchase that did not fail ended in. A cancel is silent and an Ask to Buy request waits for approval.
@@ -38,8 +66,15 @@ protocol PaywallProductProviding: AnyObject {
     func fetchPremiumPlans(completion: @escaping (PremiumPlans) -> Void)
     func formattedPrice(for productId: ProductIdentifier) -> String?
     func fetchAndCachePrice(for productId: ProductIdentifier, completion: @escaping (String?) -> Void)
-    func purchase(productId: ProductIdentifier, completion: @escaping (Result<PurchaseOutcome, Error>) -> Void)
+    /// Buys `productId` under the StoreKit product `soldAs`: its own, or the one a campaign sells it as.
+    func purchase(productId: ProductIdentifier, soldAs: String, completion: @escaping (Result<PurchaseOutcome, Error>) -> Void)
     func restorePurchases(completion: @escaping (Result<Bool, Error>) -> Void)
+}
+
+extension PaywallProductProviding {
+    func purchase(productId: ProductIdentifier, completion: @escaping (Result<PurchaseOutcome, Error>) -> Void) {
+        purchase(productId: productId, soldAs: productId.rawValue, completion: completion)
+    }
 }
 
 /// Buys, restores and prices everything App of the Dead sells, through `MidgarStore`: StoreKit 2 on the device with the
@@ -106,28 +141,28 @@ final class StoreManager {
         }
     }
 
-    func purchase(productId: ProductIdentifier, completion: @escaping (Result<PurchaseOutcome, Error>) -> Void) {
+    func purchase(productId: ProductIdentifier, soldAs: String, completion: @escaping (Result<PurchaseOutcome, Error>) -> Void) {
         Task {
             guard let store else {
                 completion(.failure(StorePurchaseError.unavailable))
                 return
             }
             do {
-                let outcome = PurchaseOutcome(try await buy(productId.rawValue, in: store))
+                let outcome = PurchaseOutcome(try await buy(soldAs, in: store))
                 switch outcome {
                 case .purchased:
                     await access.readEntitlements()
                     completion(.success(.purchased))
                     notifications.post(name: Self.purchaseCompletedNotification, object: productId)
                 case .pending:
-                    MidgarLog.info("Purchase waiting for approval: \(productId.rawValue)", category: .purchases)
+                    MidgarLog.info("Purchase waiting for approval: \(soldAs)", category: .purchases)
                     completion(.success(.pending))
                 case .cancelled:
-                    MidgarLog.info("Purchase cancelled by user: \(productId.rawValue)", category: .purchases)
+                    MidgarLog.info("Purchase cancelled by user: \(soldAs)", category: .purchases)
                     completion(.success(.cancelled))
                 }
             } catch {
-                MidgarLog.error("Purchase failed for \(productId.rawValue): \(error)", category: .purchases)
+                MidgarLog.error("Purchase failed for \(soldAs): \(error)", category: .purchases)
                 ReviewPrompt.notePurchaseFailure()
                 completion(.failure(StorePurchaseError.purchaseFailed))
             }

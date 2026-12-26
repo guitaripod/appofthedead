@@ -1,3 +1,4 @@
+import MidgarOffersUI
 import UIKit
 
 final class PlanCardView: UIControl {
@@ -5,6 +6,7 @@ final class PlanCardView: UIControl {
     private let glassBackground = PapyrusDesignSystem.Glass.makeCard(interactive: true)
     private let titleLabel = UILabel()
     private let priceLabel = UILabel()
+    private let regularPriceLabel = UILabel()
     private let detailLabel = UILabel()
     private let badgeLabel = PaddedBadgeLabel()
     private let checkmarkView = UIImageView()
@@ -45,6 +47,11 @@ final class PlanCardView: UIControl {
         priceLabel.adjustsFontSizeToFitWidth = true
         priceLabel.minimumScaleFactor = 0.7
 
+        regularPriceLabel.attributedText = card.campaign?.struckRegular(
+            font: PapyrusDesignSystem.Typography.footnote(), color: PapyrusDesignSystem.Colors.Dynamic.secondaryText)
+        regularPriceLabel.accessibilityLabel = card.campaign?.spokenRegularPrice
+        regularPriceLabel.isHidden = card.campaign == nil
+
         detailLabel.text = card.detail
         detailLabel.font = PapyrusDesignSystem.Typography.footnote()
         detailLabel.textColor = PapyrusDesignSystem.Colors.Dynamic.secondaryText
@@ -61,6 +68,9 @@ final class PlanCardView: UIControl {
         case .ownForever:
             badgeLabel.text = String(localized: "NO SUBSCRIPTION")
             badgeLabel.backgroundColor = PapyrusDesignSystem.Colors.Core.hieroglyphBlue
+        case .saved(let words):
+            badgeLabel.text = words.localizedUppercase
+            badgeLabel.backgroundColor = PapyrusDesignSystem.Colors.Core.scarabGreen
         case nil:
             badgeLabel.isHidden = true
         }
@@ -90,7 +100,12 @@ final class PlanCardView: UIControl {
         titleRow.spacing = PapyrusDesignSystem.Spacing.xSmall
         titleRow.alignment = .center
 
-        let textStack = UIStackView(arrangedSubviews: [titleRow, priceLabel, detailLabel])
+        let priceRow = UIStackView(arrangedSubviews: [priceLabel, regularPriceLabel])
+        priceRow.axis = .horizontal
+        priceRow.spacing = PapyrusDesignSystem.Spacing.xSmall
+        priceRow.alignment = .firstBaseline
+
+        let textStack = UIStackView(arrangedSubviews: [titleRow, priceRow, detailLabel])
         textStack.axis = .vertical
         textStack.spacing = 2
         textStack.alignment = .leading

@@ -2,6 +2,7 @@ import Foundation
 import MidgarBoardUI
 import MidgarCommerce
 import MidgarCore
+import MidgarOffers
 import MidgarPortal
 import MidgarUI
 
@@ -62,7 +63,9 @@ nonisolated final class AotdMidgar: Sendable {
 
     /// Configures anonymous signals for the portal and starts the Midgar ID in the background, so the app holds one
     /// before the ledger is first asked. Call once at launch. A test host or a demo capture talks to no Midgar service.
+    @MainActor
     func start() {
+        MidgarOffers.configure(slug: Self.appID, shop: store)
         guard Self.reachesMidgarServices else {
             MidgarLog.info("Midgar services not started: test host or demo world", category: .account)
             return

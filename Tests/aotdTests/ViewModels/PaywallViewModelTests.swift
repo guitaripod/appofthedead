@@ -1,4 +1,5 @@
 import XCTest
+@testable import MidgarOffersUI
 @testable import aotd
 
 @MainActor final class PaywallViewModelTests: XCTestCase {
@@ -99,6 +100,35 @@ import XCTest
 
         XCTAssertEqual(store.purchasedProducts, [.ultimateEnlightenment])
         XCTAssertTrue(scheduler.scheduledTrialDays.isEmpty)
+    }
+
+    func testACampaignLowersItsPlanUnderItsOwnProductAndNoOtherPlanSaysWhatItSaves() {
+        store.plans = Self.fullPlans
+        store.purchaseResult = .success(.purchased)
+        let campaign = MidgarPlanOffer(
+            productID: "com.marcusziade.aotd.shelf.premium.night", insteadOf: ProductIdentifier.premiumMonthly.rawValue, price: 4.99,
+            priceDisplay: "$4.99", regular: 9.99, regularDisplay: "$9.99", detail: "Until Sunday")
+        var running: MidgarPlanOffer? = campaign
+        let sut = PaywallViewModel(reason: .campaign, store: store, reminderScheduler: scheduler, campaign: { _ in running })
+        sut.loadProducts()
+
+        XCTAssertEqual(sut.selectedPlan, .monthly)
+        XCTAssertEqual(sut.runningCampaign, campaign)
+        XCTAssertNil(sut.annualSavingsPercent)
+        let monthly = sut.planCards.first { $0.plan == .monthly }
+        XCTAssertEqual(monthly?.billedPrice, "$4.99/month")
+        XCTAssertEqual(monthly?.detail, "Until Sunday")
+        XCTAssertEqual(monthly?.badge, .saved("Save 50%"))
+        XCTAssertTrue(sut.disclosureText.contains("$4.99"))
+
+        sut.purchaseSelectedPlan()
+        XCTAssertEqual(store.purchasedProducts, [.premiumMonthly])
+        XCTAssertEqual(store.soldProducts, [campaign.productID])
+
+        running = nil
+        sut.sellAtTodaysPrices()
+        XCTAssertNil(sut.runningCampaign)
+        XCTAssertEqual(sut.planCards.first { $0.plan == .monthly }?.billedPrice, "$9.99/month")
     }
 
     func testTrialIneligibleAnnualShowsSubscribeCTA() {
@@ -344,6 +374,7 @@ private final class StubStore: PaywallProductProviding {
     var purchaseResult: Result<PurchaseOutcome, Error> = .success(.purchased)
     var prices: [ProductIdentifier: String] = [:]
     private(set) var purchasedProducts: [ProductIdentifier] = []
+    private(set) var soldProducts: [String] = []
 
     func fetchPremiumPlans(completion: @escaping (PremiumPlans) -> Void) {
         completion(plans)
@@ -357,8 +388,9 @@ private final class StubStore: PaywallProductProviding {
         completion(prices[productId])
     }
 
-    func purchase(productId: ProductIdentifier, completion: @escaping (Result<PurchaseOutcome, Error>) -> Void) {
+    func purchase(productId: ProductIdentifier, soldAs: String, completion: @escaping (Result<PurchaseOutcome, Error>) -> Void) {
         purchasedProducts.append(productId)
+        soldProducts.append(soldAs)
         completion(purchaseResult)
     }
 

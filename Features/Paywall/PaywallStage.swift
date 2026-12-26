@@ -65,7 +65,7 @@ enum PaywallStage {
         case .lockedPath(let beliefSystemId): .path(id: beliefSystemId)
         case .lessonFinished(let nextPath): nextPath.map { .path(id: $0.id) }
         case .oracleLimit(let deityId, _): .deity(id: deityId)
-        case .generalUpgrade, .premiumWeekEnded: nil
+        case .generalUpgrade, .campaign, .premiumWeekEnded: nil
         }
     }
 

@@ -1,5 +1,6 @@
 import UIKit
 import MidgarCore
+import MidgarOffersUI
 import AppOfTheDeadCore
 final class HomeViewController: UIViewController {
     let viewModel: HomeViewModel
@@ -36,6 +37,14 @@ final class HomeViewController: UIViewController {
         bindViewModel()
         setupNotifications()
         installSideBar()
+        welcomeCampaigns()
+    }
+
+    /// Gives a campaign its ribbon over Home. It waits while the Premium Week or a purchase holds everything open.
+    private func welcomeCampaigns() {
+        MidgarOfferRibbon.attach(to: self, isGoodMoment: { !StoreAccess.shared.hasEverythingOpen }) { [weak self] _ in
+            self?.present(PaywallViewController(reason: .campaign), animated: true)
+        }
     }
 
     /// The screen's own verbs at the foot of the vertical bar, so the right thumb never has to cross the display for

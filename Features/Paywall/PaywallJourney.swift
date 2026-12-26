@@ -70,7 +70,7 @@ enum PaywallPersonalCopy {
         case .oracleLimit:
             guard journey.oracleQuestions >= questionsWorthCounting else { return nil }
             return String(localized: "You have asked the Oracle \(journey.oracleQuestions) questions. Ask all 21 guides without limits.")
-        case .generalUpgrade:
+        case .generalUpgrade, .campaign:
             return lessonCount(journey).map { "\($0)\n\(reason.subtitle(showsOracle: showsOracle))" }
         case .premiumWeekEnded:
             guard journey.lessonsFinished >= lessonsWorthKeeping else { return nil }

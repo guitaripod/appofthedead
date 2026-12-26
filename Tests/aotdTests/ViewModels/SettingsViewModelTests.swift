@@ -113,6 +113,6 @@ private final class RestoreStub: PaywallProductProviding {
     func fetchPremiumPlans(completion: @escaping (PremiumPlans) -> Void) {}
     func formattedPrice(for productId: ProductIdentifier) -> String? { nil }
     func fetchAndCachePrice(for productId: ProductIdentifier, completion: @escaping (String?) -> Void) { completion(nil) }
-    func purchase(productId: ProductIdentifier, completion: @escaping (Result<PurchaseOutcome, Error>) -> Void) {}
+    func purchase(productId: ProductIdentifier, soldAs: String, completion: @escaping (Result<PurchaseOutcome, Error>) -> Void) {}
     func restorePurchases(completion: @escaping (Result<Bool, Error>) -> Void) { completion(result) }
 }
