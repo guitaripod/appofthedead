@@ -137,7 +137,7 @@ enum SoulCardRenderer {
 }
 
 /// The card as a share item: the image for apps that take images, with a titled preview in the share sheet.
-final class SoulCardShareItem: NSObject, UIActivityItemSource {
+nonisolated final class SoulCardShareItem: NSObject, UIActivityItemSource {
     private let image: UIImage
 
     init(image: UIImage) {
