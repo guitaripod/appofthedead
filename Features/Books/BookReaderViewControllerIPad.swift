@@ -22,7 +22,7 @@ extension BookReaderViewController {
         let layoutManager = AdaptiveLayoutManager.shared
         let insets = layoutManager.contentInsets(for: traitCollection)
         textView.textContainerInset = UIEdgeInsets(
-            top: 140,
+            top: Self.headerHeight + 40,
             left: insets.left * 2,
             bottom: 120,
             right: insets.right * 2
@@ -31,9 +31,9 @@ extension BookReaderViewController {
     }
     private func updateTextViewForStandard() {
         textView.textContainerInset = UIEdgeInsets(
-            top: 120,
+            top: Self.textTop,
             left: 20,
-            bottom: 100,
+            bottom: Self.textBottom,
             right: 20
         )
     }

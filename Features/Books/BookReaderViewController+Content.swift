@@ -216,7 +216,7 @@ extension BookReaderViewController {
 
     func applyTextAlignment() {
         let margin = CGFloat(viewModel.preferences.marginSize)
-        textView.textContainerInset = UIEdgeInsets(top: 120, left: margin, bottom: 100, right: margin)
+        textView.textContainerInset = UIEdgeInsets(top: Self.textTop, left: margin, bottom: Self.textBottom, right: margin)
         updateContent()
     }
     

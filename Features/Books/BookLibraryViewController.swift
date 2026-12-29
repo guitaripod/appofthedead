@@ -4,17 +4,15 @@ import AppOfTheDeadCore
 import MidgarCore
 
 final class BookLibraryViewController: UIViewController {
-    
-    
-    
+
     private let viewModel: BookLibraryViewModel
     private var dataSource: UICollectionViewDiffableDataSource<Section, BookItem>!
-    
+
     private nonisolated enum Section: CaseIterable {
         case available
         case reading
         case completed
-        
+
         var title: String {
             switch self {
             case .available:
@@ -26,19 +24,19 @@ final class BookLibraryViewController: UIViewController {
             }
         }
     }
-    
+
     private nonisolated struct BookItem: Hashable {
         let book: Book
         let progress: BookProgress?
         let isUnlocked: Bool
-        
+
         func hash(into hasher: inout Hasher) {
             hasher.combine(book.id)
             hasher.combine(progress?.readingProgress ?? 0)
             hasher.combine(progress?.isCompleted ?? false)
             hasher.combine(isUnlocked)
         }
-        
+
         static func == (lhs: BookItem, rhs: BookItem) -> Bool {
             return lhs.book.id == rhs.book.id &&
                    lhs.progress?.readingProgress == rhs.progress?.readingProgress &&
@@ -46,66 +44,64 @@ final class BookLibraryViewController: UIViewController {
                    lhs.isUnlocked == rhs.isUnlocked
         }
     }
-    
-    
-    
+
+
     private lazy var collectionView: UICollectionView = {
         let layout = createCompositionalLayout()
         let collectionView = UICollectionView(frame: .zero, collectionViewLayout: layout)
-        collectionView.backgroundColor = PapyrusDesignSystem.Colors.background
+        collectionView.backgroundColor = .clear
         collectionView.delegate = self
         return collectionView
     }()
-    
+
     private lazy var emptyStateView: UIView = {
         let view = UIView()
         view.isHidden = true
-        
+
         let imageView = UIImageView(image: UIImage(systemName: "books.vertical"))
         imageView.tintColor = PapyrusDesignSystem.Colors.secondaryText
         imageView.contentMode = .scaleAspectFit
-        
+
         let label = UILabel()
         label.text = String(localized: "No books available yet")
         label.font = PapyrusDesignSystem.Typography.body()
         label.textColor = PapyrusDesignSystem.Colors.secondaryText
         label.textAlignment = .center
         label.numberOfLines = 0
-        
+
         let stackView = UIStackView(arrangedSubviews: [imageView, label])
         stackView.axis = .vertical
         stackView.spacing = 16
         stackView.alignment = .center
         stackView.translatesAutoresizingMaskIntoConstraints = false
-        
+
         view.addSubview(stackView)
-        
+
         NSLayoutConstraint.activate([
             imageView.widthAnchor.constraint(equalToConstant: 80),
             imageView.heightAnchor.constraint(equalToConstant: 80),
-            
+
             stackView.centerXAnchor.constraint(equalTo: view.centerXAnchor),
             stackView.centerYAnchor.constraint(equalTo: view.centerYAnchor),
             stackView.leadingAnchor.constraint(greaterThanOrEqualTo: view.leadingAnchor, constant: 40),
             stackView.trailingAnchor.constraint(lessThanOrEqualTo: view.trailingAnchor, constant: -40)
         ])
-        
+
         return view
     }()
-    
-    
-    
+
+
     init(viewModel: BookLibraryViewModel) {
         self.viewModel = viewModel
         super.init(nibName: nil, bundle: nil)
         title = String(localized: "Library")
         tabBarItem = UITabBarItem(title: String(localized: "Library"), image: UIImage(systemName: "books.vertical"), tag: 3)
     }
-    
+
     required init?(coder: NSCoder) {
         fatalError("init(coder:) has not been implemented")
     }
-    
+
     override func viewDidLoad() {
         super.viewDidLoad()
         setupUI()
@@ -120,12 +116,12 @@ final class BookLibraryViewController: UIViewController {
         MidgarSignals.noteScreen("books", feature: true)
         installSideBar()
     }
-    
+
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
-        
+
         viewModel.refreshBooks()
-        
+
         if dataSource != nil {
             updateSnapshot()
         }
@@ -204,65 +200,30 @@ final class BookLibraryViewController: UIViewController {
         collectionView.setContentOffset(CGPoint(x: 0, y: max(0, top - collectionView.adjustedContentInset.top)), animated: true)
     }
 
+    /// Lays the shelves out again in the layout now chosen, keeping the place the reader had scrolled to.
     @objc private func layoutPreferenceChanged() {
-        
-        let isListView = UserDefaults.standard.object(forKey: "viewLayoutPreference") as? String == "list"
-        
-        
-        let newLayout = createCompositionalLayout()
-        
-        
-        UIView.performWithoutAnimation { [weak self] in
-            guard let self = self else { return }
-            
-            
-            let offset = self.collectionView.contentOffset
-            
-            
-            self.collectionView.setCollectionViewLayout(newLayout, animated: false)
-            
-            
-            self.configureDataSource()
-            
-            
-            self.updateSnapshot(animatingDifferences: false)
-            
-            
-            self.collectionView.contentOffset = offset
+        UIView.performWithoutAnimation {
+            let offset = collectionView.contentOffset
+            collectionView.setCollectionViewLayout(createCompositionalLayout(), animated: false)
+            configureDataSource()
+            updateSnapshot(animatingDifferences: false)
+            collectionView.contentOffset = offset
         }
     }
-    
-    
-    
+
     private func setupUI() {
         view.backgroundColor = PapyrusDesignSystem.Colors.background
-        
-        view.addSubview(collectionView)
-        view.addSubview(emptyStateView)
-        
-        collectionView.translatesAutoresizingMaskIntoConstraints = false
-        emptyStateView.translatesAutoresizingMaskIntoConstraints = false
-        
-        NSLayoutConstraint.activate([
-            collectionView.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor),
-            collectionView.leadingAnchor.constraint(equalTo: view.leadingAnchor),
-            collectionView.trailingAnchor.constraint(equalTo: view.trailingAnchor),
-            collectionView.bottomAnchor.constraint(equalTo: view.bottomAnchor),
-            
-            emptyStateView.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor),
-            emptyStateView.leadingAnchor.constraint(equalTo: view.leadingAnchor),
-            emptyStateView.trailingAnchor.constraint(equalTo: view.trailingAnchor),
-            emptyStateView.bottomAnchor.constraint(equalTo: view.bottomAnchor)
-        ])
-        
-        
-        collectionView.register(BookCollectionViewCell.self, forCellWithReuseIdentifier: "BookCell")
-        collectionView.register(BookListCell.self, forCellWithReuseIdentifier: "BookListCell")
-        collectionView.register(BookSectionHeaderView.self, 
-                               forSupplementaryViewOfKind: UICollectionView.elementKindSectionHeader,
-                               withReuseIdentifier: "HeaderView")
-        
-        
+        let backdrop = UnderworldBackdropView(seed: 31)
+        for subview in [backdrop, collectionView, emptyStateView] {
+            subview.translatesAutoresizingMaskIntoConstraints = false
+            view.addSubview(subview)
+            NSLayoutConstraint.activate([
+                subview.topAnchor.constraint(equalTo: view.topAnchor),
+                subview.leadingAnchor.constraint(equalTo: view.leadingAnchor),
+                subview.trailingAnchor.constraint(equalTo: view.trailingAnchor),
+                subview.bottomAnchor.constraint(equalTo: view.bottomAnchor),
+            ])
+        }
         NotificationCenter.default.addObserver(
             self,
             selector: #selector(layoutPreferenceChanged),
@@ -270,128 +231,89 @@ final class BookLibraryViewController: UIViewController {
             object: nil
         )
     }
-    
+
+    /// The books being read stand on wide cards, one across a phone and two across a wide window, and every other shelf
+    /// shows covers, unless the person keeps the list layout, which puts every book on a card.
     private func createCompositionalLayout() -> UICollectionViewLayout {
-        UICollectionViewCompositionalLayout { sectionIndex, environment in
-            let isListView = UserDefaults.standard.object(forKey: "viewLayoutPreference") as? String == "list"
-            
-            if isListView {
-                
-                let itemSize = NSCollectionLayoutSize(
-                    widthDimension: .fractionalWidth(1.0),
-                    heightDimension: .absolute(100)
-                )
-                let item = NSCollectionLayoutItem(layoutSize: itemSize)
-                
-                let groupSize = NSCollectionLayoutSize(
-                    widthDimension: .fractionalWidth(1.0),
-                    heightDimension: .absolute(100)
-                )
-                let group = NSCollectionLayoutGroup.vertical(layoutSize: groupSize, subitems: [item])
-                
-                let section = NSCollectionLayoutSection(group: group)
-                section.interGroupSpacing = 12
-                section.contentInsets = NSDirectionalEdgeInsets(top: 0, leading: 16, bottom: 16, trailing: 16)
-                
-                
-                let headerSize = NSCollectionLayoutSize(
-                    widthDimension: .fractionalWidth(1.0),
-                    heightDimension: .estimated(44)
-                )
-                let header = NSCollectionLayoutBoundarySupplementaryItem(
-                    layoutSize: headerSize,
-                    elementKind: UICollectionView.elementKindSectionHeader,
-                    alignment: .top
-                )
-                section.boundarySupplementaryItems = [header]
-                
-                return section
-            } else {
-                
-                let itemSize = NSCollectionLayoutSize(
-                    widthDimension: .fractionalWidth(0.5),
-                    heightDimension: .absolute(260)
-                )
-                let item = NSCollectionLayoutItem(layoutSize: itemSize)
-                item.contentInsets = NSDirectionalEdgeInsets(top: 0, leading: 6, bottom: 0, trailing: 6)
-                
-                let groupSize = NSCollectionLayoutSize(
-                    widthDimension: .fractionalWidth(1.0),
-                    heightDimension: .absolute(260)
-                )
-                let group = NSCollectionLayoutGroup.horizontal(layoutSize: groupSize, subitems: [item, item])
-                
-                let section = NSCollectionLayoutSection(group: group)
-                section.interGroupSpacing = 12
-                section.contentInsets = NSDirectionalEdgeInsets(top: 0, leading: 16, bottom: 16, trailing: 16)
-                
-                
-                let headerSize = NSCollectionLayoutSize(
-                    widthDimension: .fractionalWidth(1.0),
-                    heightDimension: .estimated(44)
-                )
-                let header = NSCollectionLayoutBoundarySupplementaryItem(
-                    layoutSize: headerSize,
-                    elementKind: UICollectionView.elementKindSectionHeader,
-                    alignment: .top
-                )
-                section.boundarySupplementaryItems = [header]
-                
-                return section
-            }
+        UICollectionViewCompositionalLayout { [weak self] index, environment in
+            guard let self else { return nil }
+            let shelf = dataSource.sectionIdentifier(for: index)
+            let insets = AdaptiveLayoutManager.shared.contentInsets(for: environment.traitCollection)
+            let width = environment.container.effectiveContentSize.width - insets.left - insets.right
+            let section = showsCards(in: shelf) ? Self.cards(across: width, traits: environment.traitCollection) : Self.covers(across: width, traits: environment.traitCollection)
+            section.contentInsets = NSDirectionalEdgeInsets(top: 0, leading: insets.left, bottom: insets.bottom + 8, trailing: insets.right)
+            section.boundarySupplementaryItems = [NSCollectionLayoutBoundarySupplementaryItem(
+                layoutSize: NSCollectionLayoutSize(widthDimension: .fractionalWidth(1), heightDimension: .estimated(52)),
+                elementKind: UICollectionView.elementKindSectionHeader, alignment: .top)]
+            return section
         }
     }
-    
+
+    private func showsCards(in shelf: Section?) -> Bool { shelf == .reading || isListLayout }
+
+    private static func cards(across width: CGFloat, traits: UITraitCollection) -> NSCollectionLayoutSection {
+        row(of: width >= 640 ? 2 : 1, across: width, height: .estimated(BookListCell.height), spacing: 12)
+    }
+
+    /// As many covers across as stand comfortably at the text size now set, never fewer than two.
+    private static func covers(across width: CGFloat, traits: UITraitCollection) -> NSCollectionLayoutSection {
+        let isLargeText = traits.preferredContentSizeCategory.isAccessibilityCategory
+        let count = isLargeText ? max(2, Int(width / 220)) : max(3, Int(width / 150))
+        let spacing: CGFloat = width >= 640 ? 24 : 16
+        let cover = share(of: width, among: count, spacing: spacing)
+        return row(of: count, across: width, height: .absolute(BookCoverCell.height(width: cover, traits: traits)), spacing: spacing)
+    }
+
+    private static func share(of width: CGFloat, among count: Int, spacing: CGFloat) -> CGFloat {
+        ((width - spacing * CGFloat(count - 1)) / CGFloat(count)).rounded(.down)
+    }
+
+    private static func row(
+        of count: Int, across width: CGFloat, height: NSCollectionLayoutDimension, spacing: CGFloat
+    ) -> NSCollectionLayoutSection {
+        let item = NSCollectionLayoutItem(layoutSize: NSCollectionLayoutSize(
+            widthDimension: .absolute(share(of: width, among: count, spacing: spacing)), heightDimension: height))
+        let group = NSCollectionLayoutGroup.horizontal(
+            layoutSize: NSCollectionLayoutSize(widthDimension: .fractionalWidth(1), heightDimension: height),
+            repeatingSubitem: item, count: count)
+        group.interItemSpacing = .flexible(spacing)
+        let section = NSCollectionLayoutSection(group: group)
+        section.interGroupSpacing = spacing
+        return section
+    }
+
     private func configureDataSource() {
-        dataSource = UICollectionViewDiffableDataSource<Section, BookItem>(
-            collectionView: collectionView
-        ) { collectionView, indexPath, bookItem in
-            let isListView = UserDefaults.standard.object(forKey: "viewLayoutPreference") as? String == "list"
-            
-            if isListView {
-                let cell = collectionView.dequeueReusableCell(
-                    withReuseIdentifier: "BookListCell",
-                    for: indexPath
-                ) as! BookListCell
-                
-                let beliefSystem = self.viewModel.beliefSystem(for: bookItem.book)
-                cell.configure(with: bookItem.book, progress: bookItem.progress, beliefSystem: beliefSystem, isUnlocked: bookItem.isUnlocked)
-                return cell
-            } else {
-                let cell = collectionView.dequeueReusableCell(
-                    withReuseIdentifier: "BookCell",
-                    for: indexPath
-                ) as! BookCollectionViewCell
-                
-                let beliefSystem = self.viewModel.beliefSystem(for: bookItem.book)
-                cell.configure(with: bookItem.book, progress: bookItem.progress, beliefSystem: beliefSystem, isUnlocked: bookItem.isUnlocked)
-                return cell
-            }
+        let card = UICollectionView.CellRegistration<BookListCell, BookItem> { [weak self] cell, _, item in
+            cell.configure(with: item.book, progress: item.progress, beliefSystem: self?.viewModel.beliefSystem(for: item.book), isUnlocked: item.isUnlocked)
         }
-        
-        dataSource.supplementaryViewProvider = { collectionView, kind, indexPath in
-            let header = collectionView.dequeueReusableSupplementaryView(
-                ofKind: kind,
-                withReuseIdentifier: "HeaderView",
-                for: indexPath
-            ) as! BookSectionHeaderView
-            
-            let section = self.dataSource.snapshot().sectionIdentifiers[indexPath.section]
-            header.configure(with: section.title)
-            return header
+        let cover = UICollectionView.CellRegistration<BookCoverCell, BookItem> { [weak self] cell, _, item in
+            cell.configure(with: item.book, progress: item.progress, beliefSystem: self?.viewModel.beliefSystem(for: item.book), isUnlocked: item.isUnlocked)
+        }
+        let heading = UICollectionView.SupplementaryRegistration<BookSectionHeaderView>(
+            elementKind: UICollectionView.elementKindSectionHeader
+        ) { [weak self] header, _, indexPath in
+            header.configure(with: self?.dataSource.sectionIdentifier(for: indexPath.section)?.title ?? "")
+        }
+        dataSource = UICollectionViewDiffableDataSource<Section, BookItem>(collectionView: collectionView) { [weak self] collectionView, indexPath, item in
+            guard let self else { return nil }
+            return showsCards(in: dataSource.sectionIdentifier(for: indexPath.section))
+                ? collectionView.dequeueConfiguredReusableCell(using: card, for: indexPath, item: item)
+                : collectionView.dequeueConfiguredReusableCell(using: cover, for: indexPath, item: item)
+        }
+        dataSource.supplementaryViewProvider = { collectionView, _, indexPath in
+            collectionView.dequeueConfiguredReusableSupplementary(using: heading, for: indexPath)
         }
     }
-    
+
     private func bindViewModel() {
         viewModel.onBooksUpdate = { [weak self] in
             self?.updateSnapshot()
         }
     }
-    
+
     private func updateSnapshot(animatingDifferences: Bool = true) {
         var snapshot = NSDiffableDataSourceSnapshot<Section, BookItem>()
-        
-        
+
         let readingBooks = viewModel.readingBooks
             .sorted { $0.progress.readingProgress > $1.progress.readingProgress }
             .map { BookItem(book: $0.book, progress: $0.progress, isUnlocked: $0.isUnlocked) }
@@ -399,15 +321,13 @@ final class BookLibraryViewController: UIViewController {
             snapshot.appendSections([.reading])
             snapshot.appendItems(readingBooks, toSection: .reading)
         }
-        
-        
+
         let completedBooks = viewModel.completedBooks.map { BookItem(book: $0.book, progress: $0.progress, isUnlocked: $0.isUnlocked) }
         if !completedBooks.isEmpty {
             snapshot.appendSections([.completed])
             snapshot.appendItems(completedBooks, toSection: .completed)
         }
-        
-        
+
         let availableBooks = viewModel.availableBooks.map { book in
             BookItem(book: book, progress: nil, isUnlocked: viewModel.isBookUnlocked(book))
         }
@@ -415,265 +335,45 @@ final class BookLibraryViewController: UIViewController {
             snapshot.appendSections([.available])
             snapshot.appendItems(availableBooks, toSection: .available)
         }
-        
-        
+
         emptyStateView.isHidden = !snapshot.itemIdentifiers.isEmpty
-        
-        
+
         let shouldAnimate = animatingDifferences && !collectionView.isDragging && !collectionView.isDecelerating
         dataSource.apply(snapshot, animatingDifferences: shouldAnimate)
     }
 }
 
-
-
 extension BookLibraryViewController: UICollectionViewDelegate {
     func collectionView(_ collectionView: UICollectionView, didSelectItemAt indexPath: IndexPath) {
         guard let bookItem = dataSource.itemIdentifier(for: indexPath) else { return }
-        
-        if bookItem.isUnlocked {
-            
-            let bookReaderViewModel = BookReaderViewModel(
-                book: bookItem.book,
-                userId: viewModel.userId
-            )
-            let bookReaderVC = BookReaderViewController(viewModel: bookReaderViewModel)
-            present(Self.readerPresentation(of: bookReaderVC), animated: true)
-        } else {
-            
-            let paywall = PaywallViewController(reason: .lockedPath(beliefSystemId: bookItem.book.beliefSystemId))
-            present(paywall, animated: true)
-        }
+        open(bookItem.book, isUnlocked: bookItem.isUnlocked)
     }
 }
 
+/// The name of a shelf over its books.
+private final class BookSectionHeaderView: UICollectionReusableView {
+    private let titleLabel = UILabel()
 
-
-private class BookCollectionViewCell: UICollectionViewCell {
-    
-    private lazy var containerView: UIView = {
-        let view = UIView()
-        view.backgroundColor = PapyrusDesignSystem.Colors.Core.surface
-        view.layer.cornerRadius = 12
-        view.layer.shadowColor = UIColor.black.cgColor
-        view.layer.shadowOpacity = 0.15
-        view.layer.shadowOffset = CGSize(width: 0, height: 2)
-        view.layer.shadowRadius = 4
-        return view
-    }()
-    
-    private lazy var coverImageView: UIImageView = {
-        let imageView = UIImageView()
-        imageView.contentMode = .scaleAspectFit
-        imageView.backgroundColor = PapyrusDesignSystem.Colors.goldLeaf.withAlphaComponent(0.1)
-        imageView.layer.cornerRadius = 8
-        imageView.clipsToBounds = true
-        return imageView
-    }()
-    
-    private lazy var titleLabel: UILabel = {
-        let label = UILabel()
-        label.font = PapyrusDesignSystem.Typography.body().withSize(14)
-        label.textColor = PapyrusDesignSystem.Colors.primaryText
-        label.numberOfLines = 4
-        label.lineBreakMode = .byTruncatingTail
-        label.textAlignment = .center
-        label.setContentHuggingPriority(.required, for: .vertical)
-        return label
-    }()
-    
-    private lazy var progressView: UIProgressView = {
-        let progress = UIProgressView(progressViewStyle: .default)
-        progress.progressTintColor = PapyrusDesignSystem.Colors.goldLeaf
-        progress.trackTintColor = PapyrusDesignSystem.Colors.secondaryText.withAlphaComponent(0.2)
-        progress.isHidden = true
-        return progress
-    }()
-    
-    private lazy var statusLabel: UILabel = {
-        let label = UILabel()
-        label.font = PapyrusDesignSystem.Typography.caption1()
-        label.textColor = PapyrusDesignSystem.Colors.secondaryText
-        label.textAlignment = .center
-        label.isHidden = true
-        return label
-    }()
-    
-    private lazy var lockIconImageView: UIImageView = {
-        let imageView = UIImageView()
-        imageView.image = UIImage(systemName: "lock.fill")
-        imageView.tintColor = PapyrusDesignSystem.Colors.aged
-        imageView.contentMode = .scaleAspectFit
-        imageView.isHidden = true
-        return imageView
-    }()
-    
     override init(frame: CGRect) {
         super.init(frame: frame)
-        setupUI()
-    }
-    
-    required init?(coder: NSCoder) {
-        fatalError("init(coder:) has not been implemented")
-    }
-
-    override var isHighlighted: Bool {
-        didSet { contentView.midgarShowsPress(isHighlighted) }
-    }
-    
-    private func setupUI() {
-        contentView.addSubview(containerView)
-        containerView.addSubview(coverImageView)
-        containerView.addSubview(titleLabel)
-        containerView.addSubview(progressView)
-        containerView.addSubview(statusLabel)
-        containerView.addSubview(lockIconImageView)
-        
-        containerView.translatesAutoresizingMaskIntoConstraints = false
-        coverImageView.translatesAutoresizingMaskIntoConstraints = false
+        titleLabel.font = PapyrusDesignSystem.Typography.serif(22, weight: .bold, textStyle: .title2)
+        titleLabel.adjustsFontForContentSizeCategory = true
+        titleLabel.textColor = PapyrusDesignSystem.Colors.primaryText
+        titleLabel.numberOfLines = 0
+        titleLabel.accessibilityTraits = .header
         titleLabel.translatesAutoresizingMaskIntoConstraints = false
-        progressView.translatesAutoresizingMaskIntoConstraints = false
-        statusLabel.translatesAutoresizingMaskIntoConstraints = false
-        lockIconImageView.translatesAutoresizingMaskIntoConstraints = false
-        
-        NSLayoutConstraint.activate([
-            containerView.topAnchor.constraint(equalTo: contentView.topAnchor),
-            containerView.leadingAnchor.constraint(equalTo: contentView.leadingAnchor),
-            containerView.trailingAnchor.constraint(equalTo: contentView.trailingAnchor),
-            containerView.bottomAnchor.constraint(equalTo: contentView.bottomAnchor),
-            
-            coverImageView.topAnchor.constraint(equalTo: containerView.topAnchor, constant: 16),
-            coverImageView.centerXAnchor.constraint(equalTo: containerView.centerXAnchor),
-            coverImageView.widthAnchor.constraint(equalToConstant: 80),
-            coverImageView.heightAnchor.constraint(equalToConstant: 80),
-            
-            titleLabel.topAnchor.constraint(equalTo: coverImageView.bottomAnchor, constant: 12),
-            titleLabel.leadingAnchor.constraint(equalTo: containerView.leadingAnchor, constant: 8),
-            titleLabel.trailingAnchor.constraint(equalTo: containerView.trailingAnchor, constant: -8),
-            
-            progressView.topAnchor.constraint(greaterThanOrEqualTo: titleLabel.bottomAnchor, constant: 8),
-            progressView.leadingAnchor.constraint(equalTo: containerView.leadingAnchor, constant: 12),
-            progressView.trailingAnchor.constraint(equalTo: containerView.trailingAnchor, constant: -12),
-            progressView.heightAnchor.constraint(equalToConstant: 4),
-            
-            statusLabel.topAnchor.constraint(equalTo: progressView.bottomAnchor, constant: 4),
-            statusLabel.leadingAnchor.constraint(equalTo: containerView.leadingAnchor, constant: 12),
-            statusLabel.trailingAnchor.constraint(equalTo: containerView.trailingAnchor, constant: -12),
-            statusLabel.bottomAnchor.constraint(equalTo: containerView.bottomAnchor, constant: -12),
-            
-            
-            lockIconImageView.centerXAnchor.constraint(equalTo: coverImageView.centerXAnchor),
-            lockIconImageView.centerYAnchor.constraint(equalTo: coverImageView.centerYAnchor),
-            lockIconImageView.widthAnchor.constraint(equalToConstant: 32),
-            lockIconImageView.heightAnchor.constraint(equalToConstant: 32)
-        ])
-    }
-    
-    func configure(with book: Book, progress: BookProgress?, beliefSystem: BeliefSystem? = nil, isUnlocked: Bool = true) {
-        titleLabel.text = book.title
-        
-        
-        if isUnlocked {
-            containerView.backgroundColor = PapyrusDesignSystem.Colors.Core.surface
-            containerView.layer.shadowOpacity = 0.15
-            titleLabel.textColor = PapyrusDesignSystem.Colors.primaryText
-            statusLabel.textColor = PapyrusDesignSystem.Colors.secondaryText
-            coverImageView.alpha = 1.0
-            lockIconImageView.isHidden = true
-        } else {
-            containerView.backgroundColor = PapyrusDesignSystem.Colors.aged.withAlphaComponent(0.2)
-            containerView.layer.shadowOpacity = 0.05
-            titleLabel.textColor = PapyrusDesignSystem.Colors.tertiaryText
-            statusLabel.textColor = PapyrusDesignSystem.Colors.tertiaryText
-            coverImageView.alpha = 0.3
-            lockIconImageView.isHidden = false
-        }
-        
-        
-        if let beliefSystem = beliefSystem {
-            coverImageView.image = IconProvider.emblem(beliefSystem.icon)
-            coverImageView.tintColor = PapyrusDesignSystem.Colors.tradition(beliefSystem.color)
-        } else {
-            coverImageView.image = UIImage(systemName: "book.closed.fill")
-            coverImageView.tintColor = PapyrusDesignSystem.Colors.goldLeaf
-        }
-        
-        if let progress = progress, isUnlocked {
-            progressView.isHidden = false
-            progressView.progress = Float(progress.readingProgress)
-            
-            if progress.isCompleted {
-                statusLabel.isHidden = false
-                statusLabel.text = String(localized: "Completed")
-                statusLabel.textColor = PapyrusDesignSystem.Colors.goldLeaf
-            } else {
-                statusLabel.isHidden = false
-                statusLabel.text = String(localized: "\(Int(progress.readingProgress * 100))% Complete")
-            }
-        } else if !isUnlocked {
-            progressView.isHidden = true
-            statusLabel.isHidden = false
-            statusLabel.text = String(localized: "Locked")
-        } else {
-            progressView.isHidden = true
-            statusLabel.isHidden = true
-        }
-        
-        
-        setNeedsLayout()
-        layoutIfNeeded()
-    }
-    
-    override func prepareForReuse() {
-        super.prepareForReuse()
-        titleLabel.text = nil
-        statusLabel.text = nil
-        progressView.progress = 0
-        progressView.isHidden = true
-        statusLabel.isHidden = true
-        coverImageView.image = nil
-        coverImageView.alpha = 1.0
-        lockIconImageView.isHidden = true
-        containerView.backgroundColor = PapyrusDesignSystem.Colors.Core.surface
-        containerView.layer.shadowOpacity = 0.15
-        
-        setNeedsLayout()
-        layoutIfNeeded()
-    }
-}
-
-
-
-private class BookSectionHeaderView: UICollectionReusableView {
-    
-    private lazy var titleLabel: UILabel = {
-        let label = UILabel()
-        label.font = PapyrusDesignSystem.Typography.title3()
-        label.textColor = PapyrusDesignSystem.Colors.primaryText
-        return label
-    }()
-    
-    override init(frame: CGRect) {
-        super.init(frame: frame)
-        setupUI()
-    }
-    
-    required init?(coder: NSCoder) {
-        fatalError("init(coder:) has not been implemented")
-    }
-    
-    private func setupUI() {
         addSubview(titleLabel)
-        titleLabel.translatesAutoresizingMaskIntoConstraints = false
-        
         NSLayoutConstraint.activate([
-            titleLabel.leadingAnchor.constraint(equalTo: leadingAnchor, constant: 16),
-            titleLabel.trailingAnchor.constraint(equalTo: trailingAnchor, constant: -16),
-            titleLabel.topAnchor.constraint(equalTo: topAnchor, constant: 16),
-            titleLabel.bottomAnchor.constraint(equalTo: bottomAnchor, constant: -8)
+            titleLabel.leadingAnchor.constraint(equalTo: leadingAnchor),
+            titleLabel.trailingAnchor.constraint(equalTo: trailingAnchor),
+            titleLabel.topAnchor.constraint(equalTo: topAnchor, constant: 12),
+            titleLabel.bottomAnchor.constraint(equalTo: bottomAnchor, constant: -14),
         ])
     }
-    
+
+    @available(*, unavailable)
+    required init?(coder: NSCoder) { fatalError() }
+
     func configure(with title: String) {
         titleLabel.text = title
     }

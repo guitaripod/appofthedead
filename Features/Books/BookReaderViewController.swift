@@ -41,10 +41,11 @@ final class BookReaderViewController: UIViewController {
     
     lazy var titleLabel: UILabel = {
         let label = UILabel()
-        label.font = PapyrusDesignSystem.Typography.title3()
+        label.font = PapyrusDesignSystem.Typography.serif(16, weight: .semibold, textStyle: .headline)
         label.textColor = PapyrusDesignSystem.Colors.ancientInk
         label.textAlignment = .center
-        label.numberOfLines = 1
+        label.adjustsFontSizeToFitWidth = true
+        label.minimumScaleFactor = 0.8
         return label
     }()
     
@@ -58,18 +59,25 @@ final class BookReaderViewController: UIViewController {
     
     lazy var chapterLabel: UILabel = {
         let label = UILabel()
+        label.text = viewModel.book.title
         label.font = PapyrusDesignSystem.Typography.caption1()
         label.textColor = PapyrusDesignSystem.Colors.secondaryText
         label.textAlignment = .center
+        label.isAccessibilityElement = false
         return label
     }()
+
+    /// How far the header reaches below the status bar, and where the text starts and ends under the bars.
+    static let headerHeight: CGFloat = 68
+    static let textTop: CGFloat = headerHeight + 20
+    static let textBottom: CGFloat = 100
     
     lazy var textView: BookReaderTextView = {
         let textView = BookReaderTextView()
         textView.isEditable = false
         textView.isSelectable = true
         textView.backgroundColor = .clear
-        textView.textContainerInset = UIEdgeInsets(top: 120, left: 20, bottom: 100, right: 20)
+        textView.textContainerInset = UIEdgeInsets(top: Self.textTop, left: 20, bottom: Self.textBottom, right: 20)
         textView.showsVerticalScrollIndicator = false
         textView.delegate = self
         return textView
@@ -283,14 +291,14 @@ final class BookReaderViewController: UIViewController {
             headerView.topAnchor.constraint(equalTo: view.topAnchor),
             headerView.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor),
             headerView.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor),
-            headerView.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor, constant: 100),
+            headerView.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor, constant: Self.headerHeight),
             
             backButton.leadingAnchor.constraint(equalTo: headerView.leadingAnchor, constant: 16),
-            backButton.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor, constant: 16),
+            backButton.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor, constant: 12),
             backButton.widthAnchor.constraint(equalToConstant: 44),
             backButton.heightAnchor.constraint(equalToConstant: 44),
             
-            titleLabel.centerYAnchor.constraint(equalTo: backButton.centerYAnchor),
+            titleLabel.topAnchor.constraint(equalTo: backButton.centerYAnchor, constant: -3),
             titleLabel.leadingAnchor.constraint(equalTo: backButton.trailingAnchor, constant: 8),
             titleLabel.trailingAnchor.constraint(equalTo: settingsButton.leadingAnchor, constant: -8),
             
@@ -299,9 +307,9 @@ final class BookReaderViewController: UIViewController {
             settingsButton.widthAnchor.constraint(equalToConstant: 44),
             settingsButton.heightAnchor.constraint(equalToConstant: 44),
             
-            chapterLabel.topAnchor.constraint(equalTo: titleLabel.bottomAnchor, constant: 8),
-            chapterLabel.leadingAnchor.constraint(equalTo: headerView.leadingAnchor, constant: 20),
-            chapterLabel.trailingAnchor.constraint(equalTo: headerView.trailingAnchor, constant: -20),
+            chapterLabel.bottomAnchor.constraint(equalTo: titleLabel.topAnchor, constant: -1),
+            chapterLabel.leadingAnchor.constraint(equalTo: titleLabel.leadingAnchor),
+            chapterLabel.trailingAnchor.constraint(equalTo: titleLabel.trailingAnchor),
             
             progressView.bottomAnchor.constraint(equalTo: headerView.bottomAnchor),
             progressView.leadingAnchor.constraint(equalTo: headerView.leadingAnchor),
@@ -453,7 +461,8 @@ final class BookReaderViewController: UIViewController {
     }
     
     func updateChapterInfo() {
-        chapterLabel.text = viewModel.currentChapterTitle
+        titleLabel.text = viewModel.currentChapterTitle
+        titleLabel.accessibilityLabel = String(localized: "Chapter \(viewModel.currentChapterIndex + 1) of \(viewModel.book.chapters.count): \(viewModel.currentChapterTitle)")
         updateNavigationButtons()
         updateProgress()
     }

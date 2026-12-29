@@ -33,7 +33,6 @@ extension BookReaderViewController: UITextViewDelegate {
         
         if currentChapter != viewModel.currentChapterIndex && currentChapter < viewModel.book.chapters.count {
             viewModel.updateCurrentChapter(currentChapter)
-            chapterLabel.text = String(localized: "Chapter \(currentChapter + 1) of \(viewModel.book.chapters.count): \(viewModel.currentChapterTitle)")
             updateChapterInfo()
             
             
