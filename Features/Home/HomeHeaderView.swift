@@ -62,6 +62,7 @@ final class HomeHeaderView: UICollectionReusableView {
     private let streakLabel = UILabel()
     private let statsRow = UIStackView()
     private let dynamicStack = UIStackView()
+    private var shown: HomeDashboard?
 
     private lazy var mainStack: UIStackView = {
         let titles = UIStackView(arrangedSubviews: [titleLabel, subtitleLabel])
@@ -100,7 +101,11 @@ final class HomeHeaderView: UICollectionReusableView {
         fatalError("init(coder:) has not been implemented")
     }
 
+    /// Builds the cards of `dashboard`, and leaves them standing when they already say it: the header comes back into
+    /// view on every scroll to the top.
     func configure(_ dashboard: HomeDashboard) {
+        guard dashboard != shown else { return }
+        shown = dashboard
         sidebarButton.isHidden = !dashboard.showsSidebarButton
         profileButton.isHidden = dashboard.showsSidebarButton
         statsRow.arrangedSubviews.forEach { $0.removeFromSuperview() }

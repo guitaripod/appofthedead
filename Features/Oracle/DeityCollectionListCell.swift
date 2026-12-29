@@ -21,13 +21,7 @@ final class DeityCollectionListCell: UICollectionViewCell {
         return view
     }()
     
-    private lazy var avatarContainerView: UIView = {
-        let view = UIView()
-        view.translatesAutoresizingMaskIntoConstraints = false
-        view.layer.cornerRadius = 24
-        view.clipsToBounds = true
-        return view
-    }()
+    private let avatarContainerView = DeityMedallionView(side: 48)
     
     private lazy var avatarImageView: UIImageView = {
         let imageView = UIImageView()
@@ -98,6 +92,7 @@ final class DeityCollectionListCell: UICollectionViewCell {
     
     private func setupUI() {
         backgroundColor = .clear
+        avatarContainerView.translatesAutoresizingMaskIntoConstraints = false
         
         contentView.addSubview(containerView)
         
@@ -158,7 +153,7 @@ final class DeityCollectionListCell: UICollectionViewCell {
         traditionLabel.textColor = deityColor.withAlphaComponent(0.8)
         
         
-        avatarContainerView.backgroundColor = deityColor.withAlphaComponent(0.9)
+        avatarContainerView.light(deityColor)
         
         avatarImageView.image = IconProvider.emblem(deity.avatar, pointSize: 22)
         avatarImageView.tintColor = .white
@@ -182,11 +177,6 @@ final class DeityCollectionListCell: UICollectionViewCell {
             containerView.layer.shadowOpacity = 0.1
             containerView.layer.shadowRadius = 6
         }
-        
-        
-        if avatarContainerView.bounds.width > 0 {
-            updateAvatarGradient(with: deityColor)
-        }
     }
     
     override func layoutSubviews() {
@@ -194,62 +184,7 @@ final class DeityCollectionListCell: UICollectionViewCell {
         
         
         containerView.layer.shadowPath = UIBezierPath(roundedRect: containerView.bounds, cornerRadius: 12).cgPath
-        
-        
-        if avatarContainerView.bounds.width > 0, let deityColor = avatarContainerView.backgroundColor {
-            updateAvatarGradient(with: deityColor)
-        }
     }
-    
-    private func updateAvatarGradient(with deityColor: UIColor) {
-        
-        avatarContainerView.layer.sublayers?.forEach { layer in
-            if layer is CAGradientLayer {
-                layer.removeFromSuperlayer()
-            }
-        }
-        
-        
-        let gradientLayer = CAGradientLayer()
-        gradientLayer.frame = avatarContainerView.bounds
-        gradientLayer.cornerRadius = 24
-        gradientLayer.colors = [
-            deityColor.withAlphaComponent(0.8).cgColor,
-            deityColor.cgColor
-        ]
-        gradientLayer.startPoint = CGPoint(x: 0, y: 0)
-        gradientLayer.endPoint = CGPoint(x: 1, y: 1)
-        
-        avatarContainerView.layer.insertSublayer(gradientLayer, at: 0)
-    }
-    
-    
-    
-    override func prepareForReuse() {
-        super.prepareForReuse()
-        avatarImageView.image = nil
-        nameLabel.text = nil
-        roleLabel.text = nil
-        traditionLabel.text = nil
-        selectionIndicator.isHidden = true
-        containerView.layer.borderWidth = 1
-        containerView.layer.borderColor = UIColor.Papyrus.aged.cgColor
-        containerView.backgroundColor = UIColor.Papyrus.cardBackground
-        
-        
-        avatarContainerView.layer.sublayers?.forEach { layer in
-            if layer is CAGradientLayer {
-                layer.removeFromSuperlayer()
-            }
-        }
-        
-        
-        containerView.layer.shadowColor = UIColor.black.cgColor
-        containerView.layer.shadowOpacity = 0.1
-        containerView.layer.shadowRadius = 6
-    }
-    
-    
     
     override var isHighlighted: Bool {
         didSet {

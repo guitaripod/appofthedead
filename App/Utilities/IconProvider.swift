@@ -24,6 +24,30 @@ nonisolated enum IconProvider {
         mark(name, pointSize: pointSize, weight: weight) ?? mark("sparkles", pointSize: pointSize, weight: weight)
     }
 
+    /// The point sizes the lists draw their marks at: a trophy and a row, a card, a deity on a card, in a row and beside
+    /// its words.
+    private static let listSizes: [CGFloat] = [60, 28, 22, 12]
+    private static let listSymbols = ["lock.fill", "checkmark", "crown.fill", "checkmark.circle.fill", "sparkles"]
+
+    /// Draws every mark the lists show before one is scrolled to, off the main thread. What is already drawn costs a
+    /// lookup, so it is asked for again each time the app comes back, when the system has emptied the cache.
+    @concurrent
+    static func warm() async {
+        for size in listSizes {
+            for glyph in TraditionGlyph.allCases { _ = mark(glyph.rawValue, pointSize: size) }
+            for name in symbols.keys { _ = mark(name, pointSize: size)?.cgImage }
+        }
+        for name in listSymbols { _ = UIImage(systemName: name)?.cgImage }
+    }
+
+    /// Draws the marks `names` stand for at `pointSizes` off the main thread, for a list about to show them.
+    @concurrent
+    static func warm(_ names: [String], pointSizes: [CGFloat]) async {
+        for name in Set(names) {
+            for size in pointSizes { _ = mark(name, pointSize: size)?.cgImage }
+        }
+    }
+
     /// The traditions whose icon name in `aotd.json` an SF Symbol draws well.
     private static let symbols = [
         "owl": "building.columns.fill",

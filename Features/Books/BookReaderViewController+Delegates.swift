@@ -48,7 +48,7 @@ extension BookReaderViewController: UITextViewDelegate {
             if currentChapter < chapterStartPositions.count - 1 {
                 chapterEnd = chapterStartPositions[currentChapter + 1]
             } else {
-                chapterEnd = textView.text.count
+                chapterEnd = textView.textStorage.length
             }
             
             let chapterLength = chapterEnd - chapterStart

@@ -2,7 +2,7 @@ import UIKit
 import AppOfTheDeadCore
 
 /// What the top of Home shows besides the paths.
-struct HomeDashboard {
+struct HomeDashboard: Equatable {
     var xp: Int = 0
     var streak: Int = 0
     var premiumWeekDaysLeft: Int?

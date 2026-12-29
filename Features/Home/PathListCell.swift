@@ -55,12 +55,9 @@ final class PathListCell: UICollectionViewCell {
         return label
     }()
     
-    private lazy var progressView: UIProgressView = {
-        let view = UIProgressView(progressViewStyle: .default)
+    private lazy var progressView: ThinProgressBar = {
+        let view = ThinProgressBar(track: UIColor.Papyrus.aged.withAlphaComponent(0.3))
         view.translatesAutoresizingMaskIntoConstraints = false
-        view.layer.cornerRadius = 3
-        view.clipsToBounds = true
-        view.trackTintColor = UIColor.Papyrus.aged.withAlphaComponent(0.3)
         return view
     }()
     
@@ -330,7 +327,7 @@ final class PathListCell: UICollectionViewCell {
             containerView.layer.borderColor = item.color.withAlphaComponent(0.5).cgColor
             containerView.layer.borderWidth = 1.5
             nameLabel.textColor = UIColor.Papyrus.primaryText
-            progressView.progressTintColor = item.color
+            progressView.fillColor = item.color
             chevronImageView.tintColor = UIColor.Papyrus.secondaryText
             
             
@@ -346,7 +343,7 @@ final class PathListCell: UICollectionViewCell {
             containerView.layer.borderWidth = 1
             nameLabel.textColor = UIColor.Papyrus.tertiaryText
             descriptionLabel.text = String(localized: "Locked")
-            progressView.progressTintColor = UIColor.Papyrus.aged
+            progressView.fillColor = UIColor.Papyrus.aged
             chevronImageView.tintColor = PapyrusDesignSystem.Colors.Dynamic.tertiaryText
             
             
@@ -356,7 +353,7 @@ final class PathListCell: UICollectionViewCell {
             infoButton.isHidden = true
         }
         
-        progressView.progress = item.progress
+        progressView.progress = CGFloat(item.progress)
         xpLabel.text = String(localized: "\(item.currentXP) / \(item.totalXP) XP")
         
         
@@ -428,26 +425,11 @@ final class PathListCell: UICollectionViewCell {
 
     override func prepareForReuse() {
         super.prepareForReuse()
-        iconImageView.image = nil
-        iconImageView.isHidden = false
-        lockIconImageView.isHidden = true
-        nameLabel.text = nil
-        descriptionLabel.text = nil
-        progressView.progress = 0
-        xpLabel.text = nil
-        statusBadge.isHidden = true
-        statusIcon.image = nil
-        containerView.backgroundColor = UIColor.Papyrus.cardBackground
-        containerView.layer.shadowOpacity = 0.1
-        containerView.layer.borderWidth = 1
         previewContainer.isHidden = true
         previewContainer.alpha = 0
         isShowingPreview = false
         infoButton.transform = .identity
-        infoButton.isHidden = false
         pathPreview = nil
-        mistakeBadge.isHidden = true
-        mistakeCountLabel.text = nil
     }
     
     

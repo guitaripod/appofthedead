@@ -11,7 +11,7 @@ final class BookListCell: UICollectionViewCell {
     private let cover = BookCoverView()
     private let titleLabel = UILabel()
     private let statusLabel = UILabel()
-    private let progressView = UIProgressView(progressViewStyle: .default)
+    private let progressView = ThinProgressBar(track: PapyrusDesignSystem.Colors.Component.Progress.track)
     private let chevron = UIImageView(image: UIImage(systemName: "chevron.forward"))
 
     override init(frame: CGRect) {
@@ -20,9 +20,6 @@ final class BookListCell: UICollectionViewCell {
         titleLabel.numberOfLines = 0
         statusLabel.font = PapyrusDesignSystem.Typography.sans(13, weight: .medium, textStyle: .footnote)
         for label in [titleLabel, statusLabel] { label.adjustsFontForContentSizeCategory = true }
-        progressView.trackTintColor = PapyrusDesignSystem.Colors.Component.Progress.track
-        progressView.layer.cornerRadius = 2
-        progressView.clipsToBounds = true
         chevron.tintColor = PapyrusDesignSystem.Colors.tertiaryText
         chevron.preferredSymbolConfiguration = UIImage.SymbolConfiguration(pointSize: 13, weight: .semibold)
         chevron.setContentHuggingPriority(.required, for: .horizontal)
@@ -46,6 +43,7 @@ final class BookListCell: UICollectionViewCell {
             row.leadingAnchor.constraint(equalTo: contentView.leadingAnchor, constant: 16),
             row.trailingAnchor.constraint(equalTo: contentView.trailingAnchor, constant: -16),
             cover.widthAnchor.constraint(equalToConstant: 68),
+            cover.heightAnchor.constraint(equalTo: cover.widthAnchor, multiplier: BookCoverView.aspect),
             progressView.heightAnchor.constraint(equalToConstant: 4),
         ])
         isAccessibilityElement = true
@@ -67,8 +65,8 @@ final class BookListCell: UICollectionViewCell {
         statusLabel.text = BookStatus.text(for: book, progress: progress, isUnlocked: isUnlocked)
         statusLabel.textColor = isFinished ? PapyrusDesignSystem.Colors.goldLeaf : PapyrusDesignSystem.Colors.secondaryText
         progressView.isHidden = progress == nil || !isUnlocked || isFinished
-        progressView.progress = Float(progress?.readingProgress ?? 0)
-        progressView.progressTintColor = beliefSystem.map { PapyrusDesignSystem.Colors.tradition($0.color) } ?? PapyrusDesignSystem.Colors.goldLeaf
+        progressView.progress = CGFloat(progress?.readingProgress ?? 0)
+        progressView.fillColor = beliefSystem.map { PapyrusDesignSystem.Colors.tradition($0.color) } ?? PapyrusDesignSystem.Colors.goldLeaf
         accessibilityLabel = book.title
         accessibilityValue = statusLabel.text
     }

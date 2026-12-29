@@ -28,6 +28,7 @@ final class OracleViewController: UIViewController {
     private let hapticConductor = OracleHapticConductor()
     private let topScrim = UnderworldTopScrimView()
     private var messagesByID: [UUID: OracleViewModel.ChatMessage] = [:]
+    private var rowSizes: [UUID: CGSize] = [:]
     private var reveal: OracleStreamReveal?
     private var revealMessageID: UUID?
     private var isModelReady = false
@@ -175,7 +176,9 @@ final class OracleViewController: UIViewController {
         tableView.allowsSelection = true
         tableView.estimatedRowHeight = 140
         tableView.delegate = self
-        tableView.register(OracleMessageCell.self, forCellReuseIdentifier: OracleMessageCell.reuseIdentifier)
+        for identifier in [OracleMessageCell.questionIdentifier, OracleMessageCell.answerIdentifier] {
+            tableView.register(OracleMessageCell.self, forCellReuseIdentifier: identifier)
+        }
         headerContainer.addSubview(disclosureHeader)
         tableView.translatesAutoresizingMaskIntoConstraints = false
         view.addSubview(tableView)
@@ -562,7 +565,9 @@ final class OracleViewController: UIViewController {
 extension OracleViewController {
     private func makeDataSource() -> UITableViewDiffableDataSource<Int, UUID> {
         let source = UITableViewDiffableDataSource<Int, UUID>(tableView: tableView) { [weak self] tableView, indexPath, id in
-            let cell = tableView.dequeueReusableCell(withIdentifier: OracleMessageCell.reuseIdentifier, for: indexPath)
+            let isQuestion = self?.messagesByID[id].map { $0.kind == .conversation && $0.isUser } ?? false
+            let identifier = isQuestion ? OracleMessageCell.questionIdentifier : OracleMessageCell.answerIdentifier
+            let cell = tableView.dequeueReusableCell(withIdentifier: identifier, for: indexPath)
             if let cell = cell as? OracleMessageCell {
                 self?.configure(cell, for: id)
             }
@@ -611,6 +616,7 @@ extension OracleViewController {
             }
         }
         messagesByID = next
+        rowSizes = rowSizes.filter { next[$0.key] != nil }
         if let id = revealMessageID {
             if let message = next[id], message.kind == .conversation {
                 reveal?.update(text: message.text, isComplete: viewModel.writingMessageID != id)
@@ -784,6 +790,20 @@ extension OracleViewController {
 }
 
 extension OracleViewController: UITableViewDelegate {
+    /// A row seen before is expected at the height it had, so the way back up a conversation does not shift under the
+    /// thumb while the table corrects its guesses.
+    func tableView(_ tableView: UITableView, estimatedHeightForRowAt indexPath: IndexPath) -> CGFloat {
+        guard let id = dataSource.itemIdentifier(for: indexPath), let seen = rowSizes[id], seen.width == tableView.bounds.width else {
+            return tableView.estimatedRowHeight
+        }
+        return seen.height
+    }
+
+    func tableView(_ tableView: UITableView, didEndDisplaying cell: UITableViewCell, forRowAt indexPath: IndexPath) {
+        guard let id = dataSource.itemIdentifier(for: indexPath), id != revealMessageID else { return }
+        rowSizes[id] = cell.bounds.size
+    }
+
     func tableView(_ tableView: UITableView, shouldHighlightRowAt indexPath: IndexPath) -> Bool {
         dataSource.itemIdentifier(for: indexPath).flatMap { messagesByID[$0] }?.kind == .care
     }
@@ -830,6 +850,21 @@ extension OracleViewController: UITableViewDelegate {
         parameters.backgroundColor = .clear
         parameters.visiblePath = UIBezierPath(roundedRect: cell.bubbleView.bounds, cornerRadius: 20)
         return UITargetedPreview(view: cell.bubbleView, parameters: parameters)
+    }
+
+    /// Whoever takes hold of the conversation, or taps the status bar to go to its beginning, has left the bottom; where
+    /// they stop decides whether they are back.
+    func scrollViewWillBeginDragging(_ scrollView: UIScrollView) {
+        isPinnedToBottom = false
+    }
+
+    func scrollViewDidEndDragging(_ scrollView: UIScrollView, willDecelerate decelerate: Bool) {
+        isPinnedToBottom = distanceFromBottom < 48
+    }
+
+    func scrollViewShouldScrollToTop(_ scrollView: UIScrollView) -> Bool {
+        isPinnedToBottom = false
+        return true
     }
 
     func scrollViewDidScroll(_ scrollView: UIScrollView) {

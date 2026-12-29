@@ -101,7 +101,13 @@ enum OracleTextFormatter {
         return (line, false)
     }
 
+    /// Everything Markdown can mean something by inside a line. Without one of these the line says what it says.
+    private static let markup = CharacterSet(charactersIn: "*_`[]<>&\\~!")
+
     private static func inlineStyled(_ line: String, font: UIFont, color: UIColor) -> NSAttributedString {
+        guard line.rangeOfCharacter(from: markup) != nil else {
+            return NSAttributedString(string: line, attributes: [.font: font, .foregroundColor: color])
+        }
         let options = AttributedString.MarkdownParsingOptions(
             interpretedSyntax: .inlineOnlyPreservingWhitespace,
             failurePolicy: .returnPartiallyParsedIfPossible

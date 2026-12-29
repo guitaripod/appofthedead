@@ -68,6 +68,7 @@ final class BookReaderSettingsViewController: UIViewController {
     
     weak var delegate: BookReaderSettingsDelegate?
     private var preferences: BookReadingPreferences
+    private var voiceNames: [String]?
     private let databaseManager = DatabaseManager.shared
     private var collectionView: UICollectionView!
     private var dataSource: UICollectionViewDiffableDataSource<Section, Item>!
@@ -130,9 +131,27 @@ final class BookReaderSettingsViewController: UIViewController {
     
     override func viewDidLoad() {
         super.viewDidLoad()
+        FirstUse.build([SegmentedSettingCell.self, SwitchSettingCell.self])
         setupUI()
         configureDataSource()
         applySnapshot()
+        loadVoices()
+    }
+
+    /// Asks for the voices off the main thread, where the first lookup takes a tenth of a second, and fills their row in.
+    private func loadVoices() {
+        Task { [weak self] in
+            let names = await BookSpeechVoices.names()
+            self?.showVoices(names)
+        }
+    }
+
+    private func showVoices(_ names: [String]) {
+        voiceNames = names
+        var snapshot = dataSource.snapshot()
+        let row = snapshot.itemIdentifiers(inSection: .automation).filter { if case .ttsVoice = $0 { true } else { false } }
+        snapshot.reconfigureItems(row)
+        dataSource.apply(snapshot, animatingDifferences: false)
     }
     
     
@@ -263,9 +282,9 @@ final class BookReaderSettingsViewController: UIViewController {
         
         collectionView.register(ThemeSettingCell.self, forCellWithReuseIdentifier: "ThemeCell")
         collectionView.register(FontFamilySettingCell.self, forCellWithReuseIdentifier: "FontFamilyCell")
-        collectionView.register(SliderSettingCell.self, forCellWithReuseIdentifier: "SliderCell")
-        collectionView.register(SegmentedSettingCell.self, forCellWithReuseIdentifier: "SegmentedCell")
-        collectionView.register(SwitchSettingCell.self, forCellWithReuseIdentifier: "SwitchCell")
+        for (kind, rows) in Self.controlRows {
+            for row in rows { collectionView.register(kind, forCellWithReuseIdentifier: row) }
+        }
         
         
         collectionView.register(
@@ -292,83 +311,83 @@ final class BookReaderSettingsViewController: UIViewController {
                 return cell
                 
             case .fontSize(let value):
-                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SliderCell", for: indexPath) as! SliderSettingCell
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "fontSize", for: indexPath) as! SliderSettingCell
                 cell.configure(title: String(localized: "Font Size"), value: value, min: 12, max: 32, format: { "\(Int($0))pt" }, delegate: self)
                 return cell
                 
             case .fontWeight(let value):
-                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SegmentedCell", for: indexPath) as! SegmentedSettingCell
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "fontWeight", for: indexPath) as! SegmentedSettingCell
                 cell.configure(title: SegmentedSettingCell.fontWeightTitle, value: value, options: [String(localized: "Light"), String(localized: "Regular"), String(localized: "Medium"), String(localized: "Semibold"), String(localized: "Bold")], delegate: self)
                 return cell
                 
             case .brightness(let value):
-                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SliderCell", for: indexPath) as! SliderSettingCell
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "brightness", for: indexPath) as! SliderSettingCell
                 cell.configure(title: String(localized: "Brightness"), value: value, min: 0.3, max: 1.0, format: { "\(Int($0 * 100))%" }, delegate: self)
                 return cell
                 
             case .textAlignment(let value):
-                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SegmentedCell", for: indexPath) as! SegmentedSettingCell
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "textAlignment", for: indexPath) as! SegmentedSettingCell
                 cell.configure(title: SegmentedSettingCell.textAlignmentTitle, value: value, options: [String(localized: "Left"), String(localized: "Center"), String(localized: "Right"), String(localized: "Justified")], delegate: self)
                 return cell
                 
             case .lineSpacing(let value):
-                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SliderCell", for: indexPath) as! SliderSettingCell
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "lineSpacing", for: indexPath) as! SliderSettingCell
                 cell.configure(title: String(localized: "Line Spacing"), value: value, min: 1.0, max: 2.5, format: { String(format: "%.1f", locale: .current, $0) }, delegate: self)
                 return cell
                 
             case .paragraphSpacing(let value):
-                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SliderCell", for: indexPath) as! SliderSettingCell
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "paragraphSpacing", for: indexPath) as! SliderSettingCell
                 cell.configure(title: String(localized: "Paragraph Spacing"), value: value, min: 1.0, max: 2.0, format: { String(format: "%.1f", locale: .current, $0) }, delegate: self)
                 return cell
                 
             case .firstLineIndent(let value):
-                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SliderCell", for: indexPath) as! SliderSettingCell
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "firstLineIndent", for: indexPath) as! SliderSettingCell
                 cell.configure(title: String(localized: "First Line Indent"), value: value, min: 0, max: 50, format: { "\(Int($0))" }, delegate: self)
                 return cell
                 
             case .margins(let value):
-                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SliderCell", for: indexPath) as! SliderSettingCell
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "margins", for: indexPath) as! SliderSettingCell
                 cell.configure(title: String(localized: "Margins"), value: value, min: 10, max: 50, format: { "\(Int($0))" }, delegate: self)
                 return cell
                 
             case .hyphenation(let enabled):
-                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SwitchCell", for: indexPath) as! SwitchSettingCell
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "hyphenation", for: indexPath) as! SwitchSettingCell
                 cell.configure(title: String(localized: "Enable Hyphenation"), value: enabled, delegate: self)
                 return cell
                 
             case .pageTransition(let style):
-                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SegmentedCell", for: indexPath) as! SegmentedSettingCell
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "pageTransition", for: indexPath) as! SegmentedSettingCell
                 cell.configure(title: SegmentedSettingCell.pageTransitionTitle, value: style, options: [String(localized: "Scroll"), String(localized: "Page Turn")], delegate: self)
                 return cell
                 
             case .pageProgress(let enabled):
-                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SwitchCell", for: indexPath) as! SwitchSettingCell
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "pageProgress", for: indexPath) as! SwitchSettingCell
                 cell.configure(title: String(localized: "Show Page Progress"), value: enabled, delegate: self)
                 return cell
                 
             case .keepScreenOn(let enabled):
-                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SwitchCell", for: indexPath) as! SwitchSettingCell
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "keepScreenOn", for: indexPath) as! SwitchSettingCell
                 cell.configure(title: String(localized: "Keep Screen On"), value: enabled, delegate: self)
                 return cell
                 
             case .swipeGestures(let enabled):
-                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SwitchCell", for: indexPath) as! SwitchSettingCell
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "swipeGestures", for: indexPath) as! SwitchSettingCell
                 cell.configure(title: String(localized: "Enable Swipe Gestures"), value: enabled, delegate: self)
                 return cell
                 
             case .autoScrollSpeed(let value):
-                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SliderCell", for: indexPath) as! SliderSettingCell
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "autoScrollSpeed", for: indexPath) as! SliderSettingCell
                 cell.configure(title: String(localized: "Auto-Scroll Speed"), value: value, min: 10, max: 100, format: { "\(Int($0))" }, delegate: self)
                 return cell
                 
             case .ttsSpeed(let value):
-                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SliderCell", for: indexPath) as! SliderSettingCell
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "ttsSpeed", for: indexPath) as! SliderSettingCell
                 cell.configure(title: String(localized: "TTS Speed"), value: value, min: 0.5, max: 2.0, format: { String(format: "%.1fx", locale: .current, $0) }, delegate: self)
                 return cell
                 
             case .ttsVoice(let value):
-                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SegmentedCell", for: indexPath) as! SegmentedSettingCell
-                let voices = BookSpeechVoices.available().map(\.name)
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "ttsVoice", for: indexPath) as! SegmentedSettingCell
+                let voices = voiceNames ?? (value == Self.defaultVoice ? [] : [value])
                 cell.configure(
                     title: String(localized: "TTS Voice"), value: value,
                     options: [String(localized: "Default")] + voices, values: [Self.defaultVoice] + voices, delegate: self
@@ -438,6 +457,16 @@ final class BookReaderSettingsViewController: UIViewController {
         dataSource.apply(snapshot, animatingDifferences: false)
     }
     
+    /// The rows that hold a control, by the cell each stands on. Every row keeps a cell of its own, so a control is
+    /// built once and not rebuilt into another each time it is scrolled back to.
+    private static let controlRows: [(UICollectionViewCell.Type, [String])] = [
+        (SliderSettingCell.self, [
+            "fontSize", "brightness", "lineSpacing", "paragraphSpacing", "firstLineIndent", "margins", "autoScrollSpeed", "ttsSpeed",
+        ]),
+        (SegmentedSettingCell.self, ["fontWeight", "textAlignment", "pageTransition", "ttsVoice"]),
+        (SwitchSettingCell.self, ["hyphenation", "pageProgress", "keepScreenOn", "swipeGestures"]),
+    ]
+
     /// What the voice setting stores for the language's system voice.
     private static let defaultVoice = "Default"
     

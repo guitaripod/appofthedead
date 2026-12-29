@@ -2,7 +2,7 @@ import AVFoundation
 
 /// The voices that read a book aloud: those of the language the books are written in, never Apple's novelty voices,
 /// the best quality first.
-enum BookSpeechVoices {
+nonisolated enum BookSpeechVoices {
     /// The speech locale for each language the books are written in.
     private static let speechLocales = [
         "en": "en-US", "da": "da-DK", "de": "de-DE", "es": "es-ES", "fi": "fi-FI", "fr": "fr-FR", "is": "is-IS",
@@ -25,6 +25,12 @@ enum BookSpeechVoices {
             }
             .prefix(limit)
             .map { $0 }
+    }
+
+    /// The names of the available voices, looked up off the main thread.
+    @concurrent
+    static func names() async -> [String] {
+        available().map(\.name)
     }
 
     /// The voice named `name` when it speaks the books' language, else the system voice for that language, else

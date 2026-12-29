@@ -22,6 +22,8 @@ final class BookReaderViewController: UIViewController {
     var currentHighlights: [BookHighlight] = []
     var highlightViews: [UIView] = []
     var chapterStartPositions: [Int] = []
+    /// What the labels under the book say now, so a scroll sets their words only when one of them changes.
+    private var toldProgress: [Int] = []
     
     
     
@@ -641,10 +643,13 @@ final class BookReaderViewController: UIViewController {
     
     private func updateProgress() {
         progressView.progress = Float(viewModel.readingProgress)
-        percentageLabel.text = "\(Int(viewModel.readingProgress * 100))%"
-        
-        
         let timeRemaining = calculateTimeRemaining()
+        let told = [Int(viewModel.readingProgress * 100), Int(timeRemaining) / 60, Int(viewModel.totalReadingTime) / 60, timeRemaining > 0 ? 1 : 0]
+        guard told != toldProgress else { return }
+        toldProgress = told
+        percentageLabel.text = "\(told[0])%"
+        
+        
         if timeRemaining > 0 {
             readingTimeLabel.text = String(localized: "~\(formatReadingTime(timeRemaining)) left")
         } else {

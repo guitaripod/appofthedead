@@ -213,7 +213,8 @@ class FontFamilySettingCell: BaseSettingCell {
     
     func configure(value: String, delegate: SettingsCellDelegate) {
         self.delegate = delegate
-        self.currentValue = value
+        guard value != currentValue else { return }
+        currentValue = value
         collectionView.reloadData()
     }
 }
@@ -345,6 +346,7 @@ class SegmentedSettingCell: BaseSettingCell {
     private let segmentedControl = UISegmentedControl()
     private var currentTitle: String = ""
     private var values: [String]?
+    private var shownOptions: [String] = []
     
     override func setupUI() {
         titleLabel.font = PapyrusDesignSystem.Typography.body()
@@ -378,9 +380,12 @@ class SegmentedSettingCell: BaseSettingCell {
         
         titleLabel.text = title
         
-        segmentedControl.removeAllSegments()
-        options.enumerated().forEach { index, option in
-            segmentedControl.insertSegment(withTitle: option, at: index, animated: false)
+        if options != shownOptions {
+            shownOptions = options
+            segmentedControl.removeAllSegments()
+            options.enumerated().forEach { index, option in
+                segmentedControl.insertSegment(withTitle: option, at: index, animated: false)
+            }
         }
         
         if let index = mapValueToSegmentIndex(value: value, for: title) {

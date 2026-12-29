@@ -23,6 +23,20 @@ import UIKit
         XCTAssertEqual(render(text).string, text)
     }
 
+    /// Lines without markup skip the Markdown reader, so they must come out exactly as it would have left them.
+    func testPlainLinesReadAsTheMarkdownReaderReadsThem() throws {
+        let options = AttributedString.MarkdownParsingOptions(
+            interpretedSyntax: .inlineOnlyPreservingWhitespace, failurePolicy: .returnPartiallyParsedIfPossible)
+        for line in [
+            "Ma'at weighs the heart, and Thoth writes.", "  Two spaces lead, and two follow.  ", "1. First, the river",
+            "See https://midgarcorp.cc for more", "50% (or so) of $4.99; #1 = \"best\" | a:b", "死者の国へ、ようこそ", "Ä ö å 🪶",
+        ] {
+            let parsed = try AttributedString(markdown: line, options: options)
+            XCTAssertEqual(render(line).string, String(parsed.characters))
+            XCTAssertTrue(parsed.runs.allSatisfy { ($0.inlinePresentationIntent ?? []).isEmpty })
+        }
+    }
+
     func testEmphasisBecomesItalicWithoutAsterisks() {
         let rendered = render("Your *ka* endures.")
         XCTAssertEqual(rendered.string, "Your ka endures.")

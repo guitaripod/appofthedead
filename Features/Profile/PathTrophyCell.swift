@@ -6,7 +6,7 @@ final class PathTrophyCell: UICollectionViewCell {
     private let containerView = UIView()
     private let iconImageView = UIImageView()
     private let nameLabel = UILabel()
-    private let progressView = UIProgressView(progressViewStyle: .default)
+    private let progressView = ThinProgressBar(track: UIColor.Papyrus.aged.withAlphaComponent(0.3))
     private let statusBadge = UIImageView()
 
     override init(frame: CGRect) {
@@ -46,9 +46,6 @@ final class PathTrophyCell: UICollectionViewCell {
         nameLabel.adjustsFontSizeToFitWidth = true
         nameLabel.minimumScaleFactor = 0.5
 
-        progressView.layer.cornerRadius = 3
-        progressView.clipsToBounds = true
-        progressView.trackTintColor = UIColor.Papyrus.aged.withAlphaComponent(0.3)
         progressView.heightAnchor.constraint(equalToConstant: 6).isActive = true
 
         let stack = UIStackView(arrangedSubviews: [iconImageView, nameLabel, progressView])
@@ -93,8 +90,8 @@ final class PathTrophyCell: UICollectionViewCell {
         iconImageView.image = IconProvider.emblem(item.iconName)
         iconImageView.tintColor = color
         nameLabel.text = item.name
-        progressView.progress = item.progressFraction
-        progressView.progressTintColor = color
+        progressView.progress = CGFloat(item.progressFraction)
+        progressView.fillColor = color
 
         switch item.status {
         case .mastered:
@@ -118,13 +115,9 @@ final class PathTrophyCell: UICollectionViewCell {
         accessibilityHint = String(localized: "Double tap for details")
     }
 
-    override func prepareForReuse() {
-        super.prepareForReuse()
-        iconImageView.image = nil
-        nameLabel.text = nil
-        progressView.progress = 0
-        statusBadge.isHidden = true
-        statusBadge.image = nil
-        containerView.layer.borderColor = UIColor.Papyrus.aged.cgColor
+    override func layoutSubviews() {
+        super.layoutSubviews()
+        containerView.layer.shadowPath = UIBezierPath(
+            roundedRect: contentView.bounds, cornerRadius: PapyrusDesignSystem.CornerRadius.medium).cgPath
     }
 }

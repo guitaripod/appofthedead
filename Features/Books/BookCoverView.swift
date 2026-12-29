@@ -6,7 +6,7 @@ import UIKit
 /// and kept, with a lock at its corner while the book is not open to this person.
 final class BookCoverView: UIView {
     private let picture = UIImageView()
-    private let lock = UIView()
+    private var lock: UIImageView?
     private var shownId: String?
     private var drawing: Task<Void, Never>?
 
@@ -31,28 +31,7 @@ final class BookCoverView: UIView {
         layer.shadowOpacity = 0.55
         layer.shadowRadius = 9
         layer.shadowOffset = CGSize(width: 0, height: 6)
-        let symbol = UIImageView(image: UIImage(
-            systemName: "lock.fill", withConfiguration: UIImage.SymbolConfiguration(pointSize: 11, weight: .bold)))
-        symbol.tintColor = PapyrusDesignSystem.Colors.Core.parchment
-        lock.backgroundColor = UIColor.black.withAlphaComponent(0.6)
-        lock.layer.cornerRadius = 12
-        for view in [picture, lock, symbol] as [UIView] { view.translatesAutoresizingMaskIntoConstraints = false }
         addSubview(picture)
-        addSubview(lock)
-        lock.addSubview(symbol)
-        NSLayoutConstraint.activate([
-            picture.topAnchor.constraint(equalTo: topAnchor),
-            picture.bottomAnchor.constraint(equalTo: bottomAnchor),
-            picture.leadingAnchor.constraint(equalTo: leadingAnchor),
-            picture.trailingAnchor.constraint(equalTo: trailingAnchor),
-            lock.topAnchor.constraint(equalTo: topAnchor, constant: 6),
-            lock.trailingAnchor.constraint(equalTo: trailingAnchor, constant: -6),
-            lock.widthAnchor.constraint(equalToConstant: 24),
-            lock.heightAnchor.constraint(equalToConstant: 24),
-            symbol.centerXAnchor.constraint(equalTo: lock.centerXAnchor),
-            symbol.centerYAnchor.constraint(equalTo: lock.centerYAnchor),
-            heightAnchor.constraint(equalTo: widthAnchor, multiplier: Self.aspect),
-        ])
     }
 
     @available(*, unavailable)
@@ -60,11 +39,14 @@ final class BookCoverView: UIView {
 
     override func layoutSubviews() {
         super.layoutSubviews()
+        picture.frame = bounds
+        let isMirrored = effectiveUserInterfaceLayoutDirection == .rightToLeft
+        lock?.frame = CGRect(x: isMirrored ? 6 : bounds.width - 30, y: 6, width: 24, height: 24)
         layer.shadowPath = UIBezierPath(roundedRect: bounds, cornerRadius: 6).cgPath
     }
 
     func show(_ tradition: BeliefSystem?, isUnlocked: Bool) {
-        lock.isHidden = isUnlocked
+        showLock(!isUnlocked)
         picture.alpha = isUnlocked ? 1 : 0.5
         guard tradition?.id != shownId || picture.image == nil else { return }
         shownId = tradition?.id
@@ -86,6 +68,19 @@ final class BookCoverView: UIView {
             guard !Task.isCancelled, let self, shownId == tradition.id else { return }
             picture.image = cover
         }
+    }
+
+    private func showLock(_ isLocked: Bool) {
+        lock?.isHidden = !isLocked
+        guard isLocked, lock == nil else { return }
+        let mark = UIImageView(image: UIImage(
+            systemName: "lock.fill", withConfiguration: UIImage.SymbolConfiguration(pointSize: 11, weight: .bold)))
+        mark.tintColor = PapyrusDesignSystem.Colors.Core.parchment
+        mark.contentMode = .center
+        mark.backgroundColor = UIColor.black.withAlphaComponent(0.6)
+        mark.layer.cornerRadius = 12
+        addSubview(mark)
+        lock = mark
     }
 
     @concurrent

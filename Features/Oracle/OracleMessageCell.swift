@@ -5,10 +5,19 @@ import UIKit
 /// answer under its name, the app's own notices and care in quieter cards. A reply still being written shows three
 /// breathing dots until its first words arrive.
 final class OracleMessageCell: UITableViewCell {
-    static let reuseIdentifier = "OracleMessageCell"
+    /// Questions and answers stand on opposite sides, so each keeps cells of its own and none is laid out twice.
+    static let questionIdentifier = "OracleQuestionCell"
+    static let answerIdentifier = "OracleAnswerCell"
     static let columnWidth: CGFloat = 720
     static let answerWidth: CGFloat = 600
     static let questionWidth: CGFloat = 480
+
+    /// The answers read so far as they are drawn, so scrolling back over a conversation parses nothing again.
+    private static let formattedAnswers: NSCache<NSString, NSAttributedString> = {
+        let cache = NSCache<NSString, NSAttributedString>()
+        cache.countLimit = 120
+        return cache
+    }()
 
     enum Role {
         case question
@@ -33,6 +42,7 @@ final class OracleMessageCell: UITableViewCell {
     private let retryButton = UIButton(type: .system)
     private var sideConstraints: [NSLayoutConstraint] = []
     private var widthConstraint: NSLayoutConstraint?
+    private var standsAsQuestion: Bool?
 
     override init(style: UITableViewCell.CellStyle, reuseIdentifier: String?) {
         super.init(style: style, reuseIdentifier: reuseIdentifier)
@@ -52,7 +62,6 @@ final class OracleMessageCell: UITableViewCell {
         super.prepareForReuse()
         onRetry = nil
         writingIndicator.stop()
-        bodyLabel.attributedText = nil
     }
 
     func configure(text: String, role: Role, isWriting: Bool) {
@@ -105,7 +114,11 @@ final class OracleMessageCell: UITableViewCell {
     private static func attributedText(_ text: String, for role: Role) -> NSAttributedString {
         switch role {
         case .answer:
-            return answerText(text)
+            let key = "\(bodyFont.pointSize) \(text)" as NSString
+            if let ready = formattedAnswers.object(forKey: key) { return ready }
+            let formatted = answerText(text)
+            formattedAnswers.setObject(formatted, forKey: key)
+            return formatted
         case .question, .care:
             return NSAttributedString(string: text, attributes: [
                 .font: bodyFont,
@@ -205,8 +218,6 @@ final class OracleMessageCell: UITableViewCell {
 
     /// Questions hug the trailing edge of the column, everything else the leading edge, each within its own width.
     private func applyLayout(for role: Role) {
-        NSLayoutConstraint.deactivate(sideConstraints)
-        widthConstraint?.isActive = false
         let isQuestion: Bool
         let maximumWidth: CGFloat
         switch role {
@@ -217,6 +228,10 @@ final class OracleMessageCell: UITableViewCell {
             isQuestion = false
             maximumWidth = Self.answerWidth
         }
+        guard isQuestion != standsAsQuestion else { return }
+        standsAsQuestion = isQuestion
+        NSLayoutConstraint.deactivate(sideConstraints)
+        widthConstraint?.isActive = false
         if isQuestion {
             sideConstraints = [
                 stack.trailingAnchor.constraint(equalTo: column.trailingAnchor),

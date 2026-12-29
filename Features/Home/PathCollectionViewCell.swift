@@ -1,5 +1,8 @@
 import MidgarUI
 import UIKit
+
+/// A tradition on Home's grid: its mark, its name and how far it is walked. It places its few views itself and builds a
+/// badge only once a path wears one, since a row of these is made within a single frame of the first scroll.
 final class PathCollectionViewCell: UICollectionViewCell {
     /// The height every card of a row stands at: the picture and the bar as they are, the words at the text size now set.
     static func height(isTablet: Bool, traits: UITraitCollection) -> CGFloat {
@@ -8,246 +11,184 @@ final class PathCollectionViewCell: UICollectionViewCell {
     }
 
     private static let fixedHeight: CGFloat = 116
-    private lazy var containerView: UIView = {
-        let view = UIView()
-        view.translatesAutoresizingMaskIntoConstraints = false
-        view.layer.cornerRadius = PapyrusDesignSystem.CornerRadius.large
-        view.layer.cornerCurve = .continuous
-        view.layer.borderWidth = 1
-        view.layer.borderColor = UIColor.white.withAlphaComponent(0.08).cgColor
-        return view
-    }()
-    private lazy var iconWell: UIView = {
-        let view = UIView()
-        view.translatesAutoresizingMaskIntoConstraints = false
-        view.layer.cornerRadius = 30
-        view.widthAnchor.constraint(equalToConstant: 60).isActive = true
-        view.heightAnchor.constraint(equalToConstant: 60).isActive = true
-        return view
-    }()
-    private lazy var iconImageView: UIImageView = {
-        let imageView = UIImageView()
-        imageView.contentMode = .scaleAspectFit
-        imageView.tintColor = UIColor.Papyrus.primaryText
-        imageView.translatesAutoresizingMaskIntoConstraints = false
-        imageView.heightAnchor.constraint(equalToConstant: 30).isActive = true
-        imageView.widthAnchor.constraint(equalToConstant: 30).isActive = true
-        return imageView
-    }()
-    private lazy var nameLabel: UILabel = {
-        let label = UILabel()
-        label.font = PapyrusDesignSystem.Typography.serif(16, weight: .semibold)
-        label.adjustsFontForContentSizeCategory = true
-        label.textAlignment = .center
-        label.numberOfLines = 2
-        label.adjustsFontSizeToFitWidth = true
-        label.minimumScaleFactor = 0.75
-        label.lineBreakMode = .byTruncatingTail
-        label.setContentCompressionResistancePriority(.required, for: .vertical)
-        label.setContentHuggingPriority(.defaultHigh, for: .vertical)
-        return label
-    }()
-    private lazy var progressView: UIProgressView = {
-        let view = UIProgressView(progressViewStyle: .default)
-        view.layer.cornerRadius = 4
-        view.clipsToBounds = true
-        view.trackTintColor = UIColor.Papyrus.aged.withAlphaComponent(0.3)
-        view.heightAnchor.constraint(equalToConstant: 6).isActive = true
-        return view
-    }()
-    private lazy var xpLabel: UILabel = {
-        let label = UILabel()
-        label.font = PapyrusDesignSystem.Typography.rounded(12, weight: .medium, textStyle: .caption1)
-        label.adjustsFontForContentSizeCategory = true
-        label.textAlignment = .center
-        label.textColor = UIColor.Papyrus.secondaryText
-        label.setContentCompressionResistancePriority(.required, for: .vertical)
-        label.setContentHuggingPriority(.required, for: .vertical)
-        return label
-    }()
-    private lazy var statusBadge: UIView = {
-        let view = UIView()
-        view.translatesAutoresizingMaskIntoConstraints = false
-        view.layer.cornerRadius = 12
-        view.backgroundColor = UIColor.systemGreen
-        view.isHidden = true
-        return view
-    }()
-    private lazy var statusIcon: UIImageView = {
-        let imageView = UIImageView()
-        imageView.translatesAutoresizingMaskIntoConstraints = false
-        imageView.contentMode = .scaleAspectFit
-        imageView.tintColor = PapyrusDesignSystem.Colors.Core.ink
-        return imageView
-    }()
-    private lazy var contentStackView: UIStackView = {
-        let stack = UIStackView(arrangedSubviews: [iconWell, nameLabel, progressView, xpLabel])
-        stack.translatesAutoresizingMaskIntoConstraints = false
-        stack.axis = .vertical
-        stack.alignment = .center
-        stack.distribution = .fill
-        stack.spacing = 8
-        stack.setCustomSpacing(10, after: nameLabel)
-        stack.setCustomSpacing(4, after: progressView)
-        return stack
-    }()
-    private lazy var lockOverlay: UIView = {
-        let view = UIView()
-        view.translatesAutoresizingMaskIntoConstraints = false
-        view.backgroundColor = PapyrusDesignSystem.Colors.Core.surfaceRaised
-        view.layer.cornerRadius = 13
-        view.isHidden = true
-        return view
-    }()
-    private lazy var lockIconImageView: UIImageView = {
-        let imageView = UIImageView()
-        imageView.translatesAutoresizingMaskIntoConstraints = false
-        imageView.image = UIImage(systemName: "lock.fill")
-        imageView.tintColor = PapyrusDesignSystem.Colors.Dynamic.secondaryText
-        imageView.contentMode = .scaleAspectFit
-        imageView.preferredSymbolConfiguration = UIImage.SymbolConfiguration(pointSize: 11, weight: .bold)
-        return imageView
-    }()
-    private lazy var mistakeBadge: UIView = {
-        let view = UIView()
-        view.translatesAutoresizingMaskIntoConstraints = false
-        view.backgroundColor = PapyrusDesignSystem.Colors.Core.tombRed
-        view.layer.cornerRadius = 10
-        view.isHidden = true
-        return view
-    }()
-    private lazy var mistakeCountLabel: UILabel = {
-        let label = UILabel()
-        label.translatesAutoresizingMaskIntoConstraints = false
-        label.font = PapyrusDesignSystem.Typography.rounded(12, weight: .bold, textStyle: .caption1)
-        label.adjustsFontForContentSizeCategory = true
-        label.textColor = .white
-        label.textAlignment = .center
-        return label
-    }()
+    private static let wellSide: CGFloat = 60
+    private static let iconSide: CGFloat = 30
+    private static let barHeight: CGFloat = 6
+
+    private let card = UIView()
+    private let iconWell = UIView()
+    private let iconImageView = UIImageView()
+    private let nameLabel = UILabel()
+    private let progressView = ThinProgressBar(track: PapyrusDesignSystem.Colors.Component.Progress.track)
+    private let xpLabel = UILabel()
+    private var lockBadge: PathBadgeView?
+    private var statusBadge: PathBadgeView?
+    private var mistakeBadge: PathBadgeView?
+
     override init(frame: CGRect) {
         super.init(frame: frame)
-        setupUI()
+        card.layer.cornerRadius = PapyrusDesignSystem.CornerRadius.large
+        card.layer.cornerCurve = .continuous
+        card.layer.borderWidth = 1
+        card.backgroundColor = PapyrusDesignSystem.Colors.Core.surface.withAlphaComponent(0.88)
+        card.midgarLiftsOnHover(cornerRadius: PapyrusDesignSystem.CornerRadius.large)
+        iconWell.layer.cornerRadius = Self.wellSide / 2
+        iconImageView.contentMode = .scaleAspectFit
+        nameLabel.font = PapyrusDesignSystem.Typography.serif(16, weight: .semibold)
+        nameLabel.numberOfLines = 2
+        nameLabel.lineBreakMode = .byTruncatingTail
+        nameLabel.adjustsFontSizeToFitWidth = true
+        nameLabel.minimumScaleFactor = 0.75
+        xpLabel.font = PapyrusDesignSystem.Typography.rounded(12, weight: .medium, textStyle: .caption1)
+        xpLabel.textColor = UIColor.Papyrus.secondaryText
+        for label in [nameLabel, xpLabel] {
+            label.adjustsFontForContentSizeCategory = true
+            label.textAlignment = .center
+        }
+        contentView.addSubview(card)
+        for view in [iconWell, nameLabel, progressView, xpLabel] { card.addSubview(view) }
+        iconWell.addSubview(iconImageView)
+        isAccessibilityElement = true
+        accessibilityTraits = .button
     }
-    required init?(coder: NSCoder) {
-        fatalError("init(coder:) has not been implemented")
-    }
+
+    @available(*, unavailable)
+    required init?(coder: NSCoder) { fatalError() }
 
     override var isHighlighted: Bool {
         didSet { contentView.midgarShowsPress(isHighlighted) }
     }
-    private func setupUI() {
-        contentView.addSubview(containerView)
-        containerView.midgarLiftsOnHover(cornerRadius: PapyrusDesignSystem.CornerRadius.large)
-        containerView.addSubview(contentStackView)
-        iconWell.addSubview(iconImageView)
-        containerView.addSubview(lockOverlay)
-        lockOverlay.addSubview(lockIconImageView)
-        containerView.addSubview(statusBadge)
-        statusBadge.addSubview(statusIcon)
-        containerView.addSubview(mistakeBadge)
-        mistakeBadge.addSubview(mistakeCountLabel)
-        NSLayoutConstraint.activate([
-            containerView.topAnchor.constraint(equalTo: contentView.topAnchor),
-            containerView.leadingAnchor.constraint(equalTo: contentView.leadingAnchor),
-            containerView.trailingAnchor.constraint(equalTo: contentView.trailingAnchor),
-            containerView.bottomAnchor.constraint(equalTo: contentView.bottomAnchor),
-            contentStackView.centerYAnchor.constraint(equalTo: containerView.centerYAnchor),
-            contentStackView.topAnchor.constraint(greaterThanOrEqualTo: containerView.topAnchor, constant: 12),
-            contentStackView.bottomAnchor.constraint(lessThanOrEqualTo: containerView.bottomAnchor, constant: -12),
-            contentStackView.leadingAnchor.constraint(equalTo: containerView.leadingAnchor),
-            contentStackView.trailingAnchor.constraint(equalTo: containerView.trailingAnchor),
-            progressView.leadingAnchor.constraint(equalTo: contentStackView.leadingAnchor, constant: 16),
-            progressView.trailingAnchor.constraint(equalTo: contentStackView.trailingAnchor, constant: -16),
-            nameLabel.leadingAnchor.constraint(equalTo: contentStackView.leadingAnchor, constant: 8),
-            nameLabel.trailingAnchor.constraint(equalTo: contentStackView.trailingAnchor, constant: -8),
-            iconImageView.centerXAnchor.constraint(equalTo: iconWell.centerXAnchor),
-            iconImageView.centerYAnchor.constraint(equalTo: iconWell.centerYAnchor),
-            lockOverlay.topAnchor.constraint(equalTo: containerView.topAnchor, constant: 10),
-            lockOverlay.trailingAnchor.constraint(equalTo: containerView.trailingAnchor, constant: -10),
-            lockOverlay.widthAnchor.constraint(equalToConstant: 26),
-            lockOverlay.heightAnchor.constraint(equalToConstant: 26),
-            lockIconImageView.centerXAnchor.constraint(equalTo: lockOverlay.centerXAnchor),
-            lockIconImageView.centerYAnchor.constraint(equalTo: lockOverlay.centerYAnchor),
-            statusBadge.topAnchor.constraint(equalTo: containerView.topAnchor, constant: 8),
-            statusBadge.trailingAnchor.constraint(equalTo: containerView.trailingAnchor, constant: -8),
-            statusBadge.widthAnchor.constraint(equalToConstant: 24),
-            statusBadge.heightAnchor.constraint(equalToConstant: 24),
-            statusIcon.centerXAnchor.constraint(equalTo: statusBadge.centerXAnchor),
-            statusIcon.centerYAnchor.constraint(equalTo: statusBadge.centerYAnchor),
-            statusIcon.widthAnchor.constraint(equalToConstant: 16),
-            statusIcon.heightAnchor.constraint(equalToConstant: 16),
-            mistakeBadge.topAnchor.constraint(equalTo: containerView.topAnchor, constant: 8),
-            mistakeBadge.leadingAnchor.constraint(equalTo: containerView.leadingAnchor, constant: 8),
-            mistakeBadge.widthAnchor.constraint(greaterThanOrEqualToConstant: 20),
-            mistakeBadge.heightAnchor.constraint(equalToConstant: 20),
-            mistakeCountLabel.centerXAnchor.constraint(equalTo: mistakeBadge.centerXAnchor),
-            mistakeCountLabel.centerYAnchor.constraint(equalTo: mistakeBadge.centerYAnchor),
-            mistakeCountLabel.leadingAnchor.constraint(greaterThanOrEqualTo: mistakeBadge.leadingAnchor, constant: 4),
-            mistakeCountLabel.trailingAnchor.constraint(lessThanOrEqualTo: mistakeBadge.trailingAnchor, constant: -4)
-        ])
+
+    override func layoutSubviews() {
+        super.layoutSubviews()
+        card.frame = contentView.bounds
+        let size = card.bounds.size
+        let words = CGSize(width: size.width - 16, height: .greatestFiniteMagnitude)
+        let numbers = xpLabel.sizeThatFits(words).height
+        let fixed = Self.wellSide + 8 + 10 + Self.barHeight + 4 + numbers
+        let name = min(nameLabel.sizeThatFits(words).height, max(nameLabel.font.lineHeight, size.height - 16 - fixed)).rounded(.up)
+        var y = max(8, ((size.height - fixed - name) / 2).rounded())
+        iconWell.frame = CGRect(x: ((size.width - Self.wellSide) / 2).rounded(), y: y, width: Self.wellSide, height: Self.wellSide)
+        iconImageView.frame = iconWell.bounds.insetBy(dx: (Self.wellSide - Self.iconSide) / 2, dy: (Self.wellSide - Self.iconSide) / 2)
+        y += Self.wellSide + 8
+        nameLabel.frame = CGRect(x: 8, y: y, width: words.width, height: name)
+        y += name + 10
+        progressView.frame = CGRect(x: 16, y: y, width: size.width - 32, height: Self.barHeight)
+        y += Self.barHeight + 4
+        xpLabel.frame = CGRect(x: 8, y: y, width: words.width, height: numbers)
+        placeBadges(in: size)
     }
+
+    /// What the path is stands at the trailing corner, what it asks for at the leading one.
+    private func placeBadges(in size: CGSize) {
+        let isMirrored = effectiveUserInterfaceLayoutDirection == .rightToLeft
+        let place = { (badge: PathBadgeView?, side: CGFloat, inset: CGFloat, isTrailing: Bool) in
+            guard let badge else { return }
+            let width = max(side, badge.contentWidth)
+            let x = isTrailing != isMirrored ? size.width - inset - width : inset
+            badge.frame = CGRect(x: x, y: inset, width: width, height: side)
+        }
+        place(lockBadge, 26, 10, true)
+        place(statusBadge, 24, 8, true)
+        place(mistakeBadge, 20, 8, false)
+    }
+
     func configure(with item: PathItem) {
         iconImageView.image = IconProvider.emblem(item.icon, pointSize: 28)
-        nameLabel.text = item.name
-        containerView.backgroundColor = PapyrusDesignSystem.Colors.Core.surface.withAlphaComponent(0.88)
+        iconImageView.tintColor = item.color
+        iconImageView.alpha = item.isUnlocked ? 1 : 0.55
         iconWell.backgroundColor = item.color.withAlphaComponent(item.isUnlocked ? 0.16 : 0.08)
-        progressView.trackTintColor = PapyrusDesignSystem.Colors.Component.Progress.track
-        if item.isUnlocked {
-            containerView.layer.borderColor = item.color.withAlphaComponent(0.35).cgColor
-            nameLabel.textColor = PapyrusDesignSystem.Colors.Dynamic.primaryText
-            progressView.progressTintColor = item.color
-            iconImageView.tintColor = item.color
-            iconImageView.alpha = 1
-        } else {
-            containerView.layer.borderColor = UIColor.white.withAlphaComponent(0.08).cgColor
-            nameLabel.textColor = PapyrusDesignSystem.Colors.Dynamic.secondaryText
-            progressView.progressTintColor = item.color.withAlphaComponent(0.5)
-            iconImageView.tintColor = item.color
-            iconImageView.alpha = 0.55
-        }
-        isAccessibilityElement = true
-        accessibilityTraits = .button
+        card.layer.borderColor = (item.isUnlocked ? item.color.withAlphaComponent(0.35) : UIColor.white.withAlphaComponent(0.08)).cgColor
+        nameLabel.text = item.name
+        nameLabel.textColor = item.isUnlocked ? PapyrusDesignSystem.Colors.Dynamic.primaryText : PapyrusDesignSystem.Colors.Dynamic.secondaryText
+        progressView.fillColor = item.isUnlocked ? item.color : item.color.withAlphaComponent(0.5)
+        progressView.progress = CGFloat(item.progress)
+        xpLabel.text = String(localized: "\(item.currentXP) / \(item.totalXP) XP")
         accessibilityLabel = item.isUnlocked
             ? String(localized: "\(item.name), \(item.currentXP) of \(item.totalXP) XP")
             : String(localized: "\(item.name), locked")
-        progressView.progress = item.progress
-        xpLabel.text = String(localized: "\(item.currentXP) / \(item.totalXP) XP")
-        lockOverlay.isHidden = item.isUnlocked
-        switch item.status {
-        case .completed:
-            statusBadge.isHidden = false
-            statusBadge.backgroundColor = item.color
-            statusIcon.image = UIImage(systemName: "checkmark")
-        case .mastered:
-            statusBadge.isHidden = false
-            statusBadge.backgroundColor = PapyrusDesignSystem.Colors.Core.goldLeaf
-            statusIcon.image = UIImage(systemName: "crown.fill")
-        default:
-            statusBadge.isHidden = true
-        }
-        if item.mistakeCount > 0 && item.isUnlocked {
-            mistakeBadge.isHidden = false
-            mistakeCountLabel.text = "\(item.mistakeCount)"
-        } else {
-            mistakeBadge.isHidden = true
-        }
+        showLock(!item.isUnlocked)
+        showStatus(of: item)
+        showMistakes(item.isUnlocked ? item.mistakeCount : 0)
+        setNeedsLayout()
     }
-    override func prepareForReuse() {
-        super.prepareForReuse()
-        iconImageView.image = nil
-        iconImageView.tintColor = UIColor.Papyrus.primaryText
-        nameLabel.text = nil
-        nameLabel.textColor = UIColor.Papyrus.primaryText
-        progressView.progress = 0
-        progressView.progressTintColor = UIColor.Papyrus.hieroglyphBlue
-        xpLabel.text = nil
-        lockOverlay.isHidden = true
-        statusBadge.isHidden = true
-        statusIcon.image = nil
-        containerView.layer.borderColor = UIColor.white.withAlphaComponent(0.08).cgColor
-        iconImageView.alpha = 1
-        mistakeBadge.isHidden = true
-        mistakeCountLabel.text = nil
+
+    private func showLock(_ isLocked: Bool) {
+        lockBadge?.isHidden = !isLocked
+        guard isLocked, lockBadge == nil else { return }
+        let badge = PathBadgeView(ground: PapyrusDesignSystem.Colors.Core.surfaceRaised)
+        badge.showSymbol("lock.fill", pointSize: 11, tint: PapyrusDesignSystem.Colors.Dynamic.secondaryText)
+        card.addSubview(badge)
+        lockBadge = badge
+    }
+
+    private func showStatus(of item: PathItem) {
+        let symbol: String?
+        switch item.status {
+        case .completed: symbol = "checkmark"
+        case .mastered: symbol = "crown.fill"
+        default: symbol = nil
+        }
+        statusBadge?.isHidden = symbol == nil
+        guard let symbol else { return }
+        let badge = statusBadge ?? PathBadgeView(ground: item.color)
+        badge.backgroundColor = item.status == .mastered ? PapyrusDesignSystem.Colors.Core.goldLeaf : item.color
+        badge.showSymbol(symbol, pointSize: 12, tint: PapyrusDesignSystem.Colors.Core.ink)
+        guard statusBadge == nil else { return }
+        card.addSubview(badge)
+        statusBadge = badge
+    }
+
+    private func showMistakes(_ count: Int) {
+        mistakeBadge?.isHidden = count == 0
+        guard count > 0 else { return }
+        let badge = mistakeBadge ?? PathBadgeView(ground: PapyrusDesignSystem.Colors.Core.tombRed)
+        badge.showText("\(count)")
+        guard mistakeBadge == nil else { return }
+        card.addSubview(badge)
+        mistakeBadge = badge
+    }
+}
+
+/// A small round badge at a card's corner, with a symbol or a number in it.
+final class PathBadgeView: UIView {
+    private let symbol = UIImageView()
+    private var label: UILabel?
+
+    init(ground: UIColor) {
+        super.init(frame: .zero)
+        backgroundColor = ground
+        symbol.contentMode = .center
+        addSubview(symbol)
+    }
+
+    @available(*, unavailable)
+    required init?(coder: NSCoder) { fatalError() }
+
+    /// The width its number needs, nothing for a symbol.
+    var contentWidth: CGFloat { label.map { ($0.intrinsicContentSize.width + 8).rounded(.up) } ?? 0 }
+
+    func showSymbol(_ name: String, pointSize: CGFloat, tint: UIColor) {
+        symbol.image = UIImage(systemName: name, withConfiguration: UIImage.SymbolConfiguration(pointSize: pointSize, weight: .bold))
+        symbol.tintColor = tint
+    }
+
+    func showText(_ text: String) {
+        let label = self.label ?? UILabel()
+        label.text = text
+        guard self.label == nil else { return }
+        label.font = PapyrusDesignSystem.Typography.rounded(12, weight: .bold, textStyle: .caption1)
+        label.adjustsFontForContentSizeCategory = true
+        label.textColor = .white
+        label.textAlignment = .center
+        addSubview(label)
+        self.label = label
+    }
+
+    override func layoutSubviews() {
+        super.layoutSubviews()
+        layer.cornerRadius = bounds.height / 2
+        symbol.frame = bounds
+        label?.frame = bounds
     }
 }

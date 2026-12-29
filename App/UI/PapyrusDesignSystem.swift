@@ -146,9 +146,7 @@ enum PapyrusDesignSystem {
 
         /// New York at `size`, scaled with Dynamic Type through `textStyle`.
         static func serif(_ size: CGFloat, weight: UIFont.Weight = .semibold, textStyle: UIFont.TextStyle = .title2) -> UIFont {
-            let base = UIFont.systemFont(ofSize: size, weight: weight)
-            let descriptor = base.fontDescriptor.withDesign(.serif) ?? base.fontDescriptor
-            return scaled(UIFont(descriptor: descriptor, size: size), textStyle: textStyle, size: size)
+            scaled(face(size, weight: weight, design: .serif), textStyle: textStyle, size: size)
         }
 
         /// New York for a navigation bar's title: like the system's own it keeps its size, since the bar does.
@@ -164,9 +162,25 @@ enum PapyrusDesignSystem {
 
         /// SF Rounded, for numbers and counters.
         static func rounded(_ size: CGFloat, weight: UIFont.Weight = .bold, textStyle: UIFont.TextStyle = .headline) -> UIFont {
+            scaled(face(size, weight: weight, design: .rounded), textStyle: textStyle, size: size)
+        }
+
+        private struct Face: Hashable {
+            let size: CGFloat
+            let weight: CGFloat
+            let design: UIFontDescriptor.SystemDesign
+        }
+
+        private static var faces: [Face: UIFont] = [:]
+
+        /// The system's face in `design` at its plain size, looked up once: a cell asks for the same few over and over.
+        private static func face(_ size: CGFloat, weight: UIFont.Weight, design: UIFontDescriptor.SystemDesign) -> UIFont {
+            let key = Face(size: size, weight: weight.rawValue, design: design)
+            if let known = faces[key] { return known }
             let base = UIFont.systemFont(ofSize: size, weight: weight)
-            let descriptor = base.fontDescriptor.withDesign(.rounded) ?? base.fontDescriptor
-            return scaled(UIFont(descriptor: descriptor, size: size), textStyle: textStyle, size: size)
+            let font = UIFont(descriptor: base.fontDescriptor.withDesign(design) ?? base.fontDescriptor, size: size)
+            faces[key] = font
+            return font
         }
 
         private static func scaled(_ font: UIFont, textStyle: UIFont.TextStyle, size: CGFloat) -> UIFont {

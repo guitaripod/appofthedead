@@ -6,7 +6,7 @@ final class AchievementBadgeCell: UICollectionViewCell {
     private let containerView = UIView()
     private let iconImageView = UIImageView()
     private let titleLabel = UILabel()
-    private let progressView = UIProgressView()
+    private let progressView = ThinProgressBar(track: UIColor.Papyrus.aged.withAlphaComponent(0.3))
     private let overlayView = UIView()
     
     override init(frame: CGRect) {
@@ -52,10 +52,7 @@ final class AchievementBadgeCell: UICollectionViewCell {
         containerView.addSubview(titleLabel)
         
         
-        progressView.progressTintColor = UIColor.Papyrus.hieroglyphBlue
-        progressView.trackTintColor = UIColor.Papyrus.aged.withAlphaComponent(0.3)
-        progressView.layer.cornerRadius = 2
-        progressView.clipsToBounds = true
+        progressView.fillColor = UIColor.Papyrus.hieroglyphBlue
         progressView.translatesAutoresizingMaskIntoConstraints = false
         containerView.addSubview(progressView)
         
@@ -96,29 +93,29 @@ final class AchievementBadgeCell: UICollectionViewCell {
     
     func configure(with achievement: Achievement, userAchievement: UserAchievement) {
         titleLabel.text = achievement.name
-        progressView.progress = Float(userAchievement.progress)
+        progressView.progress = CGFloat(userAchievement.progress)
 
         iconImageView.image = UIImage(systemName: achievement.icon)
         
         
+        containerView.layer.borderWidth = userAchievement.isCompleted ? 2.5 : 2
+        containerView.layer.shadowColor = (userAchievement.isCompleted ? UIColor.Papyrus.gold : .black).cgColor
+        containerView.layer.shadowOpacity = userAchievement.isCompleted ? 0.3 : 0.1
         if userAchievement.isCompleted {
             
             containerView.layer.borderColor = UIColor.Papyrus.gold.cgColor
-            containerView.layer.borderWidth = 2.5
             iconImageView.tintColor = UIColor.Papyrus.gold
-            progressView.progressTintColor = UIColor.Papyrus.gold
+            progressView.fillColor = UIColor.Papyrus.gold
             titleLabel.textColor = UIColor.Papyrus.primaryText
             overlayView.isHidden = true
             
             
             containerView.backgroundColor = UIColor.Papyrus.gold.withAlphaComponent(0.15)
-            containerView.layer.shadowColor = UIColor.Papyrus.gold.cgColor
-            containerView.layer.shadowOpacity = 0.3
         } else if userAchievement.progress > 0 {
             
             containerView.layer.borderColor = UIColor.Papyrus.hieroglyphBlue.cgColor
             iconImageView.tintColor = UIColor.Papyrus.hieroglyphBlue
-            progressView.progressTintColor = UIColor.Papyrus.hieroglyphBlue
+            progressView.fillColor = UIColor.Papyrus.hieroglyphBlue
             titleLabel.textColor = UIColor.Papyrus.primaryText
             overlayView.isHidden = true
             containerView.backgroundColor = UIColor.Papyrus.cardBackground
@@ -126,22 +123,15 @@ final class AchievementBadgeCell: UICollectionViewCell {
             
             containerView.layer.borderColor = UIColor.Papyrus.aged.cgColor
             iconImageView.tintColor = UIColor.Papyrus.tertiaryText
-            progressView.progressTintColor = UIColor.Papyrus.aged
+            progressView.fillColor = UIColor.Papyrus.aged
             titleLabel.textColor = UIColor.Papyrus.tertiaryText
             overlayView.isHidden = false
             containerView.backgroundColor = UIColor.Papyrus.cardBackground
         }
     }
     
-    override func prepareForReuse() {
-        super.prepareForReuse()
-        iconImageView.image = nil
-        titleLabel.text = nil
-        progressView.progress = 0
-        overlayView.isHidden = true
-        containerView.layer.borderColor = UIColor.Papyrus.aged.cgColor
-        containerView.backgroundColor = UIColor.Papyrus.cardBackground
-        containerView.layer.shadowColor = UIColor.black.cgColor
-        containerView.layer.shadowOpacity = 0.1
+    override func layoutSubviews() {
+        super.layoutSubviews()
+        containerView.layer.shadowPath = UIBezierPath(roundedRect: contentView.bounds, cornerRadius: 16).cgPath
     }
 }

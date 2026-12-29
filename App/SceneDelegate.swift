@@ -342,6 +342,7 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     
     func sceneWillEnterForeground(_ scene: UIScene) {
         MidgarLog.info("Scene will enter foreground", category: .ui)
+        Task(priority: .utility) { await IconProvider.warm() }
         GameCenterManager.shared.synchronize()
         AotdMidgar.shared.refreshModelRegion()
     }

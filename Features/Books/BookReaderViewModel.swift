@@ -22,6 +22,8 @@ final class BookReaderViewModel {
     
     var onContentUpdate: (() -> Void)?
     var onProgressUpdate: (() -> Void)?
+    /// The length of the chapter being read, counted once rather than on every step of a scroll.
+    private var measuredChapter: (id: String, length: Int)?
     var onPreferencesUpdate: (() -> Void)?
     
     
@@ -341,10 +343,11 @@ final class BookReaderViewModel {
     private func updateCurrentPosition() {
         
         
-        if let content = currentChapter?.content {
-            let position = Int(Double(content.count) * preferences.scrollPosition)
-            bookProgress.currentPosition = position
+        guard let currentChapter else { return }
+        if measuredChapter?.id != currentChapter.id {
+            measuredChapter = (currentChapter.id, currentChapter.content.count)
         }
+        bookProgress.currentPosition = Int(Double(measuredChapter?.length ?? 0) * preferences.scrollPosition)
     }
     
     private func savePreferences() {
