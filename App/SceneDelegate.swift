@@ -377,6 +377,8 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         )
         if DemoWalk.isRequested {
             DemoWalk.start(context: context)
+        } else if DemoScroll.isRequested {
+            DemoScroll.start(context: context)
         } else {
             DemoWorld.present(context)
         }

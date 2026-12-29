@@ -36,7 +36,8 @@ enum DemoOracle {
     static func conversation(for deities: [OracleViewModel.Deity]) -> Conversation? {
         guard DemoWorld.isActive else { return nil }
         let id = requestedDeityId ?? "odin"
-        guard let deity = deities.first(where: { $0.id == id }), let script = scripts[id] else { return nil }
+        guard let deity = deities.first(where: { $0.id == id }), let short = scripts[id] else { return nil }
+        let script = DemoScroll.isRequested ? Array(repeating: short, count: 8).flatMap { $0 } : short
         let start = Date().addingTimeInterval(-Double(script.count) * 60)
         let messages = script.enumerated().map { offset, line in
             OracleViewModel.ChatMessage(

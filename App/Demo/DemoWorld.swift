@@ -46,7 +46,7 @@ enum DemoWorld {
         environment["AOTD_DEMO_AFTER"].flatMap(TimeInterval.init) ?? 0.6
     }
 
-    private static func open(_ route: String, in context: DemoContext) {
+    static func open(_ route: String, in context: DemoContext) {
         let root = context.root
         let tabs: [String: Int] = ["profile": 1, "oracle": 2, "library": 3, "settings": 4]
         if let reason = paywallReason(for: route) {
