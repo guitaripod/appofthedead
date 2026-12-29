@@ -16,6 +16,7 @@ final class PathMapViewController: UIViewController {
     private let stack = UIStackView()
     private let summaryLabel = UILabel()
     private lazy var canvas = PathMapCanvasView(accent: accent)
+    private let barTitle = UILabel()
     private var hasScrolledToFocus = false
 
     private var accent: UIColor {
@@ -42,6 +43,11 @@ final class PathMapViewController: UIViewController {
         let close = UIBarButtonItem(title: String(localized: "Close"), image: UIImage(systemName: "xmark"), target: self, action: #selector(closeTapped))
         close.tintColor = PapyrusDesignSystem.Colors.Dynamic.secondaryText
         navigationItem.leftBarButtonItem = close
+        barTitle.text = viewModel.beliefSystem.name
+        barTitle.font = PapyrusDesignSystem.Typography.barTitle
+        barTitle.textColor = PapyrusDesignSystem.Colors.Dynamic.primaryText
+        barTitle.alpha = 0
+        navigationItem.titleView = barTitle
         setupLayout()
         canvas.onSelectLesson = { [weak self] index in self?.selectLesson(index) }
         canvas.onSelectCrown = { [weak self] in self?.selectCrown() }
@@ -102,6 +108,8 @@ final class PathMapViewController: UIViewController {
         scrollView.translatesAutoresizingMaskIntoConstraints = false
         scrollView.showsVerticalScrollIndicator = false
         scrollView.contentInsetAdjustmentBehavior = .always
+        scrollView.delegate = self
+        if #available(iOS 26.0, *) { scrollView.topEdgeEffect.style = .soft }
         view.addSubview(scrollView)
         stack.axis = .vertical
         stack.spacing = 8
@@ -189,8 +197,16 @@ final class PathMapViewController: UIViewController {
     }
 }
 
-/// The winding path itself: a dashed trail through the lesson nodes, lit up to the next lesson, and the crown at the
-/// end.
+extension PathMapViewController: UIScrollViewDelegate {
+    /// Names the path in the bar as its heading scrolls away under it.
+    func scrollViewDidScroll(_ scrollView: UIScrollView) {
+        let heading = canvas.frame.minY + stack.frame.minY - scrollView.adjustedContentInset.top
+        barTitle.alpha = min(max((scrollView.contentOffset.y - heading) / 24 + 1, 0), 1)
+    }
+}
+
+/// The winding path itself: a dotted trail through the lesson nodes, lit up to the next lesson, and the crown at the
+/// end. Each stop's words stand beside it, on the side the trail leaves open.
 final class PathMapCanvasView: UIView {
     var onSelectLesson: ((Int) -> Void)?
     var onSelectCrown: (() -> Void)?
@@ -202,18 +218,19 @@ final class PathMapCanvasView: UIView {
     private var crownView: PathMapNodeView?
     private var nodes: [PathMapViewModel.Node] = []
     private var crown: PathMapViewModel.CrownState?
-    private let minimumSpacing: CGFloat = 148
-    private let topInset: CGFloat = 56
-    private var spacing: CGFloat = 148
+    private static let minimumSpacing: CGFloat = 128
+    private static let topInset: CGFloat = 56
+    private static let widestText: CGFloat = 260
+    private var spacing = minimumSpacing
 
     init(accent: UIColor) {
         self.accent = accent
         super.init(frame: .zero)
         translatesAutoresizingMaskIntoConstraints = false
-        trailLayer.strokeColor = UIColor.white.withAlphaComponent(0.14).cgColor
+        trailLayer.strokeColor = UIColor.white.withAlphaComponent(0.18).cgColor
         trailLayer.fillColor = UIColor.clear.cgColor
         trailLayer.lineWidth = 5
-        trailLayer.lineDashPattern = [2, 12]
+        trailLayer.lineDashPattern = [0.01, 13]
         trailLayer.lineCap = .round
         litTrailLayer.strokeColor = accent.withAlphaComponent(0.7).cgColor
         litTrailLayer.fillColor = UIColor.clear.cgColor
@@ -221,6 +238,9 @@ final class PathMapCanvasView: UIView {
         litTrailLayer.lineCap = .round
         layer.addSublayer(trailLayer)
         layer.addSublayer(litTrailLayer)
+        registerForTraitChanges([UITraitPreferredContentSizeCategory.self]) { (canvas: PathMapCanvasView, _: UITraitCollection) in
+            canvas.setNeedsLayout()
+        }
     }
 
     required init?(coder: NSCoder) {
@@ -228,7 +248,7 @@ final class PathMapCanvasView: UIView {
     }
 
     override var intrinsicContentSize: CGSize {
-        CGSize(width: UIView.noIntrinsicMetric, height: topInset + CGFloat(nodes.count) * spacing + 160)
+        CGSize(width: UIView.noIntrinsicMetric, height: Self.topInset + CGFloat(nodes.count) * spacing + Self.topInset)
     }
 
     func configure(nodes: [PathMapViewModel.Node], crown: PathMapViewModel.CrownState) {
@@ -253,47 +273,39 @@ final class PathMapCanvasView: UIView {
 
     override func layoutSubviews() {
         super.layoutSubviews()
-        sizeNodes()
-        let points = centers()
-        for (view, point) in zip(nodeViews + [crownView].compactMap { $0 }, points) {
-            view.center = CGPoint(x: point.x, y: point.y + view.labelOffset)
+        guard bounds.width > 0 else { return }
+        let stops = nodeViews + [crownView].compactMap(\.self)
+        let places = stops.indices.map(across)
+        fit(stops, at: places)
+        let points = places.enumerated().map { CGPoint(x: $1, y: Self.topInset + CGFloat($0) * spacing) }
+        for (view, point) in zip(stops, points) {
+            view.frame.origin = CGPoint(x: point.x - view.nodeCenter.x, y: point.y - view.nodeCenter.y)
         }
-        trailLayer.path = trail(through: points).cgPath
-        let litCount = (nodes.lastIndex { $0.state == .completed }.map { $0 + 2 }) ?? 1
-        litTrailLayer.path = trail(through: Array(points.prefix(max(1, min(litCount, points.count))))).cgPath
+        let done = nodes.lastIndex { $0.state == .completed }.map { $0 + 2 } ?? 1
+        trailLayer.path = trail(through: Array(points.dropFirst(max(done - 1, 0)))).cgPath
+        litTrailLayer.path = trail(through: Array(points.prefix(done))).cgPath
     }
 
-    /// Sizes every stop to the width this canvas can give a title and spaces the rows so two titles never touch, which
-    /// a fixed row height did as soon as a lesson name wrapped to three lines.
-    private func sizeNodes() {
-        let all = nodeViews + [crownView].compactMap { $0 }
-        guard !all.isEmpty else { return }
-        let width = labelWidth
-        var tallest: CGFloat = 0
-        for view in all {
-            view.labelWidth = width
-            view.sizeToFitNode()
-            tallest = max(tallest, view.bounds.height)
+    /// Gives every stop's words the room beside it and spaces the rows so the tallest of them never touch.
+    private func fit(_ stops: [PathMapNodeView], at places: [CGFloat]) {
+        let reach = PathMapNodeView.diameter / 2 + PathMapNodeView.gap
+        for (view, x) in zip(stops, places) {
+            let isLeading = x <= bounds.midX
+            let room = isLeading ? bounds.width - x - reach : x - reach
+            view.fit(textAfterNode: isLeading, width: min(room, Self.widestText))
         }
-        let wanted = max(minimumSpacing, tallest + 26)
-        if abs(wanted - spacing) > 0.5 {
-            spacing = wanted
-            invalidateIntrinsicContentSize()
-        }
+        let wanted = max(Self.minimumSpacing, (stops.map(\.bounds.height).max() ?? 0) + 34)
+        guard abs(wanted - spacing) > 0.5 else { return }
+        spacing = wanted
+        invalidateIntrinsicContentSize()
     }
 
-    /// How wide a lesson's title may be before it stops being readable beside the winding trail.
-    private var labelWidth: CGFloat {
-        let amplitude = min(bounds.width * 0.26, 130)
-        return min(max(bounds.width - amplitude * 2 - 12, 150), 300)
-    }
-
-    /// Node centres swinging left and right down the canvas.
-    private func centers() -> [CGPoint] {
-        let amplitude = min(bounds.width * 0.26, 130)
-        return (0...nodes.count).map { index in
-            CGPoint(x: bounds.midX + amplitude * CGFloat(sin(Double(index) * 0.95)), y: topInset + CGFloat(index) * spacing)
-        }
+    /// Where a stop stands across the canvas: swinging left and right down the path, or, at the text sizes whose words
+    /// need the whole width, all along its leading edge.
+    private func across(_ index: Int) -> CGFloat {
+        guard !traitCollection.preferredContentSizeCategory.isAccessibilityCategory else { return PathMapNodeView.diameter / 2 }
+        let swing = min(bounds.width / 2 - PathMapNodeView.diameter / 2, 150)
+        return bounds.midX + swing * CGFloat(sin(Double(index) * 0.95))
     }
 
     private func trail(through points: [CGPoint]) -> UIBezierPath {
@@ -324,19 +336,19 @@ final class PathMapCanvasView: UIView {
     }
 }
 
-/// One stop on the path: a round node with the lesson's glyph or the crown, and its title beneath.
+/// One stop on the path: a round node with the lesson's glyph or the crown, and beside it which lesson it is and its
+/// title.
 final class PathMapNodeView: UIControl {
+    static let diameter: CGFloat = 72
+    static let gap: CGFloat = 16
+
     private let circle = UIView()
     private let icon = UIImageView()
+    private let eyebrow = UILabel()
     private let titleLabel = UILabel()
-    private let badge = UILabel()
-    private static let diameter: CGFloat = 72
 
-    /// The width a lesson's title is wrapped into, set by the canvas before it is sized.
-    var labelWidth: CGFloat = 170
-
-    /// How far below the node's centre point the view's centre sits, because the title hangs under the circle.
-    private(set) var labelOffset: CGFloat = 0
+    /// Where the round node's middle is in the view, which the trail runs through.
+    private(set) var nodeCenter = CGPoint.zero
 
     convenience init(lesson node: PathMapViewModel.Node, accent: UIColor) {
         self.init(frame: .zero)
@@ -346,12 +358,11 @@ final class PathMapNodeView: UIControl {
         case .current: symbol = "book.fill"
         case .ahead: symbol = "lock.fill"
         }
-        style(state: node.state, accent: accent, symbol: symbol)
+        let lesson = String(localized: "Lesson \(node.index + 1)")
+        let call = node.index == 0 ? String(localized: "Start") : String(localized: "Next")
+        style(state: node.state, accent: accent, symbol: symbol, over: node.state == .current ? "\(lesson) · \(call)" : lesson)
         titleLabel.text = node.title
-        if node.state == .current {
-            badge.text = node.index == 0 ? String(localized: "Start").uppercased(with: .current) : String(localized: "Next").uppercased(with: .current)
-        }
-        accessibilityLabel = "\(String(localized: "Lesson \(node.index + 1)")): \(node.title)"
+        accessibilityLabel = "\(lesson): \(node.title)"
         switch node.state {
         case .completed: accessibilityValue = String(localized: "Completed")
         case .current: accessibilityValue = String(localized: "Up next")
@@ -364,14 +375,13 @@ final class PathMapNodeView: UIControl {
         let gold = PapyrusDesignSystem.Colors.Core.goldLeaf
         switch crown {
         case .mastered(let score):
-            style(state: .completed, accent: gold, symbol: "crown.fill")
+            style(state: .completed, accent: gold, symbol: "crown.fill", over: String(localized: "Mastery Test"))
             titleLabel.text = score.map { String(localized: "Mastered · \($0)%") } ?? String(localized: "Mastered")
         case .ready:
-            style(state: .current, accent: gold, symbol: "crown.fill")
+            style(state: .current, accent: gold, symbol: "crown.fill", over: String(localized: "Ready"))
             titleLabel.text = String(localized: "Mastery Test")
-            badge.text = String(localized: "Ready").uppercased(with: .current)
         case .sealed:
-            style(state: .ahead, accent: gold, symbol: "crown")
+            style(state: .ahead, accent: gold, symbol: "crown", over: nil)
             titleLabel.text = String(localized: "Mastery Test")
         }
         accessibilityLabel = String(localized: "Mastery Test")
@@ -384,19 +394,12 @@ final class PathMapNodeView: UIControl {
         circle.layer.cornerRadius = Self.diameter / 2
         icon.contentMode = .center
         icon.preferredSymbolConfiguration = UIImage.SymbolConfiguration(pointSize: 26, weight: .semibold)
-        titleLabel.font = PapyrusDesignSystem.Typography.sans(13, weight: .semibold, textStyle: .footnote)
-        titleLabel.adjustsFontForContentSizeCategory = true
-        titleLabel.textColor = PapyrusDesignSystem.Colors.Dynamic.secondaryText
-        titleLabel.textAlignment = .center
-        titleLabel.numberOfLines = 0
-        titleLabel.backgroundColor = PapyrusDesignSystem.Colors.Core.night.withAlphaComponent(0.88)
-        titleLabel.layer.cornerRadius = 8
-        titleLabel.layer.masksToBounds = true
-        badge.font = PapyrusDesignSystem.Typography.sans(11, weight: .bold, textStyle: .caption2)
-        badge.textAlignment = .center
-        badge.layer.cornerRadius = 10
-        badge.layer.masksToBounds = true
-        [circle, titleLabel, badge].forEach(addSubview)
+        titleLabel.font = PapyrusDesignSystem.Typography.serif(16, weight: .semibold, textStyle: .callout)
+        for label in [eyebrow, titleLabel] {
+            label.adjustsFontForContentSizeCategory = true
+            label.numberOfLines = 0
+        }
+        [circle, eyebrow, titleLabel].forEach(addSubview)
         circle.addSubview(icon)
         isAccessibilityElement = true
         accessibilityTraits = .button
@@ -406,14 +409,18 @@ final class PathMapNodeView: UIControl {
         fatalError("init(coder:) has not been implemented")
     }
 
-    private func style(state: PathMapViewModel.NodeState, accent: UIColor, symbol: String) {
+    /// The node is opaque in every state, so the trail runs up to it and never through it.
+    private func style(state: PathMapViewModel.NodeState, accent: UIColor, symbol: String, over text: String?) {
         icon.image = UIImage(systemName: symbol)
+        let ink: UIColor
         switch state {
         case .completed:
             circle.backgroundColor = accent
             icon.tintColor = PapyrusDesignSystem.Colors.Core.ink
+            titleLabel.textColor = PapyrusDesignSystem.Colors.Dynamic.secondaryText
+            ink = accent
         case .current:
-            circle.backgroundColor = accent.withAlphaComponent(0.2)
+            circle.backgroundColor = accent.mixed(with: PapyrusDesignSystem.Colors.Core.night, 0.76)
             circle.layer.borderWidth = 3
             circle.layer.borderColor = accent.cgColor
             icon.tintColor = accent
@@ -422,8 +429,7 @@ final class PathMapNodeView: UIControl {
             circle.layer.shadowRadius = 18
             circle.layer.shadowOffset = .zero
             titleLabel.textColor = PapyrusDesignSystem.Colors.Dynamic.primaryText
-            badge.backgroundColor = accent
-            badge.textColor = PapyrusDesignSystem.Colors.Core.ink
+            ink = accent
             pulse()
         case .ahead:
             circle.backgroundColor = PapyrusDesignSystem.Colors.Core.surfaceRaised
@@ -431,6 +437,12 @@ final class PathMapNodeView: UIControl {
             circle.layer.borderColor = UIColor.white.withAlphaComponent(0.1).cgColor
             icon.tintColor = PapyrusDesignSystem.Colors.Dynamic.tertiaryText
             titleLabel.textColor = PapyrusDesignSystem.Colors.Dynamic.tertiaryText
+            ink = PapyrusDesignSystem.Colors.Dynamic.tertiaryText
+        }
+        eyebrow.attributedText = text.map {
+            NSAttributedString(string: $0.uppercased(with: .current), attributes: [
+                .kern: 1.2, .foregroundColor: ink, .font: PapyrusDesignSystem.Typography.sans(11, weight: .bold, textStyle: .caption2),
+            ])
         }
     }
 
@@ -447,25 +459,25 @@ final class PathMapNodeView: UIControl {
         circle.layer.add(animation, forKey: "pulse")
     }
 
-    /// Sizes the view around the circle, the badge above it and the title under it.
-    func sizeToFitNode() {
-        let diameter = Self.diameter
-        let titleSize = titleLabel.sizeThatFits(CGSize(width: labelWidth - 14, height: .greatestFiniteMagnitude))
-        let badgeHeight: CGFloat = badge.text == nil ? 0 : 20
-        let width = max(labelWidth, diameter)
-        let height = badgeHeight + (badgeHeight > 0 ? 6 : 0) + diameter + 8 + titleSize.height + 4
-        bounds = CGRect(x: 0, y: 0, width: width, height: height)
-        let circleTop = badgeHeight > 0 ? badgeHeight + 6 : 0
-        circle.frame = CGRect(x: (width - diameter) / 2, y: circleTop, width: diameter, height: diameter)
+    /// Sizes the view around the node and its words, set `width` points wide after the node or before it, and centred on
+    /// its height.
+    func fit(textAfterNode isAfter: Bool, width: CGFloat) {
+        let room = CGSize(width: width, height: .greatestFiniteMagnitude)
+        let over = eyebrow.attributedText == nil ? .zero : eyebrow.sizeThatFits(room)
+        let title = titleLabel.sizeThatFits(room)
+        let gap: CGFloat = over.height > 0 ? 3 : 0
+        let words = over.height + gap + title.height
+        let height = max(Self.diameter, words)
+        bounds.size = CGSize(width: Self.diameter + Self.gap + width, height: height)
+        let textX = isAfter ? Self.diameter + Self.gap : 0
+        circle.bounds.size = CGSize(width: Self.diameter, height: Self.diameter)
+        circle.center = CGPoint(x: isAfter ? Self.diameter / 2 : bounds.width - Self.diameter / 2, y: height / 2)
         circle.layer.shadowPath = UIBezierPath(ovalIn: circle.bounds).cgPath
         icon.frame = circle.bounds
-        if badgeHeight > 0 {
-            let badgeWidth = badge.intrinsicContentSize.width + 20
-            badge.frame = CGRect(x: (width - badgeWidth) / 2, y: 0, width: badgeWidth, height: badgeHeight)
-        }
-        let titleWidth = min(labelWidth, titleSize.width + 14)
-        titleLabel.frame = CGRect(x: (width - titleWidth) / 2, y: circle.frame.maxY + 8, width: titleWidth, height: titleSize.height + 4)
-        labelOffset = height / 2 - circle.frame.midY
+        eyebrow.frame = CGRect(x: textX, y: (height - words) / 2, width: width, height: over.height)
+        titleLabel.frame = CGRect(x: textX, y: eyebrow.frame.maxY + gap, width: width, height: title.height)
+        for label in [eyebrow, titleLabel] { label.textAlignment = isAfter ? .left : .right }
+        nodeCenter = circle.center
     }
 
     override var isHighlighted: Bool {

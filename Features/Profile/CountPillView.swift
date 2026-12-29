@@ -23,6 +23,8 @@ final class CountPillView: UIView {
         label.textColor = UIColor.Papyrus.gold
         label.textAlignment = .center
         label.translatesAutoresizingMaskIntoConstraints = false
+        label.setContentHuggingPriority(.required, for: .horizontal)
+        label.setContentCompressionResistancePriority(.required, for: .horizontal)
         addSubview(label)
 
         setContentHuggingPriority(.required, for: .horizontal)

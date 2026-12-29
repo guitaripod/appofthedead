@@ -3,6 +3,7 @@ import UIKit
 extension ProfileViewController {
     func updateLayoutForIPad() {
         let layoutManager = AdaptiveLayoutManager.shared
+        arrangeHero()
         if layoutManager.usesTabletLayout(traitCollection) && layoutManager.isRegularWidth(traitCollection) {
             setupIPadLayout()
             enhanceVisualElements()

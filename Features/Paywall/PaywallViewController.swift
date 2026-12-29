@@ -218,8 +218,6 @@ class PaywallViewController: UIViewController {
             bottomBar.bottomAnchor.constraint(equalTo: view.bottomAnchor),
 
             ctaButton.topAnchor.constraint(equalTo: bottomBar.contentView.topAnchor, constant: PapyrusDesignSystem.Spacing.small),
-            ctaButton.leadingAnchor.constraint(equalTo: bottomBar.contentView.leadingAnchor, constant: PapyrusDesignSystem.Spacing.large),
-            ctaButton.trailingAnchor.constraint(equalTo: bottomBar.contentView.trailingAnchor, constant: -PapyrusDesignSystem.Spacing.large),
             ctaButton.heightAnchor.constraint(equalToConstant: 54),
 
             disclosureLabel.topAnchor.constraint(equalTo: ctaButton.bottomAnchor, constant: PapyrusDesignSystem.Spacing.xSmall),
@@ -229,7 +227,7 @@ class PaywallViewController: UIViewController {
             legalStackView.topAnchor.constraint(equalTo: disclosureLabel.bottomAnchor, constant: PapyrusDesignSystem.Spacing.xSmall),
             legalStackView.centerXAnchor.constraint(equalTo: bottomBar.contentView.centerXAnchor),
             legalStackView.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor, constant: -PapyrusDesignSystem.Spacing.xSmall)
-        ])
+        ] + column(ctaButton, in: bottomBar.contentView.widthAnchor, centredOn: bottomBar.contentView.centerXAnchor))
     }
 
     private func configureCTAButton() {
@@ -336,11 +334,16 @@ class PaywallViewController: UIViewController {
             scrollView.bottomAnchor.constraint(equalTo: bottomBar.topAnchor),
 
             room.contentTop,
-            contentStackView.leadingAnchor.constraint(equalTo: scrollView.contentLayoutGuide.leadingAnchor, constant: PapyrusDesignSystem.Spacing.large),
-            contentStackView.trailingAnchor.constraint(equalTo: scrollView.contentLayoutGuide.trailingAnchor, constant: -PapyrusDesignSystem.Spacing.large),
-            contentStackView.bottomAnchor.constraint(equalTo: scrollView.contentLayoutGuide.bottomAnchor, constant: -PapyrusDesignSystem.Spacing.large),
-            contentStackView.widthAnchor.constraint(equalTo: scrollView.frameLayoutGuide.widthAnchor, constant: -2 * PapyrusDesignSystem.Spacing.large)
-        ])
+            scrollView.contentLayoutGuide.widthAnchor.constraint(equalTo: scrollView.frameLayoutGuide.widthAnchor),
+            contentStackView.bottomAnchor.constraint(equalTo: scrollView.contentLayoutGuide.bottomAnchor, constant: -PapyrusDesignSystem.Spacing.large)
+        ] + column(contentStackView, in: scrollView.frameLayoutGuide.widthAnchor, centredOn: scrollView.contentLayoutGuide.centerXAnchor))
+    }
+
+    /// Keeps `view` a comfortable column in the middle of a wide window, and as wide as the phone allows.
+    private func column(_ view: UIView, in width: NSLayoutDimension, centredOn centre: NSLayoutXAxisAnchor) -> [NSLayoutConstraint] {
+        let full = view.widthAnchor.constraint(equalTo: width, constant: -2 * PapyrusDesignSystem.Spacing.large)
+        full.priority = UILayoutPriority(999)
+        return [full, view.widthAnchor.constraint(lessThanOrEqualToConstant: 560), view.centerXAnchor.constraint(equalTo: centre)]
     }
 
     private func setupHeader() {

@@ -1,5 +1,6 @@
-import UIKit
 import MidgarCore
+import MidgarUI
+import UIKit
 
 final class ProfileViewController: UIViewController {
 
@@ -36,6 +37,7 @@ final class ProfileViewController: UIViewController {
     lazy var achievementsCollectionView = createAchievementsCollectionView()
 
     private let ascendCard = UIView()
+    private let heroStack = UIStackView()
 
     var ringWidthConstraint: NSLayoutConstraint?
     var ringHeightConstraint: NSLayoutConstraint?
@@ -44,6 +46,7 @@ final class ProfileViewController: UIViewController {
     var contentMaxWidthConstraint: NSLayoutConstraint?
 
     private var hasAnimatedStreak = false
+    private var portrait: MidgarSidebarArt?
     static let uncappedContentWidth: CGFloat = 100000
 
     private static let memberSinceFormatter: DateFormatter = {
@@ -104,7 +107,8 @@ final class ProfileViewController: UIViewController {
         super.traitCollectionDidChange(previousTraitCollection)
 
         if traitCollection.horizontalSizeClass != previousTraitCollection?.horizontalSizeClass ||
-           traitCollection.verticalSizeClass != previousTraitCollection?.verticalSizeClass {
+           traitCollection.verticalSizeClass != previousTraitCollection?.verticalSizeClass ||
+           traitCollection.preferredContentSizeCategory != previousTraitCollection?.preferredContentSizeCategory {
             updateLayoutForIPad()
         }
 
@@ -147,6 +151,10 @@ final class ProfileViewController: UIViewController {
 
     private func setupUI() {
         view.backgroundColor = UIColor.Papyrus.background
+        let backdrop = UnderworldBackdropView(seed: 23)
+        backdrop.frame = view.bounds
+        backdrop.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+        view.addSubview(backdrop)
 
         setupScrollView()
         setupProfileHeader()
@@ -168,12 +176,12 @@ final class ProfileViewController: UIViewController {
         scrollView.addSubview(contentStackView)
 
         let pageWidth = contentStackView.widthAnchor.constraint(equalTo: scrollView.frameLayoutGuide.widthAnchor, constant: -40)
-        pageWidth.priority = .defaultHigh
+        pageWidth.priority = UILayoutPriority(999)
         let maxWidth = contentStackView.widthAnchor.constraint(lessThanOrEqualToConstant: Self.uncappedContentWidth)
         contentMaxWidthConstraint = maxWidth
 
         NSLayoutConstraint.activate([
-            scrollView.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor),
+            scrollView.topAnchor.constraint(equalTo: view.topAnchor),
             scrollView.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor),
             scrollView.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor),
             scrollView.bottomAnchor.constraint(equalTo: view.bottomAnchor),
@@ -181,6 +189,7 @@ final class ProfileViewController: UIViewController {
             contentStackView.topAnchor.constraint(equalTo: scrollView.topAnchor, constant: 20),
             contentStackView.bottomAnchor.constraint(equalTo: scrollView.bottomAnchor, constant: -20),
             contentStackView.centerXAnchor.constraint(equalTo: scrollView.frameLayoutGuide.centerXAnchor),
+            contentStackView.widthAnchor.constraint(lessThanOrEqualTo: scrollView.frameLayoutGuide.widthAnchor, constant: -40),
             pageWidth,
             maxWidth
         ])
@@ -198,12 +207,10 @@ final class ProfileViewController: UIViewController {
         profileHeaderView.layer.insertSublayer(heroGradientLayer, at: 0)
         contentStackView.addArrangedSubview(profileHeaderView)
 
-        avatarImageView.backgroundColor = UIColor.Papyrus.hieroglyphBlue
+        avatarImageView.backgroundColor = PapyrusDesignSystem.Colors.Core.surfaceRaised
         avatarImageView.layer.cornerRadius = 32
         avatarImageView.clipsToBounds = true
         avatarImageView.contentMode = .scaleAspectFill
-        avatarImageView.image = UIImage(systemName: "person.fill")
-        avatarImageView.tintColor = UIColor.Papyrus.beige
         avatarImageView.isAccessibilityElement = false
         avatarImageView.translatesAutoresizingMaskIntoConstraints = false
 
@@ -237,7 +244,8 @@ final class ProfileViewController: UIViewController {
         levelLabel.textColor = UIColor.Papyrus.gold
         levelLabel.numberOfLines = 1
         levelLabel.adjustsFontSizeToFitWidth = true
-        levelLabel.minimumScaleFactor = 0.7
+        levelLabel.minimumScaleFactor = 0.6
+        levelLabel.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
         levelLabel.translatesAutoresizingMaskIntoConstraints = false
 
         rankChipView.backgroundColor = UIColor.Papyrus.gold.withAlphaComponent(0.15)
@@ -248,15 +256,16 @@ final class ProfileViewController: UIViewController {
 
         xpLabel.font = PapyrusDesignSystem.Typography.footnote()
         xpLabel.textColor = UIColor.Papyrus.secondaryText
+        xpLabel.numberOfLines = 0
 
         let textStack = UIStackView(arrangedSubviews: [nameRow, rankChipView, xpLabel])
         textStack.axis = .vertical
         textStack.alignment = .leading
         textStack.spacing = 8
 
-        let heroStack = UIStackView(arrangedSubviews: [xpRingView, textStack])
-        heroStack.axis = .horizontal
-        heroStack.alignment = .center
+        heroStack.addArrangedSubview(xpRingView)
+        heroStack.addArrangedSubview(textStack)
+        arrangeHero()
         heroStack.spacing = 16
         heroStack.translatesAutoresizingMaskIntoConstraints = false
         profileHeaderView.addSubview(heroStack)
@@ -287,6 +296,14 @@ final class ProfileViewController: UIViewController {
         ])
     }
 
+    /// The portrait stands beside the name, and above it at the accessibility text sizes, where the words need the whole
+    /// width of the card.
+    func arrangeHero() {
+        let isStacked = traitCollection.preferredContentSizeCategory.isAccessibilityCategory
+        heroStack.axis = isStacked ? .vertical : .horizontal
+        heroStack.alignment = isStacked ? .leading : .center
+    }
+
     private func setupStreakSection() {
         streakCard.translatesAutoresizingMaskIntoConstraints = false
         contentStackView.addArrangedSubview(streakCard)
@@ -301,6 +318,7 @@ final class ProfileViewController: UIViewController {
         titleLabel.text = String(localized: "The Scribe's Ledger")
         titleLabel.font = PapyrusDesignSystem.Typography.title2()
         titleLabel.textColor = UIColor.Papyrus.primaryText
+        titleLabel.numberOfLines = 0
         titleLabel.translatesAutoresizingMaskIntoConstraints = false
         statsContainerView.addSubview(titleLabel)
 
@@ -367,6 +385,9 @@ final class ProfileViewController: UIViewController {
 
     private func makeHeaderRow(titleLabel: UILabel, pill: CountPillView) -> UIStackView {
         titleLabel.setContentHuggingPriority(.defaultLow, for: .horizontal)
+        titleLabel.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
+        titleLabel.adjustsFontSizeToFitWidth = true
+        titleLabel.minimumScaleFactor = 0.6
         let row = UIStackView(arrangedSubviews: [titleLabel, pill])
         row.axis = .horizontal
         row.alignment = .center
@@ -493,9 +514,22 @@ final class ProfileViewController: UIViewController {
         }
     }
 
+    /// Hangs the soul the Judgment found in the ring, the same portrait the sidebar carries, or a seeker's until there is
+    /// a verdict.
+    private func showPortrait() {
+        let art = JudgmentStore().verdict.map(AotdSidebarArt.soul) ?? AotdSidebarArt.seeker
+        guard art != portrait else { return }
+        portrait = art
+        Task { [weak self] in
+            guard let picture = await AotdSidebarArt.picture(for: art), let self, portrait == art else { return }
+            avatarImageView.image = picture
+        }
+    }
+
     private func updateUI() {
         guard let user = viewModel.user else { return }
 
+        showPortrait()
         nameLabel.text = viewModel.displayName
         levelLabel.text = String(localized: "Level \(user.currentLevel) · \(viewModel.rankTitle)")
 
