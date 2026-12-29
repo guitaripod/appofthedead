@@ -287,7 +287,7 @@ final class PaywallViewModel {
             TimelineStep(
                 icon: "bell.fill",
                 title: String(localized: "Day \(reminderDay)"),
-                detail: String(localized: "We remind you before your trial ends")),
+                detail: String(localized: "I remind you before your trial ends")),
             TimelineStep(
                 icon: "creditcard.fill",
                 title: String(localized: "Day \(days)"),
@@ -333,7 +333,7 @@ final class PaywallViewModel {
                 generative.showsOracle
                     ? ("bubble.left.and.bubble.right.fill", String(localized: "Unlimited Oracle"), oracle ?? String(localized: "Consult all 21 divine guides freely"))
                     : nil,
-                ("sparkles", String(localized: "Everything We Add Next"), String(localized: "New paths included as they arrive"))
+                ("sparkles", String(localized: "Everything I Add Next"), String(localized: "New paths included as they arrive"))
             ]
         case .oracleLimit:
             rows = [
@@ -341,7 +341,7 @@ final class PaywallViewModel {
                     ? ("bubble.left.and.bubble.right.fill", String(localized: "Unlimited Consultations"), oracle ?? String(localized: "No limits with any deity"))
                     : nil,
                 ("book.fill", String(localized: "All 21 Learning Paths"), paths ?? String(localized: "Every lesson and quiz included")),
-                ("sparkles", String(localized: "Everything We Add Next"), String(localized: "New paths included as they arrive"))
+                ("sparkles", String(localized: "Everything I Add Next"), String(localized: "New paths included as they arrive"))
             ]
         case .generalUpgrade, .campaign, .sidebar, .premiumWeekEnded:
             rows = [
