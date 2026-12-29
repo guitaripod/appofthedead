@@ -52,6 +52,17 @@ nonisolated struct OracleConsultation: Codable, FetchableRecord, MutablePersista
     }
     
     
+    /// The deities this person has asked, the one asked last first.
+    static func consultedDeities(by userId: String, limit: Int, in db: Database) throws -> [String] {
+        try String.fetchAll(db, sql: """
+            SELECT deityId FROM oracle_consultations
+            WHERE userId = ?
+            GROUP BY deityId
+            ORDER BY MAX(consultationDate) DESC, deityId
+            LIMIT ?
+            """, arguments: [userId, limit])
+    }
+
     static func canConsultForFree(userId: String, deityId: String, in db: Database) throws -> Bool {
         let count = try getConsultationCount(for: userId, deityId: deityId, in: db)
         return count < 3

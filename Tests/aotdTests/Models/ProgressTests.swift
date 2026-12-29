@@ -65,6 +65,19 @@ import GRDB
         XCTAssertNotNil(progress.updatedAt)
     }
     
+    func testPathsComeInTheOrderTheyWereLastTouched() {
+        func record(_ path: String, _ lesson: String, at time: TimeInterval) -> aotd.Progress {
+            var progress = Progress(userId: "user123", beliefSystemId: path, lessonId: lesson)
+            progress.updatedAt = Date(timeIntervalSince1970: time)
+            return progress
+        }
+        let records = [
+            record("judaism", "a", at: 10), record("norse", "a", at: 40), record("judaism", "b", at: 50), record("islam", "a", at: 40),
+        ]
+        XCTAssertEqual(Progress.pathsLatestFirst(in: records), ["judaism", "islam", "norse"])
+        XCTAssertEqual(Progress.pathsLatestFirst(in: []), [])
+    }
+
     func testIncrementAttempts() throws {
         var progress = Progress(userId: "user123", beliefSystemId: "judaism", lessonId: "lesson1")
         

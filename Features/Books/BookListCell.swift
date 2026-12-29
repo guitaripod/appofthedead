@@ -261,7 +261,7 @@ final class BookListCell: UICollectionViewCell {
         
         
         if let beliefSystem = beliefSystem {
-            coverImageView.image = IconProvider.beliefSystemIcon(for: beliefSystem.icon, color: PapyrusDesignSystem.Colors.tradition(beliefSystem.color))
+            coverImageView.image = IconProvider.emblem(beliefSystem.icon)
             coverImageView.tintColor = PapyrusDesignSystem.Colors.tradition(beliefSystem.color)
         } else {
             coverImageView.image = UIImage(systemName: "book.closed.fill")

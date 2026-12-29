@@ -194,8 +194,7 @@ final class JudgmentViewController: UIViewController {
         case .scene(let index):
             let scene = viewModel.scenes[index]
             let tradition = traditionColor(for: scene)
-            let symbol = IconProvider.symbolName(for: scene.pathId) ?? "sparkles"
-            showSidePanel(makeTraditionPanel(symbol: symbol, name: traditionName(for: scene), color: tradition))
+            showSidePanel(makeTraditionPanel(symbol: traditionIcon(for: scene), name: traditionName(for: scene), color: tradition))
             page = makeScenePage(scene, index: index, color: tradition)
             setTopBar(back: true, progress: (index, tradition), close: true)
             backdrop.glowColor = tradition
@@ -260,6 +259,10 @@ final class JudgmentViewController: UIViewController {
         return JudgmentCopy.color(for: tradition)
     }
 
+    private func traditionIcon(for scene: JudgmentScene) -> String {
+        DatabaseManager.shared.getBeliefSystem(by: scene.pathId)?.icon ?? "sparkles"
+    }
+
     private func traditionName(for scene: JudgmentScene) -> String {
         let tradition = JudgmentTradition.allCases.first { $0.pathId == scene.pathId } ?? .egyptian
         return JudgmentCopy.tradition(tradition)
@@ -268,7 +271,7 @@ final class JudgmentViewController: UIViewController {
     // MARK: Pages
 
     private func makeIntroPage() -> UIView {
-        let glyph = GlowingGlyphView(symbol: "scalemass.fill", color: PapyrusDesignSystem.Colors.Core.goldLeaf, diameter: 116, pointSize: 50)
+        let glyph = GlowingGlyphView(symbol: TraditionGlyph.scales.rawValue, color: PapyrusDesignSystem.Colors.Core.goldLeaf, diameter: 116, pointSize: 50)
         glyph.pulse()
         let eyebrow = makeEyebrowLabel(String(localized: "Where will your soul go?"))
         let title = makeSerifLabel(String(localized: "The Judgment"), size: 44, weight: .bold)

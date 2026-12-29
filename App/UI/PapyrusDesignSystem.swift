@@ -7,7 +7,7 @@ enum PapyrusDesignSystem {
 
     enum Colors {
 
-        enum Core {
+        nonisolated enum Core {
             static let night = UIColor(hex: 0x0C0A11)
             static let surface = UIColor(hex: 0x17141F)
             static let surfaceRaised = UIColor(hex: 0x221E2C)
@@ -100,19 +100,37 @@ enum PapyrusDesignSystem {
         static var background: UIColor { Dynamic.background }
         static var foreground: UIColor { Dynamic.primaryText }
 
-        /// A tradition's color from `aotd.json`, lifted until it reads on the night background. Several traditions are
-        /// defined as deep inks (Norse is indigo, Shinto a dark red) that disappear on black; the hue is kept and only
-        /// the lightness rises.
-        static func tradition(_ hex: String) -> UIColor {
+        /// A tradition's color from `aotd.json`, lifted until it reads on the night background.
+        nonisolated static func tradition(_ hex: String) -> UIColor {
             guard let base = UIColor(hex: hex) else { return Core.goldLeaf }
             return luminous(base)
         }
 
-        /// Raises the HSB brightness of `color` to at least 0.78 and caps its saturation at 0.72.
-        static func luminous(_ color: UIColor) -> UIColor {
+        /// The least a color shines, as WCAG measures relative luminance: 4.5 to 1 against the night, so a word set in
+        /// it can be read. Violets and deep blues look bright in HSB and are far below it.
+        nonisolated static let readableLuminance: CGFloat = 0.21
+
+        /// Raises the HSB brightness of `color` to at least 0.78, caps its saturation at 0.78, and mixes in white until
+        /// it is readable on the night. The hue is kept.
+        nonisolated static func luminous(_ color: UIColor) -> UIColor {
             var hue: CGFloat = 0, saturation: CGFloat = 0, brightness: CGFloat = 0, alpha: CGFloat = 0
             guard color.getHue(&hue, saturation: &saturation, brightness: &brightness, alpha: &alpha) else { return color }
-            return UIColor(hue: hue, saturation: min(saturation, 0.72), brightness: max(brightness, 0.78), alpha: alpha)
+            let lit = UIColor(hue: hue, saturation: min(saturation, 0.78), brightness: max(brightness, 0.78), alpha: alpha)
+            var red: CGFloat = 0, green: CGFloat = 0, blue: CGFloat = 0
+            guard lit.getRed(&red, green: &green, blue: &blue, alpha: &alpha) else { return lit }
+            var mix: CGFloat = 0
+            while luminance(red, green, blue, whitenedBy: mix) < readableLuminance, mix < 1 { mix += 0.04 }
+            let whiten = { (channel: CGFloat) in channel + (1 - channel) * min(mix, 1) }
+            return UIColor(red: whiten(red), green: whiten(green), blue: whiten(blue), alpha: alpha)
+        }
+
+        /// The relative luminance of an sRGB color after `share` of white is mixed into it.
+        nonisolated private static func luminance(_ red: CGFloat, _ green: CGFloat, _ blue: CGFloat, whitenedBy share: CGFloat) -> CGFloat {
+            let linear = [red, green, blue].map { channel -> CGFloat in
+                let mixed = channel + (1 - channel) * share
+                return mixed <= 0.04045 ? mixed / 12.92 : pow((mixed + 0.055) / 1.055, 2.4)
+            }
+            return linear[0] * 0.2126 + linear[1] * 0.7152 + linear[2] * 0.0722
         }
     }
 
@@ -131,6 +149,12 @@ enum PapyrusDesignSystem {
             let base = UIFont.systemFont(ofSize: size, weight: weight)
             let descriptor = base.fontDescriptor.withDesign(.serif) ?? base.fontDescriptor
             return scaled(UIFont(descriptor: descriptor, size: size), textStyle: textStyle, size: size)
+        }
+
+        /// New York for a navigation bar's title: like the system's own it keeps its size, since the bar does.
+        static var barTitle: UIFont {
+            let base = UIFont.systemFont(ofSize: 18, weight: .bold)
+            return UIFont(descriptor: base.fontDescriptor.withDesign(.serif) ?? base.fontDescriptor, size: 18)
         }
 
         /// SF at `size`, scaled with Dynamic Type through `textStyle`.
@@ -413,7 +437,7 @@ enum PapyrusDesignSystem {
 
 extension UIColor {
     /// A color from a 0xRRGGBB literal.
-    convenience init(hex: UInt32, alpha: CGFloat = 1) {
+    nonisolated convenience init(hex: UInt32, alpha: CGFloat = 1) {
         self.init(
             red: CGFloat((hex >> 16) & 0xFF) / 255,
             green: CGFloat((hex >> 8) & 0xFF) / 255,

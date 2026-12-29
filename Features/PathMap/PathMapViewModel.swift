@@ -3,7 +3,7 @@ import MidgarCore
 import AppOfTheDeadCore
 
 /// One tradition's lessons as a path: done, the one to do next, and the ones still ahead, ending in the mastery crown.
-final class PathMapViewModel {
+nonisolated final class PathMapViewModel {
 
     enum NodeState: Equatable {
         case completed

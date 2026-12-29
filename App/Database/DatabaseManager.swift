@@ -528,6 +528,17 @@ nonisolated final class DatabaseManager: @unchecked Sendable {
     
     
     
+    /// Everything this database wrote down as bought and still open, kept from the versions before the store answered.
+    func getRecordedPurchases(userId: String) throws -> Set<ProductIdentifier> {
+        try dbQueue.read { db in
+            let bought = try Purchase
+                .filter(Column("userId") == userId)
+                .filter(Column("isActive") == true)
+                .fetchAll(db)
+            return Set(bought.compactMap { ProductIdentifier(rawValue: $0.productId) })
+        }
+    }
+
     func hasAccess(userId: String, to productId: ProductIdentifier) -> Bool {
         do {
             return try dbQueue.read { db in
@@ -562,6 +573,13 @@ nonisolated final class DatabaseManager: @unchecked Sendable {
     func getTotalOracleConsultations(userId: String) throws -> Int {
         try dbQueue.read { db in
             try OracleConsultation.getTotalConsultations(for: userId, in: db)
+        }
+    }
+
+    /// The deities this person has asked, the one asked last first.
+    func getConsultedDeities(userId: String, limit: Int) throws -> [String] {
+        try dbQueue.read { db in
+            try OracleConsultation.consultedDeities(by: userId, limit: limit, in: db)
         }
     }
 
@@ -775,6 +793,13 @@ nonisolated final class DatabaseManager: @unchecked Sendable {
         var mutableBook = book
         try dbQueue.write { db in
             try mutableBook.save(db)
+        }
+    }
+
+    /// The books begun and not finished, the one read last first.
+    func getOpenBooks(userId: String, limit: Int) throws -> [OpenBook] {
+        try dbQueue.read { db in
+            try OpenBook.latest(for: userId, limit: limit, in: db)
         }
     }
 

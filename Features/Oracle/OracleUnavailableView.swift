@@ -2,9 +2,12 @@ import UIKit
 
 /// Stands in for the Oracle on a device whose GPU cannot run the model at all. It has no
 /// controls: nothing can be downloaded that would work, so the screen says why and leaves
-/// the rest of the app alone.
+/// the rest of the app alone. The guide's emblem hangs over the words in the dark.
 final class OracleUnavailableView: UIView {
 
+    private let backdrop = UnderworldBackdropView(seed: 37)
+    private let sky = UILayoutGuide()
+    private var emblem: GlowingGlyphView?
     private let panel = UIVisualEffectView(effect: UIBlurEffect(style: .systemChromeMaterialDark))
     private let goldEdge = UIView()
     private let stack = UIStackView()
@@ -16,13 +19,40 @@ final class OracleUnavailableView: UIView {
 
     init() {
         super.init(frame: .zero)
-        backgroundColor = PapyrusDesignSystem.Colors.Core.night
+        backdrop.glowCenter = CGPoint(x: 0.5, y: 0.36)
+        backdrop.glowIntensity = 0.24
+        backdrop.frame = bounds
+        backdrop.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+        addSubview(backdrop)
         setupPanel()
         setupLabels()
         setupLayout()
     }
 
     required init?(coder: NSCoder) { fatalError("init(coder:) has not been implemented") }
+
+    /// Hangs `deity`'s emblem in the sky over the panel, its light behind it.
+    func show(_ deity: OracleViewModel.Deity) {
+        let accent = PapyrusDesignSystem.Colors.tradition(deity.color)
+        backdrop.glowColor = accent
+        emblem?.removeFromSuperview()
+        let glyph = GlowingGlyphView(symbol: deity.avatar, color: accent, diameter: 148, pointSize: 62)
+        insertSubview(glyph, belowSubview: panel)
+        NSLayoutConstraint.activate([
+            glyph.centerXAnchor.constraint(equalTo: safeAreaLayoutGuide.centerXAnchor),
+            glyph.centerYAnchor.constraint(equalTo: sky.centerYAnchor),
+        ])
+        glyph.pulse()
+        emblem = glyph
+    }
+
+    /// Keeps the light behind the emblem, which stands in the middle of what a sidebar leaves uncovered.
+    override func layoutSubviews() {
+        super.layoutSubviews()
+        guard bounds.width > 0 else { return }
+        let middle = safeAreaLayoutGuide.layoutFrame.midX / bounds.width
+        if abs(backdrop.glowCenter.x - middle) > 0.001 { backdrop.glowCenter.x = middle }
+    }
 
     private func setupPanel() {
         panel.overrideUserInterfaceStyle = .dark
@@ -71,8 +101,11 @@ final class OracleUnavailableView: UIView {
         stack.addArrangedSubview(supporting)
         stack.setCustomSpacing(20, after: supporting)
         panel.contentView.addSubview(stack)
+        addLayoutGuide(sky)
 
         NSLayoutConstraint.activate([
+            sky.topAnchor.constraint(equalTo: safeAreaLayoutGuide.topAnchor),
+            sky.bottomAnchor.constraint(equalTo: panel.topAnchor),
             panel.leadingAnchor.constraint(equalTo: leadingAnchor),
             panel.trailingAnchor.constraint(equalTo: trailingAnchor),
             panel.bottomAnchor.constraint(equalTo: bottomAnchor),

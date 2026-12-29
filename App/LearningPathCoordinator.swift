@@ -27,15 +27,19 @@ final class LearningPathCoordinator {
         self.contentLoader = contentLoader
     }
     
-    func start() {
+    /// Opens the path's map, and, `atNextLesson`, the lesson that is next at once with the map behind it.
+    func start(atNextLesson: Bool = false) {
         isMasterTest = false
-        showPathMap()
+        let next = showPathMap(animated: !atNextLesson).focusIndex
+        guard atNextLesson, let next else { return }
+        beginLesson(at: next)
     }
 
     private weak var pathMap: PathMapViewController?
 
     /// The path's hub: every lesson on a winding map, the next one lit. Lessons start from here and return here.
-    private func showPathMap() {
+    @discardableResult
+    private func showPathMap(animated: Bool) -> PathMapViewModel {
         let viewModel = PathMapViewModel(beliefSystem: beliefSystem, databaseManager: databaseManager)
         let map = PathMapViewController(viewModel: viewModel)
         map.onLessonSelected = { [weak self] index in self?.beginLesson(at: index) }
@@ -45,7 +49,8 @@ final class LearningPathCoordinator {
         }
         map.onClose = { [weak self] in self?.exitLearningPath() }
         pathMap = map
-        navigationController.pushViewController(map, animated: true)
+        navigationController.pushViewController(map, animated: animated)
+        return viewModel
     }
 
     /// Opens the lesson at `index`: a done lesson replays without earning path XP twice, the next one starts.

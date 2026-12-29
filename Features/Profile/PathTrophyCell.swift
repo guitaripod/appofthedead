@@ -44,7 +44,7 @@ final class PathTrophyCell: UICollectionViewCell {
         nameLabel.textAlignment = .center
         nameLabel.numberOfLines = 2
         nameLabel.adjustsFontSizeToFitWidth = true
-        nameLabel.minimumScaleFactor = 0.75
+        nameLabel.minimumScaleFactor = 0.5
 
         progressView.layer.cornerRadius = 3
         progressView.clipsToBounds = true
@@ -90,7 +90,7 @@ final class PathTrophyCell: UICollectionViewCell {
 
     func configure(with item: PathJourneyItem) {
         let color = PapyrusDesignSystem.Colors.tradition(item.colorHex)
-        iconImageView.image = IconProvider.beliefSystemIcon(for: item.iconName, color: color)
+        iconImageView.image = IconProvider.emblem(item.iconName)
         iconImageView.tintColor = color
         nameLabel.text = item.name
         progressView.progress = item.progressFraction

@@ -18,7 +18,7 @@ enum JudgmentCopy {
         case "charon":
             return Guardian(name: String(localized: "Charon"), title: String(localized: "Ferryman of the Dead"), symbol: "sailboat.fill")
         case "rashnu":
-            return Guardian(name: String(localized: "Rashnu"), title: String(localized: "Keeper of the Scales"), symbol: "scalemass.fill")
+            return Guardian(name: String(localized: "Rashnu"), title: String(localized: "Keeper of the Scales"), symbol: TraditionGlyph.scales.rawValue)
         case "xolo":
             return Guardian(name: String(localized: "The Xolo"), title: String(localized: "Guide Dog of Mictlan"), symbol: "pawprint.fill")
         case "assessors":
@@ -30,7 +30,7 @@ enum JudgmentCopy {
         case "hecate":
             return Guardian(name: String(localized: "Hecate"), title: String(localized: "Keeper of the Crossroads"), symbol: "flame.fill")
         default:
-            return Guardian(name: String(localized: "Anubis"), title: String(localized: "Guide of Souls"), symbol: "scalemass")
+            return Guardian(name: String(localized: "Anubis"), title: String(localized: "Guide of Souls"), symbol: TraditionGlyph.ankh.rawValue)
         }
     }
 
@@ -110,15 +110,15 @@ enum JudgmentCopy {
         }
     }
 
-    /// The tradition's color on the night background.
+    /// The tradition's color on the night background, the one its path has in `aotd.json`.
     static func color(for tradition: JudgmentTradition) -> UIColor {
         switch tradition {
         case .egyptian: return UIColor(hex: 0xE5BA5C)
         case .greek: return UIColor(hex: 0xA98BF0)
-        case .norse: return UIColor(hex: 0x7FA8F5)
-        case .aztec: return UIColor(hex: 0xF07E62)
-        case .zoroastrian: return UIColor(hex: 0xF5A04A)
-        case .buddhist: return UIColor(hex: 0xF2C76E)
+        case .norse: return UIColor(hex: 0x8FBBEF)
+        case .aztec: return UIColor(hex: 0x3FC8B4)
+        case .zoroastrian: return UIColor(hex: 0xFF7E33)
+        case .buddhist: return UIColor(hex: 0xF7A93B)
         }
     }
 
@@ -260,8 +260,8 @@ enum JudgmentCopy {
 
     static func archetypeSymbol(_ archetype: SoulArchetype) -> String {
         switch archetype {
-        case .featherLight: return "scalemass.fill"
-        case .lanternBearer: return "hands.and.sparkles.fill"
+        case .featherLight: return TraditionGlyph.feather.rawValue
+        case .lanternBearer: return TraditionGlyph.lantern.rawValue
         case .chosenOfValkyries: return "shield.lefthalf.filled"
         case .oathkeeper: return "link"
         case .initiate: return "key.fill"

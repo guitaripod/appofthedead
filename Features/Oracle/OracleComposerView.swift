@@ -49,7 +49,7 @@ final class OracleComposerView: UIView {
     func setDeity(_ deity: OracleViewModel.Deity) {
         accent = PapyrusDesignSystem.Colors.tradition(deity.color)
         var configuration = deityButton.configuration ?? .plain()
-        configuration.image = UIImage(systemName: deity.avatar) ?? UIImage(systemName: "sparkles")
+        configuration.image = IconProvider.emblem(deity.avatar, pointSize: 17)
         configuration.baseForegroundColor = accent
         configuration.background.backgroundColor = accent.withAlphaComponent(0.16)
         deityButton.configuration = configuration

@@ -49,7 +49,7 @@ enum OracleQuoteRenderer {
         backdrop.translatesAutoresizingMaskIntoConstraints = false
         card.addSubview(backdrop)
 
-        let glyph = GlowingGlyphView(symbol: UIImage(systemName: deity.avatar) == nil ? "sparkles" : deity.avatar, color: color, diameter: 150, pointSize: 64)
+        let glyph = GlowingGlyphView(symbol: deity.avatar, color: color, diameter: 150, pointSize: 64)
         let eyebrow = label("\(deity.tradition) · \(deity.role)".uppercased(with: .current), font: .systemFont(ofSize: 26, weight: .bold), color: color, kern: 4)
         let name = label(deity.name, font: serif(64, weight: .bold), color: PapyrusDesignSystem.Colors.Core.goldLeaf)
         var views: [UIView] = [glyph, eyebrow, name]

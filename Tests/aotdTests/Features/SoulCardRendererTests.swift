@@ -25,7 +25,7 @@ import AppOfTheDeadCore
         symbols += SoulArchetype.allCases.map(JudgmentCopy.archetypeSymbol)
         symbols += JudgmentScript.scenes.map { JudgmentCopy.guardian(for: $0).symbol }
         for symbol in symbols {
-            XCTAssertNotNil(UIImage(systemName: symbol), "missing SF Symbol \(symbol)")
+            XCTAssertNotNil(IconProvider.mark(symbol, pointSize: 20), "nothing draws \(symbol)")
         }
     }
 

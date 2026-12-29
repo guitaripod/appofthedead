@@ -138,7 +138,7 @@ final class DeitySelectionViewController: UIViewController, ViewLayoutConfigurab
         
         
         titleLabel.text = String(localized: "Choose Your Divine Guide")
-        titleLabel.font = .systemFont(ofSize: 28, weight: .bold)
+        titleLabel.font = PapyrusDesignSystem.Typography.serif(26, weight: .bold, textStyle: .title1)
         titleLabel.textColor = UIColor.Papyrus.primaryText
         titleLabel.textAlignment = .center
         titleLabel.adjustsFontSizeToFitWidth = true
@@ -484,16 +484,7 @@ private class DeityCell: UICollectionViewCell {
         traditionLabel.textColor = deityColor.withAlphaComponent(0.8)
         
         
-        let iconName = deity.avatar
-        let config = UIImage.SymbolConfiguration(pointSize: 28, weight: .medium)
-        
-        
-        if let image = UIImage(systemName: iconName) {
-            iconImageView.image = image.withConfiguration(config)
-        } else {
-            
-            iconImageView.image = UIImage(systemName: "person.circle.fill")?.withConfiguration(config)
-        }
+        iconImageView.image = IconProvider.emblem(deity.avatar, pointSize: 28)
         iconImageView.tintColor = .white
         
         

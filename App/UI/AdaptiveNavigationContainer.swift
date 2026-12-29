@@ -1,17 +1,11 @@
 import UIKit
 import MidgarCore
+import MidgarUI
 
 private enum LayoutConstants {
-    static let sidebarHeaderHeight: CGFloat = 120
-    static let sidebarMinWidth: CGFloat = 280
-    static let sidebarMaxWidth: CGFloat = 400
+    static let sidebarMinWidth: CGFloat = 330
+    static let sidebarMaxWidth: CGFloat = 380
     static let sidebarPreferredWidthFraction: CGFloat = 0.3
-    static let headerLogoSize: CGFloat = 60
-    static let headerLogoPointSize: CGFloat = 40
-    static let headerTopPadding: CGFloat = 20
-    static let defaultPadding: CGFloat = 16
-    static let smallPadding: CGFloat = 8
-    static let separatorHeight: CGFloat = 0.5
     static let tabBarFontSize: CGFloat = 10
 }
 
@@ -23,7 +17,8 @@ final class AdaptiveNavigationContainer: UIViewController {
     private let settingsNavigationController: UINavigationController
     private var embeddedTabBarController: UITabBarController?
     private var embeddedSplitViewController: UISplitViewController?
-    private var sidebarViewController: SidebarViewController?
+    private lazy var sidebar = AotdSidebar(container: self)
+    private var sidebarColumn: MidgarSidebarColumn?
     private let adaptiveLayoutManager = AdaptiveLayoutManager.shared
     private var isSplitLayout: Bool?
     private var isRebuildScheduled = false
@@ -69,6 +64,30 @@ final class AdaptiveNavigationContainer: UIViewController {
             name: MidgarModelRegion.didChangeNotification,
             object: nil
         )
+        sidebar.install()
+    }
+
+    override func viewDidAppear(_ animated: Bool) {
+        super.viewDidAppear(animated)
+        sidebar.warm()
+    }
+
+    /// Each section's stack, in the order of `AotdSidebarOutline.Place`.
+    var sidebarStacks: [UINavigationController] { navigationControllers }
+
+    var standingPlace: AotdSidebarOutline.Place { AotdSidebarOutline.Place(rawValue: selectedIndex) ?? .learn }
+
+    /// True while the window is wide enough for the sidebar to stand in a column of its own.
+    var standsInColumns: Bool { isSplitLayout ?? wantsSplitLayout }
+
+    /// Opens the drawer, or shuts it: the way in for a screen that carries the button in a header of its own.
+    func toggleSidebar() {
+        sidebar.toggle()
+    }
+
+    /// The app is going somewhere by its own hand, so an open drawer goes at once.
+    func leaveSidebar() {
+        sidebar.leave()
     }
 
     override func viewDidLayoutSubviews() {
@@ -151,6 +170,7 @@ final class AdaptiveNavigationContainer: UIViewController {
         }
         selectViewController(at: selectedIndex)
         refreshSideBars()
+        sidebar.arrangementChanged()
     }
 
     /// The arrangement swapped tabs for a sidebar, or back, so the foot of the bar belongs to a different bar than it
@@ -220,14 +240,12 @@ final class AdaptiveNavigationContainer: UIViewController {
         tabBar.didMove(toParent: self)
         self.embeddedTabBarController = tabBar
         self.embeddedSplitViewController = nil
-        self.sidebarViewController = nil
+        self.sidebarColumn = nil
     }
     private func setupSplitViewController() {
         let splitVC = UISplitViewController(style: .doubleColumn)
-        let sidebar = SidebarViewController()
-        sidebar.sectionIndices = visibleSectionIndices
-        sidebar.delegate = self
-        splitVC.setViewController(sidebar, for: .primary)
+        let column = sidebar.column()
+        splitVC.setViewController(column, for: .primary)
         splitVC.setViewController(homeNavigationController, for: .secondary)
         splitVC.preferredDisplayMode = .oneBesideSecondary
         splitVC.preferredSplitBehavior = .tile
@@ -243,7 +261,7 @@ final class AdaptiveNavigationContainer: UIViewController {
         splitVC.view.autoresizingMask = [.flexibleWidth, .flexibleHeight]
         splitVC.didMove(toParent: self)
         self.embeddedSplitViewController = splitVC
-        self.sidebarViewController = sidebar
+        self.sidebarColumn = column
         self.embeddedTabBarController = nil
     }
     /// From iPadOS 26 the split view draws its own sidebar toggle in the bar; adding ours put an empty second button
@@ -294,14 +312,7 @@ final class AdaptiveNavigationContainer: UIViewController {
         tabBar.tintColor = PapyrusDesignSystem.Colors.goldLeaf
     }
     private func addSidebarToggleButtons(to splitViewController: UISplitViewController) {
-        let navControllers = [
-            homeNavigationController,
-            profileNavigationController,
-            oracleNavigationController,
-            libraryNavigationController,
-            settingsNavigationController
-        ]
-        for navController in navControllers {
+        for navController in navigationControllers {
             if let rootVC = navController.viewControllers.first {
                 rootVC.navigationItem.leftBarButtonItem = splitViewController.displayModeButtonItem
                 rootVC.navigationItem.leftItemsSupplementBackButton = true
@@ -315,9 +326,9 @@ final class AdaptiveNavigationContainer: UIViewController {
         selectedIndex = target
         if let tabBar = embeddedTabBarController {
             tabBar.selectedIndex = visibleSectionIndices.firstIndex(of: target) ?? 0
-        } else if let sidebar = sidebarViewController {
-            sidebar.selectItem(at: target)
-            embeddedSplitViewController?.setViewController(navigationControllers[target], for: .secondary)
+        } else if let split = embeddedSplitViewController {
+            split.setViewController(navigationControllers[target], for: .secondary)
+            sidebarColumn?.stand()
         }
         refreshSideBars()
     }
@@ -329,30 +340,6 @@ extension AdaptiveNavigationContainer: UITabBarControllerDelegate {
         }
     }
 }
-extension AdaptiveNavigationContainer: SidebarViewControllerDelegate {
-    func sidebar(_ sidebar: SidebarViewController, didSelectItemAt index: Int) {
-        let viewControllers = [
-            homeNavigationController,
-            profileNavigationController,
-            oracleNavigationController,
-            libraryNavigationController,
-            settingsNavigationController
-        ]
-        if index < viewControllers.count {
-            selectedIndex = index
-            let selectedNavController = viewControllers[index]
-            embeddedSplitViewController?.setViewController(selectedNavController, for: .secondary)
-            if needsOwnSidebarToggle, let rootVC = selectedNavController.viewControllers.first {
-                rootVC.navigationItem.leftBarButtonItem = embeddedSplitViewController?.displayModeButtonItem
-                rootVC.navigationItem.leftItemsSupplementBackButton = true
-            }
-            if traitCollection.horizontalSizeClass == .compact {
-                embeddedSplitViewController?.preferredDisplayMode = .secondaryOnly
-            }
-        }
-    }
-}
-
 extension AdaptiveNavigationContainer {
     override func canPerformAction(_ action: Selector, withSender sender: Any?) -> Bool {
         switch action {
@@ -383,155 +370,5 @@ extension AdaptiveNavigationContainer {
 
     @objc func showSettingsFromMenu(_ sender: Any?) {
         selectViewController(at: 4)
-    }
-}
-protocol SidebarViewControllerDelegate: AnyObject {
-    func sidebar(_ sidebar: SidebarViewController, didSelectItemAt index: Int)
-}
-final class SidebarViewController: UIViewController {
-    weak var delegate: SidebarViewControllerDelegate?
-    private lazy var collectionView: UICollectionView = {
-        var config = UICollectionLayoutListConfiguration(appearance: .sidebar)
-        config.backgroundColor = .clear
-        let layout = UICollectionViewCompositionalLayout.list(using: config)
-        let collectionView = UICollectionView(frame: .zero, collectionViewLayout: layout)
-        collectionView.translatesAutoresizingMaskIntoConstraints = false
-        collectionView.delegate = self
-        collectionView.backgroundColor = PapyrusDesignSystem.Colors.Dynamic.cardBackground
-        return collectionView
-    }()
-    private var dataSource: UICollectionViewDiffableDataSource<Section, Item>?
-    private var selectedIndexPath: IndexPath?
-    private var items: [Item] = []
-    var sectionIndices: [Int] = [0, 1, 2, 3, 4]
-    nonisolated enum Section {
-        case main
-    }
-    nonisolated struct Item: Hashable {
-        let title: String
-        let image: UIImage?
-        let index: Int
-    }
-    override func viewDidLoad() {
-        super.viewDidLoad()
-        setupUI()
-        setupDataSource()
-        applyInitialSnapshot()
-    }
-    private func setupUI() {
-        view.backgroundColor = PapyrusDesignSystem.Colors.Dynamic.cardBackground
-        let headerView = createHeaderView()
-        view.addSubview(headerView)
-        view.addSubview(collectionView)
-        NSLayoutConstraint.activate([
-            headerView.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor),
-            headerView.leadingAnchor.constraint(equalTo: view.leadingAnchor),
-            headerView.trailingAnchor.constraint(equalTo: view.trailingAnchor),
-            headerView.heightAnchor.constraint(equalToConstant: LayoutConstants.sidebarHeaderHeight),
-            collectionView.topAnchor.constraint(equalTo: headerView.bottomAnchor),
-            collectionView.leadingAnchor.constraint(equalTo: view.leadingAnchor),
-            collectionView.trailingAnchor.constraint(equalTo: view.trailingAnchor),
-            collectionView.bottomAnchor.constraint(equalTo: view.bottomAnchor)
-        ])
-    }
-    private func createHeaderView() -> UIView {
-        let headerView = UIView()
-        headerView.translatesAutoresizingMaskIntoConstraints = false
-        headerView.backgroundColor = PapyrusDesignSystem.Colors.Dynamic.cardBackground
-        let logoImageView = UIImageView()
-        logoImageView.translatesAutoresizingMaskIntoConstraints = false
-        logoImageView.contentMode = .scaleAspectFit
-        logoImageView.tintColor = PapyrusDesignSystem.Colors.goldLeaf
-        let config = UIImage.SymbolConfiguration(pointSize: LayoutConstants.headerLogoPointSize, weight: .bold)
-        logoImageView.image = UIImage(systemName: "pyramid.fill", withConfiguration: config)
-        let titleLabel = UILabel()
-        titleLabel.translatesAutoresizingMaskIntoConstraints = false
-        titleLabel.text = String(localized: "App of the Dead")
-        titleLabel.font = PapyrusDesignSystem.Typography.title2(for: traitCollection)
-        titleLabel.textColor = PapyrusDesignSystem.Colors.Dynamic.primaryText
-        titleLabel.textAlignment = .center
-        headerView.addSubview(logoImageView)
-        headerView.addSubview(titleLabel)
-        NSLayoutConstraint.activate([
-            logoImageView.centerXAnchor.constraint(equalTo: headerView.centerXAnchor),
-            logoImageView.topAnchor.constraint(equalTo: headerView.topAnchor, constant: LayoutConstants.headerTopPadding),
-            logoImageView.widthAnchor.constraint(equalToConstant: LayoutConstants.headerLogoSize),
-            logoImageView.heightAnchor.constraint(equalToConstant: LayoutConstants.headerLogoSize),
-            titleLabel.topAnchor.constraint(equalTo: logoImageView.bottomAnchor, constant: LayoutConstants.smallPadding),
-            titleLabel.leadingAnchor.constraint(equalTo: headerView.leadingAnchor, constant: LayoutConstants.defaultPadding),
-            titleLabel.trailingAnchor.constraint(equalTo: headerView.trailingAnchor, constant: -LayoutConstants.defaultPadding)
-        ])
-        let separator = UIView()
-        separator.translatesAutoresizingMaskIntoConstraints = false
-        separator.backgroundColor = PapyrusDesignSystem.Colors.Dynamic.separator
-        headerView.addSubview(separator)
-        NSLayoutConstraint.activate([
-            separator.leadingAnchor.constraint(equalTo: headerView.leadingAnchor, constant: LayoutConstants.defaultPadding),
-            separator.trailingAnchor.constraint(equalTo: headerView.trailingAnchor, constant: -LayoutConstants.defaultPadding),
-            separator.bottomAnchor.constraint(equalTo: headerView.bottomAnchor),
-            separator.heightAnchor.constraint(equalToConstant: LayoutConstants.separatorHeight)
-        ])
-        return headerView
-    }
-    private func setupDataSource() {
-        let cellRegistration = UICollectionView.CellRegistration<UICollectionViewListCell, Item> { [weak self] cell, indexPath, item in
-            guard let self = self else { return }
-            var content = cell.defaultContentConfiguration()
-            content.text = item.title
-            content.image = item.image
-            content.imageProperties.tintColor = PapyrusDesignSystem.Colors.goldLeaf
-            content.textProperties.font = PapyrusDesignSystem.Typography.headline(for: self.traitCollection)
-            content.textProperties.color = PapyrusDesignSystem.Colors.Dynamic.primaryText
-            cell.contentConfiguration = content
-            cell.configurationUpdateHandler = { cell, state in
-                var backgroundConfig = UIBackgroundConfiguration.listPlainCell()
-                backgroundConfig.backgroundColor = state.isSelected
-                    ? PapyrusDesignSystem.Colors.goldLeaf.withAlphaComponent(0.22)
-                    : PapyrusDesignSystem.Colors.Dynamic.cardBackground
-                backgroundConfig.cornerRadius = 10
-                cell.backgroundConfiguration = backgroundConfig
-            }
-        }
-        dataSource = UICollectionViewDiffableDataSource<Section, Item>(collectionView: collectionView) { collectionView, indexPath, item in
-            return collectionView.dequeueConfiguredReusableCell(using: cellRegistration, for: indexPath, item: item)
-        }
-    }
-    private func applyInitialSnapshot() {
-        var snapshot = NSDiffableDataSourceSnapshot<Section, Item>()
-        snapshot.appendSections([.main])
-        let allItems = [
-            Item(title: String(localized: "Learn"), image: UIImage(systemName: "book.fill"), index: 0),
-            Item(title: String(localized: "Profile"), image: UIImage(systemName: "person.circle.fill"), index: 1),
-            Item(title: String(localized: "Oracle"), image: UIImage(systemName: "bubble.left.and.exclamationmark.bubble.right.fill"), index: 2),
-            Item(title: String(localized: "Library"), image: UIImage(systemName: "books.vertical"), index: 3),
-            Item(title: String(localized: "Settings"), image: UIImage(systemName: "gearshape.fill"), index: 4)
-        ]
-        items = allItems.filter { sectionIndices.contains($0.index) }
-        snapshot.appendItems(items)
-        dataSource?.apply(snapshot, animatingDifferences: false)
-        if let firstItem = items.first {
-            selectItem(at: firstItem.index)
-        }
-    }
-    override func viewIsAppearing(_ animated: Bool) {
-        super.viewIsAppearing(animated)
-        if let selectedIndexPath {
-            collectionView.selectItem(at: selectedIndexPath, animated: false, scrollPosition: [])
-        }
-    }
-    func selectItem(at index: Int) {
-        loadViewIfNeeded()
-        guard let row = items.firstIndex(where: { $0.index == index }) else { return }
-        let indexPath = IndexPath(item: row, section: 0)
-        collectionView.selectItem(at: indexPath, animated: false, scrollPosition: [])
-        selectedIndexPath = indexPath
-    }
-}
-extension SidebarViewController: UICollectionViewDelegate {
-    func collectionView(_ collectionView: UICollectionView, didSelectItemAt indexPath: IndexPath) {
-        if let item = dataSource?.itemIdentifier(for: indexPath) {
-            delegate?.sidebar(self, didSelectItemAt: item.index)
-            selectedIndexPath = indexPath
-        }
     }
 }

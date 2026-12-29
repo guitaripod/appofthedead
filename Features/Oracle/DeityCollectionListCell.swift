@@ -160,14 +160,7 @@ final class DeityCollectionListCell: UICollectionViewCell {
         
         avatarContainerView.backgroundColor = deityColor.withAlphaComponent(0.9)
         
-        let iconName = deity.avatar
-        let config = UIImage.SymbolConfiguration(pointSize: 22, weight: .medium)
-        
-        if let image = UIImage(systemName: iconName) {
-            avatarImageView.image = image.withConfiguration(config)
-        } else {
-            avatarImageView.image = UIImage(systemName: "person.circle.fill")?.withConfiguration(config)
-        }
+        avatarImageView.image = IconProvider.emblem(deity.avatar, pointSize: 22)
         avatarImageView.tintColor = .white
         
         

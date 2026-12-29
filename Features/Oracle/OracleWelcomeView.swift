@@ -36,7 +36,7 @@ final class OracleWelcomeView: UIView {
         stack.arrangedSubviews.forEach { $0.removeFromSuperview() }
         let accent = PapyrusDesignSystem.Colors.tradition(deity.color)
 
-        let glyph = GlowingGlyphView(symbol: UIImage(systemName: deity.avatar) == nil ? "sparkles" : deity.avatar, color: accent, diameter: 72, pointSize: 30)
+        let glyph = GlowingGlyphView(symbol: deity.avatar, color: accent, diameter: 72, pointSize: 30)
         glyph.pulse()
         let eyebrow = makeEyebrowLabel(deity.tradition, color: accent)
         let name = makeSerifLabel(deity.name, size: 32, weight: .bold)
@@ -144,7 +144,7 @@ final class OracleDeityTitleView: UIControl {
 
     func configure(deity: OracleViewModel.Deity) {
         let accent = PapyrusDesignSystem.Colors.tradition(deity.color)
-        emblem.image = UIImage(systemName: deity.avatar) ?? UIImage(systemName: "sparkles")
+        emblem.image = IconProvider.emblem(deity.avatar, pointSize: 13, weight: .semibold)
         emblem.tintColor = accent
         emblemBackground.backgroundColor = accent.withAlphaComponent(0.18)
         nameLabel.text = deity.name

@@ -401,6 +401,7 @@ final class OracleViewController: UIViewController {
             self.backdrop.glowColor = accent
         }
         summonView?.setDeity(color: accent)
+        unavailableView?.show(deity)
     }
 
     private func showSummon() {
@@ -463,6 +464,7 @@ final class OracleViewController: UIViewController {
                 unavailable.trailingAnchor.constraint(equalTo: view.trailingAnchor),
             ])
             unavailableView = unavailable
+            if let deity = viewModel.selectedDeity { unavailable.show(deity) }
         }
         summonView?.isHidden = true
         unavailable.isHidden = false

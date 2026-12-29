@@ -95,6 +95,24 @@ nonisolated struct Chapter: Codable {
     var wordCount: Int
 }
 
+/// A book someone is in the middle of, without its chapters: what a shelf shows of it.
+nonisolated struct OpenBook: Codable, FetchableRecord, Equatable, Sendable {
+    var id: String
+    var beliefSystemId: String
+    var title: String
+    var readingProgress: Double
+
+    static func latest(for userId: String, limit: Int, in db: Database) throws -> [OpenBook] {
+        try OpenBook.fetchAll(db, sql: """
+            SELECT books.id, books.beliefSystemId, books.title, book_progress.readingProgress
+            FROM book_progress JOIN books ON books.id = book_progress.bookId
+            WHERE book_progress.userId = ? AND book_progress.isCompleted = 0 AND book_progress.readingProgress > 0
+            ORDER BY book_progress.lastReadAt DESC, books.id
+            LIMIT ?
+            """, arguments: [userId, limit])
+    }
+}
+
 nonisolated struct BookProgress: Codable, FetchableRecord, PersistableRecord {
     var id: String
     var userId: String

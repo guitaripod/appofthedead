@@ -1,5 +1,5 @@
 import UIKit
-extension UIColor {
+nonisolated extension UIColor {
     convenience init?(hex: String) {
         let r, g, b: CGFloat
         var hexSanitized = hex.trimmingCharacters(in: .whitespacesAndNewlines)

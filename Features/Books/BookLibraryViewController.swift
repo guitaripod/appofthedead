@@ -146,6 +146,28 @@ final class BookLibraryViewController: UIViewController {
         DuoSideBar.install(items, on: self)
     }
 
+    /// Opens a book from outside the Library, or the plans when its path is not open to this person.
+    func openBook(withId id: String) {
+        do {
+            guard let book = try DatabaseManager.shared.getBook(by: id) else {
+                MidgarLog.notice("The library has no book \(id)", category: .ui)
+                return
+            }
+            open(book, isUnlocked: viewModel.isBookUnlocked(book))
+        } catch {
+            Diagnostics.logError(error, context: "Opening a book from the sidebar", category: .database)
+        }
+    }
+
+    private func open(_ book: Book, isUnlocked: Bool) {
+        guard isUnlocked else {
+            present(PaywallViewController(reason: .lockedPath(beliefSystemId: book.beliefSystemId)), animated: true)
+            return
+        }
+        let reader = BookReaderViewController(viewModel: BookReaderViewModel(book: book, userId: viewModel.userId))
+        present(Self.readerPresentation(of: reader), animated: true)
+    }
+
     /// A reader keeps the whole display, so its bars can carry the page's own actions at the foot of the side bar.
     private static func readerPresentation(of reader: BookReaderViewController) -> UIViewController {
         let navigation = UINavigationController(rootViewController: reader)
@@ -569,7 +591,7 @@ private class BookCollectionViewCell: UICollectionViewCell {
         
         
         if let beliefSystem = beliefSystem {
-            coverImageView.image = IconProvider.beliefSystemIcon(for: beliefSystem.icon, color: PapyrusDesignSystem.Colors.tradition(beliefSystem.color))
+            coverImageView.image = IconProvider.emblem(beliefSystem.icon)
             coverImageView.tintColor = PapyrusDesignSystem.Colors.tradition(beliefSystem.color)
         } else {
             coverImageView.image = UIImage(systemName: "book.closed.fill")

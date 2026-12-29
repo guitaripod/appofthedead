@@ -184,7 +184,7 @@ class PapyrusModal: UIViewController, UIAdaptivePresentationControllerDelegate {
         
         
         let avatarImageView = UIImageView()
-        if let symbolImage = UIImage(systemName: deity.avatar) {
+        if let symbolImage = IconProvider.mark(deity.avatar, pointSize: 40) {
             avatarImageView.image = symbolImage
             avatarImageView.tintColor = UIColor { [weak self] traitCollection in
                 let baseColor = UIColor(hex: self?.deity.color ?? "") ?? UIColor.systemPurple

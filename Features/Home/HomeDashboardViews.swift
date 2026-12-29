@@ -9,6 +9,8 @@ struct HomeDashboard {
     var verdict: Verdict?
     var omen: DailyOmen?
     var omenAnswer: String?
+    /// Home carries the sidebar's button in its header where it has no bar.
+    var showsSidebarButton = false
 }
 
 /// A card surface of the night look: raised, hairline-bordered, continuous corners.
@@ -59,9 +61,8 @@ final class JudgmentHomeCard: DashboardCardView {
     }
 
     private func buildInvitation() {
-        let glyph = UIImageView(image: UIImage(systemName: "scalemass.fill"))
+        let glyph = UIImageView(image: IconProvider.mark(TraditionGlyph.scales.rawValue, pointSize: 32))
         glyph.tintColor = PapyrusDesignSystem.Colors.Core.goldLeaf
-        glyph.preferredSymbolConfiguration = UIImage.SymbolConfiguration(pointSize: 26, weight: .medium)
         glyph.setContentHuggingPriority(.required, for: .horizontal)
         let title = makeSerifLabel(String(localized: "Where will your soul go?"), size: 21, alignment: .natural)
         let body = makeBodyLabel(String(localized: "Six traditions weigh your heart in two minutes."), size: 15, alignment: .natural)
@@ -106,6 +107,7 @@ final class JudgmentHomeCard: DashboardCardView {
         retake.addAction(UIAction { [weak self] _ in self?.onRetake?() }, for: .touchUpInside)
         retake.setContentHuggingPriority(.required, for: .horizontal)
         let buttons = UIStackView(arrangedSubviews: [open, retake])
+        buttons.axis = traitCollection.preferredContentSizeCategory.isAccessibilityCategory ? .vertical : .horizontal
         buttons.spacing = 8
         content.setCustomSpacing(16, after: realms)
         content.addArrangedSubview(buttons)

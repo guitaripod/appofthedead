@@ -274,7 +274,7 @@ final class OracleMessageCell: UITableViewCell {
         header.isHidden = false
         nameLabel.text = deity.name
         nameLabel.textColor = accent
-        avatar.image = UIImage(systemName: deity.avatar) ?? UIImage(systemName: "sparkles")
+        avatar.image = IconProvider.emblem(deity.avatar, pointSize: 12, weight: .semibold)
         avatar.tintColor = accent
         avatarBackground.backgroundColor = accent.withAlphaComponent(0.16)
     }

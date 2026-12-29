@@ -108,7 +108,7 @@ final class PathMapViewController: UIViewController {
         stack.translatesAutoresizingMaskIntoConstraints = false
         scrollView.addSubview(stack)
 
-        let glyph = GlowingGlyphView(symbol: IconProvider.symbolName(for: viewModel.beliefSystem.icon) ?? "sparkles", color: accent, diameter: 84, pointSize: 34)
+        let glyph = GlowingGlyphView(symbol: viewModel.beliefSystem.icon, color: accent, diameter: 84, pointSize: 34)
         let title = makeSerifLabel(viewModel.beliefSystem.name, size: 32, weight: .bold)
         title.accessibilityTraits = .header
         let description = makeBodyLabel(viewModel.beliefSystem.description, size: 15)

@@ -1,8 +1,13 @@
 import MidgarUI
 import UIKit
 final class PathCollectionViewCell: UICollectionViewCell {
-    private var pathPreview: PathPreview?
-    private var isShowingPreview = false
+    /// The height every card of a row stands at: the picture and the bar as they are, the words at the text size now set.
+    static func height(isTablet: Bool, traits: UITraitCollection) -> CGFloat {
+        let base: CGFloat = isTablet ? 204 : 182
+        return UIFontMetrics(forTextStyle: .footnote).scaledValue(for: base - fixedHeight, compatibleWith: traits) + fixedHeight
+    }
+
+    private static let fixedHeight: CGFloat = 116
     private lazy var containerView: UIView = {
         let view = UIView()
         view.translatesAutoresizingMaskIntoConstraints = false
@@ -32,6 +37,7 @@ final class PathCollectionViewCell: UICollectionViewCell {
     private lazy var nameLabel: UILabel = {
         let label = UILabel()
         label.font = PapyrusDesignSystem.Typography.serif(16, weight: .semibold)
+        label.adjustsFontForContentSizeCategory = true
         label.textAlignment = .center
         label.numberOfLines = 2
         label.adjustsFontSizeToFitWidth = true
@@ -51,7 +57,8 @@ final class PathCollectionViewCell: UICollectionViewCell {
     }()
     private lazy var xpLabel: UILabel = {
         let label = UILabel()
-        label.font = .systemFont(ofSize: 12, weight: .medium)
+        label.font = PapyrusDesignSystem.Typography.rounded(12, weight: .medium, textStyle: .caption1)
+        label.adjustsFontForContentSizeCategory = true
         label.textAlignment = .center
         label.textColor = UIColor.Papyrus.secondaryText
         label.setContentCompressionResistancePriority(.required, for: .vertical)
@@ -101,28 +108,10 @@ final class PathCollectionViewCell: UICollectionViewCell {
         imageView.preferredSymbolConfiguration = UIImage.SymbolConfiguration(pointSize: 11, weight: .bold)
         return imageView
     }()
-    private lazy var previewContainer: UIView = {
-        let view = UIView()
-        view.translatesAutoresizingMaskIntoConstraints = false
-        view.backgroundColor = UIColor.Papyrus.aged.withAlphaComponent(0.15)
-        view.layer.cornerRadius = 8
-        view.isHidden = true
-        view.alpha = 0
-        return view
-    }()
-    private lazy var previewLabel: UILabel = {
-        let label = UILabel()
-        label.translatesAutoresizingMaskIntoConstraints = false
-        label.font = .systemFont(ofSize: 10, weight: .regular)
-        label.textColor = UIColor.Papyrus.secondaryText
-        label.numberOfLines = 2
-        label.textAlignment = .center
-        return label
-    }()
     private lazy var mistakeBadge: UIView = {
         let view = UIView()
         view.translatesAutoresizingMaskIntoConstraints = false
-        view.backgroundColor = UIColor.systemRed
+        view.backgroundColor = PapyrusDesignSystem.Colors.Core.tombRed
         view.layer.cornerRadius = 10
         view.isHidden = true
         return view
@@ -130,7 +119,8 @@ final class PathCollectionViewCell: UICollectionViewCell {
     private lazy var mistakeCountLabel: UILabel = {
         let label = UILabel()
         label.translatesAutoresizingMaskIntoConstraints = false
-        label.font = .systemFont(ofSize: 12, weight: .semibold)
+        label.font = PapyrusDesignSystem.Typography.rounded(12, weight: .bold, textStyle: .caption1)
+        label.adjustsFontForContentSizeCategory = true
         label.textColor = .white
         label.textAlignment = .center
         return label
@@ -155,8 +145,6 @@ final class PathCollectionViewCell: UICollectionViewCell {
         lockOverlay.addSubview(lockIconImageView)
         containerView.addSubview(statusBadge)
         statusBadge.addSubview(statusIcon)
-        containerView.addSubview(previewContainer)
-        previewContainer.addSubview(previewLabel)
         containerView.addSubview(mistakeBadge)
         mistakeBadge.addSubview(mistakeCountLabel)
         NSLayoutConstraint.activate([
@@ -189,13 +177,6 @@ final class PathCollectionViewCell: UICollectionViewCell {
             statusIcon.centerYAnchor.constraint(equalTo: statusBadge.centerYAnchor),
             statusIcon.widthAnchor.constraint(equalToConstant: 16),
             statusIcon.heightAnchor.constraint(equalToConstant: 16),
-            previewContainer.leadingAnchor.constraint(equalTo: containerView.leadingAnchor, constant: 8),
-            previewContainer.trailingAnchor.constraint(equalTo: containerView.trailingAnchor, constant: -8),
-            previewContainer.bottomAnchor.constraint(equalTo: containerView.bottomAnchor, constant: -8),
-            previewLabel.leadingAnchor.constraint(equalTo: previewContainer.leadingAnchor, constant: 4),
-            previewLabel.trailingAnchor.constraint(equalTo: previewContainer.trailingAnchor, constant: -4),
-            previewLabel.topAnchor.constraint(equalTo: previewContainer.topAnchor, constant: 4),
-            previewLabel.bottomAnchor.constraint(equalTo: previewContainer.bottomAnchor, constant: -4),
             mistakeBadge.topAnchor.constraint(equalTo: containerView.topAnchor, constant: 8),
             mistakeBadge.leadingAnchor.constraint(equalTo: containerView.leadingAnchor, constant: 8),
             mistakeBadge.widthAnchor.constraint(greaterThanOrEqualToConstant: 20),
@@ -205,13 +186,9 @@ final class PathCollectionViewCell: UICollectionViewCell {
             mistakeCountLabel.leadingAnchor.constraint(greaterThanOrEqualTo: mistakeBadge.leadingAnchor, constant: 4),
             mistakeCountLabel.trailingAnchor.constraint(lessThanOrEqualTo: mistakeBadge.trailingAnchor, constant: -4)
         ])
-        let longPressGesture = UILongPressGestureRecognizer(target: self, action: #selector(handleLongPress(_:)))
-        longPressGesture.minimumPressDuration = 0.5
-        addGestureRecognizer(longPressGesture)
     }
-    func configure(with item: PathItem, preview: PathPreview? = nil) {
-        self.pathPreview = preview
-        iconImageView.image = IconProvider.beliefSystemIcon(for: item.icon, color: item.color, size: 28)
+    func configure(with item: PathItem) {
+        iconImageView.image = IconProvider.emblem(item.icon, pointSize: 28)
         nameLabel.text = item.name
         containerView.backgroundColor = PapyrusDesignSystem.Colors.Core.surface.withAlphaComponent(0.88)
         iconWell.backgroundColor = item.color.withAlphaComponent(item.isUnlocked ? 0.16 : 0.08)
@@ -249,34 +226,12 @@ final class PathCollectionViewCell: UICollectionViewCell {
         default:
             statusBadge.isHidden = true
         }
-        if let preview = preview, item.isUnlocked {
-            let topicsText = preview.keyTopics.prefix(2).joined(separator: " • ")
-            previewLabel.text = topicsText
-        }
         if item.mistakeCount > 0 && item.isUnlocked {
             mistakeBadge.isHidden = false
             mistakeCountLabel.text = "\(item.mistakeCount)"
         } else {
             mistakeBadge.isHidden = true
         }
-    }
-    @objc private func handleLongPress(_ gesture: UILongPressGestureRecognizer) {
-        guard gesture.state == .began, pathPreview != nil else { return }
-        togglePreview()
-    }
-    private func togglePreview() {
-        isShowingPreview.toggle()
-        UIView.animate(withDuration: 0.3, delay: 0, usingSpringWithDamping: 0.8, initialSpringVelocity: 0.5, options: .curveEaseInOut) {
-            self.previewContainer.isHidden = !self.isShowingPreview
-            self.previewContainer.alpha = self.isShowingPreview ? 1 : 0
-            if self.isShowingPreview {
-                self.contentStackView.transform = CGAffineTransform(scaleX: 0.95, y: 0.95)
-            } else {
-                self.contentStackView.transform = .identity
-            }
-        }
-        let impact = UIImpactFeedbackGenerator(style: .light)
-        impact.impactOccurred()
     }
     override func prepareForReuse() {
         super.prepareForReuse()
@@ -292,11 +247,6 @@ final class PathCollectionViewCell: UICollectionViewCell {
         statusIcon.image = nil
         containerView.layer.borderColor = UIColor.white.withAlphaComponent(0.08).cgColor
         iconImageView.alpha = 1
-        previewContainer.isHidden = true
-        previewContainer.alpha = 0
-        isShowingPreview = false
-        contentStackView.transform = .identity
-        pathPreview = nil
         mistakeBadge.isHidden = true
         mistakeCountLabel.text = nil
     }

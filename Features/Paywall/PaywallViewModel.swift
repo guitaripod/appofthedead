@@ -13,6 +13,8 @@ enum PaywallReason {
     case premiumWeekEnded
     /// Opened from a campaign's ribbon.
     case campaign
+    /// Opened from the crown or the Premium Week in the sidebar.
+    case sidebar
 
     /// Where the paywall came from, as `paywall.view` reports it.
     var placement: MidgarSignal.Placement {
@@ -27,6 +29,8 @@ enum PaywallReason {
             return .moment
         case .campaign:
             return .ribbon
+        case .sidebar:
+            return .sidebar
         }
     }
 
@@ -36,7 +40,7 @@ enum PaywallReason {
             return String(localized: "Unlock Your Journey")
         case .oracleLimit:
             return String(localized: "Continue the Conversation")
-        case .generalUpgrade, .campaign:
+        case .generalUpgrade, .campaign, .sidebar:
             return String(localized: "Unlock Everything")
         case .lessonFinished:
             return String(localized: "Keep the Journey Going")
@@ -51,7 +55,7 @@ enum PaywallReason {
             return String(localized: "Every path, every deity, every lesson — one membership")
         case .oracleLimit:
             return String(localized: "Unlimited wisdom from all 21 divine guides")
-        case .generalUpgrade, .campaign:
+        case .generalUpgrade, .campaign, .sidebar:
             guard showsOracle else { return String(localized: "Every path, every deity, every lesson — one membership") }
             return String(localized: "All 21 paths, unlimited Oracle and every path still to come")
         case .lessonFinished(let nextPath):
@@ -339,7 +343,7 @@ final class PaywallViewModel {
                 ("book.fill", String(localized: "All 21 Learning Paths"), paths ?? String(localized: "Every lesson and quiz included")),
                 ("sparkles", String(localized: "Everything We Add Next"), String(localized: "New paths included as they arrive"))
             ]
-        case .generalUpgrade, .campaign, .premiumWeekEnded:
+        case .generalUpgrade, .campaign, .sidebar, .premiumWeekEnded:
             rows = [
                 ("book.fill", String(localized: "All 21 Learning Paths"), paths ?? String(localized: "From Valhalla to the Duat")),
                 generative.showsOracle
@@ -361,7 +365,7 @@ final class PaywallViewModel {
             return ProductIdentifier.allCases.first { $0.beliefSystemId == id }
         case .oracleLimit(let deityId, _):
             return ProductIdentifier.deityPack(for: deityId)
-        case .generalUpgrade, .campaign, .premiumWeekEnded:
+        case .generalUpgrade, .campaign, .sidebar, .premiumWeekEnded:
             return nil
         }
     }
@@ -377,7 +381,7 @@ final class PaywallViewModel {
             return String(localized: "Or unlock just \(nextPath.name) for \(price)")
         case .oracleLimit:
             return String(localized: "Or get the \(product.displayName) for \(price)")
-        case .generalUpgrade, .campaign, .premiumWeekEnded:
+        case .generalUpgrade, .campaign, .sidebar, .premiumWeekEnded:
             return nil
         }
     }

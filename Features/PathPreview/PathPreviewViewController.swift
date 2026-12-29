@@ -142,7 +142,7 @@ class PathPreviewViewController: UIViewController {
     
     private func configure() {
         
-        iconImageView.image = IconProvider.beliefSystemIcon(for: beliefSystem.icon, color: PapyrusDesignSystem.Colors.tradition(beliefSystem.color), size: 40)
+        iconImageView.image = IconProvider.emblem(beliefSystem.icon, pointSize: 40)
         titleLabel.text = beliefSystem.name
         
         

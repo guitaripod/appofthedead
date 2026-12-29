@@ -217,29 +217,26 @@ final class HomeViewController: UIViewController {
             let spacing = layoutManager.spacing(for: .medium, traitCollection: traitCollection)
             let insets = layoutManager.contentInsets(for: traitCollection)
             if columnCount > 1 {
-                let itemWidth = 1.0 / CGFloat(columnCount)
-                let itemSize = NSCollectionLayoutSize(
-                    widthDimension: .fractionalWidth(itemWidth),
+                let rowWidth = containerWidth - insets.left - insets.right
+                let cardWidth = (rowWidth - spacing * CGFloat(columnCount - 1)) / CGFloat(columnCount)
+                let item = NSCollectionLayoutItem(layoutSize: NSCollectionLayoutSize(
+                    widthDimension: .absolute(cardWidth.rounded(.down)),
                     heightDimension: .fractionalHeight(1.0)
-                )
-                let item = NSCollectionLayoutItem(layoutSize: itemSize)
-                item.contentInsets = NSDirectionalEdgeInsets(
-                    top: spacing/2, leading: spacing/2,
-                    bottom: spacing/2, trailing: spacing/2
-                )
-                let groupHeight: CGFloat = tabletLayout ? 220 : 190
+                ))
+                let groupHeight = PathCollectionViewCell.height(isTablet: tabletLayout, traits: traitCollection)
                 let groupSize = NSCollectionLayoutSize(
                     widthDimension: .fractionalWidth(1.0),
                     heightDimension: .absolute(groupHeight)
                 )
                 let group = NSCollectionLayoutGroup.horizontal(
                     layoutSize: groupSize,
-                    subitem: item,
+                    repeatingSubitem: item,
                     count: columnCount
                 )
+                group.interItemSpacing = .flexible(spacing)
                 let section = NSCollectionLayoutSection(group: group)
                 section.contentInsets = NSDirectionalEdgeInsets(
-                    top: insets.top,
+                    top: 0,
                     leading: insets.left,
                     bottom: insets.bottom,
                     trailing: insets.right
@@ -275,7 +272,7 @@ final class HomeViewController: UIViewController {
                 )
                 let section = NSCollectionLayoutSection(group: group)
                 section.contentInsets = NSDirectionalEdgeInsets(
-                    top: insets.top,
+                    top: 0,
                     leading: insets.left,
                     bottom: insets.bottom,
                     trailing: insets.right
@@ -298,13 +295,8 @@ final class HomeViewController: UIViewController {
         }, configuration: configuration)
     }
     private func createCollectionDataSource() -> UICollectionViewDiffableDataSource<Section, PathItem> {
-        let gridCellRegistration = UICollectionView.CellRegistration<PathCollectionViewCell, PathItem> { [weak self] cell, indexPath, item in
-            let preview = self?.viewModel.pathPreview(for: item.id)
-            cell.configure(with: item, preview: preview)
-        }
-        let iPadGridCellRegistration = UICollectionView.CellRegistration<PathCollectionViewCellIPad, PathItem> { [weak self] cell, indexPath, item in
-            let preview = self?.viewModel.pathPreview(for: item.id)
-            cell.configure(with: item, preview: preview)
+        let gridCellRegistration = UICollectionView.CellRegistration<PathCollectionViewCell, PathItem> { cell, _, item in
+            cell.configure(with: item)
         }
         let listCellRegistration = UICollectionView.CellRegistration<PathListCell, PathItem> { [weak self] cell, indexPath, item in
             let preview = self?.viewModel.pathPreview(for: item.id)
@@ -544,6 +536,15 @@ extension HomeViewController {
         )
         present(completionVC, animated: true)
     }
+    /// Reviews what went wrong on one path, from outside Home.
+    func reviewMistakes(inPath id: String) {
+        loadViewIfNeeded()
+        viewModel.loadData()
+        guard let item = viewModel.pathItems.first(where: { $0.id == id }),
+              let beliefSystem = viewModel.beliefSystems.first(where: { $0.id == id }) else { return }
+        startMistakeReview(for: item, beliefSystem: beliefSystem)
+    }
+
     private func startMistakeReview(for item: PathItem, beliefSystem: BeliefSystem) {
         guard let user = viewModel.currentUser else { return }
         do {
@@ -587,11 +588,19 @@ extension HomeViewController: HomeHeaderViewDelegate {
         }
         dashboard.premiumWeekDaysLeft = StoreAccess.shared.hasAllAccess ? nil : PremiumWeekPass.shared.daysLeft
         dashboard.verdict = JudgmentStore().verdict
+        dashboard.showsSidebarButton = !(adaptiveContainer?.standsInColumns ?? false)
         if let omen = todayOmen() {
             dashboard.omen = omen
             dashboard.omenAnswer = omenService.answer(for: omen)
         }
         return dashboard
+    }
+
+    /// The day's omen as the sidebar tells it, with the answer once there is one.
+    var omenForSidebar: AotdSidebarOutline.Omen? {
+        todayOmen().map { omen in
+            AotdSidebarOutline.Omen(pathName: omen.pathName, isRight: omenService.answer(for: omen).map(omen.isCorrect))
+        }
     }
 
     /// The day's omen, chosen once a day: picking it walks every question in the app, and the header asks for it on every
@@ -642,6 +651,10 @@ extension HomeViewController: HomeHeaderViewDelegate {
             animated: true
         )
         UIAccessibility.post(notification: .layoutChanged, argument: collectionView)
+    }
+
+    func sidebarButtonTapped() {
+        adaptiveContainer?.toggleSidebar()
     }
 
     func profileButtonTapped() {

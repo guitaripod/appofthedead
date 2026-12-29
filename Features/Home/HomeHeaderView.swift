@@ -1,5 +1,6 @@
 import UIKit
 import AppOfTheDeadCore
+import MidgarUI
 
 /// The top of Home: the title and the person's standing, the Premium Week countdown, the Judgment, the day's omen,
 /// and the heading over the paths.
@@ -28,7 +29,17 @@ final class HomeHeaderView: UICollectionReusableView {
         return label
     }()
 
-    private lazy var profileButton: UIButton = {
+    private lazy var profileButton = Self.roundButton(symbol: "person.fill", label: String(localized: "Profile")) { [weak self] in
+        self?.delegate?.profileButtonTapped()
+    }
+
+    /// The sidebar's button stands here on a phone, where Home has no bar to carry it. It takes the profile button's room:
+    /// Profile is a tab there and the head of the sidebar.
+    private lazy var sidebarButton = Self.roundButton(symbol: "sidebar.leading", label: MidgarSidebar.buttonLabel) { [weak self] in
+        self?.delegate?.sidebarButtonTapped()
+    }
+
+    private static func roundButton(symbol: String, label: String, action: @escaping () -> Void) -> UIButton {
         let button = UIButton(type: .system)
         button.translatesAutoresizingMaskIntoConstraints = false
         button.backgroundColor = PapyrusDesignSystem.Colors.Core.surfaceRaised
@@ -36,11 +47,16 @@ final class HomeHeaderView: UICollectionReusableView {
         button.layer.borderWidth = 1
         button.layer.borderColor = PapyrusDesignSystem.Colors.Core.goldLeaf.withAlphaComponent(0.6).cgColor
         button.tintColor = PapyrusDesignSystem.Colors.Core.goldLeaf
-        button.setImage(UIImage(systemName: "person.fill"), for: .normal)
-        button.accessibilityLabel = String(localized: "Profile")
-        button.addAction(UIAction { [weak self] _ in self?.delegate?.profileButtonTapped() }, for: .touchUpInside)
+        button.setImage(UIImage(systemName: symbol), for: .normal)
+        button.setPreferredSymbolConfiguration(UIImage.SymbolConfiguration(pointSize: 17), forImageIn: .normal)
+        button.accessibilityLabel = label
+        button.addAction(UIAction { _ in action() }, for: .touchUpInside)
+        NSLayoutConstraint.activate([
+            button.widthAnchor.constraint(equalToConstant: 40),
+            button.heightAnchor.constraint(equalToConstant: 40),
+        ])
         return button
-    }()
+    }
 
     private let xpLabel = UILabel()
     private let streakLabel = UILabel()
@@ -51,14 +67,14 @@ final class HomeHeaderView: UICollectionReusableView {
         let titles = UIStackView(arrangedSubviews: [titleLabel, subtitleLabel])
         titles.axis = .vertical
         titles.spacing = 2
-        let top = UIStackView(arrangedSubviews: [titles, profileButton])
+        let top = UIStackView(arrangedSubviews: [sidebarButton, titles, profileButton])
         top.alignment = .center
         top.spacing = 12
         let stack = UIStackView(arrangedSubviews: [top, statsRow, dynamicStack])
         stack.axis = .vertical
         stack.spacing = 14
         stack.translatesAutoresizingMaskIntoConstraints = false
-        stack.layoutMargins = UIEdgeInsets(top: 8, left: 4, bottom: 12, right: 4)
+        stack.layoutMargins = UIEdgeInsets(top: 8, left: 0, bottom: 14, right: 0)
         stack.isLayoutMarginsRelativeArrangement = true
         return stack
     }()
@@ -77,8 +93,6 @@ final class HomeHeaderView: UICollectionReusableView {
             mainStack.leadingAnchor.constraint(equalTo: leadingAnchor),
             mainStack.trailingAnchor.constraint(equalTo: trailingAnchor),
             mainStack.bottomAnchor.constraint(equalTo: bottomAnchor),
-            profileButton.widthAnchor.constraint(equalToConstant: 40),
-            profileButton.heightAnchor.constraint(equalToConstant: 40),
         ])
     }
 
@@ -87,9 +101,11 @@ final class HomeHeaderView: UICollectionReusableView {
     }
 
     func configure(_ dashboard: HomeDashboard) {
+        sidebarButton.isHidden = !dashboard.showsSidebarButton
+        profileButton.isHidden = dashboard.showsSidebarButton
         statsRow.arrangedSubviews.forEach { $0.removeFromSuperview() }
-        statsRow.addArrangedSubview(statPill(symbol: "star.fill", value: "\(dashboard.xp)", caption: String(localized: "XP"), color: PapyrusDesignSystem.Colors.Core.goldLeaf))
-        statsRow.addArrangedSubview(statPill(symbol: "flame.fill", value: "\(dashboard.streak)", caption: String(localized: "Day Streak"), color: UIColor(hex: 0xF07E62)))
+        statsRow.addArrangedSubview(statPill(symbol: "star.fill", value: dashboard.xp.formatted(), caption: String(localized: "XP"), color: PapyrusDesignSystem.Colors.Core.goldLeaf))
+        statsRow.addArrangedSubview(statPill(symbol: "flame.fill", value: dashboard.streak.formatted(), caption: String(localized: "Day Streak"), color: UIColor(hex: 0xF07E62)))
         statsRow.addArrangedSubview(UIView())
 
         dynamicStack.arrangedSubviews.forEach { $0.removeFromSuperview() }
@@ -152,6 +168,7 @@ final class HomeHeaderView: UICollectionReusableView {
 }
 
 protocol HomeHeaderViewDelegate: AnyObject {
+    func sidebarButtonTapped()
     func profileButtonTapped()
     func premiumWeekTapped()
     func judgmentCardTapped(reviewing: Bool)

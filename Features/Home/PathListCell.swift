@@ -335,7 +335,7 @@ final class PathListCell: UICollectionViewCell {
             
             
             iconContainerView.backgroundColor = item.color.withAlphaComponent(0.9)
-            iconImageView.image = IconProvider.beliefSystemIcon(for: item.icon, color: PapyrusDesignSystem.Colors.Core.ink)
+            iconImageView.image = IconProvider.emblem(item.icon)
             iconImageView.tintColor = PapyrusDesignSystem.Colors.Core.ink
             iconImageView.isHidden = false
             lockIconImageView.isHidden = true

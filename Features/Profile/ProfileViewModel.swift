@@ -34,8 +34,10 @@ final class ProfileViewModel {
         onDataUpdate?()
     }
 
-    var displayName: String {
-        UserDefaults.standard.string(forKey: Self.displayNameKey) ?? Self.defaultDisplayName
+    var displayName: String { Self.storedDisplayName }
+
+    static var storedDisplayName: String {
+        UserDefaults.standard.string(forKey: displayNameKey) ?? defaultDisplayName
     }
 
     func updateDisplayName(_ name: String) {
@@ -45,8 +47,10 @@ final class ProfileViewModel {
         onDataUpdate?()
     }
 
-    var rankTitle: String {
-        switch user?.currentLevel ?? 1 {
+    var rankTitle: String { Self.rankTitle(level: user?.currentLevel ?? 1) }
+
+    static func rankTitle(level: Int) -> String {
+        switch level {
         case ..<2: return String(localized: "First Step")
         case 2...3: return String(localized: "Seeker")
         case 4...6: return String(localized: "Wisdom Seeker")

@@ -8,6 +8,7 @@ Where will your soul go? App of the Dead opens with the Judgment: nine questions
 
 ```
 App/                     entry point, services, GRDB database, on-device model (MLX), shared UI
+App/Sidebar/             what the sidebar lists, and its wiring: a drawer on iPhone, a column on iPad
 Features/<Feature>/      view controllers, view models and views per feature (programmatic UIKit, MVVM)
 Core/AppOfTheDeadCore/   Swift package with the content models: BeliefSystem, Lesson, Question, MasteryTest, Deity
 Resources/               assets, string catalog, belief_systems/ (one JSON file per path: lessons and questions), achievements
@@ -16,7 +17,7 @@ Tests/aotdTests/         unit and StoreKit tests
 
 ## Build
 
-iOS 18.2 or later, iPhone. MidgarKit is a local package in the Midgar monorepo (`packages/MidgarKit`).
+iOS 18.2 or later, iPhone and iPad. MidgarKit is a local package in the Midgar monorepo (`packages/MidgarKit`).
 
 ```
 open aotd.xcodeproj
@@ -25,3 +26,5 @@ swift test --package-path Core/AppOfTheDeadCore
 ```
 
 `Products.storekit` holds every product for local purchase testing.
+
+`MIDGAR_SIDEBAR=open|end|drag|<item id>` in the environment of a Debug build opens the sidebar by itself, scrolls it to its end, measures its drag or follows one of its items.

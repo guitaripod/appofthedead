@@ -7,6 +7,7 @@ final class GlowingGlyphView: UIView {
     private let ring = UIView()
     private let imageView = UIImageView()
 
+    /// `symbol` names an SF Symbol, a tradition's icon or a `TraditionGlyph`.
     init(symbol: String, color: UIColor, diameter: CGFloat = 92, pointSize: CGFloat = 38) {
         super.init(frame: .zero)
         translatesAutoresizingMaskIntoConstraints = false
@@ -22,10 +23,9 @@ final class GlowingGlyphView: UIView {
         ring.layer.shadowRadius = glow.radius
         ring.layer.shadowOffset = glow.offset
         imageView.translatesAutoresizingMaskIntoConstraints = false
-        imageView.image = UIImage(systemName: symbol)
+        imageView.image = IconProvider.emblem(symbol, pointSize: pointSize, weight: .regular)
         imageView.tintColor = color
         imageView.contentMode = .scaleAspectFit
-        imageView.preferredSymbolConfiguration = UIImage.SymbolConfiguration(pointSize: pointSize, weight: .regular)
         addSubview(ring)
         ring.addSubview(imageView)
         NSLayoutConstraint.activate([

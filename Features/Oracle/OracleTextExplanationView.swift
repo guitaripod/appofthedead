@@ -355,7 +355,7 @@ final class OracleTextExplanationViewController: UIViewController, UIAdaptivePre
         guard let deity = deity else { return }
         
         
-        if let symbolImage = UIImage(systemName: deity.avatar) {
+        if let symbolImage = IconProvider.mark(deity.avatar, pointSize: 40) {
             deityImageView.image = symbolImage
             deityImageView.tintColor = PapyrusDesignSystem.Colors.tradition(deity.color)
         } else {

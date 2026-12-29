@@ -23,6 +23,15 @@ nonisolated struct Progress: Codable, FetchableRecord, MutablePersistableRecord 
     }
     
     static let databaseTableName = "progress"
+
+    /// The traditions these records are about, the one touched last first.
+    static func pathsLatestFirst(in records: [Progress]) -> [String] {
+        var latest: [String: Date] = [:]
+        for record in records {
+            latest[record.beliefSystemId] = max(latest[record.beliefSystemId] ?? .distantPast, record.updatedAt)
+        }
+        return latest.sorted { $0.value != $1.value ? $0.value > $1.value : $0.key < $1.key }.map(\.key)
+    }
     
     init(userId: String, beliefSystemId: String, lessonId: String? = nil, questionId: String? = nil) {
         self.id = UUID().uuidString

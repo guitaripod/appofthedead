@@ -53,11 +53,6 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     }
 
     private func buildApp(windowScene: UIWindowScene, connectionOptions: UIScene.ConnectionOptions, sceneSetupActivity: Diagnostics.Activity) {
-        let iconsActivity = Diagnostics.beginActivity("IconProvider.createCustomIcons")
-        IconProvider.createCustomIcons()
-        Diagnostics.endActivity("IconProvider.createCustomIcons", since: iconsActivity)
-        
-        
         let contentLoaderActivity = Diagnostics.beginActivity("ContentLoader.init")
         let contentLoader = ContentLoader()
         Diagnostics.endActivity("ContentLoader.init", since: contentLoaderActivity)
@@ -276,10 +271,19 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         }
     }
     
+    /// Goes straight on with a path's next lesson, for a card that names that lesson.
+    func goOn(withPath id: String) {
+        guard let home = homeViewController, let navigation = home.navigationController,
+              let beliefSystem = databaseManager.getBeliefSystem(by: id) else { return }
+        startLearningPath(
+            beliefSystem: beliefSystem, navigationController: navigation, contentLoader: home.viewModel.contentLoader, atNextLesson: true)
+    }
+
     private func startLearningPath(
         beliefSystem: BeliefSystem,
         navigationController: UINavigationController,
-        contentLoader: ContentLoader
+        contentLoader: ContentLoader,
+        atNextLesson: Bool = false
     ) {
         Diagnostics.logUserAction("startLearningPath", parameters: [
             "beliefSystemId": beliefSystem.id,
@@ -295,7 +299,7 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
             contentLoader: contentLoader
         )
         
-        learningPathCoordinator?.start()
+        learningPathCoordinator?.start(atNextLesson: atNextLesson)
     }
     
     /// The one quick action on the app's Home Screen icon opens the bug board.
@@ -319,6 +323,7 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         }
         Diagnostics.logUserAction("openDeepLink", parameters: ["url": url.absoluteString])
         GameCenterManager.shared.resumeDeferredAuthentication()
+        rootContainer?.leaveSidebar()
         switch link {
         case .path(let beliefSystemId):
             rootContainer?.dismiss(animated: false)
@@ -379,9 +384,11 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     }
 
     /// On iOS 26+ navigation bars keep the system Liquid Glass material; only the
-    /// tint is branded. Forcing an opaque background would suppress the glass.
+    /// tint and the title's face are branded. Forcing an opaque background would suppress the glass.
     private func configureNavigationBarAppearance() {
+        let titleFont = PapyrusDesignSystem.Typography.barTitle
         if #available(iOS 26.0, *) {
+            UINavigationBar.appearance().titleTextAttributes = [.font: titleFont, .foregroundColor: UIColor.Papyrus.primaryText]
             UINavigationBar.appearance().tintColor = UIColor.Papyrus.gold
             return
         }
@@ -394,12 +401,12 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         
         appearance.titleTextAttributes = [
             .foregroundColor: UIColor.Papyrus.primaryText,
-            .font: UIFont.systemFont(ofSize: 17, weight: .semibold)
+            .font: titleFont
         ]
         
         appearance.largeTitleTextAttributes = [
             .foregroundColor: UIColor.Papyrus.primaryText,
-            .font: UIFont.systemFont(ofSize: 34, weight: .bold)
+            .font: PapyrusDesignSystem.Typography.serif(34, weight: .bold)
         ]
         
         
