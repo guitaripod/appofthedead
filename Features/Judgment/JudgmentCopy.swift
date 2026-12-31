@@ -3,7 +3,7 @@ import AppOfTheDeadCore
 
 /// Every word and symbol of the Judgment. The scoring lives in `AppOfTheDeadCore`; this keeps the text in the app's
 /// string catalog, keyed by the stable ids of `JudgmentScript`.
-enum JudgmentCopy {
+nonisolated enum JudgmentCopy {
 
     struct Guardian {
         let name: String

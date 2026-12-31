@@ -165,10 +165,11 @@ enum DemoWorld {
         backdrop.frame = screen.view.bounds
         backdrop.autoresizingMask = [.flexibleWidth, .flexibleHeight]
         screen.view.addSubview(backdrop)
-        let image = UIImageView(image: SoulCardRenderer.render(JudgmentEngine.verdict(for: soul)))
+        let image = UIImageView()
         image.contentMode = .scaleAspectFit
         image.translatesAutoresizingMaskIntoConstraints = false
         screen.view.addSubview(image)
+        hangSoulCard(JudgmentEngine.verdict(for: soul), on: image)
         let guide = screen.view.safeAreaLayoutGuide
         NSLayoutConstraint.activate([
             image.topAnchor.constraint(equalTo: guide.topAnchor, constant: 12),
@@ -178,6 +179,14 @@ enum DemoWorld {
         ])
         screen.modalPresentationStyle = .fullScreen
         context.root.present(screen, animated: false)
+    }
+
+    /// Draws the demo's Soul Card off the main thread and hangs it on the screen when it lands.
+    private static func hangSoulCard(_ verdict: Verdict, on image: UIImageView) {
+        Task { [weak image] in
+            let card = await SoulCardRenderer.render(verdict)
+            image?.image = card
+        }
     }
 
     private static func beliefSystem(_ id: String, in context: DemoContext) -> BeliefSystem? {

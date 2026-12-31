@@ -31,6 +31,8 @@ final class JudgmentViewController: UIViewController {
     private lazy var progressView = JudgmentProgressView(count: viewModel.sceneCount)
     private var currentPage: UIView?
     private let selection = UISelectionFeedbackGenerator()
+    /// The Soul Card drawn for the verdict on screen, kept so the share hands over the same card.
+    private var soulCard: (verdict: Verdict, image: UIImage)?
 
     init(viewModel: JudgmentViewModel, onFinish: @escaping (JudgmentOutcome) -> Void) {
         self.viewModel = viewModel
@@ -128,7 +130,7 @@ final class JudgmentViewController: UIViewController {
     }
 
     private func makeSoulCardPanel(_ verdict: Verdict) -> UIView {
-        let card = UIImageView(image: SoulCardRenderer.render(verdict))
+        let card = UIImageView()
         card.contentMode = .scaleAspectFit
         card.layer.cornerRadius = 18
         card.layer.cornerCurve = .continuous
@@ -136,7 +138,17 @@ final class JudgmentViewController: UIViewController {
         card.layer.borderColor = PapyrusDesignSystem.Colors.Core.goldLeaf.withAlphaComponent(0.35).cgColor
         card.clipsToBounds = true
         card.widthAnchor.constraint(equalTo: card.heightAnchor, multiplier: 1080.0 / 1920.0).isActive = true
+        hangSoulCard(verdict, on: card)
         return card
+    }
+
+    /// Draws the Soul Card off the main thread and hangs it on the panel when it lands, keeping it for the share.
+    private func hangSoulCard(_ verdict: Verdict, on card: UIImageView) {
+        Task { [weak self, weak card] in
+            let image = await SoulCardRenderer.render(verdict)
+            card?.image = image
+            self?.soulCard = (verdict, image)
+        }
     }
 
     private func setupTopBar() {
@@ -521,22 +533,31 @@ final class JudgmentViewController: UIViewController {
 
     // MARK: Sharing
 
+    /// Shares the verdict's Soul Card: the drawing the panel keeps when it is the same verdict, a fresh one otherwise.
     private func shareSoulCard(_ verdict: Verdict, from source: UIView?) {
-        let image = SoulCardRenderer.render(verdict)
-        let message = "\(viewModel.shareMessage(for: verdict)) \(JudgmentViewModel.appStoreURL.absoluteString)"
-        let controller = UIActivityViewController(activityItems: [SoulCardShareItem(image: image), message], applicationActivities: nil)
-        controller.popoverPresentationController?.sourceView = source ?? view
-        controller.popoverPresentationController?.sourceRect = (source ?? view).bounds
-        controller.completionWithItemsHandler = { [weak self] activity, completed, _, _ in
-            guard completed else { return }
-            Diagnostics.logUserAction("soulCardShared", parameters: ["activity": activity?.rawValue ?? "unknown"], category: .learning)
-            AppFunnel.note(.soulCardShared)
-            Task { @MainActor in
-                guard let self else { return }
-                ReviewPrompt.noteSoulCardShared(from: self)
+        Task { [weak self, weak source] in
+            guard let self else { return }
+            let image: UIImage
+            if let drawn = self.soulCard, drawn.verdict == verdict {
+                image = drawn.image
+            } else {
+                image = await SoulCardRenderer.render(verdict)
             }
+            let message = "\(self.viewModel.shareMessage(for: verdict)) \(JudgmentViewModel.appStoreURL.absoluteString)"
+            let controller = UIActivityViewController(activityItems: [SoulCardShareItem(image: image), message], applicationActivities: nil)
+            controller.popoverPresentationController?.sourceView = source ?? self.view
+            controller.popoverPresentationController?.sourceRect = (source ?? self.view).bounds
+            controller.completionWithItemsHandler = { [weak self] activity, completed, _, _ in
+                guard completed else { return }
+                Diagnostics.logUserAction("soulCardShared", parameters: ["activity": activity?.rawValue ?? "unknown"], category: .learning)
+                AppFunnel.note(.soulCardShared)
+                Task { @MainActor in
+                    guard let self else { return }
+                    ReviewPrompt.noteSoulCardShared(from: self)
+                }
+            }
+            self.present(controller, animated: true)
         }
-        present(controller, animated: true)
     }
 }
 

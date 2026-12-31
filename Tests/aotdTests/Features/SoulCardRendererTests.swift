@@ -4,13 +4,13 @@ import AppOfTheDeadCore
 
 @MainActor final class SoulCardRendererTests: XCTestCase {
 
-    func testRendersAStorySizedCardForEveryArchetype() throws {
+    func testRendersAStorySizedCardForEveryArchetype() async throws {
         for archetype in SoulArchetype.allCases {
             var soul = SoulRecord(scores: [archetype.virtue: 9], manner: .battle)
             if archetype == .trickster { soul.scores[.truth] = -3 }
             let verdict = JudgmentEngine.verdict(for: soul)
             XCTAssertEqual(verdict.archetype, archetype)
-            let image = SoulCardRenderer.render(verdict)
+            let image = await SoulCardRenderer.render(verdict)
             XCTAssertEqual(image.size, SoulCardRenderer.size)
             XCTAssertEqual(image.scale, 1)
             if let directory = ProcessInfo.processInfo.environment["MIDGAR_SNAPSHOT_DIR"] {

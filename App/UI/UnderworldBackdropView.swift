@@ -111,7 +111,7 @@ final class UnderworldBackdropView: UIView {
 }
 
 /// A small deterministic generator (SplitMix64) for layouts that must look random but never change.
-struct SeededGenerator: RandomNumberGenerator {
+nonisolated struct SeededGenerator: RandomNumberGenerator {
     private var state: UInt64
 
     init(seed: UInt64) {
